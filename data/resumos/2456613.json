@@ -1,0 +1,47 @@
+{
+ "id": 2456613,
+ "titulo": "Define um prazo para punir tabeliães e oficiais de registro por faltas profissionais",
+ "tldr": [
+  "Depois de 5 anos, contados da falta ou do fim dela quando a falta continua no tempo, não é mais possível abrir ação para punir esses profissionais. O projeto original previa 3 anos.",
+  "Tabeliães e oficiais de registro, que cuidam de cartórios de notas e de registro, e os juízes que aplicam as punições.",
+  "Virou a Lei 15.509/2026, publicada em 22/09/2026. A Câmara aprovou um texto substitutivo em 28/04/2026, e depois o Senado aprovou."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T20:05:35Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2456613",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2472842",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.935, de 1994",
+  "Lei nº 8.429, de 1992"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "85dc2f47eea0e9cb",
+ "hash_tramitacao": "ede8e4e24e5e72e2",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "Tabeliães e oficiais de registro cuidam dos cartórios, como os de notas e de imóveis. Eles podem ser punidos pelo juiz responsável, com penas que vão de advertência até a perda da função.",
+  "na_pratica": [
+   "Pelo texto original, a punição de tabeliães e registradores por infrações só pode ser aplicada em até 3 anos depois do fato.",
+   "Nas infrações que se prolongam no tempo, esse prazo começa a contar no dia em que a infração termina.",
+   "Na versão que virou lei, alterada na Câmara, esse prazo passou a ser de 5 anos."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a lei dos cartórios não fixa prazo para apurar infrações de tabeliães e registradores, o que deixa processos em aberto por tempo indefinido. O autor afirma que um prazo definido traz previsibilidade sem impedir a punição. Ele compara com o prazo da lei de improbidade administrativa e com o prazo de 3 anos que já vale para a responsabilidade civil desses profissionais.",
+  "depende_de": "Entra em vigor na publicação e não depende de nada. Virou a Lei 15.509/2026.",
+  "gerado_em": "2026-12-04T20:09:00Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

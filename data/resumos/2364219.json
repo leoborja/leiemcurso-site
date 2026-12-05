@@ -1,0 +1,46 @@
+{
+ "id": 2364219,
+ "titulo": "Cria serviço para localizar idosos desaparecidos e obriga aviso a hospitais e centros de assistência",
+ "tldr": [
+  "Os dados de idosos desaparecidos vão para o Cadastro Nacional de Pessoas Desaparecidas. A polícia deve avisar hospitais, pronto-atendimentos, centros de assistência social e abrigos de idosos.",
+  "Pessoas com 60 anos ou mais e suas famílias, polícia, hospitais, UPAs, centros de assistência social e instituições de longa permanência.",
+  "Foi aprovado nas comissões da Câmara (redação final aprovada em 01/07/2025) e enviado ao Senado em 26/08/2025, onde aguarda análise."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T19:17:11Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2364219",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2276641",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 10.741, de 2003"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "853a961adf0ea232",
+ "hash_tramitacao": "74cb02e7bfcfe783",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "O Estatuto da Pessoa Idosa é a lei federal que trata dos direitos de quem tem 60 anos ou mais e define as linhas da política de atendimento a esse público. O Cadastro Nacional de Pessoas Desaparecidas é um banco de dados nacional criado por lei em 2019.",
+  "na_pratica": [
+   "A política de atendimento à pessoa idosa passa a incluir um serviço de identificação e localização de idosos desaparecidos.",
+   "Esse serviço deve coletar os dados do idoso desaparecido e enviá-los imediatamente ao Cadastro Nacional de Pessoas Desaparecidas.",
+   "Depois disso, a polícia é obrigada a avisar hospitais, UPAs, centros de assistência social e casas de repouso de idosos, com os dados necessários para identificar a pessoa."
+  ],
+  "hoje": "A política de atendimento ao idoso prevê um serviço para localizar parentes de idosos abandonados em hospitais e casas de repouso, mas não um serviço para localizar idosos desaparecidos.",
+  "segundo_o_autor": "Segundo a justificação, muitos idosos saem de casa e não voltam, e um dos principais motivos é a desorientação causada por doenças como o Alzheimer ou por lapsos de memória. A autora cita levantamento segundo o qual 6,6% dos desaparecidos são pessoas com mais de 60 anos. Segundo ela, avisar obrigatoriamente hospitais, UPAs, centros de assistência e casas de repouso ajuda a encontrar essas pessoas.",
+  "depende_de": "O texto não traz cláusula de vigência nem indica a fonte dos recursos para o novo serviço.",
+  "gerado_em": "2026-12-04T19:20:22Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

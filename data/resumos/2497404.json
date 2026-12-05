@@ -1,0 +1,46 @@
+{
+ "id": 2497404,
+ "titulo": "Muda a tabela mensal do Imposto de Renda e amplia a faixa isenta para até R$ 2.428,80",
+ "tldr": [
+  "A partir de maio de 2025, a faixa sem imposto subiu de R$ 2.259,20 para R$ 2.428,80 de base de cálculo, o que alterou o cálculo do imposto para todos os contribuintes.",
+  "Pessoas que pagam Imposto de Renda sobre seus rendimentos.",
+  "Perdeu a validade sem ser votada pelo Congresso; o prazo final era 25/08/2025. O fim do prazo foi comunicado à Câmara em 14/10/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T20:39:30Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2497404",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2886866",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 11.482, de 2007"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "ed0a4b79ddfbeacb",
+ "hash_tramitacao": "854ceee5b403717a",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "O Imposto de Renda da Pessoa Física é cobrado sobre os rendimentos mensais conforme uma tabela por faixas: quem ganha até certo valor não paga, e acima disso as alíquotas sobem. É arrecadado pela Receita Federal.",
+  "na_pratica": [
+   "A partir de maio de 2025, quem tem base de cálculo mensal de até R$ 2.428,80 fica isento do imposto.",
+   "As demais faixas passam a ser: 7,5% até R$ 2.826,65; 15% até R$ 3.751,05; 22,5% até R$ 4.664,68; e 27,5% acima disso.",
+   "A medida provisória perdeu a validade por não ter sido votada pelo Congresso no prazo."
+  ],
+  "hoje": "Antes da medida, a faixa isenta do imposto ia até R$ 2.259,20 de base de cálculo mensal.",
+  "segundo_o_autor": "Segundo a exposição de motivos, o objetivo é reduzir o imposto sobre as rendas mais baixas, deixando de cobrar de quem ganha até R$ 3.036,00. O Poder Executivo afirma que a mudança aumenta a renda disponível das famílias e que a tabela precisava ser atualizada a partir de maio de 2025 para a retenção na fonte. A exposição cita redução de arrecadação de R$ 3,29 bilhões em 2025.",
+  "depende_de": "Entrava em vigor na data da publicação, mas perdeu a validade por não ter sido votada pelo Congresso no prazo.",
+  "gerado_em": "2026-12-04T20:42:48Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

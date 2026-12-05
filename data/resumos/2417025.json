@@ -1,0 +1,47 @@
+{
+ "id": 2417025,
+ "titulo": "Muda a tabela do Imposto de Renda e amplia a faixa de quem não paga o imposto",
+ "tldr": [
+  "Quem ganha até R$ 2.259,20 por mês deixa de pagar Imposto de Renda a partir de fevereiro de 2024. O texto original também previa que essa faixa acompanhasse 2 salários mínimos a partir de 2025.",
+  "Pessoas que pagam Imposto de Renda sobre salários e outros rendimentos.",
+  "Virou a Lei 14.848/2024 em 01/05/2024. Foi aprovada no Plenário da Câmara em 12/03/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T20:58:53Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2417025",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2384359",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 11.482, de 2007",
+  "Lei nº 9.250, de 1995"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "e5b07a48faffd74b",
+ "hash_tramitacao": "3710f19e8738736e",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "O Imposto de Renda das pessoas físicas é cobrado por faixas de renda mensal, e a primeira faixa tem alíquota zero, ou seja, quem ganha até esse valor não paga o imposto.",
+  "na_pratica": [
+   "A partir de fevereiro de 2024, quem tem base de cálculo mensal de até R$ 2.259,20 não paga Imposto de Renda.",
+   "As demais faixas passam a ser de 7,5%, 15%, 22,5% e 27,5%, esta última para valores acima de R$ 4.664,68.",
+   "A partir de 2025, o limite da faixa sem imposto deve ser igual a 2 salários mínimos, e o Poder Executivo ajusta por decreto os valores a deduzir."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, com o salário mínimo reajustado para R$1.412,00, a tabela precisava ser atualizada para que trabalhadores não passassem a pagar imposto só por causa do aumento. O autor afirma que a renda mínima para sobreviver não deve ser tributada. Ele propõe atualizar a tabela de 2024 e garantir correção automática nos anos seguintes, ligada ao salário mínimo.",
+  "depende_de": "Entra em vigor na publicação; a partir de 2025, o ajuste dos valores a deduzir depende de decreto do Poder Executivo.",
+  "gerado_em": "2026-12-04T21:02:30Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

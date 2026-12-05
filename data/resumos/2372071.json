@@ -1,0 +1,48 @@
+{
+ "id": 2372071,
+ "titulo": "Define a compensação da União aos estados pelas perdas com a redução do ICMS",
+ "tldr": [
+  "A União paga aos estados e ao DF, entre 2023 e 2025, um valor fixado por estado pelas perdas com o corte do ICMS sobre combustíveis, energia e comunicações, com desconto em dívidas ou repasse direto.",
+  "Estados, Distrito Federal, a União e municípios, que recebem parte dos valores.",
+  "Virou a Lei Complementar 201/2023 em 24/10/2023, com veto parcial. O Congresso manteve o veto, conforme comunicado em 21/12/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T20:59:22Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2372071",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2295128",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei Complementar nº 194, de 2022",
+  "Lei Complementar nº 101, de 2000"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "f1431be25efe1ce5",
+ "hash_tramitacao": "54f53207c109c622",
+ "tentativa": 2,
+ "entenda": {
+  "contexto": "O ICMS é o imposto estadual sobre mercadorias e serviços. Uma lei de 2022 reduziu o ICMS sobre combustíveis, energia elétrica, comunicações e transporte coletivo, e previu que a União compensaria os estados pela perda de arrecadação.",
+  "na_pratica": [
+   "A União paga R$ 27.014.900.000,00 a estados e Distrito Federal, em 2023, 2024 e 2025, como quitação total, descontando as parcelas de dívida com a União.",
+   "Estados sem dívida com a União, ou com parcelas insuficientes, recebem o valor ou a diferença por transferência direta.",
+   "Estados que já receberam mais por decisão liminar do STF devem somar a diferença à dívida, refinanciá-la ou usá-la em obra de interesse da União por convênio.",
+   "Estados com dívida com a União abaixo de R$ 1.000.000,00 podem quitá-la e receber o restante por transferência direta."
+  ],
+  "hoje": "A lei de 2022 manda a União descontar das parcelas da dívida dos estados as perdas de ICMS de 2022 que passarem de 5% da arrecadação de 2021.",
+  "segundo_o_autor": "Segundo a exposição de motivos, a forma de compensação da lei de 2022 gerou 15 ações no STF, e liminares mandaram descontar perdas da dívida conforme pedido pelos estados. O Poder Executivo afirma que o texto cumpre acordo entre a União, os estados e o Distrito Federal, homologado pelo STF, para encerrar a disputa. Ele cita que o total compensado por liminares era de R$ 13.581.499.576,12 em 31 de março de 2023.",
+  "depende_de": "Entra em vigor na publicação; o Ministro da Fazenda pode regulamentar, e as transferências de 2023 podem ser pagas com dinheiro extra aberto no orçamento por crédito extraordinário.",
+  "gerado_em": "2026-12-04T21:02:30Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

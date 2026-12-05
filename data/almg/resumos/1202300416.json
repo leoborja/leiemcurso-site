@@ -1,0 +1,43 @@
+{
+ "id": 1202300416,
+ "titulo": "Define diretrizes para a implantação de cidades inteligentes em Minas Gerais",
+ "tldr": [
+  "Cria princípios e prioridades para o uso de tecnologia e infraestrutura digital nas cidades. Dados pessoais gerados nos serviços urbanos pertencem ao cidadão e não podem ser vendidos sem a autorização dele.",
+  "Municípios mineiros, empresas que prestam serviços urbanos e os cidadãos cujos dados são coletados.",
+  "Virou a Lei 24.839/2024, sancionada pelo Governador em 27/06/2024. A Assembleia aprovou textos alternativos (substitutivos) no 1º e no 2º turno."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T21:44:35Z",
+ "revisado": false,
+ "url_fonte": "https://www.almg.gov.br/projetos-de-lei/PL/416/2023",
+ "url_inteiro_teor": "https://www.almg.gov.br/atividade-parlamentar/projetos-de-lei/texto/?tipo=PL&num=416&ano=2023",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "a3f15487120601b7",
+ "hash_tramitacao": "edcbc1ac2f373462",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "Cidades inteligentes são cidades que usam equipamentos, sensores e sistemas digitais para planejar e prestar serviços urbanos. O texto define regras para esses equipamentos em Minas Gerais, com os municípios participantes como responsáveis pelos dados.",
+  "na_pratica": [
+   "Os dados pessoais gerados pelo uso de serviços urbanos públicos ou concedidos passam a ser do próprio cidadão, e fica proibido vendê-los ou manipulá-los sem autorização dele.",
+   "Fica proibido contrato de adesão de produto ou aplicativo que obrigue o cidadão a liberar seus dados para poder usar o serviço.",
+   "Dados de saúde só podem ser usados com autorização explícita do cidadão e não podem ser vendidos nem usados fora da área da saúde.",
+   "O município participante responde pela segurança dos dados, pela estabilidade dos sistemas e pela privacidade dos moradores."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o crescimento da população urbana exige planejamento mais cuidadoso e distribuição equilibrada de recursos, e as cidades têm grandes desequilíbrios entre regiões. O autor afirma que as cidades inteligentes abrem novos usos que precisam de regras e podem ajudar a equilibrar os investimentos. Ele também diz que há oportunidades de negócio que devem ser direcionadas às áreas prioritárias.",
+  "depende_de": "Entra em vigor na data de publicação; o texto não prevê regulamentação nem indica fonte de recursos.",
+  "gerado_em": "2026-12-04T21:47:10Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

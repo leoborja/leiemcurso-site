@@ -1,0 +1,48 @@
+{
+ "id": 2400758,
+ "titulo": "Cria o SPVAT, novo seguro obrigatório para vítimas de acidentes de trânsito",
+ "tldr": [
+  "Cria um seguro obrigatório pago pelos donos de veículos, no lugar do antigo DPVAT. Ele indeniza morte e invalidez permanente, é administrado pela Caixa e o pagamento passa a ser exigido para licenciar o veículo.",
+  "Proprietários de veículos, vítimas de acidentes de trânsito e seus herdeiros, a Caixa Econômica Federal e os órgãos de trânsito.",
+  "Virou a Lei Complementar 207/2024 em 16/05/2024, com vetos parciais. O Congresso manteve parte dos vetos, conforme comunicado em 11/06/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T20:58:53Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2400758",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2354107",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 10.406, de 2002",
+  "Lei nº 9.503, de 1997"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "466a9e09e9881fad",
+ "hash_tramitacao": "5de89d200b73e3b2",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "O seguro obrigatório de trânsito, antes chamado DPVAT, indeniza vítimas de acidentes com veículos. É pago pelos donos de veículos e, pelo texto, fica num fundo administrado pela Caixa Econômica Federal, sob regras do Conselho Nacional de Seguros Privados.",
+  "na_pratica": [
+   "Donos de veículos passam a ter de pagar todo ano o novo seguro SPVAT, sem bilhete ou apólice; sem o pagamento, não há licenciamento, transferência nem baixa do veículo.",
+   "Vítimas e famílias recebem indenização por morte ou invalidez permanente só com prova do acidente e do dano, mesmo sem culpa e mesmo se o veículo não for identificado.",
+   "A indenização deve ser paga em até trinta dias após a entrega dos documentos, em conta poupança social digital; com atraso, há correção pelo IPCA e juros.",
+   "Os valores das indenizações são definidos por decreto do Presidente da República."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a exposição de motivos, o modelo do DPVAT administrado por consórcio de seguradoras teve fraudes e irregularidades, e o consórcio foi desfeito em 2021. Desde então, a Caixa passou a pagar as indenizações de forma provisória com um fundo de sobras. O Poder Executivo afirma que o novo seguro, com fundo próprio e a Caixa como operadora, dá continuidade à proteção das vítimas.",
+  "depende_de": "O texto previa vigência a partir de 1º de janeiro de 2024; valores de indenização dependem de decreto, e a cobrança pode ser feita por convênio com os estados.",
+  "gerado_em": "2026-12-04T21:02:30Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

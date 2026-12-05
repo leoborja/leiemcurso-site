@@ -1,0 +1,47 @@
+{
+ "id": 2631323,
+ "titulo": "Extingue o fator previdenciário no cálculo das aposentadorias do INSS",
+ "tldr": [
+  "Acaba o fator previdenciário, fórmula que usa idade, expectativa de vida e tempo de contribuição para reduzir aposentadorias. O valor passa a ser calculado pela média dos salários de contribuição, sem esse redutor.",
+  "Trabalhadores que se aposentam pelo INSS por tempo de contribuição e o próprio INSS.",
+  "Aguarda escolha de relator na Comissão de Previdência, Assistência Social, Infância, Adolescência e Família desde 19/08/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T20:14:56Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2631323",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3144415",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.213, de 1991"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "d42997ce6e031114",
+ "hash_tramitacao": "dc6025b3e53aa7e3",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "O fator previdenciário é uma fórmula usada pelo INSS no cálculo de aposentadorias que leva em conta a idade, a expectativa de vida e o tempo de contribuição do segurado no momento em que ele se aposenta.",
+  "na_pratica": [
+   "O INSS deixa de aplicar o fator previdenciário no cálculo das aposentadorias do regime geral.",
+   "As aposentadorias por tempo de contribuição e programada passam a usar só a média simples dos salários de contribuição e as regras de transição.",
+   "O cálculo dessas aposentadorias não pode ter nenhum redutor ligado à idade, à expectativa de vida ou ao tempo de contribuição.",
+   "Quem já tem direito adquirido pode escolher, na hora da concessão, a regra de cálculo que for mais favorável."
+  ],
+  "hoje": "A aposentadoria por tempo de contribuição é calculada pela média dos maiores salários de contribuição do segurado, multiplicada pelo fator previdenciário.",
+  "segundo_o_autor": "Segundo a justificação, o fator previdenciário reduziu por mais de duas décadas o valor das aposentadorias, prejudicando sobretudo quem começou a trabalhar cedo, quem exerce atividades penosas e quem ganha menos. O autor afirma que acabar com ele faz o benefício refletir melhor o que o trabalhador contribuiu. Segundo ele, a redução chega muitas vezes a percentuais superiores a 40%, e a proposta mantém as regras de transição e os requisitos para se aposentar.",
+  "depende_de": "O Poder Executivo deve regulamentar a lei em 90 dias para adaptar os sistemas do INSS; o texto não indica a fonte dos recursos para o aumento dos benefícios.",
+  "gerado_em": "2026-12-04T20:18:24Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

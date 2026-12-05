@@ -1,0 +1,47 @@
+{
+ "id": 2641695,
+ "titulo": "Define regras para a polícia obter dados de localização de celulares e contas com ordem judicial",
+ "tldr": [
+  "Exige ordem do juiz para obter registros de localização em crimes punidos com reclusão, inclusive a pesquisa de todos os aparelhos que estiveram em uma área. Prevê sigilo e descarte dos dados sem interesse para a investigação.",
+  "Polícias, Ministério Público, juízes, empresas de telecomunicações e de internet e usuários de celulares e aplicativos.",
+  "Aguarda a designação de relator na Comissão de Segurança Pública e Combate ao Crime Organizado da Câmara, que recebeu o projeto em 04/11/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T19:51:24Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2641695",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3166979",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Decreto-Lei nº 3.689, de 1941"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "3080de371e42a7e1",
+ "hash_tramitacao": "aef2f8b18edc3310",
+ "tentativa": 2,
+ "entenda": {
+  "contexto": "Dados de geolocalização são registros guardados por operadoras de telefonia e por empresas de internet e aplicativos que mostram onde um aparelho ou uma conta esteve em determinado momento.",
+  "na_pratica": [
+   "A polícia e o Ministério Público passam a precisar de autorização prévia de um juiz para obter dados de localização, e só em investigações de crimes punidos com reclusão.",
+   "Na obtenção reversa, que parte de uma área e horário para achar aparelhos, os dados chegam primeiro sem nome dos donos, e só os ligados ao caso são identificados.",
+   "A autorização não dá acesso ao conteúdo de conversas, fotos, gravações ou documentos.",
+   "Os dados ficam em sigilo e só podem ser usados naquele caso; os que não interessarem à investigação devem ser descartados com registro no processo."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o uso de dados de localização em investigações é cada vez mais frequente, mas a lei não define quando e como eles podem ser obtidos. O autor afirma que o texto fixa critérios, exige ordem judicial e limita uso e compartilhamento. Segundo ele, a obtenção reversa pode atingir pessoas sem ligação com o crime, por isso o texto prevê identificação em etapas.",
+  "depende_de": "Entra em vigor 90 dias depois de publicada.",
+  "gerado_em": "2026-12-04T19:54:20Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "id": 2644764,
+ "titulo": "Cria regras nacionais para o licenciamento ambiental de centros de dados",
+ "tldr": [
+  "Centros de dados, instalações que guardam e processam dados, precisam de licença ambiental que avalie uso de água e energia. Os de médio e grande porte não podem obter licença por simples autodeclaração.",
+  "Empresas que constroem ou operam centros de dados, órgãos ambientais e comunidades próximas a esses empreendimentos.",
+  "Aguarda escolha de relator na Comissão de Direitos Humanos, Minorias e Igualdade Racial da Câmara desde 27/11/2026. Depois passa por outras quatro comissões."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T18:41:54Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2644764",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3175457",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 6.938, de 1981"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "9b56b765893af71b",
+ "hash_tramitacao": "09b8bb65b8b7ac6b",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "Centros de dados são instalações que processam e armazenam dados em computadores e consomem muita energia e, conforme a refrigeração, água. Para operar, dependem de licença ambiental dada por órgãos ambientais.",
+  "na_pratica": [
+   "Empresas que constroem, ampliam ou operam centros de dados passam a precisar de licença ambiental prévia, com análise de consumo de água e energia, resíduos, ruído e calor.",
+   "Centros de dados de médio ou grande porte ficam proibidos de obter licença por autodeclaração; os pequenos podem ter procedimento simplificado se o local não for vulnerável.",
+   "O Conselho Nacional do Meio Ambiente deve definir critérios de porte, considerando potência elétrica, consumo de água e localização, e estados e municípios podem ser mais rigorosos.",
+   "Empreendimentos de médio ou grande porte devem entregar relatórios de consumo de água e energia, que o órgão ambiental deve publicar na internet."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, os centros de dados crescem com a inteligência artificial e podem exigir muita energia e água, com efeitos somados quando se concentram numa região. A autora afirma que o texto ajusta o rigor da licença ao porte e ao local, proíbe a licença por autodeclaração para os maiores e exige estudo de impacto quando houver risco de degradação significativa.",
+  "depende_de": "Entra em vigor na data da publicação; a classificação dos centros de dados depende de critérios a serem definidos pelo Conselho Nacional do Meio Ambiente.",
+  "gerado_em": "2026-12-04T18:45:32Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

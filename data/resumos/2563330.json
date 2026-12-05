@@ -1,0 +1,49 @@
+{
+ "id": 2563330,
+ "titulo": "Cria crimes e regras de segurança contra o golpe do falso advogado e fraudes com processos eletrônicos",
+ "tldr": [
+  "Cria crimes como uso indevido de senhas e certificados da Justiça. Permite bloquear valores por 72 horas, obriga tribunais a reforçar a segurança dos sistemas e cria cadastro nacional de condenados por estelionato eletrônico.",
+  "Tribunais, advogados, partes de processos, bancos, provedores de internet, certificadoras digitais e autores de fraudes.",
+  "Aprovado pelo Plenário da Câmara em 17/03/2026, na forma de um texto substituto. Foi enviado ao Senado em 08/04/2026 e aguarda análise lá."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T20:01:05Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2563330",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3004912",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 12.965, de 2014",
+  "Decreto-Lei nº 2.848, de 1940",
+  "Lei nº 13.709, de 2018"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "15574b82a19f4311",
+ "hash_tramitacao": "35ba308d75bd0a09",
+ "tentativa": 2,
+ "entenda": {
+  "contexto": "O \"golpe do falso advogado\" usa dados de processos judiciais para que criminosos se passem por advogados e peçam dinheiro às partes. Os processos ficam em sistemas eletrônicos dos tribunais.",
+  "na_pratica": [
+   "Tribunais devem exigir verificação em duas etapas no acesso, avisar o advogado quando terceiros abrem o processo e guardar em sigilo telefone, e-mail e endereço das partes.",
+   "O juiz pode bloquear valores e chaves Pix de investigados por até 72 horas, renováveis, e mandar bancos devolverem dinheiro transferido no golpe.",
+   "Bancos devem manter canais de emergência funcionando sem parar para suspender transferências; valores recuperados vão primeiro às vítimas.",
+   "O texto cria crimes como uso indevido de credenciais da Justiça e um cadastro nacional de condenados por estelionato eletrônico no Ministério da Justiça."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, golpistas usam dados públicos de processos para se passar por advogados e pedir depósitos às vítimas, sobretudo pelo WhatsApp. O autor afirma que novos crimes, bloqueio rápido de valores e regras de segurança nos sistemas fecham essas brechas. Ele cita que a OAB registrou 2.619 manifestações até 12 de agosto de 2025.",
+  "depende_de": "Entra em vigor 90 dias após a publicação; os tribunais têm 180 dias para adotar as medidas de segurança, e o Conselho Nacional de Justiça e o Banco Central devem editar normas técnicas.",
+  "gerado_em": "2026-12-04T20:04:04Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

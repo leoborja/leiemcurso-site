@@ -1,0 +1,48 @@
+{
+ "id": 2466104,
+ "titulo": "Define regras para apresentar e pagar as emendas parlamentares ao orçamento federal",
+ "tldr": [
+  "Limita o número de emendas por bancada estadual, define em que áreas elas podem ser usadas, reserva parte das emendas de comissão para a saúde e limita o crescimento das emendas.",
+  "Deputados, senadores, bancadas estaduais e comissões do Congresso, órgãos federais que executam o orçamento e estados e municípios que recebem recursos.",
+  "A Câmara aprovou a versão final em 19/11/2024, depois da análise do Senado. Virou a Lei Complementar 210/2024, publicada em 26/11/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T20:54:19Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2466104",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2800812",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Constituição Federal",
+  "Lei Complementar nº 200, de 2023"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "ae850de7ea6f9dc8",
+ "hash_tramitacao": "ba399e7decda524d",
+ "tentativa": 2,
+ "entenda": {
+  "contexto": "Emendas parlamentares são partes do orçamento federal que deputados e senadores indicam para obras e serviços, de forma individual, por bancada estadual ou por comissão. O dinheiro é da União, e os ministérios pagam.",
+  "na_pratica": [
+   "Bancadas estaduais só podem indicar verba para projetos estruturantes do estado, sem dividi-la entre seus membros, e apresentam de 4 a 8 emendas conforme a população.",
+   "Pelo menos 50% das emendas de comissão devem ir para a saúde, e as indicações dos líderes partidários ficam registradas em ata publicada.",
+   "Nas transferências diretas, o parlamentar informa objeto e valor; quem recebe usa conta própria e informa ao Legislativo local e ao TCU, em 30 dias, o valor e o plano de gastos.",
+   "O crescimento das emendas fica limitado, e elas podem ser bloqueadas na mesma proporção que as demais despesas não obrigatórias."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o texto resulta de acordo entre o Poder Executivo e o Congresso e reúne regras hoje espalhadas em resoluções e atos. O autor afirma que define termos vagos, como projeto estruturante e impedimento técnico, e permite saber quem indicou cada recurso. Ele diz também que o limite de crescimento ajusta as emendas às regras fiscais atuais.",
+  "depende_de": "Entra em vigor na publicação. Os órgãos executores devem publicar portarias com critérios de prioridade: em 30 dias para o orçamento de 2025 e até 30 de setembro de cada ano a partir de 2026.",
+  "gerado_em": "2026-12-04T20:57:23Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

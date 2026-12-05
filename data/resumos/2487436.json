@@ -1,0 +1,48 @@
+{
+ "id": 2487436,
+ "titulo": "Zera o imposto de renda de quem ganha até R$ 5.000,00 por mês e cria imposto mínimo para altas rendas",
+ "tldr": [
+  "A partir de 2026, quem recebe até R$ 5.000,00 por mês fica sem imposto de renda, e quem recebe até R$ 7.000,00 paga menos. Quem recebe mais de R$ 600.000,00 por ano passa a pagar um imposto mínimo.",
+  "Pessoas físicas que pagam imposto de renda, pessoas de renda alta e empresas que distribuem lucros e dividendos.",
+  "Virou a Lei 15.270/2025, publicada no Diário Oficial em 27/11/2025. A Câmara aprovou o texto por 493 votos em 01/10/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T20:40:01Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2487436",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2868788",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 9.250, de 1995",
+  "Lei nº 7.713, de 1988"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "b852495bf550bdaf",
+ "hash_tramitacao": "10674f82b4e0f0bb",
+ "tentativa": 2,
+ "entenda": {
+  "contexto": "O imposto de renda das pessoas físicas é cobrado pela Receita Federal sobre salários e outros ganhos, todo mês na fonte e no acerto anual da declaração. O texto mexe em quem paga menos e em quem tem renda muito alta.",
+  "na_pratica": [
+   "Quem ganha até R$ 5.000,00 por mês passa a ter o imposto mensal zerado a partir de janeiro de 2026; entre R$ 5.000,01 e R$ 7.000,00 o desconto diminui até sumir; o 13º salário recebe a mesma redução.",
+   "Na declaração anual, a partir de 2027, quem teve até R$ 60.000,00 de renda tributável no ano não paga imposto, e o desconto vai diminuindo até R$ 84.000,00.",
+   "Empresas que pagarem mais de R$ 50.000,00 por mês em lucros e dividendos a uma mesma pessoa no Brasil passam a reter 10% de imposto na fonte.",
+   "Pessoas com renda total acima de R$ 600.000,00 no ano, contando rendas isentas, passam a pagar um imposto mínimo, com desconto quando a empresa já pagou imposto alto sobre o lucro."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a exposição de motivos, a renda no Brasil é muito concentrada no topo, e os mais ricos pagam proporcionalmente pouco imposto porque grande parte de seus ganhos vem de lucros e dividendos, que são isentos. O Poder Executivo afirma que zerar o imposto para quem ganha até R$ 5.000,00 e cobrar um imposto mínimo das rendas altas torna a cobrança mais proporcional. Cita estudo segundo o qual o 1% mais rico concentra aproximadamente 23,6% da renda disponível bruta das famílias em 2022.",
+  "depende_de": "Entra em vigor em 1º de janeiro de 2026; a redução mensal vale desde janeiro de 2026 e as regras anuais a partir da declaração de 2027.",
+  "gerado_em": "2026-12-04T20:42:48Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

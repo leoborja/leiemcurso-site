@@ -1,0 +1,42 @@
+{
+ "id": 1202301195,
+ "titulo": "Permite credenciar empresas para a vistoria de identificação de veículos e desconta o valor de taxas estaduais",
+ "tldr": [
+  "O órgão estadual de trânsito pode credenciar empresas públicas ou privadas para a vistoria de identificação de veículos, paga por preço definido em decreto. Esse valor é descontado de taxas estaduais de trânsito.",
+  "Donos de veículos em Minas Gerais, empresas de vistoria e a Coordenadoria Estadual de Gestão de Trânsito.",
+  "Virou a Lei 24.470/2023, sancionada pelo Governador em 29/09/2023. Antes, foi aprovado no Plenário em 1º turno (52 votos a 0) e em 2º turno (62 a 0)."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T21:52:26Z",
+ "revisado": false,
+ "url_fonte": "https://www.almg.gov.br/projetos-de-lei/PL/1195/2023",
+ "url_inteiro_teor": "https://www.almg.gov.br/atividade-parlamentar/projetos-de-lei/texto/?tipo=PL&num=1195&ano=2023",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "078e2bd0379deeec",
+ "hash_tramitacao": "3203e0f836b07507",
+ "tentativa": 2,
+ "entenda": {
+  "contexto": "A vistoria de identificação veicular confere se os dados do veículo batem com os registros antes de certos serviços de trânsito. Em Minas, esses serviços são ligados à Coordenadoria Estadual de Gestão de Trânsito, a CET, e o motorista paga taxas estaduais por eles.",
+  "na_pratica": [
+   "A CET pode credenciar empresas ou órgãos públicos para fazer a vistoria de identificação veicular, seguindo as normas do Conselho Nacional de Trânsito.",
+   "A empresa credenciada recebe do motorista um preço pelo serviço, com valor fixado em decreto do Poder Executivo.",
+   "Quando a vistoria é feita por empresa credenciada, o valor pago a ela é descontado de quatro taxas estaduais de trânsito previstas na lei tributária do Estado."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "",
+  "depende_de": "Entra em vigor na publicação; o valor do serviço depende de decreto do Poder Executivo, e o desconto nas taxas segue condições definidas em regulamento.",
+  "gerado_em": "2026-12-04T21:54:39Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

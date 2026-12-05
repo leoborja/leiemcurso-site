@@ -1,0 +1,48 @@
+{
+ "id": 2637883,
+ "titulo": "Reduz a contribuição sobre o lucro das resseguradoras locais e muda o desconto de prejuízos passados",
+ "tldr": [
+  "A contribuição sobre o lucro (CSLL) das resseguradoras locais passa a ser de 9%. O limite de 30% para abater prejuízos de anos anteriores deixa de valer no resseguro quando o prejuízo não for usado em 3 anos.",
+  "Resseguradoras locais, empresas que assumem parte dos riscos das seguradoras.",
+  "Virou a Lei 15.525/2026, publicada em 29/09/2026, depois de aprovada pelo Plenário da Câmara em 13/08/2026 na forma de texto substituto e pelo Senado."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T20:00:38Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2637883",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3158459",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 7.689, de 1988",
+  "Lei nº 8.981, de 1995",
+  "Lei Complementar nº 105, de 2001"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "8848c23b2f23da96",
+ "hash_tramitacao": "cc4848a942d07b81",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "A CSLL é um tributo federal sobre o lucro das empresas, que ajuda a financiar a seguridade social. Resseguradoras são empresas que assumem parte dos riscos das seguradoras.",
+  "na_pratica": [
+   "Resseguradoras locais passam a pagar CSLL de 9% sobre o lucro, separadas da alíquota de 15% das empresas de seguros privados.",
+   "Resseguradoras podem abater prejuízos de anos anteriores do lucro sem o limite de 30% por ano, se esses prejuízos não tiverem sido usados em 3 anos.",
+   "A Câmara aprovou um texto substitutivo, transformado na Lei 15.525/2026; o texto final pode ter diferenças em relação ao projeto original."
+  ],
+  "hoje": "Antes, as resseguradoras locais estavam na faixa de 15% de CSLL das empresas de seguros, e o abatimento de prejuízos passados era limitado a 30% do lucro de cada ano.",
+  "segundo_o_autor": "Segundo a justificação, resseguradoras nacionais pagam mais de 40% somando imposto de renda e CSLL, enquanto estrangeiras atuam no Brasil sem pagar esses tributos aqui. O autor cita que a participação das nacionais caiu para 28% do mercado em 2024. Segundo ele, reduzir a CSLL e liberar o abatimento de prejuízos corrige essa diferença e leva em conta que a atividade tem ciclos de perdas e ganhos.",
+  "depende_de": "Entra em vigor na publicação, mas só produz efeitos a partir do primeiro dia do ano seguinte, respeitado o prazo constitucional para mudanças em contribuições sociais.",
+  "gerado_em": "2026-12-04T20:04:04Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

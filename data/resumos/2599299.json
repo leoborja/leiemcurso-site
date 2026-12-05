@@ -1,0 +1,47 @@
+{
+ "id": 2599299,
+ "titulo": "Obriga auditoria externa de inteligência artificial usada em decisões sobre crédito, emprego e saúde",
+ "tldr": [
+  "Quem usa inteligência artificial para decidir sobre serviços públicos, crédito, emprego, moradia ou saúde fará auditoria independente contra discriminação ao menos a cada dois anos, enviará o relatório à ANPD e publicará um resumo.",
+  "Empresas e órgãos públicos que usam inteligência artificial nessas decisões e as pessoas afetadas por elas.",
+  "Aprovado com mudanças na Comissão de Ciência, Tecnologia e Inovação em 12/08/2026. Desde 08/09/2026 está na Comissão de Constituição e Justiça, sem relator."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T20:06:00Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2599299",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3071971",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.709, de 2018"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "a422e5885ba84c9f",
+ "hash_tramitacao": "5bc9da1a93bf7aee",
+ "tentativa": 2,
+ "entenda": {
+  "contexto": "A Lei Geral de Proteção de Dados regula como empresas e governos usam dados pessoais, e a Autoridade Nacional de Proteção de Dados fiscaliza e aplica punições.",
+  "na_pratica": [
+   "Empresas e órgãos que usam inteligência artificial para decidir sobre crédito, emprego, moradia, saúde ou serviços públicos devem fazer auditoria externa para checar discriminação.",
+   "A auditoria deve ser feita pelo menos a cada dois anos ou sempre que o sistema mudar muito.",
+   "O relatório vai para a Autoridade Nacional de Proteção de Dados, e um resumo das conclusões deve ser publicado, preservando segredos industriais.",
+   "Quem descumprir fica sujeito às punições administrativas já previstas na Lei Geral de Proteção de Dados."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, sistemas de inteligência artificial podem discriminar de forma oculta, e o direito atual de pedir revisão de decisão automática só funciona depois que a pessoa percebe o dano. O autor afirma que a auditoria periódica e independente previne o problema. Segundo ele, a medida dá segurança jurídica às empresas sem expor código-fonte.",
+  "depende_de": "Entra em vigor na publicação, sem prazo de adaptação nem regulamentação prevista no texto.",
+  "gerado_em": "2026-12-04T20:09:00Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

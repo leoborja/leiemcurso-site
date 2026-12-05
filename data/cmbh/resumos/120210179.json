@@ -1,0 +1,43 @@
+{
+ "id": 120210179,
+ "titulo": "Muda regras da previdência dos servidores municipais e da previdência complementar de Belo Horizonte",
+ "tldr": [
+  "Fixa em até 0,66% a taxa que custeia a administração da previdência dos servidores e permite guardar as sobras numa reserva. Autoriza o Prefeito a aderir a uma entidade de previdência complementar.",
+  "Servidores municipais de Belo Horizonte, do Poder Executivo e da Câmara, e o órgão que administra a previdência deles.",
+  "Virou a Lei 11.341/2022, publicada em 11/02/2022. O Plenário aprovou o projeto em 1º turno em 09/12/2021 e em 2º turno em 17/12/2021."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T22:24:57Z",
+ "revisado": false,
+ "url_fonte": "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-proposicoes/projeto-de-lei/179/2021",
+ "url_inteiro_teor": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoVinculado?idDocumento=2c907f767b349564017b3ba7b2db0abe",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "dfe61977cb42da7f",
+ "hash_tramitacao": "5abbabcc9e134402",
+ "tentativa": 2,
+ "entenda": {
+  "contexto": "A Prefeitura de Belo Horizonte tem regimes próprios de previdência para seus servidores, com dois fundos (Fufin e BHPrev), administrados por uma Unidade Gestora Única. A administração é paga por uma taxa de administração. O município também tem previdência complementar para servidores.",
+  "na_pratica": [
+   "A taxa de administração dos fundos de previdência dos servidores passa a ter teto anual de 0,66%, calculado sobre a remuneração de contribuição dos servidores ativos.",
+   "A Unidade Gestora Única pode guardar o que sobrar da taxa em uma reserva administrativa, que não pode ser devolvida ao Município e só pode ir para benefícios se o Conselho de Administração aprovar.",
+   "O Prefeito passa a representar a Prefeitura e a Câmara na adesão a uma entidade de previdência complementar, com plano de contribuição definida e cobertura mínima para invalidez e morte.",
+   "A previdência complementar só começa a valer quando o órgão fiscalizador federal publicar a autorização do convênio de adesão."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, as mudanças atendem a uma emenda constitucional de 2019 e a uma portaria federal de 2020. O autor afirma que a taxa de administração passa a ficar embutida na contribuição da Prefeitura, que segue em 22%, e a incidir só sobre o salário dos servidores ativos. Segundo ele, sem a aprovação até o fim de 2021 o município não renovaria o certificado de regularidade da previdência e ficaria impedido de receber repasses e fazer empréstimos e convênios.",
+  "depende_de": "Entra em vigor na publicação, menos as regras da taxa de administração, que valem a partir de 1º de janeiro de 2022; a adesão à previdência complementar depende de convênio e aprovação federal.",
+  "gerado_em": "2026-12-04T22:27:29Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

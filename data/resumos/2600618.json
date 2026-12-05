@@ -1,0 +1,48 @@
+{
+ "id": 2600618,
+ "titulo": "Cria crime para quem produz ou espalha deepfakes contra candidatos e obriga plataformas a removê-los",
+ "tldr": [
+  "Produzir ou divulgar vídeo, áudio ou imagem falsos feitos com inteligência artificial para influenciar eleições pode dar 2 a 6 anos de prisão e multa. Plataformas devem remover o conteúdo em até 24 horas após notificação.",
+  "Eleitores, candidatos, partidos, quem cria ou divulga conteúdo na internet, e plataformas e provedores de internet.",
+  "A Comissão de Comunicação aprovou em 25/11/2026 o parecer favorável do relator, com texto alternativo. Ainda passa pela Comissão de Constituição e Justiça e pelo Plenário."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T19:02:47Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2600618",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3078129",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 13.709, de 2018",
+  "Lei nº 12.965, de 2014"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "fe0d398d855a9cb5",
+ "hash_tramitacao": "137cb5b3982653c4",
+ "tentativa": 2,
+ "entenda": {
+  "contexto": "Deepfakes são vídeos, áudios ou imagens criados ou alterados por inteligência artificial para parecerem reais. O texto trata do uso desse tipo de conteúdo nas eleições.",
+  "na_pratica": [
+   "Quem produzir ou divulgar deepfake para difamar candidato, coligação ou agente público, ou para interferir na eleição, pode pegar de 2 a 6 anos de reclusão e multa.",
+   "A pena aumenta em um terço entre o registro das candidaturas e a votação. Não responde quem compartilhou de boa-fé ou fez sátira claramente identificada.",
+   "Plataformas digitais passam a ter de remover o deepfake em até 24 horas após notificação, sob pena de responder junto com os autores, e guardar dados técnicos por ao menos 12 meses.",
+   "A plataforma que descumprir fica sujeita a multa de até 1% do faturamento bruto no país e ao bloqueio temporário do conteúdo, da conta ou do serviço."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a inteligência artificial permite produzir em massa conteúdos falsos capazes de manipular eleitores, e a lei atual não trata disso de forma específica nas eleições nem define a responsabilidade das plataformas. O autor afirma que o texto pune apenas quem age com intenção de degradar a imagem de alguém ou interferir no voto, e protege a sátira e quem compartilha de boa-fé. Segundo ele, o prazo curto de remoção e a guarda de dados permitem à Justiça Eleitoral agir antes da votação.",
+  "depende_de": "Entra em vigor na data da publicação. O Tribunal Superior Eleitoral deve padronizar modelos de notificação, critérios técnicos e regras de rotulagem.",
+  "gerado_em": "2026-12-04T19:06:20Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

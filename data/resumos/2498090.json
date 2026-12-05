@@ -1,0 +1,48 @@
+{
+ "id": 2498090,
+ "titulo": "Cria programa temporário que paga valor extra a servidores do INSS e peritos para revisar benefícios",
+ "tldr": [
+  "Servidores do INSS recebem R$ 68,00 e peritos médicos R$ 75,00 por processo ou perícia concluídos além da meta, em revisões de benefícios e pedidos atrasados. O programa vale até no máximo 31/12/2026.",
+  "Servidores da Carreira do Seguro Social, peritos médicos federais e pessoas que aguardam análise de benefícios do INSS ou do BPC.",
+  "Virou a Lei 15.201/2025, publicada em 10/09/2025, depois de aprovada com mudanças na Câmara em 07/08/2025 e no Senado em 12/08/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T20:40:01Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2498090",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2887613",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 8.212, de 1991",
+  "Lei nº 8.213, de 1991"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "9c49c0745819e9df",
+ "hash_tramitacao": "6da679b95e42f76d",
+ "tentativa": 2,
+ "entenda": {
+  "contexto": "O INSS paga aposentadorias, auxílios e o Benefício de Prestação Continuada (BPC), e a Perícia Médica Federal faz os exames dos segurados. A lei obriga o INSS a revisar benefícios de forma periódica para apurar erros e irregularidades.",
+  "na_pratica": [
+   "Servidores do INSS e peritos médicos federais podem aderir ao programa e receber R$ 68,00 (INSS) ou R$ 75,00 (perícia) por processo ou serviço extra concluído.",
+   "O programa atende revisões de benefícios, processos parados há mais de quarenta e cinco dias e perícias em locais com espera acima de trinta dias para agendar.",
+   "O servidor só participa se antes cumprir uma meta de desempenho no trabalho regular, e o pagamento extra não entra no salário nem na aposentadoria.",
+   "O programa dura doze meses a partir de 15/04/2025 e pode ser prorrogado uma vez, sem passar de 31 de dezembro de 2026."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a exposição de motivos, o INSS é obrigado por lei a revisar benefícios, mas precisa de mais capacidade para isso, e a demora nos pedidos gera gasto com juros e correção monetária. O Poder Executivo afirma que o pagamento por tarefa extra estimula os servidores a aderir. Segundo ele, o objetivo principal é reduzir o gasto com benefícios pagos a quem não cumpre mais as condições.",
+  "depende_de": "Os pagamentos dependem de autorização expressa na lei do orçamento anual e na lei de diretrizes orçamentárias; as regras de adesão e metas dependem de ato conjunto de três ministros.",
+  "gerado_em": "2026-12-04T20:42:48Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

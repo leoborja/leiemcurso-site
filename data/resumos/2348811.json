@@ -1,0 +1,49 @@
+{
+ "id": 2348811,
+ "titulo": "Recria o programa Minha Casa, Minha Vida, com faixas de renda e fontes de recursos",
+ "tldr": [
+  "Atende famílias urbanas com renda mensal de até R$ 8.000,00 e famílias rurais com renda anual de até R$ 96.000,00, divididas em faixas. Prevê moradias subsidiadas ou financiadas, aluguel social, lotes urbanizados e reformas.",
+  "Famílias de baixa e média renda em áreas urbanas e rurais, o Ministério das Cidades, agentes financeiros, construtoras e cartórios.",
+  "Virou a Lei 14.620/2023, publicada em 14/07/2023 com vetos parciais. Foi aprovada na Câmara em 07/06/2023 e no Senado em 13/06/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T20:58:53Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2348811",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2479823",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 11.977, de 2009",
+  "Lei nº 8.677, de 1993",
+  "Lei nº 9.514, de 1997"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "b44a31c94ae86fff",
+ "hash_tramitacao": "7190bc5e84e7aaae",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "O Minha Casa, Minha Vida é o programa federal de moradia para famílias de baixa renda. O dinheiro vem do orçamento da União e de fundos como o FGTS, o FAR e o FNHIS, e o Ministério das Cidades administra o programa.",
+  "na_pratica": [
+   "Famílias com renda de até R$ 8.000,00 por mês na cidade, ou até R$ 96.000,00 por ano no campo, podem participar, divididas em três faixas de renda.",
+   "Benefícios como Bolsa Família, BPC, auxílio-doença e seguro-desemprego não contam no cálculo da renda da família.",
+   "O programa pode construir, financiar, alugar a preço baixo ou reformar moradias, além de fornecer lotes com infraestrutura, em cidades e áreas rurais.",
+   "O Ministro das Cidades pode atualizar os limites de renda por ato próprio."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a exposição de motivos, a medida deveria atender ao maior número possível de famílias de baixa renda. Ela também deveria ajudar a retomar a atividade econômica, puxada pela construção civil. O Poder Executivo afirma que o programa gera trabalho e renda e melhora as condições de moradia da população urbana e rural.",
+  "depende_de": "Os gastos dependem do dinheiro previsto no orçamento a cada ano e dos recursos dos fundos. Várias regras ficam a cargo do Ministério das Cidades e do Poder Executivo.",
+  "gerado_em": "2026-12-04T21:02:30Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

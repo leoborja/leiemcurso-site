@@ -1,0 +1,49 @@
+{
+ "id": 2432404,
+ "titulo": "Torna públicos o nome e o CPF de condenados por crimes sexuais e cria cadastro nacional de consulta",
+ "tldr": [
+  "Nome, CPF e tipo de crime do réu condenado em primeira instância por crime sexual passam a aparecer na consulta processual, mantido o sigilo da vítima. Também cria um cadastro público de condenados por estupro.",
+  "Pessoas condenadas por crimes contra a dignidade sexual, vítimas desses crimes e a Justiça.",
+  "Virou a Lei 15.035/2024 em 27/11/2024, com vetos parciais. Em 08/12/2025 o Congresso comunicou a análise dos vetos."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "justificacao_senado",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T20:39:30Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2432404",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2419737",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Decreto-Lei nº 2.848, de 1940",
+  "Lei nº 14.069, de 2020"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "599600956bdf0997",
+ "hash_tramitacao": "73ba3dbfb28b1a36",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "Processos por crimes sexuais, como estupro, correm em segredo de justiça. Desde 2020 existe um Cadastro Nacional de Pessoas Condenadas por Crime de Estupro, mantido pela União, com dados como fotos, digitais e perfil genético.",
+  "na_pratica": [
+   "Condenados em primeira instância por crimes sexuais passam a ter nome, CPF e o crime abertos ao público na consulta de processos, salvo decisão fundamentada do juiz.",
+   "Se o réu for absolvido em recurso, essas informações voltam ao sigilo; os dados da vítima seguem sigilosos.",
+   "O texto cria o Cadastro Nacional de Pedófilos e Predadores Sexuais, com consulta pública de nome e CPF de condenados por estupro.",
+   "No cadastro, os dados entram após a condenação definitiva e ficam públicos por 10 anos após o fim da pena, salvo reabilitação."
+  ],
+  "hoje": "Antes, os processos por crimes sexuais corriam inteiros em segredo de justiça, inclusive quanto ao nome do réu; a lei em vigor mantém essa regra geral, com a exceção criada pela proposta.",
+  "segundo_o_autor": "Segundo a justificação, o sigilo geral desses processos esconde também acusados e condenados, e cidadãos e empregadores não conseguem saber se alguém tem condenação por crime sexual. O autor afirma que tornar públicos nome e crime a partir da condenação em primeira instância ajuda a prevenir novos crimes, mantendo a vítima protegida. Ele argumenta que o cadastro de condenados por estupro, que não é público, deveria permitir consulta de nome e CPF.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-04T20:42:48Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "id": 2422907,
+ "titulo": "Cria programa com redução de impostos para investimentos na fabricação de fertilizantes",
+ "tldr": [
+  "Empresas com projeto aprovado deixam de pagar PIS/Cofins, IPI e Imposto de Importação sobre máquinas, obras e serviços do projeto. Fabricantes ganham créditos de impostos e devoluções em até 60 dias.",
+  "Empresas que produzem fertilizantes e seus insumos com projetos aprovados pelos ministérios de Minas e Energia e da Agricultura. Empresas do Simples Nacional ficam de fora.",
+  "Virou a Lei 15.496/2026, publicada em 04/09/2026 com veto parcial."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "justificacao_senado",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T20:10:46Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2422907",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2398481",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 10.637, de 2002",
+  "Lei nº 10.833, de 2003"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "e1935dad6565507f",
+ "hash_tramitacao": "a36e04cdee6942cc",
+ "tentativa": 2,
+ "entenda": {
+  "contexto": "O Profert é um regime de incentivo fiscal para empresas que constroem, ampliam ou modernizam fábricas de fertilizantes e de seus insumos. Os projetos são aprovados pelos Ministérios de Minas e Energia e da Agricultura e Pecuária.",
+  "na_pratica": [
+   "Empresas com projeto aprovado no Profert deixam de pagar PIS/Cofins, IPI e Imposto de Importação na compra de máquinas, equipamentos e materiais de construção para a obra.",
+   "A empresa que não usar no projeto o bem comprado com o benefício tem de pagar os tributos que deixou de pagar, com juros e multa.",
+   "Fabricantes de fertilizantes passam a ter crédito de PIS/Cofins sobre insumos e podem pedir a devolução em dinheiro em até 60 dias.",
+   "A Receita Federal deve analisar com prioridade os pedidos de devolução de tributos do setor de fertilizantes, em até 60 dias."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o Brasil importa mais de 80% dos fertilizantes que usa, e o autor afirma que essa dependência põe em risco a segurança alimentar. Segundo ele, cortar tributos sobre os investimentos em fábricas incentiva a produção no país. O autor compara a proposta com regimes parecidos que já existem para petróleo, infraestrutura, defesa e energia nuclear.",
+  "depende_de": "Entra em vigor no primeiro dia do ano seguinte à publicação e vale por 5 anos; a habilitação das empresas depende de regulamento do Poder Executivo. A lei foi sancionada com vetos parciais.",
+  "gerado_em": "2026-12-04T20:13:37Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

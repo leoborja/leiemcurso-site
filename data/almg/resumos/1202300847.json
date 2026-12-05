@@ -1,0 +1,41 @@
+{
+ "id": 1202300847,
+ "titulo": "Corrige a área e as coordenadas do terreno que o Estado está autorizado a doar a Brás Pires",
+ "tldr": [
+  "Muda a lei de 2015 que autorizou a doação: a área do terreno passa a ser de 6.082,96 m², com novas coordenadas, para corrigir erros encontrados no momento do registro do imóvel.",
+  "O Estado de Minas Gerais e o Município de Brás Pires.",
+  "As comissões aprovaram parecer favorável na forma de um substitutivo (texto alternativo) em 2025. Em 18/11/2026, o Plenário encerrou a discussão em 1º turno e adiou a votação por falta de quórum."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T21:06:09Z",
+ "revisado": false,
+ "url_fonte": "https://www.almg.gov.br/projetos-de-lei/PL/847/2023",
+ "url_inteiro_teor": "https://www.almg.gov.br/atividade-parlamentar/projetos-de-lei/texto/?tipo=PL&num=847&ano=2023",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "c223630ea0f6888c",
+ "hash_tramitacao": "45a9261a2cd3e2b9",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "Uma lei de 2015 autorizou o Estado a doar à prefeitura de Brás Pires uma área no povoado de Ribeirão de Santo Antônio. O projeto corrige o tamanho e a descrição dessa área.",
+  "na_pratica": [
+   "A área que o Estado está autorizado a doar a Brás Pires passa a ter 6.082,96m², tirada de um imóvel de 10.000 m² no povoado de Ribeirão de Santo Antônio.",
+   "A descrição dos limites do terreno, com as coordenadas de cada ponto, é substituída por uma nova."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, ao registrar o imóvel em nome da prefeitura foram encontradas diferenças na área e nas coordenadas descritas na lei de 2015. O autor afirma que um novo levantamento mostrou que a área real é de 6.082,96 m² e indicou as coordenadas corretas.",
+  "depende_de": "Entra em vigor na data de publicação e não depende de outra medida.",
+  "gerado_em": "2026-12-04T21:09:07Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

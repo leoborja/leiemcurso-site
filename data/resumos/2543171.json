@@ -1,0 +1,49 @@
+{
+ "id": 2543171,
+ "titulo": "Define regras para o apoio do governo ao crédito e às garantias para exportações",
+ "tldr": [
+  "Cria um portal único para pedir apoio à exportação e permite que bancos e seguradoras privados operem esse apoio. A União passa a cobrir as garantias do fundo de comércio exterior e o BNDES ganha regras de transparência.",
+  "Exportadores, bancos e seguradoras, BNDES, Câmara de Comércio Exterior e agentes públicos que decidem sobre o apoio.",
+  "Virou a Lei 15.359/2026, com vetos parciais, em 24/03/2026. A Câmara aprovou o texto em 02/03/2026, com 340 votos a favor e 108 contra."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "justificacao_senado",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T20:34:35Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2543171",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2971670",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 12.712, de 2012",
+  "Lei nº 9.818, de 1999"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "73dd22fb62231592",
+ "hash_tramitacao": "eaaff27dc6ce5862",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "O apoio oficial ao crédito à exportação reúne financiamentos e seguros públicos para quem vende ao exterior, como os empréstimos do BNDES, o Fundo de Garantia à Exportação, ligado ao Ministério da Fazenda, e um fundo garantidor de comércio exterior em que a União é cotista.",
+  "na_pratica": [
+   "A União passa a responder pelas garantias emitidas pelo fundo de comércio exterior quando o dinheiro do fundo não for suficiente para pagar as indenizações.",
+   "Exportadores passam a ter um portal único na internet para pedir apoio oficial, com transparência sobre custos, andamento dos pedidos e desempenho dos operadores.",
+   "Agentes públicos que decidem sobre esse apoio só respondem pessoalmente por suas decisões em caso de intenção ou erro grosseiro.",
+   "O BNDES deve publicar dados de empréstimos para exportação de serviços a governos estrangeiros e não pode fazer novos empréstimos a governos que devem ao Brasil sem renegociar."
+  ],
+  "hoje": "Antes, a lei dizia que o fundo de comércio exterior em que a União é cotista não contava com nenhum tipo de garantia ou aval do poder público.",
+  "segundo_o_autor": "Segundo a justificação, o crédito oficial à exportação está parado há mais de 8 anos por insegurança dos gestores públicos diante de questionamentos do Tribunal de Contas e por ferramentas desatualizadas. O autor afirma que o texto resolve isso com aval da União ao seguro de exportação, para que financiadores privados o tratem como garantia do país, além de regras de transparência e de responsabilização dos gestores. Ele também defende garantir a parte feita no Brasil de projetos com outros países.",
+  "depende_de": "Entrou em vigor na publicação, como Lei 15.359/2026, com vetos parciais; prazos, limites e condições do apoio dependem de regulamento do Poder Executivo.",
+  "gerado_em": "2026-12-04T20:37:52Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

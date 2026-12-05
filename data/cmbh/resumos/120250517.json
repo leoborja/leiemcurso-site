@@ -1,0 +1,43 @@
+{
+ "id": 120250517,
+ "titulo": "Cria programa que permite à Prefeitura de Belo Horizonte negociar acordos para quitar dívidas com o Município",
+ "tldr": [
+  "A Prefeitura pode fechar acordos com devedores de impostos e outras dívidas, por proposta individual ou por edital aberto. Em troca, o devedor confessa a dívida e desiste de recursos e ações na Justiça.",
+  "Pessoas e empresas com dívidas com o Município de Belo Horizonte, a Secretaria Municipal de Fazenda e a Procuradoria-Geral do Município.",
+  "Virou a Lei 12.163/2026, publicada em 28/10/2026. No 2º turno, em 15/09/2026, o Plenário aprovou um texto substitutivo no lugar do projeto original."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T21:58:40Z",
+ "revisado": false,
+ "url_fonte": "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-proposicoes/projeto-de-lei/517/2025",
+ "url_inteiro_teor": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoVinculado?idDocumento=2c907f769994e7f801999502bfb00012",
+ "inteiro_teor": "cortado",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "9344b1c66557e7a1",
+ "hash_tramitacao": "831c12458acc9ace",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "A transação tributária é um acordo entre a prefeitura e quem deve impostos ou outras dívidas ao município, com condições negociadas para quitar o débito. Do lado da prefeitura, quem decide é a Secretaria Municipal de Fazenda ou a Procuradoria-Geral do Município.",
+  "na_pratica": [
+   "Pelo texto original, devedores do município podem fazer acordos com a prefeitura, por proposta individual ou por adesão a edital, sobre dívidas cobradas na Justiça ou fora dela.",
+   "Quem fecha o acordo confessa a dívida, desiste de recursos e ações sobre ela e não pode esconder ou vender bens sem avisar a prefeitura.",
+   "O acordo é cancelado se o devedor descumprir as condições ou tentar esvaziar o patrimônio, e a dívida só se extingue quando tudo for cumprido.",
+   "Os termos dos acordos devem ser divulgados na internet, e a adesão por edital é feita só por meio eletrônico."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a cobrança judicial das dívidas é lenta e pouco efetiva; o autor cita que a dívida ativa do município supera R$ 8 bilhões. Ele afirma que o acordo permite soluções sob medida para dívidas difíceis de recuperar, ao contrário dos parcelamentos tradicionais, que dão desconto a todos. O autor diz que se inspira no modelo federal de 2020 e que a proposta foi construída com o sindicato dos auditores fiscais do município.",
+  "depende_de": "O texto original entrava em vigor na publicação, com partes a regulamentar pela Fazenda e pela Procuradoria; a lei aprovada veio de um substitutivo cujo texto não consta nas fontes.",
+  "gerado_em": "2026-12-04T22:01:48Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

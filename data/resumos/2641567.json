@@ -1,0 +1,47 @@
+{
+ "id": 2641567,
+ "titulo": "Exige autorização prévia do consumidor para ligações de telemarketing e proíbe a venda de números de telefone",
+ "tldr": [
+  "Ligações de venda só poderão ser feitas com autorização expressa e comprovável do consumidor, que pode ser cancelada a qualquer momento. Todos na cadeia respondem pelos danos, e multas dobram em golpes ou ligações a idosos.",
+  "Consumidores com linha telefônica, empresas que vendem por telefone, centrais de telemarketing, donos de bancos de dados e plataformas que disparam ligações.",
+  "Chegou à Comissão de Comunicação da Câmara em 19/11/2026 e aguarda a escolha de relator."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T19:12:56Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2641567",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3165857",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.078, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "4caad73363db4643",
+ "hash_tramitacao": "f9564b541895eab2",
+ "tentativa": 2,
+ "entenda": {
+  "contexto": "O telemarketing ativo são ligações feitas por empresas para oferecer produtos e serviços ao consumidor.",
+  "na_pratica": [
+   "Empresas só podem fazer ligações de oferta com consentimento prévio, expresso e comprovável do titular da linha; cadastro ou contrato anterior não valem como autorização.",
+   "Fica proibido vender ou repassar números de telefone para ofertas sem autorização; empresa ofertante, central, dono do banco de dados e plataforma de disparo respondem juntos.",
+   "O consumidor pode cancelar a autorização a qualquer tempo, e as ligações devem parar em até 2 dias úteis; cabe à empresa provar que havia consentimento.",
+   "As punições do Código de Defesa do Consumidor são aplicadas em dobro se as ligações visarem idosos ou pessoas vulneráveis ou houver indício de golpe."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, hoje é o consumidor que precisa se inscrever em listas de bloqueio para não receber ligações, e empresas usam o legítimo interesse previsto na LGPD para ligar sem autorização. O autor afirma que exigir consentimento e responsabilizar toda a cadeia permite ao consumidor cobrar de qualquer envolvido. Segundo ele, o telemarketing tem servido de porta de entrada para golpes contra idosos.",
+  "depende_de": "Entra em vigor na data de publicação, sem depender de regulamentação.",
+  "gerado_em": "2026-12-04T19:15:54Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

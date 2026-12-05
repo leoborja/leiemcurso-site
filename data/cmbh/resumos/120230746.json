@@ -1,0 +1,43 @@
+{
+ "id": 120230746,
+ "titulo": "Cria programa para quitar dívidas de permissionários do transporte suplementar com a BHTrans, com descontos",
+ "tldr": [
+  "Quem tem permissão do transporte suplementar pode parcelar em até 60 vezes as dívidas pela outorga (valor pago pela permissão), sem juros e multas e com desconto; quem pagar tudo tem parte da dívida perdoada.",
+  "Permissionários do transporte coletivo suplementar de Belo Horizonte e a BHTrans, empresa municipal de trânsito e transporte.",
+  "Virou a Lei 11.622/2023, publicada em 08/12/2023, após aprovação em 1º e 2º turnos no Plenário da Câmara Municipal e envio ao Prefeito."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T22:20:10Z",
+ "revisado": false,
+ "url_fonte": "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-proposicoes/projeto-de-lei/746/2023",
+ "url_inteiro_teor": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoVinculado?idDocumento=2c907f768b13e6a3018b14e269af016a",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "1a522342195753b4",
+ "hash_tramitacao": "7c94a6d252e2ed0c",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "A BHTrans, empresa municipal de transporte e trânsito, concedeu 300 permissões para operar o transporte coletivo suplementar de Belo Horizonte. Os permissionários deviam pagar ao município um valor pela outorga, isto é, pelo direito de operar.",
+  "na_pratica": [
+   "Permissionários com dívidas da outorga podem aderir ao programa em até 60 dias após a publicação, inclusive com dívidas já parceladas, em discussão na Justiça ou na dívida ativa.",
+   "A dívida das parcelas 1 a 19, corrigida até 2 de janeiro de 2023, perde 100% dos juros e multas de atraso e pode ser paga em até 60 parcelas mensais de no mínimo R$300,00.",
+   "Cada parcela paga até o vencimento tem desconto de 50%, e quem quitar todas fica perdoado das parcelas 20 a 60 da outorga.",
+   "Permissionários que tiveram a permissão extinta até o fim de 2022 têm a dívida da outorga perdoada."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, enviada pelo Poder Executivo, os permissionários deixaram de pagar a outorga por causa da crise econômica do setor, e cobrar na Justiça poderia inviabilizar o serviço. O objetivo é receber parte do dinheiro de forma parcelada e aliviar os custos dos operadores. O autor cita que há 244 lançamentos no valor total atualizado de R$18.624.706,34. Ele afirma ainda que o valor da outorga encarece o pagamento complementar por quilômetro rodado feito pelo município.",
+  "depende_de": "Entra em vigor na data de publicação; a adesão depende de pedido do permissionário em até 60 dias.",
+  "gerado_em": "2026-12-04T22:23:11Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

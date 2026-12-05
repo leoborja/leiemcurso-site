@@ -1,0 +1,48 @@
+{
+ "id": 2401138,
+ "titulo": "Cria auxílio de parcela única para pescadores artesanais da Região Norte atingidos pela seca",
+ "tldr": [
+  "Previa um pagamento único de R$ 2.640,00, feito pelo INSS, a pescadores artesanais que recebem o seguro-defeso em municípios do Norte em emergência por seca. O valor não contaria como renda para outros benefícios.",
+  "Pescadores artesanais que recebem o seguro-defeso em municípios listados do Acre, Amazonas, Amapá e Pará, e o INSS.",
+  "A medida provisória perdeu a validade em 10/04/2024 sem ser votada pela comissão mista do Congresso."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T20:58:53Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2401138",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2479853",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 10.779, de 2003",
+  "Lei nº 14.601, de 2023"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "30598a4b7dff0adf",
+ "hash_tramitacao": "d3f8db5fb0d937c0",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "O Seguro Defeso paga um salário mínimo por mês ao pescador artesanal no período em que a pesca é proibida para a reprodução das espécies. O INSS faz o pagamento.",
+  "na_pratica": [
+   "Pescadores artesanais que recebem o Seguro Defeso, cadastrados nos municípios do Norte em emergência por seca listados no texto, recebem uma parcela única de R$ 2.640,00.",
+   "O INSS lista os beneficiários e paga pela rede bancária; a Dataprev processa o auxílio de forma automática.",
+   "O auxílio é pago mesmo a quem já recebe outro benefício e não conta como renda para o Seguro Defeso, o Bolsa Família, o Cadastro Único e o BPC.",
+   "Valores não sacados ou pagos indevidamente voltam para a União, e o sistema checa registros de óbito antes do pagamento."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a exposição de motivos, a seca extrema de 2023 na Amazônia baixou os rios, reduziu o pescado e deixou pescadores artesanais sem como sustentar as famílias. O Poder Executivo afirma que um pagamento único de dois salários mínimos, usando o cadastro do Seguro Defeso, dá apoio temporário a essas famílias. O texto cita custo estimado de cerca de 300.000.000,00 (trezentos milhões de reais).",
+  "depende_de": "O pagamento sai do orçamento do Ministério da Previdência Social, conforme disponibilidade, e depende de ato conjunto dos ministérios da Pesca e da Previdência e do INSS. A medida perdeu a validade.",
+  "gerado_em": "2026-12-04T21:02:30Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "id": 2609003,
+ "titulo": "Cria programa nacional de monitoramento de agressores com tornozeleira e inteligência artificial",
+ "tldr": [
+  "Agressores com ordem judicial passam a ser rastreados em tempo real, com alertas automáticos se se aproximarem da vítima. A vítima pode usar aplicativo gratuito com botão de emergência, e cria-se banco nacional de dados sobre violência.",
+  "Vítimas de violência doméstica, agressores sob medidas protetivas, polícias, Ministério Público e Judiciário.",
+  "Veio do Senado em 13/03/2026. Na Câmara, tem parecer favorável do relator na Comissão de Ciência, Tecnologia e Inovação, mas foi retirado de pauta em 18/11/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "justificacao_senado",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T19:21:39Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2609003",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3097819",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.709, de 2018"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "324246c94d1bf25f",
+ "hash_tramitacao": "a30ecd40ecdadf1c",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "O texto cria um programa nacional para monitorar, com tornozeleira eletrônica e inteligência artificial, agressores que estão sob medida protetiva da Lei Maria da Penha. Ele seria executado em conjunto pela polícia, pelo Ministério Público e pela Justiça.",
+  "na_pratica": [
+   "Agressores podem ser obrigados por decisão judicial a usar tornozeleira ligada a um sistema público que avisa as autoridades na hora se eles se aproximarem da vítima além do limite fixado.",
+   "A vítima que consentir pode receber do poder público, de graça, um aplicativo ou dispositivo com botão de emergência e aviso de aproximação do agressor.",
+   "É criado um banco de dados nacional para identificar padrões de risco e emitir alertas, por exemplo quando a tornozeleira for removida ou adulterada.",
+   "Os dados coletados só podem ser usados para as finalidades do programa e seguem a Lei Geral de Proteção de Dados."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a violência doméstica continua alta e as medidas protetivas são descumpridas com frequência. O autor cita que 621.202 medidas protetivas foram concedidas em 2025. Ele afirma que o monitoramento com inteligência artificial detecta as violações na hora e reduz o tempo até a resposta do Estado, e menciona como exemplo o uso de tornozeleiras com alertas no Distrito Federal.",
+  "depende_de": "Entra em vigor na data da publicação. As despesas saem do orçamento, de parcerias com empresas, de doações e de patrocínios, e a União pode firmar convênios com estados e municípios.",
+  "gerado_em": "2026-12-04T19:24:54Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

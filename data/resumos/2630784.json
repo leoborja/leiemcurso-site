@@ -1,0 +1,48 @@
+{
+ "id": 2630784,
+ "titulo": "Cria regras para direitos dos usuários, transparência e reajustes de planos de saúde",
+ "tldr": [
+  "Cria regras de transparência e auditoria para planos de saúde e põe a saúde do paciente acima de questões financeiras. Reajustes sem base técnica passam a ser presumidos abusivos e o reembolso ganha valor mínimo.",
+  "Usuários de planos de saúde, operadoras de planos e a Agência Nacional de Saúde Suplementar.",
+  "Aguarda parecer na Comissão de Defesa do Consumidor da Câmara. Em 28/10/2026, foi aceito o pedido para incluir outros deputados como coautores."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T19:56:08Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2630784",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3143696",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 8.078, de 1990",
+  "Lei nº 9.656, de 1998"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "57e27de3379d4fdc",
+ "hash_tramitacao": "29e7217839fe87fd",
+ "tentativa": 2,
+ "entenda": {
+  "contexto": "A saúde suplementar é o setor dos planos de saúde privados, pagos pelos beneficiários ou por empresas, regulado e fiscalizado pela Agência Nacional de Saúde Suplementar (ANS).",
+  "na_pratica": [
+   "Operadoras de planos de saúde passam a ter de seguir regras de transparência e publicar relatórios anuais sobre atendimento e finanças.",
+   "Reajustes sem base técnica, com critérios obscuros ou acima do limite da lei passam a ser presumidos abusivos, e a operadora tem de provar que estão corretos.",
+   "Quando a rede credenciada for insuficiente ou não atender no prazo, o beneficiário tem direito a reembolso de no mínimo o valor que pagou, sem limite pela tabela do plano.",
+   "Em conflito entre normas ou interesses, prevalece a regra mais favorável ao beneficiário e a vida e a segurança do paciente sobre o equilíbrio financeiro da operadora."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "",
+  "depende_de": "O texto diz que os direitos que cria valem de imediato, sem depender de regulamentação, embora remeta outros pontos à ANS; o trecho disponível não mostra a data de entrada em vigor.",
+  "gerado_em": "2026-12-04T19:59:10Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

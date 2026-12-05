@@ -1,0 +1,46 @@
+{
+ "id": 2460010,
+ "titulo": "Adia e alonga o prazo para bancos descontarem do imposto as perdas com dívidas não pagas até 2024",
+ "tldr": [
+  "Perdas com empréstimos atrasados até 31/12/2024 só podem ser abatidas do Imposto de Renda e da CSLL das empresas em 1/84 por mês a partir de janeiro de 2026, ou 1/120 por mês, se a instituição escolher isso até 31/12/2025.",
+  "Bancos e demais instituições autorizadas a funcionar pelo Banco Central, exceto administradoras de consórcio e instituições de pagamento.",
+  "Virou a Lei 15.078/2024, publicada em 30/12/2024. A Câmara aprovou o texto em 19/12/2024, por 340 votos a 117."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T20:49:01Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2460010",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2481379",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 14.467, de 2022"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "24b244e31d9f822e",
+ "hash_tramitacao": "2e3c725917465cd9",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "Bancos e outras instituições autorizadas pelo Banco Central podem descontar do lucro tributável as perdas com empréstimos não pagos, o que reduz o Imposto de Renda e a CSLL, contribuição federal sobre o lucro.",
+  "na_pratica": [
+   "Bancos só podem descontar do lucro, para Imposto de Renda e CSLL, as perdas antigas com créditos atrasados até 31 de dezembro de 2024 em parcelas de 1/84 por mês, a partir de janeiro de 2026.",
+   "Os bancos podem escolher, até 31 de dezembro de 2025 e sem volta, descontar essas perdas em parcelas de 1/120 por mês, também a partir de janeiro de 2026.",
+   "Bancos ficam proibidos de descontar perdas de 2025 acima do lucro tributável do ano; o que sobrar entra no saldo parcelado em 84 ou 120 meses."
+  ],
+  "hoje": "Segundo a justificação, a regra anterior permitia descontar esse estoque de perdas em 36 meses, a partir de abril de 2025.",
+  "segundo_o_autor": "Segundo a justificação, o texto repete uma medida provisória e ajusta a transição da nova regra de dedução de perdas com calotes, em vigor a partir de 2025. O autor afirma que adiar o início para janeiro de 2026 e alongar o prazo para 84 meses preserva o direito dos bancos e equilibra as contas públicas. O autor cita que a medida deve gerar arrecadação adicional que \"deve superar os R$ 16 bilhões no próximo ano\".",
+  "depende_de": "Entra em vigor na data de publicação e não depende de regulamentação.",
+  "gerado_em": "2026-12-04T20:52:24Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

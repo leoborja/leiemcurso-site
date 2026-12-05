@@ -1,0 +1,47 @@
+{
+ "id": 2599928,
+ "titulo": "Muda a forma de calcular o reajuste anual do piso salarial dos professores da rede pública",
+ "tldr": [
+  "O reajuste anual do piso passou a somar a inflação medida pelo INPC e metade do crescimento real das receitas do Fundeb, fundo que financia a educação básica. O reajuste não pode ficar abaixo da inflação.",
+  "Professores e profissionais do magistério da educação básica pública, além de estados, Distrito Federal e municípios.",
+  "Aprovada pela Câmara em 20/05/2026 e pelo Senado em 26/05/2026. Virou a Lei 15.437/2026, publicada em 19/06/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T20:14:56Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2599928",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3075288",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 11.738, de 2008"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "14ee203e23dc06af",
+ "hash_tramitacao": "c145c6e2fcf2dc91",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "O piso do magistério é o menor salário inicial que União, estados e municípios podem pagar a professores da educação básica pública por até 40 horas semanais. Ele é bancado principalmente pelo Fundeb, fundo formado por impostos de estados e municípios e complementado pela União.",
+  "na_pratica": [
+   "O Ministro da Educação deve atualizar o piso todo ano até o último dia útil de janeiro, com efeito desde janeiro.",
+   "O reajuste passa a ser a inflação do ano anterior (INPC) mais 50% da média de crescimento real, em cinco anos, da contribuição de estados e municípios ao Fundeb.",
+   "O reajuste nunca pode ficar abaixo do INPC do ano anterior nem acima do crescimento da receita do Fundeb entre os dois anos anteriores.",
+   "A lei passa a citar a regra atual da Constituição sobre o Fundeb como base do piso e de seu financiamento."
+  ],
+  "hoje": "Antes, a lei usava outra fórmula de reajuste; segundo a exposição de motivos, ela daria só 0,37% em 2026. A lei também citava regras da Constituição sobre o antigo Fundeb, já trocadas.",
+  "segundo_o_autor": "Segundo a exposição de motivos, a Lei do Piso citava regras da Constituição que mudaram, o que levou estados e municípios a questionar seu cumprimento, e a fórmula antiga daria reajuste abaixo da inflação. O Poder Executivo afirma que atualizar as referências encerra a dúvida e que a nova fórmula garante, no mínimo, a reposição da inflação. Cita que o piso passaria de R$ 4.867,77 para um valor estimado de R$ 5.130,63 em janeiro de 2026.",
+  "depende_de": "Entrou em vigor na publicação; o reajuste anual depende de ato do Ministro da Educação, e o dinheiro vem das fontes do Fundeb previstas na Constituição.",
+  "gerado_em": "2026-12-04T20:18:24Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

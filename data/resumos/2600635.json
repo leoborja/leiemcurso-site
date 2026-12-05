@@ -1,0 +1,47 @@
+{
+ "id": 2600635,
+ "titulo": "Permite acompanhar em tempo real contas bancárias de investigados por organização criminosa",
+ "tldr": [
+  "Com ordem judicial, a polícia poderá monitorar movimentações bancárias por 15 dias renováveis, e bancos terão 48 horas para cumprir a ordem. O juiz também poderá bloquear bens e suspender empresas ligadas ao grupo.",
+  "Investigados por organização criminosa, bancos e instituições financeiras, polícia, Ministério Público e Justiça.",
+  "Aprovado com mudanças na Comissão de Segurança Pública em 17/11/2026; está na Comissão de Constituição e Justiça. Em 26/11/2026 foi pedida a inclusão da Comissão de Desenvolvimento Econômico."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T18:52:25Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2600635",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3078149",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 12.850, de 2013"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "61b77f661d8fc726",
+ "hash_tramitacao": "cc60b44fda6ec486",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "A lei das organizações criminosas define o que é esse crime e lista os meios que polícia e Ministério Público podem usar para investigar, como delação premiada, escuta telefônica e quebra de sigilo bancário.",
+  "na_pratica": [
+   "Polícia e Ministério Público podem pedir ao juiz o acompanhamento em tempo real das movimentações bancárias de investigados, por até 15 dias renováveis.",
+   "Bancos, fintechs e instituições supervisionadas pelo Banco Central ou pela CVM devem cumprir a ordem em até 48 horas, sem avisar o cliente, sob pena de multa diária e punição penal.",
+   "O juiz pode bloquear dinheiro, inclusive criptomoedas, tomar bens e suspender empresas usadas pela organização, mesmo em nome de terceiros.",
+   "O investigado tem 15 dias para provar a origem lícita dos bens; o juiz deve reavaliar o bloqueio após 120 dias sem sentença."
+  ],
+  "hoje": "Hoje a lei permite interceptar comunicações telefônicas e de internet e quebrar o sigilo bancário, mas não prevê o acompanhamento em tempo real das movimentações bancárias.",
+  "segundo_o_autor": "Segundo a justificação, a quebra de sigilo bancário só mostra operações passadas e não acompanha a velocidade do crime organizado, sobretudo na lavagem de dinheiro por fintechs. O autor afirma que o monitoramento em tempo real, com ordem judicial e prazo, e os bloqueios amplos sufocam financeiramente as organizações. Ele argumenta que o critério passa a ser a função do patrimônio para o crime, e não quem aparece como dono, citando as contas coletivas de fintechs.",
+  "depende_de": "Entra em vigor 90 dias depois de publicada.",
+  "gerado_em": "2026-12-04T18:56:27Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

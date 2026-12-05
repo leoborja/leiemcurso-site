@@ -1,0 +1,43 @@
+{
+ "id": 2609538,
+ "titulo": "Cria política nacional para rastrear armas, munições e suas peças",
+ "tldr": [
+  "Cria sistemas integrados de rastreamento e de perfis balísticos e exige marcação de armas e munições. Prevê multa para lojas que vendem com dados de terceiros sem autorização e para quem não comunicar furto ou perda de arma em até 48 horas.",
+  "Fabricantes, importadores e lojas de armas e munições, donos de armas, forças de segurança, estados e municípios.",
+  "A Comissão de Segurança Pública aprovou em 17/11/2026 parecer pela rejeição. Desde 25/11/2026, o projeto pode ser arquivado se não houver recurso dentro do prazo."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T18:57:47Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2609538",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3099074",
+ "inteiro_teor": "cortado",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "04d47b932fb6e81a",
+ "hash_tramitacao": "f584a1b0ea1486bc",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "No Brasil, o registro e o controle de armas e munições ficam a cargo do Sistema Nacional de Armas (Sinarm), da Polícia Federal, e de um sistema do Exército, conforme o Estatuto do Desarmamento.",
+  "na_pratica": [
+   "Lojas que vendem armas ou munições usando dados, cotas ou autorizações de outra pessoa sem consentimento documentado ficam sujeitas a multa, suspensão ou cassação da licença.",
+   "Quem não comunicar em até 48 horas o furto, roubo ou perda de arma, peça ou munição paga multa de até 2 vezes o preço médio do objeto; quem reincidir fica 5 anos sem poder comprar ou portar armas.",
+   "Estados que não alimentarem os sistemas de rastreamento podem ter restrições no recebimento de dinheiro do Fundo Nacional de Segurança Pública.",
+   "Os órgãos de segurança devem recadastrar periodicamente suas armas, e o envio de dados aos sistemas passa a exigir assinatura digital."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, os peritos têm dificuldade para identificar a origem de armas e munições usadas em crimes. O autor cita que a munição usada no assassinato de Marielle Franco era de um lote vendido à Polícia Federal com mais de 1 milhão de munições. Segundo ele, limitar o tamanho dos lotes, marcar os projéteis e incluir peças e componentes no rastreamento permite ligar o material desviado ao contrato de origem.",
+  "depende_de": "Entra em vigor 180 dias depois de publicada. As regras de marcação balística valem só depois de 2 anos, e as sanções dependem de regulamento.",
+  "gerado_em": "2026-12-04T19:00:58Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

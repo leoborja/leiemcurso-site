@@ -1,0 +1,48 @@
+{
+ "id": 2461194,
+ "titulo": "Cria um adicional da CSLL para que grandes multinacionais paguem imposto mínimo de 15% sobre o lucro",
+ "tldr": [
+  "Cria um acréscimo na CSLL, tributo federal sobre o lucro das empresas, para que multinacionais paguem no mínimo 15% de forma efetiva no Brasil, seguindo regras internacionais da OCDE e do G20.",
+  "Grupos multinacionais com receita anual de 750 milhões de euros ou mais em pelo menos dois dos quatro anos anteriores, e a Receita Federal.",
+  "Virou a Lei 15.079/2024 em 27/12/2024, depois de aprovada na Câmara em 17/12/2024, com texto alterado, e no Senado."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T20:49:01Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2461194",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2482676",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 9.430, de 1996",
+  "Lei nº 12.973, de 2014"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "f6e78e36d620d539",
+ "hash_tramitacao": "86fe1985d3994401",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "A CSLL (Contribuição Social sobre o Lucro Líquido) é um tributo federal pago pelas empresas sobre o lucro. O projeto cria um adicional desse tributo para grandes grupos multinacionais, cobrado pela Receita Federal.",
+  "na_pratica": [
+   "Grupos multinacionais com receita anual de 750 milhões de euros ou mais, em pelo menos dois dos quatro anos anteriores, passam a pagar um adicional da CSLL.",
+   "O adicional cobre a diferença quando os tributos efetivamente pagos no Brasil ficam abaixo de 15% do lucro, calculado pelas regras internacionais.",
+   "As empresas do grupo têm de prestar à Receita Federal as informações necessárias para calcular o adicional.",
+   "O Poder Executivo pode deixar de classificar como paraíso fiscal países que fazem investimentos significativos no Brasil."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, multinacionais deslocam lucros para pagar menos tributos, e as regras internacionais da OCDE e do G20 preveem um piso de 15%. O autor afirma que, se o Brasil não cobrar esse piso, outros países vão cobrar a diferença no lugar dele, e o país perde arrecadação. Ele diz que o projeto repete uma medida provisória já editada e que o modelo garante ao Brasil prioridade na cobrança.",
+  "depende_de": "Depende de regulamentação da Receita Federal, que deve seguir as orientações da OCDE; a possibilidade de excluir países da lista de paraísos fiscais vale a partir de 2026.",
+  "gerado_em": "2026-12-04T20:52:24Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

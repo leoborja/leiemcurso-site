@@ -1,0 +1,43 @@
+{
+ "id": 1202300778,
+ "titulo": "Cria programa que permite a empresas abater parte do ICMS ao financiar equipamentos para a segurança pública",
+ "tldr": [
+  "No texto original, empresas que pagam ICMS podem compensar até 5% do imposto devido com repasses para comprar equipamentos policiais ou para o Fundo Estadual de Segurança Pública. A versão aprovada foi um substitutivo.",
+  "Empresas contribuintes de ICMS em Minas Gerais, órgãos de segurança pública, municípios, conselhos comunitários de segurança e entidades sem fins lucrativos.",
+  "Virou a Lei 25.298/2025, sancionada pelo Governador em 12/06/2025, no texto de um substitutivo aprovado em 1º turno. Tramitou junto com o PL 592/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T21:33:12Z",
+ "revisado": false,
+ "url_fonte": "https://www.almg.gov.br/projetos-de-lei/PL/778/2023",
+ "url_inteiro_teor": "https://www.almg.gov.br/atividade-parlamentar/projetos-de-lei/texto/?tipo=PL&num=778&ano=2023",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "a97fcafa8be988b7",
+ "hash_tramitacao": "e913ce6225488424",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "O Fundo Estadual de Segurança Pública é um fundo de Minas que reúne dinheiro para a segurança. O texto cria um programa em que empresas abatem do ICMS valores doados para equipar as polícias, com projetos aprovados pelo secretário de Segurança Pública.",
+  "na_pratica": [
+   "Empresas que pagam ICMS em Minas podem abater até 5% do imposto devido com valores aplicados em projetos de compra de equipamentos de segurança ou depositados no fundo estadual.",
+   "Para abater, a empresa precisa repassar também 10% do valor compensado ao fundo, para ações de prevenção; a Secretaria da Fazenda confere depois.",
+   "Os projetos podem prever veículos, armas, coletes, rádios e câmeras, e não podem beneficiar a própria empresa ou ligados a ela.",
+   "Quem usar o benefício com fraude paga o imposto não recolhido e multa de duas vezes a vantagem obtida."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a segurança pública carece de fontes de dinheiro. O autor afirma que copiar o modelo das leis de incentivo à cultura e ao esporte une empresas e Estado para equipar as forças de segurança, com limite de 0,5% a 0,8% da arrecadação de ICMS. Ele cita o Rio Grande do Sul, onde o programa somou em 2020 '9,7 milhões de reais em 322 compensações por 190 empresas gaúchas'.",
+  "depende_de": "O Poder Executivo deve regulamentar em 90 dias; o total anual fica limitado a uma fatia da arrecadação de ICMS. A versão aprovada foi um substitutivo não incluído nas fontes.",
+  "gerado_em": "2026-12-04T22:32:22Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "id": 2639860,
+ "titulo": "Cria regras de transparência para o uso de inteligência artificial pela Receita na fiscalização de tributos",
+ "tldr": [
+  "O contribuinte deve ser avisado quando um sistema automatizado ajudar a escolhê-lo para fiscalização e pode pedir explicações e revisão humana. Prevê auditorias, relatórios de impacto e um cadastro nacional desses sistemas.",
+  "Contribuintes e a administração tributária federal; estados, Distrito Federal e municípios podem adotar as regras.",
+  "Aguarda designação de relator na Comissão de Ciência, Tecnologia e Inovação da Câmara desde 27/10/2026; depois vai às comissões de Finanças e Tributação e de Constituição e Justiça."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T20:00:38Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2639860",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3163050",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "5fab95b196752f01",
+ "hash_tramitacao": "43a6fdbd5f754b28",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "A Receita Federal e outros órgãos que cobram tributos usam sistemas de computador e inteligência artificial para cruzar dados, classificar riscos e escolher quais contribuintes serão fiscalizados.",
+  "na_pratica": [
+   "O contribuinte ganha o direito de ser avisado quando um sistema automatizado teve papel relevante em selecioná-lo para fiscalização, auditoria ou malha fina.",
+   "O contribuinte pode pedir explicações sobre os critérios, a finalidade e os tipos de dados usados pelo sistema, e pedir revisão por um servidor.",
+   "A administração tributária fica proibida de decidir só com base no computador quando a lei exigir análise de uma autoridade, que deve avaliar as recomendações do sistema.",
+   "Os órgãos passam a ter de fazer relatório de impacto antes de implantar sistemas, submetê-los a auditoria e registrá-los em um cadastro nacional."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a inteligência artificial já faz parte da seleção de contribuintes e do cruzamento de dados, mas pode gerar falsos alarmes, vieses e erros por dados ruins. O autor afirma que o texto cria regras de transparência, auditoria e supervisão humana para que os algoritmos sirvam de apoio à decisão, sem substituir o direito de defesa. Segundo ele, a proposta não limita o uso da tecnologia.",
+  "depende_de": "Entra em vigor cento e oitenta dias após publicada; o Poder Executivo deve regulamentar em cento e oitenta dias critérios de risco, auditoria e supervisão humana.",
+  "gerado_em": "2026-12-04T20:04:04Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

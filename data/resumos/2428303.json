@@ -1,0 +1,49 @@
+{
+ "id": 2428303,
+ "titulo": "Cria um contrato para investir em startups que vira participação na empresa no futuro, sem ser dívida",
+ "tldr": [
+  "O investidor repassa dinheiro à startup, empresa nova de inovação, em troca de ações ou cotas no futuro. O valor não tem juros nem correção e não pode ser cobrado de volta se a empresa fechar. O imposto é cobrado só na venda.",
+  "Startups e pessoas ou empresas que investem nelas, no Brasil ou no exterior.",
+  "Aprovado no Senado e recebido pela Câmara em 18/04/2024. Aguarda parecer na Comissão de Indústria, Comércio e Serviços, que designou novo relator em 30/04/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "justificacao_senado",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T20:29:40Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2428303",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2410538",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei Complementar nº 182, de 2021",
+  "Lei nº 8.981, de 1995"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "0af610c2a82c3cc1",
+ "hash_tramitacao": "00b49814895fdd5a",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "Startups são empresas iniciantes de inovação. O Marco Legal das Startups lista as formas pelas quais investidores podem colocar dinheiro nelas sem virar sócios logo de início.",
+  "na_pratica": [
+   "Investidores passam a poder usar um novo contrato: entregam dinheiro à startup e recebem ações ou quotas no futuro, quando ocorrerem eventos previstos no contrato.",
+   "O dinheiro desse contrato não é dívida da startup, não tem correção nem juros, e o investidor não pode cobrá-lo de volta se a startup fechar ou ele perder o direito à participação.",
+   "O investidor não é sócio nem vota na administração antes da conversão.",
+   "O imposto sobre eventual lucro do investidor só é calculado quando ele vende o contrato ou as ações e quotas recebidas."
+  ],
+  "hoje": "A lei já permite investimentos que não tornam o investidor sócio, como o empréstimo conversível em participação, mas não prevê um contrato conversível que não seja dívida.",
+  "segundo_o_autor": "Segundo a justificação, o instrumento mais usado hoje para investir em startups iniciantes é o empréstimo conversível, que tem natureza de dívida e cria dúvidas sobre impostos quando a dívida é perdoada ou convertida. O autor afirma que esses investidores não querem receber o dinheiro de volta com juros, mas virar sócios se a empresa der certo. Segundo ele, o novo contrato se inspira no SAFE, modelo usado nos Estados Unidos.",
+  "depende_de": "Entra em vigor na data da publicação e não depende de regulamentação.",
+  "gerado_em": "2026-12-04T20:33:05Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

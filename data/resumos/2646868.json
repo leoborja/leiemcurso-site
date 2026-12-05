@@ -1,0 +1,48 @@
+{
+ "id": 2646868,
+ "titulo": "Exige verificação em duas etapas para cancelar passagem aérea e cria compensação automática",
+ "tldr": [
+  "Cancelar ou alterar reserva aérea passa a exigir confirmação por dois meios diferentes. Cancelamentos não autorizados terão de ser revertidos com compensação automática, e há regras para cancelamentos de voo feitos pela companhia.",
+  "Passageiros de voos domésticos e internacionais, companhias aéreas e agências e plataformas que vendem passagens.",
+  "Recebido pela Comissão de Viação e Transportes da Câmara em 30/11/2026. Ainda passará pelas comissões de Defesa do Consumidor e de Constituição e Justiça."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T18:41:54Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2646868",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3181427",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 7.565, de 1986",
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "d2938fcbbaa680f1",
+ "hash_tramitacao": "2c17b7868d92b762",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "O Código Brasileiro de Aeronáutica é a lei que regula a aviação no país, incluindo direitos de passageiros em atrasos, cancelamentos e reembolsos de voos.",
+  "na_pratica": [
+   "Companhias aéreas e agências ficam proibidas de cancelar ou alterar reserva só com localizador, nome ou documento do passageiro e passam a exigir confirmação com pelo menos dois fatores.",
+   "A troca de telefone, e-mail ou destino do reembolso passa a ser operação de risco e exige verificação pelo contato anterior ou por procedimento independente.",
+   "Em cancelamento ou alteração não autorizada, a empresa deve provar quem pediu, restaurar a reserva e pagar compensação automática e despesas do passageiro.",
+   "Passageiros sem celular ou internet, idosos e pessoas com deficiência devem ter alternativa gratuita e segura de confirmação."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o cancelamento indevido de passagens pode fazer o passageiro perder voos e compromissos, e muitas vezes ele precisa ir à Justiça só para saber quem pediu o cancelamento. O autor afirma que as regras atuais tratam de atraso e cancelamento pela empresa, mas não exigem autenticação forte nem registro das operações. Segundo ele, o localizador não deve funcionar como senha capaz de desfazer o contrato.",
+  "depende_de": "Entra em vigor cento e oitenta dias depois de publicada; a autoridade de aviação civil pode editar normas complementares, e o texto diz que não cria órgão nem estrutura pública.",
+  "gerado_em": "2026-12-04T18:45:32Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

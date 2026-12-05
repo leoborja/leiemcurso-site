@@ -1,0 +1,48 @@
+{
+ "id": 2367598,
+ "titulo": "Cria o Desenrola Brasil, programa de renegociação de dívidas de pessoas com nome negativado",
+ "tldr": [
+  "Credores dariam descontos e tirariam nomes de cadastros de inadimplentes. Dívidas de quem ganha até dois salários mínimos ou está no CadÚnico teriam garantia de um fundo federal de até R$ 5.000,00 por devedor.",
+  "Pessoas físicas inscritas em cadastros de inadimplentes, empresas credoras e bancos que aderirem ao programa.",
+  "Medida provisória que perdeu a validade em 03/10/2023 sem ser votada na comissão mista do Congresso. Último andamento em 06/12/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T20:58:53Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2367598",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2479837",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 12.087, de 2009",
+  "Lei nº 14.257, de 2021"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "d7f04dd16ecd3ea1",
+ "hash_tramitacao": "9becc76e1a69ffbf",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "O Desenrola Brasil é um programa federal, ligado ao Ministério da Fazenda, de renegociação de dívidas de pessoas com nome em cadastro de inadimplentes. Os bancos emprestam com dinheiro próprio, e parte das dívidas tem garantia de um fundo federal chamado Fundo de Garantia de Operações.",
+  "na_pratica": [
+   "Credores que entram no programa devem oferecer descontos ou tirar dívidas pequenas dos cadastros de inadimplentes, e devem limpar o nome de quem renegociar.",
+   "Quem tem renda de até dois salários mínimos ou está no CadÚnico e estava negativado até 31 de dezembro de 2022 pode quitar dívidas com garantia do fundo federal de até R$ 5.000,00 por pessoa.",
+   "Ficam fora dessa faixa as dívidas com garantia real, o crédito rural e o financiamento imobiliário.",
+   "As renegociações deveriam ser contratadas até 31 de dezembro de 2023, e o Banco Central supervisiona o programa."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a exposição de motivos, a inadimplência das famílias cresceu depois da pandemia, e o nome sujo dificulta conseguir crédito. O Poder Executivo afirma que o programa facilita a renegociação com descontos e garantia federal, principalmente para quem é de baixa renda. Ele cita que há cerca de 70 milhões de brasileiros considerados inadimplentes.",
+  "depende_de": "Depende de regulamentação por ato do Ministro da Fazenda. O dinheiro da garantia vem de parte dos recursos já existentes no fundo que garante empréstimos do Pronampe. A medida perdeu a validade em outubro de 2023, sem virar lei.",
+  "gerado_em": "2026-12-04T21:02:30Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

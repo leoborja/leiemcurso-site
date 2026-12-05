@@ -1,0 +1,2036 @@
+{
+ "gerado_em": "2026-12-01T16:38:23Z",
+ "total": 23213,
+ "funil": {
+  "apresentado": 23213,
+  "comissoes": 21193,
+  "plenario_origem": 1961,
+  "casa_revisora": 1224,
+  "sancao": 425,
+  "lei": 397
+ },
+ "gaveta_top": [
+  {
+   "id": 2348358,
+   "sigla": "PL 447/2023",
+   "dias_parado": 1390,
+   "orgao_atual": "SECAP(SGM)",
+   "etapa": "apresentado",
+   "tema": [
+    "Política, Partidos e Eleições"
+   ]
+  },
+  {
+   "id": 2347066,
+   "sigla": "PLP 15/2023",
+   "dias_parado": 1357,
+   "orgao_atual": "CFT",
+   "etapa": "comissoes",
+   "tema": [
+    "Administração Pública",
+    "Economia",
+    "Processo Legislativo e Atuação Parlamentar"
+   ]
+  },
+  {
+   "id": 2345744,
+   "sigla": "PL 68/2023",
+   "dias_parado": 1357,
+   "orgao_atual": "CSAUDE",
+   "etapa": "comissoes",
+   "tema": [
+    "Finanças Públicas e Orçamento",
+    "Indústria, Comércio e Serviços",
+    "Saúde"
+   ]
+  },
+  {
+   "id": 2345739,
+   "sigla": "PL 63/2023",
+   "dias_parado": 1357,
+   "orgao_atual": "PLEN",
+   "etapa": "comissoes",
+   "tema": [
+    "Direito e Justiça",
+    "Política, Partidos e Eleições"
+   ]
+  },
+  {
+   "id": 2345712,
+   "sigla": "PL 47/2023",
+   "dias_parado": 1357,
+   "orgao_atual": "SERCO(SGM)",
+   "etapa": "comissoes",
+   "tema": [
+    "Direito Penal e Processual Penal"
+   ]
+  },
+  {
+   "id": 2345706,
+   "sigla": "PL 44/2023",
+   "dias_parado": 1357,
+   "orgao_atual": "CFT",
+   "etapa": "comissoes",
+   "tema": [
+    "Finanças Públicas e Orçamento"
+   ]
+  },
+  {
+   "id": 2345701,
+   "sigla": "PL 40/2023",
+   "dias_parado": 1357,
+   "orgao_atual": "MESA",
+   "etapa": "comissoes",
+   "tema": [
+    "Finanças Públicas e Orçamento"
+   ]
+  },
+  {
+   "id": 2345693,
+   "sigla": "PL 37/2023",
+   "dias_parado": 1357,
+   "orgao_atual": "CSAUDE",
+   "etapa": "comissoes",
+   "tema": [
+    "Educação",
+    "Relações Internacionais e Comércio Exterior"
+   ]
+  },
+  {
+   "id": 2345669,
+   "sigla": "PL 27/2023",
+   "dias_parado": 1357,
+   "orgao_atual": "PLEN",
+   "etapa": "comissoes",
+   "tema": [
+    "Direito Penal e Processual Penal"
+   ]
+  },
+  {
+   "id": 2345731,
+   "sigla": "PL 57/2023",
+   "dias_parado": 1355,
+   "orgao_atual": "PLEN",
+   "etapa": "comissoes",
+   "tema": [
+    "Direito Penal e Processual Penal",
+    "Direitos Humanos e Minorias"
+   ]
+  },
+  {
+   "id": 2348639,
+   "sigla": "PLP 23/2023",
+   "dias_parado": 1343,
+   "orgao_atual": "CFT",
+   "etapa": "comissoes",
+   "tema": [
+    "Economia",
+    "Relações Internacionais e Comércio Exterior"
+   ]
+  },
+  {
+   "id": 2348282,
+   "sigla": "PL 405/2023",
+   "dias_parado": 1343,
+   "orgao_atual": "CPD",
+   "etapa": "comissoes",
+   "tema": [
+    "Direitos Humanos e Minorias",
+    "Viação, Transporte e Mobilidade"
+   ]
+  },
+  {
+   "id": 2347313,
+   "sigla": "PL 377/2023",
+   "dias_parado": 1343,
+   "orgao_atual": "CFT",
+   "etapa": "comissoes",
+   "tema": [
+    "Administração Pública",
+    "Finanças Públicas e Orçamento"
+   ]
+  },
+  {
+   "id": 2347238,
+   "sigla": "PLP 19/2023",
+   "dias_parado": 1343,
+   "orgao_atual": "CFT",
+   "etapa": "comissoes",
+   "tema": [
+    "Administração Pública",
+    "Economia"
+   ]
+  },
+  {
+   "id": 2347198,
+   "sigla": "PL 338/2023",
+   "dias_parado": 1343,
+   "orgao_atual": "CFT",
+   "etapa": "comissoes",
+   "tema": [
+    "Direitos Humanos e Minorias",
+    "Finanças Públicas e Orçamento",
+    "Saúde"
+   ]
+  },
+  {
+   "id": 2347197,
+   "sigla": "PL 337/2023",
+   "dias_parado": 1343,
+   "orgao_atual": "MESA",
+   "etapa": "comissoes",
+   "tema": [
+    "Trabalho e Emprego"
+   ]
+  },
+  {
+   "id": 2347137,
+   "sigla": "PL 313/2023",
+   "dias_parado": 1343,
+   "orgao_atual": "PLEN",
+   "etapa": "comissoes",
+   "tema": [
+    "Direitos Humanos e Minorias",
+    "Viação, Transporte e Mobilidade"
+   ]
+  },
+  {
+   "id": 2347136,
+   "sigla": "PL 312/2023",
+   "dias_parado": 1343,
+   "orgao_atual": "CSAUDE",
+   "etapa": "comissoes",
+   "tema": [
+    "Direitos Humanos e Minorias",
+    "Saúde"
+   ]
+  },
+  {
+   "id": 2346920,
+   "sigla": "PL 186/2023",
+   "dias_parado": 1343,
+   "orgao_atual": "CASP",
+   "etapa": "comissoes",
+   "tema": [
+    "Administração Pública",
+    "Economia",
+    "Relações Internacionais e Comércio Exterior"
+   ]
+  },
+  {
+   "id": 2346903,
+   "sigla": "PL 174/2023",
+   "dias_parado": 1343,
+   "orgao_atual": "PLEN",
+   "etapa": "comissoes",
+   "tema": [
+    "Arte, Cultura e Religião",
+    "Esporte e Lazer",
+    "Meio Ambiente e Desenvolvimento Sustentável"
+   ]
+  },
+  {
+   "id": 2346881,
+   "sigla": "PLP 13/2023",
+   "dias_parado": 1343,
+   "orgao_atual": "CFT",
+   "etapa": "comissoes",
+   "tema": [
+    "Administração Pública",
+    "Finanças Públicas e Orçamento"
+   ]
+  },
+  {
+   "id": 2346871,
+   "sigla": "PL 160/2023",
+   "dias_parado": 1343,
+   "orgao_atual": "PLEN",
+   "etapa": "comissoes",
+   "tema": [
+    "Administração Pública"
+   ]
+  },
+  {
+   "id": 2346868,
+   "sigla": "PL 158/2023",
+   "dias_parado": 1343,
+   "orgao_atual": "PLEN",
+   "etapa": "comissoes",
+   "tema": [
+    "Educação"
+   ]
+  },
+  {
+   "id": 2346867,
+   "sigla": "PL 157/2023",
+   "dias_parado": 1343,
+   "orgao_atual": "PLEN",
+   "etapa": "comissoes",
+   "tema": [
+    "Defesa e Segurança"
+   ]
+  },
+  {
+   "id": 2346866,
+   "sigla": "PL 156/2023",
+   "dias_parado": 1343,
+   "orgao_atual": "PLEN",
+   "etapa": "comissoes",
+   "tema": [
+    "Defesa e Segurança"
+   ]
+  },
+  {
+   "id": 2346855,
+   "sigla": "PL 148/2023",
+   "dias_parado": 1343,
+   "orgao_atual": "PLEN",
+   "etapa": "comissoes",
+   "tema": [
+    "Defesa e Segurança",
+    "Indústria, Comércio e Serviços"
+   ]
+  },
+  {
+   "id": 2346842,
+   "sigla": "PL 138/2023",
+   "dias_parado": 1343,
+   "orgao_atual": "PLEN",
+   "etapa": "comissoes",
+   "tema": [
+    "Direito Penal e Processual Penal",
+    "Direitos Humanos e Minorias"
+   ]
+  },
+  {
+   "id": 2346826,
+   "sigla": "PL 130/2023",
+   "dias_parado": 1343,
+   "orgao_atual": "MESA",
+   "etapa": "comissoes",
+   "tema": [
+    "Direitos Humanos e Minorias",
+    "Educação",
+    "Trabalho e Emprego"
+   ]
+  },
+  {
+   "id": 2346825,
+   "sigla": "PL 129/2023",
+   "dias_parado": 1343,
+   "orgao_atual": "PLEN",
+   "etapa": "comissoes",
+   "tema": [
+    "Educação"
+   ]
+  },
+  {
+   "id": 2346819,
+   "sigla": "PL 125/2023",
+   "dias_parado": 1343,
+   "orgao_atual": "PLEN",
+   "etapa": "comissoes",
+   "tema": [
+    "Administração Pública",
+    "Saúde"
+   ]
+  },
+  {
+   "id": 2346802,
+   "sigla": "PL 114/2023",
+   "dias_parado": 1343,
+   "orgao_atual": "PLEN",
+   "etapa": "comissoes",
+   "tema": [
+    "Direitos Humanos e Minorias",
+    "Política, Partidos e Eleições"
+   ]
+  },
+  {
+   "id": 2346789,
+   "sigla": "PL 108/2023",
+   "dias_parado": 1343,
+   "orgao_atual": "MESA",
+   "etapa": "comissoes",
+   "tema": [
+    "Economia"
+   ]
+  },
+  {
+   "id": 2346787,
+   "sigla": "PL 107/2023",
+   "dias_parado": 1343,
+   "orgao_atual": "MESA",
+   "etapa": "comissoes",
+   "tema": [
+    "Cidades e Desenvolvimento Urbano",
+    "Meio Ambiente e Desenvolvimento Sustentável"
+   ]
+  },
+  {
+   "id": 2346779,
+   "sigla": "PL 105/2023",
+   "dias_parado": 1343,
+   "orgao_atual": "CFT",
+   "etapa": "comissoes",
+   "tema": [
+    "Energia, Recursos Hídricos e Minerais",
+    "Meio Ambiente e Desenvolvimento Sustentável",
+    "Viação, Transporte e Mobilidade"
+   ]
+  },
+  {
+   "id": 2345719,
+   "sigla": "PLP 10/2023",
+   "dias_parado": 1343,
+   "orgao_atual": "CFT",
+   "etapa": "comissoes",
+   "tema": [
+    "Economia",
+    "Finanças Públicas e Orçamento",
+    "Relações Internacionais e Comércio Exterior"
+   ]
+  },
+  {
+   "id": 2345694,
+   "sigla": "PLP 8/2023",
+   "dias_parado": 1343,
+   "orgao_atual": "PLEN",
+   "etapa": "comissoes",
+   "tema": [
+    "Finanças Públicas e Orçamento"
+   ]
+  },
+  {
+   "id": 2345683,
+   "sigla": "PLP 1/2023",
+   "dias_parado": 1343,
+   "orgao_atual": "CFT",
+   "etapa": "comissoes",
+   "tema": [
+    "Economia",
+    "Finanças Públicas e Orçamento",
+    "Relações Internacionais e Comércio Exterior"
+   ]
+  },
+  {
+   "id": 2348632,
+   "sigla": "PL 483/2023",
+   "dias_parado": 1342,
+   "orgao_atual": "MESA",
+   "etapa": "comissoes",
+   "tema": [
+    "Administração Pública",
+    "Ciência, Tecnologia e Inovação",
+    "Comunicações"
+   ]
+  },
+  {
+   "id": 2348605,
+   "sigla": "PL 470/2023",
+   "dias_parado": 1342,
+   "orgao_atual": "PLEN",
+   "etapa": "comissoes",
+   "tema": [
+    "Direito e Defesa do Consumidor",
+    "Viação, Transporte e Mobilidade"
+   ]
+  },
+  {
+   "id": 2348391,
+   "sigla": "PL 460/2023",
+   "dias_parado": 1342,
+   "orgao_atual": "PLEN",
+   "etapa": "comissoes",
+   "tema": [
+    "Direitos Humanos e Minorias",
+    "Previdência e Assistência Social"
+   ]
+  },
+  {
+   "id": 2348390,
+   "sigla": "PL 459/2023",
+   "dias_parado": 1342,
+   "orgao_atual": "PLEN",
+   "etapa": "comissoes",
+   "tema": [
+    "Comunicações",
+    "Direito e Defesa do Consumidor"
+   ]
+  },
+  {
+   "id": 2347106,
+   "sigla": "PL 296/2023",
+   "dias_parado": 1342,
+   "orgao_atual": "PLEN",
+   "etapa": "comissoes",
+   "tema": [
+    "Direitos Humanos e Minorias",
+    "Viação, Transporte e Mobilidade"
+   ]
+  },
+  {
+   "id": 2347094,
+   "sigla": "PL 289/2023",
+   "dias_parado": 1342,
+   "orgao_atual": "CSAUDE",
+   "etapa": "comissoes",
+   "tema": [
+    "Finanças Públicas e Orçamento",
+    "Saúde"
+   ]
+  },
+  {
+   "id": 2347089,
+   "sigla": "PL 284/2023",
+   "dias_parado": 1342,
+   "orgao_atual": "PLEN",
+   "etapa": "comissoes",
+   "tema": [
+    "Defesa e Segurança",
+    "Trabalho e Emprego",
+    "Viação, Transporte e Mobilidade"
+   ]
+  },
+  {
+   "id": 2347065,
+   "sigla": "PL 266/2023",
+   "dias_parado": 1342,
+   "orgao_atual": "PLEN",
+   "etapa": "comissoes",
+   "tema": [
+    "Defesa e Segurança",
+    "Esporte e Lazer"
+   ]
+  },
+  {
+   "id": 2347061,
+   "sigla": "PL 263/2023",
+   "dias_parado": 1342,
+   "orgao_atual": "MESA",
+   "etapa": "comissoes",
+   "tema": [
+    "Direito e Defesa do Consumidor",
+    "Indústria, Comércio e Serviços"
+   ]
+  },
+  {
+   "id": 2347060,
+   "sigla": "PL 262/2023",
+   "dias_parado": 1342,
+   "orgao_atual": "CTRAB",
+   "etapa": "comissoes",
+   "tema": [
+    "Previdência e Assistência Social",
+    "Saúde",
+    "Trabalho e Emprego"
+   ]
+  },
+  {
+   "id": 2347043,
+   "sigla": "PL 246/2023",
+   "dias_parado": 1342,
+   "orgao_atual": "CFT",
+   "etapa": "comissoes",
+   "tema": [
+    "Finanças Públicas e Orçamento",
+    "Meio Ambiente e Desenvolvimento Sustentável"
+   ]
+  },
+  {
+   "id": 2347032,
+   "sigla": "PL 235/2023",
+   "dias_parado": 1342,
+   "orgao_atual": "MESA",
+   "etapa": "comissoes",
+   "tema": [
+    "Trabalho e Emprego"
+   ]
+  },
+  {
+   "id": 2346968,
+   "sigla": "PL 221/2023",
+   "dias_parado": 1342,
+   "orgao_atual": "MESA",
+   "etapa": "comissoes",
+   "tema": [
+    "Meio Ambiente e Desenvolvimento Sustentável",
+    "Trabalho e Emprego"
+   ]
+  },
+  {
+   "id": 2346956,
+   "sigla": "PL 209/2023",
+   "dias_parado": 1342,
+   "orgao_atual": "PLEN",
+   "etapa": "comissoes",
+   "tema": [
+    "Direito Penal e Processual Penal"
+   ]
+  },
+  {
+   "id": 2346949,
+   "sigla": "PL 203/2023",
+   "dias_parado": 1342,
+   "orgao_atual": "MESA",
+   "etapa": "comissoes",
+   "tema": [
+    "Administração Pública"
+   ]
+  },
+  {
+   "id": 2346947,
+   "sigla": "PL 201/2023",
+   "dias_parado": 1342,
+   "orgao_atual": "PLEN",
+   "etapa": "comissoes",
+   "tema": [
+    "Cidades e Desenvolvimento Urbano",
+    "Direitos Humanos e Minorias"
+   ]
+  },
+  {
+   "id": 2346837,
+   "sigla": "PL 134/2023",
+   "dias_parado": 1342,
+   "orgao_atual": "CTRAB",
+   "etapa": "comissoes",
+   "tema": [
+    "Direito e Justiça",
+    "Trabalho e Emprego"
+   ]
+  },
+  {
+   "id": 2346811,
+   "sigla": "PL 120/2023",
+   "dias_parado": 1342,
+   "orgao_atual": "CTRAB",
+   "etapa": "comissoes",
+   "tema": [
+    "Direito Civil e Processual Civil",
+    "Trabalho e Emprego"
+   ]
+  },
+  {
+   "id": 2346807,
+   "sigla": "PL 118/2023",
+   "dias_parado": 1342,
+   "orgao_atual": "CTRAB",
+   "etapa": "comissoes",
+   "tema": [
+    "Trabalho e Emprego"
+   ]
+  },
+  {
+   "id": 2346803,
+   "sigla": "PL 115/2023",
+   "dias_parado": 1342,
+   "orgao_atual": "CASP",
+   "etapa": "comissoes",
+   "tema": [
+    "Administração Pública",
+    "Direitos Humanos e Minorias"
+   ]
+  },
+  {
+   "id": 2351620,
+   "sigla": "PEC 6/2023",
+   "dias_parado": 1341,
+   "orgao_atual": "MESA",
+   "etapa": "comissoes",
+   "tema": [
+    "Economia",
+    "Finanças Públicas e Orçamento",
+    "Processo Legislativo e Atuação Parlamentar",
+    "Relações Internacionais e Comércio Exterior"
+   ]
+  },
+  {
+   "id": 2348793,
+   "sigla": "PL 521/2023",
+   "dias_parado": 1341,
+   "orgao_atual": "CCJC",
+   "etapa": "comissoes",
+   "tema": [
+    "Direito Civil e Processual Civil"
+   ]
+  },
+  {
+   "id": 2348788,
+   "sigla": "PL 518/2023",
+   "dias_parado": 1341,
+   "orgao_atual": "CCJC",
+   "etapa": "comissoes",
+   "tema": [
+    "Direito Penal e Processual Penal",
+    "Finanças Públicas e Orçamento",
+    "Viação, Transporte e Mobilidade"
+   ]
+  },
+  {
+   "id": 2348782,
+   "sigla": "PL 516/2023",
+   "dias_parado": 1341,
+   "orgao_atual": "CCJC",
+   "etapa": "comissoes",
+   "tema": [
+    "Direito Civil e Processual Civil"
+   ]
+  },
+  {
+   "id": 2348763,
+   "sigla": "PL 510/2023",
+   "dias_parado": 1341,
+   "orgao_atual": "CCJC",
+   "etapa": "comissoes",
+   "tema": [
+    "Direito Civil e Processual Civil"
+   ]
+  },
+  {
+   "id": 2348751,
+   "sigla": "PL 505/2023",
+   "dias_parado": 1341,
+   "orgao_atual": "CDE",
+   "etapa": "comissoes",
+   "tema": [
+    "Economia",
+    "Finanças Públicas e Orçamento",
+    "Processo Legislativo e Atuação Parlamentar",
+    "Relações Internacionais e Comércio Exterior"
+   ]
+  },
+  {
+   "id": 2348653,
+   "sigla": "PL 492/2023",
+   "dias_parado": 1341,
+   "orgao_atual": "CCJC",
+   "etapa": "comissoes",
+   "tema": [
+    "Direito Penal e Processual Penal",
+    "Política, Partidos e Eleições"
+   ]
+  },
+  {
+   "id": 2348634,
+   "sigla": "PL 485/2023",
+   "dias_parado": 1341,
+   "orgao_atual": "CCJC",
+   "etapa": "comissoes",
+   "tema": [
+    "Direito Civil e Processual Civil"
+   ]
+  },
+  {
+   "id": 2348630,
+   "sigla": "PL 482/2023",
+   "dias_parado": 1341,
+   "orgao_atual": "CDE",
+   "etapa": "comissoes",
+   "tema": [
+    "Economia",
+    "Finanças Públicas e Orçamento",
+    "Relações Internacionais e Comércio Exterior"
+   ]
+  },
+  {
+   "id": 2348329,
+   "sigla": "PL 431/2023",
+   "dias_parado": 1341,
+   "orgao_atual": "CFT",
+   "etapa": "comissoes",
+   "tema": [
+    "Finanças Públicas e Orçamento"
+   ]
+  },
+  {
+   "id": 2347234,
+   "sigla": "PL 355/2023",
+   "dias_parado": 1341,
+   "orgao_atual": "CDC",
+   "etapa": "comissoes",
+   "tema": [
+    "Comunicações"
+   ]
+  },
+  {
+   "id": 2347205,
+   "sigla": "PL 345/2023",
+   "dias_parado": 1341,
+   "orgao_atual": "CE",
+   "etapa": "comissoes",
+   "tema": [
+    "Educação",
+    "Saúde"
+   ]
+  },
+  {
+   "id": 2347107,
+   "sigla": "PL 297/2023",
+   "dias_parado": 1341,
+   "orgao_atual": "CDE",
+   "etapa": "comissoes",
+   "tema": [
+    "Finanças Públicas e Orçamento",
+    "Relações Internacionais e Comércio Exterior"
+   ]
+  },
+  {
+   "id": 2347074,
+   "sigla": "PL 274/2023",
+   "dias_parado": 1341,
+   "orgao_atual": "CFT",
+   "etapa": "comissoes",
+   "tema": [
+    "Economia",
+    "Finanças Públicas e Orçamento"
+   ]
+  },
+  {
+   "id": 2347063,
+   "sigla": "PL 265/2023",
+   "dias_parado": 1341,
+   "orgao_atual": "CCJC",
+   "etapa": "comissoes",
+   "tema": [
+    "Administração Pública",
+    "Direito Civil e Processual Civil",
+    "Direito Penal e Processual Penal"
+   ]
+  },
+  {
+   "id": 2347036,
+   "sigla": "PL 239/2023",
+   "dias_parado": 1341,
+   "orgao_atual": "CE",
+   "etapa": "comissoes",
+   "tema": [
+    "Educação",
+    "Finanças Públicas e Orçamento"
+   ]
+  },
+  {
+   "id": 2347034,
+   "sigla": "PL 237/2023",
+   "dias_parado": 1341,
+   "orgao_atual": "CE",
+   "etapa": "comissoes",
+   "tema": [
+    "Educação"
+   ]
+  },
+  {
+   "id": 2346940,
+   "sigla": "PL 196/2023",
+   "dias_parado": 1341,
+   "orgao_atual": "CCJC",
+   "etapa": "comissoes",
+   "tema": [
+    "Direito Civil e Processual Civil"
+   ]
+  },
+  {
+   "id": 2346847,
+   "sigla": "PL 142/2023",
+   "dias_parado": 1341,
+   "orgao_atual": "CCJC",
+   "etapa": "comissoes",
+   "tema": [
+    "Direito Penal e Processual Penal",
+    "Direitos Humanos e Minorias"
+   ]
+  },
+  {
+   "id": 2122034,
+   "sigla": "PL 1534/2023",
+   "dias_parado": 1336,
+   "orgao_atual": "SF",
+   "etapa": "casa_revisora",
+   "tema": [
+    "Direito Civil e Processual Civil"
+   ]
+  },
+  {
+   "id": 2347054,
+   "sigla": "PL 256/2023",
+   "dias_parado": 1331,
+   "orgao_atual": "MESA",
+   "etapa": "comissoes",
+   "tema": [
+    "Arte, Cultura e Religião",
+    "Defesa e Segurança",
+    "Direitos Humanos e Minorias"
+   ]
+  },
+  {
+   "id": 2349642,
+   "sigla": "PL 747/2023",
+   "dias_parado": 1322,
+   "orgao_atual": "PLEN",
+   "etapa": "plenario_origem",
+   "tema": [
+    "Saúde"
+   ]
+  },
+  {
+   "id": 2349360,
+   "sigla": "PL 680/2023",
+   "dias_parado": 1321,
+   "orgao_atual": "PLEN",
+   "etapa": "comissoes",
+   "tema": [
+    "Arte, Cultura e Religião",
+    "Comunicações",
+    "Direitos Humanos e Minorias"
+   ]
+  },
+  {
+   "id": 2349346,
+   "sigla": "PL 677/2023",
+   "dias_parado": 1321,
+   "orgao_atual": "CCJC",
+   "etapa": "comissoes",
+   "tema": [
+    "Defesa e Segurança",
+    "Direito Penal e Processual Penal"
+   ]
+  },
+  {
+   "id": 2349305,
+   "sigla": "PL 657/2023",
+   "dias_parado": 1321,
+   "orgao_atual": "PLEN",
+   "etapa": "comissoes",
+   "tema": [
+    "Direito Penal e Processual Penal"
+   ]
+  },
+  {
+   "id": 2348767,
+   "sigla": "PL 512/2023",
+   "dias_parado": 1321,
+   "orgao_atual": "CFT",
+   "etapa": "comissoes",
+   "tema": [
+    "Finanças Públicas e Orçamento"
+   ]
+  },
+  {
+   "id": 2347156,
+   "sigla": "PL 323/2023",
+   "dias_parado": 1321,
+   "orgao_atual": "MESA",
+   "etapa": "comissoes",
+   "tema": [
+    "Defesa e Segurança"
+   ]
+  },
+  {
+   "id": 2345678,
+   "sigla": "PL 34/2023",
+   "dias_parado": 1321,
+   "orgao_atual": "MESA",
+   "etapa": "comissoes",
+   "tema": [
+    "Direitos Humanos e Minorias",
+    "Finanças Públicas e Orçamento",
+    "Previdência e Assistência Social"
+   ]
+  },
+  {
+   "id": 2351114,
+   "sigla": "PL 1061/2023",
+   "dias_parado": 1317,
+   "orgao_atual": "PLEN",
+   "etapa": "comissoes",
+   "tema": [
+    "Defesa e Segurança",
+    "Saúde"
+   ]
+  },
+  {
+   "id": 2350268,
+   "sigla": "PL 910/2023",
+   "dias_parado": 1317,
+   "orgao_atual": "CPASF",
+   "etapa": "comissoes",
+   "tema": [
+    "Direitos Humanos e Minorias",
+    "Trabalho e Emprego"
+   ]
+  },
+  {
+   "id": 2349930,
+   "sigla": "PL 849/2023",
+   "dias_parado": 1317,
+   "orgao_atual": "PLEN",
+   "etapa": "comissoes",
+   "tema": [
+    "Viação, Transporte e Mobilidade"
+   ]
+  },
+  {
+   "id": 2349929,
+   "sigla": "PL 848/2023",
+   "dias_parado": 1317,
+   "orgao_atual": "MESA",
+   "etapa": "comissoes",
+   "tema": [
+    "Direitos Humanos e Minorias"
+   ]
+  },
+  {
+   "id": 2349928,
+   "sigla": "PL 847/2023",
+   "dias_parado": 1317,
+   "orgao_atual": "PLEN",
+   "etapa": "comissoes",
+   "tema": [
+    "Viação, Transporte e Mobilidade"
+   ]
+  },
+  {
+   "id": 2349911,
+   "sigla": "PL 843/2023",
+   "dias_parado": 1317,
+   "orgao_atual": "SERCO(SGM)",
+   "etapa": "comissoes",
+   "tema": [
+    "Direito Penal e Processual Penal"
+   ]
+  },
+  {
+   "id": 2349910,
+   "sigla": "PL 842/2023",
+   "dias_parado": 1317,
+   "orgao_atual": "SERCO(SGM)",
+   "etapa": "comissoes",
+   "tema": [
+    "Direito Penal e Processual Penal"
+   ]
+  },
+  {
+   "id": 2349900,
+   "sigla": "PL 835/2023",
+   "dias_parado": 1317,
+   "orgao_atual": "MESA",
+   "etapa": "comissoes",
+   "tema": [
+    "Energia, Recursos Hídricos e Minerais",
+    "Finanças Públicas e Orçamento"
+   ]
+  },
+  {
+   "id": 2349899,
+   "sigla": "PL 834/2023",
+   "dias_parado": 1317,
+   "orgao_atual": "CCP",
+   "etapa": "comissoes",
+   "tema": [
+    "Energia, Recursos Hídricos e Minerais"
+   ]
+  },
+  {
+   "id": 2349896,
+   "sigla": "PL 831/2023",
+   "dias_parado": 1317,
+   "orgao_atual": "PLEN",
+   "etapa": "comissoes",
+   "tema": [
+    "Administração Pública",
+    "Direito Penal e Processual Penal"
+   ]
+  },
+  {
+   "id": 2349882,
+   "sigla": "PL 827/2023",
+   "dias_parado": 1317,
+   "orgao_atual": "CMADS",
+   "etapa": "comissoes",
+   "tema": [
+    "Administração Pública",
+    "Direito Civil e Processual Civil",
+    "Estrutura Fundiária",
+    "Meio Ambiente e Desenvolvimento Sustentável"
+   ]
+  },
+  {
+   "id": 2349869,
+   "sigla": "PL 819/2023",
+   "dias_parado": 1317,
+   "orgao_atual": "PLEN",
+   "etapa": "comissoes",
+   "tema": [
+    "Direitos Humanos e Minorias",
+    "Finanças Públicas e Orçamento",
+    "Viação, Transporte e Mobilidade"
+   ]
+  },
+  {
+   "id": 2349843,
+   "sigla": "PL 799/2023",
+   "dias_parado": 1317,
+   "orgao_atual": "CCOM",
+   "etapa": "comissoes",
+   "tema": [
+    "Comunicações"
+   ]
+  },
+  {
+   "id": 2349429,
+   "sigla": "PL 701/2023",
+   "dias_parado": 1317,
+   "orgao_atual": "MESA",
+   "etapa": "comissoes",
+   "tema": [
+    "Comunicações",
+    "Direito Penal e Processual Penal"
+   ]
+  },
+  {
+   "id": 2349414,
+   "sigla": "PL 695/2023",
+   "dias_parado": 1317,
+   "orgao_atual": "PLEN",
+   "etapa": "comissoes",
+   "tema": [
+    "Educação"
+   ]
+  }
+ ],
+ "tempo_mediano_por_etapa_dias": {
+  "apresentado": 37,
+  "comissoes": 289,
+  "plenario_origem": 13,
+  "casa_revisora": 98,
+  "retorno_origem": 9,
+  "sancao": 18
+ },
+ "sobrevivencia": [
+  {
+   "dias": 0,
+   "pct_ainda_ativo": 99.9,
+   "em_observacao": 23213
+  },
+  {
+   "dias": 30,
+   "pct_ainda_ativo": 98.5,
+   "em_observacao": 22580
+  },
+  {
+   "dias": 60,
+   "pct_ainda_ativo": 97.4,
+   "em_observacao": 22137
+  },
+  {
+   "dias": 90,
+   "pct_ainda_ativo": 96.6,
+   "em_observacao": 21731
+  },
+  {
+   "dias": 120,
+   "pct_ainda_ativo": 95.8,
+   "em_observacao": 21242
+  },
+  {
+   "dias": 180,
+   "pct_ainda_ativo": 94.4,
+   "em_observacao": 18963
+  },
+  {
+   "dias": 270,
+   "pct_ainda_ativo": 93.5,
+   "em_observacao": 16996
+  },
+  {
+   "dias": 365,
+   "pct_ainda_ativo": 92.9,
+   "em_observacao": 14790
+  },
+  {
+   "dias": 545,
+   "pct_ainda_ativo": 91.6,
+   "em_observacao": 11671
+  },
+  {
+   "dias": 730,
+   "pct_ainda_ativo": 90.2,
+   "em_observacao": 8786
+  },
+  {
+   "dias": 910,
+   "pct_ainda_ativo": 88.9,
+   "em_observacao": 6631
+  },
+  {
+   "dias": 1095,
+   "pct_ainda_ativo": 87.7,
+   "em_observacao": 4508
+  },
+  {
+   "dias": 1280,
+   "pct_ainda_ativo": 86.8,
+   "em_observacao": 2209
+  },
+  {
+   "dias": 1460,
+   "pct_ainda_ativo": 86.1,
+   "em_observacao": 31
+  }
+ ],
+ "por_etapa_atual": {
+  "comissoes": 18439,
+  "apresentado": 1487,
+  "retirado": 1357,
+  "casa_revisora": 764,
+  "lei": 397,
+  "plenario_origem": 389,
+  "perdeu_validade": 171,
+  "arquivado": 164,
+  "sancao": 18,
+  "retorno_origem": 17,
+  "vetado": 10
+ },
+ "por_tipo": {
+  "MPV": {
+   "comissoes": 14,
+   "casa_revisora": 5,
+   "sancao": 3,
+   "lei": 54,
+   "perdeu_validade": 171
+  },
+  "PEC": {
+   "apresentado": 26,
+   "comissoes": 30,
+   "casa_revisora": 10,
+   "lei": 3,
+   "arquivado": 2,
+   "retirado": 1
+  },
+  "PL": {
+   "apresentado": 1089,
+   "comissoes": 17969,
+   "plenario_origem": 353,
+   "casa_revisora": 738,
+   "retorno_origem": 17,
+   "sancao": 12,
+   "lei": 309,
+   "vetado": 9,
+   "arquivado": 161,
+   "retirado": 1304
+  },
+  "PLP": {
+   "apresentado": 372,
+   "comissoes": 426,
+   "plenario_origem": 36,
+   "casa_revisora": 11,
+   "sancao": 3,
+   "lei": 31,
+   "vetado": 1,
+   "arquivado": 1,
+   "retirado": 52
+  }
+ },
+ "funil_por_tipo": {
+  "MPV": {
+   "apresentado": 247,
+   "comissoes": 247,
+   "plenario_origem": 75,
+   "casa_revisora": 70,
+   "sancao": 57,
+   "lei": 54
+  },
+  "PEC": {
+   "apresentado": 72,
+   "comissoes": 46,
+   "plenario_origem": 13,
+   "casa_revisora": 13,
+   "sancao": 3,
+   "lei": 3
+  },
+  "PL": {
+   "apresentado": 21961,
+   "comissoes": 20368,
+   "plenario_origem": 1775,
+   "casa_revisora": 1095,
+   "sancao": 330,
+   "lei": 309
+  },
+  "PLP": {
+   "apresentado": 933,
+   "comissoes": 532,
+   "plenario_origem": 98,
+   "casa_revisora": 46,
+   "sancao": 35,
+   "lei": 31
+  }
+ },
+ "tempo_por_etapa_detalhe": {
+  "apresentado": {
+   "mediana_fechadas": 37,
+   "n_fechadas": 21705,
+   "mediana_abertas_ate_hoje": 230,
+   "n_abertas": 1487
+  },
+  "comissoes": {
+   "mediana_fechadas": 289,
+   "n_fechadas": 2662,
+   "mediana_abertas_ate_hoje": 551,
+   "n_abertas": 18439
+  },
+  "plenario_origem": {
+   "mediana_fechadas": 13,
+   "n_fechadas": 1165,
+   "mediana_abertas_ate_hoje": 448,
+   "n_abertas": 389
+  },
+  "casa_revisora": {
+   "mediana_fechadas": 98,
+   "n_fechadas": 470,
+   "mediana_abertas_ate_hoje": 364,
+   "n_abertas": 764
+  },
+  "retorno_origem": {
+   "mediana_fechadas": 9,
+   "n_fechadas": 79,
+   "mediana_abertas_ate_hoje": 278,
+   "n_abertas": 17
+  },
+  "sancao": {
+   "mediana_fechadas": 18,
+   "n_fechadas": 230,
+   "mediana_abertas_ate_hoje": 16,
+   "n_abertas": 18
+  }
+ },
+ "gaveta_por_orgao": [
+  {
+   "chave": "CCJC",
+   "ativas": 3721,
+   "dias_parado_mediano": 386,
+   "paradas_mais_de_365_dias": 1952
+  },
+  {
+   "chave": "CFT",
+   "ativas": 1859,
+   "dias_parado_mediano": 411,
+   "paradas_mais_de_365_dias": 1020
+  },
+  {
+   "chave": "CSAUDE",
+   "ativas": 1711,
+   "dias_parado_mediano": 251,
+   "paradas_mais_de_365_dias": 511
+  },
+  {
+   "chave": "SECAP(SGM)",
+   "ativas": 1318,
+   "dias_parado_mediano": 295,
+   "paradas_mais_de_365_dias": 543
+  },
+  {
+   "chave": "CPASF",
+   "ativas": 1095,
+   "dias_parado_mediano": 209,
+   "paradas_mais_de_365_dias": 299
+  },
+  {
+   "chave": "PLEN",
+   "ativas": 1056,
+   "dias_parado_mediano": 722,
+   "paradas_mais_de_365_dias": 751
+  },
+  {
+   "chave": "CE",
+   "ativas": 857,
+   "dias_parado_mediano": 217,
+   "paradas_mais_de_365_dias": 230
+  },
+  {
+   "chave": "CTRAB",
+   "ativas": 812,
+   "dias_parado_mediano": 271,
+   "paradas_mais_de_365_dias": 330
+  },
+  {
+   "chave": "CDC",
+   "ativas": 808,
+   "dias_parado_mediano": 211,
+   "paradas_mais_de_365_dias": 185
+  },
+  {
+   "chave": "CASP",
+   "ativas": 785,
+   "dias_parado_mediano": 278,
+   "paradas_mais_de_365_dias": 347
+  },
+  {
+   "chave": "MESA",
+   "ativas": 707,
+   "dias_parado_mediano": 33,
+   "paradas_mais_de_365_dias": 217
+  },
+  {
+   "chave": "CMADS",
+   "ativas": 623,
+   "dias_parado_mediano": 223,
+   "paradas_mais_de_365_dias": 164
+  },
+  {
+   "chave": "CCULT",
+   "ativas": 563,
+   "dias_parado_mediano": 229,
+   "paradas_mais_de_365_dias": 142
+  },
+  {
+   "chave": "CVT",
+   "ativas": 527,
+   "dias_parado_mediano": 146,
+   "paradas_mais_de_365_dias": 38
+  },
+  {
+   "chave": "SF",
+   "ativas": 505,
+   "dias_parado_mediano": 138,
+   "paradas_mais_de_365_dias": 70
+  },
+  {
+   "chave": "CSPCCO",
+   "ativas": 430,
+   "dias_parado_mediano": 145,
+   "paradas_mais_de_365_dias": 45
+  },
+  {
+   "chave": "CCOM",
+   "ativas": 418,
+   "dias_parado_mediano": 189,
+   "paradas_mais_de_365_dias": 69
+  },
+  {
+   "chave": "CCP",
+   "ativas": 404,
+   "dias_parado_mediano": 27,
+   "paradas_mais_de_365_dias": 112
+  },
+  {
+   "chave": "CMULHER",
+   "ativas": 314,
+   "dias_parado_mediano": 137,
+   "paradas_mais_de_365_dias": 53
+  },
+  {
+   "chave": "CICS",
+   "ativas": 302,
+   "dias_parado_mediano": 182,
+   "paradas_mais_de_365_dias": 68
+  },
+  {
+   "chave": "CAPADR",
+   "ativas": 247,
+   "dias_parado_mediano": 88,
+   "paradas_mais_de_365_dias": 44
+  },
+  {
+   "chave": "CDU",
+   "ativas": 230,
+   "dias_parado_mediano": 160,
+   "paradas_mais_de_365_dias": 35
+  },
+  {
+   "chave": "CPOVOS",
+   "ativas": 213,
+   "dias_parado_mediano": 189,
+   "paradas_mais_de_365_dias": 43
+  },
+  {
+   "chave": "CDHMIR",
+   "ativas": 202,
+   "dias_parado_mediano": 282,
+   "paradas_mais_de_365_dias": 52
+  },
+  {
+   "chave": "CCTI",
+   "ativas": 181,
+   "dias_parado_mediano": 35,
+   "paradas_mais_de_365_dias": 21
+  },
+  {
+   "chave": "CME",
+   "ativas": 163,
+   "dias_parado_mediano": 216,
+   "paradas_mais_de_365_dias": 24
+  },
+  {
+   "chave": "CPD",
+   "ativas": 140,
+   "dias_parado_mediano": 15,
+   "paradas_mais_de_365_dias": 25
+  },
+  {
+   "chave": "CDE",
+   "ativas": 132,
+   "dias_parado_mediano": 222,
+   "paradas_mais_de_365_dias": 35
+  },
+  {
+   "chave": "CREDN",
+   "ativas": 128,
+   "dias_parado_mediano": 273,
+   "paradas_mais_de_365_dias": 48
+  },
+  {
+   "chave": "PL308020",
+   "ativas": 109,
+   "dias_parado_mediano": 113,
+   "paradas_mais_de_365_dias": 0
+  },
+  {
+   "chave": "CTUR",
+   "ativas": 108,
+   "dias_parado_mediano": 242,
+   "paradas_mais_de_365_dias": 30
+  },
+  {
+   "chave": "CINDRE",
+   "ativas": 106,
+   "dias_parado_mediano": 188,
+   "paradas_mais_de_365_dias": 11
+  },
+  {
+   "chave": "CESPO",
+   "ativas": 101,
+   "dias_parado_mediano": 118,
+   "paradas_mais_de_365_dias": 27
+  },
+  {
+   "chave": "CIDOSO",
+   "ativas": 61,
+   "dias_parado_mediano": 18,
+   "paradas_mais_de_365_dias": 7
+  },
+  {
+   "chave": "NAJUR(SGM)",
+   "ativas": 42,
+   "dias_parado_mediano": 216,
+   "paradas_mais_de_365_dias": 5
+  },
+  {
+   "chave": "PL233823",
+   "ativas": 35,
+   "dias_parado_mediano": 190,
+   "paradas_mais_de_365_dias": 4
+  },
+  {
+   "chave": "SERCO(SGM)",
+   "ativas": 34,
+   "dias_parado_mediano": 1166,
+   "paradas_mais_de_365_dias": 28
+  },
+  {
+   "chave": "SERAU(SGM)",
+   "ativas": 24,
+   "dias_parado_mediano": 10,
+   "paradas_mais_de_365_dias": 0
+  },
+  {
+   "chave": "PL808514",
+   "ativas": 18,
+   "dias_parado_mediano": 272,
+   "paradas_mais_de_365_dias": 0
+  },
+  {
+   "chave": "COMPI(SGM)",
+   "ativas": 10,
+   "dias_parado_mediano": 726,
+   "paradas_mais_de_365_dias": 6
+  },
+  {
+   "chave": "SGM",
+   "ativas": 7,
+   "dias_parado_mediano": 147,
+   "paradas_mais_de_365_dias": 2
+  },
+  {
+   "chave": "CN",
+   "ativas": 2,
+   "dias_parado_mediano": 10,
+   "paradas_mais_de_365_dias": 0
+  },
+  {
+   "chave": "TESTECOM",
+   "ativas": 1,
+   "dias_parado_mediano": 21,
+   "paradas_mais_de_365_dias": 0
+  },
+  {
+   "chave": "PLP15225",
+   "ativas": 1,
+   "dias_parado_mediano": 238,
+   "paradas_mais_de_365_dias": 0
+  },
+  {
+   "chave": "GTCL",
+   "ativas": 1,
+   "dias_parado_mediano": 505,
+   "paradas_mais_de_365_dias": 1
+  },
+  {
+   "chave": "PL073325",
+   "ativas": 1,
+   "dias_parado_mediano": 370,
+   "paradas_mais_de_365_dias": 1
+  },
+  {
+   "chave": "SELEC",
+   "ativas": 1,
+   "dias_parado_mediano": 165,
+   "paradas_mais_de_365_dias": 0
+  },
+  {
+   "chave": "PEC23119",
+   "ativas": 1,
+   "dias_parado_mediano": 391,
+   "paradas_mais_de_365_dias": 1
+  }
+ ],
+ "gaveta_por_tema": [
+  {
+   "chave": "Direitos Humanos e Minorias",
+   "ativas": 6885,
+   "dias_parado_mediano": 208,
+   "paradas_mais_de_365_dias": 2026
+  },
+  {
+   "chave": "Saúde",
+   "ativas": 3970,
+   "dias_parado_mediano": 230,
+   "paradas_mais_de_365_dias": 1236
+  },
+  {
+   "chave": "Administração Pública",
+   "ativas": 3431,
+   "dias_parado_mediano": 228,
+   "paradas_mais_de_365_dias": 1121
+  },
+  {
+   "chave": "Finanças Públicas e Orçamento",
+   "ativas": 3125,
+   "dias_parado_mediano": 258,
+   "paradas_mais_de_365_dias": 1250
+  },
+  {
+   "chave": "Direito Penal e Processual Penal",
+   "ativas": 2908,
+   "dias_parado_mediano": 272,
+   "paradas_mais_de_365_dias": 1192
+  },
+  {
+   "chave": "Defesa e Segurança",
+   "ativas": 2764,
+   "dias_parado_mediano": 256,
+   "paradas_mais_de_365_dias": 991
+  },
+  {
+   "chave": "Trabalho e Emprego",
+   "ativas": 2745,
+   "dias_parado_mediano": 246,
+   "paradas_mais_de_365_dias": 1015
+  },
+  {
+   "chave": "Indústria, Comércio e Serviços",
+   "ativas": 2188,
+   "dias_parado_mediano": 223,
+   "paradas_mais_de_365_dias": 667
+  },
+  {
+   "chave": "Educação",
+   "ativas": 2149,
+   "dias_parado_mediano": 230,
+   "paradas_mais_de_365_dias": 747
+  },
+  {
+   "chave": "Meio Ambiente e Desenvolvimento Sustentável",
+   "ativas": 1948,
+   "dias_parado_mediano": 237,
+   "paradas_mais_de_365_dias": 647
+  },
+  {
+   "chave": "Viação, Transporte e Mobilidade",
+   "ativas": 1639,
+   "dias_parado_mediano": 211,
+   "paradas_mais_de_365_dias": 470
+  },
+  {
+   "chave": "Economia",
+   "ativas": 1473,
+   "dias_parado_mediano": 237,
+   "paradas_mais_de_365_dias": 528
+  },
+  {
+   "chave": "Homenagens e Datas Comemorativas",
+   "ativas": 1458,
+   "dias_parado_mediano": 223,
+   "paradas_mais_de_365_dias": 457
+  },
+  {
+   "chave": "Direito e Defesa do Consumidor",
+   "ativas": 1426,
+   "dias_parado_mediano": 216,
+   "paradas_mais_de_365_dias": 396
+  },
+  {
+   "chave": "Direito Civil e Processual Civil",
+   "ativas": 1360,
+   "dias_parado_mediano": 263,
+   "paradas_mais_de_365_dias": 553
+  },
+  {
+   "chave": "Cidades e Desenvolvimento Urbano",
+   "ativas": 1197,
+   "dias_parado_mediano": 203,
+   "paradas_mais_de_365_dias": 316
+  },
+  {
+   "chave": "Previdência e Assistência Social",
+   "ativas": 1166,
+   "dias_parado_mediano": 239,
+   "paradas_mais_de_365_dias": 413
+  },
+  {
+   "chave": "Comunicações",
+   "ativas": 1116,
+   "dias_parado_mediano": 210,
+   "paradas_mais_de_365_dias": 335
+  },
+  {
+   "chave": "Arte, Cultura e Religião",
+   "ativas": 1015,
+   "dias_parado_mediano": 231,
+   "paradas_mais_de_365_dias": 335
+  },
+  {
+   "chave": "Agricultura, Pecuária, Pesca e Extrativismo",
+   "ativas": 836,
+   "dias_parado_mediano": 216,
+   "paradas_mais_de_365_dias": 268
+  },
+  {
+   "chave": "Ciência, Tecnologia e Inovação",
+   "ativas": 807,
+   "dias_parado_mediano": 174,
+   "paradas_mais_de_365_dias": 187
+  },
+  {
+   "chave": "Esporte e Lazer",
+   "ativas": 802,
+   "dias_parado_mediano": 237,
+   "paradas_mais_de_365_dias": 301
+  },
+  {
+   "chave": "Direito e Justiça",
+   "ativas": 683,
+   "dias_parado_mediano": 259,
+   "paradas_mais_de_365_dias": 274
+  },
+  {
+   "chave": "Energia, Recursos Hídricos e Minerais",
+   "ativas": 614,
+   "dias_parado_mediano": 216,
+   "paradas_mais_de_365_dias": 154
+  },
+  {
+   "chave": "Política, Partidos e Eleições",
+   "ativas": 356,
+   "dias_parado_mediano": 364,
+   "paradas_mais_de_365_dias": 176
+  },
+  {
+   "chave": "Turismo",
+   "ativas": 322,
+   "dias_parado_mediano": 238,
+   "paradas_mais_de_365_dias": 116
+  },
+  {
+   "chave": "Relações Internacionais e Comércio Exterior",
+   "ativas": 261,
+   "dias_parado_mediano": 228,
+   "paradas_mais_de_365_dias": 77
+  },
+  {
+   "chave": "Estrutura Fundiária",
+   "ativas": 248,
+   "dias_parado_mediano": 347,
+   "paradas_mais_de_365_dias": 116
+  },
+  {
+   "chave": "Processo Legislativo e Atuação Parlamentar",
+   "ativas": 119,
+   "dias_parado_mediano": 406,
+   "paradas_mais_de_365_dias": 64
+  },
+  {
+   "chave": "Direito Constitucional",
+   "ativas": 97,
+   "dias_parado_mediano": 363,
+   "paradas_mais_de_365_dias": 47
+  },
+  {
+   "chave": "(sem tema)",
+   "ativas": 45,
+   "dias_parado_mediano": 4,
+   "paradas_mais_de_365_dias": 1
+  },
+  {
+   "chave": "Ciências Sociais e Humanas",
+   "ativas": 12,
+   "dias_parado_mediano": 262,
+   "paradas_mais_de_365_dias": 4
+  },
+  {
+   "chave": "Ciências Exatas e da Terra",
+   "ativas": 5,
+   "dias_parado_mediano": 231,
+   "paradas_mais_de_365_dias": 0
+  }
+ ],
+ "sobrevivencia_por_tipo": {
+  "MPV": [
+   {
+    "dias": 0,
+    "pct_ainda_ativo": 100.0,
+    "em_observacao": 247
+   },
+   {
+    "dias": 30,
+    "pct_ainda_ativo": 100.0,
+    "em_observacao": 245
+   },
+   {
+    "dias": 60,
+    "pct_ainda_ativo": 100.0,
+    "em_observacao": 241
+   },
+   {
+    "dias": 90,
+    "pct_ainda_ativo": 99.2,
+    "em_observacao": 233
+   },
+   {
+    "dias": 120,
+    "pct_ainda_ativo": 60.7,
+    "em_observacao": 200
+   },
+   {
+    "dias": 180,
+    "pct_ainda_ativo": 2.7,
+    "em_observacao": 7
+   }
+  ],
+  "PEC": [
+   {
+    "dias": 0,
+    "pct_ainda_ativo": 100.0,
+    "em_observacao": 72
+   },
+   {
+    "dias": 30,
+    "pct_ainda_ativo": 98.6,
+    "em_observacao": 70
+   },
+   {
+    "dias": 60,
+    "pct_ainda_ativo": 98.6,
+    "em_observacao": 69
+   },
+   {
+    "dias": 90,
+    "pct_ainda_ativo": 98.6,
+    "em_observacao": 69
+   },
+   {
+    "dias": 120,
+    "pct_ainda_ativo": 98.6,
+    "em_observacao": 68
+   },
+   {
+    "dias": 180,
+    "pct_ainda_ativo": 98.6,
+    "em_observacao": 66
+   },
+   {
+    "dias": 270,
+    "pct_ainda_ativo": 98.6,
+    "em_observacao": 64
+   },
+   {
+    "dias": 365,
+    "pct_ainda_ativo": 98.6,
+    "em_observacao": 57
+   },
+   {
+    "dias": 545,
+    "pct_ainda_ativo": 93.0,
+    "em_observacao": 47
+   },
+   {
+    "dias": 730,
+    "pct_ainda_ativo": 88.6,
+    "em_observacao": 32
+   },
+   {
+    "dias": 910,
+    "pct_ainda_ativo": 88.6,
+    "em_observacao": 24
+   },
+   {
+    "dias": 1095,
+    "pct_ainda_ativo": 88.6,
+    "em_observacao": 17
+   },
+   {
+    "dias": 1280,
+    "pct_ainda_ativo": 88.6,
+    "em_observacao": 8
+   }
+  ],
+  "PL": [
+   {
+    "dias": 0,
+    "pct_ainda_ativo": 99.9,
+    "em_observacao": 21961
+   },
+   {
+    "dias": 30,
+    "pct_ainda_ativo": 98.6,
+    "em_observacao": 21389
+   },
+   {
+    "dias": 60,
+    "pct_ainda_ativo": 97.4,
+    "em_observacao": 20975
+   },
+   {
+    "dias": 90,
+    "pct_ainda_ativo": 96.7,
+    "em_observacao": 20599
+   },
+   {
+    "dias": 120,
+    "pct_ainda_ativo": 96.2,
+    "em_observacao": 20163
+   },
+   {
+    "dias": 180,
+    "pct_ainda_ativo": 95.4,
+    "em_observacao": 18139
+   },
+   {
+    "dias": 270,
+    "pct_ainda_ativo": 94.6,
+    "em_observacao": 16280
+   },
+   {
+    "dias": 365,
+    "pct_ainda_ativo": 93.9,
+    "em_observacao": 14150
+   },
+   {
+    "dias": 545,
+    "pct_ainda_ativo": 92.6,
+    "em_observacao": 11133
+   },
+   {
+    "dias": 730,
+    "pct_ainda_ativo": 91.2,
+    "em_observacao": 8396
+   },
+   {
+    "dias": 910,
+    "pct_ainda_ativo": 89.9,
+    "em_observacao": 6341
+   },
+   {
+    "dias": 1095,
+    "pct_ainda_ativo": 88.7,
+    "em_observacao": 4315
+   },
+   {
+    "dias": 1280,
+    "pct_ainda_ativo": 87.8,
+    "em_observacao": 2110
+   },
+   {
+    "dias": 1460,
+    "pct_ainda_ativo": 87.0,
+    "em_observacao": 31
+   }
+  ],
+  "PLP": [
+   {
+    "dias": 0,
+    "pct_ainda_ativo": 100.0,
+    "em_observacao": 933
+   },
+   {
+    "dias": 30,
+    "pct_ainda_ativo": 97.5,
+    "em_observacao": 876
+   },
+   {
+    "dias": 60,
+    "pct_ainda_ativo": 96.1,
+    "em_observacao": 852
+   },
+   {
+    "dias": 90,
+    "pct_ainda_ativo": 95.1,
+    "em_observacao": 830
+   },
+   {
+    "dias": 120,
+    "pct_ainda_ativo": 94.8,
+    "em_observacao": 811
+   },
+   {
+    "dias": 180,
+    "pct_ainda_ativo": 94.0,
+    "em_observacao": 751
+   },
+   {
+    "dias": 270,
+    "pct_ainda_ativo": 93.2,
+    "em_observacao": 652
+   },
+   {
+    "dias": 365,
+    "pct_ainda_ativo": 92.8,
+    "em_observacao": 583
+   },
+   {
+    "dias": 545,
+    "pct_ainda_ativo": 91.7,
+    "em_observacao": 491
+   },
+   {
+    "dias": 730,
+    "pct_ainda_ativo": 90.8,
+    "em_observacao": 358
+   },
+   {
+    "dias": 910,
+    "pct_ainda_ativo": 87.4,
+    "em_observacao": 266
+   },
+   {
+    "dias": 1095,
+    "pct_ainda_ativo": 87.1,
+    "em_observacao": 176
+   },
+   {
+    "dias": 1280,
+    "pct_ainda_ativo": 87.1,
+    "em_observacao": 91
+   }
+  ]
+ }
+}

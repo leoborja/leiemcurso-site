@@ -1,0 +1,49 @@
+{
+ "id": 2383287,
+ "titulo": "Cria regras de Imposto de Renda para aplicações, empresas controladas e trusts de brasileiros no exterior",
+ "tldr": [
+  "Rendimentos de pessoas que moram no Brasil e investem no exterior passam a pagar imposto com alíquota de 0%, 15% ou 22,5%, conforme o valor. O texto aprovado também mudou a tributação de fundos de investimento no País.",
+  "Pessoas que moram no Brasil e têm aplicações, empresas ou trusts (estruturas que administram bens de terceiros) no exterior, e investidores em fundos no País.",
+  "Virou a Lei 14.754/2023 em 12/12/2023, com veto parcial. O Congresso manteve o veto, conforme comunicado à Câmara em 21/05/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T20:58:53Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2383287",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2319365",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 8.981, de 1995",
+  "Lei nº 9.430, de 1996",
+  "Lei nº 9.250, de 1995"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "d9350fbee982da63",
+ "hash_tramitacao": "1ab285b4260a98c4",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "O texto trata do imposto de renda de pessoas que moram no Brasil e têm dinheiro aplicado fora do país, inclusive por meio de empresas no exterior que controlam (as chamadas offshores) e de trusts, contratos em que bens são entregues a um administrador em benefício de outras pessoas.",
+  "na_pratica": [
+   "Moradores do Brasil passam a declarar à parte os rendimentos de aplicações no exterior, com imposto de zero até R$ 6.000,00 por ano, 15% até R$ 50.000,00 e 22,5% acima disso.",
+   "Lucros de empresas controladas no exterior passam a ser tributados conforme as regras definidas para essas entidades, e não só quando o dinheiro chega ao dono.",
+   "Quem pagou imposto no país de origem pode descontá-lo, se houver acordo com esse país ou tratamento recíproco.",
+   "Fica livre de imposto a variação do câmbio em conta sem rendimento no exterior e na venda de até US$ 5.000,00 em dinheiro vivo por ano."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a exposição de motivos, pessoas de alta renda usam empresas no exterior para acumular rendimentos por anos sem pagar imposto no Brasil, adiando a cobrança às vezes por toda a vida. O texto torna a cobrança mais uniforme e com alíquotas que sobem conforme a renda. O autor cita que pessoas físicas têm ativos no exterior em valor total superior a USD 200 bilhões, e afirma que a falta de regras para trusts gera insegurança jurídica.",
+  "depende_de": "Entra em vigor na publicação e produz efeitos a partir de 1º de janeiro de 2024. Já virou lei, com vetos parciais mantidos.",
+  "gerado_em": "2026-12-04T21:02:30Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

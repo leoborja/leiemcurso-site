@@ -1,0 +1,43 @@
+{
+ "id": 120250473,
+ "titulo": "Cria cadastro público dos imóveis usados pela Prefeitura de Belo Horizonte e limita o aluguel de imóveis",
+ "tldr": [
+  "Imóveis próprios e alugados pela Prefeitura entram em um cadastro com localização, uso e valor de aluguel. Novo aluguel só poderá ser feito com laudo mostrando que não há imóvel próprio que sirva.",
+  "Órgãos da Prefeitura de Belo Horizonte, autarquias e fundações municipais, e donos de imóveis alugados ao Município.",
+  "Aguarda votação em 1º turno no Plenário. A Comissão de Orçamento e Finanças perdeu o prazo sem dar parecer em 17/04/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T22:07:28Z",
+ "revisado": false,
+ "url_fonte": "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-proposicoes/projeto-de-lei/473/2025",
+ "url_inteiro_teor": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoVinculado?idDocumento=2c907f7698e0ae9701990ba35be04d80",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "ee3ca52918ad0db1",
+ "hash_tramitacao": "e4f172403008911c",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "O texto trata dos imóveis usados pela Prefeitura de Belo Horizonte, suas autarquias e fundações, sejam próprios, alugados ou cedidos, e dos contratos de aluguel que o Município paga a terceiros.",
+  "na_pratica": [
+   "A Prefeitura, autarquias e fundações devem registrar num cadastro todos os imóveis que usam e também os desocupados ou pouco usados, com localização, situação de uso, contrato e valor do aluguel.",
+   "Quando um contrato de aluguel mudar, o cadastro deve ser atualizado em até 30 dias.",
+   "Antes de alugar, prorrogar ou renovar aluguel, o órgão deve provar em documento técnico que não há imóvel próprio disponível ou adequado.",
+   "Os aluguéis já em vigor precisam ganhar justificativa formal de por que não é possível usar imóvel próprio."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, é comum o poder público alugar imóveis sem verificar se já tem prédios próprios que serviriam, enquanto imóveis municipais ficam ociosos ou mal cadastrados. O autor afirma que o cadastro permite planejar a ocupação e reduzir gastos com aluguel. Ele argumenta ainda que o acesso público às informações facilita a fiscalização por cidadãos, órgãos de controle e pela Câmara.",
+  "depende_de": "Entra em vigor na data da publicação e não depende de regulamentação, segundo o texto.",
+  "gerado_em": "2026-12-04T22:10:33Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

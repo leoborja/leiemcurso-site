@@ -1,0 +1,48 @@
+{
+ "id": 2648537,
+ "titulo": "Cria regras de segurança contra fraude na troca do banco que recebe aposentadorias do INSS",
+ "tldr": [
+  "Bancos que recebem benefícios do INSS transferidos de outro banco terão de confirmar a identidade do beneficiário, guardar registros e se habilitar no INSS. Poderão suspender a troca por até 5 dias úteis se houver suspeita de fraude.",
+  "Aposentados, pensionistas e demais beneficiários do INSS, bancos e instituições de pagamento, o INSS e o Banco Central.",
+  "Aguarda parecer na Comissão de Previdência, Assistência Social, Infância, Adolescência e Família, que já tem relator. O prazo para emendas foi aberto em 27/11/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T18:42:24Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2648537",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3185259",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 15.252, de 2025",
+  "Lei nº 8.212, de 1991"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "cb63b6b2c20be71c",
+ "hash_tramitacao": "19176b2ac7b3259d",
+ "tentativa": 2,
+ "entenda": {
+  "contexto": "A portabilidade permite que aposentados e pensionistas do INSS escolham o banco ou a instituição de pagamento em que querem receber o benefício. Essas instituições são reguladas pelo Conselho Monetário Nacional e pelo Banco Central.",
+  "na_pratica": [
+   "Instituições que recebem benefícios do INSS por portabilidade passam a ter de confirmar a identidade do beneficiário, guardar registro do pedido e avisá-lo da conclusão.",
+   "A instituição pode suspender a troca por até cinco dias úteis se houver sinal de fraude, explicando o motivo ao beneficiário.",
+   "Para receber benefícios por portabilidade, a instituição passa a precisar de habilitação prévia no INSS, que também passa a fiscalizá-la.",
+   "Instituições que já atuam devem pedir a habilitação no prazo do regulamento e podem continuar operando até a decisão final."
+  ],
+  "hoje": "Hoje a lei trata da portabilidade de salário: as informações são trocadas por canal eletrônico com autorização do beneficiário, e a instituição só pode recusar com justificativa comunicada em até 2 dias úteis.",
+  "segundo_o_autor": "Segundo a justificação, a lei de 2025 aumentou a concorrência, mas a contratação pela internet deixou aposentados mais expostos a fraudes de identidade e golpes. O autor afirma que o benefício costuma ser a principal ou única renda da pessoa, o que pede proteção extra. Segundo ele, a validação de identidade, os registros auditáveis e a habilitação no INSS dão mais segurança sem restringir a concorrência.",
+  "depende_de": "Entra em vigor 180 dias após a publicação e depende de regulamentação do Banco Central, do Conselho Monetário Nacional e do INSS.",
+  "gerado_em": "2026-12-04T18:45:32Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "id": 1202301881,
+ "titulo": "Obriga o Estado a publicar na internet as filas de espera por medicamentos do SUS estadual",
+ "tldr": [
+  "O texto original manda divulgar todo mês as filas por remédio e cidade, sem o nome dos pacientes, com data do pedido e posição na fila, e a lista de remédios que o SUS estadual deve fornecer.",
+  "Pacientes que esperam medicamentos fornecidos pelo Estado e a Secretaria de Estado de Saúde.",
+  "Virou a Lei 25.564/2025, sancionada pelo Governador em 22/10/2025. Foi aprovada na forma de um substitutivo (texto alternativo), que mudou o texto original."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T21:29:26Z",
+ "revisado": false,
+ "url_fonte": "https://www.almg.gov.br/projetos-de-lei/PL/1881/2023",
+ "url_inteiro_teor": "https://www.almg.gov.br/atividade-parlamentar/projetos-de-lei/texto/?tipo=PL&num=1881&ano=2023",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "b414970920058b12",
+ "hash_tramitacao": "4e45a85cbcc17e6d",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "O Código de Saúde de Minas Gerais é a lei estadual que reúne as regras do SUS no estado. A Secretaria de Estado de Saúde administra a entrega de remédios pelos quais o estado é responsável.",
+  "na_pratica": [
+   "O Estado deve publicar em seus sites oficiais as listas de pacientes que esperam remédios cuja entrega está sob sua gestão.",
+   "As listas devem ser separadas por remédio, por tipo de tratamento e por cidade, e atualizadas todo mês.",
+   "Cada paciente aparece pelo número do Cartão Nacional de Saúde ou de um documento oficial, com a data de aprovação do pedido e a posição na fila. Nome e imagem não podem ser divulgados.",
+   "No mesmo endereço, o Estado deve publicar a lista de todos os remédios que o SUS estadual é obrigado a fornecer, organizada por tipo de tratamento."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a transparência e o acesso à informação permitem que a sociedade acompanhe como o Estado gasta o dinheiro público e entrega serviços como a saúde. O autor afirma que publicar os remédios fornecidos pela Secretaria de Estado de Saúde e a fila de espera atende a esse objetivo. Ele cita a Lei de Acesso à Informação e diz que a transparência reduz a corrupção e aumenta a participação social.",
+  "depende_de": "O projeto original previa que a lei entraria em vigor 180 dias depois de publicada. Foi aprovado na forma de um texto substitutivo, que não aparece nas fontes.",
+  "gerado_em": "2026-12-04T21:32:06Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

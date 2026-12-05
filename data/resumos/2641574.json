@@ -1,0 +1,45 @@
+{
+ "id": 2641574,
+ "titulo": "Obriga a atualizar todo ano pela inflação o valor máximo de compras do Programa de Aquisição de Alimentos",
+ "tldr": [
+  "O teto de compras do programa federal que compra alimentos direto da agricultura familiar passa a ser corrigido todo ano pelo INPC, índice de inflação. Se o índice for negativo, o valor do ano anterior é mantido.",
+  "Agricultores familiares, cooperativas e organizações da agricultura familiar que vendem ao Programa de Aquisição de Alimentos.",
+  "Aguarda designação de relator na Comissão de Finanças e Tributação da Câmara, que recebeu o projeto em 18/11/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T19:21:39Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2641574",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3165919",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 14.628, de 2023"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "4fff5df08ca83b3c",
+ "hash_tramitacao": "2b5e4355b14be22d",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "O Programa de Aquisição de Alimentos (PAA) é um programa federal em que o poder público compra alimentos de agricultores familiares, pescadores artesanais e suas cooperativas e os destina a pessoas em insegurança alimentar.",
+  "na_pratica": [
+   "O valor máximo que o PAA pode pagar por família, cooperativa ou organização da agricultura familiar em cada modalidade passa a ser corrigido todo ano pela inflação do INPC do ano anterior.",
+   "Se o INPC do ano anterior for negativo, o valor máximo fica igual ao do ano anterior, sem redução."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o PAA fortalece a agricultura familiar e leva alimentos a quem passa fome, comprando diretamente dos agricultores sem licitação em várias modalidades. O autor defende que o limite de compra por família ou cooperativa seja atualizado anualmente e propõe usar a inflação medida pelo INPC.",
+  "depende_de": "Entra em vigor na publicação; o texto não indica a fonte dos recursos para a correção dos valores.",
+  "gerado_em": "2026-12-04T19:24:54Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

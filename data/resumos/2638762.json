@@ -1,0 +1,43 @@
+{
+ "id": 2638762,
+ "titulo": "Obriga identificar e cadastrar cabos e equipamentos de telecomunicações instalados em postes de energia",
+ "tldr": [
+  "Empresas que usam postes teriam de etiquetar cada cabo e equipamento com código próprio e contato; as distribuidoras manteriam cadastro com localização; cabos sem identificação seriam presumidos irregulares.",
+  "Empresas de telecomunicações e outras que ocupam postes, distribuidoras de energia, agências reguladoras e prefeituras.",
+  "Tramita junto com outro projeto (PL 2065/2025) na Comissão de Comunicação da Câmara, onde foi recebido em 12/11/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T19:36:23Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2638762",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3160323",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "5681f21b5d8fe246",
+ "hash_tramitacao": "cc544c74807c2bf0",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "Os postes da rede de energia pertencem às distribuidoras de eletricidade, que os alugam para empresas de telecomunicações e outros ocupantes autorizados pendurarem cabos e equipamentos.",
+  "na_pratica": [
+   "Empresas que usam postes passam a ter de etiquetar cada cabo, caixa e equipamento com código da empresa, código individual e um canal de contato para risco ou abandono.",
+   "Distribuidoras donas dos postes devem manter um cadastro eletrônico com localização de cada poste e de quem o ocupa, aberto às agências reguladoras e às prefeituras.",
+   "Instalar sem identificação, adulterar etiquetas, abandonar cabos ou deixar de atualizar o cadastro passam a ser infrações, e cabo sem identificação é presumido irregular.",
+   "Quem causar os custos de identificação, regularização e remoção paga por eles, e esses custos não podem ser repassados à conta de luz."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o emaranhado de fios nos postes decorre também da dificuldade de saber quem responde por cada cabo, o que torna vistorias, obras e emergências lentas e cheias de disputas. O autor afirma que uma regra conjunta das agências de energia e de telecomunicações de 2014 já exige identificação e cadastro, mas é pouco cumprida. Segundo ele, o projeto cria uma cadeia completa de responsabilidade, com etiqueta, cadastro, canal de denúncia, sanção e cobrança de quem causou o custo.",
+  "depende_de": "As agências reguladoras de energia e telecomunicações devem regulamentar a lei em conjunto; os cabos já instalados têm até quatro anos da publicação para ser identificados, conforme cronograma das agências.",
+  "gerado_em": "2026-12-04T19:39:56Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

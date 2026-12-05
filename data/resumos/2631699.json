@@ -1,0 +1,48 @@
+{
+ "id": 2631699,
+ "titulo": "Cria prazos máximos para exames no SUS e obriga o SUS a aceitar exames feitos na rede particular",
+ "tldr": [
+  "O Ministério da Saúde fixará prazos máximos para exames conforme a gravidade. Vencido o prazo, o paciente pode pagar o exame na rede particular sem perder o lugar na fila, e o SUS terá de aceitar o resultado.",
+  "Pacientes do SUS, profissionais da rede pública, Ministério da Saúde e gestores de saúde.",
+  "Aguarda a escolha de relator na Comissão de Saúde da Câmara desde 20/08/2026. Depois segue para a Comissão de Constituição e Justiça."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T20:15:25Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2631699",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3144995",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.080, de 1990",
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "6029528bce6efc99",
+ "hash_tramitacao": "72ddbf37d6a479ac",
+ "tentativa": 2,
+ "entenda": {
+  "contexto": "O SUS é o sistema público de saúde, e os pedidos de exame entram em filas organizadas por sistemas de regulação, que definem quando e onde o paciente será atendido.",
+  "na_pratica": [
+   "O Ministério da Saúde deve fixar prazos máximos para exames no SUS, separados ao menos por risco alto, moderado e baixo, contados do registro eletrônico do pedido.",
+   "Passado o prazo, o paciente pode fazer o exame na rede privada por conta própria, sem perder o lugar na fila e sem direito a reembolso.",
+   "Profissionais do SUS ficam proibidos de exigir repetição de exame particular válido, salvo dúvida técnica, validade vencida ou exigência do protocolo, com justificativa no prontuário.",
+   "O Ministério da Saúde deve manter plataforma pública com os tempos de espera e enviar relatório anual ao Congresso."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a demora para fazer exames é um dos principais gargalos do SUS e agrava doenças que poderiam ser tratadas antes. O autor afirma que deixar os prazos para regulamento, por nível de risco e região, respeita as diferenças do país, e que aceitar exames particulares evita repetições que desperdiçam dinheiro público. Segundo ele, a proposta não cria gasto obrigatório, porque o paciente paga o exame particular.",
+  "depende_de": "Vale na publicação, mas os prazos dependem de regulamento do Poder Executivo em até cento e oitenta dias; o texto diz que não cria despesa obrigatória nem reembolso.",
+  "gerado_em": "2026-12-04T20:18:24Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

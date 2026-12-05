@@ -1,0 +1,46 @@
+{
+ "id": 2641108,
+ "titulo": "Cria cadastro nacional de pessoas proibidas pela Justiça de ter a guarda ou adotar animais",
+ "tldr": [
+  "Cria lista pública com nome, cidade e prazo da proibição judicial, sem CPF, endereço ou foto. Entidades de adoção podem consultar pelo CPF. Após o fim da proibição, o registro sai da consulta pública e fica em base restrita.",
+  "Pessoas com decisão judicial que as impede de ter animais, entidades de proteção e adoção de animais, Justiça, Ministério Público, polícia e órgãos ambientais.",
+  "Tramita junto com o PL 635/2026 na Comissão de Meio Ambiente e Desenvolvimento Sustentável da Câmara, onde foi recebido em 17/11/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T19:26:09Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2641108",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3164993",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.605, de 1998"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "9c19432ea82021ba",
+ "hash_tramitacao": "cde4c390b28ebcde",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "Pessoas condenadas por maus-tratos a animais podem ser proibidas pela Justiça de ter ou adotar animais. O projeto cria um cadastro nacional dessas decisões.",
+  "na_pratica": [
+   "Qualquer pessoa pode consultar o nome, a cidade e o estado de quem está proibido pela Justiça de ter animais, além da data em que a proibição termina.",
+   "Entidades de proteção animal e de adoção podem consultar pelo CPF se alguém tem proibição em vigor. Não podem ser divulgados CPF, endereço, telefone ou foto.",
+   "Quando a proibição termina, o nome sai da consulta pública, mas fica num histórico restrito para a Justiça, o Ministério Público, a polícia e as entidades credenciadas."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, não existe uma consulta nacional, e por isso pessoas proibidas pela Justiça conseguem adotar animais em outras entidades ou cidades. O autor afirma que o cadastro dá mais efeito a essas decisões, com divulgação limitada para evitar exposição indevida. Ele compara a proposta com outros cadastros que a lei já usa para prevenir reincidência.",
+  "depende_de": "Entra em vigor na data de publicação. O texto não diz qual órgão administra o cadastro nem de onde vem o dinheiro para mantê-lo.",
+  "gerado_em": "2026-12-04T19:29:40Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

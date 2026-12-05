@@ -1,0 +1,43 @@
+{
+ "id": 120220446,
+ "titulo": "Define regras para o pagamento eletrônico da passagem nos ônibus de Belo Horizonte",
+ "tldr": [
+  "A passagem pode ser paga com cartão por aproximação, QR Code e outros meios. A recarga feita por pessoa física não tem taxa, os dados do sistema ficam abertos à Prefeitura e pode haver mais de uma empresa operando a cobrança.",
+  "Passageiros de ônibus, empresas de ônibus e operadoras de cobrança eletrônica de Belo Horizonte, além da Superintendência de Mobilidade do Município.",
+  "Virou lei, publicada em 18/03/2023. Em 13/03/2023, o Plenário aprovou o substitutivo nº 1, que pode ser diferente do original, e rejeitou a emenda nº 2."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T22:24:25Z",
+ "revisado": false,
+ "url_fonte": "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-proposicoes/projeto-de-lei/446/2022",
+ "url_inteiro_teor": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoVinculado?idDocumento=2c907f768414caa20184441b1a481582",
+ "inteiro_teor": "cortado",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "297f029b78e04cdc",
+ "hash_tramitacao": "dafbe86217e7ac22",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "A bilhetagem eletrônica é o sistema de cartões, validadores e programas que cobra a passagem e registra os passageiros nos ônibus de Belo Horizonte. A Superintendência de Mobilidade da prefeitura regula o sistema.",
+  "na_pratica": [
+   "O pagamento da passagem passa a poder ser feito com cartão recarregável, cartão de crédito ou débito por aproximação e QR Code, sem taxa de recarga para pessoa física.",
+   "A empresa que opera a bilhetagem deve abrir em tempo real os dados do sistema, que pertencem à prefeitura, e vender créditos pela internet e PIX.",
+   "Pode haver mais de uma operadora de bilhetagem, e a Superintendência de Mobilidade fiscaliza e audita o sistema.",
+   "Empresas de ônibus devem se adequar até 31 de março de 2023, e nova tecnologia que elimine funções exige programa de requalificação dos trabalhadores."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o objetivo é adotar formas de pagamento eletrônico da tarifa, como já ocorre em outros municípios, dando agilidade e reduzindo o tempo de embarque e de viagem. O autor afirma que o pagamento por aproximação não fica preso a um único operador, como ocorre hoje. Segundo ele, a concorrência entre sistemas de cobrança beneficia o passageiro.",
+  "depende_de": "Entra em vigor na publicação, mas depende de regulamentação pelo Poder Executivo; empresas têm até 31 de março de 2023 para se adequar. O Plenário aprovou um texto substitutivo.",
+  "gerado_em": "2026-12-04T22:27:29Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

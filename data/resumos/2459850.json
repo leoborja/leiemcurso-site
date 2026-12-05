@@ -1,0 +1,47 @@
+{
+ "id": 2459850,
+ "titulo": "Aumenta o prazo para bancos descontarem do imposto as perdas com calotes acumuladas até 2024",
+ "tldr": [
+  "Bancos passam a abater as perdas com dívidas não pagas até 31/12/2024 do lucro tributável em 84 meses a partir de janeiro de 2026, ou em 120 meses por opção, em vez de 36 meses a partir de abril de 2025.",
+  "Instituições financeiras e demais instituições autorizadas pelo Banco Central, exceto administradoras de consórcio e instituições de pagamento.",
+  "Perdeu a validade em 11/03/2025 sem ser votada pela comissão mista do Congresso. O encerramento foi comunicado em 17/03/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T20:49:01Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2459850",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2484362",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 14.467, de 2022",
+  "Lei Complementar nº 101, de 2000"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "24b244e31d9f822e",
+ "hash_tramitacao": "c1972639f072d2ff",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "Bancos e outras instituições autorizadas pelo Banco Central podem descontar do lucro tributável as perdas com empréstimos não pagos, o que reduz o Imposto de Renda e a CSLL, contribuição sobre o lucro.",
+  "na_pratica": [
+   "Instituições financeiras só podiam descontar as perdas com créditos atrasados acumuladas até 31 de dezembro de 2024 em 84 parcelas mensais, a partir de janeiro de 2026.",
+   "As instituições podiam optar, até 31 de dezembro de 2025 e sem volta, por descontar em 120 parcelas mensais.",
+   "Em 2025, as perdas descontadas não podiam passar do lucro tributável do ano; o que sobrasse entrava no saldo parcelado."
+  ],
+  "hoje": "O texto em vigor hoje já prevê o desconto das perdas acumuladas em 84 parcelas mensais a partir de janeiro de 2026, com opção por 120 parcelas e o limite para 2025.",
+  "segundo_o_autor": "Segundo a exposição de motivos, a regra anterior previa descontar as perdas acumuladas em 36 meses a partir de abril de 2025, mas muitas instituições não teriam lucro suficiente para isso de 2025 a 2028. Esticar o prazo evitaria enfraquecer o capital dos bancos e reduzir a oferta de crédito. O Poder Executivo afirma que a medida só adia descontos e tem impacto neutro ou positivo na arrecadação.",
+  "depende_de": "Entrava em vigor na publicação; perdeu a validade em 11 de março de 2025 por não ter sido votada a tempo.",
+  "gerado_em": "2026-12-04T20:52:24Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

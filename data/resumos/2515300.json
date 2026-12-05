@@ -1,0 +1,48 @@
+{
+ "id": 2515300,
+ "titulo": "Muda regras do setor elétrico, com abertura do mercado livre e nova tarifa social",
+ "tldr": [
+  "Consumidores de baixa tensão passam a poder escolher de quem comprar energia: comércio e indústria a partir de 01/08/2026 e os demais a partir de 01/12/2027. Também muda a tarifa social e a divisão de encargos da conta de luz.",
+  "Consumidores de energia elétrica, famílias de baixa renda, distribuidoras e comercializadoras de energia e a ANEEL, agência que regula o setor.",
+  "Aprovada pela Câmara em 17/09/2025 com mudanças. Virou a Lei 15.235/2025, publicada no Diário Oficial em 09/10/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T20:39:30Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2515300",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2931807",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 9.427, de 1996",
+  "Lei nº 10.438, de 2002"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "20df0c7d303e2bf2",
+ "hash_tramitacao": "45ad51d1372519f5",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "O setor elétrico reúne usinas, distribuidoras e consumidores. A Aneel, agência federal, regula e fiscaliza o setor, e parte dos custos é dividida entre os consumidores por encargos embutidos na conta de luz.",
+  "na_pratica": [
+   "Consumidores de baixa tensão podem escolher de quem comprar energia: indústrias e comércios a partir de 1º de agosto de 2026, e os demais a partir de 1º de dezembro de 2027.",
+   "As distribuidoras devem separar, até 1º de julho de 2026, a venda de energia do serviço de distribuição.",
+   "Consumidores do mercado livre pagam, por encargo na conta, o custo do fornecedor de emergência que atende quem fica sem fornecedor.",
+   "Sobras ou faltas de energia das distribuidoras causadas pela saída de clientes passam a ser divididas entre todos os consumidores, conforme o consumo."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a exposição de motivos, o mercado livre de energia, hoje limitado a consumidores de média e alta tensão, trata os consumidores de forma desigual e limita a concorrência. O Poder Executivo afirma que o texto abre esse mercado com prazos definidos e divide os encargos de forma mais equilibrada, incluindo os consumidores livres. Também cita uma nova tarifa social, que garante gratuidade de até 80 kWh por mês às famílias beneficiárias.",
+  "depende_de": "A maior parte vale desde a publicação; algumas partes valem depois de um prazo ou em 1º de janeiro de 2026, e o governo deve regulamentar o fornecedor de emergência até 1º de fevereiro de 2026.",
+  "gerado_em": "2026-12-04T20:42:48Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

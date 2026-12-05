@@ -1,0 +1,47 @@
+{
+ "id": 2640024,
+ "titulo": "Cria prazos máximos de atendimento no SUS e voucher para a rede privada quando eles forem descumpridos",
+ "tldr": [
+  "O Ministério da Saúde fixará prazos para consultas, exames e cirurgias. Vencido o prazo, o paciente recebe voucher para atendimento gratuito na rede privada ou pede reembolso. Exames privados passam a valer no SUS.",
+  "Usuários do SUS, gestores da União, estados e municípios e estabelecimentos privados de saúde.",
+  "Aguarda a escolha de relator na Comissão de Saúde da Câmara, que recebeu o projeto em 03/11/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T19:56:08Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2640024",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3163227",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "63e53ec9439a2e60",
+ "hash_tramitacao": "91d37f93cdeaf236",
+ "tentativa": 2,
+ "entenda": {
+  "contexto": "O SUS organiza as filas de consultas, exames e cirurgias por sistemas de regulação, mantidos pelos gestores públicos. Instituições privadas podem atender pelo SUS de forma complementar, por contrato ou convênio.",
+  "na_pratica": [
+   "O Ministério da Saúde passa a ter de fixar prazos máximos para consultas, exames e cirurgias eletivas, contados do registro do pedido; estados e municípios podem fixar prazos menores.",
+   "O paciente passa a poder saber o protocolo, a classificação de risco, a posição na fila quando possível e o prazo máximo do seu caso; os gestores devem publicar dados das filas.",
+   "O SUS fica proibido de exigir a repetição de exames feitos na rede privada, salvo dúvida sobre autenticidade, perda de validade ou necessidade clínica justificada.",
+   "Vencido o prazo, o gestor deve dar em até 7 dias um voucher para atendimento gratuito em clínica privada; sem voucher, o paciente pode pagar e pedir reembolso."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, milhões de brasileiros enfrentam longas filas no SUS e muitos repetem exames só porque foram feitos na rede privada. O autor afirma que o texto cria uma sequência de garantias: prazos, transparência das filas, aproveitamento de exames particulares, voucher e, por último, reembolso. Segundo ele, o paciente não deve arcar sozinho com a demora do Estado, e a proposta junta ideias de outros dois projetos em análise na Câmara.",
+  "depende_de": "Entra em vigor na publicação; o Poder Executivo tem cento e oitenta dias para regulamentar. O voucher é pago pelo ente responsável pelo serviço, mas o texto não indica a fonte dos recursos.",
+  "gerado_em": "2026-12-04T19:59:10Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

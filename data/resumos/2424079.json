@@ -1,0 +1,48 @@
+{
+ "id": 2424079,
+ "titulo": "Reduz por etapas o benefício de impostos do programa de apoio ao setor de eventos até 2026",
+ "tldr": [
+  "O texto original troca a isenção do Perse, programa criado na pandemia, por cortes menores de impostos até 2026, limita os setores beneficiados e permite que empresas regularizem benefício usado indevidamente sem pagar multas.",
+  "Empresas do setor de eventos, como hotéis, bares, restaurantes, casas de festas e produtoras de espetáculos, e a Receita Federal.",
+  "Virou a Lei 14.859/2024, publicada em 23/05/2024, depois de aprovação na Câmara em 23/04/2024 e no Senado."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T20:58:53Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2424079",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2401666",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 14.148, de 2021",
+  "Lei nº 11.771, de 2008"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "f4a9fb4292f55eff",
+ "hash_tramitacao": "a64834d5541ba360",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "O Perse é um programa criado na pandemia que reduziu tributos federais sobre o lucro e o faturamento de empresas do setor de eventos, como hotéis, produtoras, casas de festas, bares e restaurantes.",
+  "na_pratica": [
+   "A redução de PIS, Cofins e CSLL cai para 45% de abril a dezembro de 2024, 40% em 2025 e 25% em 2026.",
+   "A redução do Imposto de Renda das empresas é de 100% em 2024, 40% em 2025 e 25% em 2026; empresas tributadas pelo lucro real ou arbitrado ficam de fora.",
+   "Bares e restaurantes só usam o benefício se estavam regulares no Cadastur em 18 de março de 2022, e toda empresa precisa de habilitação prévia na Receita Federal.",
+   "Quem usou o benefício indevidamente pode se regularizar em até 90 dias após a regulamentação, pagando os tributos com juros e sem multas."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o Perse zerou PIS, Cofins, CSLL e Imposto de Renda do setor de eventos por 60 meses, e uma medida provisória de 2023 acabou com o benefício em etapas. Os autores afirmam que o texto faz a volta dos tributos de forma mais gradual, até a cobrança plena em 2027. Eles argumentam que concentrar o benefício em atividades mais ligadas a eventos torna o gasto mais eficiente.",
+  "depende_de": "Entra em vigor na data de publicação; a Receita Federal pode disciplinar a aplicação.",
+  "gerado_em": "2026-12-04T21:02:30Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

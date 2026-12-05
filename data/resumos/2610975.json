@@ -1,0 +1,49 @@
+{
+ "id": 2610975,
+ "titulo": "Obriga registro de todo frete rodoviário em código eletrônico e pune quem paga abaixo do piso mínimo",
+ "tldr": [
+  "Todo transporte rodoviário de cargas precisa de um código prévio (CIOT), negado se o frete ficar abaixo do piso. Quem paga menos pode ter o registro suspenso ou cancelado e multas de R$ 1.000.000,00 a R$ 10.000.000,00.",
+  "Empresas transportadoras de cargas, contratantes de frete e anunciantes de fretes; caminhoneiros autônomos ficam fora da suspensão e do cancelamento.",
+  "Aprovada com mudanças pela Câmara em 17/06/2026 e pelo Senado em 14/07/2026. Virou a Lei 15.485/2026, publicada em 06/08/2026, com vetos parciais."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T20:00:38Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2610975",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3102087",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.703, de 2018",
+  "Lei nº 11.442, de 2007",
+  "Lei nº 10.233, de 2001"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "1babaac082382784",
+ "hash_tramitacao": "aaa06da7d84e0de2",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "A Política Nacional de Pisos Mínimos do Transporte Rodoviário de Cargas fixa o valor mínimo do frete pago aos transportadores. A Agência Nacional de Transportes Terrestres (ANTT) define os pisos e fiscaliza.",
+  "na_pratica": [
+   "Toda operação de transporte de carga deve ser registrada antes num código identificador, com valor do frete e piso aplicável; a ANTT bloqueia o código se o valor ficar abaixo do piso.",
+   "Empresas transportadoras com mais de três autuações em seis meses por frete abaixo do piso podem ter o registro suspenso de cinco a trinta dias; caminhoneiros autônomos ficam de fora.",
+   "Na reincidência em doze meses, o registro pode ser suspenso de quinze a quarenta e cinco dias e, se repetir, cancelado com proibição de atuar por até dois anos.",
+   "Contratantes que pagam frete abaixo do piso de forma reiterada levam multa de R$ 1.000.000,00 a R$ 10.000.000,00 por operação; quem não registra o código paga R$ 10.500,00."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a exposição de motivos, persiste a contratação de fretes abaixo do piso, o que prejudica quem cumpre a regra e os caminhoneiros autônomos. O Poder Executivo afirma que penas escalonadas e o código vinculado ao documento fiscal eletrônico do transporte permitem fiscalizar em tempo real. Ele cita o risco de paralisações de caminhoneiros e a alta dos combustíveis.",
+  "depende_de": "A ANTT devia regulamentar em sete dias, e o registro do código só é obrigatório a partir de data fixada pela agência; a medida virou lei com vetos parciais.",
+  "gerado_em": "2026-12-04T20:04:04Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

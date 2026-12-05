@@ -1,0 +1,47 @@
+{
+ "id": 2638462,
+ "titulo": "Cria política para levar consultas e exames especializados do SUS a cidades menores",
+ "tldr": [
+  "Cria o Programa Médico Perto de Casa, com equipes itinerantes, consórcios de municípios, telemedicina e uso de Santas Casas. Cria também um cadastro de demandas e um índice de atendimento local.",
+  "Pacientes do SUS em municípios de pequeno e médio porte, prefeituras, consórcios de saúde, Santas Casas, hospitais filantrópicos e o Ministério da Saúde.",
+  "Aguarda a escolha de relator na Comissão de Saúde da Câmara desde 04/09/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T20:06:00Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2638462",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3159822",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 11.107, de 2005"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "4554c19ca8649e39",
+ "hash_tramitacao": "7e513a413c8338a6",
+ "tentativa": 2,
+ "entenda": {
+  "contexto": "No SUS, a média e alta complexidade são as consultas com especialistas, os exames e as cirurgias que vão além do posto de saúde. Muitos pacientes do interior precisam viajar a hospitais de referência nas cidades maiores para ter esse atendimento.",
+  "na_pratica": [
+   "O Ministério da Saúde passa a ter um programa, o Médico Perto de Casa, que leva consultas, exames e acompanhamento especializado a municípios de pequeno e médio porte.",
+   "Os municípios participantes devem informar todo ano quantos pacientes transportam, o tempo de espera, os custos de transporte e as especialidades mais procuradas.",
+   "Santas Casas e hospitais filantrópicos podem ser habilitados como centros regionais e receber recursos para leitos, equipamentos, profissionais e cirurgias eletivas.",
+   "O Ministério da Saúde deve publicar todo ano um índice que mede quanto de cada município resolve o atendimento dentro do próprio município."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o atendimento especializado se concentra em hospitais dos grandes centros, o que causa superlotação, filas e gastos altos com transporte de pacientes. O autor afirma que muitos procedimentos poderiam ser feitos em Santas Casas e hospitais filantrópicos do interior, que teriam estrutura ociosa. Segundo ele, a proposta aproxima o atendimento da população e usa melhor o dinheiro público.",
+  "depende_de": "O Poder Executivo deve regulamentar a lei em 180 dias; as despesas saem do orçamento já previsto, sem indicação de fonte nova, e os incentivos da União são opcionais.",
+  "gerado_em": "2026-12-04T20:09:00Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

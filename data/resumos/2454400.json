@@ -1,0 +1,50 @@
+{
+ "id": 2454400,
+ "titulo": "Cria programa para renegociar as dívidas dos estados e do Distrito Federal com a União",
+ "tldr": [
+  "Estados podem quitar parte da dívida entregando bens, empresas e créditos e parcelar o restante em até 360 meses. Também cria um fundo federal para repartir recursos entre os estados.",
+  "Estados e Distrito Federal que têm dívidas com a União e a própria União.",
+  "Virou a Lei Complementar 212/2025 em 13/01/2025, com vetos parciais. O Congresso derrubou os vetos e promulgou as partes vetadas."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "justificacao_senado",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T20:39:30Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2454400",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2467860",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Constituição Federal",
+  "Lei Complementar nº 101, de 2000",
+  "Lei Complementar nº 206, de 2024"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "07917b2c8dbdcb62",
+ "hash_tramitacao": "ad40dc27ce880769",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "Estados e o Distrito Federal têm dívidas antigas com a União, refinanciadas por várias leis. O Propag é um programa de adesão voluntária para renegociar essas dívidas, com a União como credora.",
+  "na_pratica": [
+   "Estados com dívidas com a União podem aderir ao Propag em até 120 dias após a publicação da lei.",
+   "Ao aderir, o estado pode abater a dívida com dinheiro, participações em empresas estaduais, imóveis, créditos ou parte da dívida ativa, esta limitada a 10% do total devido.",
+   "O saldo que restar é refinanciado em até 360 parcelas mensais.",
+   "É criado um Fundo de Equalização Federativa para repassar recursos aos estados."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, alguns estados estão muito endividados com a União, e juros e correção fizeram as dívidas crescer até a inadimplência. O autor afirma que o programa permite reduzir o saldo entregando bens e créditos e dá desconto nos juros conforme o esforço de pagamento. Segundo ele, o fundo de equalização equilibra a situação com estados menos endividados, e os optantes terão de limitar o crescimento de suas despesas.",
+  "depende_de": "Entra em vigor na publicação; várias regras, como solução de conflitos sobre bens, dependem de regulamento, e algumas transferências exigem lei específica da União e do estado.",
+  "gerado_em": "2026-12-04T20:42:48Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

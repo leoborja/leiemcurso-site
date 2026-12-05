@@ -1,0 +1,46 @@
+{
+ "id": 2602687,
+ "titulo": "Cria regras de transparência para emendas parlamentares e um painel público nacional para acompanhá-las",
+ "tldr": [
+  "Cada emenda, dinheiro do orçamento da União indicado por deputados e senadores, ganha identificação eletrônica e é acompanhada em painel público. Usar o dinheiro para outro fim vira improbidade.",
+  "Parlamentares, órgãos públicos e entidades que recebem e executam recursos de emendas ao orçamento da União.",
+  "Chegou à Comissão de Administração e Serviço Público da Câmara em 13/10/2026 e aguarda a escolha de um relator."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T20:01:04Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2602687",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3082357",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "4116163363167dd5",
+ "hash_tramitacao": "a48b55f12ef45564",
+ "tentativa": 2,
+ "entenda": {
+  "contexto": "Emendas parlamentares são indicações de deputados e senadores que destinam parte do dinheiro do orçamento da União a obras, serviços ou entidades.",
+  "na_pratica": [
+   "Cada emenda parlamentar passa a ter uma identificação eletrônica única, para acompanhar em tempo real a execução da obra ou serviço e o uso do dinheiro.",
+   "Fica criado um Painel Público Nacional de Emendas, de acesso livre a qualquer pessoa.",
+   "Quem usar o dinheiro de emenda para finalidade diferente da prevista comete ato de improbidade administrativa qualificada."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o volume de dinheiro de emendas cresceu e não existe um sistema nacional padronizado e fácil de consultar, o que, segundo o autor, dificulta a fiscalização e pode favorecer desvios. Ele afirma que a identificação única e o painel público permitem que cidadãos e órgãos de controle acompanhem o destino dos recursos. O autor diz ainda que tratar o desvio como improbidade reforça a responsabilização.",
+  "depende_de": "Entra em vigor na data da publicação; o texto não indica quem cria o painel nem a fonte dos recursos.",
+  "gerado_em": "2026-12-04T20:04:04Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

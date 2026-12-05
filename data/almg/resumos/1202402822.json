@@ -1,0 +1,42 @@
+{
+ "id": 1202402822,
+ "titulo": "Tira do uso de rodovia um trecho da LMG-857 e autoriza sua doação ao município de Itamogi",
+ "tldr": [
+  "O trecho da rodovia entre o km 8,3 e o km 9,8 deixa de ser bem de uso público estadual. O Estado fica autorizado a doá-lo a Itamogi para virar via urbana, e a área volta ao Estado se isso não ocorrer em cinco anos.",
+  "Município de Itamogi, moradores que usam o trecho e o Estado de Minas Gerais.",
+  "Virou a Lei 25.596/2025, sancionada pelo Governador em 05/12/2025. Antes, o Plenário aprovou o texto com uma emenda em 1º turno e depois em 2º turno."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T21:29:26Z",
+ "revisado": false,
+ "url_fonte": "https://www.almg.gov.br/projetos-de-lei/PL/2822/2024",
+ "url_inteiro_teor": "https://www.almg.gov.br/atividade-parlamentar/projetos-de-lei/texto/?tipo=PL&num=2822&ano=2024",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "ad90700d00da33ce",
+ "hash_tramitacao": "23a5c9a2d79a2f84",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "A LMG-857 é uma rodovia estadual. Desafetar um trecho significa tirar dele a condição de estrada pública estadual, o que permite transferi-lo a outro dono, neste caso a Prefeitura de Itamogi.",
+  "na_pratica": [
+   "O trecho da rodovia LMG-857 entre o km 8,3 e o km 9,8 deixa de ser estrada estadual.",
+   "O governo de Minas fica autorizado a doar a área desse trecho à Prefeitura de Itamogi, e ela passa a fazer parte da área urbana da cidade.",
+   "A prefeitura deve usar a área como rua urbana; se não fizer isso em cinco anos da publicação da lei, a área volta ao Estado."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o trecho da rodovia já virou, na prática, rua da cidade e precisa de obras e cuidados do município. O autor afirma que a prefeitura quer assumir a responsabilidade pelo trecho para mantê-lo em boas condições e atender a população, e que a transferência permite isso.",
+  "depende_de": "A lei entra em vigor na publicação; a doação depende de o Poder Executivo usar a autorização. O texto aprovado recebeu uma emenda cujo conteúdo não aparece nas fontes.",
+  "gerado_em": "2026-12-04T21:32:06Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

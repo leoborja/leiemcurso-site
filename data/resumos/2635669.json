@@ -1,0 +1,46 @@
+{
+ "id": 2635669,
+ "titulo": "Permite ao juiz requisitar dados de bancos e outras entidades para pagar indenizações coletivas a consumidores",
+ "tldr": [
+  "Em ações coletivas de consumo, o juiz poderá pedir dados a bancos, empresas de cartão e órgãos públicos para identificar os lesados. Sempre que possível, o dinheiro irá direto a eles, e não a um fundo público como prevê a lei hoje.",
+  "Consumidores lesados em ações coletivas, juízes, bancos, empresas de pagamento e de cartão e órgãos públicos que tenham dados dos consumidores.",
+  "Aguarda parecer do relator na Comissão de Defesa do Consumidor da Câmara. O prazo para emendas terminou em 14/10/2026 sem nenhuma emenda."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T20:00:38Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2635669",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3154270",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.078, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "ceb67e6f65f92f84",
+ "hash_tramitacao": "a566a7bcc01d3a83",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "Em ações coletivas de consumo, a Justiça condena uma empresa a indenizar muitos consumidores. Se poucos lesados aparecem em um ano, entidades autorizadas cobram a indenização, que vai para um fundo público de reparação de danos coletivos; isso se chama reparação fluida.",
+  "na_pratica": [
+   "Juízes passam a poder requisitar dados de bancos, administradoras de cartão, empresas de pagamento e órgãos públicos para identificar consumidores lesados.",
+   "Esses dados devem respeitar as regras de proteção de dados pessoais e de sigilo.",
+   "Sempre que possível, o dinheiro da indenização vai direto aos consumidores identificados, conforme os critérios da sentença."
+  ],
+  "hoje": "Se em um ano poucos consumidores pedem a indenização, entidades autorizadas podem cobrá-la, e o valor vai para um fundo público de reparação de danos coletivos.",
+  "segundo_o_autor": "Segundo a justificação, a baixa procura pelas indenizações coletivas vem da dificuldade de identificar os consumidores lesados, e não da falta de dano. O autor afirma que instituições financeiras e de pagamento têm dados que permitem encontrá-los. Ele cita decisão recente do Superior Tribunal de Justiça que admitiu esse tipo de requisição e diz que a lei dá mais segurança a juízes.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-04T20:04:04Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

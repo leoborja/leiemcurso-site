@@ -1,0 +1,43 @@
+{
+ "id": 2599572,
+ "titulo": "Cria sistema nacional online com dados sobre a atuação e os recursos das polícias",
+ "tldr": [
+  "O Ministério da Justiça passa a manter um sistema com dados de efetivo, treinamento, ocorrências, armas e mortes em ações policiais. Uma parte dos dados fica aberta ao público, sem identificar pessoas.",
+  "Polícias da União, dos estados, do Distrito Federal e dos municípios, o Ministério da Justiça e órgãos de controle.",
+  "Aprovado com mudanças na Comissão de Segurança Pública em 17/11/2026. Aguarda relator na Comissão de Finanças e Tributação, onde chegou em 19/11/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T18:57:47Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2599572",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3072491",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "d55e25ca47240a8d",
+ "hash_tramitacao": "20fc0c9488982da3",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "O Sistema Único de Segurança Pública, criado por lei de 2018, integra as polícias da União, dos estados e dos municípios. O projeto cria dentro dele uma base nacional de dados sobre as polícias, administrada pelo Ministério da Justiça e Segurança Pública.",
+  "na_pratica": [
+   "As polícias de todo o país passam a ter de enviar dados sobre efetivo, treinamento, ocorrências, crimes esclarecidos, armas, munições, viaturas e casos de lesão ou morte.",
+   "A população terá acesso a dados consolidados e sem identificação; Ministério Público, tribunais de contas e defensorias terão acesso ampliado.",
+   "Relatórios anuais das polícias devem ser publicados até 31 de março do ano seguinte, e o Ministério publica auditoria a cada semestre.",
+   "Corporações e agentes que omitirem ou falsificarem dados de propósito respondem nas esferas administrativa, civil e penal."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o país não tem um banco de dados unificado sobre as atividades das polícias, o que dificulta o planejamento e a avaliação dos resultados. O autor afirma que reunir as informações numa plataforma única, com proteção de dados sigilosos, permite uma gestão baseada em indicadores e cooperação entre os entes. Ele argumenta que a medida segue a lógica de integração das polícias prevista no Sistema Único de Segurança Pública.",
+  "depende_de": "Depende de regulamentação do Poder Executivo em até 180 dias, que fixará cronograma de implantação; o texto não indica a fonte dos recursos.",
+  "gerado_em": "2026-12-04T19:00:58Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

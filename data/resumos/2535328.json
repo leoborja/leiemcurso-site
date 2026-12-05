@@ -1,0 +1,49 @@
+{
+ "id": 2535328,
+ "titulo": "Limita os gastos da conta de subsídios do setor elétrico e muda regras de leilões de energia e do gás da União",
+ "tldr": [
+  "Fixa um teto, pelo orçamento de 2026, para a CDE, conta que banca subsídios na conta de luz, com excedente pago por parte dos beneficiários; prevê leilão de até 3.000 MW de hidrelétricas de até 50 MW.",
+  "Consumidores de energia, beneficiários da CDE, geradores de energia, a Pré-Sal Petróleo S.A. e a Petrobras.",
+  "Virou a Lei 15.269/2025, com veto parcial, publicada em 25/11/2025, após aprovação na Câmara em 30/10/2025 em texto modificado pelo Congresso."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T20:34:35Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2535328",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2959261",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 10.438, de 2002",
+  "Lei nº 14.182, de 2021",
+  "Lei nº 9.478, de 1997"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "e7bb48c5b2483ae5",
+ "hash_tramitacao": "26eea324a003e204",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "A Conta de Desenvolvimento Energético (CDE) é um fundo do setor elétrico que, segundo a exposição de motivos, paga diversas políticas públicas da área com dinheiro repassado às contas de luz.",
+  "na_pratica": [
+   "A arrecadação da CDE fica limitada ao valor do orçamento da conta para 2026. Se faltar dinheiro, os beneficiários da conta pagam um novo encargo, proporcional ao benefício.",
+   "Ficam fora desse encargo, entre outros, o programa de levar luz a todo o país e a tarifa social para famílias de baixa renda.",
+   "O governo deve contratar por leilão até 3.000 MW de hidrelétricas de até 50 MW, em três etapas, com fornecimento a partir de 2032, 2033 e 2034.",
+   "A Pré-Sal Petróleo S.A. pode firmar contratos para transportar e processar o gás da União, e o conselho de política energética define regras e preço de acesso."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a exposição de motivos, a derrubada de vetos à lei das eólicas no mar obrigou a contratação de usinas térmicas e outras fontes, com custos extras de até R$ 35 bilhões por ano. O Poder Executivo afirma que trocar as térmicas por hidrelétricas menores, contratadas por leilão, e limitar o valor da CDE reduz o peso dos subsídios nas contas de luz. Também afirma que as medidas não afetam o orçamento público.",
+  "depende_de": "O limite da CDE vale a partir de 1º de janeiro de 2026 e o novo encargo é cobrado em etapas: 50% em 2027 e 100% a partir de 2028. O restante vale desde a publicação.",
+  "gerado_em": "2026-12-04T20:37:52Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

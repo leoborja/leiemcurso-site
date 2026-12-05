@@ -1,0 +1,43 @@
+{
+ "id": 2376027,
+ "titulo": "Proíbe cobrar bandeira tarifária de energia em estados que produzem mais energia renovável do que consomem",
+ "tldr": [
+  "Estados que, durante o ano, gerarem mais energia elétrica renovável do que consomem deixam de pagar o valor extra cobrado pelo sistema de bandeiras tarifárias na conta de luz.",
+  "Consumidores de energia elétrica em estados superavitários em geração de energia renovável.",
+  "Aguarda parecer na Comissão de Defesa do Consumidor da Câmara desde 28/04/2026, após parecer do relator pela aprovação em 24/11/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-05T12:58:50Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2376027",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2306995",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "d63a275e79aad74f",
+ "hash_tramitacao": "8cab6b897e330ba4",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O sistema de bandeiras tarifárias, em vigor desde 2015, cobra um valor extra na conta de luz quando o custo de geração de energia sobe, repassando esse custo ao consumidor de forma mais imediata.",
+  "na_pratica": [
+   "Consumidores de estados que produzem, em um ano, mais energia renovável do que consomem deixam de pagar o valor das bandeiras tarifárias amarela ou vermelha.",
+   "A Aneel deve regulamentar os critérios para definir quando um estado é considerado superavitário em energia renovável."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o sistema de bandeiras tarifárias sinaliza ao consumidor o custo real da geração de energia e evita que ele pague esse aumento só depois, já com juros da taxa Selic. O autor afirma que não é razoável cobrar esse custo extra de consumidores de um estado que já produz energia renovável suficiente para seu próprio consumo, já que o aumento de custo ocorreria por geração em outras regiões.",
+  "depende_de": "Entra em vigor sessenta dias após a publicação; os critérios de estado superavitário dependem de regulamentação da Aneel.",
+  "gerado_em": "2026-12-05T12:58:50Z",
+  "versao": "2026-12-04.3",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

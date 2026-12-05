@@ -1,0 +1,49 @@
+{
+ "id": 582036,
+ "titulo": "Define novas regras para as custas de processos na Justiça Federal e cria fundo especial do setor",
+ "tldr": [
+  "Substitui a lei de 1996 sobre as taxas pagas para processar na Justiça Federal, com novas regras de cobrança, isenções e valores. Também cria o Fejufe, Fundo Especial da Justiça Federal.",
+  "Quem entra com ação ou recorre na Justiça Federal, os órgãos isentos das custas e a própria Justiça Federal.",
+  "Virou a Lei 15.498/2026, publicada em 04/09/2026 com vetos parciais. A Câmara tinha aprovado a versão do Senado em 12/08/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T20:05:35Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=582036",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1103080",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 9.289, de 1996",
+  "Lei nº 1.060",
+  "Lei nº 8.112, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "22aa877882321584",
+ "hash_tramitacao": "32a9010968e02b36",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "Custas judiciais são taxas pagas por quem entra com uma ação ou recurso na Justiça Federal. A nova ementa indica que a lei também cria o Fundo Especial da Justiça Federal (Fejufe) e substitui a lei de custas de 1996.",
+  "na_pratica": [
+   "Quem entra com ação na Justiça Federal paga metade das custas no início e a outra metade se recorrer, segundo o texto original.",
+   "Ficam isentos governos, autarquias, quem prova não ter recursos, Ministério Público, Defensoria Pública, autores de ações populares e coletivas e a OAB na defesa de suas prerrogativas.",
+   "Habeas corpus, habeas data e certidões de distribuição para defesa de direitos ficam sem custas; nos embargos à execução, quem perde paga ao final.",
+   "Depósitos judiciais em dinheiro vão para a Caixa ou outro banco oficial, com rendimento da poupança, e os de moeda estrangeira para o Banco do Brasil."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, com o fim da UFIR, índice usado para corrigir valores, em 2000, as custas da Justiça Federal ficaram congeladas e passaram a não cobrir nem o custo de cobrá-las. O autor afirma que uma nova lei completa resolve isso e mantém o pagamento em duas metades para desestimular recursos só para atrasar o processo. Ele diz ainda que a Defensoria e a OAB foram incluídas entre os isentos e que o pagamento deixa de ser exclusivo da Caixa.",
+  "depende_de": "O texto original previa vigência na publicação; a versão final virou a Lei 15.498/2026, com vetos parciais, e pode ser diferente do texto descrito.",
+  "gerado_em": "2026-12-04T20:09:00Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

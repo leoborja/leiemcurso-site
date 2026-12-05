@@ -1,0 +1,43 @@
+{
+ "id": 2641248,
+ "titulo": "Cria programa para automatizar passagens, diárias e hospedagem de pacientes do SUS tratados em outra cidade",
+ "tldr": [
+  "Gestores do SUS teriam de usar sistemas automatizados no Tratamento Fora do Domicílio, com prazo de 48 horas em casos eletivos, 24 horas em prioritários e liberação imediata em urgências.",
+  "Pacientes do SUS que precisam se tratar em outra cidade, gestores do SUS e o Ministério da Saúde.",
+  "Tramita junto com o projeto 2622/2025 (apensado) na Comissão de Saúde da Câmara, que recebeu o texto em 19/11/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T19:17:40Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2641248",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3165146",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "7f180bf9d4476598",
+ "hash_tramitacao": "accb555fd87bbc19",
+ "tentativa": 2,
+ "entenda": {
+  "contexto": "O Tratamento Fora do Domicílio é o deslocamento de pacientes do SUS para tratar em outra cidade, com passagens, diárias e hospedagem pagas pelo sistema público de saúde.",
+  "na_pratica": [
+   "Os gestores do SUS passam a ter de usar sistemas automáticos para analisar pedidos e liberar passagens, diárias e hospedagem, com análise manual só em casos excepcionais.",
+   "O pedido deve ser respondido em até 48 horas em casos eletivos, 24 horas em casos prioritários e na hora em urgências comprovadas.",
+   "Se o prazo não for cumprido, o gestor pode ser responsabilizado e o benefício pode ser pago diretamente ao paciente, por passagem emitida, pagamento da hospedagem ou transferência de dinheiro.",
+   "O Ministério da Saúde deve regulamentar o programa e publicar dados como tempo médio de autorização e pedidos pendentes."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a liberação de passagens e hospedagem depende de processos manuais, e pacientes esperam dias ou semanas, o que pode piorar seu estado de saúde. O autor afirma que automatizar o fluxo e fixar prazos reduz a espera e dá previsibilidade, sem criar novo benefício. Ele cita a Amazônia Legal como região onde o tratamento fora da cidade é mais necessário.",
+  "depende_de": "Entra em vigor na publicação, com regulamentação em 90 dias; o texto diz que não cria novo benefício e não indica fonte de recursos para os sistemas.",
+  "gerado_em": "2026-12-04T19:20:22Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

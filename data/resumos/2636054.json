@@ -1,0 +1,48 @@
+{
+ "id": 2636054,
+ "titulo": "Cria programa para acelerar a chegada de novos remédios, exames e tecnologias de saúde ao SUS nas regiões",
+ "tldr": [
+  "Cria um programa com comitê gestor, um fundo próprio, um caminho mais rápido de análise para tecnologias consideradas prioritárias, centros regionais de diagnóstico e um painel público com dados por região.",
+  "Usuários do SUS, Ministério da Saúde, Anvisa, a comissão que decide o que entra no SUS, estados, municípios e empresas que vendem para o SUS.",
+  "Aguarda a escolha de relator na Comissão de Saúde da Câmara, onde chegou em 04/09/2026. Depois deve passar pelas comissões de Finanças e Tributação e de Constituição e Justiça."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T20:10:19Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2636054",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3154785",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 9.782, de 1999",
+  "Lei nº 14.133, de 2021"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "4190e5cce9b1877b",
+ "hash_tramitacao": "d92d85dff61b6c76",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "O texto trata da forma como o SUS passa a oferecer novos remédios, vacinas, exames e procedimentos. Hoje essa decisão é tomada pelo Ministério da Saúde, com o apoio de uma comissão técnica chamada Conitec, e os produtos precisam de registro na Anvisa.",
+  "na_pratica": [
+   "O Ministério da Saúde passa a coordenar um programa para acelerar a chegada de tecnologias consideradas prioritárias ao SUS nas diferentes regiões do país.",
+   "Um comitê com representantes do Ministério da Saúde, da Conitec, da Anvisa, dos estados, dos municípios e da sociedade civil escolhe as tecnologias prioritárias.",
+   "O texto cria um fundo para o programa e um painel público na internet, ligado ao DataSUS, com dados de cada região.",
+   "O texto também exige uma avaliação de impacto na igualdade de acesso entre regiões e grupos antes de contratações do programa."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a lei atual dá 180 dias, prorrogáveis por 90, para o SUS analisar uma nova tecnologia, mas não prevê caminhos mais rápidos nem atuação regional. O autor cita estudo segundo o qual o prazo foi ultrapassado em 74% das tecnologias avaliadas. Segundo ele, a demora leva os pacientes a recorrer à Justiça, e o programa acelera a oferta e reduz as diferenças entre as regiões.",
+  "depende_de": "O Poder Executivo deve regulamentar a lei em 120 dias, e a implantação será feita por etapas; os repasses só podem ser feitos se houver verba específica no orçamento.",
+  "gerado_em": "2026-12-04T20:13:37Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

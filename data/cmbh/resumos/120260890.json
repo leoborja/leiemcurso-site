@@ -1,0 +1,43 @@
+{
+ "id": 120260890,
+ "titulo": "Muda a base de cálculo de benefícios de servidores da Câmara Municipal e revoga regras do estatuto",
+ "tldr": [
+  "Benefícios em dinheiro calculados sobre o salário de uma tabela antiga passam a usar outra referência salarial, com redução de 41%. Também revoga regras sobre auxílio-funeral e a função de instrutor, com efeito desde 1º/06/2026.",
+  "Servidores da Câmara Municipal de Belo Horizonte.",
+  "Virou a Lei 12.165/2026, publicada em 05/11/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T21:58:40Z",
+ "revisado": false,
+ "url_fonte": "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-proposicoes/projeto-de-lei/890/2026",
+ "url_inteiro_teor": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoVinculado?idDocumento=2c907f769f759d46019f812c19b0071a",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "b661d1eb3ad1d349",
+ "hash_tramitacao": "0878cbe5219db2ec",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "O Estatuto dos Servidores da Câmara Municipal de Belo Horizonte é a lei que define direitos, deveres e adicionais dos funcionários da Câmara, pagos com o orçamento da própria Câmara.",
+  "na_pratica": [
+   "Adicionais calculados como percentual do salário inicial da classe E.1 passam a usar o salário inicial da classe C.2, com redução de 41% sobre esse valor.",
+   "A nova base de cálculo vem da tabela de salários criada pela Lei 12.004, de 2026.",
+   "Saem do Estatuto a previsão da função de instrutor em programas de aperfeiçoamento e uma regra do auxílio-funeral.",
+   "As mudanças valem com efeito retroativo a 1º de junho de 2026."
+  ],
+  "hoje": "Antes, esses adicionais eram calculados sobre o salário inicial da classe E.1, cujo valor era definido por uma lei de 2004 revogada em 2026.",
+  "segundo_o_autor": "Segundo a justificação, a lei que definia o valor de referência da classe E.1 foi revogada pela nova tabela de salários de 2026, e por isso a base de cálculo dos adicionais precisava ser atualizada. O autor afirma que a mudança no auxílio-funeral corrige uma regra difícil de aplicar, ligada à impossibilidade temporária de nomeação para cargo. Ele afirma que as mudanças não aumentam custos e são só ajustes técnicos.",
+  "depende_de": "Entra em vigor na publicação, com efeitos desde 1º de junho de 2026; a análise de custo anexada diz que não há aumento de despesa.",
+  "gerado_em": "2026-12-04T22:01:48Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

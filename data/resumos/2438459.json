@@ -1,0 +1,49 @@
+{
+ "id": 2438459,
+ "titulo": "Cria o comitê que gere o novo imposto sobre consumo e define regras do imposto sobre herança",
+ "tldr": [
+  "Cria o Comitê Gestor do IBS, imposto sobre consumo da reforma tributária, que arrecada e reparte o dinheiro entre estados e municípios e julga recursos. Também define regras nacionais do imposto sobre herança e doações (ITCMD).",
+  "Estados, Distrito Federal, municípios, seus fiscos e procuradorias, contribuintes do IBS e quem recebe herança ou doação.",
+  "Virou a Lei Complementar 227/2026 em 13/01/2026, com vetos parciais, publicada em 14/01/2026. A Câmara pediu correção na ementa em 22/01/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T20:40:01Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2438459",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2433204",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Constituição Federal",
+  "Lei Complementar nº 123, de 2006",
+  "Lei Complementar nº 101, de 2000"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "c2925d6f281c3392",
+ "hash_tramitacao": "1153a55b2c1cb25a",
+ "tentativa": 2,
+ "entenda": {
+  "contexto": "O IBS é o novo imposto sobre bens e serviços criado pela reforma tributária, cobrado por estados, Distrito Federal e municípios. Ele é administrado por um Comitê Gestor formado por esses entes, financiado por parte do que o imposto arrecada.",
+  "na_pratica": [
+   "O Comitê Gestor do IBS passa a existir como entidade pública independente, com sede no Distrito Federal, para editar regulamento único, arrecadar e repartir o imposto.",
+   "O Comitê decide disputas de contribuintes sobre cobranças do IBS na esfera administrativa, com regras de processo próprias.",
+   "A fiscalização e a cobrança seguem com as secretarias de fazenda e procuradorias de estados e municípios, coordenadas pelo Comitê.",
+   "O texto também fixa regras nacionais para o imposto estadual sobre heranças e doações, o ITCMD."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a exposição de motivos, o projeto faz parte da regulamentação da reforma tributária aprovada em 2023, que criou o IBS e previu um comitê para administrá-lo. O texto organiza esse comitê, o processo para contestar cobranças e a divisão do dinheiro entre estados e municípios. Também ajusta outras leis à nova Constituição e trata da transição do ICMS, o imposto estadual que o IBS vai substituir.",
+  "depende_de": "O Comitê é financiado por percentual do que o IBS arrecada para cada ente; várias regras dependem de regulamento do próprio Comitê.",
+  "gerado_em": "2026-12-04T20:42:48Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

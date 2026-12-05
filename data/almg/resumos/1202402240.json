@@ -1,0 +1,43 @@
+{
+ "id": 1202402240,
+ "titulo": "Corrige em 4,5% os salários e aposentadorias dos servidores da Defensoria Pública de Minas Gerais",
+ "tldr": [
+  "Os salários das carreiras e dos cargos de confiança da Defensoria Pública sobem 4,5%, valor que repõe a inflação de fevereiro de 2023 a janeiro de 2024. Os novos valores valem a partir da publicação da lei.",
+  "Servidores da Defensoria Pública de Minas Gerais, além de aposentados e pensionistas com direito à paridade.",
+  "Virou a Lei 24.751/2024, sancionada pelo Governador em 17/05/2024. Foi aprovada com uma emenda no 1º turno, e aprovada em 2º turno e na votação final em 16/05/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T21:44:35Z",
+ "revisado": false,
+ "url_fonte": "https://www.almg.gov.br/projetos-de-lei/PL/2240/2024",
+ "url_inteiro_teor": "https://www.almg.gov.br/atividade-parlamentar/projetos-de-lei/texto/?tipo=PL&num=2240&ano=2024",
+ "inteiro_teor": "cortado",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "864dd94d6ecbc54d",
+ "hash_tramitacao": "b8d04a50ce98246f",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "A Defensoria Pública do Estado oferece advogado de graça a quem não pode pagar. A Constituição prevê uma revisão anual dos salários dos servidores públicos para repor a inflação.",
+  "na_pratica": [
+   "Os salários e as aposentadorias dos servidores da Defensoria Pública de Minas Gerais aumentam 4,5%, a inflação de fevereiro de 2023 a janeiro de 2024.",
+   "O aumento vale para as carreiras de Agente, Técnico e Analista, para os cargos de chefia e assessoria e para o cargo de Ouvidor-Geral, com novas tabelas salariais.",
+   "O aumento também vale para vantagens pessoais dos servidores e não pode ser descontado da Vantagem Temporária Incorporável, um adicional que eles já recebem.",
+   "Entre aposentados e pensionistas, a revisão vale só para quem tem direito a reajuste igual ao dos servidores da ativa."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a revisão repõe o poder de compra perdido pelos servidores com a inflação, e a última reposição foi feita em abril de 2023. O autor afirma que os novos valores valem só a partir da lei, sem pagamento retroativo. Ele cita impacto estimado em 2024 de R$ 1.827.592,37 com servidores da ativa e diz que o gasto está previsto nas leis de orçamento. O texto mostrado é o projeto original; ele foi aprovado com uma emenda que não aparece nas fontes.",
+  "depende_de": "O texto entra em vigor na publicação, e as despesas saem do orçamento da Defensoria Pública.",
+  "gerado_em": "2026-12-04T21:47:10Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

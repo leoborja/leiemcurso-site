@@ -1,0 +1,47 @@
+{
+ "id": 2637476,
+ "titulo": "Inclui novos casos em que o juiz fica proibido de atuar em processos civis e penais",
+ "tldr": [
+  "O juiz fica impedido se recebeu presentes de interessados, aconselhou uma parte ou ajudou a pagar a causa. Também se a parte é cliente de escritório de parente seu, até 5 anos após o fim do vínculo, inclusive em ações penais.",
+  "Juízes e partes em processos civis e criminais.",
+  "Tramita junto (apensado) com o PL 4264/2023 na Comissão de Constituição e Justiça e de Cidadania da Câmara desde 06/11/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T19:46:33Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2637476",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3157721",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.105, de 2015",
+  "Decreto-Lei nº 3.689, de 1941"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "40c0eb5fe7e38522",
+ "hash_tramitacao": "1fc5b4dc07dd5a91",
+ "tentativa": 2,
+ "entenda": {
+  "contexto": "O impedimento é a regra que proíbe um juiz de atuar em um processo por ter ligação com as partes ou com a causa. Nesses casos, outro juiz assume o processo.",
+  "na_pratica": [
+   "No processo criminal, o juiz fica impedido quando uma parte é cliente do escritório de advocacia do cônjuge, companheiro ou parente dele até o terceiro grau, mesmo com outro advogado no caso.",
+   "Esse impedimento continua valendo se a relação com o escritório tiver existido nos 5 anos anteriores à ação, ou, no processo criminal, à investigação ou à denúncia.",
+   "Nos processos civis e criminais, o juiz fica impedido se recebeu presentes de interessados na causa, aconselhou uma das partes sobre o caso ou ajudou a pagar as despesas do processo."
+  ],
+  "hoje": "No processo civil, o juiz já fica impedido quando a parte é cliente do escritório de um parente, mas sem o prazo de 5 anos. No processo criminal, essa regra e a dos presentes não existem.",
+  "segundo_o_autor": "Segundo a justificação, algumas situações geram dúvida sobre a independência do juiz e ainda não são tratadas pela lei como impedimento. O autor afirma que a ligação da parte com o escritório de um familiar do juiz e o recebimento de presentes mostram uma proximidade que não combina com um julgamento imparcial. Segundo ele, o prazo de 5 anos evita que a relação seja encerrada só no papel, e a proposta segue tratados internacionais que garantem o direito a um juiz imparcial.",
+  "depende_de": "Entra em vigor na publicação, sem depender de regulamentação.",
+  "gerado_em": "2026-12-04T19:49:32Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "id": 2638306,
+ "titulo": "Obriga aplicativos de transporte e entrega a mostrar quanto do preço fica com plataforma, motorista e loja",
+ "tldr": [
+  "Antes de confirmar o pedido, o app teria de mostrar o total, a taxa da plataforma, o valor do motorista ou entregador e o da loja. Fica proibido cobrar valor não informado. O histórico fica disponível por 12 meses.",
+  "Consumidores e empresas de aplicativos de transporte individual de passageiros e de entrega de bens.",
+  "Tramita junto (apensado) com o PL 1868/2025 na Comissão de Defesa do Consumidor da Câmara desde 28/10/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T19:55:36Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2638306",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3159321",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.078, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "389bf0de276d3e2a",
+ "hash_tramitacao": "79336c2d3162c3e2",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "O Código de Defesa do Consumidor é a lei que lista os direitos de quem compra produtos e serviços. O projeto trata dos aplicativos de transporte de passageiros e de entrega, que ficam com uma parte do valor pago e repassam o restante ao motorista, ao entregador ou à loja.",
+  "na_pratica": [
+   "Aplicativos de transporte e entrega devem mostrar, antes da confirmação, o valor total, a parte da plataforma, a do motorista ou entregador e a da loja.",
+   "As plataformas ficam proibidas de cobrar qualquer valor não informado antes, mesmo com nomes como taxa de serviço, taxa de conveniência ou ajuste dinâmico.",
+   "Se o preço mudar antes da confirmação, o aplicativo deve recalcular e mostrar a nova divisão; o detalhamento fica no histórico por pelo menos 12 meses e vai no comprovante.",
+   "Quem descumprir fica sujeito às sanções administrativas do Código, a indenização e à devolução em dobro do que cobrou a mais."
+  ],
+  "hoje": "O Código já garante ao consumidor informação clara sobre preço, composição e tributos de produtos e serviços, mas não tem regra específica que obrigue os aplicativos a mostrar como o preço é dividido.",
+  "segundo_o_autor": "Segundo a justificação, o consumidor de aplicativos de transporte e entrega só vê o valor total, sem saber quanto fica com a plataforma, o motorista ou a loja. O autor afirma que colocar essa divisão no Código de Defesa do Consumidor como direito básico permite comparar taxas entre plataformas. Ele cita que uma portaria de 2026 da Secretaria Nacional do Consumidor já trata do tema, mas pode ser revogada a qualquer momento, e diz que uma lei dá mais estabilidade à regra.",
+  "depende_de": "Entra em vigor 180 dias depois de publicada, prazo que, segundo o autor, serve para as plataformas adaptarem seus aplicativos.",
+  "gerado_em": "2026-12-04T19:59:10Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

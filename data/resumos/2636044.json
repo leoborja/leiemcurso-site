@@ -1,0 +1,49 @@
+{
+ "id": 2636044,
+ "titulo": "Proíbe multas e autuações de órgãos federais baseadas só em decisão automática ou inteligência artificial",
+ "tldr": [
+  "Autuações sugeridas por sistemas automáticos precisam de revisão de servidor capacitado. O autuado deve ser avisado antes, com ao menos 15 dias para responder, e é criado um comitê para acompanhar os sistemas.",
+  "Órgãos e agências reguladoras federais que fiscalizam e aplicam multas, e as pessoas e empresas fiscalizadas por eles.",
+  "Tramita junto com o PL 904/2026 (apensado), com prioridade. A publicação foi encaminhada em 28/10/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T20:01:04Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2636044",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3154774",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 9.784, de 1999",
+  "Lei nº 12.527, de 2011",
+  "Lei nº 13.709, de 2018"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "8a18b3a270c61382",
+ "hash_tramitacao": "dd8d8b26ff1928d9",
+ "tentativa": 2,
+ "entenda": {
+  "contexto": "Órgãos federais e agências reguladoras fiscalizam pessoas e empresas e aplicam multas por meio de autos de infração; parte desse trabalho já usa sistemas automáticos e inteligência artificial para cruzar dados.",
+  "na_pratica": [
+   "Órgãos e agências federais ficam proibidos de multar ou abrir processo de punição com base só em decisão automática, sem revisão de um servidor qualificado.",
+   "O servidor revisor deve assinar a decisão e explicar por que mantém, muda ou rejeita a proposta do sistema.",
+   "Antes da autuação, a pessoa ou empresa deve ser avisada e ter pelo menos 15 dias para corrigir ou completar informações, salvo urgência justificada.",
+   "Os órgãos devem guardar por no mínimo cinco anos um registro inalterável de cada decisão assistida por automação, e o interessado pode acessá-lo."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a fiscalização federal, sobretudo a tributária, passou a usar big data e inteligência artificial sem regras gerais que garantam revisão humana. O autor afirma que um veto à lei de proteção de dados retirou a exigência de revisão por pessoa, e que multas são emitidas a partir de cruzamentos de dados sem reanálise. Segundo ele, exigir revisão humana e registros auditáveis deve reduzir disputas na Justiça. O autor cita multas de ofício que variam 'de 75% a 225% sobre o valor do tributo devido'.",
+  "depende_de": "Entra em vigor na publicação; os requisitos de qualificação dos revisores dependem de norma complementar, e parte do texto prevê regras de transição e regulamentação.",
+  "gerado_em": "2026-12-04T20:04:04Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

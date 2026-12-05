@@ -1,0 +1,47 @@
+{
+ "id": 2630220,
+ "titulo": "Cria regras nacionais para fintechs, com rastreamento de operações e combate à lavagem de dinheiro",
+ "tldr": [
+  "Empresas financeiras digitais passam a ter regras conforme o porte e o risco, proibição de contas anônimas, registros de operações por 10 anos e multas de até 20% do faturamento. Cria um sistema de vigilância liderado pelo Banco Central.",
+  "Fintechs e plataformas financeiras digitais, seus clientes, o Banco Central, o COAF, a Receita Federal, a Polícia Federal, o CADE e a ANPD.",
+  "Aguarda parecer do relator na Comissão de Desenvolvimento Econômico. O prazo para emendas terminou em 05/11/2026, com 3 emendas apresentadas."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T19:50:55Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2630220",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3142527",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 4.595, de 1964"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "bb8eff5ab2b5524d",
+ "hash_tramitacao": "8e692635f7052df3",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "Fintechs são empresas que usam tecnologia, como aplicativos e inteligência artificial, para oferecer serviços financeiros como pagamentos, crédito e investimentos. O Banco Central regula e fiscaliza o sistema financeiro.",
+  "na_pratica": [
+   "As fintechs ficam proibidas de abrir ou manter contas digitais anônimas e devem manter registros de operações relevantes por no mínimo 10 anos.",
+   "Fintechs nas faixas de risco definidas pelo Banco Central devem ter sistemas automáticos para detectar sinais de lavagem de dinheiro, como divisão artificial de operações e contas de passagem.",
+   "Fintechs que usam inteligência artificial para crédito ou contra fraudes devem guardar documentação técnica dos modelos, que o Banco Central pode exigir.",
+   "Quem omitir comunicação de operação suspeita ou fraudar o rastreamento pode receber de advertência a multa de até 20% do faturamento bruto anual e cassação da autorização."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a tecnologia financeira avançou mais rápido que as leis, e organizações criminosas passaram a usar contas digitais para lavar dinheiro. O autor afirma que o projeto cria rastreamento inteligente e um sistema de cooperação entre Banco Central, órgão de inteligência financeira, Receita, Polícia Federal e outros, com regras proporcionais ao porte de cada empresa. Ele compara a proposta a práticas da União Europeia, Reino Unido, Singapura e Emirados Árabes Unidos.",
+  "depende_de": "Entra em vigor 1 ano após a publicação; o Poder Executivo deve regulamentar em 180 dias, e o Banco Central define as faixas de risco e os padrões de segurança.",
+  "gerado_em": "2026-12-04T19:54:20Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

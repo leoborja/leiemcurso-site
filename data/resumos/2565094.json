@@ -1,0 +1,47 @@
+{
+ "id": 2565094,
+ "titulo": "Obriga nota fiscal de combustíveis e gás de cozinha a mostrar cada parte que compõe o preço",
+ "tldr": [
+  "Hoje a nota só mostra o valor aproximado dos tributos. Passaria a separar o custo do produtor, do biocombustível, os tributos federais, o ICMS e a margem de distribuidoras e postos, em reais e em percentual.",
+  "Consumidores de combustíveis e de gás de cozinha, além de postos, revendas, distribuidoras, produtores e importadores.",
+  "Tramita com prioridade (urgência) e aguarda a escolha de relator na Comissão de Constituição e Justiça da Câmara. Em 31/08/2026 foi pedida a revisão das comissões que vão analisá-lo."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T20:10:19Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2565094",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3008616",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 12.741, de 2012"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "95fbcff17664cfa1",
+ "hash_tramitacao": "2a752df47c3083f4",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "A Lei 12.741, de 2012, obriga quem vende ao consumidor a informar na nota fiscal o valor aproximado dos impostos federais, estaduais e municipais embutidos no preço.",
+  "na_pratica": [
+   "Postos e revendas de gás de cozinha (GLP) passam a ter de mostrar na nota fiscal, em reais e em percentual, cada parte do preço final do combustível ou do botijão.",
+   "A nota deve separar o valor cobrado pelo produtor ou importador, o custo do etanol ou biodiesel misturado, os tributos federais, o ICMS e a margem da distribuição e da revenda.",
+   "Produtores, importadores e distribuidoras passam a ter de informar essas parcelas nas suas próprias notas de venda, para que o dado chegue até o posto.",
+   "As informações devem aparecer de forma clara e em local fácil de ver na nota fiscal."
+  ],
+  "hoje": "Hoje a nota fiscal de qualquer venda ao consumidor só precisa trazer o valor aproximado do total de tributos, que pode também ser mostrado num painel na loja. Não há obrigação de detalhar custo do produto nem margens.",
+  "segundo_o_autor": "Segundo a justificação, a maioria das pessoas não sabe como se forma o preço na bomba ou no botijão, nem quanto paga em impostos ou em margem de lucro da revenda. O autor afirma que detalhar todas as parcelas na nota permite ao consumidor comparar fornecedores e cobrar a cadeia. Ele diz que quedas de preço no exterior nem sempre chegam ao consumidor, e cita boletim segundo o qual a participação da distribuição e revenda no preço da gasolina passou \"de 16,1% em abril de 2024 para 20,0% em julho de 2025\".",
+  "depende_de": "Entra em vigor 180 dias após publicada; nesse prazo as empresas devem adaptar seus sistemas e o Poder Executivo deve editar a regulamentação.",
+  "gerado_em": "2026-12-04T20:13:37Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

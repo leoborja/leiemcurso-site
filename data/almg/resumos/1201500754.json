@@ -1,0 +1,43 @@
+{
+ "id": 1201500754,
+ "titulo": "Cria a outorga coletiva do direito de uso da água, combinada entre os usuários de uma mesma região",
+ "tldr": [
+  "O projeto original permitia que usuários de água em áreas de conflito negociassem juntos a autorização de uso. Também previa a divisão dos custos de obras como barragens e autorizava parcerias com empresas privadas.",
+  "Usuários de água, como produtores rurais irrigantes, em bacias com disputa pelo uso da água, e o Estado.",
+  "Virou a Lei 24.931/2024, sancionada pelo Governador em 25/07/2024. Em 02/07/2024, o Plenário aprovou o 2º turno na forma de um substitutivo."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T21:44:35Z",
+ "revisado": false,
+ "url_fonte": "https://www.almg.gov.br/projetos-de-lei/PL/754/2015",
+ "url_inteiro_teor": "https://www.almg.gov.br/atividade-parlamentar/projetos-de-lei/texto/?tipo=PL&num=754&ano=2015",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "b826ffba061783c1",
+ "hash_tramitacao": "4734df1673eb6ac1",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "A outorga é a autorização do poder público para alguém usar a água de rios e outras fontes. Em Minas, quem administra isso é o Instituto Mineiro de Gestão das Águas (Igam), segundo a justificação.",
+  "na_pratica": [
+   "Grupos de usuários de água em conflito podem negociar juntos uma divisão do uso e receber uma autorização coletiva, inclusive por meio de uma associação criada por eles.",
+   "Em sub-bacias declaradas área de conflito, onde a procura supera a água disponível, a divisão da água passa a ser negociada.",
+   "Usuários que investirem para aumentar a água disponível podem ter compensação na cobrança pelo uso da água e na outorga.",
+   "Custos de obras de uso comum, como barragens e perímetros de irrigação, são divididos por termo, com advertência, multa, suspensão da outorga ou rescisão para quem não cumprir."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a outorga coletiva e a negociação da água já são usadas pelo Igam e por outros órgãos, mas planos estaduais apontaram a necessidade de regulá-las em lei. O autor afirma que o diálogo entre usuários evita conflitos e que a divisão de custos com punições atrai investimento privado em obras de irrigação. Ele cita que o plano de agricultura irrigada atribuiu a falta de interesse privado à dificuldade de punir usuários que não pagam.",
+  "depende_de": "O texto original entra em vigor na publicação e autoriza parcerias público-privadas para as obras; a lei aprovada foi um substitutivo não incluído nas fontes.",
+  "gerado_em": "2026-12-04T21:47:10Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

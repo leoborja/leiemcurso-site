@@ -1,0 +1,46 @@
+{
+ "id": 2622088,
+ "titulo": "Cria política nacional para reduzir faltas a consultas e exames agendados no SUS",
+ "tldr": [
+  "Prevê, de forma gradual, confirmação prévia dos agendamentos, lembretes, cancelamento simplificado, reaproveitamento de vagas vagas e divulgação dos índices de faltas e do tempo de espera.",
+  "Usuários do SUS e gestores de saúde da União, estados, Distrito Federal e municípios.",
+  "Aguarda a escolha de relator na Comissão de Saúde da Câmara, onde chegou em 13/11/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T19:31:02Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2622088",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3124316",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.080, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "a48337f1d700a093",
+ "hash_tramitacao": "81df9d031695fd4a",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "No SUS, muitos pacientes faltam a consultas, exames e procedimentos já marcados. Os atendimentos são organizados por União, estados e municípios, sob normas do Ministério da Saúde.",
+  "na_pratica": [
+   "Estados e municípios devem adotar aos poucos, conforme sua capacidade, a confirmação prévia de consultas e exames por telefone ou meio digital e o envio de lembretes aos pacientes.",
+   "Os gestores do SUS devem oferecer canais simples para cancelar ou remarcar e listas de encaixe para preencher vagas canceladas ou não confirmadas.",
+   "Os órgãos do SUS devem divulgar dados de faltas, de vagas reaproveitadas e de tempo médio de espera."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, parte das vagas já pagas pelo SUS fica vazia porque pacientes faltam, enquanto outros esperam meses na fila. O autor afirma que confirmação prévia, lembretes, cancelamento fácil e listas de encaixe reduzem o problema com pouco gasto e usando estrutura existente. O autor cita que confirmação por SMS ou telefone leva a 'redução de faltas em até 25%'.",
+  "depende_de": "Depende de regulamentação pelo Poder Executivo federal; a adoção é gradual, conforme a capacidade de cada ente, e o texto não indica a fonte dos recursos.",
+  "gerado_em": "2026-12-04T19:35:06Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

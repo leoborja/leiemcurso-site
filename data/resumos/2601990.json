@@ -1,0 +1,47 @@
+{
+ "id": 2601990,
+ "titulo": "Cria regime de imposto unificado de 5% sobre a receita de clubes esportivos sem fins lucrativos",
+ "tldr": [
+  "Clubes associativos que aderirem passam a pagar quatro tributos federais numa só cobrança de 5% da receita bruta mensal. Para aderir, precisam investir em esportes olímpicos ou paralímpicos e manter contas separadas por esporte.",
+  "Associações esportivas sem fins lucrativos que mantêm equipes de competição, além das Sociedades Anônimas do Futebol, as SAFs.",
+  "A Câmara aprovou uma versão modificada em 13/05/2026, por 421 votos a 3. O texto foi enviado ao Senado em 08/06/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T20:24:51Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2601990",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3080895",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 14.193, de 2021"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "65c3df2946875376",
+ "hash_tramitacao": "ee57a34359ca0bf9",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "Clubes esportivos organizados como associações sem fins lucrativos pagam tributos federais pelo regime geral. Já a Sociedade Anônima do Futebol (SAF), modelo de clube-empresa, paga vários tributos federais numa guia única mensal.",
+  "na_pratica": [
+   "Associações esportivas sem fins lucrativos com equipes de competição podem optar por pagar IRPJ, CSLL, PIS e Cofins juntos, com alíquota de 5% sobre a receita bruta mensal.",
+   "Para aderir, clubes com modalidade principal de alta receita devem investir ao menos 20% das receitas comerciais em esportes olímpicos ou paralímpicos de outras modalidades.",
+   "Clubes poliesportivos sem modalidade principal podem aderir mantendo ao menos 5 modalidades olímpicas ou paralímpicas; todos devem apresentar balanços e contabilidade separada por modalidade.",
+   "Mensalidades de sócios votantes, doações e verbas públicas para o esporte ficam fora da base de cálculo; os tributos sobre consumo IBS e CBS continuam sendo cobrados."
+  ],
+  "hoje": "A SAF paga numa guia única mensal o imposto de renda, a CSLL, o PIS, a Cofins e contribuições sobre a folha; a lei em vigor não prevê regime parecido para associações esportivas.",
+  "segundo_o_autor": "Segundo a justificação, depois da reforma tributária as SAFs seguem com tributação unificada de 5%, enquanto os clubes associativos continuam no regime geral, que o autor considera mais complexo e caro. Segundo ele, o novo regime iguala a situação e condiciona o benefício ao investimento em esportes olímpicos e paralímpicos. O autor compara a apuração ao modelo do Simples Nacional e argumenta que a tecnologia de cobrança e fiscalização já existe.",
+  "depende_de": "Entra em vigor na publicação, mas só produz efeitos quando a CBS e o IBS, novos tributos sobre consumo, estiverem em plena vigência.",
+  "gerado_em": "2026-12-04T20:28:14Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

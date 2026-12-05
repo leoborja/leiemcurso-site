@@ -1,0 +1,48 @@
+{
+ "id": 2405709,
+ "titulo": "Muda a Lei de Licitações em regras de disputa, garantias, compras conjuntas e convênios",
+ "tldr": [
+  "Obras especiais de engenharia acima de R$ 1.500.000,00 passam a ter disputa por proposta sigilosa. Municípios podem aderir a preços registrados por outro município, e convênios com a União ganham regras mais simples.",
+  "Órgãos públicos da União, estados e municípios, empresas que participam de licitações e entidades que firmam convênios com o poder público.",
+  "Virou a Lei 14.770/2023, publicada em 22/12/2023, com vetos parciais. O Congresso rejeitou parte dos vetos em 09/05/2024 e em 17/06/2025, e esses trechos foram promulgados."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "justificacao_senado",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T20:44:42Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2405709",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2362574",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 14.133, de 2021"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "d1bf77fe2ff58d44",
+ "hash_tramitacao": "7874bdc17747752c",
+ "tentativa": 2,
+ "entenda": {
+  "contexto": "A Lei de Licitações define como União, estados, Distrito Federal e municípios compram e contratam obras e serviços. Ela também se aplica aos convênios, acordos em que um governo repassa dinheiro a outro ou a entidades sem fins lucrativos para executar um projeto.",
+  "na_pratica": [
+   "Licitações acima de R$ 1.500.000,00 para obras e serviços especiais de engenharia e para limpeza urbana passam a usar só propostas sigilosas, sem disputa de lances públicos.",
+   "Prefeituras passam a poder aderir a registros de preços de outro município, desde que esses registros tenham sido feitos por licitação.",
+   "Empresas contratadas pelo poder público passam a poder dar como garantia do contrato um título de capitalização pago de uma vez, com resgate pelo valor total.",
+   "Convênios federais de até R$ 1.500.000,00 passam a ter regime simplificado, com dinheiro liberado em parcela única e conferência do resultado no final."
+  ],
+  "hoje": "Antes, a lei proibia usar só propostas sigilosas nas licitações decididas pelo menor preço ou maior desconto, sem exceção por valor ou tipo de obra.",
+  "segundo_o_autor": "Segundo a justificação, a disputa por lances públicos não combina com a complexidade de orçar grandes obras e leva a preços impossíveis de cumprir e a renegociações precoces. O autor afirma que estados e municípios enfrentam regras que impedem ajustar convênios com a União durante a execução, o que gera obras atrasadas ou devolução de dinheiro. Segundo ele, o texto permite usar sobras e rendimentos do convênio para ampliar metas, e corrige uma omissão que impedia prefeituras de aderir a registros de preços de outros municípios.",
+  "depende_de": "Entra em vigor na publicação; o regime simplificado de convênios vale só para os assinados depois da publicação da lei.",
+  "gerado_em": "2026-12-04T20:47:22Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}
