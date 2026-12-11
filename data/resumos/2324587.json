@@ -1,0 +1,45 @@
+{
+ "id": 2324587,
+ "titulo": "Define na lei o valor mínimo cobrado de energia elétrica e cria compensação do que não for consumido",
+ "tldr": [
+  "O texto coloca na lei a cobrança mínima de energia (custo de disponibilidade), hoje prevista só em norma da Aneel, e cria direito de compensar em até 12 meses o valor pago além do consumido.",
+  "Consumidores residenciais de baixa tensão e as distribuidoras de energia elétrica.",
+  "Aguarda parecer na Comissão de Minas e Energia da Câmara desde 15/04/2026, após parecer aprovado na Comissão de Defesa do Consumidor em 20/09/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:38:37Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2324587",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2175463",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "8ed1ecdb3c7cd0a5",
+ "hash_tramitacao": "a6815012499313cd",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O custo de disponibilidade é um valor mínimo que distribuidoras cobram de cada consumidor de energia, hoje previsto em norma da Aneel; o projeto o coloca na lei federal.",
+  "na_pratica": [
+   "Distribuidoras podem cobrar de cada unidade consumidora de baixa tensão um valor mínimo mensal, mesmo que o consumo real seja menor.",
+   "O valor mínimo é de 30 kWh para ligação monofásica ou bifásica de dois fios, 50 kWh para bifásica de três fios e 100 kWh para trifásica.",
+   "Quando o valor pago for maior que o consumo real, a diferença é registrada e compensada em favor do consumidor em até 12 meses.",
+   "A lei entra em vigor na data de publicação."
+  ],
+  "hoje": "Hoje a cobrança mínima de energia é prevista em resolução da Aneel, sem previsão em lei, e não permite compensar ao consumidor o valor pago e não consumido.",
+  "segundo_o_autor": "Segundo a justificação, a cobrança do custo de disponibilidade hoje se baseia em resolução da Aneel, sem previsão legal expressa, o que gera insegurança jurídica. O autor afirma que a forma atual de cobrança não permite ao consumidor recuperar o valor pago por energia não consumida. Ele argumenta que a compensação em até 12 meses evita enriquecimento sem causa das distribuidoras e garante o caixa das empresas em caso de queda de consumo.",
+  "depende_de": "A lei entra em vigor na data de publicação e não depende de regulamentação.",
+  "gerado_em": "2026-12-08T02:38:37Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

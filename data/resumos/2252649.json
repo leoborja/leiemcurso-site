@@ -1,0 +1,50 @@
+{
+ "id": 2252649,
+ "titulo": "Cria as debêntures de infraestrutura com benefício fiscal para a empresa emissora",
+ "tldr": [
+  "Cria um novo tipo de título de dívida para financiar projetos de infraestrutura, com desconto no imposto de renda e na CSLL para a empresa que emite, e altera regras de fundos de investimento ligados ao setor.",
+  "Concessionárias, permissionárias e autorizatárias de serviços públicos, fundos de investimento em infraestrutura e a Receita Federal, que passa a fiscalizar o benefício.",
+  "Transformada na Lei 14.801/2024, sancionada em 09/01/2024; último andamento registrado em 09/02/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T00:50:51Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2252649",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1893730",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 12.431, de 2011",
+  "Lei nº 11.478, de 2007"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "e664c68d309a3029",
+ "hash_tramitacao": "1d2227bbe36141c8",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Debêntures são títulos de dívida emitidos por empresas para captar dinheiro. Já existem debêntures incentivadas, com benefício fiscal para quem investe; o projeto cria uma modalidade nova, com benefício fiscal para a empresa que emite o título, como concessionárias e permissionárias de serviços públicos.",
+  "na_pratica": [
+   "Concessionárias, permissionárias, autorizatárias e arrendatárias de serviços públicos passam a poder emitir debêntures de infraestrutura para financiar projetos considerados prioritários.",
+   "A empresa emissora pode excluir parte dos juros pagos do lucro usado para calcular o imposto de renda e a CSLL.",
+   "Pessoas ligadas ao emissor, como controladores e seus parentes até o segundo grau, ficam proibidas de comprar essas debêntures.",
+   "A Receita Federal passa a fiscalizar a adequação do benefício fiscal e pode autuar e punir quem descumprir as regras."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a pandemia de covid-19 reduziu o investimento em infraestrutura, especialmente na área de saúde, e faltavam instrumentos atrativos para atrair investidores institucionais, como fundos de pensão e seguradoras, que já têm isenção tributária em outras aplicações. O autor afirma que, como esses investidores já não pagam imposto sobre outras aplicações, o incentivo precisa recair sobre a empresa emissora, e não sobre o investidor. Ele cita um relatório da Comissão de Lei Geral de Concessões e PPP da Câmara como base do texto.",
+  "depende_de": "Parte das regras, como a aplicação a controladoras estrangeiras ligadas ao emissor, depende de ato do Poder Executivo que defina as condições.",
+  "gerado_em": "2026-12-08T00:50:51Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

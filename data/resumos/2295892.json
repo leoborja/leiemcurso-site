@@ -1,0 +1,48 @@
+{
+ "id": 2295892,
+ "titulo": "Obriga SUS e rede privada a unificar prontuários eletrônicos de pacientes",
+ "tldr": [
+  "A lei do SUS passa a exigir que o sistema público e as instituições privadas de saúde adotem prontuários eletrônicos unificados ou compatíveis entre si.",
+  "O SUS e as instituições privadas de saúde em todo o país.",
+  "Tramita em conjunto com outro projeto de lei no Plenário da Câmara, em regime de urgência, com último andamento em 04/12/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T01:26:25Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2295892",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2062112",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.080, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "b060f5ebc8ddc816",
+ "hash_tramitacao": "14e5c35d65f0b8e4",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O SUS mantém o Cartão Nacional de Saúde e o sistema Conecte SUS, pelos quais o cidadão acessa registros, consultas e exames na rede pública.",
+  "na_pratica": [
+   "O SUS e as instituições privadas de saúde passam a ter de adotar prontuários eletrônicos unificados ou compatíveis entre si.",
+   "A forma de compatibilização entre os sistemas público e privado será definida em regulamento.",
+   "A lei só entra em vigor noventa dias depois de publicada."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a medicina preventiva depende de um prontuário completo que reúna todos os registros de saúde da pessoa, algo já oferecido pelo SUS por meio do Conecte SUS e do Cartão SUS. O autor afirma que o projeto estende essa integração também às bases de dados e prontuários da rede privada.",
+  "depende_de": "O texto entra em vigor noventa dias após a publicação e remete a regulamento a forma de unificação dos prontuários.",
+  "gerado_em": "2026-12-08T01:26:25Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

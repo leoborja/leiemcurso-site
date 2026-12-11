@@ -1,0 +1,47 @@
+{
+ "id": 2205254,
+ "titulo": "Impede corte de recursos do INPI em momentos de contingenciamento orçamentário",
+ "tldr": [
+  "Inclui os recursos do INPI, órgão que registra patentes e marcas, na lista de despesas que não podem ser bloqueadas quando o governo limita gastos para cumprir metas fiscais.",
+  "O Instituto Nacional da Propriedade Industrial (INPI) e quem depende de seus serviços, como empresas e pessoas que registram patentes e marcas.",
+  "Enviado ao Senado em 22/08/2023 após aprovação de substitutivo em Plenário em 08/08/2023; aguarda apreciação do Senado desde 03/11/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T01:05:58Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2205254",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1756336",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei Complementar nº 101, de 2000"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "205b366ce8d05a27",
+ "hash_tramitacao": "17437a735cf3684d",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Lei de Responsabilidade Fiscal permite ao governo limitar gastos de todos os órgãos quando a receita não alcança as metas fiscais previstas, exceto despesas já protegidas por lei.",
+  "na_pratica": [
+   "Os recursos destinados ao INPI deixam de poder ser bloqueados quando o governo limita despesas para cumprir metas fiscais.",
+   "Essa proteção passa a valer ao lado de outras já existentes, como o pagamento da dívida pública."
+  ],
+  "hoje": "Hoje a lei protege de bloqueio apenas obrigações constitucionais e legais do governo, o pagamento da dívida e despesas de inovação e desenvolvimento científico custeadas por fundo próprio; os recursos do INPI não estão nessa lista.",
+  "segundo_o_autor": "Segundo a justificação, parte do orçamento do INPI é devolvida ao Tesouro para ajudar a gerar superávit primário, o que, segundo o autor, contribui para o atraso de 218 mil pedidos de registro de patente, levando cerca de 10 anos para serem liberados. O autor afirma que proteger esses recursos de bloqueio reforça a autonomia financeira já garantida ao órgão por lei.",
+  "depende_de": "O texto entra em vigor na data de publicação e não cria gasto novo, apenas impede o bloqueio de recursos já previstos para o INPI.",
+  "gerado_em": "2026-12-08T01:05:58Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

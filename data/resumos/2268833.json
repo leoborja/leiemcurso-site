@@ -1,0 +1,50 @@
+{
+ "id": 2268833,
+ "titulo": "Cria programa para deduzir do imposto de renda gastos com crianças pobres e dobra dedução por dependente",
+ "tldr": [
+  "Cria o programa O Futuro é para Todos: quem apoiar crianças e adolescentes de famílias de baixa renda com saúde, educação e inclusão digital pode deduzir essas despesas do imposto de renda. O valor de dedução por dependente também dobra.",
+  "Pessoas físicas e jurídicas que queiram doar a crianças e adolescentes carentes, e todos os contribuintes com dependentes no imposto de renda.",
+  "Aguarda votação na Comissão de Assistência Social e Combate à Pobreza (CPASF) da Câmara desde 16/07/2025, com parecer da relatoria favorável, com substitutivo."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:27:48Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2268833",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1959965",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.250, de 1995",
+  "Lei nº 11.196, de 2005"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "76e6eb16d85e0de4",
+ "hash_tramitacao": "abbf5ff20ef84dd1",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O imposto de renda permite hoje abater despesas com saúde e educação de dependentes do próprio contribuinte, e um valor fixo por dependente, sem comprovação de gastos.",
+  "na_pratica": [
+   "Pessoas físicas podem assumir compromisso de ajudar até dois beneficiários do programa; pessoas jurídicas, até vinte.",
+   "Quem doar pode deduzir do imposto de renda despesas com educação, saúde e inclusão digital feitas em favor do beneficiário.",
+   "O valor da dedução por dependente passa de R$ 189,59 para R$ 379,18 por mês.",
+   "O limite máximo de dedução, por dependente, sobe de R$ 2.275,08 para R$ 4.550,16 por ano."
+  ],
+  "hoje": "Hoje a lei permite deduzir despesas de saúde e educação apenas dos próprios dependentes do contribuinte, e fixa R$ 189,59 mensais por dependente, sem exigir comprovação.",
+  "segundo_o_autor": "Segundo a justificação, o valor de dedução por dependente está congelado desde 2015 e precisa ser atualizado. A autora propõe dobrar esse valor e criar um programa que permita a contribuintes deduzirem despesas com crianças carentes, não só com seus próprios filhos, como forma de engajar doações.",
+  "depende_de": "O Poder Executivo regulamentará o programa e pode ampliar o tipo de despesa aceita; a lei produziria efeitos a partir do ano-calendário de 2021.",
+  "gerado_em": "2026-12-08T03:27:48Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

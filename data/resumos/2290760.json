@@ -1,0 +1,47 @@
+{
+ "id": 2290760,
+ "titulo": "Exclui bolsa de iniciação científica do cálculo de renda para o benefício assistencial",
+ "tldr": [
+  "A renda recebida por bolsa de iniciação científica deixa de ser contada no cálculo da renda familiar usada para avaliar se idosos ou pessoas com deficiência podem receber o Benefício de Prestação Continuada (BPC).",
+  "Famílias com membros que recebem bolsa de iniciação científica e que pleiteiam o Benefício de Prestação Continuada.",
+  "Aguarda designação de relator na Comissão de Previdência, Assistência Social, Infância, Adolescência e Família da Câmara desde 04/02/2026, após parecer favorável aprovado em 14/06/2023 em outra comissão."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:04:16Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2290760",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2043623",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.742, de 1993"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "c0c0ffa8c376ca63",
+ "hash_tramitacao": "9a237727681212c3",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O BPC é um benefício de um salário mínimo pago a idosos a partir de 65 anos ou pessoas com deficiência sem renda suficiente, desde que a renda familiar por pessoa seja de até um quarto do salário mínimo.",
+  "na_pratica": [
+   "Famílias que pleiteiam o BPC passam a poder excluir a renda de bolsa de iniciação científica do cálculo da renda familiar por pessoa.",
+   "Isso pode tornar elegíveis ao BPC famílias que hoje ficariam de fora por ultrapassar o limite de renda com esse tipo de bolsa."
+  ],
+  "hoje": "Hoje a lei já exclui do cálculo da renda familiar os rendimentos de estágio supervisionado e de contrato de aprendizagem, mas não os de bolsa de iniciação científica.",
+  "segundo_o_autor": "Segundo a justificação, a lei já exclui do cálculo da renda familiar rendimentos de estágio e aprendizagem, mas não os de bolsa de iniciação científica. O autor afirma que isso desestimula estudantes de famílias beneficiárias do BPC a buscar essas bolsas, por medo de perder o benefício, o que considera prejudicar o desenvolvimento acadêmico e profissional dessas pessoas.",
+  "depende_de": "Entra em vigor na data de publicação e não depende de regulamentação adicional.",
+  "gerado_em": "2026-12-08T03:04:16Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "id": 110227,
+ "titulo": "Proíbe usar dinheiro do seguro DPVAT para fins fora da administração e indenizações do seguro",
+ "tldr": [
+  "O texto proíbe destinar recursos do DPVAT a qualquer fim que não seja administrar o seguro ou pagar indenizações, e revoga os repasses hoje obrigatórios à Seguridade Social e a programas de trânsito.",
+  "Seguradoras que operam o DPVAT, o Sistema Único de Saúde (SUS), a Seguridade Social e o Coordenador do Sistema Nacional de Trânsito.",
+  "Pronta para votação no Plenário da Câmara desde 08/11/2023, com várias outras proposições apensadas."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T01:46:20Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=110227",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=124036",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.212, de 1991",
+  "Lei nº 9.503, de 1997"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "c1a45792a7644ec6",
+ "hash_tramitacao": "ebbb0678dce602c2",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O DPVAT é o seguro obrigatório que indeniza vítimas de acidentes de trânsito; hoje parte do valor arrecadado é repassada à Seguridade Social e a programas de prevenção de trânsito.",
+  "na_pratica": [
+   "Fica proibido usar dinheiro do DPVAT para qualquer finalidade fora da administração do seguro e do pagamento de indenizações.",
+   "Deixa de existir o repasse de até 40% do prêmio do DPVAT à Seguridade Social para custear atendimento médico pelo SUS.",
+   "Deixa de existir o repasse de até 5% do prêmio do DPVAT ao Coordenador do Sistema Nacional de Trânsito para programas de prevenção."
+  ],
+  "hoje": "Hoje a lei prevê repasse de até 40% do prêmio do DPVAT à Seguridade Social para custear atendimento médico pelo SUS, e de até 5% ao Coordenador do Sistema Nacional de Trânsito para programas de prevenção de acidentes.",
+  "segundo_o_autor": "Segundo a justificação, o DPVAT enfrenta crise de fraudes e cobrança indevida, com hospitais que faturam tanto o SUS quanto as seguradoras pelo mesmo atendimento. O autor afirma que o texto impede desvio da arrecadação do seguro para fins estranhos à sua administração. Ele argumenta que a revogação dos repasses à Seguridade Social não causa desequilíbrio orçamentário, pois o SUS deixaria de custear os atendimentos, que passariam a ser obrigação das seguradoras.",
+  "depende_de": "O texto entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-08T01:46:19Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

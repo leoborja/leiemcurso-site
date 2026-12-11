@@ -1,0 +1,43 @@
+{
+ "id": 1202001931,
+ "titulo": "Muda a gestão do dinheiro que compensa cartórios por registros gratuitos, que passa ao Tribunal de Justiça",
+ "tldr": [
+  "O dinheiro que compensa os cartórios pelos atos gratuitos passa a ser depositado no Tribunal de Justiça, em vez de ficar com o sindicato dos registradores civis. Um conselho ligado ao Tribunal passa a administrar e fiscalizar os repasses.",
+  "Cartórios de Minas Gerais, especialmente os de registro civil e de imóveis, o Tribunal de Justiça e o sindicato dos registradores civis.",
+  "Virou a Lei 25.125/2024, sancionada pelo Governador em 30/12/2024. A versão aprovada foi um substitutivo, um texto alternativo ao original."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T21:40:49Z",
+ "revisado": false,
+ "url_fonte": "https://www.almg.gov.br/projetos-de-lei/PL/1931/2020",
+ "url_inteiro_teor": "https://www.almg.gov.br/atividade-parlamentar/projetos-de-lei/texto/?tipo=PL&num=1931&ano=2020",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "035c8ef46df2ff42",
+ "hash_tramitacao": "16a5b4b8b2cc9937",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "Os cartórios de Minas fazem alguns registros de graça por lei, como nascimento e óbito, e recebem compensação de um fundo chamado Recompe-MG, abastecido por valores cobrados nos atos de cartório. Segundo o texto, o fundo é gerido pelo sindicato dos registradores civis, o RECIVIL.",
+  "na_pratica": [
+   "Os cartórios passam a depositar os valores do Recompe-MG diretamente para o Tribunal de Justiça, por guia de arrecadação estadual.",
+   "Um conselho gestor nomeado pelo Tribunal de Justiça, com juízes, servidores e representantes dos cartórios, passa a administrar e repassar o dinheiro, sem remuneração aos membros.",
+   "Até 5% do arrecadado pode ser retido para custear o conselho e cartórios sem titular; o restante paga primeiro os registros gratuitos, até 35 Ufemgs por ato.",
+   "O RECIVIL administra o fundo até o conselho ser instalado e depois deve entregar ao Tribunal o saldo e os sistemas, incluindo os códigos-fonte."
+  ],
+  "hoje": "Segundo o próprio texto, o RECIVIL administra o dinheiro da compensação dos atos gratuitos em conta bancária própria, com uma comissão gestora.",
+  "segundo_o_autor": "Segundo a justificação, os valores dos cartórios são recursos públicos e precisam ser geridos com mais transparência. O autor afirma que o RECIVIL é uma entidade privada e que controlar recursos públicos é tarefa exclusiva do Judiciário. Por isso, segundo ele, a conta do Recompe-MG precisa passar para a gestão do Tribunal de Justiça.",
+  "depende_de": "Entra em vigor na publicação; o Tribunal de Justiça deve definir em ato próprio as funções do secretário-executivo do conselho e pode editar normas complementares.",
+  "gerado_em": "2026-12-04T21:43:29Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "id": 2380438,
+ "titulo": "Muda regras de prevenção a desastres e produção de alertas antecipados",
+ "tldr": [
+  "Altera duas leis sobre proteção e defesa civil para reforçar prevenção de acidentes ou desastres, recuperação de áreas atingidas e criação de alertas antecipados, incluindo sirenes e mensagens por celular.",
+  "União, estados e municípios responsáveis por defesa civil e moradores de áreas de risco.",
+  "Transformada em lei (Lei 14.750/2023), com veto parcial do Executivo rejeitado pelo Congresso em 09/05/2024; partes vetadas promulgadas em 22/05/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "justificacao_senado",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T00:50:51Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2380438",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2314169",
+ "inteiro_teor": "indisponivel",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "c0187ab6afc44813",
+ "hash_tramitacao": "8b9899b0a45f32d8",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Política Nacional de Proteção e Defesa Civil organiza ações da União, estados e municípios contra desastres como deslizamentos e enchentes, e o FUNCAP é o fundo federal que financia essas ações.",
+  "na_pratica": [
+   "Municípios passam a monitorar, em articulação com União e estados, áreas de risco alto e muito alto.",
+   "Municípios passam a produzir alertas antecipados de desastres, inclusive por sirenes e mensagens de celular.",
+   "O FUNCAP passa a poder financiar esse monitoramento e esses alertas.",
+   "Fica fixado prazo para elaboração e atualização periódica dos planos de proteção e defesa civil."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, desastres como o de Petrópolis e da região serrana do Rio de Janeiro causaram centenas de mortes, e um estudo do Banco Mundial estima 4.065 mortes e perdas de R$ 330 bilhões entre 1995 e 2019. O autor afirma que a legislação já tem instrumentos, mas falta explicitar que a recuperação de áreas atingidas deve reduzir riscos, e que o Plano Nacional de Proteção e Defesa Civil, previsto desde 2012, nunca foi elaborado. Ele também defende atribuir aos municípios o monitoramento e os alertas antecipados, com financiamento pelo FUNCAP.",
+  "depende_de": "O texto indica o FUNCAP como fonte de recursos para o monitoramento e os alertas antecipados; os planos previstos dependem de regulamento.",
+  "gerado_em": "2026-12-08T00:50:51Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "id": 2278551,
+ "titulo": "Obriga distribuidoras de energia a enviar foto da leitura do medidor junto com a conta",
+ "tldr": [
+  "Empresas de energia elétrica passam a ter de fornecer, junto com a fatura, uma foto da leitura do medidor; se não fizerem isso por vários meses seguidos, perdem o direito de cobrar por esse período.",
+  "Concessionárias e permissionárias de distribuição de energia elétrica e seus consumidores.",
+  "Aguarda parecer na Comissão de Minas e Energia da Câmara desde 04/05/2026, após prazo para emendas ser encerrado sem alterações."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:31:05Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2278551",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1994913",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "8d257da7a1d45dda",
+ "hash_tramitacao": "d0c16105363d77af",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "As distribuidoras de energia elétrica são responsáveis por instalar e ler os medidores de consumo nas residências e repassar o valor ao consumidor na fatura. O texto cria uma obrigação extra de comprovação dessa leitura.",
+  "na_pratica": [
+   "Distribuidoras de energia elétrica passam a ter de enviar, junto com a fatura, um registro fotográfico da leitura do medidor de cada unidade consumidora.",
+   "Se a distribuidora deixar de enviar essa foto por três ciclos de faturamento seguidos ou mais, perde o direito de cobrar pelo consumo desse período."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, hoje a distribuidora fornece e instala o medidor, realiza a leitura e apenas informa o valor ao consumidor, sem comprovação visual do que foi lido. O autor afirma que isso gera hipossuficiência do consumidor diante da empresa e que o registro fotográfico permitiria contestar leituras discrepantes. Ele cita o art. 73 da Resolução Normativa nº 414/2010 da ANEEL, que atribui à distribuidora o fornecimento e a instalação dos medidores.",
+  "depende_de": "O texto diz que entra em vigor na data de publicação e não menciona gasto público nem regulamentação adicional.",
+  "gerado_em": "2026-12-08T02:31:05Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

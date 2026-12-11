@@ -1,0 +1,48 @@
+{
+ "id": 2254248,
+ "titulo": "Permite exclusão de contas de internet de mortos a pedido de familiar",
+ "tldr": [
+  "Provedores de aplicações de internet passam a ter de excluir a conta de usuário morto se for pedido por familiar, e podem manter a conta ativa como memorial se o provedor permitir e a família pedir.",
+  "Provedores de aplicações de internet e familiares (cônjuge, companheiro ou parentes até segundo grau) de usuários falecidos.",
+  "Tramita apensado ao PL 3050/2020 na Comissão de Comunicação da Câmara, com relator designado em 15/04/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T01:38:19Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2254248",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1899765",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 12.965, de 2014"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "251d8a73c1062cd9",
+ "hash_tramitacao": "451abe7e6bdad8d5",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Marco Civil da Internet hoje não trata do que acontece com a conta de um usuário depois de sua morte.",
+  "na_pratica": [
+   "Provedores devem excluir imediatamente a conta de usuário morto, se familiar fizer requerimento formal após comprovação do óbito.",
+   "Dados da conta excluída ficam guardados por 1 ano, prorrogável por igual período a pedido da polícia ou do Ministério Público.",
+   "A conta pode ser mantida como memorial se o provedor permitir e familiar pedir em até 1 ano após a morte, com gerenciamento bloqueado salvo autorização prévia do falecido."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o objetivo é permitir que a família decida excluir contas de usuários mortos para preservar sua memória e evitar disputas judiciais. O autor afirma que a obrigação de guardar os dados por um ano, prorrogável, serve para eventual uso como prova em apurações criminais.",
+  "depende_de": "A lei entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-08T01:38:19Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

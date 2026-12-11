@@ -1,0 +1,48 @@
+{
+ "id": 2313906,
+ "titulo": "Restringe uso de dinheiro federal em saneamento concedido por maior valor de outorga",
+ "tldr": [
+  "Proíbe repasse de recursos federais para saneamento concedido por maior valor de outorga ou por venda de ativos ou controle de estatal, se o ente não destinar parte do valor arrecadado ao próprio setor.",
+  "Municípios e estados que concedem serviços de saneamento básico e recebem recursos federais.",
+  "Aguarda parecer na Comissão de Desenvolvimento Urbano da Câmara desde 03/04/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:44:35Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2313906",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2131194",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 11.445, de 2007"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "059c5431049e2401",
+ "hash_tramitacao": "47e7daa177fc5035",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A lei do saneamento básico define regras para a concessão desses serviços a empresas privadas, incluindo o critério de maior valor de outorga, pelo qual o ente público recebe pagamento pela concessão.",
+  "na_pratica": [
+   "Municípios e estados deixam de receber dinheiro federal para saneamento concedido por maior valor de outorga se não reinvestirem o valor arrecadado no setor.",
+   "Na venda de ativos ou controle de estatal de saneamento, o ente público só recebe dinheiro federal se destinar ao menos 50% do valor arrecadado ao setor.",
+   "A regra vale tanto para concessões de companhias estaduais quanto para serviços administrados diretamente pelos municípios."
+  ],
+  "hoje": "Hoje a lei condiciona recursos federais a metas de desempenho e eficiência do prestador, sem exigir que o dinheiro da outorga seja reinvestido no saneamento.",
+  "segundo_o_autor": "Segundo a justificação, muitos municípios usam o dinheiro da outorga para o caixa geral, sem destinação ao setor de saneamento, enquanto o Brasil tem déficit de acesso a água e esgoto. O autor afirma que vedar recursos federais nesses casos estimula reinvestir o dinheiro da outorga no próprio setor. Ele argumenta que isso ajuda a universalizar o saneamento no país.",
+  "depende_de": "O texto entra em vigor na data de publicação e não depende de regulamentação para valer.",
+  "gerado_em": "2026-12-08T03:44:35Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

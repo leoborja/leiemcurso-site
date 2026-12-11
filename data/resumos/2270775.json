@@ -1,0 +1,51 @@
+{
+ "id": 2270775,
+ "titulo": "Limita cobrança de perdas de energia roubada nas contas de luz",
+ "tldr": [
+  "Cria um teto de 5% para o repasse de perdas não técnicas (furto de energia) nas tarifas, reduzido gradualmente em 5 anos, e muda regras de bandeira tarifária e de uso de recursos de fundos de energia.",
+  "Consumidores de energia elétrica e distribuidoras de energia, especialmente em estados da Região Norte.",
+  "Aguarda designação de relator na Comissão de Finanças e Tributação da Câmara desde 06/11/2025, após parecer pela rejeição aprovado na Comissão de Minas e Energia."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:10:59Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2270775",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1966371",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 10.438, de 2002",
+  "Lei nº 9.427, de 1996",
+  "Lei nº 5.655, de 1971"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "d70a387ca73c466a",
+ "hash_tramitacao": "fb95a8aa84c720d7",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A conta de luz inclui um valor para cobrir perdas de energia por furto (perdas não técnicas), hoje sem limite fixado em lei, segundo o autor repassado em percentuais elevados pela Aneel.",
+  "na_pratica": [
+   "As distribuidoras passam a ter cobertura tarifária de perdas não técnicas limitada a 5%, após redução gradual em 5 anos.",
+   "As faturas de luz devem detalhar as parcelas de perdas técnicas, não técnicas e inadimplência usadas no cálculo da tarifa.",
+   "As bandeiras tarifárias passam a valer só para consumidores de estados do Sistema Interligado Nacional que importam energia.",
+   "A Conta de Desenvolvimento Energético passa a também cobrir o impacto tarifário da baixa densidade de carga na Região Norte."
+  ],
+  "hoje": "Hoje a Conta de Desenvolvimento Energético cobre universalização, subvenção para baixa renda e outros fins listados em lei, sem previsão específica para compensar a baixa densidade de carga na Região Norte.",
+  "segundo_o_autor": "Segundo a justificação, as tarifas de energia subiram muito, com destaque para a Região Norte, que paga as tarifas mais altas apesar de exportar energia hídrica. O autor afirma que o teto de 5% para perdas comerciais corrige repasses que hoje chegam a mais de 20%. Ele também defende que bandeiras tarifárias só sejam cobradas de estados importadores de energia, e que a CDE compense custos de distribuição na Região Norte.",
+  "depende_de": "O texto entra em vigor na data de publicação, mas o limite de 5% para perdas só passa a valer após 5 anos.",
+  "gerado_em": "2026-12-08T03:10:59Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

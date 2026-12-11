@@ -1,0 +1,48 @@
+{
+ "id": 2440620,
+ "titulo": "Muda regras de energia no Amazonas para permitir troca de controle da distribuidora e rever contratos",
+ "tldr": [
+  "Permitiu transferir por valor simbólico o controle da distribuidora de energia do Amazonas, adiou alívios regulatórios por 120 dias e trocou contratos de usinas a gás de Manaus por contratos pagos por todos os consumidores do país.",
+  "A distribuidora de energia do Amazonas, usinas termelétricas a gás de Manaus, a Aneel e os consumidores de energia.",
+  "Perdeu a validade em 10/10/2024 sem ser votada pela comissão mista do Congresso. O encerramento foi comunicado por ato publicado em 31/10/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T20:49:33Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2440620",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2451164",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 12.111, de 2009",
+  "Lei nº 12.783, de 2013"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "7b4b4c228ceb4b15",
+ "hash_tramitacao": "17afdbe22b40089d",
+ "tentativa": 2,
+ "entenda": {
+  "contexto": "A CCC (Conta de Consumo de Combustíveis) é um encargo que paga parte do custo da energia nos Sistemas Isolados, regiões fora da rede elétrica nacional. A Aneel regula o setor.",
+  "na_pratica": [
+   "Usinas a gás com gasoduto reembolsado pela CCC poderiam trocar contratos com a distribuidora por contratos de energia de reserva, pagos por consumidores de todo o país.",
+   "Em distribuidoras com dificuldade financeira, a Aneel poderia aprovar a troca de controle por valor simbólico, com alívios em metas de eficiência cobertos pela CCC por até três ciclos de tarifa.",
+   "O novo controlador teria de provar capacidade técnica e financeira e trazer capital; o antigo e o novo renunciariam a cobranças contra a União.",
+   "Os alívios que estavam para vencer seriam prorrogados por cento e vinte dias ou até a troca de controle, e mantidos se a Aneel interviesse na empresa."
+  ],
+  "hoje": "A quantidade de energia reembolsada pela CCC nos Sistemas Isolados é limitada ao nível de perdas considerado eficiente pela Aneel. A medida provisória revogava essa regra, mas perdeu a validade sem virar lei.",
+  "segundo_o_autor": "Segundo a exposição de motivos, a distribuidora de energia do Amazonas enfrenta dificuldades financeiras e estava prestes a perder os alívios previstos no contrato. O Poder Executivo afirma que a troca de controle por valor simbólico, junto com a prorrogação dos alívios, garante o serviço com menor impacto na tarifa. Segundo ele, a regra de perdas aplicada à Região Norte é mais dura que a do resto do país.",
+  "depende_de": "Valia desde a publicação, mas perdeu a validade sem ser votada. A Aneel teria quarenta e cinco dias para publicar as minutas dos novos contratos.",
+  "gerado_em": "2026-12-04T22:30:28Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

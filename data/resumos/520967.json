@@ -1,0 +1,45 @@
+{
+ "id": 520967,
+ "titulo": "Cria cadastro único e simplificado pela internet para registrar empregado doméstico",
+ "tldr": [
+  "O empregador doméstico poderia inscrever o empregado no FGTS pela internet usando só o CPF, com inscrição automática no INSS e em formulário único para todos os registros obrigatórios.",
+  "Empregadores e empregados domésticos, a Caixa Econômica Federal, o INSS e a Receita Federal.",
+  "Aguarda designação de relator na Comissão de Trabalho da Câmara desde 07/04/2026, quando o relator anterior saiu sem apresentar parecer."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T01:14:21Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=520967",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1387946",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "db70f1208bbb7ab2",
+ "hash_tramitacao": "f09c38f1af4599d6",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A lei do trabalho doméstico já prevê a inscrição do empregado no FGTS; o projeto detalha como essa inscrição e os cadastros relacionados funcionariam pela internet.",
+  "na_pratica": [
+   "O empregador doméstico poderia inscrever o empregado no FGTS pela internet informando apenas o CPF dele.",
+   "A inscrição no FGTS geraria automaticamente a emissão das guias de recolhimento.",
+   "A inscrição seria comunicada ao INSS para identificar ou criar o número de identificação do trabalhador.",
+   "O empregador teria inscrição automática no cadastro específico do INSS junto à Receita Federal, a partir do registro do empregado."
+  ],
+  "hoje": "A lei em vigor já assegura a inscrição do empregado doméstico no FGTS, mas não detalha o procedimento pela internet nem a integração automática com INSS e Receita, que o projeto cria.",
+  "segundo_o_autor": "",
+  "depende_de": "O texto entraria em vigor na data de publicação; os detalhes dos procedimentos seriam definidos em regulamento.",
+  "gerado_em": "2026-12-08T01:14:21Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,51 @@
+{
+ "id": 540821,
+ "titulo": "Altera valores de taxas e contribuições cobradas de empresas de telecomunicações e cinema",
+ "tldr": [
+  "Muda os valores cobrados a título de taxa de fiscalização de instalação, da contribuição para fomento da radiodifusão pública e da Condecine, e cria isenções para micro e pequenas empresas e para certos serviços sem uso de radiofrequência.",
+  "Empresas de telecomunicações, radiodifusão e produção cinematográfica, incluindo microempresas e empresas de pequeno porte.",
+  "Aguarda parecer na Comissão de Cultura da Câmara, com relator designado em 20/02/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:55:47Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=540821",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=979145",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 5.070, de 1966",
+  "Lei nº 11.652, de 2008",
+  "Lei nº 12.485, de 2011"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "80f7ea95073de363",
+ "hash_tramitacao": "20fba30cb58da702",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Hoje a ANATEL cobra a Taxa de Fiscalização de Instalação (paga uma vez, na licença da estação) conforme tabela da Lei 5.070/1966, além de outras contribuições ligadas a radiodifusão pública e cinema.",
+  "na_pratica": [
+   "Empresas de telecomunicações passam a pagar novos valores de taxa de fiscalização de instalação, conforme tabela anexa ao projeto.",
+   "Microempresas e empresas de pequeno porte ficam isentas dessas taxas e contribuições.",
+   "Estações que operam sem uso de radiofrequência, inclusive por fibra ótica, ficam isentas da taxa de fiscalização de instalação.",
+   "Os valores da contribuição para fomento da radiodifusão pública e da Condecine também são alterados conforme tabelas do projeto."
+  ],
+  "hoje": "Hoje a lei fixa valores de taxa por tipo de estação; serviços criados depois da lei, como comunicação multimídia, pagam provisoriamente o valor do serviço móvel celular, até lei fixar valor próprio.",
+  "segundo_o_autor": "Segundo a justificação, o serviço de comunicação multimídia foi criado em 2001 por resolução da ANATEL e, por não ter valor próprio na lei, ainda paga a taxa prevista para o serviço móvel celular, que o autor considera desproporcional. Ele afirma que passaram mais de dez anos sem a criação de valores específicos para esse serviço, apesar de a lei prever isso como provisório.",
+  "depende_de": "O texto entra em vigor na data de sua publicação.",
+  "gerado_em": "2026-12-08T02:55:47Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

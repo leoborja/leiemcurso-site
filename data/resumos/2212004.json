@@ -1,0 +1,48 @@
+{
+ "id": 2212004,
+ "titulo": "Acaba com depósito de FGTS durante o serviço militar obrigatório",
+ "tldr": [
+  "O empregador deixa de ser obrigado a depositar o FGTS do empregado durante o período em que ele está afastado prestando o serviço militar obrigatório, continuando obrigatório apenas em caso de afastamento por acidente de trabalho.",
+  "Empregadores e trabalhadores afastados do emprego para prestar o serviço militar obrigatório.",
+  "Aguarda indicação de relator na Comissão de Trabalho da Câmara desde 25/03/2025, depois de ter sido devolvida sem manifestação por relatora anterior."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:44:35Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2212004",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1778239",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.036, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "35d2b45ea16456c5",
+ "hash_tramitacao": "e7d80fd318b1d91c",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O FGTS é um fundo formado por depósitos mensais que o empregador faz, equivalentes a 8% do salário do trabalhador, em conta vinculada ao empregado.",
+  "na_pratica": [
+   "O empregador deixa de ser obrigado a depositar o FGTS do empregado durante o afastamento para o serviço militar obrigatório.",
+   "O depósito do FGTS continua obrigatório apenas no caso de afastamento por acidente de trabalho.",
+   "O emprego e a estabilidade do trabalhador convocado continuam garantidos por outras regras da CLT, que não são alteradas por este projeto."
+  ],
+  "hoje": "Hoje a lei do FGTS obriga o depósito mensal mesmo durante o afastamento do empregado para o serviço militar obrigatório, além do caso de afastamento por acidente de trabalho.",
+  "segundo_o_autor": "Segundo a justificação, a obrigação de recolher o FGTS de empregados convocados para o serviço militar, mesmo sem contraprestação de trabalho, desestimula empresas a contratar jovens que ainda não foram dispensados do serviço militar. O autor afirma que retirar essa obrigação remove um obstáculo à contratação desses jovens, embora reconheça que isso não gere contratações imediatas por si só.",
+  "depende_de": "Entra em vigor na data de publicação, sem outra condição.",
+  "gerado_em": "2026-12-08T03:44:35Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

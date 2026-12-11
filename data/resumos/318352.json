@@ -1,0 +1,47 @@
+{
+ "id": 318352,
+ "titulo": "Exige CNPJ de todos os envolvidos em título levado a protesto, não só do devedor",
+ "tldr": [
+  "O registro, a intimação e o instrumento de protesto passam a ter de incluir nome, endereço e CNPJ do apresentante, portador, cedente, sacado e sacador do título, quando houver.",
+  "Cartórios de protesto e as empresas e pessoas envolvidas em títulos levados a protesto.",
+  "Aguarda deliberação na Comissão de Desenvolvimento Econômico, Indústria, Comércio e Serviços da Câmara; foi retirada de pauta em 12/08/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:27:48Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=318352",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=382746",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.492, de 1997"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "6e8fa4b8811e1f66",
+ "hash_tramitacao": "718d06052a54bdc6",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O protesto é o ato formal pelo qual um cartório registra que uma dívida não foi paga, com base em um título como a duplicata.",
+  "na_pratica": [
+   "Cartórios de protesto passam a ter de registrar o CNPJ, além do nome e endereço, do apresentante, do portador, do cedente, do sacado e do sacador do título.",
+   "Quem é alvo de protesto indevido passa a poder localizar mais facilmente a empresa que apresentou o título, usando o CNPJ registrado."
+  ],
+  "hoje": "Hoje a lei exige no registro de protesto apenas nome e endereço do apresentante, sem exigir CNPJ de cedente, sacado ou sacador.",
+  "segundo_o_autor": "Segundo a justificação, pessoas são alvo de protestos indevidos de títulos de empresas-fantasmas, que sacam duplicatas frias contra quem não tem relação comercial com elas, e não conseguem localizar essas empresas para suspender o protesto. O autor afirma que exigir nome completo e CNPJ de todos os envolvidos dá mais garantia ao devido processo legal e à ampla defesa.",
+  "depende_de": "O texto diz que entra em vigor na data de publicação e não depende de outra condição.",
+  "gerado_em": "2026-12-08T03:27:48Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "id": 2228358,
+ "titulo": "Cria cadastro nacional com dados de parcerias entre governo e organizações sem fins lucrativos",
+ "tldr": [
+  "Cria um sistema público que reúne e divulga informações sobre parcerias entre o poder público e entidades privadas sem fins lucrativos, incluindo valores, metas, dirigentes e histórico de prestação de contas.",
+  "Órgãos públicos federais, estados e municípios que firmam parcerias, e as organizações da sociedade civil parceiras.",
+  "Pronta para votação na Comissão de Administração e Serviço Público da Câmara desde 08/07/2025, após requerimento de retirada de pauta ser rejeitado em votação."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:27:48Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2228358",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1830364",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 9.637, de 1998"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "04179282f17eeaa1",
+ "hash_tramitacao": "474e8a72f3417bd5",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O poder público firma parcerias com organizações sem fins lucrativos (o chamado terceiro setor) para prestar serviços de interesse público, repassando dinheiro a essas entidades por convênios ou contratos específicos.",
+  "na_pratica": [
+   "Órgãos públicos federais que firmam parcerias com entidades sem fins lucrativos devem alimentar o cadastro com dados como valores, metas e prestação de contas.",
+   "Estados e municípios podem participar do cadastro, mas são obrigados a informar parcerias feitas com convênio ou contrato de repasse da União.",
+   "Qualquer pessoa poderá consultar as informações do cadastro pela internet, sem precisar fazer requerimento.",
+   "Agentes públicos que atrasarem ou fornecerem informações incorretas ao cadastro respondem administrativamente e podem responder por improbidade administrativa."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a descentralização de serviços por meio de parcerias com entidades privadas pode ser mais eficiente, mas dificulta a fiscalização por envolver muitas entidades distintas. O autor afirma que o cadastro resolve isso tornando informações sobre essas parcerias disponíveis e padronizadas para controle social. Ele cita auditoria do Tribunal de Contas da União sobre contratos irregulares de prefeituras para disponibilizar profissionais de saúde como exemplo do tipo de problema que o cadastro ajudaria a evitar.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-08T03:27:48Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

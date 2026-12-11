@@ -1,0 +1,47 @@
+{
+ "id": 2639819,
+ "titulo": "Define número mínimo de profissionais em cada tipo de ambulância e equipe do SAMU",
+ "tldr": [
+  "Fixa equipes mínimas por veículo do SAMU, cria um nível de atendimento intermediário com enfermeiro e prevê 20% de reserva no quadro de enfermagem. Estados e municípios terão até 24 meses para se adequar.",
+  "Enfermeiros, técnicos de enfermagem, médicos e condutores do SAMU, além dos estados e municípios que mantêm o serviço.",
+  "Aguarda escolha de relator na Comissão de Saúde da Câmara, onde chegou em 04/09/2026. Depois passa pelas comissões de Finanças e Tributação e de Constituição e Justiça."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T20:10:19Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2639819",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3162924",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 7.498, de 1986"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "5936dab17ba74048",
+ "hash_tramitacao": "f1c6370ac132400c",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "O SAMU é o serviço público de ambulâncias acionado pelo telefone 192, que faz o atendimento de urgência antes da chegada ao hospital. Ele integra o SUS e trabalha ligado a uma central onde um médico regulador orienta as equipes.",
+  "na_pratica": [
+   "Ambulâncias de suporte básico passam a ter no mínimo um condutor socorrista e um técnico de enfermagem, e dois técnicos onde houver mais de 10 atendimentos diários ou acesso difícil.",
+   "O SAMU ganha uma ambulância de nível intermediário, com enfermeiro, técnico de enfermagem e condutor, para casos de média e alta complexidade.",
+   "As unidades de suporte avançado, as embarcações e as equipes aéreas passam a ter no mínimo um médico e um enfermeiro, além do condutor ou piloto.",
+   "Os gestores devem manter uma reserva de pelo menos 20% da equipe de enfermagem para cobrir férias e licenças, além de escalas que cubram as 24 horas."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a procura por atendimento de urgência cresceu sem que, em muitos lugares, o número de profissionais de enfermagem acompanhasse, o que causa sobrecarga, adoecimento e falhas no atendimento. O autor afirma que fixar em lei números mínimos de profissionais por equipe reduz a diferença entre estados e municípios. Segundo ele, equipes completas melhoram a segurança do paciente e o uso do dinheiro público.",
+  "depende_de": "Estados e municípios têm até 24 meses para adequar as equipes; a nova ambulância intermediária depende de regulamentação. O texto não indica a fonte dos recursos.",
+  "gerado_em": "2026-12-04T20:13:37Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

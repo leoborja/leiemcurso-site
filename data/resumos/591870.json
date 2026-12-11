@@ -1,0 +1,49 @@
+{
+ "id": 591870,
+ "titulo": "Separa e muda penas para inserir dados falsos e para alterar sistemas públicos",
+ "tldr": [
+  "Divide em dois crimes diferentes a inserção de dados falsos em sistema público e a alteração não autorizada de sistema, com penas maiores quando o crime atinge aposentados, pensionistas ou pacientes do SUS.",
+  "Servidores públicos autorizados a usar sistemas informatizados da administração pública.",
+  "Aguarda devolução de relator que deixou a Comissão de Constituição e Justiça e de Cidadania da Câmara desde 23/04/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:31:05Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=591870",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1132831",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Decreto-Lei nº 2.848, de 1940"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "91b1389ba6f42d6c",
+ "hash_tramitacao": "713499185b383437",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "",
+  "na_pratica": [
+   "Servidor que inserir dados falsos ou excluir dados corretos em sistema público passa a ter pena de detenção de 3 meses a 1 ano, podendo subir conforme o resultado do ato.",
+   "Se o crime for cometido contra a Previdência Social ou o SUS com dolo, a pena passa a ser reclusão de 2 a 4 anos e multa.",
+   "Se resultar em dano a aposentados, pensionistas ou pacientes do SUS, a pena sobe para reclusão de 3 a 8 anos e multa.",
+   "Servidor que modificar sistema sem autorização passa a ter pena de detenção de 6 meses a 2 anos, com penas maiores se o crime atingir a Previdência Social, o SUS, aposentados, pensionistas ou pacientes."
+  ],
+  "hoje": "Hoje a lei prevê reclusão de 2 a 12 anos e multa para quem insere dados falsos ou altera sistemas públicos com fim de obter vantagem ou causar dano, sem separar as duas condutas em artigos distintos.",
+  "segundo_o_autor": "Segundo a justificação, os crimes previstos hoje têm penas desproporcionais entre si, sendo a alteração de sistema, mais dolosa por exigir conhecimento técnico, punida igual ou menos que a inserção de dados falsos, que pode ocorrer por erro. O autor afirma que a lei atual não exige perícia digital para comprovar o dolo, levando a condenações por falhas de sistema. Ele cita a Lei nº 12.737, de 2012, que prevê pena máxima de 2 anos para invasão de sistema com obtenção de dados sigilosos, como parâmetro.",
+  "depende_de": "O texto entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-08T02:31:05Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

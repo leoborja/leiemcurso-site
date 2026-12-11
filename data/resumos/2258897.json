@@ -1,0 +1,48 @@
+{
+ "id": 2258897,
+ "titulo": "Obriga sites a exigir documento de identidade para comprovar maioridade do usuário",
+ "tldr": [
+  "Provedores de aplicações de internet passam a ter de exigir documento de identidade com foto para confirmar que o usuário é maior de idade antes do cadastro, e impedir que menores acessem conteúdo classificado para adultos.",
+  "Provedores de aplicações de internet e usuários que queiram se cadastrar em seus serviços.",
+  "Tramita em conjunto com o PL 2390/2015 na Comissão de Comunicação da Câmara, com último andamento em 18/06/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:13:48Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2258897",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1917444",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 12.965, de 2014"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "9b40aa03d667d103",
+ "hash_tramitacao": "88dc7b8503879759",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Marco Civil da Internet, lei que define regras gerais para o uso da internet no Brasil, hoje não exige comprovação de idade por documento para cadastro em sites.",
+  "na_pratica": [
+   "Provedores de aplicações de internet passam a exigir documento de identidade com foto compatível com a aparência do usuário para liberar qualquer cadastro.",
+   "O documento aceito pode ser carteira de identidade, carteira de trabalho, passaporte ou outro documento público de identificação.",
+   "Provedores ficam proibidos de dar a usuários menores de idade acesso a conteúdos e serviços classificados para adultos."
+  ],
+  "hoje": "Hoje o Marco Civil da Internet não exige comprovação de idade por documento para que alguém se cadastre em sites, bastando informar a data de nascimento.",
+  "segundo_o_autor": "Segundo a justificação, o Marco Civil da Internet não exige identificação para acesso a provedores de conteúdo, e hoje basta preencher a data de nascimento, inclusive de forma falsa, sem comprovação por documento. O autor afirma que isso expõe crianças e adolescentes a conteúdos inadequados, pornografia, cyberbullying e pedofilia. Ele defende exigir envio de documento de identidade digitalizado para comprovar maioridade antes do acesso.",
+  "depende_de": "O texto entra em vigor na data de publicação, sem outra condição indicada.",
+  "gerado_em": "2026-12-08T02:13:48Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

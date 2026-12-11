@@ -1,0 +1,48 @@
+{
+ "id": 1302562,
+ "titulo": "Reduz em 50% a tarifa de energia elétrica paga por universidades públicas",
+ "tldr": [
+  "Cria uma fonte de recursos dentro da Conta de Desenvolvimento Energético para cobrir um desconto de 50% na tarifa de energia elétrica cobrada de universidades públicas.",
+  "Universidades públicas e a Conta de Desenvolvimento Energético (CDE), fundo que financia subsídios no setor elétrico.",
+  "Aguarda parecer na Comissão de Educação da Câmara; relator designado em 03/07/2024. Em 30/08/2023 a comissão aprovou requerimento de audiência pública sobre o projeto."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T04:43:56Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=1302562",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1346071",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 10.438, de 2002",
+  "Lei nº 12.783, de 2013"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "987cd0f0f65ba807",
+ "hash_tramitacao": "11a4e50a8a3cd33c",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Conta de Desenvolvimento Energético (CDE) é um fundo que cobre descontos e subsídios nas tarifas de energia elétrica, com recursos de várias fontes previstas em lei.",
+  "na_pratica": [
+   "Universidades públicas passam a ter direito a um desconto de 50% na tarifa de fornecimento de energia elétrica.",
+   "A Conta de Desenvolvimento Energético passa a ter o objetivo de prover recursos para compensar esse desconto às universidades."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o autor constatou em visita a uma universidade federal que as tarifas de energia cobradas de universidades públicas estão entre as mais altas da estrutura tarifária. Ele afirma que isso é uma distorção, já que se trata de prestadora de serviço público de educação. O autor sustenta que o desconto de 50% liberaria recursos para ensino e pesquisa e teria pouco impacto sobre a Conta de Desenvolvimento Energético, pelo consumo pequeno das universidades frente ao total nacional.",
+  "depende_de": "O texto diz que a Conta de Desenvolvimento Energético deve prover os recursos para o desconto, conforme regulamentação do Poder Executivo, mas não detalha a fonte específica desses recursos.",
+  "gerado_em": "2026-12-08T04:43:56Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

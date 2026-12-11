@@ -1,0 +1,48 @@
+{
+ "id": 2371626,
+ "titulo": "Destina 10% do FPM aos municípios do interior conforme a área territorial",
+ "tldr": [
+  "Do dinheiro do Fundo de Participação dos Municípios (FPM) hoje repartido por critérios populacionais, 10% passaria a ser dividido entre os municípios que não são capitais de acordo com o tamanho de cada território.",
+  "Municípios brasileiros que não são capitais de estado, especialmente os de maior extensão territorial.",
+  "Devolvida ao autor pela Mesa da Câmara em 22/09/2023, com base em regra sobre iniciativa de matéria orçamentária/financeira."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-05T00:30:45Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2371626",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2293859",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 5.172, de 1966",
+  "Lei Complementar nº 91, de 1997"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "e04df58d3f8aa660",
+ "hash_tramitacao": "8c1967efc0cec8d8",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "O Fundo de Participação dos Municípios (FPM) é dinheiro federal repassado a todos os municípios, pago com parte do que a União arrecada de impostos, e hoje a parcela destinada aos municípios do interior é dividida principalmente pelo número de habitantes de cada um.",
+  "na_pratica": [
+   "A parcela de 90% do FPM destinada aos municípios que não são capitais passa a ter 10% dela separada e redistribuída por área territorial.",
+   "Cada município do interior passa a receber essa fatia de 10% proporcionalmente ao tamanho de seu território, conforme dados do IBGE.",
+   "Os outros 90% dessa parcela continuam sendo distribuídos pelos critérios já existentes, como população.",
+   "O IBGE passa a ser a fonte oficial das informações de área territorial usadas no cálculo."
+  ],
+  "hoje": "Hoje a parcela do FPM destinada aos municípios que não são capitais é distribuída principalmente conforme a faixa de população de cada município, sem levar em conta a área territorial.",
+  "segundo_o_autor": "Segundo a justificação, o Brasil tem regiões muito diferentes: no Sul e Sudeste há mais municípios e mais infraestrutura, com menor custo para prestar serviços públicos, enquanto no Norte há menos municípios espalhados em áreas muito maiores, o que torna a prestação de serviços públicos mais cara. O autor afirma que reservar 10% dos recursos do FPM dos municípios do interior para distribuição por área territorial ajuda a reduzir esse desequilíbrio, já que hoje a partilha se baseia só no critério populacional.",
+  "depende_de": "A lei complementar entra em vigor na data da publicação, mas só produz efeitos a partir de 1º de janeiro do exercício financeiro seguinte.",
+  "gerado_em": "2026-12-05T00:38:26Z",
+  "versao": "2026-12-04.3",
+  "modelo": "sonnet"
+ }
+}

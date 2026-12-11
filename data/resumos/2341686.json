@@ -1,0 +1,48 @@
+{
+ "id": 2341686,
+ "titulo": "Limita a penhora de salários altos a uma faixa entre 10% e 20% dos ganhos mensais",
+ "tldr": [
+  "Hoje salários e remunerações em geral não podem ser penhorados, salvo para dívida de alimentos ou valores acima de 50 salários mínimos mensais; o texto cria faixa intermediária, permitindo penhorar entre 10% e 20% de quem ganha mais de 5 salários mínimos.",
+  "Pessoas devedoras em processos judiciais que recebem salário, remuneração, aposentadoria, pensão ou honorários de profissional liberal.",
+  "Tramitando em conjunto com o PL 2396/2022 na Comissão de Constituição e Justiça e de Cidadania da Câmara; devolvido ao relator em 29/04/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:31:05Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2341686",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2222133",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.105, de 2015"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "9af68330dda260c8",
+ "hash_tramitacao": "c05bf8faba33fc14",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Código de Processo Civil protege salários, aposentadorias, pensões e remunerações em geral contra penhora, com exceção hoje apenas para dívidas de pensão alimentícia ou para a parte que passa de 50 salários mínimos mensais.",
+  "na_pratica": [
+   "Quem ganha entre 5 e 10 salários mínimos passa a poder ter até 10% de seus ganhos penhorados em processos judiciais.",
+   "Quem ganha mais de 10 salários mínimos passa a poder ter entre 10% e até 20% de seus ganhos penhorados.",
+   "Quem ganha até 5 salários mínimos continua com a remuneração protegida contra penhora, exceto em dívidas de pensão alimentícia."
+  ],
+  "hoje": "Hoje salários e remunerações em geral são protegidos contra penhora, com exceção de dívidas de pensão alimentícia ou da parte do rendimento que supera 50 salários mínimos por mês.",
+  "segundo_o_autor": "Segundo a justificação, a penhora de salários movimenta o Judiciário de forma cara para resolver dívidas de pequeno valor, pressionando quem tem poucos recursos. O autor afirma que a jurisprudência do STJ já criou formas de flexibilizar a proteção legal contra penhora de salários, e o projeto regulamenta essa prática, citando que, segundo o IBGE, cerca de 90% dos brasileiros ganhavam menos de certo valor mensal em 2021.",
+  "depende_de": "Entra em vigor na data de publicação; o texto não trata de gasto público.",
+  "gerado_em": "2026-12-08T02:31:05Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

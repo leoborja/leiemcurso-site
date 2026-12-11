@@ -1,0 +1,48 @@
+{
+ "id": 2638086,
+ "titulo": "Cria programa federal para financiar ônibus menos poluentes e tarifa zero em consórcios de cidades",
+ "tldr": [
+  "Cria um fundo federal para trocar frotas de transporte público por veículos de emissão zero. Também define regras para repassar a municípios e consórcios dinheiro de impostos e royalties de petróleo para baratear ou zerar tarifas.",
+  "Municípios, consórcios metropolitanos, empresas públicas e concessionárias privadas de transporte coletivo e o Ministério das Cidades.",
+  "Aguarda parecer do relator na Comissão de Viação e Transportes da Câmara. O prazo para emendas terminou em 24/11/2026 sem nenhuma apresentada. O PL 3551/2026 tramita junto."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T19:02:20Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2638086",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3158960",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 15.432, de 2026",
+  "Lei Complementar nº 224, de 2025"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "18ab2cff8945ca7f",
+ "hash_tramitacao": "c9c6c0e84ba17a54",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "O texto cria um programa federal para ajudar cidades a pagar ônibus menos poluentes e tarifas baixas ou zero, com um subfundo gerido pelo Ministério das Cidades e abastecido em parte com arrecadação recuperada pelo corte de benefícios fiscais federais.",
+  "na_pratica": [
+   "O Ministério das Cidades passa a gerir um subfundo com 10% do que a União voltar a arrecadar com o corte de benefícios em PIS/Pasep, Cofins, CSLL e contribuição previdenciária patronal.",
+   "Empresas públicas de ônibus têm prioridade no subfundo; privadas só recebem com tributos em dia há 12 meses, balanço auditado e dados de GPS e bilhetagem compartilhados.",
+   "Consórcios de cidades têm preferência nos repasses da CIDE-Combustíveis e da parte extra dos royalties de petróleo da União; quem paga por quilômetro rodado pode ter até 15% a mais.",
+   "Cidades e consórcios devem enviar todo ano relatórios auditados sobre emissões, satisfação e horários; falhar sem justificativa por dois anos seguidos suspende parte dos repasses."
+  ],
+  "hoje": "A lei do transporte público coletivo já manda que a bilhetagem e o monitoramento da frota fiquem sob controle público ou sejam compartilhados com ele, e que o planejamento tenha metas de qualidade e satisfação.",
+  "segundo_o_autor": "Segundo a justificação, as prefeituras precisam de apoio federal seguro para o transporte público, e o autor cita a suspensão na Justiça da licitação metropolitana de Aracaju. Ele afirma que o texto separa só as contribuições para o subfundo e deixa a parte dos impostos no caixa geral, respeitando a Constituição. O autor diz ainda que o cálculo dos royalties usa só a parte da União, sem tirar de estados e municípios, e que o pagamento por quilômetro rodado é incentivado, não obrigatório.",
+  "depende_de": "Entra em vigor na publicação; os repasses dependem de convênio ou contrato com metas e prazo de até 5 anos, e o Poder Executivo regulamenta no que couber, inclusive o bônus de até 15%.",
+  "gerado_em": "2026-12-04T19:06:20Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

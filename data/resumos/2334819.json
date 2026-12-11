@@ -1,0 +1,48 @@
+{
+ "id": 2334819,
+ "titulo": "Aumenta o peso limite para um veículo ser classificado como caminhonete",
+ "tldr": [
+  "O peso bruto total máximo para um veículo de carga ser considerado caminhonete (e não caminhão) sobe no Código de Trânsito Brasileiro, mudando a categoria de habilitação exigida e regras de estacionamento.",
+  "Motoristas e proprietários de picapes e utilitários, e órgãos de trânsito.",
+  "Aguarda designação de relator na Comissão de Constituição e Justiça da Câmara; parecer do relator apresentado e relator deixou a comissão em 08/04/2026. Aprovado na Comissão de Viação e Transportes em 13/09/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:38:37Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2334819",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2205730",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.503, de 1997"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "4dcb2dab5cf66236",
+ "hash_tramitacao": "35d251b7d3ec718a",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Código de Trânsito Brasileiro usa o peso bruto total do veículo para definir se ele é caminhonete ou caminhão, o que determina a categoria de habilitação exigida do condutor e regras de estacionamento em ladeiras.",
+  "na_pratica": [
+   "Veículos com peso bruto total maior poderão ser classificados como caminhonete em vez de caminhão, conforme o novo limite definido no anexo da lei.",
+   "A categoria de habilitação B (até três mil e setecentos quilogramas) e C (acima desse peso) para condução de veículos de carga é mantida com os mesmos limites de peso.",
+   "A regra sobre estacionar em subida ou descida sem freio ou calço passa a valer para veículos com peso bruto total superior a três mil e setecentos quilogramas."
+  ],
+  "hoje": "Hoje o Código de Trânsito já usa o peso bruto total de três mil e setecentos quilogramas para separar caminhonete de caminhão nas categorias de habilitação B e C; o projeto altera a definição de caminhonete no anexo de conceitos.",
+  "segundo_o_autor": "Segundo a justificação, o Código de Trânsito Brasileiro está perto de completar vinte e cinco anos e precisa de revisão para acompanhar a evolução tecnológica dos veículos. O autor afirma que sistemas modernos de freio e controle de estabilidade tornaram picapes e utilitários mais seguros, permitindo transportar mais carga com os mesmos riscos de antes, o que justificaria atualizar o limite de peso da categoria caminhonete.",
+  "depende_de": "Entra em vigor na data da publicação; não depende de regulamentação.",
+  "gerado_em": "2026-12-08T02:38:37Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

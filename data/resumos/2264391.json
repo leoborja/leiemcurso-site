@@ -1,0 +1,47 @@
+{
+ "id": 2264391,
+ "titulo": "Permite deduzir do Imposto de Renda gastos com remédios de uso contínuo para doenças crônicas",
+ "tldr": [
+  "Passa a permitir que pessoas físicas deduzam da base de cálculo do Imposto de Renda os valores pagos na compra de medicamentos de uso contínuo para doenças crônicas, desde que comprovados por laudo médico.",
+  "Pessoas físicas que declaram Imposto de Renda e têm gastos com medicamentos de uso contínuo para doenças crônicas.",
+  "Tramita em conjunto com o PL 1457/2022; devolvida à relatoria na Comissão de Finanças e Tributação em 05/06/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T04:48:41Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2264391",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1936460",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.250, de 1995"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "b510bb215e8d5d4e",
+ "hash_tramitacao": "b4b273645c101268",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A lei do Imposto de Renda já permite deduzir gastos médicos e hospitalares da base de cálculo do imposto; o projeto amplia essa dedução para remédios de uso contínuo comprados em farmácia.",
+  "na_pratica": [
+   "Contribuintes passam a poder deduzir do Imposto de Renda os gastos com medicamentos de uso contínuo para doenças crônicas.",
+   "A dedução exige comprovação por laudo médico do uso contínuo do medicamento."
+  ],
+  "hoje": "Hoje a lei permite deduzir gastos com médicos, hospitais e exames, mas só autoriza deduzir compra de remédios quando incluída em conta de hospital, não quando comprada diretamente em farmácia.",
+  "segundo_o_autor": "Segundo a justificação, a legislação atual só permite deduzir gastos com medicamentos quando incluídos em contas de hospital, mesmo que a compra em farmácia seja por recomendação médica e para uso contínuo. O autor cita como exemplo remédios caríssimos para atrofia muscular espinhal e para doenças raras como a lipofuscinose ceróide neuronal.",
+  "depende_de": "O texto entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-08T04:48:41Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

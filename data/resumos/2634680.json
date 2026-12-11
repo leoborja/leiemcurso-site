@@ -1,0 +1,47 @@
+{
+ "id": 2634680,
+ "titulo": "Cria sistema nacional para troca padronizada de dados sobre ativos financeiros e garantias",
+ "tldr": [
+  "Cria o Open Asset Brasil, conjunto de regras para que registradoras, bancos e outras instituições troquem dados sobre títulos, recebíveis e garantias de forma padronizada e rastreável, sob supervisão dos reguladores.",
+  "Bancos, instituições de pagamento, registradoras, custodiantes e demais participantes do mercado financeiro e de capitais, e seus reguladores.",
+  "Aguarda parecer na Comissão de Desenvolvimento Econômico da Câmara; nova relatora foi designada em 25/11/2026 após a anterior renunciar."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T19:02:19Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2634680",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3151439",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 13.709, de 2018"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "50b0066b9635aca2",
+ "hash_tramitacao": "ab739291d42933f5",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "Ativos e direitos creditórios são títulos, contratos e recebíveis que dão direito a receber dinheiro no futuro e podem servir de garantia em empréstimos. Eles são registrados por entidades supervisionadas por reguladores como o Banco Central e a CVM.",
+  "na_pratica": [
+   "Registradoras, custodiantes, bancos e outros participantes autorizados passam a trocar dados sobre quem é dono de um ativo e se ele está dado em garantia, seguindo padrões comuns e rastreáveis.",
+   "O sistema não cria um registro único nem centralizado: as infraestruturas existentes continuam operando, sob supervisão dos seus reguladores.",
+   "Os participantes devem adotar medidas de segurança cibernética, comunicar incidentes relevantes e seguir a Lei Geral de Proteção de Dados quando houver dados pessoais.",
+   "Os participantes ficam proibidos de práticas que restrinjam a concorrência, e o sistema deve permitir a transferência padronizada de garantias entre instituições."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, as informações sobre ativos e garantias estão espalhadas entre várias instituições, o que encarece a verificação de quem é o dono e se o bem já está comprometido. O autor afirma que padrões comuns de troca de dados reduzem esses custos sem criar estrutura estatal única. Segundo ele, isso facilita a troca de garantias e deixa mais bancos concorrerem na oferta de crédito.",
+  "depende_de": "Entra em vigor na publicação; o Poder Executivo e os reguladores têm até 180 dias para editar as regras, e os participantes terão prazos escalonados de adaptação.",
+  "gerado_em": "2026-12-04T19:06:20Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

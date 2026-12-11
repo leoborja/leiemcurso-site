@@ -1,0 +1,49 @@
+{
+ "id": 2638483,
+ "titulo": "Cria filtro de relevância para o Superior Tribunal de Justiça aceitar recursos especiais",
+ "tldr": [
+  "O STJ deixa de julgar recurso especial cuja questão não seja relevante do ponto de vista econômico, político, social ou jurídico, com decisão de 2/3 do órgão julgador. O recorrente deve demonstrar essa relevância.",
+  "Partes e advogados em processos que chegam ao Superior Tribunal de Justiça, além de juízes e tribunais de todo o país.",
+  "Aprovado no Plenário da Câmara em 14/07/2026, em regime de urgência. Virou a Lei 15.484/2026, publicada em 04/08/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "justificacao_senado",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T20:19:46Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2638483",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3159931",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.105, de 2015",
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "25b404bf9fa8a6ec",
+ "hash_tramitacao": "33e9b4f63cf10a71",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "O recurso especial é o pedido para que o Superior Tribunal de Justiça (STJ) revise decisões de outros tribunais sobre leis federais. A Constituição passou a prever um filtro de relevância para esses recursos, que dependia de lei.",
+  "na_pratica": [
+   "Quem recorre ao STJ passa a ter de mostrar, em tópico próprio, por que a questão é relevante do ponto de vista econômico, político, social ou jurídico; sem isso, o recurso é recusado.",
+   "O STJ só pode recusar o recurso por falta de relevância com o voto de 2/3 dos membros do órgão julgador, em decisão da qual não cabe recurso.",
+   "Reconhecida a relevância, o relator pode suspender processos sobre o mesmo tema em todo o país por 6 meses, prorrogáveis uma vez por mais 6.",
+   "As decisões do STJ nesses casos passam a ser de seguimento obrigatório por juízes e tribunais."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o STJ recebe um volume crescente de processos e atua como tribunal de revisão de casos individuais. O autor afirma que o filtro, inspirado na repercussão geral usada no Supremo, fará o STJ fixar entendimentos que os demais tribunais devem seguir, e que temas sem relevância serão resolvidos nas instâncias inferiores. Ele cita que, em 2024, o número de ações distribuídas foi de 501.024.",
+  "depende_de": "Entra em vigor 30 dias após a publicação; o STJ deve definir as regras de aplicação no seu regimento interno, e a exigência vale para recursos contra decisões publicadas depois disso.",
+  "gerado_em": "2026-12-04T20:23:08Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

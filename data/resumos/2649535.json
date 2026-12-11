@@ -1,0 +1,49 @@
+{
+ "id": 2649535,
+ "titulo": "Aumenta o mínimo de votos individuais para candidatos ocuparem vagas de deputado e vereador",
+ "tldr": [
+  "O candidato precisa de pelo menos 30% do quociente eleitoral, e não mais 10%, para ser eleito pelas vagas da sua legenda. Para as sobras de vagas, o mínimo sobe de 20% para 40%.",
+  "Candidatos e legendas em eleições proporcionais, como as de deputados e vereadores.",
+  "Recebido pela Comissão de Constituição e Justiça e de Cidadania em 02/12/2026, aguarda a escolha de relator; depois vai ao Plenário."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-08T18:19:52Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2649535",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3187506",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 4.737, de 1965",
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "a4d2f57e647c9c23",
+ "hash_tramitacao": "eca15a0c8555d213",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Nas eleições para deputado e vereador, o quociente eleitoral é o número de votos que vale uma vaga. Cada legenda ganha vagas conforme seus votos, preenchidas pelos candidatos mais votados que atinjam um mínimo de votos próprios.",
+  "na_pratica": [
+   "Candidatos só ocupam as vagas conquistadas pela legenda se tiverem votos iguais ou acima de 30% do quociente eleitoral.",
+   "Na disputa pelas vagas que sobram, os candidatos precisam de pelo menos 40% do quociente eleitoral.",
+   "As legendas continuam precisando de 80% do quociente eleitoral para disputar as vagas que sobram."
+  ],
+  "hoje": "Hoje o candidato precisa de 10% do quociente eleitoral para ocupar vaga da legenda e de 20% para disputar as vagas que sobram.",
+  "segundo_o_autor": "Segundo a justificação, é preciso ligar mais o desempenho individual do candidato ao acesso à vaga. O autor afirma que elevar os mínimos valoriza quem teve votação mais expressiva sem abandonar o sistema proporcional. Segundo ele, a mudança também estimula a montagem de chapas com candidatos competitivos.",
+  "depende_de": "Entra em vigor na publicação, mas não vale para eleição que ocorra até um ano depois, como manda a Constituição.",
+  "gerado_em": "2026-12-08T18:19:52Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

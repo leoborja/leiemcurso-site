@@ -1,0 +1,51 @@
+{
+ "id": 2242709,
+ "titulo": "Facilita a transferência de terras federais para Roraima e Amapá e muda regras da faixa de fronteira",
+ "tldr": [
+  "Altera regras para doar terras da União a Roraima e Amapá, reduz exigências para empresas de colonização na faixa de fronteira desses Estados e permite reduzir a reserva legal exigida em imóveis rurais.",
+  "Estados de Roraima e Amapá, proprietários rurais dessas regiões, beneficiários de títulos de terra da União e pequenos agricultores a serem assentados.",
+  "Em análise na Comissão da Amazônia e dos Povos Originários e Tradicionais da Câmara desde 08/09/2025, com três outros projetos apensados; parecer aprovado na Comissão de Agricultura em 03/09/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:19:40Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2242709",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1872566",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 10.304, de 2001",
+  "Lei nº 6.634, de 1979",
+  "Lei nº 12.651, de 2012"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "40670eea1533b56b",
+ "hash_tramitacao": "4963c849097ea540",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Uma lei de 2001 prevê a transferência de terras da União para os Estados de Roraima e Amapá, excluindo certas áreas, como as já destinadas a assentamentos ou unidades de conservação.",
+  "na_pratica": [
+   "Empresas de colonização e loteamento rural em Roraima e Amapá só precisam de autorização prévia do Conselho de Defesa Nacional se estiverem perto da linha de fronteira, numa faixa menor que a atual.",
+   "Terras federais arrecadadas em nome da União em Roraima são transferidas gratuitamente ao Estado, com exclusões para assentamentos e unidades de conservação já definidos.",
+   "Em Roraima e Amapá, o governo estadual pode reduzir a área de reserva legal exigida nos imóveis rurais para até 50%, sob certas condições.",
+   "Parte da Floresta Nacional de Roraima, com área delimitada no texto, é destinada ao assentamento de pequenos agricultores."
+  ],
+  "hoje": "Hoje a lei da faixa de fronteira exige autorização prévia do Conselho de Defesa Nacional para instalação de empresas de colonização e loteamento rural em toda a faixa de 150 km, sem a exceção menor prevista no projeto para Roraima e Amapá.",
+  "segundo_o_autor": "Segundo a justificação, passaram-se décadas sem que a União concretizasse a doação de terras prevista para Roraima e Amapá, em parte porque muitos títulos de terra não têm coordenadas precisas ou registro em cartório. O autor afirma que facilitar a presença de brasileiros na fronteira fortalece a soberania e reduz custos de produção, e associa a falta de regularização fundiária aos incêndios na Amazônia, citando que governantes da região apontam essa falta como o maior obstáculo ao controle do problema.",
+  "depende_de": "O texto prevê prazo de um ano para a União excluir as áreas que não entram na transferência e fazer o georreferenciamento das glebas; passado esse prazo sem georreferenciamento, valem os dados do Incra.",
+  "gerado_em": "2026-12-08T03:19:40Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "id": 2173745,
+ "titulo": "Cria reajuste anual automático do limite de faturamento do MEI pela inflação",
+ "tldr": [
+  "O teto de receita bruta anual que define o MEI passa a ser corrigido todo mês de janeiro conforme a variação do Índice Nacional de Preços ao Consumidor do ano anterior.",
+  "Microempreendedores Individuais.",
+  "Tramita em conjunto com o PLP 327/2016 no Plenário da Câmara, sob urgência; último andamento em 29/04/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T01:38:19Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2173745",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1656382",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei Complementar nº 123, de 2006"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "e09ef53aa1b58037",
+ "hash_tramitacao": "3d0b8d823699514c",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O limite de faturamento que define quem pode ser MEI está fixado em valor em reais na Lei Complementar nº 123/2006 e hoje só muda se uma lei nova alterar esse número.",
+  "na_pratica": [
+   "O teto de faturamento do MEI passa a subir automaticamente todo ano, em janeiro, conforme a inflação medida pelo INPC do ano anterior.",
+   "Os MEIs deixam de depender de uma lei específica para que o limite de faturamento seja atualizado.",
+   "O Comitê Gestor do Simples Nacional continua responsável por regulamentar os valores fixos mensais pagos pelo MEI."
+  ],
+  "hoje": "Hoje o limite de receita bruta anual do MEI só muda se uma lei alterar esse valor; não há regra de correção automática, segundo a lei em vigor.",
+  "segundo_o_autor": "Segundo a justificação, o MEI que supera o teto de faturamento por progresso do próprio negócio passa a sofrer tributação diferenciada, mesmo que seus custos, vinculados ao salário mínimo, tenham subido na mesma proporção. O autor afirma que corrigir o teto pelo INPC evita esse efeito, já que esse índice também é usado para fixar o salário mínimo.",
+  "depende_de": "O texto diz que entra em vigor na data de publicação, sem outras condições.",
+  "gerado_em": "2026-12-08T01:38:19Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

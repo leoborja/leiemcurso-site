@@ -1,0 +1,43 @@
+{
+ "id": 1202402639,
+ "titulo": "Cria banco de dados sobre a situação dos equipamentos dos hospitais da rede pública estadual",
+ "tldr": [
+  "Os hospitais públicos passam a informar, em um banco de dados gerido pela Secretaria de Estado de Saúde, quais equipamentos têm, em que estado estão e de quais novos equipamentos precisam.",
+  "Hospitais da rede pública de Minas Gerais e a Secretaria de Estado de Saúde.",
+  "Pronto para votação em 1º turno no Plenário. As três comissões aprovaram parecer favorável na forma do Substitutivo 1; a última foi a de Fiscalização Financeira e Orçamentária, em 28/10/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T21:14:12Z",
+ "revisado": false,
+ "url_fonte": "https://www.almg.gov.br/projetos-de-lei/PL/2639/2024",
+ "url_inteiro_teor": "https://www.almg.gov.br/atividade-parlamentar/projetos-de-lei/texto/?tipo=PL&num=2639&ano=2024",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "49ded5bd3c7728ef",
+ "hash_tramitacao": "db6f9416fed42a3b",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "Os hospitais da rede pública estadual usam equipamentos que precisam de manutenção e troca, e a Secretaria de Estado de Saúde (SES) planeja compras e distribuição desses aparelhos.",
+  "na_pratica": [
+   "Os hospitais da rede pública passam a ter de inserir e atualizar num banco de dados a lista de equipamentos, com data de compra, estado de conservação e necessidade de manutenção ou troca.",
+   "Os hospitais também devem informar pedidos de novos equipamentos, com justificativa técnica, e projetos em andamento que exijam aparelhos específicos.",
+   "A SES administra o banco, repassa as informações ao Ministério da Saúde e deve treinar os gestores dos hospitais para usá-lo.",
+   "O texto recomenda que a SES use os dados para definir prioridades de compra e informar parlamentares sobre as necessidades de cada hospital."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, faltam informações organizadas e atualizadas sobre as necessidades dos hospitais e a situação de seus equipamentos. O autor afirma que o banco de dados centraliza essas informações para a SES e o Ministério da Saúde decidirem compras, manutenção e substituição. Ele argumenta que os dados ajudam a direcionar recursos e emendas parlamentares para onde há necessidade.",
+  "depende_de": "Entra em vigor na data de publicação; o texto não indica a fonte dos recursos para criar o banco de dados e treinar os gestores.",
+  "gerado_em": "2026-12-04T21:16:59Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

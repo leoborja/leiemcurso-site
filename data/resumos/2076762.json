@@ -1,0 +1,47 @@
+{
+ "id": 2076762,
+ "titulo": "Obriga rótulos de produtos que causam sonolência a trazer alerta visível",
+ "tldr": [
+  "Cria exigência de alerta no rótulo, em padrão a ser definido por regulamento, para produtos que possam causar sonolência ou reduzir a capacidade cognitiva do usuário.",
+  "Fabricantes de medicamentos e outros produtos sujeitos à lei de vigilância sanitária que possam causar sonolência.",
+  "Aguarda parecer na Comissão de Defesa do Consumidor da Câmara, após parecer aprovado na Comissão de Saúde em 17/05/2023. Último andamento 13/03/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:46:51Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2076762",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1431651",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 6.360, de 1976"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "6f0173c814d995c5",
+ "hash_tramitacao": "e4c115fa7d8d4079",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A lei de vigilância sanitária define regras para rótulos de medicamentos e outros produtos regulados; o projeto cria uma exigência específica de alerta nesses rótulos.",
+  "na_pratica": [
+   "Produtos que podem causar sonolência ou redução da capacidade cognitiva passam a ter de trazer alerta no rótulo, em padrão definido por regulamento.",
+   "O descumprimento é tratado como infração sanitária, sujeita a processo e penalidades previstos em lei."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, estudos apontam que entre 27% e 32% dos acidentes de trânsito ocorrem por sono, e as bulas hoje só informam efeitos adversos dentro da embalagem lacrada, após a compra. O autor afirma que as normas atuais sobre rotulagem de medicamentos não exigem alerta específico de sonolência, o que considera uma lacuna com consequências para a saúde pública.",
+  "depende_de": "Entra em vigor cento e oitenta dias após a publicação; o padrão do alerta depende de regulamento.",
+  "gerado_em": "2026-12-08T02:46:50Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

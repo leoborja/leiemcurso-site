@@ -1,0 +1,51 @@
+{
+ "id": 2221957,
+ "titulo": "Cria cadastro positivo de motoristas profissionais no Código de Trânsito",
+ "tldr": [
+  "Cria um banco de dados nacional sobre o histórico de conduta de motoristas profissionais e vincula a ele descontos na pontuação de infrações e no imposto sobre veículos para quem fizer exames toxicológicos antes do prazo.",
+  "Condutores profissionais das categorias C, D e E, taxistas, órgãos de trânsito e laboratórios credenciados para exames toxicológicos.",
+  "Aguarda designação de relatoria na Comissão de Finanças e Tributação da Câmara; parecer da relatoria anterior, pela rejeição, aprovado em 16/10/2024; apensada ao PL 8085/2014 desde 14/04/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:38:37Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2221957",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1813784",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.503, de 1997",
+  "Lei nº 12.009, de 2009",
+  "Lei nº 13.103, de 2015"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "bca251ea788f001b",
+ "hash_tramitacao": "d8b199660f1f6f16",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Código de Trânsito já exige exame toxicológico para habilitação e renovação da carteira de motoristas das categorias C, D e E, com janela de detecção mínima de 90 dias.",
+  "na_pratica": [
+   "É criado um banco de dados nacional, administrado pelo órgão máximo de trânsito da União, com o histórico de conduta de motoristas profissionais, mediante autorização prévia do cadastrado.",
+   "Motoristas profissionais que fizerem o exame toxicológico antes do prazo obrigatório passam a ter desconto na pontuação de infrações e desconto no imposto sobre veículos, nos termos de regulamento.",
+   "Quebrar o sigilo ou compartilhar indevidamente dados desse banco passa a ser crime, com pena de reclusão de um a quatro anos e multa.",
+   "Laboratórios credenciados pelo DENATRAN realizam os exames toxicológicos em livre concorrência, sendo proibido ao poder público fixar preços ou limitar o número de laboratórios."
+  ],
+  "hoje": "A lei em vigor já exige exame toxicológico periódico para condutores das categorias C, D e E, mas não prevê banco de dados de histórico de conduta nem descontos associados a exames antecipados.",
+  "segundo_o_autor": "Segundo a justificação, a legislação atual não tem rigidez suficiente no controle da habilitação de motoristas profissionais, e muitos deixam de fazer os exames toxicológicos exigidos ou migram para categorias sem essa obrigação. A autora afirma que o cadastro positivo incentivaria boas práticas ao recompensar condutores que se anteciparem aos exames, e cita que cerca de 30% dos motoristas profissionais seriam, segundo estudos citados, potenciais usuários regulares de drogas.",
+  "depende_de": "O texto diz que a lei entra em vigor 180 dias após a publicação e prevê descontos no imposto sobre veículos, cujos termos ficam a cargo de regulamento do CONTRAN e dos estados.",
+  "gerado_em": "2026-12-08T02:38:37Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "id": 2326663,
+ "titulo": "Inclui quem gera própria energia solar ou eólica nos conselhos de consumidores de energia elétrica",
+ "tldr": [
+  "Consumidores que também produzem energia elétrica (como quem tem painel solar em casa ou empresa) passam a ter assento nos conselhos consultivos que discutem tarifas e qualidade do serviço de energia.",
+  "Consumidores-geradores de energia (prossumidores) e as distribuidoras de energia elétrica, que mantêm esses conselhos.",
+  "Aguarda recebimento na Comissão de Constituição e Justiça da Câmara desde 10/12/2025, após parecer aprovado na Comissão de Minas e Energia em 03/12/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:04:16Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2326663",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2183289",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.631, de 1993",
+  "Lei nº 14.300, de 2022"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "bef3e0a17b1f4813",
+ "hash_tramitacao": "219a2dccaaefc7fb",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Cada distribuidora de energia elétrica mantém um Conselho de Consumidores, grupo consultivo formado por representantes de categorias de clientes, que discute tarifas e qualidade do fornecimento.",
+  "na_pratica": [
+   "Os Conselhos de Consumidores das distribuidoras de energia passam a incluir representantes dos consumidores-geradores, que produzem sua própria energia solar ou eólica.",
+   "Consumidores-geradores passam a poder participar das discussões sobre tarifas e qualidade do serviço nesses conselhos."
+  ],
+  "hoje": "Hoje os Conselhos de Consumidores são formados por representantes das classes tarifárias residencial, comercial, industrial, rural e poder público, sem previsão para consumidores-geradores.",
+  "segundo_o_autor": "Segundo a justificação, a lei que criou os conselhos de consumidores ficou defasada depois que uma lei de 2022 passou a regular quem gera sua própria energia elétrica, os prossumidores. O autor defende a inclusão desse grupo nos conselhos para que suas demandas sejam discutidas sob a perspectiva de suas atividades. Ele cita reportagem de jornal segundo a qual empresas como supermercados e farmácias adotam geração própria de energia para reduzir custos.",
+  "depende_de": "O texto diz que entra em vigor na data de publicação e não depende de regulamentação adicional para valer.",
+  "gerado_em": "2026-12-08T03:04:16Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

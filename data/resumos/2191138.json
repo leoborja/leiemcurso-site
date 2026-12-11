@@ -1,0 +1,47 @@
+{
+ "id": 2191138,
+ "titulo": "Define que Receita Federal e Incra calculem preço de referência da terra para o ITR",
+ "tldr": [
+  "O valor de referência da terra usado para calcular o Imposto Territorial Rural passa a seguir tabela de preços médios por município, feita pela Receita Federal com participação do Incra, em vez de depender da autoavaliação do proprietário.",
+  "Proprietários rurais que declaram o ITR, a Receita Federal e o Incra.",
+  "Em análise na Comissão de Finanças e Tributação da Câmara desde 03/12/2024, após parecer pela rejeição aprovado na Comissão de Agricultura em 27/11/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T04:23:59Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2191138",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1707717",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.393"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "7d3aa17bd122f97c",
+ "hash_tramitacao": "e075d489c007794a",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O ITR é cobrado anualmente de quem tem propriedade, domínio útil ou posse de imóvel rural, com valor calculado a partir do preço de mercado da terra declarado pelo proprietário.",
+  "na_pratica": [
+   "Proprietários rurais passam a usar tabela de preços médios de terra por município, divulgada pela Receita Federal com participação do Incra, para declarar o valor da terra no ITR.",
+   "As informações sobre uso do imóvel na declaração do ITR devem corresponder aos dados do Cadastro Ambiental Rural, sob pena de multa a ser fixada em regulamento."
+  ],
+  "hoje": "Hoje a lei prevê que os preços das terras para o ITR observem levantamentos das secretarias de agricultura estaduais ou municipais, sem exigir tabela unificada da Receita Federal.",
+  "segundo_o_autor": "Segundo a justificação, o processo de autoavaliação da terra pelo proprietário deixa margem para subjetividade, usada por uma minoria para subavaliar imóveis, e a regra que prevê levantamentos das secretarias de agricultura nunca funcionou na prática, por falta de estrutura das prefeituras. O autor afirma que uma tabela padronizada da Receita Federal com o Incra elimina essa subjetividade e beneficia os produtores rurais.",
+  "depende_de": "Entra em vigor na data de publicação; a multa por informações divergentes do Cadastro Ambiental Rural será fixada em regulamento.",
+  "gerado_em": "2026-12-08T04:23:59Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,51 @@
+{
+ "id": 2219030,
+ "titulo": "Ajusta artigos do Código de Processo Civil para corrigir contradições com outras leis",
+ "tldr": [
+  "Diversos artigos do Código de Processo Civil, do Código Civil e de outras leis processuais são alterados para eliminar contradições entre essas normas, sem criar regras novas de fundo.",
+  "Partes, advogados e juízes envolvidos em processos civis, de mediação e de mandado de injunção.",
+  "Retirado de pauta na Comissão de Constituição e Justiça da Câmara em 02/12/2026, a pedido do relator, após parecer pela aprovação com substitutivo apresentado em 10/11/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T01:56:12Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2219030",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1803374",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 13.105, de 2015",
+  "Lei nº 13.300, de 2016",
+  "Lei nº 10.406, de 2002"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "a243c4fcbb369f7e",
+ "hash_tramitacao": "9f85dfc2e9b82aaf",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O texto trata de regras do processo civil brasileiro, reunidas principalmente no Código de Processo Civil, que organiza como tramitam as ações na Justiça.",
+  "na_pratica": [
+   "A mediação judicial passa a seguir os mesmos princípios já previstos na Lei da Mediação, incluindo busca pelo consenso, boa-fé e igualdade.",
+   "O protesto de dívida reconhecida em sentença poderá ser cancelado pelo juiz em até 3 dias após comprovado o pagamento integral.",
+   "O recurso contra decisão que nega mandado de injunção ou de segurança coletivo passa a ter prazo de 15 dias, em vez do prazo atual.",
+   "Pessoas com deficiência podem pedir sua própria interdição em juízo, regra já prevista no Estatuto da Pessoa com Deficiência mas ausente do Código de Processo Civil."
+  ],
+  "hoje": "Hoje o recurso contra a decisão que indefere o mandado de injunção ou mandado de segurança coletivo tem prazo de 5 dias; o texto amplia para 15 dias.",
+  "segundo_o_autor": "Segundo a justificação, leis posteriores ao novo Código de Processo Civil, como a Lei da Mediação e o Estatuto da Pessoa com Deficiência, criaram regras que não dialogam com o Código, gerando contradições. O autor afirma que o projeto corrige essas desarmonias e alguns erros de redação, sem trazer mudanças de fundo, preservando a coerência do Direito Processual Civil.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-08T01:56:12Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

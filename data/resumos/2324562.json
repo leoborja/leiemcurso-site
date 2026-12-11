@@ -1,0 +1,49 @@
+{
+ "id": 2324562,
+ "titulo": "Cria desconto na tarifa de transmissão de energia para consumidores de baixa renda perto de usinas",
+ "tldr": [
+  "Consumidores residenciais de baixa tensão a até 80 km de uma usina hidrelétrica de grande porte passariam a ter desconto de 50% na tarifa de uso do sistema de transmissão, compensado por um fundo federal.",
+  "Consumidores residenciais de baixa tensão próximos a grandes usinas hidrelétricas, a agência reguladora de energia e as empresas de transmissão.",
+  "Aguarda parecer na Comissão de Defesa do Consumidor da Câmara; relator designado em 17/04/2026, após requerimentos de retirada de pauta rejeitados em 24/04/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:31:05Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2324562",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2175351",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.427, de 1996",
+  "Lei nº 10.438, de 2002"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "60e75f2a83798fd1",
+ "hash_tramitacao": "ebd74e7f7ca541ba",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A tarifa de uso do sistema de transmissão de energia é definida pela Agência Nacional de Energia Elétrica (Aneel) e paga por quem usa a rede, incluída na conta de luz.",
+  "na_pratica": [
+   "Consumidores residenciais de baixa tensão a até 80 km de usina hidrelétrica com potência igual ou maior a 8.000 MW passam a ter desconto de 50% na tarifa de uso do sistema de transmissão.",
+   "A Aneel deve usar um critério que cobra mais de quem mais sobrecarrega o sistema de transmissão ao fixar as tarifas.",
+   "Um fundo federal de desenvolvimento energético passa a ter de fornecer os recursos para compensar as empresas de transmissão pelo desconto concedido."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, os aumentos recentes nas tarifas de energia decorrem de indenizações bilionárias pagas às concessionárias de transmissão após uma lei de 2013, valores maiores do que o governo havia previsto. O autor afirma que consumidores perto de hidrelétricas já pagavam tarifas altas antes dessa mudança, e defende cobrar mais de quem mais sobrecarrega o sistema, com desconto para os de baixa renda nessas regiões.",
+  "depende_de": "Entra em vigor na publicação; o desconto seria pago com recursos da Conta de Desenvolvimento Energético, fundo federal já existente.",
+  "gerado_em": "2026-12-08T02:31:05Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

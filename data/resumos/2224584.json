@@ -1,0 +1,49 @@
+{
+ "id": 2224584,
+ "titulo": "Exige lei para regras sobre medicamentos sem receita e cria categoria de tarja azul",
+ "tldr": [
+  "Os critérios para classificar medicamentos como isentos de prescrição passam a precisar de lei, não só de norma da Anvisa. O projeto também cria a categoria tarja azul e permite que farmacêuticos revalidem uma vez receitas de antibióticos com retenção.",
+  "Anvisa, indústria farmacêutica, farmacêuticos e o Conselho Federal de Farmácia.",
+  "Aguarda parecer na Comissão de Saúde da Câmara, com relatoria designada em 18/12/2024. Tramita apensada a outro projeto desde 31/03/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:44:35Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2224584",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1818743",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.782, de 1999"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "b2ab79b106802394",
+ "hash_tramitacao": "31322aec375f8c23",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Anvisa, agência federal de vigilância sanitária, hoje define por norma própria os critérios para classificar um medicamento como isento de prescrição médica.",
+  "na_pratica": [
+   "A Anvisa deixa de poder definir por norma própria os critérios de enquadramento de medicamentos como isentos de prescrição; isso passa a exigir lei.",
+   "Medicamentos hoje de tarja vermelha sem retenção que atenderem a pelo menos 70% dos critérios de isenção de prescrição passam a ser classificados como tarja azul.",
+   "Medicamentos de tarja azul podem ser prescritos tanto por médicos quanto por farmacêuticos.",
+   "Farmacêuticos passam a poder revalidar, uma única vez e em até 30 dias após a dispensação, receitas de antibióticos de tarja vermelha com retenção, conforme critérios do Conselho Federal de Farmácia."
+  ],
+  "hoje": "Hoje a Anvisa, por meio de sua Diretoria Colegiada, pode editar normas sobre o enquadramento de medicamentos, incluindo os isentos de prescrição, sem necessidade de lei específica para isso.",
+  "segundo_o_autor": "Segundo a justificação, o acesso à saúde no Brasil está muito concentrado na figura do médico, o que o autor considera limitar o atendimento à população. Ele defende ampliar a atuação de farmacêuticos na prescrição de medicamentos, criando uma categoria intermediária (tarja azul) entre os isentos de prescrição e os que exigem receita médica. O autor argumenta que farmacêuticos têm formação técnica para uma avaliação mínima do paciente, mas reconhece a necessidade de limites claros para essa prescrição.",
+  "depende_de": "O texto entra em vigor na data de publicação; a definição dos critérios de enquadramento passa a depender de lei específica, e o Conselho Federal de Farmácia deve regulamentar a licença para farmacêuticos revalidarem receitas.",
+  "gerado_em": "2026-12-08T03:44:35Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

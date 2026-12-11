@@ -1,0 +1,51 @@
+{
+ "id": 2366765,
+ "titulo": "Obriga estados a publicar dados anuais sobre investigação de homicídios",
+ "tldr": [
+  "Estados passam a ter de publicar anualmente dados sobre investigações de crimes violentos letais, como número de inquéritos, recursos disponíveis e tempo médio de investigação; quem não informar pode perder acesso a recursos federais de segurança.",
+  "Governos estaduais, o Ministério da Justiça e Segurança Pública e a União.",
+  "Aguarda designação de relator na Comissão de Segurança Pública e Combate ao Crime Organizado da Câmara desde 26/11/2026, após ser recebida do Senado em 31/05/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "justificacao_senado",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T00:58:49Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2366765",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2282547",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.675, de 2018",
+  "Lei nº 12.527, de 2011"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "b89060f9f773d9b8",
+ "hash_tramitacao": "6699567647423c41",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Sinesp é o sistema federal que reúne dados de segurança pública de todos os estados para orientar políticas na área.",
+  "na_pratica": [
+   "Estados devem publicar, todo ano, o número de ocorrências e inquéritos de crimes violentos letais, por tipo de crime, região e perfil da vítima.",
+   "Estados também devem informar quantos policiais, peritos e laboratórios têm disponíveis para essas investigações.",
+   "A União deve publicar, até 30 de junho de cada ano, um relatório com os dados de todos os estados do ano anterior.",
+   "Estado que não informar os dados pode perder acesso a recursos e parcerias federais, mas volta a ser considerado regular assim que enviar as informações."
+  ],
+  "hoje": "Hoje a lei já prevê que o integrante do Sinesp que não atualizar seus dados pode perder acesso a recursos federais, mas não garante que volte a receber recursos de imediato após regularizar a situação.",
+  "segundo_o_autor": "Segundo a justificação, o Brasil teve 57.381 mortes violentas intencionais em 2018, e o autor cita que o país não sabe quantos desses homicídios são de fato investigados e esclarecidos. Ele afirma que negros representam 75% das vítimas de homicídio e cita estudo do Instituto Sou da Paz segundo o qual apenas 11 de 27 estados conseguiram fornecer dados suficientes para calcular a taxa de elucidação de homicídios. O autor argumenta que, sem esses dados, é impossível avaliar políticas de segurança pública.",
+  "depende_de": "A lei entra em vigor 90 dias após a data de sua publicação.",
+  "gerado_em": "2026-12-08T00:58:49Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

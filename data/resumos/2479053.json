@@ -1,0 +1,46 @@
+{
+ "id": 2479053,
+ "titulo": "Aumenta o limite de faturamento anual do MEI e prevê correção anual pela inflação",
+ "tldr": [
+  "O teto de receita anual do MEI sobe para R$ 166.514,39 e passa a ser corrigido todo ano pelo IPCA, índice oficial de inflação.",
+  "Microempreendedores individuais (MEI).",
+  "Tramita junto com outro projeto e passou a tramitar com urgência após votação no Plenário da Câmara em 17/03/2026. O relator foi designado em 29/04/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T20:30:10Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2479053",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2839793",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei Complementar nº 123, de 2006"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "037bd39cc22435ca",
+ "hash_tramitacao": "5a55c515e9ef4269",
+ "tentativa": 2,
+ "entenda": {
+  "contexto": "O MEI (Microempreendedor Individual) é um regime para quem trabalha por conta própria e fatura pouco. Quem se enquadra paga os impostos do Simples Nacional em valor fixo por mês.",
+  "na_pratica": [
+   "Quem faturou até R$ 166.514,39 no ano anterior passa a poder ser MEI e pagar impostos em valor fixo mensal.",
+   "O limite de faturamento do MEI passa a ser corrigido todo ano pela inflação oficial, medida pelo IPCA.",
+   "No primeiro ano de atividade, o limite passa a ser de R$ 13.876,19 por mês, contando mês incompleto como mês inteiro."
+  ],
+  "hoje": "Hoje só pode ser MEI quem faturou até R$ 81.000,00 no ano anterior. No primeiro ano, o limite é de R$ 6.750,00 por mês de atividade.",
+  "segundo_o_autor": "Segundo a justificação, o limite do MEI começou em R$ 60.000,00 e foi corrigido em 2016 para R$ 81.000,00, abaixo da inflação do período. O autor propõe atualizar o valor pelo IPCA, usando a calculadora do Banco Central, e corrigi-lo todo ano. Segundo ele, isso preserva o poder de compra do MEI e a continuidade do regime. O autor cita que, só com a correção até dezembro de 2016, o valor já estaria em 113.017,36.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-04T20:33:05Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

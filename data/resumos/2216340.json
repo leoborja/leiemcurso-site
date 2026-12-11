@@ -1,0 +1,48 @@
+{
+ "id": 2216340,
+ "titulo": "Proíbe usar cotas de novo em curso superior ou técnico para quem já se formou por cota",
+ "tldr": [
+  "Impede que quem já concluiu curso superior ou técnico de nível médio pela reserva de vagas (cotas) use o mesmo sistema para ingressar em outro curso.",
+  "Candidatos a vagas em instituições federais de ensino superior e técnico que já concluíram curso anterior pela política de cotas.",
+  "Aguarda parecer na Comissão de Educação da Câmara; relator anterior opinou pela rejeição em 17/09/2025, novo relator designado em 12/05/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:21:58Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2216340",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1793701",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 12.711, de 2012"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "f6565be7aba55636",
+ "hash_tramitacao": "91bb9c48541c66b3",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Lei de Cotas reserva vagas em universidades e institutos federais para estudantes de escola pública, por renda e para negros, pardos e indígenas. O texto limita o uso repetido dessa reserva por quem já se formou por ela.",
+  "na_pratica": [
+   "Quem concluiu curso superior ingressando pela reserva de vagas não pode usar a cota de novo para outro curso superior.",
+   "Quem concluiu curso técnico de nível médio pela reserva de vagas não pode usar a cota de novo para outro curso técnico.",
+   "As demais regras de reserva de vagas nas instituições federais continuam valendo como hoje."
+  ],
+  "hoje": "Hoje a lei não impede que quem já se formou por cota utilize novamente a reserva de vagas para ingressar em outro curso superior ou técnico.",
+  "segundo_o_autor": "Segundo a justificação, a Lei de Cotas ampliou o acesso de estudantes de baixa renda e de escola pública ao ensino federal, mas hoje permite que quem já tem diploma obtido por cota use a reserva de vagas de novo. O autor afirma que isso tira a vaga de outro candidato sem diploma, e por isso propõe vedar o uso repetido.",
+  "depende_de": "O texto entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-08T02:21:58Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

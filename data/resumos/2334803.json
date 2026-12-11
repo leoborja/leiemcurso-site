@@ -1,0 +1,45 @@
+{
+ "id": 2334803,
+ "titulo": "Regula o uso de reconhecimento facial nos setores público e privado",
+ "tldr": [
+  "Dados biométricos de reconhecimento facial não podem ser repassados a terceiros, exceto ao poder público em casos de segurança, e seu uso exige relatório prévio de impacto à privacidade e meio alternativo de identificação.",
+  "Órgãos públicos e empresas que usam reconhecimento facial, e pessoas cujos dados biométricos são coletados.",
+  "Aguarda parecer na Comissão de Administração e Serviço Público da Câmara desde 16/03/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:46:51Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2334803",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2205672",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "88867eba32198c57",
+ "hash_tramitacao": "750b0cf6d7fa5f81",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O reconhecimento facial usa dados biométricos do rosto para identificar pessoas. A Lei Geral de Proteção de Dados já exige consentimento para tratar esse tipo de dado, considerado sensível.",
+  "na_pratica": [
+   "Instituições públicas e privadas não podem repassar dados de reconhecimento facial a terceiros, salvo ao poder público para segurança pública ou investigação.",
+   "É nulo o termo de consentimento que permita esse repasse a terceiros.",
+   "Quem usar a tecnologia para identificação deve antes fazer um relatório de impacto à privacidade, disponível para fiscalização.",
+   "Serviços públicos não podem exigir reconhecimento facial como única forma de identificação; deve haver alternativa imediata."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o uso de reconhecimento facial cresce nos setores público e privado, mas pode gerar abusos, vazamentos de dados e erros de identificação. O autor cita pesquisa segundo a qual softwares comerciais reconhecem homens brancos em até 99% dos casos, contra até 35% de erro para mulheres negras. Ele afirma que o projeto proíbe a comercialização desses dados e obriga alternativa de identificação no setor público, além de exigir documentação do processo no setor privado.",
+  "depende_de": "Entra em vigor 90 dias após a publicação.",
+  "gerado_em": "2026-12-08T02:46:50Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

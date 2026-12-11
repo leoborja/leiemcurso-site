@@ -1,0 +1,47 @@
+{
+ "id": 122317,
+ "titulo": "Proíbe incluir em cadastro de inadimplentes dívida que já está sendo renegociada",
+ "tldr": [
+  "Impede que serviços de proteção ao crédito como Serasa e SPC registrem dívida de consumidor que comprovadamente está em processo de renegociação com o credor.",
+  "Consumidores em processo de renegociação de dívida e os serviços de proteção ao crédito, como Serasa e SPC.",
+  "Recebida pela Comissão de Constituição e Justiça e de Cidadania da Câmara, aguardando designação de relator desde 12/09/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:19:40Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=122317",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=144268",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.078, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "e4c9010882321ce8",
+ "hash_tramitacao": "49c169a0b12f7275",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Código de Defesa do Consumidor regula o que os serviços de proteção ao crédito, como Serasa e SPC, podem registrar sobre dívidas dos consumidores.",
+  "na_pratica": [
+   "Serviços de proteção ao crédito ficam proibidos de incluir no cadastro de inadimplentes dívida que o consumidor comprove estar em renegociação com o credor.",
+   "O consumidor que estiver negociando sua dívida não pode ter o nome negativado enquanto essa negociação durar, segundo o texto."
+  ],
+  "hoje": "Hoje a lei só proíbe informar dívidas já prescritas, quando passou o prazo de cobrança; não há regra sobre dívidas em processo de renegociação.",
+  "segundo_o_autor": "Segundo a justificação, é contraditório que um consumidor em pleno processo de renegociação de dívida tenha seu nome inscrito em cadastro de proteção ao crédito. O autor afirma que a mudança protege quem demonstra boa vontade em negociar, evitando expor o consumidor a constrangimentos antes que a negociação termine.",
+  "depende_de": "Entra em vigor na data de publicação; não depende de regulamentação.",
+  "gerado_em": "2026-12-08T03:19:40Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

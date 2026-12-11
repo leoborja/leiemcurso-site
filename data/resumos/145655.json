@@ -1,0 +1,49 @@
+{
+ "id": 145655,
+ "titulo": "Substitui depósito em dinheiro por arrolamento de bens para recorrer de dívida previdenciária",
+ "tldr": [
+  "Empresas que recorrem de cobrança de dívida previdenciária deixam de precisar depositar 30% do valor em dinheiro e passam a poder arrolar bens e direitos no mesmo percentual para que o recurso seja aceito.",
+  "Pessoas jurídicas que contestam cobranças de créditos previdenciários no Conselho de Recursos da Previdência Social.",
+  "Recebida pela Comissão de Finanças e Tributação da Câmara dos Deputados em 06/05/2026, após parecer pela rejeição aprovado na Comissão de Previdência em 29/04/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:31:05Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=145655",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=184887",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.213, de 1991"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "8aaf16b9a092bea1",
+ "hash_tramitacao": "493656bf4dbac54a",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Conselho de Recursos da Previdência Social julga recursos de empresas e segurados contra decisões do INSS; as fontes não mostram, hoje, qual é a regra em vigor sobre o depósito exigido nesses recursos.",
+  "na_pratica": [
+   "Empresas que recorrem de cobrança previdenciária passam a poder arrolar bens e direitos equivalentes a 30% do valor cobrado, em vez de depositar esse valor em dinheiro.",
+   "O arrolamento de bens fica limitado ao total do patrimônio permanente da empresa, mesmo que seja menor que 30% da dívida.",
+   "O arrolamento deve recair preferencialmente sobre imóveis.",
+   "Quem teve recurso negado por não ter feito o depósito em dinheiro ganha novo prazo de 30 dias para recorrer com o arrolamento de bens."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a exigência de depósito de 30% em dinheiro para recorrer de cobrança previdenciária impede que contribuintes sem recursos financeiros exerçam o direito de defesa, mesmo quando não sonegaram e apenas discordam da cobrança. O autor afirma que essa exigência já foi eliminada para créditos tributários federais, substituída por arrolamento de bens, e defende tratamento igual para créditos previdenciários. Ele cita decisão do Superior Tribunal de Justiça que considerou a exigência de depósito uma violação ao direito de petição e à ampla defesa.",
+  "depende_de": "O texto diz que o Poder Executivo editará as normas necessárias para o arrolamento funcionar, e que entra em vigor na data de sua publicação.",
+  "gerado_em": "2026-12-08T02:31:05Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "id": 439075,
+ "titulo": "Unifica eleições, aumenta mandatos para 5 anos e acaba com a reeleição no Executivo",
+ "tldr": [
+  "Todas as eleições passam a ocorrer juntas, os mandatos eletivos passam a ser de 5 anos (10 para Senador), e Presidente, Governadores e Prefeitos deixam de poder concorrer à reeleição.",
+  "Eleitores e ocupantes de cargos eletivos no Executivo e Legislativo em todos os níveis.",
+  "Aguarda designação de relator na Comissão de Constituição e Justiça e de Cidadania da Câmara desde 07/04/2026. Está apensada a outras dez PECs sobre o mesmo tema."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:38:37Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=439075",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=665239",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "1c7e19c88e69d629",
+ "hash_tramitacao": "caf49c249ca3f6f5",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Hoje eleições municipais e eleições estaduais/federais ocorrem em anos alternados, e Presidente, Governadores e Prefeitos podem se candidatar a um segundo mandato consecutivo.",
+  "na_pratica": [
+   "Mandatos de deputado estadual, governador, prefeito, vereador e presidente passam de 4 para 5 anos.",
+   "O mandato de senador passa de 8 para 10 anos, com renovação da Casa a cada 5 anos.",
+   "Presidentes, governadores e prefeitos deixam de poder concorrer à reeleição para o mesmo cargo no período seguinte.",
+   "Senadores passam a poder se candidatar à reeleição apenas uma vez, para o período subsequente."
+  ],
+  "hoje": "Hoje os mandatos de Deputado Estadual, Governador, Prefeito e Presidente são de 4 anos, o de Senador é de 8 anos, e esses chefes do Executivo podem se candidatar à reeleição para um único período subsequente.",
+  "segundo_o_autor": "Segundo a justificação, a reeleição no Poder Executivo dá vantagem desigual ao candidato que já ocupa o cargo, seja pelo uso da máquina pública seja pela visibilidade do cargo, o que o autor afirma ter gerado historicamente altas taxas de reeleição. Ele defende também unificar todas as eleições em um só pleito, argumentando que eleições alternadas interrompem os trabalhos do Congresso e geram custos desnecessários à Justiça Eleitoral, partidos e candidatos. Para os Senadores, propõe limitar a reeleição a um único período, já que o mandato aumentaria para 10 anos.",
+  "depende_de": "O texto prevê regras de transição específicas: mandato de 7 anos para prefeitos e vereadores eleitos em 2012, de 4 anos para senadores eleitos em 2010, e aplicação das demais mudanças a partir das eleições de 2014 — prazos já ultrapassados.",
+  "gerado_em": "2026-12-08T02:38:37Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

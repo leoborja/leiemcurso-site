@@ -1,0 +1,47 @@
+{
+ "id": 465849,
+ "titulo": "Permite sacar o FGTS ao completar tempo de contribuição previdenciária",
+ "tldr": [
+  "Trabalhadores passam a poder sacar o saldo do FGTS ao completar 35 anos de contribuição à Previdência, se homens, ou 30 anos, se mulheres, além das situações já previstas na lei.",
+  "Trabalhadores com conta vinculada ao FGTS que atingirem esse tempo de contribuição.",
+  "Aguarda parecer na Comissão de Finanças e Tributação da Câmara desde 21/03/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T01:26:25Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=465849",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=732662",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.036, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "bf8d8b5ca1ff0165",
+ "hash_tramitacao": "1c9ebb943ccfc348",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O FGTS é um fundo formado por depósitos feitos pelo empregador em nome do trabalhador, que só pode ser sacado nas situações previstas em lei, como demissão sem justa causa ou aposentadoria.",
+  "na_pratica": [
+   "Trabalhadores que completarem 35 anos de contribuição previdenciária, se homens, ou 30 anos, se mulheres, passam a poder sacar o saldo do FGTS.",
+   "Esse saque passa a valer mesmo sem a pessoa estar se aposentando ou sendo demitida."
+  ],
+  "hoje": "Hoje a lei permite o saque do FGTS em situações como demissão sem justa causa, aposentadoria concedida pela Previdência Social e algumas outras listadas em lei, sem incluir o tempo de contribuição isolado.",
+  "segundo_o_autor": "",
+  "depende_de": "O texto entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-08T01:26:25Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

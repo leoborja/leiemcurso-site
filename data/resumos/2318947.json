@@ -1,0 +1,51 @@
+{
+ "id": 2318947,
+ "titulo": "Reduz o IPVA, acaba com sua cobrança anual e proíbe apreensão de veículo por dívida do imposto",
+ "tldr": [
+  "A base de cálculo do IPVA passa a ser o valor de aquisição do veículo, não o valor de mercado, e o imposto passa a incidir só na compra, importação ou arremate, não todo ano. Fica proibido apreender veículo para cobrar o imposto.",
+  "Proprietários de veículos automotores e os estados e o Distrito Federal, que cobram o IPVA.",
+  "Tramita junto com o PLP 398/2017 na Comissão de Finanças e Tributação da Câmara; último andamento em 08/08/2025 trata da relatoria do PLP 343/2013, ao qual também está apensado."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:27:48Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2318947",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2153553",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 9.503, de 1997",
+  "Constituição Federal",
+  "Lei nº 5.172, de 1966"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "8ce5c5fde364e1f4",
+ "hash_tramitacao": "36df205fa3295986",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O IPVA é um imposto estadual cobrado todo ano sobre a propriedade de veículos, hoje calculado com base no valor de mercado do veículo.",
+  "na_pratica": [
+   "O IPVA passa a ter como base de cálculo o valor de aquisição do veículo, e não mais o valor de mercado atualizado.",
+   "O imposto deixa de ser cobrado todo ano e passa a incidir só na compra, importação, incorporação ao ativo da empresa ou arremate em leilão do veículo.",
+   "Fica proibida a apreensão ou remoção do veículo como forma de cobrar dívida de IPVA.",
+   "Deixa de ser exigida a quitação de débitos do IPVA para emitir novo documento de registro ou fazer o licenciamento do veículo."
+  ],
+  "hoje": "Hoje o IPVA é cobrado todo ano com base no valor de mercado do veículo, e a quitação de débitos tributários é exigida para emitir novo registro do veículo.",
+  "segundo_o_autor": "Segundo a justificação, o IPVA brasileiro está entre os mais altos quando comparado a países da OCDE, e pesa sobre carros e motos usados como instrumento de trabalho por pessoas de baixa renda. O autor cita que, segundo estudo do IPEA, o IPVA representa 0,7% do PIB no Brasil, o maior percentual entre os países comparados junto com a Holanda, e afirma que a cobrança anual sobre o valor de mercado empobrece progressivamente quem tem o veículo apenas para uso, não para investimento.",
+  "depende_de": "O texto diz que entra em vigor na data de publicação, produzindo efeitos só a partir do primeiro dia do ano seguinte e após noventa dias da publicação.",
+  "gerado_em": "2026-12-08T03:27:48Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "id": 2079102,
+ "titulo": "Permite acumular dois cartórios quando concurso não preenche um deles",
+ "tldr": [
+  "Cria uma exceção que permite a um titular de cartório acumular a titularidade de outro cartório, de serviço notarial ou de registro, quando concursos de ingresso e remoção não conseguirem preencher a vaga.",
+  "Titulares de cartórios e candidatos a concursos de ingresso ou remoção para serviços notariais e de registro.",
+  "Aguarda designação de relator na Comissão de Constituição e Justiça e de Cidadania da Câmara desde 06/06/2024, após o relator anterior deixar a comissão sem apresentar parecer."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T04:43:56Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2079102",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1441166",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.935, de 1994"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "811e2a67c78b0c57",
+ "hash_tramitacao": "f2b2f3077c9a5df8",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "",
+  "na_pratica": [
+   "Um cartório só pode ser anexado a outro depois de realizados concursos públicos de ingresso e de remoção sem sucesso para preenchê-lo.",
+   "Se esses concursos não derem resultado, deve ser feito um concurso de títulos aberto apenas a atuais titulares de cartórios do mesmo estado.",
+   "O titular aprovado nesse concurso de títulos pode acumular sua titularidade atual com a nova delegação."
+  ],
+  "hoje": "Hoje a lei prevê que, sem interesse ou candidatos em concurso, o serviço é extinto e anexado ao mais próximo, sem concurso de títulos entre titulares.",
+  "segundo_o_autor": "Segundo a justificação, cartórios em pequenos municípios têm baixa movimentação financeira e por isso não atraem candidatos aprovados em concursos públicos de delegação, o que pode levar à extinção dessas unidades. O autor afirma que permitir a acumulação por concurso de títulos entre titulares já atuantes evita essa extinção e facilita a vida dos moradores de pequenos municípios.",
+  "depende_de": "A lei entra em vigor na data de sua publicação.",
+  "gerado_em": "2026-12-08T04:43:56Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

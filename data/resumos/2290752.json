@@ -1,0 +1,47 @@
+{
+ "id": 2290752,
+ "titulo": "Muda o índice usado para reajustar benefícios previdenciários",
+ "tldr": [
+  "Passa a permitir reajuste de benefícios previdenciários pelo índice mais favorável entre o INPC, o IGP-M e o IPC 60+, em vez de usar só o INPC.",
+  "Beneficiários da Previdência Social que recebem benefícios em manutenção.",
+  "Tramita em conjunto com o PL 5470/2020 no Plenário, sob regime de prioridade, com último andamento em 22/12/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:04:16Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2290752",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2043597",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.213, de 1991"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "c118796f79c81631",
+ "hash_tramitacao": "cc39aefd713012b2",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "",
+  "na_pratica": [
+   "Beneficiários da Previdência Social passam a ter o benefício reajustado pelo índice mais alto entre INPC, IGP-M e IPC 60+, apurado no ano anterior.",
+   "O reajuste continua ocorrendo anualmente, na mesma data do reajuste do salário mínimo."
+  ],
+  "hoje": "Hoje a lei reajusta os benefícios previdenciários em manutenção apenas pelo INPC, apurado pelo IBGE, sem considerar outros índices.",
+  "segundo_o_autor": "Segundo a justificação, o objetivo é recompor o poder aquisitivo dos beneficiários da Previdência Social. O autor afirma que o IGP-M reflete de forma mais imediata as oscilações econômicas e já é usado em contratos de aluguel e planos de saúde, mas não em benefícios previdenciários. Ele cita o IPC 60+, lançado pela Fipe em julho de 2021, como índice que mede a inflação específica da população acima de 60 anos.",
+  "depende_de": "O texto entra em vigor na data de publicação, sem depender de regulamentação.",
+  "gerado_em": "2026-12-08T03:04:16Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

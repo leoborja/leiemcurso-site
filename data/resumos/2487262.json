@@ -1,0 +1,50 @@
+{
+ "id": 2487262,
+ "titulo": "Cria regras nacionais para desenvolver e usar inteligência artificial, com classificação por nível de risco",
+ "tldr": [
+  "Proíbe certos usos de IA, impõe deveres extras a sistemas de alto risco, dá às pessoas afetadas direito a explicação e a contestar decisões, cria um sistema nacional de fiscalização e regras sobre direitos autorais.",
+  "Empresas e órgãos públicos que desenvolvem, distribuem ou usam inteligência artificial, e pessoas afetadas por esses sistemas.",
+  "Veio do Senado e aguarda parecer da comissão especial da Câmara criada para o projeto, com tramitação prioritária. Último andamento em 13/11/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "justificacao_senado",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T19:31:02Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2487262",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2868197",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 13.709, de 2018",
+  "Lei nº 9.610, de 1998",
+  "Lei nº 10.406, de 2002"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "0bd08b7bcca27393",
+ "hash_tramitacao": "f7a2023109799be7",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "Sistemas de inteligência artificial são programas que, a partir de dados, geram previsões, conteúdos, recomendações ou decisões. O texto cria o Sistema Nacional de Regulação e Governança de Inteligência Artificial, coordenado por uma autoridade federal, para regular e fiscalizar esse uso.",
+  "na_pratica": [
+   "Quem desenvolve, distribui ou usa sistemas de IA passa a seguir regras de segurança e governança, que ficam mais rígidas para sistemas classificados como de alto risco.",
+   "Ficam proibidos alguns tipos de sistemas de IA, e pessoas afetadas ganham direito a explicação e a contestar decisões automatizadas.",
+   "Conteúdo gerado artificialmente deve ser identificado, e o titular de direitos autorais pode proibir o uso de suas obras no treinamento de IA.",
+   "A lei não vale para uso pessoal sem fins econômicos, para defesa nacional nem para pesquisa e testes antes de o sistema chegar ao mercado."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a IA já afeta o dia a dia das pessoas, da publicidade na internet à análise de crédito, e não há regras gerais para isso. O autor afirma que o texto cria direitos para as pessoas afetadas e um arranjo de fiscalização que dá previsibilidade a quem inova. Segundo ele, o projeto se baseia no trabalho de uma comissão de juristas que ouviu mais de setenta especialistas e estudou regras de mais de trinta países.",
+  "depende_de": "A maior parte entra em vigor 730 dias após a publicação; as proibições e algumas regras valem em 180 dias, e a parte de fiscalização vale na publicação. Vários pontos dependem de regulamentação do sistema nacional de IA.",
+  "gerado_em": "2026-12-04T19:35:06Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

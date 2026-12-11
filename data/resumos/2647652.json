@@ -1,0 +1,48 @@
+{
+ "id": 2647652,
+ "titulo": "Manda depositar direto na conta do antigo dono a sobra do leilão de veículo apreendido",
+ "tldr": [
+  "O dinheiro que sobra do leilão após pagar as dívidas passa a ir, de preferência, direto para a conta do antigo proprietário. Os Detrans devem permitir cadastrar dados bancários.",
+  "Donos de veículos apreendidos e leiloados e os órgãos de trânsito dos estados e do Distrito Federal.",
+  "Aguarda a escolha de relator na Comissão de Viação e Transportes da Câmara, onde chegou em 02/12/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-08T18:19:52Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2647652",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3183909",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.503, de 1997"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "39b5bb55c48a6f55",
+ "hash_tramitacao": "1022c0a392d631b1",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Veículos apreendidos e não reclamados no prazo legal vão a leilão. O valor arrecadado paga custos do leilão, depósito, impostos e multas, e o que sobra pertence ao antigo dono.",
+  "na_pratica": [
+   "Órgãos de trânsito devem permitir que donos informem e atualizem dados bancários no registro, no licenciamento ou a qualquer momento.",
+   "Se faltarem dados válidos, o órgão deve avisar o antigo dono em até trinta dias após o leilão.",
+   "O antigo dono tem cinco anos para retirar o valor; depois disso, o dinheiro vai para um fundo federal de trânsito."
+  ],
+  "hoje": "A sobra fica em conta do órgão do leilão; o antigo dono é notificado e tem cinco anos para retirá-la, senão vai para o fundo federal de trânsito.",
+  "segundo_o_autor": "Segundo a justificação, o processo atual é lento e burocrático, e muito dinheiro acaba no fundo por esquecimento ou desconhecimento do dono. O autor afirma que a transferência automática resolve isso e reduz custos dos órgãos. Ele compara com o uso já comum de transferências como o PIX.",
+  "depende_de": "Entra em vigor na publicação; a forma de cadastro dos dados bancários depende de regulamentação do Conselho Nacional de Trânsito.",
+  "gerado_em": "2026-12-08T18:19:52Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

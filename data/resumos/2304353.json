@@ -1,0 +1,49 @@
+{
+ "id": 2304353,
+ "titulo": "Cria comitê e sistema nacional para simplificar obrigações fiscais de empresas",
+ "tldr": [
+  "A lei cria um Comitê Nacional para padronizar nota fiscal eletrônica, declarações fiscais, cadastros e documentos de pagamento de tributos entre União, estados, Distrito Federal e municípios.",
+  "Empresas contribuintes, administrações tributárias federal, estaduais, distrital e municipais.",
+  "Virou lei em 01/08/2023 (Lei Complementar 199/2023), com veto parcial do Poder Executivo depois rejeitado pelo Congresso; promulgação da parte vetada em 22/12/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T00:50:51Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2304353",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2095275",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei Complementar nº 123, de 2006"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "649d41045df771d6",
+ "hash_tramitacao": "06bb7895cac5a672",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Empresas hoje cumprem obrigações fiscais diferentes em cada município e estado, como emitir notas e declarações. A lei cria um comitê para padronizar essas regras entre todos os entes federativos.",
+  "na_pratica": [
+   "Um Comitê Nacional, com representantes da União, estados, DF e municípios, passa a regular padrões nacionais para notas fiscais, declarações e cadastros fiscais.",
+   "Administrações tributárias de todos os entes passam a ter acesso compartilhado às bases de dados de documentos e cadastros fiscais, conforme regras do Comitê.",
+   "O Comitê pode regulamentar, por resolução, a criação, mudança ou extinção de obrigações tributárias acessórias pelos fiscos.",
+   "Entes federados que descumprirem a lei ficam sujeitos a responsabilização nos termos da legislação vigente."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o Brasil tem hoje milhares de manuais e modelos diferentes de notas fiscais e declarações em cada município, o que gera custo às empresas, sobretudo as que atuam em várias regiões. O autor afirma que a padronização nacional reduz esse custo, melhora o ambiente de negócios e amplia o compartilhamento de informações entre os fiscos, o que tende a reduzir a sonegação. Ele cita que hoje a União não recebe as notas fiscais de serviço eletrônicas, emitidas e guardadas apenas pelo município.",
+  "depende_de": "O texto entra em vigor na data de publicação e determina que o Comitê previsto deve ser constituído em até 90 dias após a publicação.",
+  "gerado_em": "2026-12-08T00:50:51Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

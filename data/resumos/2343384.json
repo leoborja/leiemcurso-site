@@ -1,0 +1,48 @@
+{
+ "id": 2343384,
+ "titulo": "Reduz e cria taxas cobradas pelo Inmetro para verificação de cronotacógrafos",
+ "tldr": [
+  "Reduz o valor da taxa cobrada pela verificação periódica dos cronotacógrafos (equipamento que registra velocidade e tempo em veículos) e cria uma nova taxa anual para montadoras que fazem esse ajuste na linha de produção.",
+  "Donos de caminhões, ônibus e vans com cronotacógrafo obrigatório, e montadoras de veículos.",
+  "Virou lei (Lei 14.565/2023) em 05/05/2023, após aprovação do Congresso Nacional."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T00:50:51Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2343384",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2479806",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 12.249, de 2010"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "1807cfee55d524f4",
+ "hash_tramitacao": "53e799c2a8ced274",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Inmetro cobra taxas por serviços metrológicos, listadas em uma tabela na lei que criou o órgão. Entre esses serviços está a verificação periódica dos cronotacógrafos instalados em veículos de carga e passageiros.",
+  "na_pratica": [
+   "O valor cobrado pela verificação periódica do cronotacógrafo cai de R$ 207,34 para R$ 90,09 por unidade, três dias após a publicação.",
+   "Montadoras que ajustam o cronotacógrafo na própria linha de produção passam a pagar uma taxa anual de R$ 90,09 por essa atividade, a partir do quarto mês após a publicação.",
+   "Essa nova taxa de montadora substitui, para os veículos abrangidos, a necessidade de verificação em posto autorizado."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a exposição de motivos, o Inmetro passou a cobrar R$ 207,34 pela verificação por determinação do Tribunal de Contas da União, valor mais que o dobro do cobrado até 2019, pesando sobre caminhoneiros. A medida reduz a taxa para o valor anterior e cria um processo simplificado nas montadoras, dispensando o deslocamento do comprador a um posto autorizado. O autor cita que a redução representa queda estimada de R$ 83,83 milhões na arrecadação do Inmetro em 2022.",
+  "depende_de": "A nova taxa de montadoras depende de regulamentação específica a ser editada pelo Inmetro; os novos valores entram em vigor em datas diferentes conforme o dispositivo.",
+  "gerado_em": "2026-12-08T00:50:51Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

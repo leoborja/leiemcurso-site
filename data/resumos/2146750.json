@@ -1,0 +1,49 @@
+{
+ "id": 2146750,
+ "titulo": "Altera regras de licitação e contratos das estatais, inclusive subsidiárias controladas de fato",
+ "tldr": [
+  "Empresas controladas de fato por estatais, mesmo que a estatal não tenha a maioria formal, passam a seguir as regras de licitação das estatais. Muda também a faixa de preço aceitável em licitações de obras e as informações exigidas no projeto da obra.",
+  "Empresas públicas e sociedades de economia mista da União, estados, DF e municípios, suas subsidiárias e consórcios.",
+  "Aguarda designação de relator na Comissão de Administração e Serviço Público da Câmara desde 27/03/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:44:35Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2146750",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1583907",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.303, de 2016"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "483ff823aee69ef7",
+ "hash_tramitacao": "a334bc39fbb93ef1",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Uma lei de 2016 estabelece regras de licitação e contratação para empresas públicas e sociedades de economia mista, incluindo quando essas empresas podem contratar sem licitação.",
+  "na_pratica": [
+   "Empresas ou consórcios controlados de fato (não só formalmente) por uma estatal passam a seguir as mesmas regras de licitação da estatal controladora.",
+   "Estatais ficam dispensadas de licitação apenas para vender ou prestar diretamente produtos e serviços ligados ao seu próprio objeto social, deixando de existir a dispensa por 'oportunidade de negócio'.",
+   "Propostas de licitação de obras só são recusadas por preço alto se ficarem 15% acima do orçamento estimado, e a licitação só é cancelada se, após negociação, o preço ficar mais de 10% acima do orçamento.",
+   "Editais de obras passam a exigir informações para estimar o custo total da obra com base em quantidades de serviços e materiais avaliados."
+  ],
+  "hoje": "Hoje as estatais podem contratar sem licitação quando a escolha do parceiro envolve 'oportunidades de negócio', como parcerias ou operações no mercado de capitais; o texto elimina essa hipótese.",
+  "segundo_o_autor": "Segundo a justificação, a lei de 2016 teve origem em outro projeto e sofreu alterações que geraram distorções que precisam ser corrigidas. O autor afirma que expressões como 'escolha do parceiro' e 'oportunidades de negócio' são genéricas e podem permitir vendas de ativos sem licitação, violando a publicidade exigida pela Constituição. Ele também cita padrões internacionais de uma entidade de gestão de custos para justificar a nova faixa de aceitação de preços em licitações de obras.",
+  "depende_de": "O texto entra em vigor no prazo de trinta dias a partir da publicação.",
+  "gerado_em": "2026-12-08T03:44:35Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

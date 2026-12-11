@@ -1,0 +1,48 @@
+{
+ "id": 2388067,
+ "titulo": "Exige que sistemas de prontuário digital garantam integridade dos dados e permite uso de blockchain",
+ "tldr": [
+  "Os sistemas que guardam prontuários digitalizados passam a ter de garantir que os dados fiquem disponíveis, autênticos, rastreáveis e sem alteração, podendo usar blockchain.",
+  "Hospitais, clínicas e demais serviços de saúde que digitalizam prontuários, e os pacientes.",
+  "Tramita junto com outro projeto, com urgência aprovada no Plenário da Câmara em 02/12/2026. A relatoria foi designada em 04/12/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-08T17:56:44Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2388067",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2328882",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.787, de 2018"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "fea0a58beccb46d5",
+ "hash_tramitacao": "7c986c10558c0da7",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O prontuário é o registro do histórico de atendimento do paciente. Uma lei de 2018 permite guardá-lo em formato digital.",
+  "na_pratica": [
+   "Sistemas de prontuário digital devem garantir disponibilidade, autenticidade, rastreio de acessos, integridade, imutabilidade e permanência dos dados.",
+   "Os serviços de saúde podem usar blockchain ou outra rede de registro distribuído, um tipo de registro em cópias espalhadas e difícil de alterar.",
+   "As características do sistema continuam a ser definidas em regulamento."
+  ],
+  "hoje": "Hoje a lei exige que o armazenamento proteja os prontuários digitais contra acesso, uso, alteração, cópia e destruição sem autorização, e deixa os requisitos do sistema para regulamento.",
+  "segundo_o_autor": "Segundo a justificação, os prontuários digitais estão expostos a ataques, apagamentos e alterações sem registro. A lei passaria a exigir princípios de proteção, que o blockchain pode garantir. O autor cita reportagem segundo a qual 16 milhões de pacientes com Covid-19 suspeita ou confirmada tiveram dados expostos e compara com a Estônia, que usa blockchain na saúde.",
+  "depende_de": "Entra em vigor na data da publicação; as características do sistema dependem de regulamento.",
+  "gerado_em": "2026-12-08T17:56:44Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

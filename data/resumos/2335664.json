@@ -1,0 +1,50 @@
+{
+ "id": 2335664,
+ "titulo": "Cria regras para contratos de prestação de serviços médicos fora do vínculo de emprego",
+ "tldr": [
+  "Estabelece obrigações mínimas para contratos entre médicos ou empresas médicas e quem contrata seus serviços, como pagamento, jornada, férias e aviso prévio, quando não houver vínculo de emprego regido pela CLT.",
+  "Médicos que prestam serviço como pessoa física ou por empresa, hospitais, clínicas e órgãos públicos que contratam serviços médicos.",
+  "Aguarda parecer na Comissão de Saúde da Câmara desde 16/05/2025, data de designação de novo relator; um relator anterior havia dado parecer pela rejeição em 07/05/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:35:01Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2335664",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2210054",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Decreto-Lei nº 5.452, de 1943",
+  "Lei nº 14.133, de 2021"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "e5fa6c343078cefe",
+ "hash_tramitacao": "512ffc910a55d634",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Hoje, quando não há vínculo de emprego regido pela CLT, a contratação de serviços médicos segue regras gerais de contrato civil, sem regras específicas para a categoria.",
+  "na_pratica": [
+   "Contratos de prestação de serviços médicos passam a ter de prever obrigatoriamente prazo, pagamento, reajuste, carga horária máxima e intervalos de descanso.",
+   "Quem contrata o médico responde de forma subsidiária pelo pagamento devido, e de forma solidária se não fiscalizar o contrato.",
+   "Horas trabalhadas além do limite contratado devem ser pagas com adicional de ao menos 50%.",
+   "O médico tem direito a 30 dias de afastamento remunerado por ano e, se gestante, a afastamento de atividades insalubres durante gestação e lactação."
+  ],
+  "hoje": "Hoje a CLT já define quando existe vínculo de emprego; o texto afirma não se aplicar aos casos em que esses requisitos estejam presentes, sem alterar essa regra.",
+  "segundo_o_autor": "Segundo a justificação, leis de terceirização anteriores passaram a permitir contratar serviços médicos sem vínculo de emprego, deixando o profissional em desvantagem em relação a quem contrata, sem direitos como férias remuneradas, FGTS ou seguro-desemprego. O autor afirma que o texto tem o objetivo de equilibrar essa relação com obrigações mínimas no contrato, já que a lei atual não diferencia o trabalho médico de outras atividades terceirizadas.",
+  "depende_de": "O texto entra em vigor na data de publicação e não menciona necessidade de regulamentação adicional.",
+  "gerado_em": "2026-12-08T03:35:01Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

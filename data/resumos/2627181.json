@@ -1,0 +1,50 @@
+{
+ "id": 2627181,
+ "titulo": "Cria a Política Nacional de Desenvolvimento Sustentável da Pesca e reformula a Lei da Pesca",
+ "tldr": [
+  "Define regras para pescar, autorizar barcos, monitorar estoques de peixes e criar planos de gestão. Cria um sistema nacional de informações sobre pesca, comitês de gestão com participação do setor e revoga trechos da Lei da Pesca de 2009.",
+  "Pescadores artesanais e industriais, donos de embarcações de pesca, comunidades tradicionais pesqueiras e órgãos públicos que fiscalizam a pesca.",
+  "Aprovado no Senado, chegou à Câmara para revisão em 21/05/2026. Aguarda despacho do Presidente da Câmara desde 22/05/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "justificacao_senado",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T20:24:51Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2627181",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3135148",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 11.959, de 2009",
+  "Lei nº 9.605, de 1998",
+  "Lei nº 8.171, de 1991"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "8599c1afa30cbcbb",
+ "hash_tramitacao": "ea1318c0ea89f770",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "A Lei da Pesca, de 2009, organiza a política federal para a pesca e a aquicultura, incluindo autorizações para pescar, fiscalização e apoio aos pescadores.",
+  "na_pratica": [
+   "A pesca passa a ter uma política nacional própria, separada da aquicultura, com planos de gestão, acordos de pesca e monitoramento obrigatório de cada área de pesca.",
+   "O texto cria o Sistema Nacional de Informações sobre Pesca e o Sistema Nacional de Gestão da Pesca, com conselho nacional e comitês de gestão.",
+   "Pescadores e empresas passam a depender de autorizações, permissões e licenças do poder público para pescar, e o texto prevê proibições e punições.",
+   "Várias regras da Lei da Pesca de 2009 deixam de valer, e ela passa a tratar só da aquicultura."
+  ],
+  "hoje": "Hoje, uma única lei trata da política de desenvolvimento da aquicultura e da pesca, e a fiscalização da pesca cabe ao poder público federal, respeitando as competências de estados e municípios.",
+  "segundo_o_autor": "Segundo a justificação, a gestão da pesca no Brasil sofre com falta de dados e tem poucos planos para regular as pescarias, e as políticas foram feitas sem ouvir os pescadores. O autor cita auditoria do Tribunal de Contas da União que apontou a impossibilidade de saber quem pesca, como, onde e quanto. Segundo ele, a nova lei, baseada em estudos de seis países, previne a pesca excessiva e inclui a pesca artesanal na gestão.",
+  "depende_de": "Entra em vigor na data da publicação; o trecho disponível do texto não mostra se ele depende de regulamentação nem de onde vem o dinheiro.",
+  "gerado_em": "2026-12-04T20:28:14Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

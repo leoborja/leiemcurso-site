@@ -1,0 +1,50 @@
+{
+ "id": 2345236,
+ "titulo": "Mantém a Caixa Econômica Federal administrando o pagamento do seguro DPVAT em 2023",
+ "tldr": [
+  "Autoriza a Caixa Econômica Federal a gerir e operacionalizar os pedidos de indenização do seguro DPVAT para sinistros ocorridos em 2023, com remuneração definida pelo órgão regulador de seguros.",
+  "Vítimas de acidentes de trânsito com direito à indenização do DPVAT e a Caixa Econômica Federal.",
+  "Transformada na Lei Ordinária 14544/2023, promulgada em 04/04/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T00:58:49Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2345236",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2479810",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 14.075, de 2020",
+  "Lei nº 8.036"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "036123fe65077883",
+ "hash_tramitacao": "adfbe16aabaf84da",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O DPVAT é o seguro obrigatório que indeniza vítimas de acidentes de trânsito; depois que o consórcio de seguradoras que administrava o fundo foi dissolvido em 2020, o governo passou a contratar quem faria essa gestão a cada ano.",
+  "na_pratica": [
+   "A Caixa Econômica Federal passa a administrar os recursos do fundo do DPVAT e processar os pedidos de indenização para acidentes ocorridos em 2023.",
+   "Os pagamentos das indenizações saem apenas dos recursos disponíveis no fundo administrado pela Caixa, inclusive para cobrir ações judiciais relacionadas.",
+   "A Caixa recebe remuneração por esse trabalho, cujo valor será definido pelo Conselho Nacional de Seguros Privados a partir de proposta da própria Caixa.",
+   "Os pagamentos das indenizações do DPVAT de 2023 passam a poder ser feitos por meio da conta poupança social digital, usada também para outros benefícios sociais."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a exposição de motivos, o consórcio de seguradoras que administrava o DPVAT foi dissolvido a partir de janeiro de 2021, criando risco de interrupção do pagamento das indenizações às vítimas de acidentes de trânsito. O Poder Executivo afirma que, para evitar essa interrupção, o Conselho Nacional de Seguros Privados já vinha autorizando contratações temporárias de gestores do fundo, inclusive por determinação do Tribunal de Contas da União, e que esta medida dá continuidade a esse arranjo para os sinistros de 2023.",
+  "depende_de": "Os pagamentos das indenizações ficam limitados aos recursos disponíveis no fundo administrado pela Caixa, e a remuneração da Caixa depende de ato do Conselho Nacional de Seguros Privados.",
+  "gerado_em": "2026-12-08T00:58:49Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

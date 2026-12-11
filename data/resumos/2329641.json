@@ -1,0 +1,48 @@
+{
+ "id": 2329641,
+ "titulo": "Muda regras de cobrança pelo uso da rede de distribuição por geração própria de energia",
+ "tldr": [
+  "Altera como é calculado o custo de transporte cobrado de quem gera sua própria energia solar ou de outras fontes e injeta ou consome energia pela rede de distribuição.",
+  "Consumidores com microgeração ou minigeração distribuída de energia e distribuidoras de energia elétrica.",
+  "Aguarda parecer na Comissão de Defesa do Consumidor da Câmara, com novo relator designado em 10/03/2026, após parecer anterior pela rejeição em 2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:46:51Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2329641",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2189466",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 14.300, de 2022"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "f528e70f18b4a7ea",
+ "hash_tramitacao": "aa0f38f46a69b39d",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Lei nº 14.300/2022 criou regras para quem gera sua própria energia (por exemplo, com placas solares) e usa a rede das distribuidoras para injetar ou consumir eletricidade, cobrando um custo de transporte por esse uso.",
+  "na_pratica": [
+   "Fica mantido o livre acesso à rede de distribuição para microgeração e minigeração, mediante pagamento do custo de transporte.",
+   "O cálculo desse custo passa a considerar a tarifa correspondente ao uso que a unidade faz da rede, seja para injetar energia gerada ou consumir energia como carga.",
+   "A nova forma de cálculo do custo de transporte para minigeração passa a valer após a próxima revisão tarifária da distribuidora seguinte à publicação da lei."
+  ],
+  "hoje": "A lei em vigor já prevê o livre acesso à rede mediante ressarcimento do custo de transporte; o projeto detalha que a tarifa aplicada deve considerar se a unidade injeta ou consome energia.",
+  "segundo_o_autor": "Segundo a justificação, as alterações têm o objetivo de consolidar, com maior clareza, a interpretação dos dispositivos da Lei nº 14.300/2022 conforme o espírito da lei já aprovada. O autor não apresenta outros argumentos além dessa finalidade de esclarecimento do texto.",
+  "depende_de": "A lei entra em vigor na data de sua publicação; a nova forma de cálculo do custo de transporte para minigeração passa a valer após a revisão tarifária subsequente da distribuidora.",
+  "gerado_em": "2026-12-08T02:46:50Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

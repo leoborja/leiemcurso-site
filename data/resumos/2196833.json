@@ -1,0 +1,49 @@
+{
+ "id": 2196833,
+ "titulo": "Substitui cinco tributos sobre consumo por um imposto único sobre bens e serviços",
+ "tldr": [
+  "Cria o Imposto sobre Bens e Serviços (IBS), que substitui IPI, ICMS, ISS, PIS e Cofins; estados e municípios só poderão alterar a alíquota do novo imposto, e um comitê gestor nacional passa a administrar a cobrança e a distribuição da receita.",
+  "Empresas contribuintes, União, estados, municípios e, indiretamente, consumidores de bens e serviços.",
+  "Classificada como transformada em lei pela tramitação recebida; o último andamento registrado é de 15/12/2023, com apresentação de requerimento na Câmara após substitutivo do Senado."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T00:50:51Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2196833",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1728369",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "7bb01009ec45a421",
+ "hash_tramitacao": "359b6a80116aba37",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O sistema tributário brasileiro cobra o consumo por meio de cinco tributos diferentes (IPI, ICMS, ISS, PIS e Cofins), cada um com regras próprias de arrecadação por União, estados e municípios.",
+  "na_pratica": [
+   "Empresas passam a recolher um único imposto sobre bens e serviços (IBS) em vez de cinco tributos separados.",
+   "Estados e municípios só podem alterar a alíquota do IBS, sem poder criar regras próprias para o tributo.",
+   "Um comitê gestor nacional, com representantes da União, estados e municípios, passa a administrar a cobrança e a distribuição da receita do imposto.",
+   "O IBS não incide sobre exportações, e quem exporta mantém os créditos já acumulados."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o Brasil tributa o consumo por meio de vários impostos cumulativos e fragmentados, o que gera contencioso tributário e distorções à produção nacional. O autor afirma que substituir esses tributos por um único imposto não cumulativo sobre valor agregado, como adotado pela maioria dos países, simplificaria o sistema sem reduzir a autonomia de estados e municípios. Ele cita a proposta do Centro de Cidadania Fiscal (CCiF) como referência do modelo adotado.",
+  "depende_de": "A substituição dos tributos entra em vigor a partir do décimo ano seguinte ao ano de referência definido pela própria emenda; as demais alterações entram em vigor na publicação.",
+  "gerado_em": "2026-12-08T00:50:51Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "id": 1198542,
+ "titulo": "Fixa valor fixo de ISS para sociedades de advogados que optam pelo Simples Nacional",
+ "tldr": [
+  "Sociedades de advogados que optarem pelo Simples Nacional passam a recolher o ISS (imposto sobre serviços) em valor fixo, conforme a lei do município, em vez de pela alíquota do Simples.",
+  "Sociedades de advocacia optantes pelo Simples Nacional e municípios que cobram o ISS.",
+  "Está pronta para votação no Plenário da Câmara dos Deputados, em regime de prioridade, desde 24/08/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T01:46:20Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=1198542",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1317681",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei Complementar nº 123, de 2006"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "70e84d12ac3ade5c",
+ "hash_tramitacao": "b5c35ada472c386a",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Simples Nacional é um regime simplificado de pagamento de impostos para pequenas empresas, que inclui uma tabela única de alíquotas para vários tributos, entre eles o ISS, imposto municipal sobre serviços.",
+  "na_pratica": [
+   "Sociedades de advogados optantes pelo Simples Nacional passam a pagar o ISS em valor fixo, definido pela legislação do município, em vez de pela alíquota da tabela do Simples.",
+   "Isso equipara o tratamento dessas sociedades ao que já vale para serviços contábeis, que também recolhem ISS fixo."
+  ],
+  "hoje": "A lei atual já garante o recolhimento de ISS em valor fixo para sociedades de serviços contábeis optantes pelo Simples; para advogados, isso ainda não está previsto na lei.",
+  "segundo_o_autor": "Segundo a justificação, a lei que permitiu às sociedades de advogados optarem pelo Simples Nacional deixou dúvida sobre como seria cobrado o ISS, que pode chegar a 5% pela tabela do Simples. O autor afirma que isso torna o regime desvantajoso em relação ao lucro presumido a partir de faturamentos de cerca de R$ 2.160.000,00 por ano. Ele compara a situação com a dos serviços contábeis, que já têm garantido o ISS fixo, e argumenta que a mudança tornaria o Simples mais vantajoso para advogados em qualquer faixa de faturamento.",
+  "depende_de": "O texto entra em vigor na data de publicação, sem outras condições previstas.",
+  "gerado_em": "2026-12-08T01:46:19Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

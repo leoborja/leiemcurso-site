@@ -1,0 +1,47 @@
+{
+ "id": 2267623,
+ "titulo": "Define critério de desempate em eleição majoritária municipal",
+ "tldr": [
+  "Em caso de empate para prefeito, passa a valer primeiro o número de votos que a legenda do candidato teve na eleição proporcional do município; só se ainda houver empate, vence o mais idoso.",
+  "Candidatos a prefeito e a Justiça Eleitoral, em casos de empate em eleições municipais majoritárias.",
+  "Pronta para pauta na Comissão de Constituição e Justiça da Câmara; parecer pela aprovação com emenda apresentado em 27/05/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:21:58Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2267623",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1953960",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 4.737, de 1965"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "e5ecd3e52352111b",
+ "hash_tramitacao": "f542e1bd00c71584",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Código Eleitoral define regras para apurar e desempatar votos nas eleições. O texto cria uma regra específica para desempate na eleição de prefeito, hoje tratada por analogia com a regra das eleições proporcionais.",
+  "na_pratica": [
+   "Em eleição municipal majoritária empatada, vence o candidato cuja legenda teve mais votos na eleição proporcional do município.",
+   "Se ainda assim persistir o empate, é eleito o candidato mais idoso."
+  ],
+  "hoje": "Hoje o Código Eleitoral só prevê que, em empate, vence o candidato mais idoso, regra pensada para eleições proporcionais e aplicada por analogia a eleições majoritárias.",
+  "segundo_o_autor": "Segundo a justificação, não existe hoje um critério de desempate específico para eleições municipais majoritárias, e por isso se usa por analogia a regra da eleição proporcional, que seria baseada só na idade e não representaria a vontade popular, segundo o autor. Ele cita como exemplo empates em duas cidades paranaenses. O autor argumenta que o critério proposto, baseado nos votos da legenda na eleição proporcional, é mais técnico e fortalece os partidos políticos.",
+  "depende_de": "O texto entra em vigor na data de publicação e não depende de regulamentação adicional.",
+  "gerado_em": "2026-12-08T02:21:58Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

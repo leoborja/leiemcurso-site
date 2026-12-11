@@ -1,0 +1,50 @@
+{
+ "id": 2649670,
+ "titulo": "Exige biometria do eleitor para votar e câmeras nas seções eleitorais",
+ "tldr": [
+  "O eleitor só vota após confirmar a identidade pela digital ou pelo rosto. Se a digital falhar, vai a uma sala de verificação. Documento ou digital do mesário não bastam, e as seções passam a ter câmeras.",
+  "Eleitores, mesários e a Justiça Eleitoral em todo o país.",
+  "Aguarda designação de relator na Comissão de Constituição e Justiça da Câmara desde 04/12/2026, com tramitação prioritária; depois vai ao Plenário."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-08T18:32:30Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2649670",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3187887",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.504, de 1997",
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "255fd12b4650cc5b",
+ "hash_tramitacao": "21f3fc3c9b5f9da0",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "",
+  "na_pratica": [
+   "Eleitores passam a votar só após o reconhecimento da digital, com até quatro tentativas, inclusive com outros dedos.",
+   "Quem não for reconhecido vai a uma sala no local de votação para reconhecimento facial ou nova leitura da digital.",
+   "Se a identidade não for confirmada, a urna não é liberada e o caso vai ao juiz eleitoral.",
+   "A Justiça Eleitoral deve instalar câmeras sem áudio voltadas à mesa, sem filmar a cabine nem a tela da urna."
+  ],
+  "hoje": "A lei atual exige que o eleitor mostre o título e um documento de identificação com foto na hora de votar.",
+  "segundo_o_autor": "Segundo a justificação, a falha na leitura da digital não pode resultar na liberação da urna sem confirmar a identidade do eleitor. O autor afirma que as câmeras permitem fiscalizar os mesários e apurar liberações indevidas. Segundo ele, as câmeras preservam o sigilo do voto.",
+  "depende_de": "Não vale para eleições realizadas até um ano após entrar em vigor; o Tribunal Superior Eleitoral regulamenta, e as câmeras dependem de previsão no orçamento.",
+  "gerado_em": "2026-12-08T18:32:30Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

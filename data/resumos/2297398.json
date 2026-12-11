@@ -1,0 +1,49 @@
+{
+ "id": 2297398,
+ "titulo": "Muda o cálculo da aposentadoria e cria adicional para mulheres que cuidam de filhos",
+ "tldr": [
+  "Fixa em lei a fórmula de cálculo do benefício do INSS e acrescenta pontos percentuais no valor da aposentadoria de mulheres por filho nascido vivo ou adotado, com acréscimo extra se a criança tiver deficiência.",
+  "Mulheres seguradas do Regime Geral de Previdência Social que se dedicam ao cuidado de filhos.",
+  "Aguarda análise na Comissão de Finanças e Tributação da Câmara desde 11/12/2024, após parecer aprovado na comissão de Previdência em 27/11/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T04:17:53Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2297398",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2068290",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "d6c80c5046ea07ea",
+ "hash_tramitacao": "60181b3a4d0e0b20",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O valor da aposentadoria do INSS é calculado por uma fórmula criada por emenda constitucional em 2019; o projeto transforma essa fórmula em lei comum e cria um acréscimo adicional para mulheres.",
+  "na_pratica": [
+   "Mulheres seguradas do INSS passam a ter acréscimo de 2 pontos percentuais no valor do benefício por filho nascido vivo.",
+   "Mulheres que adotam criança ganham acréscimo de 4 pontos percentuais no cálculo da aposentadoria.",
+   "O acréscimo soma mais 2 pontos percentuais se o filho nascido ou adotado tiver invalidez ou deficiência grave.",
+   "O total de acréscimos por cuidado de filhos fica limitado a 10 pontos percentuais no valor do benefício."
+  ],
+  "hoje": "Hoje a regra de cálculo dos benefícios do INSS está prevista em emenda constitucional, e não existe esse acréscimo por filho cuidado.",
+  "segundo_o_autor": "Segundo a justificação, mulheres dedicam mais horas semanais que homens a afazeres domésticos e cuidado de pessoas, o que reduz seu tempo de contribuição e gera benefícios menores. O autor afirma que a medida se inspira em regra argentina de acréscimo de tempo de contribuição por filho, adaptada ao sistema brasileiro. Ele cita que, em 2018, o valor médio do benefício das mulheres foi inferior ao dos homens.",
+  "depende_de": "O texto diz que entra em vigor na data da publicação e não menciona fonte de recursos para custear o acréscimo.",
+  "gerado_em": "2026-12-08T04:17:53Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

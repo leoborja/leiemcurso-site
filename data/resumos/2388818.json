@@ -1,0 +1,51 @@
+{
+ "id": 2388818,
+ "titulo": "Cria regras para armazenar dióxido de carbono no subsolo e reaproveitá-lo",
+ "tldr": [
+  "O texto cria uma lei específica para a atividade de injetar CO2 em formações geológicas ou em reservatórios acima da superfície, com outorga do Poder Executivo, obrigações do operador e regras de responsabilidade por danos.",
+  "Empresas que capturam, armazenam ou reaproveitam CO2 (agentes emissores, operadores e gestoras de ativos), e a Agência Nacional do Petróleo, Gás Natural e Biocombustíveis.",
+  "Aguarda devolução de relator na Comissão de Meio Ambiente e Desenvolvimento Sustentável da Câmara; relator devolveu sem parecer em 04/04/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "justificacao_senado",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T01:20:27Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2388818",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2330259",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 6.938, de 1981",
+  "Lei nº 9.478, de 1997"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "c80e952f42984bee",
+ "hash_tramitacao": "004edee967c36262",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O texto trata do sequestro de carbono (CCS), técnica de capturar CO2 emitido por indústrias e injetá-lo em formações geológicas no subsolo, ou guardá-lo em reservatórios para depois ser vendido ou reaproveitado por outras empresas.",
+  "na_pratica": [
+   "Empresas que querem armazenar CO2 permanentemente no subsolo precisam obter outorga do Poder Executivo, com prazo de 30 anos, prorrogável por igual período.",
+   "Operadores respondem objetivamente por danos ambientais causados pela atividade de armazenamento ou reaproveitamento de CO2.",
+   "A Agência Nacional do Petróleo, Gás Natural e Biocombustíveis passa a regular e fiscalizar também a captura e a estocagem geológica de dióxido de carbono.",
+   "O armazenamento em reservatórios acima da superfície, para venda ou reúso do CO2, não precisa de outorga, mas segue regras técnicas e licenciamento ambiental."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, faltam regras claras no Brasil para o sequestro geológico de carbono, o que trava investimentos privados nessa tecnologia. O autor afirma que a nova lei resolve isso ao definir outorga, responsabilidades e fiscalização para a atividade. Ele cita que, segundo relatório da Agência Internacional de Energia, o CCS deve capturar 40 MtCO2/ano nos próximos cinco anos no mundo.",
+  "depende_de": "O artigo que trata da divulgação de reservatórios geológicos disponíveis só produz efeitos 2 anos depois de a lei ser publicada; os demais artigos valem na publicação.",
+  "gerado_em": "2026-12-08T01:20:27Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

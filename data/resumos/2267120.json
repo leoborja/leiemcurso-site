@@ -1,0 +1,47 @@
+{
+ "id": 2267120,
+ "titulo": "Permite pedir informação pública sem se identificar",
+ "tldr": [
+  "A identificação do requerente deixa de ser obrigatória nos pedidos de acesso a informação pública; o cidadão poderá informar seus dados apenas se quiser.",
+  "Qualquer pessoa que peça informação a órgãos e entidades públicas, e os órgãos que recebem esses pedidos.",
+  "Aguarda apreciação do Senado Federal desde 04/11/2024; já foi aprovada pela Câmara, com redação final aprovada em 25/06/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T01:20:27Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2267120",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1951632",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 12.527, de 2011"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "1c7a459a7ef4fdf0",
+ "hash_tramitacao": "66bcf8d5a5fd9aaa",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Lei de Acesso à Informação permite que qualquer pessoa peça documentos e dados a órgãos públicos; hoje ela exige que quem faz o pedido se identifique.",
+  "na_pratica": [
+   "Qualquer pessoa pode pedir acesso a informação pública sem informar nome ou dados pessoais.",
+   "Órgãos públicos deixam de poder recusar pedidos de informação por falta de identificação do requerente."
+  ],
+  "hoje": "Hoje a Lei de Acesso à Informação exige que o pedido contenha a identificação do requerente, além da especificação da informação pedida.",
+  "segundo_o_autor": "Segundo a justificação, a exigência de identificação pode ser usada para perseguir o cidadão e permitir que gestores tratem pedidos de forma diferente conforme quem os fez. A autora afirma que tornar o anonimato a regra em todos os entes federativos evita esse tratamento diferenciado. Ela cita que a Transparência Brasil pediu em carta aberta que estados e municípios aceitem pedidos anônimos.",
+  "depende_de": "Entra em vigor na data de publicação e não depende de regulamentação.",
+  "gerado_em": "2026-12-08T01:20:27Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

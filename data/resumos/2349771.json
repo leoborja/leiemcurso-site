@@ -1,0 +1,51 @@
+{
+ "id": 2349771,
+ "titulo": "Cria programa de cabines de estudo gratuitas para estudantes do Bolsa Família",
+ "tldr": [
+  "É criado um programa federal de cabines de estudo para famílias do Bolsa Família, com internet a preço reduzido oferecida por provedores e destinação de celulares apreendidos em crimes para a rede pública de ensino.",
+  "Famílias cadastradas no Bolsa Família, provedores de internet e a rede pública de ensino.",
+  "Aguarda designação de relator na Comissão de Ciência e Tecnologia, Comunicação e Informática da Câmara desde 28/05/2024, após aprovação de parecer na Comissão de Educação em 13/09/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-05T12:58:50Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2349771",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2238854",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.472, de 1997",
+  "Decreto-Lei nº 2.848, de 1940",
+  "Decreto-Lei nº 3.689, de 1941"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "d830518d6829f2a3",
+ "hash_tramitacao": "2a88715282a8ab1c",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Fust é um fundo federal que usa recursos de empresas de telecomunicações para ampliar o acesso a serviços de telefonia e internet em áreas ou grupos sem acesso adequado.",
+  "na_pratica": [
+   "Famílias registradas no Cadastro Único do governo federal passam a poder usar cabines de estudo do programa, implementadas pela União com adesão voluntária de estados e municípios.",
+   "Provedores de internet devem oferecer o serviço a preço reduzido para espaços de programas educacionais de baixa renda, podendo ser ressarcidos pelo Fust.",
+   "Celulares e outros aparelhos eletrônicos apreendidos em crimes podem passar a ser destinados à rede pública de ensino ou a programas educacionais de baixa renda, em vez de a outros órgãos públicos.",
+   "Após condenação definitiva com perda de bens, dispositivos eletrônicos com acesso à internet devem obrigatoriamente ir para a rede pública de ensino ou programas educacionais."
+  ],
+  "hoje": "Hoje, bens apreendidos em crimes podem ser transferidos definitivamente a qualquer órgão público que os tenha sob custódia, sem destinação específica para dispositivos eletrônicos.",
+  "segundo_o_autor": "Segundo a justificação, milhões de famílias brasileiras não têm internet em casa e muitos estudantes não têm celular, o que amplia a desigualdade educacional. O autor afirma que faltam também locais adequados para estudar, citando relatos de estudantes que perderam acesso a bibliotecas universitárias na pandemia. Ele cita que 28,2 milhões de brasileiros não tinham acesso à internet segundo o IBGE.",
+  "depende_de": "O programa depende de convênios e adesão voluntária de estados e municípios; o texto não detalha a fonte específica de recursos para as cabines de estudo.",
+  "gerado_em": "2026-12-05T12:58:50Z",
+  "versao": "2026-12-04.3",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

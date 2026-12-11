@@ -1,0 +1,51 @@
+{
+ "id": 2188775,
+ "titulo": "Cria regras detalhadas para acordos de delação premiada entre investigados e o Ministério Público",
+ "tldr": [
+  "Define como negociar, homologar e rescindir acordos de delação premiada, estabelece requisitos para reduzir pena ou conceder perdão judicial e cria crime para quem divulgar depoimentos sigilosos do acordo.",
+  "Investigados ou acusados que negociam delação premiada, Ministério Público, delegados de polícia, juízes e autoridades que lidam com esses processos.",
+  "Tramita em conjunto com outras proposições no Plenário da Câmara dos Deputados, em regime de urgência, desde 12/06/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T01:46:20Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2188775",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1699204",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Decreto-Lei nº 3.689, de 1941",
+  "Lei nº 8.137, de 1990",
+  "Lei nº 9.613, de 1998"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "647bb56ff1db5153",
+ "hash_tramitacao": "0b1a81cf7d8cf1bf",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A delação premiada permite que um investigado ganhe benefícios na pena em troca de informações que ajudem a investigação ou o processo penal. Hoje o Ministério Público e o investigado negociam o acordo, e o juiz só o homologa depois.",
+  "na_pratica": [
+   "O investigado que colaborar deve identificar coautores, revelar a estrutura de organizações criminosas e ajudar a recuperar valores ou localizar vítimas.",
+   "O juiz pode conceder perdão judicial, reduzir a pena em até dois terços ou substituí-la por restritiva de direitos, conforme a relevância da colaboração.",
+   "O acordo só pode ser homologado se o acusado estiver respondendo em liberdade ao processo.",
+   "Divulgar o conteúdo dos depoimentos da delação, homologada ou não, passa a ser crime com pena de reclusão de 1 a 4 anos e multa."
+  ],
+  "hoje": "Hoje a Lei 12.850/2013 já prevê perdão judicial, redução de pena ou substituição de pena para quem colabora, sem exigir que o acusado esteja em liberdade para a homologação.",
+  "segundo_o_autor": "Segundo a justificação, lacunas na lei atual de delação premiada têm causado abusos, chegando a se falar em \"mercado das delações\" e \"subterrâneo dos acordos\". O autor afirma que o texto detalha o procedimento, exige registro audiovisual das negociações e impõe medidas para tornar o instituto compatível com direitos e garantias previstos na Constituição. Ele defende que exigir liberdade do acusado para homologar o acordo evita usar a prisão como pressão psicológica.",
+  "depende_de": "Entra em vigor 45 dias depois de publicada; o texto não trata de gasto público.",
+  "gerado_em": "2026-12-08T01:46:19Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

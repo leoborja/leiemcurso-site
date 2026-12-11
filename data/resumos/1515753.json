@@ -1,0 +1,48 @@
+{
+ "id": 1515753,
+ "titulo": "Muda cálculo da aposentadoria de quem tem dois vínculos de trabalho",
+ "tldr": [
+  "Para quem contribui ao INSS por duas atividades ao mesmo tempo, os salários das duas atividades passam a ser somados integralmente no cálculo do benefício, exceto no caso da aposentadoria especial.",
+  "Segurados do INSS que têm dois vínculos de trabalho simultâneos, como professores, médicos, enfermeiros e dentistas com dois empregos.",
+  "Aguarda parecer na Comissão de Previdência, Assistência Social, Infância, Adolescência e Família da Câmara, com prazo de emendas encerrado em 19/05/2026 sem emendas; tramita apensado a outra proposição."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:21:58Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=1515753",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1352678",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.213, de 1991"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "50f93726a0e3e4df",
+ "hash_tramitacao": "6fa5c3e506978ea0",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "",
+  "na_pratica": [
+   "Quem tem dois vínculos de contribuição ao INSS passa a ter os salários de ambas as atividades somados integralmente no cálculo da aposentadoria, mesmo sem cumprir o tempo mínimo em uma delas.",
+   "Na aposentadoria especial, o salário da atividade sem tempo mínimo cumprido continua entrando no cálculo só de forma proporcional ao tempo contribuído.",
+   "Continua valendo a regra de que quem contribuiu só por uma das atividades, por já estar no limite máximo do salário de contribuição, não é afetado por essa mudança."
+  ],
+  "hoje": "Hoje, para incorporar integralmente o salário da atividade concomitante, o segurado precisa ter cumprido o tempo exigido para a carência; caso contrário, a incorporação é proporcional.",
+  "segundo_o_autor": "Segundo a justificação, a regra atual de proporcionalidade foi criada para evitar que segurados inflassem a aposentadoria com contribuições só nos últimos anos, quando o cálculo usava apenas os últimos salários. O autor afirma que essa razão não existe mais, pois hoje o cálculo considera 80% de todo o período contributivo desde 1994. Ele argumenta que a regra atual prejudica quem teve aumento de renda por um segundo emprego, afetando sobretudo professores e profissionais de saúde.",
+  "depende_de": "A lei entra em vigor na data de sua publicação.",
+  "gerado_em": "2026-12-08T02:21:58Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

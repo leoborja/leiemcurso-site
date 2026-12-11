@@ -1,0 +1,47 @@
+{
+ "id": 541855,
+ "titulo": "Retira encargos previdenciários do limite de gasto com pessoal na Lei de Responsabilidade Fiscal",
+ "tldr": [
+  "Encargos sociais e contribuições que estados e municípios recolhem às entidades de previdência deixam de contar no cálculo do limite de despesa com pessoal da Lei de Responsabilidade Fiscal.",
+  "Estados, municípios e o Distrito Federal, que ficam sujeitos ao limite de gasto com pessoal da Lei de Responsabilidade Fiscal.",
+  "Enviado ao Senado em 02/09/2024, após aprovação de substitutivo em Plenário por 370 votos a 15; aguarda apreciação lá, com último andamento em 10/09/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T01:20:27Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=541855",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=984052",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei Complementar nº 10"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "9415fa0dcb4dd571",
+ "hash_tramitacao": "12c185fb4d84daf2",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Lei de Responsabilidade Fiscal limita o quanto estados e municípios podem gastar com a folha de pagamento de servidores. O projeto altera o que entra nesse cálculo.",
+  "na_pratica": [
+   "Estados e municípios deixam de contar os encargos sociais e contribuições à previdência no cálculo do limite de despesa com pessoal da Lei de Responsabilidade Fiscal.",
+   "Esses mesmos encargos continuam sendo contados para verificar se o ente cumpre os pisos mínimos de gasto com saúde e educação."
+  ],
+  "hoje": "A lei em vigor hoje inclui, no cálculo da despesa total com pessoal, todos os gastos com ativos, inativos e pensionistas, sem excluir encargos e contribuições à previdência.",
+  "segundo_o_autor": "Segundo a justificação, os municípios enfrentam dificuldade para cumprir ao mesmo tempo o limite de gasto com pessoal da Lei de Responsabilidade Fiscal e o piso de 60% dos recursos do FUNDEB para pagar professores, já que esse piso soma-se ao teto de despesa com pessoal. A autora afirma que excluir os encargos previdenciários do limite alivia essa pressão, especialmente nos municípios em que o FUNDEB representa parcela grande da receita. Ela argumenta que, do contrário, municípios podem optar por atrasar o pagamento de encargos para não descumprir a lei.",
+  "depende_de": "Entra em vigor na data de publicação e não depende de regulamentação adicional.",
+  "gerado_em": "2026-12-08T01:20:27Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

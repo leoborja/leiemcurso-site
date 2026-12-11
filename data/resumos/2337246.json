@@ -1,0 +1,50 @@
+{
+ "id": 2337246,
+ "titulo": "Garante transição de dez anos para municípios que perderem recursos do FPM após censo",
+ "tldr": [
+  "Municípios que tiverem seu coeficiente de participação no Fundo de Participação dos Municípios reduzido por um censo demográfico mantêm o valor antigo por um período, com redução progressiva ao longo de dez anos.",
+  "Municípios cujo coeficiente do Fundo de Participação dos Municípios cai em razão de novo censo demográfico do IBGE.",
+  "Virou lei complementar (Lei Complementar 198/2023) em 28/06/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T00:50:51Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2337246",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2213847",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei Complementar nº 91, de 1997",
+  "Lei nº 5.172, de 1966"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "30d92f283a663d50",
+ "hash_tramitacao": "a55b0cd4ebe48bb1",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Fundo de Participação dos Municípios (FPM) repassa recursos federais a municípios conforme coeficientes individuais calculados pelo número de habitantes apurado em censo do IBGE; hoje a lei já garante manutenção do coeficiente anterior em certos casos.",
+  "na_pratica": [
+   "Municípios com coeficiente reduzido por novo censo mantêm o coeficiente do ano anterior por um período de transição.",
+   "O ganho extra desses municípios sofre um redutor financeiro crescente a cada ano, de 10% a 90%, redistribuído aos demais municípios do fundo.",
+   "A partir do décimo exercício seguinte ao censo, o coeficiente volta a ser calculado pela regra geral de população.",
+   "Se houver novo censo durante a transição, a garantia referente ao censo anterior é suspensa e passa a valer o novo censo."
+  ],
+  "hoje": "Hoje a lei mantém, sem prazo de transição, o coeficiente do ano anterior para municípios com queda de coeficiente; o texto cria um período de dez anos com redução progressiva desse benefício.",
+  "segundo_o_autor": "Segundo a justificação, municípios articulados pela Confederação Nacional de Municípios apontaram risco de queda brusca de arrecadação com a mudança de coeficiente após o Censo, afetando planos orçamentários já aprovados. O autor afirma que a transição de dez anos dá previsibilidade financeira sem prejudicar serviços públicos locais. Ele cita que 601 municípios podem perder coeficiente por diferença de até mil habitantes na faixa populacional.",
+  "depende_de": "Entra em vigor na data de publicação e se aplica a partir do exercício seguinte à publicação da contagem do censo demográfico do IBGE.",
+  "gerado_em": "2026-12-08T00:50:51Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

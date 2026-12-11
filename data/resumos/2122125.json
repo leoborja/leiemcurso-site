@@ -1,0 +1,50 @@
+{
+ "id": 2122125,
+ "titulo": "Reorganiza a estrutura interna da Advocacia-Geral da União",
+ "tldr": [
+  "Inclui a Procuradoria-Geral Federal e a Procuradoria-Geral do Banco Central entre os órgãos de direção superior da Advocacia-Geral da União e cria o cargo de Vice-Advogado-Geral da União.",
+  "A Advocacia-Geral da União e as carreiras de advogado da União, procurador da Fazenda Nacional, procurador federal e procurador do Banco Central.",
+  "Enviado ao Senado em 08/07/2026, após aprovação em Plenário por 417 votos a 19 em 16/06/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T01:05:58Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2122125",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1520485",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei Complementar nº 73, de 1993",
+  "Lei nº 8.112, de 1990",
+  "Lei nº 8.906, de 1994"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "abc13baeb0462ac6",
+ "hash_tramitacao": "7df385f0c56639c9",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Advocacia-Geral da União representa a União na Justiça e faz consultoria jurídica ao Poder Executivo; sua lei orgânica hoje não inclui a Procuradoria-Geral Federal nem a do Banco Central entre os órgãos de direção superior.",
+  "na_pratica": [
+   "A Procuradoria-Geral Federal e a Procuradoria-Geral do Banco Central passam a integrar formalmente os órgãos de direção superior da AGU.",
+   "É criado o cargo de Vice-Advogado-Geral da União, nomeado pelo Presidente da República, que substitui o Advogado-Geral em ausências.",
+   "Procuradores federais e procuradores do Banco Central passam a constar expressamente entre os membros da AGU."
+  ],
+  "hoje": "A lei orgânica da AGU hoje lista como direção superior o Advogado-Geral, a Procuradoria-Geral da União e da Fazenda Nacional, a Consultoria-Geral, o Conselho Superior e a Corregedoria-Geral, sem citar as outras duas procuradorias.",
+  "segundo_o_autor": "Segundo a exposição de motivos, a lei orgânica da AGU está desatualizada porque não reconhece formalmente a Procuradoria-Geral Federal e a do Banco Central, que na prática já atuam como parte da AGU. O Poder Executivo afirma que a mudança formaliza essa situação, sem aumentar despesa nem alterar atribuições de cada carreira. Cita que a Procuradoria-Geral Federal foi criada pela Lei nº 10.480, de 2002, e a do Banco Central pela Lei nº 9.650, de 1998.",
+  "depende_de": "A lei complementar entra em vigor na data de sua publicação.",
+  "gerado_em": "2026-12-08T01:05:58Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

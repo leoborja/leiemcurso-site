@@ -1,0 +1,49 @@
+{
+ "id": 2653184,
+ "titulo": "Fixa prazos para bancos concluírem financiamentos de imóveis e cria multas por atraso",
+ "tldr": [
+  "Bancos terão 30 dias para aprovar ou recusar o financiamento e 90 dias para liberar o dinheiro ao vendedor. Juros só poderão ser cobrados após a liberação, e o termo de quitação sai em 5 dias úteis.",
+  "Compradores e vendedores de imóveis financiados, devedores de crédito imobiliário e bancos e financeiras que operam esse crédito.",
+  "Recebido pela Comissão de Defesa do Consumidor da Câmara em 08/12/2026, aguarda relator. Depois vai às comissões de Finanças e Tributação e de Constituição e Justiça."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-08T18:02:01Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2653184",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3194626",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.514, de 1997"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "6f9605321d61f0b4",
+ "hash_tramitacao": "1f727d8c1b484942",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A lei de 1997 alterada pelo projeto regula o financiamento imobiliário, inclusive a alienação fiduciária, em que o imóvel fica em nome do credor como garantia até a dívida ser paga.",
+  "na_pratica": [
+   "Bancos passam a ter de concluir o financiamento aprovado em até 90 dias corridos; se atrasarem por culpa própria, pagam ao comprador multa de 2% sobre o valor aprovado.",
+   "O devedor só começa a pagar prestações e juros depois que o dinheiro for creditado ao destinatário, mesmo que o contrato já esteja assinado.",
+   "O credor que receber a quitação deve entregar o termo em 5 dias úteis; o atraso gera multa de 0,5% ao mês sobre o valor original do crédito.",
+   "Quem vender um crédito imobiliário a outra empresa deve avisar o devedor por escrito em até 10 dias úteis, indicando o novo credor."
+  ],
+  "hoje": "O credor tem 30 dias após o pagamento da dívida para entregar o termo de quitação, com multa de 0,5% ao mês sobre o valor do contrato se atrasar.",
+  "segundo_o_autor": "Segundo a justificação, compradores e vendedores ficam sujeitos a prazos e multas nos contratos, mas os atrasos dos bancos não têm consequência legal específica. O autor afirma que prazos fixos e multas equilibram essa relação. Ele diz ainda que em algumas situações o devedor só descobre a troca de credor quando precisa de algum serviço, e que o aviso obrigatório evita isso.",
+  "depende_de": "Entra em vigor 90 dias depois de publicada.",
+  "gerado_em": "2026-12-08T18:02:01Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

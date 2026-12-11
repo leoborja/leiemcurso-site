@@ -1,0 +1,49 @@
+{
+ "id": 498383,
+ "titulo": "Permite que delegados de polícia tentem conciliar danos em crimes leves",
+ "tldr": [
+  "Delegados de polícia passam a poder tentar um acordo entre vítima e autor sobre a reparação de danos civis em crimes de menor potencial ofensivo, antes de o caso ir ao juiz.",
+  "Delegados de polícia, vítimas e autores de crimes de menor potencial ofensivo, juízes e o Ministério Público.",
+  "Aguarda designação de novo relator na Comissão de Constituição e Justiça e de Cidadania da Câmara desde 01/09/2026, após o relator anterior deixar a comissão."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:03:49Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=498383",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=859318",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.099, de 1995"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "0d8d65b26743dcd0",
+ "hash_tramitacao": "93a59a4d9eaa02ca",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Lei 9.099/1995 criou os Juizados Especiais Criminais para julgar crimes de menor gravidade de forma mais rápida, com conciliação entre as partes conduzida hoje pelo juiz ou por conciliador.",
+  "na_pratica": [
+   "O delegado de polícia passa a tentar a composição dos danos civis entre vítima e autor antes de enviar o caso ao Juizado.",
+   "Se a composição falhar, o delegado encaminha ao Juizado o registro do caso com os dados das partes e os exames periciais necessários.",
+   "Quem aceitar comparecer ao Juizado não é preso em flagrante nem precisa pagar fiança, segundo o texto.",
+   "O acordo feito pelo delegado precisa ser homologado por um juiz, ouvido o Ministério Público, para valer como dívida executável."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificativa, os Juizados Especiais Criminais previstos na Lei 9.099/1995 ainda não estão estruturados para funcionar de forma ininterrupta em todo o país, e o volume de processos nos fóruns tem crescido. O autor afirma que o delegado de polícia, por ser bacharel em direito e ter contato direto com a população, pode atuar como conciliador usando a estrutura já existente nas delegacias, com baixo custo de implantação. Ele argumenta que isso reduziria o tempo de tramitação e evitaria deslocamento das partes, sobretudo em cidades pequenas distantes dos fóruns.",
+  "depende_de": "O próprio texto diz que a lei entra em vigor 180 dias depois de publicada.",
+  "gerado_em": "2026-12-08T02:03:49Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

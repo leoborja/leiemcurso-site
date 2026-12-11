@@ -1,0 +1,49 @@
+{
+ "id": 2194265,
+ "titulo": "Obriga municípios a atualizar valores de imóveis para cobrar IPTU e ITBI sob pena de perder repasses",
+ "tldr": [
+  "Municípios e o Distrito Federal passam a ter de revisar, a cada quatro anos, os valores usados para calcular o IPTU e o ITBI, e corrigi-los anualmente pela inflação, sob risco de perder repasses voluntários da União.",
+  "Municípios e o Distrito Federal, além dos contribuintes do IPTU e do ITBI.",
+  "Aguarda nova designação de relator na Comissão de Finanças e Tributação da Câmara desde 19/03/2026, após parecer anterior pela aprovação com substitutivo."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:46:51Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2194265",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1714868",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei Complementar nº 101, de 2000"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "cb940b142cf613be",
+ "hash_tramitacao": "bc1ee7de840ff728",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O IPTU e o ITBI são impostos municipais calculados sobre o valor de mercado dos imóveis; essa base de cálculo é definida pela prefeitura e pode ficar defasada se não for atualizada.",
+  "na_pratica": [
+   "Municípios e o Distrito Federal passam a ter de revisar a cada quatro anos, no máximo, os valores usados para calcular o IPTU e o ITBI.",
+   "Esses valores também passam a ter de ser corrigidos todo ano pela inflação.",
+   "O ente que não cumprir essas regras fica impedido de receber repasses voluntários da União.",
+   "Municípios que já estão há mais de quatro anos sem revisar podem limitar o aumento do imposto resultante da revisão por até quatro anos, sem perder os repasses por isso."
+  ],
+  "hoje": "A lei em vigor já impede repasses voluntários da União ao ente que não institua e cobre seus impostos, mas não exige prazo para atualizar os valores usados no cálculo do IPTU e do ITBI.",
+  "segundo_o_autor": "Segundo a justificação, a ausência de prazo legal deixa a atualização da planta de valores dos imóveis a critério político do prefeito, o que faz municípios renunciarem a receitas próprias. O autor afirma que a atualização periódica aproxima o valor cobrado do valor real de mercado dos imóveis, melhorando a arrecadação municipal.",
+  "depende_de": "O texto entra em vigor dois anos após a publicação.",
+  "gerado_em": "2026-12-08T02:46:50Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

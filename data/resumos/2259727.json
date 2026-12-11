@@ -1,0 +1,45 @@
+{
+ "id": 2259727,
+ "titulo": "Define regras de propriedade, portabilidade e segurança de dados agrícolas",
+ "tldr": [
+  "Estabelece que dados coletados nas atividades agropecuárias pertencem ao produtor contratante, exige autorização para seu uso e compartilhamento, e impõe multas às empresas de tecnologia agrícola por falhas de portabilidade, registro ou segurança desses dados.",
+  "Produtores agropecuários e empresas fornecedoras de tecnologia agrícola que coletam, armazenam ou processam esses dados.",
+  "Está na Comissão de Constituição e Justiça e de Cidadania da Câmara desde 29/10/2025, após parecer aprovado na Comissão de Comunicação em 08/10/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:10:59Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2259727",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1921036",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "6d4bb4a4ecd495d3",
+ "hash_tramitacao": "4191f505b62e46d5",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "",
+  "na_pratica": [
+   "Fornecedores de tecnologia agrícola devem declarar em contrato todos os usos que farão dos dados coletados do produtor e obter sua permissão explícita.",
+   "O produtor pode interromper o uso dos seus dados pela empresa com aviso prévio de 30 dias.",
+   "A empresa que não permitir usar os dados em sistemas de outro fornecedor paga multa de ao menos 40% do valor anual do contrato.",
+   "Vazamento, roubo ou dano aos dados causa cancelamento do contrato por justa causa e multa de 40% do valor anual, além de outras medidas."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o uso crescente de tecnologia no campo gera grande volume de dados sobre sementes, solo e técnicas produtivas que hoje não têm proteção jurídica específica. A autora afirma que o projeto garante que o produtor é o proprietário desses dados, sem impedir a atuação das empresas de tecnologia agrícola, dando segurança jurídica à relação comercial entre as partes.",
+  "depende_de": "O texto entra em vigor na data de sua publicação.",
+  "gerado_em": "2026-12-08T03:10:59Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

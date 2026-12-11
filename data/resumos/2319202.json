@@ -1,0 +1,48 @@
+{
+ "id": 2319202,
+ "titulo": "Define pagamentos eletrônicos e transferências bancárias como serviço essencial na lei da greve",
+ "tldr": [
+  "A lei que regula o direito de greve passa a listar meios eletrônicos de pagamento e transferência bancária, como cartões e Pix, como serviço essencial que não pode ser interrompido durante greves.",
+  "Trabalhadores do setor bancário e financeiro, bancos e usuários de serviços de pagamento eletrônico.",
+  "Aguarda designação de relator na Comissão de Trabalho da Câmara desde 17/08/2026, data em que foi devolvida pelo relator sem manifestação."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:03:49Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2319202",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2155279",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 7.783"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "f3f07893a795fdfc",
+ "hash_tramitacao": "ddf0a10bc4c1bc50",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Lei da Greve lista os serviços considerados essenciais, que devem continuar funcionando mesmo durante uma greve, como energia elétrica e telecomunicações. Hoje ela já inclui a compensação bancária nessa lista.",
+  "na_pratica": [
+   "Meios eletrônicos de pagamento e transferência bancária, como cartões e sistemas como o Pix, passam a ser considerados serviço essencial na lei da greve.",
+   "Trabalhadores do setor bancário e financeiro ficam impedidos de interromper esses serviços específicos durante uma greve.",
+   "A regra, segundo a justificação do autor, vale tanto para greves no setor privado quanto no setor público, por decisão do STF."
+  ],
+  "hoje": "Hoje a Lei da Greve já considera a compensação bancária um serviço essencial, mas não cita expressamente outros meios eletrônicos de pagamento e transferência, como cartões e o sistema Pix.",
+  "segundo_o_autor": "Segundo a justificação, a lei da greve já protege a compensação bancária, mas a criação de novos meios de pagamento, muito usados pela população, como cartões e o sistema Pix do Banco Central, não está expressamente protegida. O autor afirma que paralisar esses serviços em greve seria uma chantagem contra a população, inclusive a mais humilde, que usa o Pix no dia a dia. Ele cita decisão do STF que aplica a lei de greve da iniciativa privada também ao setor público.",
+  "depende_de": "O texto entra em vigor na data de publicação e não depende de regulamentação adicional.",
+  "gerado_em": "2026-12-08T02:03:49Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

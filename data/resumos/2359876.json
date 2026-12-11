@@ -1,0 +1,45 @@
+{
+ "id": 2359876,
+ "titulo": "Obriga sistemas com certificado digital a reconhecer poderes de representação",
+ "tldr": [
+  "Sistemas que usam certificação digital ICP-Brasil passam a ter de reconhecer certificados que comprovem que a pessoa representa um órgão público, uma empresa ou um incapaz, sem precisar de documento físico.",
+  "Sistemas públicos e privados que exigem certificação digital, e pessoas que representam órgãos, empresas ou incapazes.",
+  "Está pronto para pauta na Comissão de Constituição e Justiça e de Cidadania da Câmara; parecer do relator pela constitucionalidade foi apresentado em 02/12/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "justificacao_senado",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T00:58:49Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2359876",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2268033",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "ac9d278a05060976",
+ "hash_tramitacao": "4947d157ce4ea2dc",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A certificação digital ICP-Brasil permite comprovar remotamente a identidade de uma pessoa em sistemas como os de bancos e da Receita, mas hoje só identifica a pessoa física, não se ela representa outra pessoa ou empresa.",
+  "na_pratica": [
+   "Sistemas que exigem ou aceitam certificação digital ICP-Brasil passam a ter de reconhecer certificados que comprovem representação de órgão público ou empresa.",
+   "Esses sistemas também passam a ter de reconhecer certificados de representação de pessoas incapazes.",
+   "O reconhecimento vale para certificados emitidos conforme os padrões do Comitê Gestor da ICP-Brasil."
+  ],
+  "hoje": "Hoje a certificação digital ICP-Brasil comprova a identidade da pessoa física, mas não identifica se ela representa uma empresa, órgão público ou incapaz; isso ainda precisa ser provado por documento físico.",
+  "segundo_o_autor": "Segundo a justificação, a certificação digital já permite comprovar remotamente a identidade de pessoas físicas, mas não vincula o certificado a poderes de representação de empresas, órgãos públicos ou incapazes. O autor afirma que, mesmo havendo possibilidade técnica, hoje é preciso provar essa representação por documento físico, o que reduz a utilidade da certificação, e que o projeto resolve essa omissão.",
+  "depende_de": "O texto entra em vigor um ano depois de publicado.",
+  "gerado_em": "2026-12-08T00:58:49Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

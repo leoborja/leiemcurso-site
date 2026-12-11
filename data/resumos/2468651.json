@@ -1,0 +1,43 @@
+{
+ "id": 2468651,
+ "titulo": "Cria cadastro nacional obrigatório de preços de combustíveis em postos",
+ "tldr": [
+  "Postos de combustíveis passam a ter de informar em tempo real, em sistema eletrônico, os preços praticados em todo o país, com multa da ANP por omissão ou informação falsa; os dados ficam públicos em aplicativo e portal.",
+  "Postos de combustíveis em todo o território nacional, a ANP e consumidores.",
+  "Aguarda parecer na Comissão de Meio Ambiente e Desenvolvimento Sustentável da Câmara; votação do parecer foi retirada de pauta em 25/11/2026 a pedido do relator, que recebeu o processo de volta."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-05T00:30:46Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2468651",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2819890",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "7ce4a3e0ba610df4",
+ "hash_tramitacao": "b3b94c72af1335c6",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "O preço dos combustíveis é definido livremente por cada posto, e hoje não existe um sistema público único que reúna, em tempo real, o valor cobrado em cada posto do país.",
+  "na_pratica": [
+   "Postos de combustíveis passam a ter de informar, em tempo real, em sistema eletrônico, os preços que praticam.",
+   "Postos devem atualizar o preço no sistema sempre que ele mudar.",
+   "A ANP pode aplicar multa administrativa ao posto que omitir ou falsificar essa informação.",
+   "A ANP passa a administrar um aplicativo e um portal públicos para o consumidor consultar os preços."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificativa, a falta de um cadastro único de preços de combustíveis dificulta que o consumidor compare valores e identifique aumentos injustificados entre os postos do país. O autor afirma que centralizar essas informações em tempo real permite escolhas mais informadas ao abastecer, estimula a concorrência entre postos e pode ajudar a reduzir preços. Ele argumenta também que o cadastro facilitaria o trabalho de órgãos de fiscalização para detectar possíveis práticas de cartel e verificar se os reajustes acompanham fatores como o custo internacional do petróleo.",
+  "depende_de": "O texto diz que entra em vigor na data de publicação e não detalha prazo ou procedimento para a ANP implantar o sistema nem indica a origem dos recursos para isso.",
+  "gerado_em": "2026-12-05T00:38:26Z",
+  "versao": "2026-12-04.3",
+  "modelo": "sonnet"
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "id": 2079509,
+ "titulo": "Retira a presunção automática de fraude em importações por conta de terceiros ou por encomenda",
+ "tldr": [
+  "Altera a lei que define infrações aduaneiras para dizer que importações por conta e ordem de terceiros ou por encomenda, quando devidamente caracterizadas, não são automaticamente presumidas como interposição fraudulenta.",
+  "Empresas importadoras que realizam operações por conta e ordem de terceiros ou por encomenda, em especial pequenas e médias empresas.",
+  "Aguarda análise na Comissão de Constituição e Justiça da Câmara desde 05/12/2024, após parecer aprovado com substitutivo na Comissão de Desenvolvimento Econômico em 04/12/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T04:17:53Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2079509",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1443463",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 10.637"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "7f25eea4d54f1e0e",
+ "hash_tramitacao": "b0cb62b009da6417",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A lei aduaneira presume que houve fraude em uma importação quando não se comprova a origem e a transferência dos recursos usados na compra, aplicando pena de perda da mercadoria a quem for pego nessa situação.",
+  "na_pratica": [
+   "Empresas que fazem importação por conta e ordem de terceiros ou por encomenda, devidamente registradas conforme a legislação específica, deixam de ser automaticamente presumidas como fraudulentas.",
+   "Essas empresas continuam sujeitas à perda da mercadoria ou multa apenas se houver outras evidências de fraude, e não apenas pela falta de comprovação da origem dos recursos nesse tipo de operação."
+  ],
+  "hoje": "Hoje a lei presume interposição fraudulenta sempre que não há comprovação da origem, disponibilidade e transferência dos recursos usados na importação, sem distinguir operações por conta de terceiros ou por encomenda.",
+  "segundo_o_autor": "Segundo a justificação, a importação por conta e ordem de terceiros ou por encomenda é lícita e já exige registro prévio do importador e do encomendante perante o fisco, o que comprova a origem dos recursos antes da operação. O autor afirma que, mesmo cumprindo essas exigências, as empresas continuam sujeitas à presunção de fraude e à perda de mercadorias, o que prejudica principalmente pequenas e médias importadoras. Ele argumenta que a mudança não afeta a arrecadação, pois nesses casos não há quebra na cadeia de cobrança do IPI.",
+  "depende_de": "O texto diz que entra em vigor na data de sua publicação.",
+  "gerado_em": "2026-12-08T04:17:53Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

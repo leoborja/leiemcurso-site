@@ -1,0 +1,48 @@
+{
+ "id": 2241826,
+ "titulo": "Devolve metade dos impostos sobre compras a pessoas de baixa renda",
+ "tldr": [
+  "Quem tem renda familiar per capita de até meio salário mínimo passa a receber de volta metade de alguns impostos federais pagos ao comprar bens e serviços.",
+  "Pessoas de baixa renda, definidas como integrantes de família com renda per capita de até meio salário mínimo.",
+  "Aguarda designação de relator na Comissão de Finanças e Tributação da Câmara desde 27/02/2025, apensada ao PL 370/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T04:13:21Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2241826",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1870152",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 12.741, de 2012"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "1d51e87d0a9027ea",
+ "hash_tramitacao": "bdb1c7b563258043",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A nota ou cupom fiscal já informa o valor aproximado de impostos federais, estaduais e municipais embutido no preço de bens e serviços, conforme lei em vigor.",
+  "na_pratica": [
+   "Pessoas de baixa renda podem pedir o ressarcimento de metade do PIS/Pasep, da Cofins e do IPI cobrados na compra de bens e serviços.",
+   "O ressarcimento não é concedido se a nota fiscal for inválida, não tiver o CPF do comprador ou tiver sido emitida com fraude.",
+   "A Receita Federal vai definir por ato próprio as regras, limites e prazos para pedir e receber o ressarcimento."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a tributação sobre o consumo hoje não diferencia a capacidade de pagar de quem compra, o que prejudica a população de baixa renda. O autor afirma que o projeto resolve isso devolvendo parte dos impostos cobrados no preço a quem tem menos renda. Ele cita que o critério de baixa renda usado é o mesmo já fixado para o benefício assistencial de prestação continuada, renda per capita de até 1/2 salário mínimo.",
+  "depende_de": "A regra depende de ato da Receita Federal que vai definir forma, condições, limites e prazos para o ressarcimento funcionar.",
+  "gerado_em": "2026-12-08T04:13:21Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "id": 340625,
+ "titulo": "Acaba com o limite de valor para deduzir gastos com educação no Imposto de Renda",
+ "tldr": [
+  "A dedução de gastos com educação no Imposto de Renda deixaria de ter limite de valor, podendo ser abatido o total pago com ensino do contribuinte e dos dependentes.",
+  "Contribuintes pessoa física que pagam despesas de educação própria ou de dependentes.",
+  "Tramita junto com outro projeto (PL 6552/2006) na Comissão de Finanças e Tributação da Câmara; último andamento em 26/03/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:44:35Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=340625",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=434838",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.250"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "5aeb14c5c3e3160b",
+ "hash_tramitacao": "d0849763679549ce",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Imposto de Renda permite deduzir gastos com educação da base de cálculo do imposto, mas hoje até um valor máximo por ano, definido em lei.",
+  "na_pratica": [
+   "Contribuintes poderiam deduzir o valor integral pago com educação infantil, fundamental, média, superior e profissional.",
+   "Deixaria de existir o teto anual em reais hoje aplicado a essas deduções."
+  ],
+  "hoje": "Hoje a lei fixa um limite anual em reais para a dedução de gastos com educação, com valores diferentes por ano-calendário, o mais recente de R$ 3.561,50 a partir de 2015.",
+  "segundo_o_autor": "Segundo a justificação, o Imposto de Renda hoje limita as deduções com educação. O autor afirma que não deveria haver esse limite, pois o custeio do ensino deveria ser do Estado e não é feito de forma adequada. Ele argumenta que os ganhos da maior escolaridade beneficiam também a sociedade, o que justificaria a dedução plena.",
+  "depende_de": "Entra em vigor na data de publicação; não indica impacto em receita nem fonte de compensação.",
+  "gerado_em": "2026-12-08T03:44:35Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

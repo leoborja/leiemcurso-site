@@ -1,0 +1,48 @@
+{
+ "id": 1295791,
+ "titulo": "Permite contar até 12 meses de trabalho urbano na aposentadoria rural por idade",
+ "tldr": [
+  "Trabalhador rural passa a poder incluir até 12 meses de contribuição em atividade urbana no período exigido para comprovar trabalho rural na aposentadoria por idade, sem perder a redução de 5 anos na idade mínima.",
+  "Trabalhadores rurais, incluindo segurados especiais, que pedem aposentadoria por idade com redução da idade mínima.",
+  "Aguarda parecer na Comissão de Previdência, Assistência Social, Infância, Adolescência e Família da Câmara; parecer da relatoria foi devolvido para reexame em 27/06/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T04:43:56Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=1295791",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1339523",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.213, de 1991"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "5f672b64c1206001",
+ "hash_tramitacao": "d0615139e4fc53bd",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A aposentadoria rural por idade, prevista na Lei nº 8.213/1991, exige comprovar atividade rural por um número de meses igual ao prazo de carência do benefício.",
+  "na_pratica": [
+   "Trabalhador rural que exerceu até 12 meses de atividade urbana com contribuição previdenciária pode contar esse período dentro do tempo exigido de comprovação rural.",
+   "O trabalhador continua tendo direito à aposentadoria com a idade mínima reduzida prevista para o meio rural, mesmo tendo trabalhado parte do tempo em atividade urbana.",
+   "O segurado especial também pode usar essa regra, desde que comprove contribuição previdenciária nos meses de atividade urbana."
+  ],
+  "hoje": "A lei em vigor exige que todo o período de carência seja comprovado como atividade rural, exceto exceções específicas para o segurado especial; hoje, qualquer atividade urbana nesse período faz o trabalhador perder a redução de idade.",
+  "segundo_o_autor": "Segundo a justificação, o trabalhador rural que precisa recorrer, por curto período, a atividade urbana para sobreviver perde todo o direito à redução de idade na aposentadoria, mesmo após anos de trabalho rural desgastante. O autor afirma ser mais adequado permitir até 12 meses de atividade urbana sem essa perda, já que regra semelhante já existe para o segurado especial.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-08T04:43:56Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "id": 2087978,
+ "titulo": "Cria lei de direitos dos pacientes no atendimento em serviços de saúde",
+ "tldr": [
+  "Pacientes passam a ter direitos previstos em lei, como escolher representante, ter acompanhante, receber informação clara e consentir ou não com procedimentos.",
+  "Pacientes atendidos por serviços e profissionais de saúde, públicos ou privados, inclusive planos de saúde.",
+  "Foi sancionada e transformada na Lei 15378/2026, publicada em 07/04/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T00:44:40Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2087978",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1467788",
+ "inteiro_teor": "cortado",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "daa809c2e40392ce",
+ "hash_tramitacao": "677e14b1cabbff71",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Hoje já existem normas e leis estaduais sobre usuários de serviços de saúde, mas, segundo o autor, nenhuma lei federal atribui diretamente direitos aos pacientes.",
+  "na_pratica": [
+   "O paciente passa a ter direito a indicar um representante para decidir sobre seus cuidados quando não puder se manifestar.",
+   "O paciente ganha direito a acompanhante em consultas e internações, salvo risco à saúde ou segurança.",
+   "O paciente ganha direito a informação clara sobre diagnóstico, tratamento, riscos e efeitos adversos.",
+   "O descumprimento dos direitos previstos na lei é tratado como situação contrária aos direitos humanos."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, vários países já têm leis específicas sobre direitos dos pacientes, enquanto o Brasil só tem normas sobre direitos de usuários em geral. O autor afirma que isso fragiliza juridicamente a relação entre profissional de saúde e paciente, pois deixa essa relação fora da regulação específica do Estado.",
+  "depende_de": "A lei entra em vigor na data de sua publicação.",
+  "gerado_em": "2026-12-08T00:44:40Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

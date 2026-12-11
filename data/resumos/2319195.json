@@ -1,0 +1,51 @@
+{
+ "id": 2319195,
+ "titulo": "Cria regras para cooperativas em crise se reorganizarem fora e dentro da Justiça",
+ "tldr": [
+  "Cooperativas passam a ter um processo próprio, parecido com a recuperação judicial de empresas, para negociar dívidas com credores sem precisar fechar, com regras sobre prazos, votação de credores e proteção de bens.",
+  "Sociedades cooperativas registradas na Organização das Cooperativas Brasileiras, seus credores e cooperados; não vale para cooperativas de crédito.",
+  "Aguarda novo parecer na Comissão de Desenvolvimento Econômico da Câmara, devolvido ao relator em 23/04/2025 para reexame."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:35:01Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2319195",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2155120",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 11.101, de 2005",
+  "Lei nº 5.764, de 1971",
+  "Lei nº 5.172, de 1966"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "bb2c3e17a2c9e6e8",
+ "hash_tramitacao": "f8c8b07cb4506cfa",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Empresas em dificuldade financeira podem usar a recuperação judicial, prevista na Lei nº 11.101/2005, para negociar dívidas com credores sem fechar. Cooperativas não podem usar esse mecanismo hoje porque não estão sujeitas a falência.",
+  "na_pratica": [
+   "Cooperativas em crise passam a poder pedir reorganização extrajudicial (negociação direta com credores) ou judicial (com aprovação da Justiça).",
+   "Credores ficam impedidos de executar dívidas ou penhorar bens da cooperativa durante o prazo de suspensão fixado pelo juiz, de no mínimo 180 dias.",
+   "Credores e cooperados podem criar fundos de investimento para financiar a cooperativa em crise, com preferência de pagamento sobre os demais créditos, exceto trabalhistas.",
+   "A Assembleia Geral vota o plano de reorganização por classes de credores, e o juiz homologa se cumpridas as exigências da lei."
+  ],
+  "hoje": "Hoje as cooperativas não estão sujeitas a falência nem podem usar os instrumentos de recuperação judicial e extrajudicial da Lei nº 11.101/2005, criados para empresas.",
+  "segundo_o_autor": "Segundo a justificação, cooperativas em crise financeira não têm hoje nenhum procedimento legal específico para se reorganizar, ficando em desvantagem frente às empresas, que já contam com a recuperação judicial. O autor afirma que o projeto cria um processo próprio que preserva as características do cooperativismo, como a indivisibilidade de certos fundos, ao mesmo tempo que dá segurança a credores e cooperados. Ele compara a proposta com a experiência de 15 anos da recuperação empresarial para justificar os mecanismos escolhidos.",
+  "depende_de": "O texto diz que entra em vigor na data de publicação, ressalvadas as regras sobre compensação e transação de créditos tributários anteriores.",
+  "gerado_em": "2026-12-08T03:35:01Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

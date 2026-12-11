@@ -1,0 +1,47 @@
+{
+ "id": 2393848,
+ "titulo": "Eleva o limite de faturamento anual para alguém se manter como MEI",
+ "tldr": [
+  "O teto de receita bruta anual para permanecer como Microempreendedor Individual (MEI) seria ampliado, permitindo que mais pessoas se mantenham ou ingressem nessa categoria.",
+  "Microempreendedores Individuais (MEI) e pessoas que querem se formalizar nessa categoria.",
+  "Retirado pelo próprio autor em 09/10/2023, para correção de erro material, logo após ser apresentado."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-05T00:32:02Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2393848",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2340308",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei Complementar nº 123",
+  "Lei nº 10.406, de 2002"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "3985e2daf6315e12",
+ "hash_tramitacao": "fe0a5f56a4135cd5",
+ "tentativa": 2,
+ "entenda": {
+  "contexto": "O MEI é a categoria de empreendedor individual que paga um valor fixo mensal de impostos, desde que sua receita anual fique dentro de um limite definido em lei.",
+  "na_pratica": [
+   "Quem fatura até R$ 120.000,00 por ano passa a poder se enquadrar como MEI, em vez do limite atual.",
+   "Quem começa a atividade no meio do ano passa a ter um limite proporcional maior, calculado por mês de atividade.",
+   "MEIs com receita anual de até R$ 120.000,00 continuam pagando valor fixo mensal, conforme regras definidas pelo Comitê Gestor do Simples Nacional."
+  ],
+  "hoje": "Hoje o limite de receita bruta anual para ser MEI é de R$ 81.000,00, e quem começa a atividade no meio do ano tem limite proporcional calculado com base nesse valor menor.",
+  "segundo_o_autor": "Segundo a justificação, mais de 15,5 milhões de pessoas estavam registradas como MEI até setembro daquele ano, o que o autor usa como indicativo da relevância desse modelo para a formalização da economia. O autor defende que elevar o limite de R$ 81 mil para R$ 120 mil permitiria que mais pessoas se formalizassem como MEI, com efeitos em atividade econômica, arrecadação e emprego.",
+  "depende_de": "O texto diz que a lei complementar entra em vigor na data de publicação, sem outra condição.",
+  "gerado_em": "2026-12-05T00:38:26Z",
+  "versao": "2026-12-04.3",
+  "modelo": "sonnet"
+ }
+}

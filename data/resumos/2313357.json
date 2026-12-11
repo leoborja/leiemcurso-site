@@ -1,0 +1,50 @@
+{
+ "id": 2313357,
+ "titulo": "Cria rede nacional de laboratórios de dados para investigar lavagem de dinheiro",
+ "tldr": [
+  "O texto dá status legal à Rede-Lab, rede de laboratórios de análise de dados de órgãos públicos contra lavagem de dinheiro, e cria fontes fixas de dinheiro para ela, como parte da receita das loterias e do Fundo Nacional Antidrogas.",
+  "Órgãos públicos com poder de investigar lavagem de dinheiro, como polícias, Ministérios Públicos e Receita Federal, que podem integrar a rede.",
+  "Aguarda votação na Comissão de Finanças e Tributação da Câmara; foi retirado de pauta e devolvido ao relator em 13/11/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T04:23:59Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2313357",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2128187",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.756, de 2018",
+  "Lei nº 7.560, de 1986"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "40d82a49cf75de8c",
+ "hash_tramitacao": "f57170a77c7c155b",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Rede-Lab reúne laboratórios de órgãos públicos que analisam grandes volumes de dados financeiros para investigar lavagem de dinheiro e corrupção, hoje organizada por portaria do Ministério da Justiça, sem lei própria.",
+  "na_pratica": [
+   "Órgãos públicos com poder de investigar lavagem de dinheiro passam a poder integrar formalmente a Rede-Lab, cumprindo regras comuns.",
+   "A coordenação da rede fica a cargo de um departamento do Ministério da Justiça, que compra equipamentos e organiza treinamentos.",
+   "A rede passa a receber uma fração fixa da arrecadação das loterias de prognósticos numéricos e recursos do Fundo Nacional Antidrogas.",
+   "Quem usar indevidamente informações obtidas pela rede fica sujeito a sanções administrativas, civis e criminais previstas em outras leis."
+  ],
+  "hoje": "Hoje a receita das loterias é dividida entre seguridade social, cultura, segurança pública, esporte e pagamento de prêmios, sem parcela destinada à Rede-Lab; o Funad não tem a Rede-Lab entre seus destinos.",
+  "segundo_o_autor": "Segundo a justificação, a Rede-Lab existe desde 2007 por convênio e depois por portaria, mas enfrenta carências de equipamentos e de pessoal capacitado para analisar grandes volumes de dados. Os autores afirmam que dar à rede status legal e fontes fixas de custeio resolve essa carência. Eles citam que a rede já analisou 17.186 casos e identificou R$ 538 bilhões em ativos com indício de ilicitude desde sua criação.",
+  "depende_de": "O texto diz que a distribuição dos recursos entre os laboratórios será tratada por regulamentação futura, mas não indica outro requisito para entrar em vigor além da publicação.",
+  "gerado_em": "2026-12-08T04:23:59Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

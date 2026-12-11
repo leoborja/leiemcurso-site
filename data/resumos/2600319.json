@@ -1,0 +1,48 @@
+{
+ "id": 2600319,
+ "titulo": "Define regra para escolher o foro quando pais de criança moram em cidades diferentes",
+ "tldr": [
+  "Quando os pais de uma criança moram em cidades diferentes, a ação judicial sobre o filho passa a ser julgada no foro de quem tem a guarda; se a guarda é compartilhada, vale o local de residência principal da criança ou qualquer local onde ela more com os pais.",
+  "Pais ou responsáveis com domicílios diferentes em processos judiciais sobre crianças e adolescentes.",
+  "Aguarda parecer na Comissão de Constituição e Justiça e de Cidadania da Câmara desde 24/11/2026, após aprovação do parecer na Comissão de Previdência, Assistência Social, Infância, Adolescência e Família em 06/05/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-05T12:58:50Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2600319",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3077553",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.069, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "2a8138e35f0882c9",
+ "hash_tramitacao": "bfee4dc01e8d07b5",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Estatuto da Criança e do Adolescente define hoje que ações sobre a criança são julgadas no foro do domicílio dos pais ou, na falta destes, onde a criança estiver. O projeto trata de casos em que os pais moram em cidades diferentes.",
+  "na_pratica": [
+   "Quando um dos pais tem a guarda unilateral da criança, a ação deve ser julgada no foro de domicílio desse responsável.",
+   "Quando a guarda é compartilhada e a criança tem uma residência principal, a ação deve ser julgada no foro dessa residência.",
+   "Se não houver residência principal definida na guarda compartilhada, a ação pode ser julgada em qualquer foro onde a criança resida com um dos pais ou responsável."
+  ],
+  "hoje": "A lei em vigor define o foro pelo domicílio dos pais ou responsável, ou, na falta destes, pelo lugar onde a criança estiver, sem regra específica para pais com domicílios diferentes.",
+  "segundo_o_autor": "Segundo a justificação, a regra atual não resolve bem os casos em que os pais moram em comarcas diferentes, o que levou o Superior Tribunal de Justiça a editar a Súmula 383, fixando a competência no domicílio de quem detém a guarda. O autor cita dois julgados do STJ em que a regra literal da lei se mostrou insuficiente para definir o foro competente. Ele afirma que a guarda compartilhada passou a ser o modelo preferencial desde 2008 e 2014, e por isso a lei precisa prever regra própria para esses casos.",
+  "depende_de": "Entra em vigor na data de publicação; não há gasto público envolvido.",
+  "gerado_em": "2026-12-05T12:58:50Z",
+  "versao": "2026-12-04.3",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

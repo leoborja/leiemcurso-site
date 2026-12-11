@@ -1,0 +1,43 @@
+{
+ "id": 2642947,
+ "titulo": "Define distâncias mínimas para alertas da tornozeleira de agressores na Lei Maria da Penha",
+ "tldr": [
+  "Fixa zona de aviso de ao menos 1.000 metros e zona proibida de ao menos 500 metros em volta da vítima, com alerta à vítima e à polícia nas duas. Cria alerta para falha, sem sinal ou bateria fraca, silencioso por padrão.",
+  "Mulheres vítimas de violência doméstica, agressores monitorados, juízes, polícias e estados que operam o monitoramento.",
+  "Recebido pela Comissão de Segurança Pública e Combate ao Crime Organizado da Câmara em 26/11/2026, onde aguarda a escolha do relator."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T18:47:39Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2642947",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3170921",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "13d501dad760dc08",
+ "hash_tramitacao": "3e60b0b995d12bf4",
+ "tentativa": 2,
+ "entenda": {
+  "contexto": "A Lei Maria da Penha permite ao juiz impor ao agressor medidas protetivas, entre elas o monitoramento por tornozeleira eletrônica, com áreas em volta da vítima que ele não pode invadir.",
+  "na_pratica": [
+   "Juízes passam a ter de fixar, no mínimo, zona de advertência de 1.000 metros e zona de exclusão de 500 metros em volta dos endereços da vítima, podendo aumentar, mas nunca reduzir.",
+   "O sistema de monitoramento deve avisar ao mesmo tempo a vítima e a polícia mais próxima quando o agressor entrar em qualquer das duas zonas, com prioridade máxima na zona de exclusão.",
+   "A central, a polícia e a vítima devem ser avisadas também de falha técnica, perda de sinal ou bateria fraca dos aparelhos.",
+   "Os alertas à vítima devem vir, por padrão, sem som, e ela pode mudar essa configuração quando quiser."
+  ],
+  "hoje": "Hoje o alerta automático à vítima e à polícia só é obrigatório quando o agressor rompe o perímetro de exclusão, e a lei não fixa distância mínima, que fica a critério do juiz.",
+  "segundo_o_autor": "Segundo a justificação, a falta de distância mínima nacional faz cada estado adotar um padrão, e a proteção da mulher varia conforme a comarca. O autor afirma que os valores de 1.000 e 500 metros repetem a recomendação da Corregedoria do Tribunal de Justiça do Rio Grande do Sul. Ele argumenta ainda que aparelhos sem bateria deixam de alertar sem ninguém saber, e que um alerta sonoro pode ser percebido pelo agressor e provocar confronto.",
+  "depende_de": "Entra em vigor na publicação; estados e municípios têm 90 dias para adaptar os sistemas do Programa Alerta Mulher Segura às distâncias mínimas.",
+  "gerado_em": "2026-12-04T18:50:53Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

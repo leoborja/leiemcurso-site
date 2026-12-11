@@ -1,0 +1,47 @@
+{
+ "id": 2503998,
+ "titulo": "Obriga empresas do setor de combustíveis a liberar notas fiscais eletrônicas para a ANP",
+ "tldr": [
+  "A ANP só concede ou mantém autorização a empresas que permitirem acesso permanente às suas notas fiscais eletrônicas. A agência pode obter esses dados com a Receita e as secretarias estaduais de Fazenda.",
+  "Empresas reguladas pela ANP no setor de petróleo, gás e biocombustíveis, a ANP e os fiscos federal, estaduais e do Distrito Federal.",
+  "Virou a Lei Complementar 241/2026, publicada no Diário Oficial em 08/12/2026. A Câmara aprovou o texto em 07/04/2026, por 381 a 2, e o Senado aprovou em seguida."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-08T16:55:33Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2503998",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2898282",
+ "inteiro_teor": "completo",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/leis/lcp/Lcp241.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "905237dbc4f8918c",
+ "hash_tramitacao": "3e165078408ce916",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A ANP é a agência federal que regula e fiscaliza o mercado de petróleo, gás natural e biocombustíveis. É ela que autoriza as empresas a atuar no setor.",
+  "na_pratica": [
+   "Empresas que pedem autorização à ANP precisam liberar de forma permanente o acesso às notas fiscais eletrônicas de venda, de consumidor e de transporte.",
+   "Empresas já autorizadas precisam dar essa liberação para manter a autorização, no prazo que o regulamento definir.",
+   "A ANP paga todos os custos do acesso aos dados, e as informações continuam protegidas por sigilo fiscal.",
+   "A ANP deve avisar a Receita Federal e as secretarias de Fazenda quando abrir processo de punição que possa afetar impostos."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a fiscalização atual impõe custos burocráticos às empresas que seguem as regras e favorece quem atua irregularmente. O autor afirma que, com as notas fiscais, a ANP pode cruzar dados de produção, venda e impostos para identificar adulteração de combustível e sonegação. Ele espera mais concorrência leal e mais arrecadação.",
+  "depende_de": "Os regulamentos, acordos e convênios devem sair em até 180 dias da publicação; a ANP arca com os custos do acesso.",
+  "gerado_em": "2026-12-08T16:55:32Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

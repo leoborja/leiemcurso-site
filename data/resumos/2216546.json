@@ -1,0 +1,44 @@
+{
+ "id": 2216546,
+ "titulo": "Cria cadastro nacional de pesquisas com drogas experimentais para tratar câncer",
+ "tldr": [
+  "O projeto cria um cadastro público com os protocolos de pesquisa de drogas experimentais em oncologia abertos no país, validados por normas de ética médica.",
+  "Pacientes em tratamento de câncer, profissionais de saúde registrados e centrais de regulação de consultas dos estados.",
+  "Aprovada pela Câmara dos Deputados em 26/09/2023 e enviada ao Senado, onde aguarda apreciação desde 21/02/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T01:26:25Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2216546",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1794251",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "8c7a7199ac7d71b0",
+ "hash_tramitacao": "f64032856e159b3d",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O projeto cria um cadastro federal, organizado pelos ministérios da Saúde e da Ciência e Tecnologia, com informações sobre pesquisas de novos tratamentos oncológicos abertas em instituições brasileiras.",
+  "na_pratica": [
+   "O Cadastro Nacional de Pesquisa em Drogas Experimentais passa a divulgar todos os protocolos abertos de pesquisa oncológica validados por ética médica.",
+   "As informações ficam disponíveis ao público, a profissionais de saúde registrados e às centrais de regulação de consultas de cada estado.",
+   "Os ministérios da Saúde e da Ciência e Tecnologia, ou órgão por eles designado, organizam os dados do cadastro."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, pacientes com câncer têm dificuldade de acessar protocolos de pesquisa com drogas experimentais, que ficam dispersos entre diferentes instituições. O autor afirma que o cadastro cria uma central única para que médicos identifiquem o tratamento experimental mais adequado a cada paciente. Ele cita que, no Brasil, morrem por ano cerca de 225.000 pessoas em decorrência do câncer, segundo o Instituto Nacional do Câncer.",
+  "depende_de": "A lei deve ser regulamentada em até noventa dias após a sanção.",
+  "gerado_em": "2026-12-08T01:26:25Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

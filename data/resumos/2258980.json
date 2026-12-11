@@ -1,0 +1,49 @@
+{
+ "id": 2258980,
+ "titulo": "Cria procedimento de despejo sem passar pela Justiça em casos de aluguel atrasado",
+ "tldr": [
+  "Passa a existir um caminho, feito em cartório de notas, para o locador retomar o imóvel por falta de pagamento sem precisar de um processo judicial completo.",
+  "Locadores e locatários de imóveis urbanos, tabeliães de cartórios de notas e oficiais de justiça.",
+  "Aguarda deliberação de recurso contra tramitação apenas em comissão, na Mesa da Câmara dos Deputados, desde 08/05/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T01:38:19Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2258980",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1917803",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 8.245, de 1991"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "e103147d782d95e0",
+ "hash_tramitacao": "a57ef469ee70c723",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Lei do Inquilinato regula os contratos de aluguel de imóveis urbanos. Hoje, para retomar o imóvel por falta de pagamento, o locador precisa de um processo judicial de despejo.",
+  "na_pratica": [
+   "Locadores podem pedir a um tabelião que registre, em ata notarial, cada etapa do pedido de despejo por falta de pagamento.",
+   "Locatários notificados têm 30 dias corridos para pagar a dívida ou desocupar o imóvel voluntariamente, sob pena de despejo.",
+   "Locatários podem acionar a Justiça durante o prazo para contestar irregularidade no procedimento ou erro no valor cobrado.",
+   "A regra vale para todos os contratos de locação vigentes no país, exceto dívidas anteriores a 01/06/2017."
+  ],
+  "hoje": "Hoje a Lei do Inquilinato só prevê o despejo por falta de pagamento por meio de processo judicial, sem o procedimento extrajudicial criado pelo texto.",
+  "segundo_o_autor": "Segundo a justificação, processos judiciais de despejo por falta de pagamento demoram cerca de 6 anos, o que o autor considera incompatível com as necessidades do mercado de locação. Ele afirma que a maioria dos locadores residenciais tem só um imóvel e depende do aluguel para complementar a renda, citando que, segundo pesquisa do SECOVI-RIO, 76,7% dos locadores residenciais possuem apenas um imóvel. O autor compara a proposta com outros exemplos de desjudicialização já adotados, como divórcio e inventário extrajudiciais.",
+  "depende_de": "A lei entra em vigor 1 ano após sua publicação.",
+  "gerado_em": "2026-12-08T01:38:19Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

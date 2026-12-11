@@ -1,0 +1,51 @@
+{
+ "id": 2230347,
+ "titulo": "Cria política de incentivo a energia solar em metrôs, trens e VLTs e reduz impostos do setor",
+ "tldr": [
+  "Cria política federal para estimular geração própria de energia solar em transporte sobre trilhos e zera PIS/Cofins sobre a energia usada por metrôs, trens, trólebus, VLTs e monotrilhos no transporte público.",
+  "Operadoras de metrôs, trens, trólebus, VLTs e monotrilhos urbanos e metropolitanos, e empresas que executam obras nesses sistemas.",
+  "Está na Comissão de Finanças e Tributação da Câmara desde 04/07/2024, após parecer favorável aprovado na Comissão de Minas e Energia em 03/07/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T04:39:12Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2230347",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1836319",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 11.033, de 2004",
+  "Lei nº 3.470, de 1958",
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "2a4a1b6033e3ecf2",
+ "hash_tramitacao": "a41a62ebc065208a",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Reporto é um regime tributário que hoje reduz impostos sobre máquinas e equipamentos comprados por portos e, em parte, por transporte ferroviário de cargas.",
+  "na_pratica": [
+   "Operadoras de metrôs, trens, trólebus, VLTs e monotrilhos deixam de pagar PIS/Cofins sobre energia usada no transporte de passageiros.",
+   "Empresas que constroem obras de transporte sobre trilhos passam a usar o Reporto, com suspensão de impostos na compra de bens.",
+   "Empresas no lucro real ganham direito a depreciar três vezes mais rápido bens novos desses sistemas, dentro de prazo após a publicação.",
+   "O Executivo deve fixar alíquotas da Cide sobre diesel e gasolina para compensar a perda de receita; as desonerações valem por 5 anos."
+  ],
+  "hoje": "Hoje o Reporto beneficia operadores portuários e, no transporte ferroviário, apenas concessionários; não inclui metrôs, trólebus, VLTs ou monotrilhos nem a energia desses sistemas.",
+  "segundo_o_autor": "Segundo a justificação, o autor afirma que o texto diversifica a matriz energética da eletromobilidade sobre trilhos com geração solar própria e reduz custos de energia. Ele compara a depreciação acelerada à já aplicada a caminhões e locomotivas por outra lei, e propõe compensar a perda de receita com a Cide sobre diesel e gasolina.",
+  "depende_de": "As desonerações do PIS/Cofins e do Reporto só valem depois que o Executivo fixar as alíquotas da Cide sobre diesel e gasolina para compensar a perda de receita.",
+  "gerado_em": "2026-12-08T04:39:12Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

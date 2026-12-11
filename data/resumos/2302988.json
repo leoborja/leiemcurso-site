@@ -1,0 +1,49 @@
+{
+ "id": 2302988,
+ "titulo": "Exige reconhecimento de firma em cartório com o fiador presente para validar fiança",
+ "tldr": [
+  "Contratos de fiança só valem se a assinatura do fiador for reconhecida em cartório com ele presente e identificado.",
+  "Pessoas que assinam contratos de fiança, como em aluguéis, e cartórios que fazem reconhecimento de firma.",
+  "Já aprovado pela Câmara e enviado ao Senado em 10/10/2023; aguarda apreciação do Senado desde essa data."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T00:58:49Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2302988",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2089926",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 10.406, de 2002",
+  "Lei nº 8.009"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "f9c9c919ae1b868e",
+ "hash_tramitacao": "30569a577503fd13",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A fiança é um contrato pelo qual uma pessoa (o fiador) garante com seus bens o pagamento de uma dívida de outra, como o aluguel; hoje a lei exige só que seja feita por escrito.",
+  "na_pratica": [
+   "Quem for fiador em um contrato só fica obrigado se tiver reconhecido a firma em cartório, com presença pessoal e identificação.",
+   "Contratos de fiança sem esse reconhecimento de firma não terão validade.",
+   "Cartórios passam a ter de confirmar a identidade do fiador no momento do reconhecimento de firma."
+  ],
+  "hoje": "Hoje a lei exige só que a fiança seja feita por escrito, sem exigir reconhecimento de firma em cartório.",
+  "segundo_o_autor": "Segundo a justificação, pessoas têm tido a assinatura falsificada em contratos de fiança e depois sofrido penhora de bens, sem que a Justiça responsabilize o cartório pelo erro. O autor cita uma reportagem sobre um idoso de 67 anos colocado como fiador falso em um aluguel em Uberlândia. Ele afirma que exigir reconhecimento de firma com presença do fiador obriga o cartório a verificar a autenticidade e o responsabiliza em caso de fraude.",
+  "depende_de": "O texto entra em vigor na data de publicação e não depende de regulamentação.",
+  "gerado_em": "2026-12-08T00:58:49Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "id": 2263452,
+ "titulo": "Cria cadastro público de pecuaristas com infrações ambientais",
+ "tldr": [
+  "Cria um cadastro federal, de acesso público, com nomes de pessoas físicas e jurídicas do setor pecuário autuadas ou condenadas por infrações ambientais contra a flora.",
+  "Pessoas físicas e jurídicas que exercem atividades econômicas no setor pecuário.",
+  "Aguarda parecer na Comissão de Meio Ambiente da Câmara desde 10/09/2025, após aprovação de parecer na Comissão de Agricultura em 23/04/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:19:40Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2263452",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1932767",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 12.651, de 2012"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "b9c3ad29a8b676dd",
+ "hash_tramitacao": "3578d9b317073f03",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Cadastro Ambiental Rural (CAR) é um registro público em que produtores rurais informam dados de sua propriedade para controle ambiental, hoje obrigatório para todo imóvel rural, segundo a lei em vigor.",
+  "na_pratica": [
+   "Pecuaristas com o Cadastro Ambiental Rural pendente ou cancelado entram no novo cadastro negativo.",
+   "Quem tiver atividades embargadas por desmatamento ou condenação por crime ambiental contra a flora também entra na lista.",
+   "O cadastrado fica na lista por 2 anos, prorrogáveis por mais 2 anos em caso de reincidência.",
+   "O cadastrado tem direito de acessar e pedir correção das informações sobre si no cadastro."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, incêndios no Pantanal e desmatamento na Amazônia têm origem em parte em fazendas de pecuária, e há triangulação entre pecuaristas irregulares e produtores regularizados na venda de gado. O autor afirma que um cadastro público de infratores, nos moldes do cadastro de empregadores que usam trabalho escravo, teria efeito preventivo e protegeria o produto brasileiro no mercado internacional.",
+  "depende_de": "O texto entra em vigor na data de publicação e prevê que o cadastro pode ser feito em cooperação com estados, municípios e o Distrito Federal.",
+  "gerado_em": "2026-12-08T03:19:40Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

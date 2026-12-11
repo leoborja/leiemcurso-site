@@ -1,0 +1,51 @@
+{
+ "id": 2288665,
+ "titulo": "Cria programa para arrecadar doações destinadas a reformar escolas públicas abandonadas",
+ "tldr": [
+  "Cria um programa que permite a conselhos comunitários certificados captar doações para concluir obras e reformas de escolas públicas desocupadas, inacabadas ou depredadas, e permite que doadores deduzam parte do valor doado do imposto de renda.",
+  "Conselhos comunitários de educação certificados, pessoas físicas e jurídicas doadoras tributadas pelo lucro real, e escolas públicas nessas condições.",
+  "Aguarda deliberação na Comissão de Educação da Câmara, com parecer do relator pela rejeição apresentado em 27/11/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T01:56:12Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2288665",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2035763",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 9.250, de 1995",
+  "Lei nº 9.532, de 1997",
+  "Lei nº 9.249, de 1995"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "b33bc079b8eb5728",
+ "hash_tramitacao": "c5bf46c196966e05",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O imposto de renda permite hoje algumas deduções de doações a fundos e programas específicos, como os conselhos de direitos da criança e do idoso. O projeto cria uma nova categoria de dedução, para doações a conselhos comunitários de educação que cuidam de escolas públicas abandonadas.",
+  "na_pratica": [
+   "Conselhos comunitários de educação, se certificados por secretaria de educação, passam a poder receber doações para obras, reformas e equipamentos de escolas públicas desocupadas, inacabadas ou depredadas.",
+   "Pessoas físicas podem deduzir até 5% do imposto de renda devido com essas doações, respeitado limite conjunto de 8% com outras deduções semelhantes.",
+   "Empresas tributadas pelo lucro real podem deduzir até 3% do imposto devido por trimestre ou ano com essas doações, dentro de limite conjunto de 6%.",
+   "O Ministério da Educação deve acompanhar e avaliar anualmente as obras financiadas e pode suspender por até 12 meses o conselho que executar mal os serviços."
+  ],
+  "hoje": "Hoje a lei já permite deduzir do imposto de renda doações a fundos dos conselhos da criança, adolescente e idoso, e a programas como o PRONON e o PRONAS/PCD, nos mesmos moldes.",
+  "segundo_o_autor": "Segundo a justificação, há no país mais demanda do que oferta de vagas em escolas públicas e grande quantidade de escolas desocupadas, inacabadas ou depredadas. O autor cita que, segundo o Tribunal de Contas da União, 45% dos 3.243 contratos do Simec estão registrados como inacabados ou paralisados. Ele afirma que o incentivo fiscal é razoável porque representa pequeno gasto frente à economia que os conselhos comunitários gerariam para o poder público na área de educação, e compara o modelo com outros incentivos fiscais já existentes, como o PRONON e o PRONAS/PCD.",
+  "depende_de": "As regras de dedução do imposto de renda entram em vigor no primeiro dia útil do ano seguinte, após 90 dias da publicação, e valem por 5 anos; as demais regras entram em vigor na publicação.",
+  "gerado_em": "2026-12-08T01:56:12Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

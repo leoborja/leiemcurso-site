@@ -1,0 +1,51 @@
+{
+ "id": 2182107,
+ "titulo": "Muda tributação do imposto de renda sobre fundos de investimento fechados e variação cambial no exterior",
+ "tldr": [
+  "Passa a cobrar imposto de renda periodicamente sobre rendimentos acumulados em fundos de investimento fechados, antes tributados só no resgate, e muda a tributação da variação cambial de investimentos de instituições financeiras no exterior.",
+  "Cotistas de fundos de investimento fechados, administradores de fundos e instituições financeiras com investimentos em controladas no exterior.",
+  "Aguarda designação de relator na Comissão de Finanças e Tributação da Câmara desde 24/06/2024, após parecer devolvido pelo relator sem manifestação."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T04:43:56Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2182107",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1678108",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 11.033, de 2004",
+  "Lei nº 11.053, de 2004",
+  "Lei nº 11.312, de 2006"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "32e97af87030ec89",
+ "hash_tramitacao": "245d88b6cdf7c02c",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O imposto de renda sobre fundos de investimento fechados (de poucos cotistas) hoje incide só quando o cotista recebe o dinheiro, por amortização ou resgate de cotas, diferente do que ocorre nos fundos abertos.",
+  "na_pratica": [
+   "Administradores de fundos de investimento fechados passam a ter de reter e recolher o imposto de renda a cada semestre, sobre o rendimento acumulado, mesmo sem resgate.",
+   "Fundos de Investimento em Participações que não sejam considerados entidades de investimento passam a ser tributados como pessoa jurídica.",
+   "Instituições financeiras com hedge de investimento em controlada no exterior passam a ter parte da variação cambial incluída na base do IR e da CSLL, em percentuais crescentes até 2023.",
+   "Fundos imobiliários, FIDC e fundos de ações continuam tributados pelas regras específicas já existentes para eles."
+  ],
+  "hoje": "Hoje o imposto sobre fundos fechados incide só no resgate ou na amortização de cotas, e a variação cambial do hedge de investimento no exterior não compõe a base do IR e da CSLL.",
+  "segundo_o_autor": "Segundo a exposição de motivos, os fundos de investimento fechados têm poucos cotistas e permitem forte planejamento tributário, o que gera distorções frente aos fundos abertos. O autor afirma que tributar periodicamente os rendimentos acumulados, como já ocorre nos fundos abertos, reduz essas distorções e aumenta a arrecadação federal. Ele também afirma que a mudança na tributação da variação cambial do hedge tem como objetivo dar neutralidade entre o investimento no exterior e sua proteção cambial no Brasil.",
+  "depende_de": "O texto diz que entraria em vigor na publicação, com efeitos a partir de 1º de janeiro de 2019, prazo já superado; a Secretaria da Receita Federal regulamentaria a aplicação da lei.",
+  "gerado_em": "2026-12-08T04:43:56Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

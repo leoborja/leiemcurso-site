@@ -1,0 +1,48 @@
+{
+ "id": 2313313,
+ "titulo": "Permite correção de falha ao comprovar feriado local em recurso judicial",
+ "tldr": [
+  "Quando quem recorre não comprova de imediato a existência de feriado local que teria adiado o prazo, o tribunal pode mandar corrigir a falha, em vez de considerar o recurso automaticamente fora do prazo.",
+  "Advogados e partes em processos judiciais que recorrem a tribunais superiores e precisam provar feriado local.",
+  "Virou lei em 30/07/2024 (Lei Ordinária 14939/2024), publicada em 31/07/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T00:44:40Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2313313",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2128050",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.105, de 2015"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "826927a88e293ead",
+ "hash_tramitacao": "46ba5b53f57a1e3b",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "",
+  "na_pratica": [
+   "O tribunal deve dar chance de corrigir a falta de comprovação do feriado local, em vez de rejeitar direto o recurso.",
+   "Se a informação sobre o feriado já constar do processo eletrônico, o tribunal pode ignorar a omissão da parte.",
+   "A regra vale para recursos ao Supremo Tribunal Federal e ao Superior Tribunal de Justiça."
+  ],
+  "hoje": "O Código de Processo Civil exigia que a comprovação do feriado local fosse feita no próprio ato de apresentar o recurso, sob pena de ele ser considerado fora do prazo.",
+  "segundo_o_autor": "Segundo a justificação, o Superior Tribunal de Justiça decidiu que a falta de comprovação prévia do feriado local torna o recurso automaticamente fora do prazo, entendimento firmado pela Corte Especial em julgamento sobre o tema. O autor afirma que esse dispositivo da lei deveria ser suprimido para evitar essa consequência.",
+  "depende_de": "Entra em vigor na data de publicação, sem outra condição.",
+  "gerado_em": "2026-12-08T00:44:40Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

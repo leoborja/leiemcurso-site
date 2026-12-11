@@ -1,0 +1,47 @@
+{
+ "id": 2643971,
+ "titulo": "Cria programa que reduz impostos na compra de veículos de carga por criadores de abelhas",
+ "tldr": [
+  "Zera o IPI e reduz em 40% o PIS/Cofins na compra de veículo de carga nacional novo. O benefício vale uma vez a cada 3 anos e exige habilitação prévia na Receita Federal.",
+  "Apicultores e meliponicultores (criadores de abelhas com e sem ferrão) com registro ativo, fabricantes de veículos e a Receita Federal.",
+  "Recebido pela Comissão de Agricultura da Câmara em 24/11/2026. Aguarda a escolha de um relator."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T19:07:35Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2643971",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3173127",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 10.485, de 2002"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "4c476da283d8109f",
+ "hash_tramitacao": "79fd74592446e330",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "Apicultura é a criação de abelhas com ferrão, e meliponicultura é a criação de abelhas nativas sem ferrão. O texto cria um programa federal que reduz impostos na compra de veículos de carga por esses produtores.",
+  "na_pratica": [
+   "Apicultores e meliponicultores habilitados passam a comprar picapes e veículos de carga novos e nacionais com IPI zero e redução de 40% no PIS/Pasep e na Cofins.",
+   "Para se habilitar na Receita Federal antes da compra, o produtor precisa ter registro rural ou na agricultura familiar, cadastro de apicultor há no mínimo 12 meses e comprovar que precisa do veículo.",
+   "O benefício pode ser usado uma vez a cada 3 anos, e quem vender o veículo antes de 3 anos a alguém fora do programa paga os impostos dispensados, salvo roubo, perda total ou morte.",
+   "Quem fraudar ou usar o veículo para outro fim perde a habilitação, paga os impostos e fica 5 anos sem poder se habilitar de novo."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, apiários ficam em áreas rurais afastadas, de acesso difícil, e o transporte de colmeias e equipamentos exige veículos de carga caros para pequenos produtores. O autor afirma que a redução de impostos, com regras de habilitação e punições, facilita a compra sem desvio do benefício. Segundo ele, a medida também estimula a polinização e a conservação da biodiversidade.",
+  "depende_de": "Depende de regulamentação pelo Poder Executivo e só produz efeito após cumpridas as exigências legais e orçamentárias para perda de arrecadação.",
+  "gerado_em": "2026-12-04T19:11:12Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

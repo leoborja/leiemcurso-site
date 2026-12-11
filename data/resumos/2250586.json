@@ -1,0 +1,50 @@
+{
+ "id": 2250586,
+ "titulo": "Fixa data de pagamento do abono anual do INSS e amplia programa de análise de benefícios",
+ "tldr": [
+  "Define datas fixas para o pagamento do abono anual a segurados do INSS e amplia os processos incluídos no programa que analisa benefícios com indícios de irregularidade ou atrasados.",
+  "Segurados do Regime Geral de Previdência Social, o INSS e empresas que pagam auxílio-doença a empregados.",
+  "Pronta para pauta na Comissão de Trabalho da Câmara; retirada de pauta de ofício em 24/09/2025, após parecer com substitutivo aprovado pela relatoria em 16/04/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:19:40Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2250586",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1886366",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 8.212, de 1991",
+  "Lei nº 8.213, de 1991"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "3ba46c63b22d6160",
+ "hash_tramitacao": "ece11b76004b1080",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O abono anual é um pagamento extra ao segurado que recebeu auxílio-doença, aposentadoria, pensão ou outros benefícios do INSS durante o ano, calculado como o décimo terceiro salário dos trabalhadores.",
+  "na_pratica": [
+   "Segurados do INSS passam a receber o abono anual em duas parcelas fixas: até 50% em agosto e o restante em novembro.",
+   "Empresas continuam responsáveis por pagar o auxílio-doença ao empregado até o 120º dia de afastamento, compensando o valor no recolhimento de contribuições previdenciárias.",
+   "O INSS passa a incluir no Programa Especial de Análise de Benefícios os processos de pedido inicial e de revisão cujo prazo legal para conclusão já tenha vencido.",
+   "Regimes de previdência que devem contribuições ao INSS deixam de poder receber valores de compensação financeira prevista em lei específica."
+  ],
+  "hoje": "A lei já prevê pagamento do abono anual e do auxílio-doença pela empresa nos primeiros dias de afastamento; o texto fixa datas de pagamento e amplia os benefícios no programa de análise.",
+  "segundo_o_autor": "Segundo a justificação, o projeto reapresenta uma medida provisória que perdeu validade por não ter sido votada a tempo. O autor afirma que fixar datas para o abono anual acaba com a insegurança jurídica sobre quando os segurados o recebem, e que ampliar o programa de análise ajuda a eliminar o estoque de pedidos pendentes no INSS além do prazo legal. Ele cita que a exposição de motivos da medida provisória original estimava um aporte de R$ 21,9 bilhões na economia no terceiro trimestre com a antecipação do abono.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-08T03:19:40Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

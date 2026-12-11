@@ -1,0 +1,44 @@
+{
+ "id": 2331100,
+ "titulo": "Permite pagar fiança via Pix",
+ "tldr": [
+  "Passa a ser permitido pagar fiança criminal por Pix, com o comprovante do pagamento anexado ao processo e registrado na certidão e no livro de fiança.",
+  "Pessoas detidas ou processadas que precisam pagar fiança, e os órgãos judiciais que registram esses pagamentos.",
+  "Aprovada na Câmara dos Deputados e enviada ao Senado Federal em 09/05/2024, onde tramita com o mesmo número, PL 1847/2022."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T01:26:25Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2331100",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2194108",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "61bff7a6ba9214e7",
+ "hash_tramitacao": "4778a384d44d099b",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Pix é o sistema de pagamento instantâneo criado pelo Banco Central, usado para transferências entre contas.",
+  "na_pratica": [
+   "Quem precisa pagar fiança passa a poder fazê-lo por Pix.",
+   "O comprovante do pagamento deve ser anexado ao inquérito ou ao processo.",
+   "O pagamento por Pix também deve constar na certidão juntada aos autos e no livro de fiança."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, detidos e familiares muitas vezes têm dificuldade para pagar fiança por TED ou DOC, por limites de valor ou horário bancário. O autor afirma que o Pix dá agilidade ao pagamento sem comprometer a segurança da operação. Ele descreve o Pix como meio de pagamento instantâneo do Banco Central, disponível a qualquer hora.",
+  "depende_de": "A lei entra em vigor 60 dias após sua publicação.",
+  "gerado_em": "2026-12-08T01:26:25Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

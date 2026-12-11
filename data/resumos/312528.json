@@ -1,0 +1,48 @@
+{
+ "id": 312528,
+ "titulo": "Cria limites separados de dedução no Imposto de Renda para cada etapa de ensino",
+ "tldr": [
+  "Em vez de um limite único por contribuinte para todos os gastos com educação, cada etapa de ensino (infantil, médio, superior, profissional) teria um limite de dedução próprio no Imposto de Renda, e o ensino fundamental passaria a ter dedução sem limite de valor.",
+  "Contribuintes pessoa física que pagam despesas de educação própria ou de dependentes.",
+  "Tramita junto com outro projeto (PL 5859/2013) na Comissão de Finanças e Tributação da Câmara; último andamento em 26/03/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:44:35Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=312528",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=370922",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.250"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "4233adcd1f03fd3b",
+ "hash_tramitacao": "b73f02d66b1c9510",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Imposto de Renda permite deduzir gastos com educação até um limite anual único, que hoje vale para todas as etapas de ensino somadas.",
+  "na_pratica": [
+   "Contribuintes teriam um limite de dedução próprio para gastos com educação infantil.",
+   "Contribuintes poderiam deduzir o valor total pago com ensino fundamental, sem limite.",
+   "Contribuintes teriam limites separados, cada um com valor próprio, para ensino médio, superior e profissional."
+  ],
+  "hoje": "Hoje a lei fixa um único limite anual por contribuinte para a soma de todos os gastos com educação, e não limites separados por etapa de ensino.",
+  "segundo_o_autor": "Segundo a justificação, a Constituição garante o ensino fundamental obrigatório e gratuito como direito público, e sua oferta irregular gera responsabilidade do poder público. O autor afirma que os limites atuais de dedução não cobrem os gastos reais com mensalidades e materiais, prejudicando quem recorre ao ensino privado por falhas do Estado.",
+  "depende_de": "Entra em vigor na data de publicação; não indica impacto em receita nem fonte de compensação.",
+  "gerado_em": "2026-12-08T03:44:35Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

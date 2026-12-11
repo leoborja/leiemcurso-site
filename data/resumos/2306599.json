@@ -1,0 +1,49 @@
+{
+ "id": 2306599,
+ "titulo": "Cria distância mínima entre postos de combustíveis e áreas de risco como escolas e hospitais",
+ "tldr": [
+  "Postos de combustíveis, instalações de revenda e postos flutuantes passam a precisar manter 500 metros de distância de locais como escolas, hospitais, creches e depósitos de explosivos.",
+  "Postos revendedores, instalações de abastecimento e postos flutuantes de combustíveis, além de órgãos ambientais que fazem o licenciamento.",
+  "Aguarda designação de relator na Comissão de Desenvolvimento Urbano da Câmara dos Deputados desde 27/07/2026, após aprovação de requerimento de audiência pública em 23/04/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:13:48Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2306599",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2103024",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 6.938, de 1981",
+  "Lei nº 13.874, de 2019"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "ec7ee876175588cb",
+ "hash_tramitacao": "e8144307eb7e0680",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Política Nacional do Meio Ambiente hoje exige licenciamento ambiental prévio para construir ou operar postos de combustíveis, por serem considerados atividades que podem causar degradação ambiental.",
+  "na_pratica": [
+   "Novos postos de combustíveis e instalações de revenda passam a precisar ficar a pelo menos 500 metros de áreas como escolas, hospitais, creches e depósitos de explosivos.",
+   "Postos já instalados a menos de 500 metros dessas áreas ficam sujeitos a normas técnicas e operacionais extras definidas por órgãos ambientais, em vez de serem fechados.",
+   "A regulamentação dessas normas extras não pode exigir medidas desproporcionais ou que não tenham relação direta com o impacto do posto."
+  ],
+  "hoje": "A lei em vigor hoje exige licenciamento ambiental para construir e operar postos de combustíveis, mas não fixa distância mínima de áreas como escolas e hospitais.",
+  "segundo_o_autor": "Segundo a justificação, vazamentos e incêndios em postos de combustíveis podem causar contaminação ambiental, explosões e mortes, atingindo funcionários, clientes e a vizinhança. O autor afirma que fixar distância mínima de 500 metros protege a população mais vulnerável, como crianças e idosos, perto de áreas de grande concentração de pessoas. Ele sugere ainda que o CONAMA eleve de 100 para 500 metros a distância prevista em sua resolução sobre o tema.",
+  "depende_de": "O texto diz que entra em vigor na data de publicação; para postos já existentes a menos de 500 metros, exige regulamentação complementar pelos órgãos competentes.",
+  "gerado_em": "2026-12-08T02:13:48Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

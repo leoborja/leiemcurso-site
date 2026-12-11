@@ -1,0 +1,49 @@
+{
+ "id": 2640637,
+ "titulo": "Define regras nacionais para integrar e padronizar dados estatísticos, geográficos e administrativos públicos",
+ "tldr": [
+  "Órgãos federais terão de adotar padrões comuns para compartilhar dados, com proteção de dados pessoais e proibição de usar dados estatísticos para fiscalizar pessoas. Estados e municípios podem aderir se quiserem.",
+  "Órgãos e entidades da administração pública federal; estados, Distrito Federal e municípios que aderirem.",
+  "Tramita junto com o PL 2265/2026 na Comissão de Ciência, Tecnologia e Inovação da Câmara, que escolheu relator para esse projeto em 10/11/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T19:41:42Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2640637",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3164391",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 13.709, de 2018",
+  "Lei nº 12.527, de 2011",
+  "Lei nº 5.534, de 1968"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "34286f8e914faf20",
+ "hash_tramitacao": "ba2b62dd9a81bd60",
+ "tentativa": 2,
+ "entenda": {
+  "contexto": "O texto trata dos dados que órgãos públicos produzem, como estatísticas, mapas e cadastros, e de como eles são compartilhados entre órgãos e entre União, estados e municípios.",
+  "na_pratica": [
+   "Órgãos federais passam a seguir regras comuns para integrar e compartilhar dados, usando só o necessário, com controle de acesso, registro de quem acessa e auditoria.",
+   "Dados coletados para estatística não podem ser usados para fiscalizar ou punir pessoas individualmente.",
+   "Compartilhamentos com alto risco à privacidade exigem avaliação prévia de impacto, e os dados devem ser anonimizados sempre que possível.",
+   "Estados, Distrito Federal e municípios só participam se aderirem por acordo formal de cooperação."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, os dados do governo estão espalhados em sistemas que não conversam entre si, o que encarece a gestão e dificulta planejar e avaliar políticas públicas. O autor afirma que padrões comuns e compartilhamento seguro resolvem isso, respeitando a autonomia dos entes e a proteção de dados pessoais. Ele cita decisões do Supremo Tribunal Federal que exigem finalidade legítima e salvaguardas no compartilhamento de dados pelo poder público.",
+  "depende_de": "Entra em vigor 180 dias após a publicação; o Poder Executivo regulamenta em 180 dias e os órgãos federais têm 24 meses depois disso para se adaptar, respeitando as regras orçamentárias.",
+  "gerado_em": "2026-12-04T19:44:46Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

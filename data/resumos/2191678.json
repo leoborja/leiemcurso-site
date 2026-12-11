@@ -1,0 +1,45 @@
+{
+ "id": 2191678,
+ "titulo": "Inclui o trabalho doméstico não remunerado nas contas nacionais do país",
+ "tldr": [
+  "Cria uma conta específica no Sistema de Contas Nacionais, usado para medir o desenvolvimento econômico do país, para registrar o valor do trabalho doméstico não remunerado, com pesquisa periódica do IBGE sobre uso do tempo.",
+  "IBGE, Ministério da Fazenda, Banco Central e demais órgãos que preparam o orçamento e analisam a economia nacional; mulheres que fazem trabalho doméstico não remunerado.",
+  "Aprovada em Plenário na Câmara em 01/07/2025 e enviada ao Senado em 07/07/2025, onde aguarda apreciação."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T00:58:49Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2191678",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1709696",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "a0c6c56100804812",
+ "hash_tramitacao": "7198bb9f2f60f6eb",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Sistema de Contas Nacionais é a estrutura oficial usada para calcular o PIB e medir o desempenho econômico do país.",
+  "na_pratica": [
+   "O IBGE passa a coordenar a criação de uma Pesquisa do Uso do Tempo para medir o trabalho doméstico não remunerado.",
+   "Uma comissão com representantes da sociedade civil deve definir a metodologia de coleta desses dados.",
+   "A pesquisa precisa ser atualizada no máximo a cada cinco anos.",
+   "O Conselho Nacional dos Direitos da Mulher acompanha a implementação e divulga relatórios semestrais."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o PIB brasileiro hoje exclui o trabalho doméstico não remunerado, o que o autor afirma tornar a medida de riqueza do país incompleta. Ele cita estudo segundo o qual as mulheres eram responsáveis por 82% dos serviços domésticos em 2005, equivalentes a 12,7% do PIB de 2004, e argumenta que a invisibilidade desse trabalho reforça a desvalorização do papel feminino.",
+  "depende_de": "A lei entra em vigor na data de sua publicação; um regulamento definirá a metodologia de coleta dos dados.",
+  "gerado_em": "2026-12-08T00:58:49Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "id": 2337152,
+ "titulo": "Cria regra de correção monetária e juros para benefícios do INSS pagos com atraso",
+ "tldr": [
+  "Parcelas de benefícios pagas com atraso pelo INSS passam a ser corrigidas pelo Índice Nacional de Preços ao Consumidor (INPC) e acrescidas de juros de mora iguais aos usados na cobrança de tributos atrasados da Previdência Social.",
+  "Segurados do Instituto Nacional do Seguro Social (INSS) que recebem benefícios com atraso.",
+  "Aguarda devolução de relator que deixou de ser membro na Comissão de Previdência, Assistência Social, Infância, Adolescência e Família da Câmara dos Deputados desde 19/03/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:44:35Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2337152",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2213688",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.213, de 1991"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "1d39748343b8a7be",
+ "hash_tramitacao": "6f7609f95f182813",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Lei nº 8.213/1991 regula os benefícios da Previdência Social; a correção de pagamentos atrasados hoje é tratada apenas por decreto, sem previsão em lei.",
+  "na_pratica": [
+   "O INSS passa a ter de corrigir parcelas de benefícios pagas com atraso pela variação do INPC, independentemente de quem causou o atraso.",
+   "Sobre o valor corrigido incidem juros de mora iguais aos cobrados pela Previdência Social na cobrança de tributos em atraso.",
+   "As despesas decorrentes dessa correção serão pagas pelo Orçamento da Seguridade Social da União."
+  ],
+  "hoje": "A lei atual não traz regra sobre correção de benefícios pagos com atraso desde que uma norma anterior sobre o tema foi revogada em 1994; hoje a correção é prevista apenas por decreto.",
+  "segundo_o_autor": "Segundo a justificação, a Lei nº 8.213/1991 previa originalmente a correção pelo INPC para pagamentos atrasados por responsabilidade da Previdência, mas essa norma foi revogada em 1994, deixando uma lacuna legal. O autor afirma que, embora um decreto preveja correção monetária hoje, falta lei que garanta esse direito de forma mais equânime. Ele propõe fixar em lei a correção pelo INPC e juros de mora equivalentes aos cobrados em tributos atrasados da Previdência.",
+  "depende_de": "O texto entra em vigor na data de sua publicação; as despesas decorrentes correrão à conta do Orçamento da Seguridade Social da União.",
+  "gerado_em": "2026-12-08T03:44:35Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

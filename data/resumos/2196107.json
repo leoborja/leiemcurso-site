@@ -1,0 +1,49 @@
+{
+ "id": 2196107,
+ "titulo": "Permite aprovar benefícios fiscais de ICMS por maioria para estados mais pobres, sem exigir unanimidade",
+ "tldr": [
+  "Para estados com renda domiciliar per capita abaixo da média nacional, a concessão de benefícios fiscais de ICMS no Confaz deixa de exigir aprovação unânime e passa a valer com maioria absoluta dos estados e um terço dos estados da região do proponente.",
+  "Estados e Distrito Federal com renda domiciliar per capita inferior à média nacional, no âmbito do Confaz.",
+  "Com relator designado na Comissão de Finanças e Tributação da Câmara dos Deputados em 09/11/2026; tramita com outros projetos apensados."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:03:49Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2196107",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1725918",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Constituição Federal",
+  "Lei Complementar nº 24, de 1975"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "00ebfcb31086527a",
+ "hash_tramitacao": "6a3ec82843266a6d",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Confaz é o órgão em que os estados e o Distrito Federal decidem, em conjunto, a concessão de isenções e benefícios fiscais de ICMS, imposto cobrado sobre circulação de mercadorias.",
+  "na_pratica": [
+   "Estados com renda per capita abaixo da média nacional passam a poder aprovar benefícios fiscais de ICMS sem precisar de unanimidade dos demais estados.",
+   "Para esses estados, a aprovação passa a exigir maioria absoluta dos estados e do Distrito Federal, além de um terço dos estados da própria região, nunca menos de duas unidades.",
+   "A regra de revogação de benefícios, que exige aprovação de quatro quintos dos presentes, permanece como está hoje."
+  ],
+  "hoje": "Hoje, a concessão de qualquer benefício fiscal de ICMS no Confaz depende de decisão unânime dos estados representados; só a revogação exige apenas quatro quintos dos presentes.",
+  "segundo_o_autor": "Segundo a justificação, o autor afirma que a concentração do PIB no Sul e Sudeste atrai capital e deixa os demais estados dependentes de incentivos fiscais para atrair indústrias. Ele argumenta que a exigência de unanimidade no Confaz, criada em 1975, contraria princípios democráticos e tem sido usada por estados mais industrializados para bloquear incentivos de outros estados na Justiça.",
+  "depende_de": "Entra em vigor na data de publicação, sem outra condição prevista no texto.",
+  "gerado_em": "2026-12-08T02:03:49Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "id": 2421315,
+ "titulo": "Permite pagamento de pedágio em rodovias federais por meios digitais",
+ "tldr": [
+  "Obriga novos contratos de concessão de rodovias federais a aceitar meios de pagamento digitais no pedágio, sem aumentar a tarifa, e estende isso aos contratos já existentes de forma gradual.",
+  "Concessionárias de rodovias federais e motoristas que pagam pedágio.",
+  "Aguarda apreciação pelo Senado Federal, com texto já aprovado pela Câmara dos Deputados, desde 17/09/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "justificacao_senado",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T00:58:49Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2421315",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2395730",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.987, de 1995",
+  "Lei nº 13.848, de 2019"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "267f8b4182e2eb45",
+ "hash_tramitacao": "4d9a0e888d0dfb70",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "As concessões de rodovias federais são contratos entre o governo e empresas que administram as estradas e cobram pedágio. O texto trata de exigir que esses contratos aceitem pagamento digital.",
+  "na_pratica": [
+   "Contratos de concessão de rodovias federais licitados a partir de 1º de janeiro de 2025 passam a ter de aceitar pagamento de pedágio por meios digitais autorizados pela ANTT, sem cobrar tarifa maior por isso.",
+   "Contratos de concessão já em vigor passam a aplicar essa obrigação de forma gradual, a partir das revisões quinquenais seguintes a 1º de janeiro de 2026.",
+   "As concessionárias passam a ter de prestar contas sobre os meios de pagamento usados pelos usuários, por tipo de pagamento, inclusive cartões de crédito e débito."
+  ],
+  "hoje": "A lei das concessões hoje não trata especificamente de meios de pagamento de pedágio; a obrigação de aceitar pagamento digital é criada por este texto.",
+  "segundo_o_autor": "Segundo a justificação, o uso de dinheiro em espécie está cada vez mais raro no Brasil, mas as concessionárias de pedágio em rodovias federais ainda só aceitam papel-moeda. O autor afirma que isso obriga motoristas a carregar cédulas e moedas e, quando não têm, ficam impedidos de seguir viagem, o que pode causar transtornos à noite ou em locais distantes de cidades.",
+  "depende_de": "O texto entra em vigor na data de publicação; a obrigação se aplica a contratos licitados após 1º de janeiro de 2025 e, para contratos já em vigor, a partir das revisões quinquenais seguintes a 1º de janeiro de 2026.",
+  "gerado_em": "2026-12-08T00:58:49Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

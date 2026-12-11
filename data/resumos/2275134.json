@@ -1,0 +1,49 @@
+{
+ "id": 2275134,
+ "titulo": "Eleva o limite de faturamento do MEI e permite contratar até três empregados",
+ "tldr": [
+  "O teto de faturamento anual do MEI sobe de R$ 81.000,00 para R$ 180.000,00, e o MEI passa a poder ter até três empregados que ganhem salário mínimo ou piso da categoria, em vez de um.",
+  "Microempreendedores individuais e seus empregados.",
+  "Tramita em conjunto com outro projeto de lei complementar na Câmara dos Deputados, sob regime de urgência, com último andamento em 29/04/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T01:38:19Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2275134",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1979672",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei Complementar nº 123, de 2006",
+  "Lei nº 10.406, de 2002"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "27f2be4b0dff4321",
+ "hash_tramitacao": "d3c7bd8f807b4a0c",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O MEI é a categoria mais simples do Simples Nacional, voltada a quem trabalha por conta própria, com teto de faturamento e número de empregados limitados.",
+  "na_pratica": [
+   "O MEI passa a poder faturar até R$ 180.000,00 por ano, em vez de R$ 81.000,00.",
+   "O MEI passa a poder contratar até três empregados que recebam salário mínimo ou piso da categoria, em vez de apenas um.",
+   "Em caso de afastamento legal de um empregado, o MEI pode contratar outro temporariamente até o fim do afastamento."
+  ],
+  "hoje": "Hoje o limite de faturamento do MEI é R$ 81.000,00 por ano, e o MEI só pode ter um único empregado que receba salário mínimo ou piso da categoria.",
+  "segundo_o_autor": "Segundo a justificação, o MEI foi criado para formalizar trabalhadores informais, mas os efeitos da pandemia de Covid-19 tornaram necessário aliviar as exigências sobre pequenos negócios. O autor afirma que permitir ao MEI contratar até três empregados e faturar mais cria condições para que, no futuro, ele evolua para microempresa e gere mais empregos.",
+  "depende_de": "A lei entra em vigor no primeiro dia do ano seguinte ao de sua publicação.",
+  "gerado_em": "2026-12-08T01:38:19Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

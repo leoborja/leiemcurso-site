@@ -1,0 +1,48 @@
+{
+ "id": 606454,
+ "titulo": "Muda forma de calcular gasto com pessoal de estados e municípios, apurando por ano em vez de mês a mês",
+ "tldr": [
+  "A despesa com salários de servidores passa a ser somada ao final de cada ano (exercício financeiro), e não mais somando os últimos 12 meses a cada quadrimestre. A verificação do limite também passa a ser só uma vez por ano, no início do ano seguinte.",
+  "União, estados, Distrito Federal e municípios, nos três Poderes e no Ministério Público.",
+  "Aguarda parecer na Comissão de Constituição e Justiça e de Cidadania da Câmara, com novo relator designado em 03/04/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:44:35Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=606454",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1230142",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei Complementar nº 101, de 2000"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "de7f4e198874672a",
+ "hash_tramitacao": "1d2955e58dc5a648",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Lei de Responsabilidade Fiscal limita quanto da receita de cada ente público pode ser gasto com salários de servidores, e define como esse gasto é medido ao longo do ano.",
+  "na_pratica": [
+   "Estados e municípios passam a calcular o gasto total com pessoal somando as despesas de todo o exercício financeiro (o ano do orçamento), em vez de somar mês a mês os últimos 12 meses.",
+   "A verificação se o limite de gastos com pessoal foi respeitado passa a ocorrer uma vez por ano, até o fim do primeiro quadrimestre do ano seguinte, em vez de a cada quadrimestre.",
+   "Entes que excederem o limite continuam sujeitos às proibições já existentes na lei, como vedação a aumentos salariais e contratações, mas a apuração que gera essas sanções muda de periodicidade."
+  ],
+  "hoje": "Hoje a despesa total com pessoal é apurada somando o mês de referência com os 11 meses anteriores, e a verificação do limite é feita ao final de cada quadrimestre, três vezes por ano.",
+  "segundo_o_autor": "Segundo a justificação, o sistema atual de apuração mês a mês cria imprevisibilidade para prefeitos e governadores planejarem o ano, pois uma queda de receita em um quadrimestre pode levar o ente a ultrapassar o limite mesmo sem aumento real de gastos. O autor afirma que isso dificulta, por exemplo, negociações salariais com servidores, já que o governante não consegue assumir compromissos válidos para o ano todo. Ele propõe apurar a despesa por exercício financeiro, mantendo uma verificação anual, para dar previsibilidade sem abandonar o controle fiscal.",
+  "depende_de": "O texto diz que entra em vigor na data de publicação e não condiciona a mudança a regulamentação ou dotação orçamentária.",
+  "gerado_em": "2026-12-08T03:44:35Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

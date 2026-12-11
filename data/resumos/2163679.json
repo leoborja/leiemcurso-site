@@ -1,0 +1,49 @@
+{
+ "id": 2163679,
+ "titulo": "Cria regras para classificar estatais federais como dependentes do Tesouro",
+ "tldr": [
+  "Define o rito para classificar empresa estatal federal como dependente ou não do Tesouro Nacional, criando um plano prévio de recuperação com restrições a gastos durante o processo.",
+  "Empresas estatais federais e os Ministérios da Casa Civil, da Fazenda e do Planejamento.",
+  "Aguarda designação de relator na Comissão de Desenvolvimento Econômico desde 12/11/2026, após renúncia do relator."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:03:49Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2163679",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1626748",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei Complementar nº 101, de 2000"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "28e006c3850dfee1",
+ "hash_tramitacao": "c0ae7fd825fe563d",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Trata da classificação de empresas estatais federais como dependentes do orçamento da União, conforme a Lei de Responsabilidade Fiscal.",
+  "na_pratica": [
+   "Os Ministérios da Casa Civil, da Fazenda e do Planejamento decidem em conjunto se uma estatal federal é dependente do Tesouro.",
+   "Antes dessa classificação, a estatal pode ter de apresentar um Plano de Recuperação e Melhoria Empresarial, com prazo de até quatro anos.",
+   "Durante o plano, a estatal fica proibida de aumentar salários, criar cargos ou contratar pessoal fora do previsto no plano.",
+   "Estatal já classificada como não dependente fica impedida de pedir o mesmo procedimento de novo por cinco anos."
+  ],
+  "hoje": "A Lei de Responsabilidade Fiscal já define o que é empresa estatal dependente, mas não detalha o rito para fazer essa classificação.",
+  "segundo_o_autor": "Segundo a exposição de motivos, falta na legislação um regramento claro sobre como classificar estatais como dependentes, o que o autor atribui a recomendações do Tribunal de Contas da União. O autor diz priorizar prevenir a dependência em vez de apenas classificá-la, propondo o plano de recuperação como etapa anterior.",
+  "depende_de": "O texto entra em vigor na data de sua publicação; o procedimento de classificação e o plano de recuperação serão detalhados em regulamento do Poder Executivo.",
+  "gerado_em": "2026-12-08T02:03:49Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

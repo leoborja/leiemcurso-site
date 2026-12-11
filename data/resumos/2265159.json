@@ -1,0 +1,48 @@
+{
+ "id": 2265159,
+ "titulo": "Permite cobrar lixo por peso ou volume e dar desconto a quem separa o lixo reciclável",
+ "tldr": [
+  "A taxa de coleta de lixo pode levar em conta o peso ou volume do lixo não separado, e a lei passa a prever incentivos para quem entrega resíduos já separados para reciclagem.",
+  "Prefeituras e empresas que administram a coleta de lixo urbano, e moradores que pagam essa taxa.",
+  "Aguarda parecer na Comissão de Desenvolvimento Urbano da Câmara; prazo para emendas encerrado em 23/04/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:35:01Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2265159",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1941532",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 11.445, de 2007",
+  "Lei nº 12.305"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "7a9fbd1b82e41cc1",
+ "hash_tramitacao": "36a3b10a6e275ae8",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A taxa de coleta de lixo urbano é cobrada pelas prefeituras ou por empresas que prestam o serviço, e a lei de saneamento básico já permite considerar critérios como peso e volume do lixo no cálculo dessa cobrança.",
+  "na_pratica": [
+   "Prefeituras passam a poder cobrar a taxa de lixo com base no peso ou volume médio do lixo que não foi separado para reciclagem.",
+   "Prefeituras passam a poder dar incentivos (como descontos) a quem entrega o lixo já separado por tipo de material."
+  ],
+  "hoje": "Hoje a lei permite cobrar a taxa de lixo pelo peso ou volume médio coletado por habitante ou domicílio, sem distinguir se o lixo foi separado para reciclagem ou não.",
+  "segundo_o_autor": "Segundo a justificação, faltam incentivos econômicos para que o cidadão separe o lixo para reciclagem, e poucos municípios cobram taxa individualizada ligada a isso. O autor afirma que a regra atual, por não diferenciar lixo separado do não separado, pode até incentivar o descarte ilegal. Ele propõe cobrar mais de quem não separa e dar vantagens a quem separa, deixando aos municípios escolher os meios, como descontos em outros tributos.",
+  "depende_de": "Entra em vigor na data de publicação; a forma de aplicar os incentivos fica a critério de cada município.",
+  "gerado_em": "2026-12-08T03:35:01Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

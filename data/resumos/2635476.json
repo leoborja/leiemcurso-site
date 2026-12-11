@@ -1,0 +1,47 @@
+{
+ "id": 2635476,
+ "titulo": "Aumenta o limite de faturamento do MEI e permite que contrate até dois empregados",
+ "tldr": [
+  "O teto anual de receita do MEI passa de R$ 81.000,00 para R$ 110.000,00 em 2027 e R$ 140.000,00 a partir de 2028. O MEI pode ter até dois empregados e contratar substitutos para os afastados.",
+  "Microempreendedores individuais (MEIs), seus empregados e a Receita Federal.",
+  "Virou a Lei Complementar 238/2026, publicada em 21/10/2026. Antes, foi aprovado no Plenário da Câmara em 14/10/2026, por 461 votos a 4."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T20:00:38Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2635476",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3153934",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei Complementar nº 123, de 2006",
+  "Lei Complementar nº 101, de 2000"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "f37f783017fdd4ce",
+ "hash_tramitacao": "92df2423c1b8e899",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "O MEI (Microempreendedor Individual) é um regime para pequenos negócios de uma pessoa, que pagam impostos em valor fixo mensal dentro do Simples Nacional, com limite de faturamento por ano.",
+  "na_pratica": [
+   "O faturamento máximo para ser MEI passa a R$ 140.000,00 por ano a partir de 2028, com limite de R$ 110.000,00 em 2027.",
+   "Quem abre o MEI no meio do ano tem limite de R$ 11.666,67 por mês de atividade, ou R$ 9.166,67 em 2027.",
+   "O MEI passa a poder ter até dois empregados que ganhem um salário mínimo ou o piso da categoria, e pode contratar substitutos para empregados afastados."
+  ],
+  "hoje": "Antes, o limite de faturamento para ser MEI era de R$ 81.000,00 por ano, ou R$ 6.750,00 por mês para quem abria o negócio no meio do ano.",
+  "segundo_o_autor": "Segundo a exposição de motivos, o limite de R$ 81.000,00 não era reajustado desde 2018 e ficou defasado pela inflação, levando microempreendedores a perder o enquadramento. O Poder Executivo afirma que o novo teto só recompõe o valor original, com transição em 2027 para adaptar os sistemas. Cita que \"101.216 MEIs foram desenquadrados\" entre 2025 e 2026 e diz que permitir dois empregados ajuda a dividir o trabalho com a redução da jornada.",
+  "depende_de": "Virou a Lei Complementar 238/2026; o novo teto vale a partir de 1º de janeiro de 2028 e o resto em 2027, condicionados à previsão da perda de arrecadação nos orçamentos de 2027 a 2029.",
+  "gerado_em": "2026-12-04T20:04:04Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

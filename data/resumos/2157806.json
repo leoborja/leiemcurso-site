@@ -1,0 +1,50 @@
+{
+ "id": 2157806,
+ "titulo": "Regula plataformas de streaming de vídeo e define cotas de conteúdo brasileiro",
+ "tldr": [
+  "Cria regras para plataformas de vídeo por demanda (streaming), exigindo credenciamento na Ancine, cota de obras brasileiras no catálogo e contribuição sobre a receita.",
+  "Empresas que oferecem conteúdo audiovisual por demanda (streaming) a usuários no Brasil.",
+  "Aprovada pela Câmara em 05/11/2025 e enviada ao Senado como PL 5873/2025 em 14/11/2025; em 27/11/2025 a Câmara recebeu ofício do Senado comunicando o arquivamento da matéria."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T01:14:21Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2157806",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1612085",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 12.485, de 2011",
+  "Lei nº 12.965, de 2014"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "79e42392953a85d0",
+ "hash_tramitacao": "1000c79c554392a6",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Serviços de streaming de vídeo ainda não têm regra específica de cota de conteúdo brasileiro como a que já existe para a TV por assinatura, regulada pela Ancine.",
+  "na_pratica": [
+   "Empresas de streaming de vídeo (CAvD) passam a precisar de credenciamento na Ancine para operar no Brasil.",
+   "As plataformas devem manter no catálogo uma cota de títulos de produtoras brasileiras, definida pela Ancine conforme o porte da empresa.",
+   "As plataformas devem pagar contribuição de até 4% sobre a receita bruta no país, destinada ao fomento do audiovisual.",
+   "Quem descumprir as obrigações pode receber advertência, multa de R$ 1.250,00 a R$ 25.000,00 por infração, suspensão ou cancelamento do credenciamento."
+  ],
+  "hoje": "Hoje a Lei do SeAC (12.485/2011) regula apenas os serviços de acesso condicionado, como a TV por assinatura, sem tratar de plataformas de streaming por demanda.",
+  "segundo_o_autor": "Segundo a justificação, plataformas globais de streaming ganham espaço no Brasil sem as obrigações de conteúdo nacional já aplicadas à TV por assinatura. O autor afirma que o projeto cobra contribuição progressiva sobre o faturamento, em vez de por título, e exige destaque de obras brasileiras no catálogo proporcional à produção local dos últimos cinco anos. Ele cita que ao menos 30% dos recursos do fundo do audiovisual seriam destinados a produções do Norte, Nordeste e Centro-Oeste.",
+  "depende_de": "Entra em vigor na data de publicação; empresas já em operação teriam 180 dias para se regularizar junto à Ancine.",
+  "gerado_em": "2026-12-08T01:14:21Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

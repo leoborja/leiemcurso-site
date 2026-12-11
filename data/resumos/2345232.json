@@ -1,0 +1,49 @@
+{
+ "id": 2345232,
+ "titulo": "Amplia até 2024 benefício fiscal para empresas brasileiras com controladas no exterior",
+ "tldr": [
+  "Estende o prazo de um crédito tributário e de uma forma de calcular impostos sobre lucros de empresas controladas no exterior, que terminaria em 2022, para o ano-calendário de 2024.",
+  "Empresas multinacionais brasileiras com controladas no exterior sujeitas ao Imposto de Renda e à CSLL.",
+  "Transformada na Lei Ordinária 14547/2023, promulgada em 13/04/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T00:58:49Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2345232",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2479809",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 12.973, de 2014",
+  "Lei Complementar nº 101, de 2000"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "4083555d99266995",
+ "hash_tramitacao": "01be4a1716a6bcd9",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A lei de 2014 criou regras para tributar no Brasil os lucros de empresas controladas no exterior por multinacionais brasileiras, incluindo um desconto no imposto (crédito presumido) e uma forma de somar lucros e perdas de várias controladas (consolidação).",
+  "na_pratica": [
+   "Empresas controladoras no Brasil continuam podendo deduzir até 9% de imposto sobre os lucros de controladas no exterior em certos setores, até o ano-calendário de 2024.",
+   "Empresas controladoras também continuam podendo somar de forma consolidada os lucros e perdas de suas controladas no exterior até 2024, em vez de calcular separadamente cada uma.",
+   "Sem a prorrogação, esses dois mecanismos deixariam de valer a partir de 2023."
+  ],
+  "hoje": "Antes da mudança, a lei previa que o crédito presumido de 9% e a consolidação de lucros e perdas valeriam só até o ano-calendário de 2022.",
+  "segundo_o_autor": "Segundo a exposição de motivos, a alíquota de imposto sobre lucros de empresas no Brasil está acima da média de outros países, o que prejudica a competitividade de multinacionais brasileiras com operações no exterior. O Poder Executivo afirma que prorrogar o crédito presumido e a consolidação até 2024 evita que essas empresas sejam tributadas de forma mais pesada num momento de recuperação econômica. A medida é apresentada com estimativa de renúncia de receita de R$ 1.601,56 milhões em 2023 e R$ 1.692,62 milhões em 2024.",
+  "depende_de": "Entra em vigor na data de publicação; o texto prevê renúncia de receita tributária, já considerada na estimativa da lei orçamentária de 2023.",
+  "gerado_em": "2026-12-08T00:58:49Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

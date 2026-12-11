@@ -1,0 +1,51 @@
+{
+ "id": 2253561,
+ "titulo": "Cria linha de crédito emergencial para o setor de açúcar e etanol",
+ "tldr": [
+  "Cria programa de crédito para produtores de etanol e açúcar, com dinheiro da União repassado ao BNDES e participação de bancos públicos e privados, com juros baseados na Selic.",
+  "Empresas, cooperativas e produtores do setor de produção de açúcar e etanol a partir da cana-de-açúcar.",
+  "Aguarda parecer na Comissão de Meio Ambiente da Câmara desde 01/09/2026, após a Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural aprovar parecer pela rejeição do projeto em 29/04/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:03:49Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2253561",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1896858",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Decreto-Lei nº 5.452, de 1943",
+  "Lei nº 4.737, de 1965",
+  "Lei nº 8.036, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "2e40b5115ac95b2c",
+ "hash_tramitacao": "7e4f6a467277131e",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O BNDES é o banco federal de desenvolvimento que financia projetos econômicos; a Selic é a taxa básica de juros definida pelo Banco Central, usada como referência para empréstimos.",
+  "na_pratica": [
+   "Instituições financeiras participantes oferecem crédito a produtores de etanol e açúcar, com 85% do dinheiro vindo da União, via BNDES, e 15% de recursos próprios do banco.",
+   "Os juros não podem passar da Selic mais 1,25% ao ano, com até 24 meses para pagar e 6 meses de carência.",
+   "Empresas que tomarem o crédito devem manter o número de empregados e não deixar de pagar fornecedores e plantadores de cana, sob pena contratual.",
+   "As instituições ficam dispensadas de exigir certos documentos e certidões, como o FGTS e certificados eleitorais, para liberar o crédito."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a pandemia reduziu o consumo de combustíveis e o preço do petróleo, provocando queda de quase 40% no preço do etanol e também no do açúcar, o que o autor descreve como situação insustentável para toda a cadeia do setor. O autor afirma que o programa usa o mesmo modelo da Medida Provisória nº 944, de financiamento de folha de salários, mas com aporte menor do Tesouro Nacional, de R$ 7,65 bilhões. Ele argumenta que o etanol estocado como garantia evita queda ainda maior de preços e permite retorno mais rápido do financiamento.",
+  "depende_de": "O texto diz que a União transfere recursos ao BNDES para o programa, mas o valor exato dessa transferência não está disponível nas fontes; as instituições podem formalizar crédito só até 31/10/2020.",
+  "gerado_em": "2026-12-08T02:03:49Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

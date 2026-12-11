@@ -1,0 +1,49 @@
+{
+ "id": 499003,
+ "titulo": "Exclui crimes de agentes públicos contra opositores políticos da anistia de 1979",
+ "tldr": [
+  "Declara que a Lei de Anistia de 1979 nunca cobriu crimes cometidos por agentes públicos, militares ou civis, contra pessoas que combateram ou foram acusadas de combater a segurança do regime.",
+  "Agentes públicos e militares que atuaram no regime anterior à redemocratização, e pessoas que foram perseguidas por razões políticas nesse período.",
+  "Tramita em conjunto com o PL 573/2011 na Comissão de Constituição e Justiça e de Cidadania da Câmara; último andamento em 14/04/2025, com devolução ao relator."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:35:01Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=499003",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=861605",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 6.683, de 1979",
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "128efbe1723e4b29",
+ "hash_tramitacao": "782fd4aec113986b",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Lei de Anistia de 1979 perdoou crimes políticos e crimes conexos a eles cometidos entre 1961 e 1979; o Supremo Tribunal Federal julgou, em 2010, que essa anistia também cobriu crimes comuns de agentes do Estado contra opositores políticos.",
+  "na_pratica": [
+   "O texto declara que crimes cometidos por agentes públicos contra opositores políticos nunca estiveram incluídos na anistia de 1979.",
+   "Essa interpretação valeria desde a data em que a Lei de Anistia foi promulgada, em 1979.",
+   "Agentes públicos e militares responsáveis por esses crimes deixariam de poder invocar a anistia como defesa."
+  ],
+  "hoje": "A lei de anistia hoje perdoa crimes políticos e os que a lei chama de \"conexos\" a eles, sem especificar se isso inclui crimes comuns cometidos por agentes do Estado contra opositores.",
+  "segundo_o_autor": "Segundo a justificação, o Supremo Tribunal Federal decidiu, em 2010, que a anistia de 1979 também cobre crimes comuns cometidos por agentes públicos contra opositores do regime militar, interpretação que o autor considera contrária ao entendimento tradicional do termo \"crimes conexos\". Ele cita que a Corte Interamericana de Direitos Humanos já julgou nulas leis de autoanistia e que o Brasil responde, na mesma Corte, a processo sobre a Guerrilha do Araguaia relacionado à mesma lei.",
+  "depende_de": "O texto diz que seus efeitos valem desde a data da promulgação da Lei nº 6.683, de 1979.",
+  "gerado_em": "2026-12-08T03:35:01Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "id": 2136674,
+ "titulo": "Permite usar o Cadastro Ambiental Rural para calcular a área tributável do ITR",
+ "tldr": [
+  "Produtores rurais podem usar o CAR, cadastro ambiental obrigatório dos imóveis, para calcular a área isenta do Imposto Territorial Rural. Também deixa de ser obrigatório o Ato Declaratório Ambiental para reduzir o ITR.",
+  "Produtores e proprietários de imóveis rurais que pagam ITR.",
+  "Transformada em lei: Lei Ordinária 14932/2024, publicada em 23/07/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T00:50:51Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2136674",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1556955",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 12.651, de 2012",
+  "Lei nº 6.938, de 1981",
+  "Lei nº 9.393, de 1996"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "0fe9cd74580c8e0d",
+ "hash_tramitacao": "708fd39939ae5481",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O CAR (Cadastro Ambiental Rural) é um registro eletrônico obrigatório de todos os imóveis rurais, com dados sobre vegetação nativa e áreas protegidas, usado para controle ambiental.",
+  "na_pratica": [
+   "Produtores rurais passam a poder usar o CAR, já exigido de todo imóvel rural, para comprovar a área isenta de ITR, como preservação permanente e reserva legal.",
+   "Deixa de ser obrigatório apresentar o Ato Declaratório Ambiental para obter redução do valor do ITR com base em áreas ambientalmente protegidas."
+  ],
+  "hoje": "Hoje, para reduzir o ITR com base em áreas protegidas, a lei exige o Ato Declaratório Ambiental, documento específico sujeito a taxa de vistoria ao Ibama.",
+  "segundo_o_autor": "",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-08T00:50:51Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

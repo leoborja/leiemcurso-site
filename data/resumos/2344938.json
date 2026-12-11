@@ -1,0 +1,51 @@
+{
+ "id": 2344938,
+ "titulo": "Zera impostos federais sobre passagens aéreas e amplia regras do programa de ajuda ao setor de eventos",
+ "tldr": [
+  "Zera, até 2026, dois impostos federais (PIS/Pasep e Cofins) sobre a venda de passagens aéreas regulares e ajusta regras do Perse, programa que reduz tributos para empresas do setor de eventos.",
+  "Empresas de transporte aéreo regular de passageiros e empresas do setor de eventos (hotéis, bufês, casas de festas, entre outras).",
+  "Virou a Lei 14.592/2023, sancionada com veto parcial em 30/05/2023; o Congresso manteve o veto em 12/07/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T00:50:51Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2344938",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2479808",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 14.148, de 2021",
+  "Lei nº 11.033, de 2004",
+  "Lei Complementar nº 101, de 2000"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "a92e83fe50a3c6c4",
+ "hash_tramitacao": "835f6b1c7968ae80",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Perse é um programa federal que reduz a zero, por tempo determinado, impostos pagos por empresas do setor de eventos, para compensar perdas da pandemia; o texto também trata de impostos sobre passagens aéreas.",
+  "na_pratica": [
+   "Empresas do setor de eventos (hotéis, bufês, casas de festas, entre outras) pagam alíquota zero de PIS/Pasep e Cofins, por 60 meses, sobre o resultado dessas atividades.",
+   "Empresas de transporte aéreo regular de passageiros pagam alíquota zero de PIS/Pasep e Cofins sobre essa receita até 31/12/2026.",
+   "Essas empresas ficam dispensadas da retenção na fonte de IRPJ, CSLL, PIS/Pasep e Cofins sobre as receitas desoneradas.",
+   "A Receita Federal deve regulamentar como o benefício do setor de eventos funciona na prática."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a exposição de motivos, a redução de alíquotas do Perse já estava na lei, mas dúvidas sobre sua aplicação surgiram depois que o veto ao artigo original foi derrubado pelo Congresso. O Executivo afirma que o texto deixa a regra mais precisa e reduz o risco de disputas que comprometeriam o orçamento. Quanto ao transporte aéreo, o autor diz que a medida ajuda empresas afetadas pela pandemia; cita renúncia fiscal estimada em R$ 505,82 milhões para 2023.",
+  "depende_de": "A redução de alíquotas do setor de eventos depende de regulamentação pela Receita Federal; a do transporte aéreo vale para fatos geradores até 31/12/2026.",
+  "gerado_em": "2026-12-08T00:50:51Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

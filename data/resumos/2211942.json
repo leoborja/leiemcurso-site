@@ -1,0 +1,50 @@
+{
+ "id": 2211942,
+ "titulo": "Permite QR Code no lugar do Código de Defesa do Consumidor afixado em lojas",
+ "tldr": [
+  "Estabelecimentos deixam de ser obrigados a manter cartaz ou exemplar impresso do Código de Defesa do Consumidor; podem usar QR Code que leve ao texto no site gov.br. Preços continuam tendo de ser afixados.",
+  "Estabelecimentos comerciais e de prestação de serviços, e os consumidores que os frequentam.",
+  "Enviado ao Senado em 23/08/2023 após aprovação na Câmara; aguarda apreciação do Senado desde então (último andamento: 01/09/2023)."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T01:26:25Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2211942",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1778078",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.078, de 1990",
+  "Lei nº 12.291, de 2010"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "33faf75338923574",
+ "hash_tramitacao": "fff0c7c4280bab18",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Hoje a lei obriga lojas e prestadores de serviço a manter um exemplar físico do Código de Defesa do Consumidor visível ao público. O projeto discute como essa informação deve ser disponibilizada.",
+  "na_pratica": [
+   "Estabelecimentos podem substituir o cartaz ou livreto impresso por um Código Rápido (QR Code) que leva ao texto da lei no site gov.br.",
+   "Fica mantida a obrigação de afixar os preços dos produtos, independente da dispensa do cartaz informativo.",
+   "Documentos de licenças federais podem deixar de ser fixados fisicamente se disponibilizados por QR Code; estados e municípios podem fazer o mesmo por ato próprio.",
+   "A lei que hoje prevê multa por não manter o exemplar do código visível é revogada."
+  ],
+  "hoje": "Hoje a lei obriga todo estabelecimento comercial ou de serviço a manter um exemplar impresso do Código de Defesa do Consumidor em local visível, sob pena de multa.",
+  "segundo_o_autor": "Segundo a justificação, as atualizações frequentes da legislação tornam os exemplares impressos nos estabelecimentos desatualizados, gerando custo que é repassado ao consumidor final. O autor afirma que usar a tecnologia disponível permite manter os dois interesses atendidos com menos custo. Ele defende a simplificação de obrigações acessórias impostas às empresas.",
+  "depende_de": "O texto diz que entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-08T01:26:25Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

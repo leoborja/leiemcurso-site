@@ -1,0 +1,48 @@
+{
+ "id": 2194106,
+ "titulo": "Permite usar o FGTS para pagar dívidas tributárias como IPTU e Imposto de Renda",
+ "tldr": [
+  "O trabalhador impossibilitado de pagar tributos como IPVA, IPTU ou Imposto de Renda poderia sacar até 50% do saldo do FGTS para quitar ou amortizar essa dívida, com o valor transferido diretamente ao fisco.",
+  "Trabalhadores com conta vinculada no FGTS que têm dívidas tributárias e não conseguem pagá-las.",
+  "Aguarda designação de relator na Comissão de Trabalho da Câmara desde 09/05/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:35:01Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2194106",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1719322",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.036, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "e9dea89d815b2c7d",
+ "hash_tramitacao": "4799162e20aea910",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O FGTS é um fundo formado por depósitos mensais das empresas em nome de cada trabalhador, hoje usado em situações como demissão, aposentadoria ou compra de imóvel.",
+  "na_pratica": [
+   "O trabalhador comprovadamente impossibilitado de pagar tributos poderia sacar até 50% do saldo do FGTS para quitar ou amortizar essa dívida.",
+   "O valor sacado seria transferido diretamente à fazenda pública, conforme o tributo indicado pelo próprio trabalhador.",
+   "Um regulamento definiria como comprovar a impossibilidade de pagamento."
+  ],
+  "hoje": "Hoje a lei não prevê o uso do FGTS para pagamento de dívidas tributárias entre as situações que permitem movimentar o saldo da conta.",
+  "segundo_o_autor": "Segundo a justificação, a autora afirma que dívidas tributárias não pagas podem gerar encargo de 20% sobre o valor, inscrição em cadastros de inadimplentes, impedimento de obter certidões e financiamentos, protesto em cartório e até execução judicial. Ela cita que, em 2017, o FGTS tinha saldo de R$ 384 bilhões em 781,4 milhões de contas, e argumenta que parte desses recursos poderia ajudar o trabalhador nessas situações.",
+  "depende_de": "O texto diz que entra em vigor na data de sua publicação e remete a regulamento a definição de como comprovar a impossibilidade de pagar o tributo.",
+  "gerado_em": "2026-12-08T03:35:01Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "id": 2386037,
+ "titulo": "Obriga unidades que atendem pelo SUS a registrar em sistema eletrônico os dados de cada consulta",
+ "tldr": [
+  "Unidades públicas e privadas que fazem consultas pelo SUS passam a registrar paciente, horário, especialidade, profissional, diagnóstico e encaminhamentos em sistema ligado ao SUS.",
+  "Unidades de saúde públicas e privadas que atendem pelo SUS, gestores do SUS, profissionais de saúde e pacientes.",
+  "Tramita junto com outro projeto, com urgência aprovada no Plenário da Câmara em 02/12/2026. A relatoria foi designada em 04/12/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-08T17:56:44Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2386037",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2324678",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "37233848d47589ce",
+ "hash_tramitacao": "2a76e2d22d48e797",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "",
+  "na_pratica": [
+   "Unidades que atendem pelo SUS devem registrar nome, CPF, data de nascimento e cartão SUS do paciente, além de data, duração e especialidade da consulta.",
+   "O registro também deve trazer o profissional responsável, o motivo, o diagnóstico, as receitas e os encaminhamentos.",
+   "O Ministério da Saúde define as normas técnicas e treina os profissionais; os gestores do SUS usam os dados para planejar.",
+   "O paciente pode consultar os registros feitos em seu nome, desde que comprove a identidade."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, um controle das consultas melhora a gestão e a transparência do SUS. Com os registros, seria possível achar gargalos no atendimento, levar recursos aonde há mais procura e reduzir a espera. O autor diz ainda que os dados ajudam a acompanhar doenças e a planejar políticas de saúde.",
+  "depende_de": "Entra em vigor na data da publicação; o Ministério da Saúde deve definir as normas técnicas do sistema.",
+  "gerado_em": "2026-12-08T17:56:44Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

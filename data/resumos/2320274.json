@@ -1,0 +1,48 @@
+{
+ "id": 2320274,
+ "titulo": "Permite acesso policial a dados de tornozeleira eletrônica sem ordem judicial",
+ "tldr": [
+  "Policiais federais e estaduais e o Ministério Público passam a poder consultar os dados de localização de quem usa tornozeleira eletrônica sem precisar de autorização judicial.",
+  "Autoridades policiais, Ministério Público e pessoas monitoradas por tornozeleira eletrônica.",
+  "Aguarda apreciação pelo Senado Federal desde 22/10/2024, após aprovação do substitutivo em Plenário da Câmara em 16/10/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T00:58:49Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2320274",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2159980",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 7.210, de 1984"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "bddf1c56a7fe4c5f",
+ "hash_tramitacao": "21c3232995db1f3f",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A tornozeleira eletrônica monitora a localização de acusados ou condenados soltos. Hoje, segundo o autor, o acesso a esses dados por policiais exige ordem judicial.",
+  "na_pratica": [
+   "Autoridades policiais e o Ministério Público passam a acessar os dados da tornozeleira sem pedir autorização a um juiz.",
+   "O uso dos dados fica restrito a investigação policial e processo criminal.",
+   "O sistema registra quem acessou os dados, e esse registro só pode ser visto pela corregedoria do órgão."
+  ],
+  "hoje": "Segundo o autor, hoje o compartilhamento desses dados de monitoramento exige ordem judicial.",
+  "segundo_o_autor": "Segundo a justificação, o acesso aos dados da tornozeleira eletrônica hoje exige ordem judicial, o que causa demora e pode frustrar diligências urgentes, contribuindo para fuga de presos e insegurança. O autor afirma que liberar o acesso direto às autoridades policiais e ao Ministério Público dá mais agilidade às investigações. Ele argumenta que o registro de quem acessou os dados, visível só à corregedoria, evita abusos.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-08T00:58:49Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

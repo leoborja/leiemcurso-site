@@ -1,0 +1,47 @@
+{
+ "id": 2595101,
+ "titulo": "Muda regras da carteira de motorista e cria renovação automática para bons condutores",
+ "tldr": [
+  "A CNH física passa a ser opcional, o preço dos exames médico e psicológico passa a ser fixado pelo órgão federal de trânsito, e quem está no cadastro positivo de condutores pode ter a renovação feita sem novos exames, com limites por idade.",
+  "Candidatos à habilitação, motoristas, médicos e psicólogos de trânsito e órgãos de trânsito.",
+  "Aprovada na Câmara em 07/05/2026 e no Senado em 12/05/2026, na forma de projeto de lei de conversão. Virou a Lei 15.428/2026, publicada em 05/06/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T20:19:46Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2595101",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3075203",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.503, de 1997"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "ec7b3de33c212142",
+ "hash_tramitacao": "4c5c4279e7cda14a",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "A Carteira Nacional de Habilitação (CNH) é emitida pelos órgãos de trânsito, e o candidato paga exames médico e psicológico. O Conselho Nacional de Trânsito (Contran) regulamenta o processo.",
+  "na_pratica": [
+   "Motoristas podem escolher se a CNH será emitida em papel ou só em formato digital.",
+   "O preço dos exames médico e psicológico passa a ser fixado pelo órgão federal de trânsito, conforme regras do Contran.",
+   "Motoristas inscritos no cadastro positivo de condutores têm a CNH renovada automaticamente, sem novos exames, exceto quem tem 70 anos ou mais.",
+   "Motoristas a partir de 50 anos só podem ter uma renovação automática, e quem tem prazo reduzido por recomendação médica fica de fora."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a exposição de motivos, tirar a CNH no Brasil é caro e burocrático, o que leva muitas pessoas a dirigir sem habilitação. O Poder Executivo afirma que um preço federal para os exames acaba com diferenças entre estados e que a CNH em papel opcional reduz custos. Ele cita estimativas de cerca de 20 milhões de pessoas dirigindo sem CNH e diz que a renovação automática incentiva o motorista a não cometer infrações.",
+  "depende_de": "Entra em vigor na data da publicação; o preço dos exames e outros detalhes dependem de regulamentação do Contran e do órgão federal de trânsito.",
+  "gerado_em": "2026-12-04T20:23:08Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

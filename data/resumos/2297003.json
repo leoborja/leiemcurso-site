@@ -1,0 +1,44 @@
+{
+ "id": 2297003,
+ "titulo": "Permite transferir propriedade de veículo sem vistoria prévia se ele não for circular",
+ "tldr": [
+  "A transferência de propriedade de um veículo deixa de depender da vistoria; o veículo só precisa passar por vistoria quando for voltar a circular, mantendo o prazo de trinta dias para o novo documento.",
+  "Pessoas que compram ou vendem veículos automotores.",
+  "Enviado ao Senado em 03/07/2024 após aprovação na Câmara; aguarda apreciação do Senado desde 20/05/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T01:05:58Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2297003",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2066734",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "818762ca44378d6d",
+ "hash_tramitacao": "3bdafac4a345e295",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Código de Trânsito Brasileiro exige vistoria do veículo para emitir o novo documento de registro após a venda. O texto trata da relação entre essa vistoria e a transferência de propriedade.",
+  "na_pratica": [
+   "Comprador e vendedor de veículo passam a poder transferir a propriedade sem que o veículo tenha passado por vistoria, caso ele não vá circular de imediato.",
+   "O novo proprietário continua tendo prazo de trinta dias para providenciar o novo Certificado de Registro de Veículo.",
+   "O documento que autoriza o veículo a circular (CRLV) só é emitido depois da vistoria, independentemente de a transferência já ter ocorrido."
+  ],
+  "hoje": "Hoje a lei vincula a emissão do novo Certificado de Registro de Veículo, após transferência de propriedade, ao mesmo prazo de trinta dias, sem separar vistoria de transferência.",
+  "segundo_o_autor": "Segundo a justificação, a vinculação entre transferência de propriedade e vistoria cria burocracia desnecessária, pois um comprador que não vai usar o carro de imediato é obrigado a adequá-lo para a vistoria antes de poder ser seu proprietário. O autor afirma que a vistoria deve continuar exigida para circular, mas não precisa impedir a transferência quando as partes concordam, o que reduziria excessos normativos.",
+  "depende_de": "O texto entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-08T01:05:58Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

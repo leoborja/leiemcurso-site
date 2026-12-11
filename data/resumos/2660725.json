@@ -1,0 +1,50 @@
+{
+ "id": 2660725,
+ "titulo": "Obriga empresas de serviços a emitir online comprovante de pagamento de cada fatura",
+ "tldr": [
+  "Empresas de água, esgoto, energia elétrica e serviços digitais passam a oferecer, em sites ou aplicativos, consulta e emissão gratuita de comprovante de pagamento de cada fatura, inclusive dos últimos dez anos.",
+  "Consumidores de serviços públicos ou privados e as empresas que prestam esses serviços, incluindo provedores de serviços de valor adicionado.",
+  "Apresentada em 30/11/2026, ainda sem distribuição às comissões da Câmara."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-05T12:58:50Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660725",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3207200",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 12.007, de 2009",
+  "Lei nº 9.472, de 1997"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "3327a8fca7bd676f",
+ "hash_tramitacao": "6d2f6e149e2dccba",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A lei atual já obriga empresas de serviços a enviar aos consumidores uma declaração anual confirmando a quitação de todas as faturas pagas naquele ano.",
+  "na_pratica": [
+   "Empresas de água, esgoto, energia elétrica e provedores de serviços de valor adicionado devem criar, em seus sites ou aplicativos, função para consultar e emitir comprovante de quitação de cada fatura.",
+   "Essa função deve cobrir faturas pagas nos últimos dez anos, em formato que o consumidor possa guardar e reproduzir.",
+   "O direito ao comprovante vale qualquer que seja a forma usada para pagar a fatura, desde que a empresa já tenha identificado o pagamento.",
+   "O acesso à função deve ser simples, acessível e seguro, respeitando a lei de proteção de dados pessoais."
+  ],
+  "hoje": "Hoje a lei só garante ao consumidor uma declaração anual de quitação de todas as faturas pagas no ano, sem prever acesso individualizado a comprovante de cada fatura.",
+  "segundo_o_autor": "Segundo a justificação, consumidores que já pagaram suas contas muitas vezes não encontram nos sites das empresas um documento que comprove o pagamento de uma fatura específica, o que dificulta resolver cobranças indevidas. O autor afirma que a declaração anual já prevista em lei não substitui o acesso individualizado a cada fatura, e defende incluir os serviços de valor adicionado por sua presença crescente nas relações de consumo digitais.",
+  "depende_de": "O texto entra em vigor um prazo após a publicação, dado para as empresas adaptarem seus sistemas.",
+  "gerado_em": "2026-12-05T12:58:50Z",
+  "versao": "2026-12-04.3",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

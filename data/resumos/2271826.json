@@ -1,0 +1,49 @@
+{
+ "id": 2271826,
+ "titulo": "Cria acordo de compartilhamento de risco para incorporar novos medicamentos ao SUS",
+ "tldr": [
+  "Permite ao Ministério da Saúde firmar acordo com empresas farmacêuticas para incorporar medicamentos ao SUS mesmo com incertezas sobre custo ou efetividade, prevendo redução de preço, limite de pacientes custeados e avaliação posterior das evidências.",
+  "Pacientes do SUS, Ministério da Saúde, Comissão Nacional de Incorporação de Tecnologias no SUS e empresas farmacêuticas.",
+  "Aprovada pela Câmara e enviada ao Senado em 20/10/2026; aguarda apreciação do Senado desde 21/10/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T01:05:58Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2271826",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1969805",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.080, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "06a11e60c5dfa8de",
+ "hash_tramitacao": "fc584b2447047832",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O SUS incorpora novos medicamentos por meio de processo administrativo avaliado pela Comissão Nacional de Incorporação de Tecnologias no SUS (Conitec), ligada ao Ministério da Saúde.",
+  "na_pratica": [
+   "O Ministério da Saúde passa a poder firmar acordo de compartilhamento de risco com empresa farmacêutica para incorporar medicamento com incertezas sobre custo ou consumo esperado.",
+   "O acordo deve prever redução de preço, prazo de conclusão, número máximo de pacientes custeados por ano e critério para a empresa arcar com o custo dos pacientes excedentes.",
+   "Pacientes beneficiados pelo acordo terão acesso ao tratamento em centros de referência selecionados pelo Ministério da Saúde, com acompanhamento multidisciplinar.",
+   "Antes de decidir pela não incorporação, o Ministério da Saúde deve ouvir formalmente pacientes e entidades da sociedade civil e promover audiência pública."
+  ],
+  "hoje": "Hoje a lei já prevê processo administrativo de até 180 dias, prorrogável por 90 dias, com consulta pública e parecer da Conitec, mas sem o acordo de compartilhamento de risco.",
+  "segundo_o_autor": "Segundo a justificação, a Conitec recomendou não incorporar o medicamento Spinraza para tipos de Atrofia Muscular Espinhal sem considerar relatos de famílias e entidades. O autor afirma que faltam canais de participação da sociedade civil nessas decisões. Ele cita que, em 2019, R$ 1,2 bilhão dos R$ 1,3 bilhão gastos pela União em ações judiciais por medicamentos foi destinado a doenças raras.",
+  "depende_de": "O texto prevê que o poder público regulamentará a lei por atos próprios, sem indicar a fonte dos recursos para custear os acordos.",
+  "gerado_em": "2026-12-08T01:05:58Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

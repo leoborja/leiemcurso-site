@@ -1,0 +1,49 @@
+{
+ "id": 2260648,
+ "titulo": "Dá desconto na tarifa de energia para moradores de cidades com usina termonuclear",
+ "tldr": [
+  "Consumidores residenciais e rurais de municípios com usina termonuclear passariam a ter desconto mínimo de 25% na tarifa de energia elétrica, pago pela Conta de Desenvolvimento Energético (CDE), fundo setorial custeado por todos os consumidores do país.",
+  "Consumidores residenciais e rurais de municípios onde há usina termonuclear de geração de energia elétrica.",
+  "Aguarda parecer na Comissão de Minas e Energia da Câmara, com novo relator designado em 15/04/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:38:37Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2260648",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1923783",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 10.438, de 2002",
+  "Lei nº 6.189, de 1974"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "aa19db01f4eb8d5d",
+ "hash_tramitacao": "68727435246aced2",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Conta de Desenvolvimento Energético (CDE) é um fundo nacional que subsidia descontos na conta de luz para certos grupos; o dinheiro vem do rateio entre todos os consumidores de energia elétrica do país.",
+  "na_pratica": [
+   "Moradores residenciais e rurais de municípios com usina termonuclear passam a ter desconto mínimo de 25% na tarifa de energia.",
+   "A CDE passa a custear também esse desconto, somando-se aos descontos que já paga para a baixa renda.",
+   "A lei que regula as usinas termonucleares passa a prever esse benefício tarifário como direito dos moradores."
+  ],
+  "hoje": "Hoje a CDE garante subvenção para a tarifa de consumidores de baixa renda; o projeto estende esse uso do fundo a moradores de municípios com usina termonuclear.",
+  "segundo_o_autor": "Segundo a justificação, moradores de cidades com usina nuclear, como Angra dos Reis, correm risco potencial de acidente e contaminação radioativa, citando o acidente de Fukushima. O autor afirma que o desconto não resolve o risco, mas alivia minimamente os moradores dessas regiões.",
+  "depende_de": "O texto diz que os recursos para os descontos virão da CDE, mas não indica se haverá aumento do rateio cobrado dos demais consumidores.",
+  "gerado_em": "2026-12-08T02:38:37Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

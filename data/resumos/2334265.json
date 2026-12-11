@@ -1,0 +1,45 @@
+{
+ "id": 2334265,
+ "titulo": "Cria regras de informação de preço e cobrança de imposto para compras importadas pela internet",
+ "tldr": [
+  "Vendedores estrangeiros por sites passam a informar o custo de importação no preço final e dados do vendedor na embalagem; o imposto de importação passa a ser cobrado do vendedor no momento da venda, sem a isenção hoje dada a remessas de baixo valor.",
+  "Pessoas físicas e jurídicas que vendem mercadorias estrangeiras por sites, e consumidores que compram por remessa postal internacional.",
+  "Aguarda parecer na Comissão de Finanças e Tributação da Câmara desde 03/07/2024; parecer do relator foi aprovado na comissão em 20/09/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T04:43:56Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2334265",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2204223",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "ae60e1fa8e6c6e54",
+ "hash_tramitacao": "d5386cf619928493",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O projeto trata da cobrança do imposto de importação em compras feitas por sites estrangeiros, quando a mercadoria chega ao Brasil por remessa postal.",
+  "na_pratica": [
+   "Vendedores estrangeiros devem informar, de forma clara no site, todos os custos de importação, inclusive o imposto, no preço final ao consumidor.",
+   "Embalagens de remessas internacionais devem trazer, em português, os dados completos do vendedor, incluindo CPF ou CNPJ, sob multa equivalente ao valor da mercadoria.",
+   "O vendedor estrangeiro passa a recolher o imposto de importação antes da entrada da mercadoria no Brasil; se não recolher, o destinatário tem 90 dias para fazê-lo.",
+   "A isenção do imposto de importação para remessas de baixo valor a pessoas físicas deixa de valer quando a venda é feita por site."
+  ],
+  "hoje": "Hoje a lei isenta do imposto de importação os bens de remessas de até cem dólares destinados a pessoas físicas, sem distinguir se a compra foi feita em site estrangeiro.",
+  "segundo_o_autor": "Segundo a justificação, sites e plataformas digitais que importam produtos burlam a cobrança do imposto comprando em nome de pessoas físicas, abaixo do limite de isenção, gerando concorrência desleal com lojas físicas que pagam impostos. O autor afirma que suas regras de informação de preço e de cobrança do imposto no momento da venda corrigem essa situação. Ele cita um especialista para quem o imposto de importação serve também para evitar concorrência predatória.",
+  "depende_de": "O texto entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-08T04:43:56Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

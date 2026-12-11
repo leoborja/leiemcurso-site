@@ -1,0 +1,49 @@
+{
+ "id": 502669,
+ "titulo": "Define regras para formação de estoques públicos de alimentos usados na garantia de preços mínimos",
+ "tldr": [
+  "Separa os estoques em reguladores (estabilizar preços) e estratégicos (garantir abastecimento em crise), fixa volumes mínimos para produtos como arroz, feijão e trigo, e permite restringir exportações em caso de desabastecimento interno.",
+  "A Companhia Nacional de Abastecimento, ministérios da área agrícola e social, o Banco Central e produtores e consumidores de alimentos básicos.",
+  "Já é lei: sancionada e restituída ao Senado, conforme andamento de 24/08/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T00:44:40Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=502669",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=873277",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.171, de 1991"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "1fd985269148631f",
+ "hash_tramitacao": "5ec11639973623bf",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O programa de garantia de preços mínimos é uma política federal que compra alimentos dos agricultores para sustentar preços e formar estoques, administrados pela Companhia Nacional de Abastecimento (Conab) junto a outros órgãos federais.",
+  "na_pratica": [
+   "A Conab, junto a ministérios da agricultura, desenvolvimento social e o Banco Central, deve definir anualmente quais produtos compõem os estoques reguladores e em que volume.",
+   "Os estoques estratégicos devem conter no mínimo o equivalente a 3 meses de consumo de produtos como arroz, feijão, milho e óleo de soja, e 4 meses no caso do trigo.",
+   "O Conselho Nacional de Segurança Alimentar e Nutricional passa a poder indicar diretrizes adicionais e ampliar a lista de produtos dos estoques estratégicos.",
+   "O governo pode restringir exportações de um produto quando houver falta no mercado interno não resolvida pela liberação dos estoques, conforme regulamento."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o mundo enfrenta uma lacuna crescente entre oferta e demanda de alimentos, agravada por quebras de safra e pelo uso de milho para biocombustíveis nos Estados Unidos. O autor afirma que o Brasil precisa atualizar sua política de estoques, hoje voltada mais a socorrer agricultores do que a proteger consumidores, distinguindo com clareza as funções de estoques reguladores e estratégicos. Ele cita que, segundo a OCDE, o consumo mundial de grãos deve crescer 50% até 2025.",
+  "depende_de": "Entra em vigor na data de sua publicação; restrições a exportações dependem de regulamento a ser definido pelo governo.",
+  "gerado_em": "2026-12-08T00:44:40Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

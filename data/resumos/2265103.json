@@ -1,0 +1,49 @@
+{
+ "id": 2265103,
+ "titulo": "Cria desconto extra na conta de luz para residências com paciente em internação domiciliar",
+ "tldr": [
+  "Famílias de baixa renda com paciente em internação domiciliar que usa aparelhos elétricos passam a ter desconto de 30% a 70% na energia consumida além da média anterior, pago pelo Fundo Social do Pré-Sal.",
+  "Famílias de até 4 salários mínimos com paciente em assistência ou internação domiciliar que dependa de equipamentos elétricos.",
+  "Tramita em conjunto com outra proposição na Comissão de Finanças e Tributação da Câmara, com último andamento em 02/08/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T04:39:12Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2265103",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1941133",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 12.212, de 2010",
+  "Lei nº 12.858, de 2013"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "bd66e300ca72b01b",
+ "hash_tramitacao": "1696fe0dfa72b7df",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Tarifa Social de Energia Elétrica dá desconto na conta de luz para famílias de baixa renda; parte do subsídio é paga pelos demais consumidores, e o Fundo Social do Pré-Sal financia programas de saúde com receitas do petróleo.",
+  "na_pratica": [
+   "Famílias com renda até 4 salários mínimos com paciente em internação ou assistência domiciliar que use aparelhos elétricos passam a ter desconto na conta de luz.",
+   "O desconto vai de 30% a 70% sobre o consumo que exceder a média dos 12 meses anteriores ao reconhecimento do direito.",
+   "O valor desse desconto extra passa a ser pago pelo Fundo Social do Pré-Sal, em vez de ser rateado entre os demais consumidores."
+  ],
+  "hoje": "A lei em vigor hoje já dá desconto na Tarifa Social para família com renda de até 3 salários mínimos e paciente que use aparelhos elétricos contínuos; o projeto amplia para 4 salários mínimos.",
+  "segundo_o_autor": "Segundo a justificação, a internação domiciliar traz benefícios ao paciente, mas o maior consumo de energia dos equipamentos pode comprometer a manutenção desse tratamento pelas famílias. O autor afirma que, para não aumentar o subsídio pago pelos demais consumidores de energia, o custeio do desconto adicional deve vir do Fundo Social do Pré-Sal, criado para financiar programas de saúde.",
+  "depende_de": "O valor do desconto adicional será custeado pelo Fundo Social do Pré-Sal, conforme indicado no texto.",
+  "gerado_em": "2026-12-08T04:39:12Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "id": 1194708,
+ "titulo": "Cria a portabilidade da conta de energia elétrica, ampliando por etapas quem pode escolher fornecedor",
+ "tldr": [
+  "O limite de carga para escolher fornecedor de energia cairia por etapas, de 1.000 kW em 2016 até incluir todos os consumidores em 2021. Novos contratos de compra de energia teriam cobrança separada por consumo e por demanda.",
+  "Todos os consumidores de energia elétrica e as concessionárias, permissionárias e autorizadas de distribuição.",
+  "Tramita em conjunto com o PL 2987/2015 na Comissão de Constituição e Justiça e de Cidadania da Câmara; último andamento em 24/11/2025, com relator designado para a proposição principal."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:10:59Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=1194708",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1315506",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.074, de 1995"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "2a083e62ba11d0b9",
+ "hash_tramitacao": "f86592f74b89d443",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O mercado livre de energia elétrica permite a consumidores com carga (consumo) acima de um limite escolher fornecedor; a lei atual fixa esse limite em 3.000 kW.",
+  "na_pratica": [
+   "O limite de carga para escolher fornecedor cairia a cada ano: 1.000 kW em 2016, 500 kW em 2017, consumidores em alta tensão em 2018, 300 kW em 2019 e 50 kW em 2020.",
+   "A partir de 2021, todos os consumidores, de qualquer carga, poderiam escolher livremente seu fornecedor de energia.",
+   "Novos contratos de compra de energia celebrados por quem optar pelo mercado livre teriam cobrança separada por consumo e por demanda."
+  ],
+  "hoje": "Hoje a lei permite a opção de fornecedor apenas a consumidores com carga igual ou superior a 3.000 kW, atendidos em qualquer tensão.",
+  "segundo_o_autor": "Segundo a justificação, a legislação atual mantém a maioria dos consumidores presos a um único fornecedor local, ao contrário do que ocorre em telecomunicações, onde a troca de operadora já é livre. O autor afirma que ampliar o mercado livre traria benefício de escolha a cerca de 6.500 consumidores e defende que a cobrança separada por demanda, já usada para grandes consumidores, torna o pagamento mais justo, citando o exemplo de duas casas que consomem a mesma energia total mas exigem capacidades diferentes da rede.",
+  "depende_de": "A lei entraria em vigor na data de publicação, com os novos limites de carga valendo progressivamente entre 2016 e 2021, conforme os prazos fixados no texto.",
+  "gerado_em": "2026-12-08T03:10:59Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

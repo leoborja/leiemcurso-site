@@ -1,0 +1,47 @@
+{
+ "id": 2080678,
+ "titulo": "Retira adicional de quebra de caixa do cálculo da contribuição previdenciária",
+ "tldr": [
+  "O valor pago a empregados que lidam com dinheiro, como caixas e cobradores, para cobrir diferenças de caixa, deixa de entrar na base de cálculo da contribuição previdenciária.",
+  "Empregados que recebem adicional de quebra de caixa, como caixas de loja e cobradores de ônibus, e seus empregadores.",
+  "Está na Comissão de Trabalho da Câmara desde 04/07/2024, após parecer favorável com substitutivo aprovado na Comissão de Previdência, Assistência Social, Infância, Adolescência e Família em 19/06/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T04:39:12Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2080678",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1446643",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.212, de 1991"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "0c99e8dc2f8f2db0",
+ "hash_tramitacao": "3e5d35ad8b421485",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A contribuição previdenciária é calculada sobre o salário de contribuição, que hoje inclui a totalidade dos rendimentos pagos ao empregado pelo trabalho.",
+  "na_pratica": [
+   "O valor recebido como adicional de quebra de caixa, pago por acordo coletivo ou por liberalidade do empregador, deixa de entrar no cálculo da contribuição previdenciária.",
+   "Empregadores que pagam esse adicional recolhem menos contribuição previdenciária sobre essa parcela do salário."
+  ],
+  "hoje": "Hoje a lei inclui na base de cálculo da contribuição previdenciária a totalidade dos rendimentos pagos ao empregado pelo trabalho, sem excluir o adicional de quebra de caixa.",
+  "segundo_o_autor": "Segundo a justificação, há divergência entre tribunais sobre a natureza do adicional de quebra de caixa: o autor cita que a Segunda Turma do Superior Tribunal de Justiça decidiu pela tributação da parcela, em sentido contrário à Primeira Turma, enquanto o Tribunal Superior do Trabalho entende que ela tem natureza salarial. Ele afirma que o projeto encerra essa indefinição, retirando a parcela da base de cálculo.",
+  "depende_de": "O texto entra em vigor na data de publicação e não depende de outra condição.",
+  "gerado_em": "2026-12-08T04:39:12Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

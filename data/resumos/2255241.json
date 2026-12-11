@@ -1,0 +1,49 @@
+{
+ "id": 2255241,
+ "titulo": "Obriga apps de mensagens a oferecer recursos contra clonagem de conta",
+ "tldr": [
+  "Aplicativos de troca de mensagens passariam a ter de oferecer recursos de segurança contra clonagem de conta, garantir sigilo das mensagens e monitorar envios em massa suspeitos.",
+  "Empresas que fornecem aplicativos de troca de mensagens e seus usuários.",
+  "Aprovado o parecer na Comissão de Comunicação em 08/10/2025, com apensação do PL 1177/2023; recebida pela Comissão de Constituição e Justiça e de Cidadania em 14/10/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:10:59Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2255241",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1904213",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 12.965, de 2014"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "bb915da41bd56f5c",
+ "hash_tramitacao": "5728dffc5a2870d8",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Marco Civil da Internet é a lei que define direitos e deveres para o uso da internet no Brasil, incluindo regras de privacidade e sigilo das comunicações dos provedores de aplicações.",
+  "na_pratica": [
+   "Provedores de aplicativos de mensagens pessoais passam a ter de oferecer recursos para impedir ou coibir a clonagem de conta e garantir o sigilo das mensagens.",
+   "Esses provedores devem informar de forma clara e de fácil acesso as configurações e procedimentos de segurança disponíveis ao usuário.",
+   "Os provedores devem manter procedimentos para identificar o envio de grandes volumes de mensagens a muitos destinatários e avisar o remetente sobre essa tentativa.",
+   "Um decreto vai regulamentar como serão apuradas infrações a essas obrigações."
+  ],
+  "hoje": "Hoje a lei já exige que provedores respeitem a privacidade e o sigilo das comunicações, mas não prevê especificamente recursos contra clonagem de conta nem monitoramento de envios em massa.",
+  "segundo_o_autor": "Segundo a justificação, há muitas reclamações de clonagem de contas de aplicativos de mensagens, inclusive de autoridades e personalidades públicas, levando ao envio de mensagens falsas que prejudicam sua imagem. A autora afirma que o mecanismo de clonagem costuma ser simples, dependendo de uma distração do usuário, e que caberia às empresas identificar e corrigir essas brechas de segurança antes de lançar o produto.",
+  "depende_de": "O texto entra em vigor na data de publicação e prevê que um decreto regulamente o procedimento de apuração de infrações.",
+  "gerado_em": "2026-12-08T03:10:59Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

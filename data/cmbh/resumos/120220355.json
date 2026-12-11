@@ -1,0 +1,42 @@
+{
+ "id": 120220355,
+ "titulo": "Muda a base de cálculo do ITBI em Belo Horizonte para o valor declarado pelo comprador do imóvel",
+ "tldr": [
+  "No texto original, o ITBI, imposto pago na compra de imóveis, passa a ser calculado sobre o valor declarado na compra, e não sobre avaliação da Prefeitura. Esse valor só pode ser revisto em processo administrativo próprio.",
+  "Pessoas e empresas que compram imóveis em Belo Horizonte, inclusive imóveis em construção, e a Prefeitura, que cobra o imposto.",
+  "Virou a Lei 11.530/2023, publicada em 29/06/2023. O texto aprovado foi um substitutivo, ou seja, uma versão alternativa, aprovado no Plenário em 2º turno em 15/05/2023, e pode diferir do original."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T22:20:10Z",
+ "revisado": false,
+ "url_fonte": "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-proposicoes/projeto-de-lei/355/2022",
+ "url_inteiro_teor": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoVinculado?idDocumento=2c907f7680d51c92018125926a424545",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "6cab710d78fcd7ec",
+ "hash_tramitacao": "6ce506c48c4020a1",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "O ITBI é o imposto municipal pago por quem compra um imóvel em Belo Horizonte, cobrado pela prefeitura sobre o valor da compra.",
+  "na_pratica": [
+   "Quem compra imóvel passa a pagar o ITBI sobre o valor declarado no documento de compra, no momento da transmissão.",
+   "Presume-se que o valor declarado é o de mercado, e a prefeitura só pode contestá-lo abrindo processo administrativo próprio.",
+   "Na compra de imóvel em construção ou na planta, o imposto segue os mesmos critérios, e deixa de valer a exigência de reconhecimento de firma prevista na lei."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a lei atual permite que a prefeitura fixe o valor do imposto com base no próprio cadastro imobiliário, de forma unilateral, o que o autor considera ilegal. Segundo ele, usar o valor declarado pelo comprador, que só pode ser contestado em processo próprio, corrige isso. O autor cita decisão do Superior Tribunal de Justiça de 24 de fevereiro de 2022 segundo a qual a base do ITBI é o valor de mercado informado pelo comprador.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-04T22:23:11Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "id": 2229202,
+ "titulo": "Cria cadastro nacional de veículos apreendidos consultável pela internet",
+ "tldr": [
+  "Obriga os órgãos de trânsito a criar e manter um cadastro único com dados de veículos apreendidos, furtados ou roubados recuperados, aberto à consulta pública pela internet.",
+  "Órgãos e entidades do Sistema Nacional de Trânsito e proprietários de veículos apreendidos, furtados ou roubados.",
+  "Parecer pela aprovação de substitutivo aprovado na Comissão de Segurança Pública e Combate ao Crime Organizado; recebida na Comissão de Finanças e Tributação em 05/06/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T04:48:41Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2229202",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1832600",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.503, de 1997"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "bba61cf62b1c97c2",
+ "hash_tramitacao": "2c53c7457ae68689",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Código de Trânsito Brasileiro já organiza o Sistema Nacional de Trânsito, formado pelos órgãos federais, estaduais e municipais responsáveis por fiscalização e registro de veículos.",
+  "na_pratica": [
+   "Órgãos e entidades de trânsito devem criar e manter atualizado um Cadastro Nacional Único de Veículos Apreendidos, com regras definidas pelo Conselho Nacional de Trânsito.",
+   "O cadastro deve conter dados como Renavam, placa, chassi, modelo, ano e cor do veículo.",
+   "Qualquer cidadão poderá consultar o cadastro por meio eletrônico.",
+   "Veículos furtados ou roubados recuperados pela polícia e veículos apreendidos em fiscalização de trânsito devem ser incluídos no cadastro."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o sistema de gerenciamento de veículos apreendidos é falho, e o veículo muitas vezes fica em local diferente do proprietário, que não consegue localizá-lo. O autor cita que, segundo dados oficiais, o roubo de veículos caiu de 66.477 casos em 2018 para 46.844 em 2019 no mesmo período, mas as taxas continuam altas.",
+  "depende_de": "O texto entra em vigor noventa dias depois de publicado.",
+  "gerado_em": "2026-12-08T04:48:41Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

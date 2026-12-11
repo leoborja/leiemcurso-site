@@ -1,0 +1,48 @@
+{
+ "id": 2372725,
+ "titulo": "Cria prontuário único ligado ao CPF, compartilhado entre o SUS e a rede privada de saúde",
+ "tldr": [
+  "Hospitais, clínicas e laboratórios públicos e privados passam a registrar as informações de saúde de cada pessoa pelo CPF e a compartilhá-las com o SUS, respeitando a lei de proteção de dados.",
+  "Todos os estabelecimentos de saúde do SUS e da rede privada e os pacientes atendidos por eles.",
+  "Tramita junto com outro projeto, com urgência aprovada no Plenário da Câmara em 02/12/2026. A relatoria foi designada em 04/12/2026. O autor pediu para separar o projeto."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-08T17:56:44Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2372725",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2296964",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.080, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "9a307d3e76cbe848",
+ "hash_tramitacao": "e5f21a628e26cfc6",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O prontuário é o registro dos atendimentos, exames e tratamentos de um paciente. O CPF é o número de cadastro de cada pessoa na Receita Federal.",
+  "na_pratica": [
+   "Estabelecimentos de saúde públicos e privados devem guardar as informações de cada paciente pelo número do CPF.",
+   "Os bancos de dados privados devem conversar com os do SUS, conforme regras do Ministério da Saúde.",
+   "Quem registra informações em papel deve enviar ao SUS os documentos digitalizados."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, um prontuário único melhora as informações sobre saúde e doença da população. O autor dá o exemplo de um paciente que faz tomografia em Curitiba e é atendido em Fortaleza dias depois: o médico veria o exame e evitaria repeti-lo. Ele afirma que o Ministério da Saúde trabalha desde 2022 com o open health, plataforma que permitirá um prontuário único.",
+  "depende_de": "Entra em vigor cento e oitenta dias após a publicação; a integração dos bancos de dados depende de regulamentação do Ministério da Saúde.",
+  "gerado_em": "2026-12-08T17:56:44Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "id": 2268721,
+ "titulo": "Inclui medicamentos psiquiátricos na lista de remédios distribuídos de graça pelo SUS",
+ "tldr": [
+  "Medicamentos que tratam ou reduzem efeitos de doenças psiquiátricas, quando atestados por médico do SUS, passam a entrar na Relação Nacional de Medicamentos e ser fornecidos gratuitamente.",
+  "Pessoas atendidas pelo Sistema Único de Saúde (SUS) com diagnóstico de doenças psiquiátricas atestado por médico do SUS.",
+  "Aguarda parecer na Comissão de Saúde da Câmara desde 29/05/2025, após abertura e encerramento de prazo para emendas sem apresentação de emendas."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:27:48Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2268721",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1959725",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "1eeff1413e63f7be",
+ "hash_tramitacao": "f57c157971df3b0e",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Relação Nacional de Medicamentos (Rename) é a lista de remédios que o SUS se compromete a fornecer gratuitamente à população.",
+  "na_pratica": [
+   "Medicamentos para doenças psiquiátricas atestadas por médico do SUS passam a integrar a Relação Nacional de Medicamentos.",
+   "Esses medicamentos devem ser fornecidos de graça às pessoas atendidas pelo SUS.",
+   "A disponibilização fica restrita a pessoas físicas, limitada ao estoque da farmácia responsável ou a critério médico."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, pessoas com transtornos psiquiátricos precisam de tratamento prolongado e o custo dos medicamentos é alto, o que compromete a continuidade do tratamento. O autor afirma que incluir esses remédios na Relação Nacional de Medicamentos dá mais segurança a quem precisa amenizar ou curar distúrbios como depressão e síndrome do pânico.",
+  "depende_de": "O texto diz que entra em vigor na data de publicação, sem previsão de regulamentação adicional.",
+  "gerado_em": "2026-12-08T03:27:48Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

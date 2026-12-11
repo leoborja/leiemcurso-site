@@ -1,0 +1,44 @@
+{
+ "id": 2307976,
+ "titulo": "Proíbe bancos de debitar conta sem autorização específica para cada dívida",
+ "tldr": [
+  "Bancos deixam de poder usar autorizações genéricas para debitar contas de clientes; cada débito passa a exigir autorização específica, por escrito ou meio eletrônico.",
+  "Instituições financeiras e titulares de contas de depósito e conta-salário.",
+  "Aguarda deliberação na Comissão de Defesa do Consumidor da Câmara, com parecer do relator pela aprovação com substitutivo apresentado em 03/11/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:03:49Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2307976",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2108782",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "1d0b32524355a326",
+ "hash_tramitacao": "c732993eb0b84bf0",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Hoje, segundo a justificação, contratos bancários costumam incluir cláusula que autoriza o banco a debitar a conta do cliente para cobrir dívidas, de forma genérica e para débitos futuros indeterminados.",
+  "na_pratica": [
+   "Instituições financeiras ficam proibidas de debitar conta de depósito ou conta-salário sem autorização prévia do cliente para aquele débito específico.",
+   "A autorização deve ser dada por escrito ou meio eletrônico, de forma individualizada para cada débito.",
+   "Fica nula a autorização genérica, para débito indeterminado, e a autorização com prazo de validade."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, os contratos bancários hoje incluem cláusula de autorização genérica para débitos futuros, o que permite ao banco debitar valores diversos sem possibilidade de contestação prévia pelo cliente, por vezes deixando a conta deficitária e gerando novas dívidas. O autor afirma que, embora o Superior Tribunal de Justiça já tenha considerado essa cláusula válida, ela traz ônus para o consumidor, e que exigir autorização específica para cada débito dá equilíbrio na relação entre bancos e clientes.",
+  "depende_de": "O texto entra em vigor na data de publicação e não depende de regulamentação ou gasto público.",
+  "gerado_em": "2026-12-08T02:03:49Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

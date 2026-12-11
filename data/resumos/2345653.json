@@ -1,0 +1,42 @@
+{
+ "id": 2345653,
+ "titulo": "Cria cadastro nacional público de pesquisas com remédios experimentais contra o câncer",
+ "tldr": [
+  "O cadastro passa a divulgar todas as pesquisas abertas com remédios experimentais contra o câncer aprovadas pelas regras de ética. Os ministérios da Saúde e da Ciência e Tecnologia organizam os dados.",
+  "Pacientes com câncer, profissionais de saúde, centrais estaduais de regulação de consultas e os ministérios da Saúde e da Ciência e Tecnologia.",
+  "Aprovado nas comissões da Câmara, com redação final aprovada em 12/08/2026. Foi enviado ao Senado em 20/10/2026, onde aguarda análise."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T20:00:38Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2345653",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2230809",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "78b891b75c30d720",
+ "hash_tramitacao": "ee923242b8d3d758",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "Drogas experimentais são remédios contra o câncer ainda em fase de pesquisa, testados em pacientes que se encaixam nas regras de cada estudo, chamado de protocolo.",
+  "na_pratica": [
+   "O governo federal passa a manter um cadastro nacional que divulga todos os estudos abertos com drogas experimentais contra o câncer aprovados pelas regras de ética em pesquisa.",
+   "O público, os profissionais de saúde cadastrados e as centrais estaduais que marcam consultas passam a ter acesso a essas informações.",
+   "Os Ministérios da Saúde e da Ciência e Tecnologia, ou um órgão indicado por eles, organizam os dados."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, pacientes e médicos têm dificuldade de saber quais estudos com remédios novos contra o câncer estão abertos. O autor afirma que uma central única desses estudos permite que médicos achem o tratamento mais adequado a cada tipo de câncer. Ele diz que o cadastro não gera custo porque usaria estruturas já existentes, e cita que no Brasil morrem cerca de 225.000 pessoas por ano em decorrência da doença.",
+  "depende_de": "Entra em vigor 45 dias depois de publicada; o texto não indica a fonte dos recursos para manter o cadastro.",
+  "gerado_em": "2026-12-04T20:04:04Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

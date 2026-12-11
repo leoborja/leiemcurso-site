@@ -1,0 +1,45 @@
+{
+ "id": 533528,
+ "titulo": "Define que imóvel rural em área de calamidade decretada no ano anterior conta como área usada para o ITR",
+ "tldr": [
+  "A área de imóveis rurais situados em local de calamidade pública com perda de safra ou destruição de pasto passa a contar como efetivamente usada no ITR, se a calamidade foi decretada no ano anterior ao do imposto.",
+  "Donos de imóveis rurais em áreas atingidas por calamidade pública decretada pelo poder público.",
+  "Virou a Lei 15.574/2026, publicada no Diário Oficial em 08/12/2026, depois de aprovada na Comissão de Constituição e Justiça da Câmara em 16/06/2026. O projeto veio do Senado."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-08T16:55:33Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=533528",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=956895",
+ "inteiro_teor": "completo",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/L15574.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "3187e9593c0b175a",
+ "hash_tramitacao": "dc2b1c364cdf68aa",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O ITR é o imposto federal pago por quem tem imóvel rural. Para calcular o valor, a lei considera quanto da área do imóvel é efetivamente usada.",
+  "na_pratica": [
+   "Donos de imóveis rurais em área de calamidade pública com frustração de safra ou destruição de pastagens têm essa área tratada como efetivamente utilizada no cálculo do ITR.",
+   "A regra vale quando a calamidade tiver sido decretada pelo poder público no ano anterior ao do fato que gera o imposto.",
+   "O dono precisa comprovar que o imóvel fica na área atingida pela calamidade."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "",
+  "depende_de": "A lei entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-08T16:55:32Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "id": 2200409,
+ "titulo": "Cria carteira de vacinação digital para usuários do SUS",
+ "tldr": [
+  "Cria um banco de dados eletrônico com o histórico de vacinas de usuários do SUS, registrando local, lote, fabricante e data de cada vacina.",
+  "Usuários da rede pública de saúde.",
+  "Tramita em conjunto com outro projeto no Plenário da Câmara, em regime de urgência, com último andamento em 04/12/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T01:26:25Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2200409",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1742165",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "1157c480e7b13deb",
+ "hash_tramitacao": "3d29970fa0d17cc6",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "",
+  "na_pratica": [
+   "Usuários do SUS passam a ter seus registros vacinais armazenados em um banco de dados eletrônico.",
+   "O sistema deve registrar local, lote, fabricante e data de cada vacina aplicada.",
+   "O Poder Executivo federal pode firmar convênios com estados e municípios para coletar essas informações."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a carteira digital ajudaria tanto o usuário do SUS a guardar o histórico de vacinas quanto o poder público a planejar políticas de saúde, como calcular a cobertura vacinal e evitar estoques insuficientes ou excessivos. O autor afirma que a medida reduziria a burocracia da vacinação na rede pública.",
+  "depende_de": "A lei pode ser regulamentada para garantir sua execução e entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-08T01:26:25Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

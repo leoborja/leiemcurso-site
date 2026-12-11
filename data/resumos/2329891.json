@@ -1,0 +1,44 @@
+{
+ "id": 2329891,
+ "titulo": "Permite que médico residente divida suas férias em períodos menores",
+ "tldr": [
+  "Médicos residentes passam a poder fracionar o período de férias anual em partes de, no mínimo, 10 dias cada, em vez de tirar tudo de uma vez.",
+  "Médicos residentes e as instituições que oferecem programas de residência médica.",
+  "Transformada na Lei Ordinária 15400/2026, publicada no Diário Oficial da União em 06/05/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T00:44:40Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2329891",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2190373",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "bf5e9e6f72c380ec",
+ "hash_tramitacao": "37f35e0eb14b6804",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A residência médica é um programa de pós-graduação para médicos, regulado por lei federal, que já prevê período de férias para o residente.",
+  "na_pratica": [
+   "O médico residente pode pedir para dividir suas férias em períodos de no mínimo 10 dias cada.",
+   "As instituições de residência médica devem permitir esse fracionamento, conforme regulamento a ser definido.",
+   "O pedido de fracionamento parte do próprio médico residente, não é automático."
+  ],
+  "hoje": "A lei da residência médica garantia o período de férias, mas não previa a possibilidade de dividi-lo em partes.",
+  "segundo_o_autor": "Segundo a justificação, a residência médica envolve até sessenta horas semanais de trabalho supervisionado, somadas aos estudos, o que exige períodos de descanso. A autora afirma que a lei da residência médica não permite o fracionamento das férias de trinta dias, direito que já existe para quase todas as categorias profissionais. Ela argumenta que o projeto estende esse direito aos médicos residentes.",
+  "depende_de": "Entra em vigor depois de cento e oitenta dias de publicada.",
+  "gerado_em": "2026-12-08T00:44:40Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,51 @@
+{
+ "id": 2329930,
+ "titulo": "Muda a contagem de prazos processuais quando o sistema eletrônico dos tribunais fica indisponível",
+ "tldr": [
+  "Define que indisponibilidade do sistema eletrônico por mais de sessenta minutos prorroga o prazo que vence no dia, e falhas maiores suspendem o prazo até ser restituído depois.",
+  "Advogados, partes em processos judiciais e os tribunais que mantêm sistemas de processo eletrônico.",
+  "Aguarda devolução de relator que deixou a Comissão de Constituição e Justiça da Câmara; último andamento em 23/04/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:31:05Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2329930",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2190460",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 11.419, de 2006",
+  "Lei nº 13.105, de 2015",
+  "Decreto-Lei nº 3.689, de 1941"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "2d2e8f4bf6a1e1dc",
+ "hash_tramitacao": "fe82970cf7262dd6",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Processos judiciais eletrônicos dependem dos sistemas dos tribunais; quando esses sistemas falham, as regras hoje preveem apenas prorrogação genérica do prazo até a resolução do problema.",
+  "na_pratica": [
+   "Se o sistema do Poder Judiciário ficar indisponível por mais de sessenta minutos num mesmo dia, o prazo que vence naquele dia é prorrogado automaticamente para o próximo dia útil.",
+   "Se a indisponibilidade durar mais de um dia, ou mais de quatro horas num mesmo dia, o prazo fica suspenso nos dias afetados e devolvido integralmente depois.",
+   "O usuário pode comprovar a indisponibilidade por qualquer meio hábil que identifique a falha, o dia e o horário.",
+   "Tribunais passam a ter de criar comissão permanente com representantes do Judiciário e da Ordem dos Advogados do Brasil para aprimorar os sistemas."
+  ],
+  "hoje": "Hoje a lei já prevê prorrogação automática do prazo quando o sistema fica indisponível por motivo técnico, mas sem definir duração mínima da falha nem regra de suspensão para falhas mais longas.",
+  "segundo_o_autor": "Segundo a justificação, a redação atual da lei não devolve adequadamente o prazo perdido quando há problema técnico persistente, o que causou prejuízo a advogados, como ocorreu no Tribunal de Justiça do Rio de Janeiro. O autor afirma que a proposta, apresentada pela Ordem dos Advogados do Brasil do Rio de Janeiro, cria regras mais claras de suspensão e prorrogação de prazos. Ele cita que parte do tema já foi regulamentada pelo CNJ, na Resolução nº 185, de 2013.",
+  "depende_de": "O texto entra em vigor na data de sua publicação e não depende de regulamentação adicional, já que prevê que a prorrogação e a restituição serão feitas automaticamente pelo sistema.",
+  "gerado_em": "2026-12-08T02:31:05Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

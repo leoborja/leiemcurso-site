@@ -1,0 +1,43 @@
+{
+ "id": 1201502116,
+ "titulo": "Cria política estadual que dá créditos a quem pede nota fiscal nas compras em Minas Gerais",
+ "tldr": [
+  "O texto original devolve ao comprador créditos de até 30% do ICMS pago pela loja. Esses créditos podem abater o IPVA, ser transferidos ou depositados em conta. Também prevê sorteios e multa para quem não emitir nota.",
+  "Consumidores e empresas que compram em Minas, lojas e prestadores de serviço que pagam ICMS, entidades de assistência social e a Secretaria de Fazenda.",
+  "Tramitou junto com outro projeto sobre o mesmo tema. Virou a Lei 24.756/2024, sancionada em 27/05/2024. A versão aprovada foi um substitutivo, com um artigo rejeitado no 2º turno."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T21:44:35Z",
+ "revisado": false,
+ "url_fonte": "https://www.almg.gov.br/projetos-de-lei/PL/2116/2015",
+ "url_inteiro_teor": "https://www.almg.gov.br/atividade-parlamentar/projetos-de-lei/texto/?tipo=PL&num=2116&ano=2015",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "3ab9e4da190c2078",
+ "hash_tramitacao": "572705a2dd6d3bdf",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "O ICMS é o imposto estadual cobrado sobre a venda de mercadorias e alguns serviços, como transporte entre cidades e estados. O texto cria uma política que devolve parte desse imposto a quem pede nota fiscal.",
+  "na_pratica": [
+   "Quem compra de loja mineira contribuinte do ICMS e recebe nota fiscal eletrônica ganha créditos de até 30% do ICMS pago pela loja, proporcionais à compra.",
+   "O comprador pode usar os créditos para abater o IPVA do ano seguinte, transferi-los ou pedir depósito em conta a partir de R$25,00; créditos não usados em cinco anos são cancelados.",
+   "O fornecedor que não emitir ou não entregar nota fiscal paga multa de R$500,00 por documento, atualizada pela Ufemg.",
+   "A Secretaria de Fazenda pode criar sorteio de prêmios e permitir que entidades de assistência social recebam os créditos de notas sem nome do consumidor."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o texto repete proposta apresentada em São Paulo e tem como objetivo estimular o consumidor a exigir a nota fiscal na hora da compra. O autor afirma que, com os créditos, a população passa a agir como fiscal e a arrecadação do Estado aumenta. Segundo ele, a medida também reduz a concorrência desleal entre quem paga o imposto e quem sonega.",
+  "depende_de": "Entra em vigor na publicação, mas o uso dos créditos segue forma e condições do Poder Executivo, e a Secretaria de Fazenda pode fixar cronograma; os créditos saem da receita do ICMS.",
+  "gerado_em": "2026-12-04T21:47:10Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

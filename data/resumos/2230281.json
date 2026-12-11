@@ -1,0 +1,45 @@
+{
+ "id": 2230281,
+ "titulo": "Cria inventário nacional para registrar substâncias químicas produzidas ou importadas no Brasil",
+ "tldr": [
+  "Fabricantes, exportadores e importadores de substâncias químicas perigosas passam a ter de registrar informações sobre essas substâncias em um inventário público administrado pelo poder público.",
+  "Fabricantes, exportadores e importadores de substâncias químicas no Brasil.",
+  "Foi sancionada e transformada na Lei Ordinária 15022/2024, publicada no Diário Oficial em 14/11/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T00:44:40Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2230281",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1836193",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "ce2b5cebc9b490ef",
+ "hash_tramitacao": "d4179843b7d7fcbc",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O texto cria um cadastro público, mantido pelo poder público, com dados sobre substâncias químicas perigosas usadas ou produzidas no país. As informações são abertas à população, com poucas exceções.",
+  "na_pratica": [
+   "Fabricantes, exportadores e importadores de substâncias químicas que atinjam uma tonelada ou mais por ano devem registrá-las no inventário.",
+   "As empresas devem informar dados de identificação, quantidade produzida ou importada, uso recomendado e avaliação de riscos da substância.",
+   "Quem deixar de registrar, atualizar ou prestar informação falsa fica sujeito a sanções administrativas.",
+   "O poder público tem até 3 anos após a publicação da lei para adequar os sistemas e implementar o inventário."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o Brasil não tem hoje um mecanismo que reúna informações sobre o risco das substâncias químicas usadas no país, apesar de existirem registros isolados. O autor afirma que outros países, como Japão, Canadá e México, já têm inventários desse tipo. Ele argumenta que o texto ajuda a prevenir riscos à saúde e ao meio ambiente e melhora a posição do Brasil como exportador de produtos químicos.",
+  "depende_de": "O poder público tem até 180 dias para regulamentar a lei e até 3 anos para adequar os sistemas informáticos necessários ao inventário.",
+  "gerado_em": "2026-12-08T00:44:40Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

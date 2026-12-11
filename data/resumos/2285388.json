@@ -1,0 +1,48 @@
+{
+ "id": 2285388,
+ "titulo": "Condiciona repasses do SUS ao envio de dados detalhados sobre atendimentos, com nome e CPF do paciente",
+ "tldr": [
+  "A lei que trata dos repasses automáticos do SUS a municípios, estados e Distrito Federal passa a exigir que esses entes enviem ao Ministério da Saúde, a cada dois meses, dados detalhados de consultas, exames e medicamentos prescritos, com nome e CPF do usuário.",
+  "Secretarias municipais e estaduais de saúde e o Ministério da Saúde.",
+  "Pronta para pauta na Comissão de Saúde da Câmara. Parecer do relator, com substitutivo, aprovando este e outro projeto apensado, apresentado em 09/12/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T04:13:21Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2285388",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2021222",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.080, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "0c3cdb7745058c43",
+ "hash_tramitacao": "07ff91b562103c5d",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A lei que organiza o financiamento do SUS prevê repasse automático e regular de recursos federais a estados e municípios. O projeto condiciona esse repasse ao envio periódico de dados sobre os atendimentos prestados.",
+  "na_pratica": [
+   "Municípios, estados e o Distrito Federal passam a ter de enviar ao Ministério da Saúde, a cada dois meses, dados sobre consultas, exames e medicamentos prescritos, inclusive por decisão judicial.",
+   "Esses dados devem identificar o usuário do SUS por nome e CPF, além da data do atendimento.",
+   "O repasse automático de recursos federais do SUS fica condicionado ao envio regular desses dados."
+  ],
+  "hoje": "A lei em vigor prevê o repasse automático de recursos aos entes federados, conforme critérios como perfil demográfico e epidemiológico, sem exigir envio periódico de dados identificados sobre consultas, exames e medicamentos.",
+  "segundo_o_autor": "Segundo a justificação, a medida melhora as informações referentes aos gastos em saúde pública ao permitir o cruzamento de dados para evitar duplicidade de exames, consultas e medicamentos. O autor afirma que isso otimiza os recursos do SUS, com foco na gestão e na ampliação da oferta de serviços à população.",
+  "depende_de": "O texto não indica prazo de entrada em vigor diferente da publicação nem fonte adicional de recursos.",
+  "gerado_em": "2026-12-08T04:13:21Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

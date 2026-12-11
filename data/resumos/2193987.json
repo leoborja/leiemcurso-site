@@ -1,0 +1,51 @@
+{
+ "id": 2193987,
+ "titulo": "Cria fundo federal para financiar creches com dinheiro de multas e bens apreendidos",
+ "tldr": [
+  "O projeto cria o Fundo para Expansão da Educação Infantil, destinado a comprar terrenos e construir ou reformar creches, usando dinheiro de multas de empresas e de bens apreendidos em investigações.",
+  "Municípios que recebem creches construídas pelo fundo e o Fundo Nacional de Desenvolvimento da Educação, que administraria os recursos.",
+  "Aguarda parecer na Comissão de Finanças e Tributação da Câmara desde 26/08/2024, quando foi juntada resposta do Ministério da Educação a um requerimento de informação."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T04:39:12Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2193987",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1718927",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 12.846, de 2013",
+  "Lei nº 9.613, de 1998",
+  "Lei nº 12.683, de 2012"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "dffbed73f2aa6853",
+ "hash_tramitacao": "8d04d2bd0201ce16",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Plano Nacional de Educação prevê metas de atendimento em creches e pré-escolas; segundo o autor, dinheiro de multas contra corrupção e lavagem de dinheiro poderia financiar essas creches.",
+  "na_pratica": [
+   "O fundo criado só pode ser usado para comprar imóveis e terrenos, reformar prédios e construir creches, nunca para outras despesas.",
+   "Imóveis comprados com dinheiro do fundo ficam de propriedade do fundo e só passam ao município quando a creche começar a funcionar.",
+   "Até 2% do valor de cada projeto financiado pode ser usado para monitorar e fiscalizar as obras.",
+   "Um comitê com representantes do governo federal, Judiciário, Ministério Público, Defensoria e órgãos de controle define as regras de uso do dinheiro, administrado pelo Fundo Nacional de Desenvolvimento da Educação."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o Brasil está distante de cumprir a meta do Plano Nacional de Educação de atender 50% das crianças de até 3 anos em creches até 2024, e os recursos federais para construção de creches caíram 29% entre 2016 e 2017. O autor afirma que usar dinheiro de multas contra corrupção e lavagem de dinheiro, incluindo valores de um acordo da Petrobras com autoridades americanas, financiaria a expansão das creches. Ele cita estudo segundo o qual cada dólar investido na primeira infância gera retorno de 7 dólares para a sociedade.",
+  "depende_de": "O texto diz que os recursos do fundo vêm de multas da lei anticorrupção e de bens apreendidos em casos de lavagem de dinheiro, incluindo valores de um acordo da Petrobras, e não podem ser usados para outro fim.",
+  "gerado_em": "2026-12-08T04:39:12Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

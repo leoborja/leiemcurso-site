@@ -1,0 +1,43 @@
+{
+ "id": 1202605367,
+ "titulo": "Cria programa que avisa os pais quando o aluno entra ou sai da escola estadual ou falta à aula",
+ "tldr": [
+  "As escolas estaduais podem usar reconhecimento facial, biometria ou cartão para registrar entrada e saída de alunos, com aviso automático aos responsáveis. Os dados seguem a Lei Geral de Proteção de Dados.",
+  "Alunos da rede pública estadual, seus pais ou responsáveis e as escolas estaduais.",
+  "Aprovado em 1º turno no Plenário em 14/10/2026 por 41 votos a 0, na forma do Substitutivo 2. Em 25/11/2026, a Comissão de Educação aprovou parecer de 2º turno com novo substitutivo. Está pronto para votação em 2º turno."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T21:06:09Z",
+ "revisado": false,
+ "url_fonte": "https://www.almg.gov.br/projetos-de-lei/PL/5367/2026",
+ "url_inteiro_teor": "https://www.almg.gov.br/atividade-parlamentar/projetos-de-lei/texto/?tipo=PL&num=5367&ano=2026",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "5277591c1426c426",
+ "hash_tramitacao": "e6ede5c49f69690d",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "O programa trata do controle da presença de alunos na rede pública estadual de ensino de Minas Gerais, com registro eletrônico de entrada e saída e aviso aos pais ou responsáveis.",
+  "na_pratica": [
+   "Escolas estaduais podem passar a registrar entrada e saída dos alunos por reconhecimento facial, biometria digital, cartões eletrônicos ou meio equivalente.",
+   "Pais e responsáveis passam a receber avisos automáticos, de preferência digitais, com horário de entrada, de saída e faltas sem justificativa.",
+   "Os dados coletados só podem ser usados para fins educacionais e de segurança, ficando proibidos o uso comercial e o compartilhamento indevido.",
+   "A implantação pode começar por projetos-piloto em escolas escolhidas e se ampliar aos poucos, com parcerias com municípios e instituições públicas ou privadas."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, faltam meios de acompanhar a frequência escolar, e muitos pais nem sabem na hora que os filhos não chegaram à escola, o que agrava a evasão. O autor afirma que a comunicação em tempo real entre escola e família enfrenta esse problema. Ele cita experiências em municípios brasileiros que, segundo ele, reduziram a evasão, e diz que a implantação gradual permite avaliar resultados antes de ampliar.",
+  "depende_de": "Entra em vigor na publicação; o Poder Executivo pode regulamentar, e os gastos sairão do orçamento próprio, que pode ser suplementado.",
+  "gerado_em": "2026-12-04T21:09:07Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

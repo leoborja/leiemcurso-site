@@ -1,0 +1,49 @@
+{
+ "id": 2596615,
+ "titulo": "Muda as regras do seguro rural e do programa federal que paga parte desse seguro",
+ "tldr": [
+  "Cria prazos para as seguradoras analisarem e pagarem perdas no campo, torna obrigatória a despesa federal com a ajuda para pagar o seguro e muda regras do fundo que cobre riscos extras do seguro rural.",
+  "Produtores rurais, seguradoras e cooperativas de seguros, bancos que dão crédito rural e o Ministério da Agricultura e Pecuária.",
+  "Virou a Lei 15.526/2026, publicada em 30/09/2026 com veto parcial. A Câmara aprovou um texto substitutivo em 27/05/2026, e o texto voltou ao Senado."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "justificacao_senado",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T20:05:35Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2596615",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3067644",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei Complementar nº 137, de 2010",
+  "Lei nº 10.823, de 2003"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "1db4e188f712b89c",
+ "hash_tramitacao": "e1bd19e035ff6a32",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "O seguro rural cobre perdas de produtores com clima, pragas e doenças. A União paga parte do valor do seguro por meio de um programa do Ministério da Agricultura e Pecuária, e existe uma lei que permite criar um fundo para cobrir perdas acima do normal.",
+  "na_pratica": [
+   "As seguradoras passam a ter de prever no contrato uma lista objetiva de documentos e prazo de 15 dias para avaliar perdas que não dependem da colheita.",
+   "As seguradoras têm até 30 dias para pagar a indenização, contados da entrega dos documentos ou da vistoria, o que ocorrer por último.",
+   "O dinheiro que a União paga para baratear o seguro passa a ser gasto obrigatório e não pode ser bloqueado no orçamento.",
+   "Os produtores que pedirem essa ajuda devem fornecer dados da atividade. As seguradoras devem entrar no fundo de perdas acima do normal, quando ele funcionar."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a agricultura sofre com perdas por clima e pragas, como a seca e as enchentes no Sul. O autor afirma que pagar parte do seguro do produtor custa menos ao governo que o seguro estatal do crédito rural, e cita que esse modelo foi \"mais de 11 vezes eficiente do ponto de vista orçamentário\". Segundo ele, o fundo previsto desde 2010 para cobrir perdas acima do normal precisa de ajustes na lei para funcionar.",
+  "depende_de": "Vale desde a publicação, mas várias regras dependem de regulamento do Poder Executivo e do comitê gestor do seguro rural. Virou a Lei 15.526/2026, com vetos parciais.",
+  "gerado_em": "2026-12-04T20:09:00Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

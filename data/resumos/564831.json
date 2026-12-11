@@ -1,0 +1,50 @@
+{
+ "id": 564831,
+ "titulo": "Obriga notas fiscais a mostrar o valor de cada imposto cobrado no preço",
+ "tldr": [
+  "Empresas passam a ter de destacar na nota fiscal o valor líquido do produto e, separado, o valor de cada imposto (como ICMS, IPI, ISS) embutido no preço.",
+  "Empresas que vendem produtos ou serviços a consumidores, exceto microempresas de receita anual baixa e microempreendedores individuais.",
+  "Aguarda designação de relator na Comissão de Finanças e Tributação da Câmara desde 19/03/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T01:14:21Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=564831",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1057789",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Constituição Federal",
+  "Lei nº 8.078, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "683ddd92a1e4d40d",
+ "hash_tramitacao": "88697683a9ab8764",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Impostos como ICMS, IPI e ISS já estão incluídos no preço final de produtos e serviços, sem aparecer separados na nota fiscal entregue ao consumidor.",
+  "na_pratica": [
+   "Empresas vendedoras deverão informar na nota ou cupom fiscal o valor sem impostos, seguido do valor de cada imposto destacado e visível.",
+   "A obrigação vale para Imposto de Importação, IPI, Cide-Combustíveis, ICMS e ISS.",
+   "Microempresas de receita anual baixa e microempreendedores individuais ficam dispensados da obrigação.",
+   "Quem descumprir a obrigação fica sujeito às sanções do Código de Defesa do Consumidor, como multa."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "",
+  "depende_de": "O texto entra em vigor um ano após a publicação oficial.",
+  "gerado_em": "2026-12-08T01:14:21Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

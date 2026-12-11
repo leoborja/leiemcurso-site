@@ -1,0 +1,50 @@
+{
+ "id": 2345468,
+ "titulo": "Cria novas regras de preços de transferência para calcular impostos de empresas com negócios no exterior",
+ "tldr": [
+  "Empresas brasileiras que fazem transações com partes relacionadas no exterior passam a seguir um novo método, alinhado a padrões internacionais, para calcular a base de cálculo do IRPJ e da CSLL.",
+  "Pessoas jurídicas domiciliadas no Brasil que realizam transações controladas com partes relacionadas no exterior.",
+  "Foi sancionada e transformada na Lei 14.596/2023, conforme comunicação recebida pela Câmara em 20/06/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T00:50:51Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2345468",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2479813",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 9.430, de 1996",
+  "Lei nº 4.506, de 1964"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "fd97efc2c5b85d14",
+ "hash_tramitacao": "da1aa960f7dbf957",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Preço de transferência é a regra usada para calcular o imposto de renda e a contribuição social de empresas que fazem negócios com outra empresa do mesmo grupo no exterior, para evitar que o preço seja manipulado para pagar menos imposto no Brasil.",
+  "na_pratica": [
+   "Empresas com transações com partes relacionadas no exterior devem calcular preços e condições como se a transação fosse entre partes independentes (princípio arm's length).",
+   "Empresas passam a ter de apresentar documentação e informações para comprovar esses cálculos à Receita Federal.",
+   "Quem não apresentar a documentação exigida fica sujeito a penalidades previstas no texto.",
+   "A nova regra vale também para operações com entidades em regimes fiscais privilegiados, mesmo sem relação de controle entre as partes."
+  ],
+  "hoje": "As regras antigas de preços de transferência, revogadas pelo texto, usavam método próprio do Brasil, diferente do adotado por outros países.",
+  "segundo_o_autor": "Segundo a exposição de motivos, o sistema brasileiro atual de preços de transferência está distante do padrão internacional da OCDE, o que compromete o ambiente de negócios e a arrecadação. O Poder Executivo afirma que o novo marco legal, alinhado às diretrizes da OCDE, facilita a integração da economia brasileira e apoia o processo de acessão do Brasil à organização.",
+  "depende_de": "As novas regras entram em vigor em primeiro de janeiro de 2024; contribuintes podem optar por aplicá-las já a partir de primeiro de janeiro de 2023.",
+  "gerado_em": "2026-12-08T00:50:51Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "id": 2083494,
+ "titulo": "Cria cadastro de crimes ambientais e veda contratos públicos a condenados",
+ "tldr": [
+  "Cria um Cadastro de Crimes contra o Meio Ambiente; empresas inscritas ficam impedidas de receber financiamento governamental e de contratar com o Poder Público, que passa a exigir certidão ambiental.",
+  "Empresas condenadas por crimes ambientais e órgãos públicos de financiamento e de licitação.",
+  "Está pronta para pauta na Comissão de Meio Ambiente da Câmara, com parecer pela aprovação com substitutivo junto a outros apensados; último andamento em 31/03/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:38:37Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2083494",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1455135",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 6.938, de 1981",
+  "Lei nº 9.605, de 1998"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "bc678bef667fc0a5",
+ "hash_tramitacao": "8cbebcf8386e7b59",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O licenciamento ambiental e a lista de crimes ambientais já existem; o projeto cria um cadastro federal específico para reunir as empresas condenadas por crimes contra o meio ambiente.",
+  "na_pratica": [
+   "Empresas condenadas por crime ambiental, após decisão final da Justiça, passam a ser inscritas no Cadastro de Crimes contra o Meio Ambiente.",
+   "Empresas inscritas no cadastro não podem receber financiamentos e incentivos governamentais nem contratar com o Poder Público.",
+   "Para participar de licitações, as empresas passam a ter de apresentar certidão negativa de crimes ambientais, além da regularidade ambiental.",
+   "A empresa pode sair do cadastro se comprovar reabilitação penal, com certidão válida por trinta dias."
+  ],
+  "hoje": "Hoje a lei já prevê a proibição de contratar com o Poder Público para empresa condenada por crime ambiental, com prazo máximo de dez anos, sem cadastro nem proibição de financiamento específicos.",
+  "segundo_o_autor": "Segundo a justificação, a Lei de Crimes Ambientais já prevê penas como multa e proibição de contratar com o Poder Público para empresas condenadas, mas faltaria a proibição de receber financiamento de bancos oficiais. O autor afirma que faltam prazos claros para essas proibições e que as informações sobre condenações ambientais não estão facilmente disponíveis ao administrador público. Ele defende a criação do cadastro e da certidão negativa para facilitar essa fiscalização.",
+  "depende_de": "O texto entra em vigor na data de publicação, sem outra condição.",
+  "gerado_em": "2026-12-08T02:38:37Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

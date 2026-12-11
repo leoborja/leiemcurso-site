@@ -1,0 +1,50 @@
+{
+ "id": 2339661,
+ "titulo": "Cria fundo e títulos públicos verdes para financiar o combate às mudanças climáticas",
+ "tldr": [
+  "O Tesouro Nacional passaria a poder emitir títulos públicos 'verdes' com juros menores, e a diferença entre o que pagaria por um título comum e pelo título verde seria repassada a um novo fundo para financiar projetos ambientais e de combate aos efeitos do clima.",
+  "Investidores em títulos públicos, o Banco do Brasil (que administraria o fundo) e instituições públicas ou privadas responsáveis por projetos ambientais.",
+  "Aguarda parecer na Comissão de Meio Ambiente e Desenvolvimento Sustentável da Câmara; tramita com o PL 3610/2024 apensado desde 21/10/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T04:28:32Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2339661",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2218156",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 10.179, de 2001",
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "380f091b4a5f9b82",
+ "hash_tramitacao": "b3201f44a3323783",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Tesouro Nacional emite títulos da dívida pública para se financiar, hoje nas modalidades LTN, LFT e NTN; não existem, na lei atual, títulos com benefício ambiental vinculado.",
+  "na_pratica": [
+   "O Banco do Brasil passaria a administrar um novo Fundo de Financiamento ao Combate às Mudanças Climáticas, com supervisão do Ministério da Economia.",
+   "O Tesouro Nacional poderia emitir títulos verdes (Letras Verdes, Notas Verdes e Títulos Soberanos Verdes) ao lado dos títulos tradicionais.",
+   "A diferença de juros entre o título comum e o título verde seria repassada mensalmente ao fundo pela União.",
+   "Um conselho com representantes dos Ministérios da Economia, do Meio Ambiente e da Controladoria-Geral definiria metas ambientais e aprovaria os projetos financiados."
+  ],
+  "hoje": "Hoje a lei prevê apenas três tipos de títulos públicos (LTN, LFT e NTN), sem modalidade verde vinculada a juros menores e a projetos ambientais.",
+  "segundo_o_autor": "Segundo a justificação, há um movimento internacional do setor privado, ligado a critérios ambientais, sociais e de governança (ESG), em que investidores aceitam receber menos para apoiar metas ambientais. O autor afirma que replicar isso em títulos públicos cria uma fonte de financiamento climático sem gerar despesa adicional, já que a diferença de juros seria uma doação dos próprios investidores.",
+  "depende_de": "O texto prevê regulamentação por ato do Poder Executivo para o programa e para a gestão do fundo, e diz que a Lei de Diretrizes Orçamentárias de cada ano definirá o limite de emissão dos novos títulos.",
+  "gerado_em": "2026-12-08T04:28:32Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

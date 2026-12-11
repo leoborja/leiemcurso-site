@@ -1,0 +1,43 @@
+{
+ "id": 120260922,
+ "titulo": "Cria passagem gratuita nos ônibus de Belo Horizonte para a população em situação de rua",
+ "tldr": [
+  "Pessoas em situação de rua identificadas pelo CadÚnico deixam de pagar a passagem de ônibus municipal, em qualquer linha e horário. Elas podem se identificar com documento, mesmo sem cartão eletrônico.",
+  "População em situação de rua inscrita no CadÚnico e o sistema municipal de ônibus de Belo Horizonte.",
+  "Em 1º turno na Comissão de Legislação e Justiça, que aprovou um pedido de informações por escrito (diligência). O pedido foi enviado em 19/10/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T22:03:05Z",
+ "revisado": false,
+ "url_fonte": "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-proposicoes/projeto-de-lei/922/2026",
+ "url_inteiro_teor": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoVinculado?idDocumento=2c907f76a0350d3301a03f5c53010f8a",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "2e37c65f087fdb5a",
+ "hash_tramitacao": "d02d53dc92b8b30c",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "O transporte coletivo por ônibus de Belo Horizonte é pago com cartão eletrônico de passagem. O CadÚnico é o cadastro federal de famílias de baixa renda usado pela assistência social, e é por ele que o texto identifica quem está em situação de rua.",
+  "na_pratica": [
+   "Pessoas em situação de rua registradas no CadÚnico passam a andar de ônibus de graça, em qualquer linha, horário e dia da semana, sem pagar nada na hora.",
+   "A gratuidade fica vinculada ao sistema eletrônico de passagens, mas o motorista não pode barrar quem não tiver o cartão: basta apresentar um documento próprio.",
+   "Quem tem direito a gratuidade no ônibus pode ser dispensado de usar o cartão eletrônico, desde que comprove essa condição.",
+   "Os dados usados para identificar os beneficiários devem ser tratados conforme a Lei Geral de Proteção de Dados."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, as pessoas em situação de rua muitas vezes não conseguem ter o cartão de passagem nem recarregá-lo, e os serviços de alimentação e higiene ficam concentrados em poucas regiões, o que exige longas caminhadas. O autor afirma que a gratidão total pelo CadÚnico resolve isso sem criar cadastro novo. Ele cita que cerca de 16mil pessoas estão cadastradas como população em situação de rua na cidade e argumenta que o custo seria baixo, porque muitos ônibus já circulam vazios.",
+  "depende_de": "O Poder Executivo deve regulamentar a lei; ela entra em vigor na publicação, e o texto não indica a fonte dos recursos para pagar as passagens.",
+  "gerado_em": "2026-12-04T22:06:15Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

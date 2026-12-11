@@ -1,0 +1,49 @@
+{
+ "id": 2636060,
+ "titulo": "Proíbe incluir dívidas prescritas em cadastros de inadimplentes e no cálculo do score de crédito",
+ "tldr": [
+  "Dívida que não pode mais ser cobrada na Justiça (prescrita) não poderá ser registrada em cadastros de crédito sem o consentimento do consumidor. O registro irregular terá de ser removido em até 5 dias úteis e dará direito a indenização.",
+  "Consumidores com dívidas antigas, empresas credoras, bancos e empresas que mantêm cadastros de crédito, como birôs de crédito.",
+  "Aguarda parecer na Comissão de Defesa do Consumidor da Câmara, que já tem relator e abriu prazo para emendas em 20/11/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T19:12:32Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2636060",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3154794",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 10.406, de 2002",
+  "Lei nº 13.709, de 2018",
+  "Lei nº 12.414, de 2011"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "1ced4500296c938d",
+ "hash_tramitacao": "2180bfc5434097ba",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "Cadastros de proteção ao crédito são bancos de dados de empresas como birôs de crédito, que registram dívidas não pagas e são consultados por quem empresta ou vende a prazo. Uma dívida prescrita é aquela cujo prazo para o credor cobrar na Justiça já acabou.",
+  "na_pratica": [
+   "Empresas e birôs de crédito ficam proibidos de registrar em cadastros de devedores dívidas cujo prazo para cobrança na Justiça já venceu.",
+   "Em negociação, o registro só pode ocorrer com consentimento expresso do consumidor, com o aviso 'DÍVIDA PRESCRITA – NÃO PASSÍVEL DE COBRANÇA JUDICIAL' e sem afetar o score ou ofertas de crédito.",
+   "O cadastro deve retirar o registro em até 5 dias úteis após o consumidor apresentar prova da prescrição; quem descumprir paga multa e indeniza os danos.",
+   "O consumidor registrado de forma irregular passa a ter direito a indenização por dano moral sem precisar provar prejuízo; cobranças ameaçadoras ou enganosas sobre dívida prescrita ficam proibidas."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a lei atual proíbe negativar o nome após cinco anos, mas não diz se a dívida com prazo de cobrança vencido pode ficar em plataformas de negociação, o que gerou muitos processos e decisões divergentes nos tribunais. O autor afirma que a regra clara acaba com a disputa e evita que o consumidor precise ir à Justiça para tirar o registro. Ele cita que a matéria foi objeto de '1.771 decisões e 11 acórdãos no STJ até maio de 2024'.",
+  "depende_de": "Entra em vigor na publicação, mas parte das regras, como critérios da indenização e provas aceitas, depende de regulamento precedido de consulta pública de no mínimo trinta dias.",
+  "gerado_em": "2026-12-04T19:15:54Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "id": 2626534,
+ "titulo": "Diz que baixar o CNPJ de empresa falida não impede o fim das dívidas e a reabilitação do falido",
+ "tldr": [
+  "A lei de falências não trata hoje dessa relação. O texto estabelece que a baixa do CNPJ é só um ato fiscal e não serve de obstáculo para declarar extintas as obrigações do falido nem para sua reabilitação.",
+  "Empresas em processo de falência e seus sócios ou administradores.",
+  "Aguarda parecer na Comissão de Indústria, Comércio e Serviços da Câmara; relator foi designado em 25/11/2026 e há prazo para emendas aberto em 26/11/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-05T00:30:45Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2626534",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3133642",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 11.101, de 2005"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "5a0f9a4d269aaac1",
+ "hash_tramitacao": "addd6a38afc638d4",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "A falência é o processo judicial que encerra uma empresa que não consegue pagar suas dívidas; depois de cumpridas certas condições, a lei extingue as obrigações do falido, permitindo que ele recomece a atividade econômica.",
+  "na_pratica": [
+   "A baixa do CNPJ da empresa falida passa a ser tratada, por lei, como ato apenas fiscal, sem relação com a extinção das obrigações do falido.",
+   "Juízes e órgãos administrativos deixam de poder exigir a baixa do CNPJ como condição para reconhecer que as dívidas do falido foram extintas ou que ele foi reabilitado."
+  ],
+  "hoje": "Hoje a lei não trata do assunto da baixa do CNPJ; ela só lista as situações que extinguem as obrigações do falido, como pagamento dos credores ou decurso de 3 anos da falência.",
+  "segundo_o_autor": "Segundo a justificação, na prática forense e administrativa a baixa do CNPJ da empresa falida vem sendo tratada, de forma indevida, como requisito para reconhecer a extinção das dívidas e a reabilitação do falido, o que o autor considera incorreto porque a baixa do CNPJ é um ato fiscal e cadastral, diferente da extinção da personalidade jurídica da empresa. O autor afirma que essa confusão esvazia o instituto do fresh start, criado pela Lei nº 14.112, de 2020, que permite ao devedor de boa-fé retomar sua atividade econômica depois de cumpridos os requisitos legais.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-05T00:38:26Z",
+  "versao": "2026-12-04.3",
+  "modelo": "sonnet"
+ }
+}

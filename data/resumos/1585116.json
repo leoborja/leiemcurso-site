@@ -1,0 +1,48 @@
+{
+ "id": 1585116,
+ "titulo": "Reduz gradualmente até zerar o limite de consumo para contratar energia no mercado livre",
+ "tldr": [
+  "O limite mínimo de carga para comprar energia de qualquer fornecedor cairia de 3.000 kW para 1.500 kW em 2017 e chegaria a zero em 2019, permitindo a todos os consumidores escolher fornecedor.",
+  "Consumidores de energia elétrica em geral, especialmente os de médio e pequeno porte, e distribuidoras de energia.",
+  "Tramita em conjunto com o PL 970/2015 na Comissão de Constituição e Justiça e de Cidadania da Câmara; último andamento em 24/11/2025, com relator designado para a proposição principal."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:10:59Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=1585116",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1362949",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.074, de 1995"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "100667282489b4d7",
+ "hash_tramitacao": "4d40399cdcab18c9",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O mercado livre de energia elétrica permite a consumidores com carga (consumo) acima de um limite escolher livremente seu fornecedor, em vez de comprar apenas da distribuidora local.",
+  "na_pratica": [
+   "O limite de carga para entrar no mercado livre cairia para 1.500 kW a partir de 2017.",
+   "A partir de 2019, o limite cairia a zero, permitindo a qualquer consumidor escolher fornecedor de energia.",
+   "Todos os consumidores, de qualquer tensão, poderiam contratar energia com o fornecedor que escolherem a partir de 2019."
+  ],
+  "hoje": "Hoje a lei permite a livre escolha de fornecedor apenas a consumidores novos com carga igual ou superior a 3.000 kW, em qualquer tensão.",
+  "segundo_o_autor": "Segundo a justificação, apenas grandes consumidores industriais e comerciais podem hoje comprar energia no mercado livre, onde os preços são em média 20% menores que no mercado cativo, por haver negociação direta de preços e divisão diferente dos riscos. O autor cita que países como os da União Europeia e os Estados Unidos já permitem a livre escolha a quase todos os consumidores, e cita pesquisa do IBOPE segundo a qual 66% dos brasileiros querem essa liberdade de escolha, como já têm em telecomunicações.",
+  "depende_de": "A lei entraria em vigor na data de publicação; os novos limites de carga valeriam a partir de 2017 e 2019, conforme os prazos fixados no texto.",
+  "gerado_em": "2026-12-08T03:10:59Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

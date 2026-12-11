@@ -1,0 +1,48 @@
+{
+ "id": 527777,
+ "titulo": "Muda regra sobre quais partidos concorrem às cadeiras de sobra nas eleições",
+ "tldr": [
+  "Passa a valer a regra de que todos os partidos que disputaram a eleição concorrem às vagas não preenchidas pelo quociente partidário, mesmo sem ter atingido o quociente eleitoral.",
+  "Partidos políticos e candidatos que disputam eleições proporcionais (deputados e vereadores).",
+  "Pronta para votação no Plenário da Câmara dos Deputados desde 11/05/2023, com outras proposições apensadas ao texto."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T01:26:25Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=527777",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=940439",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 4.737, de 1965",
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "d713503c206aa466",
+ "hash_tramitacao": "8d17a4e425c7e5a0",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Código Eleitoral define como se distribuem as cadeiras do Legislativo que sobram depois da primeira divisão entre os partidos. O texto muda o critério para participar dessa distribuição.",
+  "na_pratica": [
+   "Todos os partidos que disputaram a eleição passam a poder concorrer às cadeiras não preenchidas pelo quociente partidário, mesmo sem ter atingido o quociente eleitoral.",
+   "Candidatos que receberam poucos votos passam a poder entrar nessa distribuição, independentemente de porcentagem mínima do quociente eleitoral."
+  ],
+  "hoje": "Hoje só concorrem a essas cadeiras os partidos que obtiveram pelo menos 80% do quociente eleitoral, e candidatos com votos iguais ou acima de 20% desse quociente.",
+  "segundo_o_autor": "",
+  "depende_de": "O texto entra em vigor na data de publicação e não depende de outra condição.",
+  "gerado_em": "2026-12-08T01:26:25Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

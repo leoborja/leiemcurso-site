@@ -1,0 +1,43 @@
+{
+ "id": 2418774,
+ "titulo": "Cria processo simplificado para passar parte de um município a outro e resolver disputas de limites",
+ "tldr": [
+  "Permite transferir uma área de um município para outro vizinho, sem criar novo município, após estudo de viabilidade e plebiscito com a população, convocados pela Assembleia Legislativa.",
+  "Municípios com disputas de limites territoriais, moradores das áreas em disputa, Assembleias Legislativas e Tribunais Regionais Eleitorais.",
+  "Aprovado na Câmara em 17/03/2026 (417 a 1) e depois no Senado. Virou a Lei Complementar 230/2026, publicada em 16/04/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T20:29:40Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2418774",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2390076",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "fa1fdb0dc2217dd3",
+ "hash_tramitacao": "6cc18a56b6a36ae2",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "Desmembramento é quando parte do território de um município passa para outro. Pela Constituição, isso depende de lei estadual, de plebiscito com a população e de uma lei federal que, segundo o autor, nunca foi aprovada.",
+  "na_pratica": [
+   "Municípios com conflito de limites podem passar uma área de um para o outro por procedimento simplificado, sem criar município novo.",
+   "A Assembleia Legislativa deve fazer um estudo de viabilidade simplificado e depois aprovar a convocação de plebiscito, pedido ao Tribunal Regional Eleitoral.",
+   "Se a Assembleia rejeitar a convocação do plebiscito, a mesma consulta só pode ser feita de novo após quatro anos.",
+   "Os municípios só recebem novos valores do Fundo de Participação dos Municípios depois do ano da lei estadual e do ano seguinte."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a falta da lei federal exigida pela Constituição impede até a correção de limites entre municípios, como decidiu o STF. O autor afirma que bairros em áreas de conflito ficam sem saúde, educação, coleta de lixo e iluminação. O texto cria um procedimento simplificado que, segundo ele, resolve esses casos sem gerar nova onda de criação de municípios.",
+  "depende_de": "Entra em vigor na publicação; cada caso depende de estudo de viabilidade, plebiscito e lei estadual.",
+  "gerado_em": "2026-12-04T20:33:05Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

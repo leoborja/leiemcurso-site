@@ -1,0 +1,49 @@
+{
+ "id": 2358921,
+ "titulo": "Cria segunda instância de recurso nos processos da Receita que confiscam mercadorias, veículos e dinheiro",
+ "tldr": [
+  "Quem tem mercadoria, veículo ou dinheiro apreendido pela Receita Federal ganha prazo de 20 dias para contestar e pode recorrer a uma segunda instância. Antes, o julgamento era feito em instância única.",
+  "Importadores, exportadores, transportadores e viajantes autuados pela Receita Federal, além da própria Receita Federal.",
+  "Aprovado pela Câmara em 13/06/2023 e pelo Senado, virou a Lei 14.651/2023, publicada em 24/08/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T20:58:53Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2358921",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2265679",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Decreto-Lei nº 1.455, de 1976",
+  "Lei nº 14.286, de 2021",
+  "Lei nº 10.833, de 2003"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "63834964fe5b7635",
+ "hash_tramitacao": "c53aedfc4ad382d5",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "A pena de perdimento é a perda, para o governo, de mercadorias, veículos ou dinheiro apreendidos pela Receita Federal, como em importação irregular ou porte de dinheiro em espécie acima do limite.",
+  "na_pratica": [
+   "O autuado tem 20 dias, contados do aviso, para contestar a pena de perdimento, e o caso vai a julgamento em primeira instância.",
+   "Quem perder em primeira instância pode recorrer a uma segunda instância em até 20 dias; quem não contesta no prazo é considerado revel.",
+   "A Receita pode dar destino às mercadorias após a revelia ou decisão desfavorável em primeira instância; perecíveis, animais e cigarros, logo após a apreensão.",
+   "A mesma regra de duas instâncias vale para a multa ao veículo de transporte rodoviário, que fica retido até a decisão final."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a exposição de motivos, o julgamento da pena de perdimento era feito em uma única instância. Isso, segundo ela, contraria tratados de comércio internacional assinados pelo Brasil, que exigem direito de recurso. O texto cria uma segunda instância sem atrasar a retirada dos produtos dos depósitos. A exposição cita que a Receita destina cerca de R$ 3 bilhões em mercadorias por ano.",
+  "depende_de": "O ministro da Fazenda deve regulamentar o processo e quem julga os casos. A lei vale desde a publicação, inclusive para casos ainda sem decisão definitiva.",
+  "gerado_em": "2026-12-04T21:02:30Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

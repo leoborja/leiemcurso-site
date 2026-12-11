@@ -1,0 +1,48 @@
+{
+ "id": 2600838,
+ "titulo": "Cria regime especial com suspensão de tributos para empresas que instalem datacenters no Brasil",
+ "tldr": [
+  "Empresas habilitadas deixam de pagar PIS/Cofins, IPI e Imposto de Importação na compra de equipamentos para datacenters. Em troca, devem cumprir exigências como energia renovável e oferecer parte da capacidade ao mercado interno.",
+  "Empresas que instalam, ampliam ou modernizam datacenters e seus fornecedores de equipamentos, exceto as do Simples, e a Receita Federal.",
+  "Virou a Lei 15.504/2026, publicada no Diário Oficial em 15/09/2026, após aprovação na Câmara em 24/02/2026 e no Senado."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T20:05:35Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2600838",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3078531",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 11.196, de 2005",
+  "Lei nº 15.211, de 2025"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "f8ec0a8d6d038e93",
+ "hash_tramitacao": "a6178b974bdd8601",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "O Redata é um regime especial de impostos federais para empresas que instalam ou ampliam datacenters, centros que armazenam e processam dados, inclusive para nuvem e inteligência artificial. A Receita Federal habilita as empresas.",
+  "na_pratica": [
+   "Empresas de datacenter habilitadas deixam de pagar PIS/Cofins, IPI e Imposto de Importação na compra de equipamentos de tecnologia para uso próprio.",
+   "Em troca, devem oferecer ao menos 10% da capacidade ao mercado interno e investir 2% do valor dos equipamentos em pesquisa e inovação no país.",
+   "Devem também usar só energia renovável ou de baixa emissão e cumprir limite de consumo de água; empresas do Simples ou com dívidas federais ficam de fora.",
+   "Multas da lei de proteção de crianças no ambiente digital passam a ir para o Fundo Nacional para a Criança e o Adolescente por cinco anos."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o Brasil depende de serviços digitais prestados no exterior, e operar datacenter aqui é mais caro por causa dos impostos sobre equipamentos. O autor cita que essa dependência atinge cerca de 60% das cargas digitais nacionais. Segundo ele, o regime atrai investimentos com contrapartidas, e o projeto substitui uma medida provisória que perderia a validade.",
+  "depende_de": "A habilitação depende de regulamento do Poder Executivo e de listas de produtos; a mudança na suspensão de tributos produz efeitos desde 1º de janeiro de 2026.",
+  "gerado_em": "2026-12-04T20:09:00Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

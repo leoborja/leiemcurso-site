@@ -1,0 +1,45 @@
+{
+ "id": 2190150,
+ "titulo": "Cria crime para provedores de internet que não cumprirem ordens judiciais ou não denunciarem crimes",
+ "tldr": [
+  "Torna crime, punido com multa, deixar de fornecer dados de usuário sob ordem judicial, deixar de retirar conteúdo no prazo determinado judicialmente ou deixar de comunicar a autoridades notícia evidente de crime cometido por usuário.",
+  "Provedores de acesso à internet e provedores de conteúdo ou informações.",
+  "Aguarda parecer na Comissão de Comunicação da Câmara desde 07/05/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:31:05Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2190150",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1702947",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "dd09271a7b8503ea",
+ "hash_tramitacao": "54b169e14e548fda",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "",
+  "na_pratica": [
+   "Provedores de internet que deixarem de entregar, sob ordem judicial, dados de identificação e log de acesso de usuário cometem crime.",
+   "Provedores que não retirarem conteúdo no prazo fixado por decisão judicial também cometem crime.",
+   "Quem descumprir paga multa de dez mil reais a um milhão de reais e tem a condenação publicada em meios de comunicação.",
+   "Dirigentes e administradores da empresa podem ser responsabilizados individualmente, além da pessoa jurídica."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o crescimento do uso da internet trouxe aumento de crimes virtuais, mas a legislação não acompanhou essa mudança quanto à responsabilização penal dos provedores. O autor afirma que existe uma lacuna legal sobre condutas como não fornecer dados de usuários ou não cumprir ordens de retirada de conteúdo, e defende a criminalização dessas omissões.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-08T02:31:05Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

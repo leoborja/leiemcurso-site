@@ -1,0 +1,52 @@
+{
+ "id": 2173222,
+ "titulo": "Obriga hospitais do SUS a publicar na internet informações aos pacientes",
+ "tldr": [
+  "Cria a obrigação de a União, estados, municípios e entidades privadas conveniadas publicarem informações aos usuários do SUS em sítios oficiais na internet.",
+  "Órgãos públicos de saúde e entidades privadas de saúde que atendem pelo SUS.",
+  "Aguarda apreciação pelo Senado Federal, após mudanças feitas pela Câmara, desde 13/11/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "justificacao_senado",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T00:58:49Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2173222",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1654890",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.080, de 1990",
+  "Lei nº 8.429, de 1992",
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "af2d5bb631719ade",
+ "hash_tramitacao": "1e83fcd7f85dece5",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O SUS é o sistema público de saúde do Brasil. O texto trata de como pacientes atendidos pelo SUS recebem informações sobre o próprio atendimento, tema definido na Lei Orgânica da Saúde.",
+  "na_pratica": [
+   "A União, estados, municípios e entidades privadas conveniadas ao SUS passam a ter de publicar informações aos usuários em seus sítios oficiais na internet.",
+   "A versão original, do Senado, previa listas públicas de espera para cirurgias eletivas, com dados do paciente, data e posição na fila.",
+   "A versão original também tornava fraude ou atraso nessas listas um ato de improbidade administrativa, com as penas da lei correspondente.",
+   "A ementa atual, já alterada na Câmara, é mais genérica que o texto original e não detalha o tipo de informação a publicar."
+  ],
+  "hoje": "A Lei Orgânica da Saúde hoje não prevê a publicação de listas de espera de cirurgias eletivas nem a divulgação de informações específicas a usuários do SUS pela internet.",
+  "segundo_o_autor": "Segundo a justificação, listas de espera de cirurgias eletivas no SUS podem sofrer fraudes e adulterações, sem controle público. O autor afirma que publicar e atualizar essas listas semanalmente, com dados do paciente e sua posição na fila, permite fiscalização por pacientes e órgãos de controle. Ele defende tratar fraude ou atraso na publicação como improbidade administrativa.",
+  "depende_de": "O texto, na versão aprovada na Câmara, entra em vigor na data de publicação e ainda depende de aprovação pelo Senado, que recebeu mudanças feitas pela Câmara.",
+  "gerado_em": "2026-12-08T00:58:49Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

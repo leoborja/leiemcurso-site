@@ -1,0 +1,49 @@
+{
+ "id": 2213233,
+ "titulo": "Cria órgão autônomo para julgar recursos sobre acesso à informação pública",
+ "tldr": [
+  "Cria o Instituto Nacional de Acesso à Informação, com poder de decidir recursos de pedidos de informação negados e de supervisionar unidades de transparência dos órgãos públicos.",
+  "Órgãos públicos, partidos políticos, entidades privadas que prestam serviço público e cidadãos que fazem pedidos de informação.",
+  "Aguarda designação de relator na Comissão de Administração e Serviço Público da Câmara desde 27/03/2025, tramitando junto com o PL 251/2022."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:44:35Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2213233",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1784445",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 12.527, de 2011"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "c45683bdd13577d2",
+ "hash_tramitacao": "0926b9ed76e2e1e1",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Lei de Acesso à Informação permite que qualquer pessoa peça informações a órgãos públicos; hoje, se o pedido é negado, cabe recurso à Controladoria-Geral da União e depois a uma comissão mista.",
+  "na_pratica": [
+   "Órgãos e entidades sujeitos à lei passam a ter de criar uma Unidade de Transparência e Acesso à Informação em até 60 dias da vigência da lei.",
+   "O novo Instituto passa a decidir os recursos contra negativas de acesso à informação, em vez da Controladoria-Geral da União.",
+   "Partidos políticos e entidades privadas que prestam serviço público passam a se submeter às regras de transparência da lei.",
+   "Agentes públicos que cometerem condutas ilícitas relacionadas a pedidos de informação ficam sujeitos a apuração pelo Instituto."
+  ],
+  "hoje": "Hoje, quando um pedido de acesso à informação é negado por órgão federal, o recurso vai primeiro a uma autoridade superior e depois à Controladoria-Geral da União, podendo chegar à Comissão Mista de Reavaliação.",
+  "segundo_o_autor": "Segundo a justificação, a Lei de Acesso à Informação trouxe mudanças na transparência no Brasil, mas ainda tem lacunas na aplicação, principalmente nos estados e municípios, por falta de um órgão externo e autônomo que a garanta. O autor cita levantamento da Fundação Getúlio Vargas segundo o qual as unidades federativas não respondem a 1 em cada 3 pedidos de acesso à informação recebidos.",
+  "depende_de": "O texto prevê prazo de 60 dias, a partir da vigência da lei, para que cada órgão designe autoridades que vão compor sua Unidade de Transparência e Acesso à Informação.",
+  "gerado_em": "2026-12-08T03:44:35Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

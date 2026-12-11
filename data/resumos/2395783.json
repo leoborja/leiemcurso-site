@@ -1,0 +1,47 @@
+{
+ "id": 2395783,
+ "titulo": "Cria desconto automático mensal da pensão alimentícia na conta bancária de quem deve pagar",
+ "tldr": [
+  "O juiz pode mandar o banco transferir a pensão todo mês, direto da conta do devedor; se faltar saldo, outros bens financeiros ficam bloqueados até o valor atrasado. O CNJ deve divulgar estatísticas da Justiça a cada trimestre.",
+  "Quem paga e quem recebe pensão alimentícia, empresários individuais devedores, bancos, juízes e o Conselho Nacional de Justiça.",
+  "Virou a Lei 15.479/2026, publicada no Diário Oficial em 30/07/2026, depois de aprovada na Câmara e no Senado."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T20:19:46Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2395783",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2344496",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.105"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "8ed9f4005bd736bc",
+ "hash_tramitacao": "cc2895380daeaacd",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "Pensão alimentícia é o valor que a Justiça manda alguém pagar para o sustento de outra pessoa, como um filho. Quando a pensão não é paga, quem tem direito a ela pode cobrá-la na Justiça.",
+  "na_pratica": [
+   "Quem recebe pensão pode pedir que o juiz mande o banco transferir automaticamente, todo mês, o valor da pensão da conta de quem deve para a sua conta.",
+   "Se a conta de quem deve não tiver saldo, o banco avisa o Banco Central, que bloqueia dinheiro e aplicações dessa pessoa até o valor das parcelas atrasadas.",
+   "No caso de empresário individual, também podem ser bloqueados os recursos da empresa dele, sem precisar de um processo à parte.",
+   "O Conselho Nacional de Justiça deve divulgar, pelo menos a cada três meses, estatísticas anônimas sobre os processos, incluindo os de pensão."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, muita gente deixa de pagar a pensão, e hoje o juiz precisa ser acionado a cada novo atraso para bloquear dinheiro na conta de quem deve. O autor afirma que um débito automático mensal, que ele chama de Pix Pensão, é mais barato e não atrapalha o trabalho de quem deve, como acontece com a prisão. O autor cita que a Justiça recebe anualmente cerca de 576 mil novos processos de ação de alimentos.",
+  "depende_de": "O texto entra em vigor doze meses após a publicação.",
+  "gerado_em": "2026-12-04T20:23:08Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

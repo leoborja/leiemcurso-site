@@ -1,0 +1,44 @@
+{
+ "id": 2076876,
+ "titulo": "Obriga mapas de GPS a alertar sobre áreas de alta criminalidade",
+ "tldr": [
+  "Fornecedores de mapas para GPS vendidos no Brasil passam a ter de oferecer um recurso que alerta o usuário ao se aproximar de áreas com alto índice de criminalidade ou consideradas de risco.",
+  "Empresas que fornecem mapas para dispositivos de GPS comercializados no Brasil.",
+  "Enviado ao Senado em 19/12/2025 (PL 6679/2025) após aprovação na Câmara; aguarda apreciação do Senado desde 26/05/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T01:05:58Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2076876",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1431858",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "ed12c46b3c586f92",
+ "hash_tramitacao": "a6a3922cc00f80f6",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Sistemas de GPS usam mapas que indicam rotas e pontos de interesse, como postos e radares. O texto trata desse recurso de mapas usado em dispositivos de navegação.",
+  "na_pratica": [
+   "Fornecedores de mapas de GPS vendidos no Brasil devem incluir alerta ao usuário ao se aproximar de áreas de alta criminalidade ou de risco.",
+   "As coordenadas dessas áreas devem ser obtidas por consulta eletrônica gratuita a banco de dados mantido pelo Poder Público.",
+   "Quem descumprir a obrigação paga multa de até R$ 50.000,00, dobrada em caso de reincidência."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, os sistemas de GPS ficaram muito populares no Brasil, mas os fornecedores de mapas ignoram a segurança dos motoristas, o que a autora associa ao aumento de crimes contra pessoas que entram em áreas de risco guiadas pelo GPS. Ela afirma que o alerta aumentaria a confiabilidade desses sistemas e que o custo para as empresas seria baixo, pois seria apenas mais um recurso entre os já oferecidos, como localização de postos e radares.",
+  "depende_de": "A regra depende de banco de dados mantido e atualizado pelo Poder Público, com forma definida por regulamentação; entra em vigor na publicação.",
+  "gerado_em": "2026-12-08T01:05:58Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

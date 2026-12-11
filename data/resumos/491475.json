@@ -1,0 +1,49 @@
+{
+ "id": 491475,
+ "titulo": "Cria controladoria para fiscalizar e apurar denúncias contra órgãos de inteligência",
+ "tldr": [
+  "O projeto cria, dentro do sistema de controle da atividade de inteligência, uma controladoria permanente, com acesso a dados sigilosos, para apurar denúncias e fiscalizar órgãos como a ABIN.",
+  "Órgãos públicos de inteligência e contrainteligência, como a ABIN, e parlamentares que poderão pedir informações à nova controladoria.",
+  "Aguarda parecer na Comissão de Direitos Humanos e Minorias da Câmara desde 26/08/2024, quando terminou prazo para emendas sem apresentação."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T04:39:12Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=491475",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=838176",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.883, de 1999"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "b727aa015b68bf64",
+ "hash_tramitacao": "040ef4da4e0b952b",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Sistema Brasileiro de Inteligência é fiscalizado hoje por um órgão do Congresso formado por líderes partidários e presidentes de comissões de relações exteriores e defesa.",
+  "na_pratica": [
+   "A nova controladoria passa a ter acesso a todos os dados sigilosos dos órgãos de inteligência e ao apoio da ABIN para funcionar.",
+   "A controladoria recebe e apura denúncias de violação de direitos cometidas por órgãos de inteligência e faz auditorias constantes dessas atividades.",
+   "Qualquer parlamentar passa a poder pedir informações, inclusive sigilosas, diretamente à controladoria.",
+   "A controladoria terá cinco membros com mandato de três anos, indicados pela Câmara e pelo Senado, e envia relatório anual à Comissão Mista de Controle das Atividades de Inteligência."
+  ],
+  "hoje": "Hoje o controle externo é feito por órgão com líderes da maioria e minoria da Câmara e do Senado e presidentes das comissões de relações exteriores e defesa, sem controladoria com acesso a dados sigilosos.",
+  "segundo_o_autor": "Segundo a justificação, o órgão a que a ABIN está vinculada não repassava relatórios de suas atividades ao Congresso, e os gastos com viagens da agência cresceram 30% entre 2009 e 2010, protegidos por sigilo. O autor afirma que uma controladoria externa, com poder de apurar denúncias e dirigida por colegiado indicado pela Câmara e pelo Senado, teria mais condições de controle do que a ouvidoria interna já existente na ABIN.",
+  "depende_de": "Entra em vigor na data de publicação, sem outra condição prevista no texto.",
+  "gerado_em": "2026-12-08T04:39:12Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

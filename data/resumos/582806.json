@@ -1,0 +1,49 @@
+{
+ "id": 582806,
+ "titulo": "Cria cartão único de identificação para usuários do SUS",
+ "tldr": [
+  "É criado um cartão único, coordenado pelo governo federal, para identificar usuários do SUS em todo o país, mas a falta do cartão não pode ser motivo para recusar atendimento, mesmo fora de urgência.",
+  "Usuários do SUS e o gestor federal do SUS, responsável por coordenar a criação do cartão.",
+  "Pronta para votação no Plenário da Câmara; parecer da relatoria aprovado na Comissão de Saúde em 02/12/2026, com apensação de outras proposições."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T00:58:49Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=582806",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1104986",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.080, de 1990",
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "bb1ecfb45bda8100",
+ "hash_tramitacao": "df6491ca225cd318",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O SUS hoje já mantém um sistema de dados públicos com tempo de espera para consultas e exames, regulamentado pelo Ministério da Saúde. O projeto cria, além disso, um cartão único para identificar cada usuário do sistema.",
+  "na_pratica": [
+   "O gestor federal do SUS passa a coordenar a criação de um cartão único de identificação de usuário, válido em todo o território nacional.",
+   "A forma exata do cartão depende de regulamento ainda a ser definido.",
+   "Pacientes sem o cartão não podem ter o atendimento recusado, mesmo em casos que não sejam de urgência ou emergência."
+  ],
+  "hoje": "Hoje a lei do SUS prevê um sistema de dados públicos sobre tempo de espera para consultas e exames, mantido pelo Ministério da Saúde, mas não prevê um cartão de identificação do usuário.",
+  "segundo_o_autor": "",
+  "depende_de": "O texto entra em vigor um ano depois de publicado; a criação do cartão depende de regulamento a ser editado pelo gestor federal do SUS.",
+  "gerado_em": "2026-12-08T00:58:49Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

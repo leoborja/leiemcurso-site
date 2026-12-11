@@ -1,0 +1,51 @@
+{
+ "id": 2184543,
+ "titulo": "Cria ajuda de custo para paciente do SUS tratado fora do município onde mora",
+ "tldr": [
+  "O SUS passa a pagar ajuda de custo para transporte, alimentação e pernoite de pacientes encaminhados a tratamento em outro município, e também de um acompanhante, com dinheiro da União.",
+  "Pacientes atendidos pela rede própria ou conveniada do SUS que precisam se deslocar para tratamento, e a gestão federal, estadual e municipal do SUS.",
+  "Foi sancionada com veto parcial e transformada na Lei 15390/2026, publicada em 16/04/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "justificacao_senado",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T00:44:40Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2184543",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1687326",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.080, de 1990",
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "1939d2f8ca7999e0",
+ "hash_tramitacao": "5c0445683f811dea",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O SUS organiza seus serviços por regiões de saúde, e nem todo município tem estrutura para tratamentos mais complexos, o que já leva pacientes a se deslocar.",
+  "na_pratica": [
+   "O SUS deve pagar ajuda de custo para transporte, alimentação e pernoite ao paciente encaminhado para tratamento em outro município.",
+   "A ajuda cobre também um acompanhante, quando solicitado, durante todo o tratamento.",
+   "A ajuda só vale quando esgotados os meios de tratamento no município de residência e o deslocamento for de 50 km ou mais.",
+   "Quem não receber a ajuda em tempo tem direito a ser restituído pelas despesas, dentro dos valores fixados."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o SUS organiza seus serviços de forma regionalizada e por isso já é previsto que pacientes precisem se deslocar para outro município. O autor afirma que o auxílio hoje existente, criado por portaria do Ministério da Saúde, é condicionado à disponibilidade orçamentária dos municípios e estados e não é reajustado desde a criação. Ele defende transformar essa norma infralegal em lei para garantir a continuidade do benefício.",
+  "depende_de": "A lei entra em vigor um ano após sua publicação oficial, e o pagamento é feito com recursos da União previstos em rubricas específicas do orçamento.",
+  "gerado_em": "2026-12-08T00:44:40Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

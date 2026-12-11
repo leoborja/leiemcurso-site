@@ -1,0 +1,49 @@
+{
+ "id": 2077389,
+ "titulo": "Cria imposto federal sobre a propriedade de aeronaves e embarcações civis",
+ "tldr": [
+  "Institui imposto federal com alíquotas de 1% ou 2% conforme o uso do bem, isentando aeronaves e embarcações militares e de pesca artesanal; parte da receita vai aos estados.",
+  "Proprietários de aeronaves e embarcações civis, exceto as isentas, como bens militares, de pesca artesanal ou sem propulsão própria.",
+  "Tramita em conjunto com outro projeto na Comissão de Finanças e Tributação da Câmara, com relator designado em 08/08/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:27:48Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2077389",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1433807",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "b67b14a4deb8139a",
+ "hash_tramitacao": "c2e5ab9814dc1698",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O IPVA é imposto estadual sobre carros, mas o Supremo Tribunal Federal decidiu que ele não alcança aviões e barcos. O projeto cria um imposto federal para tributar esses bens civis.",
+  "na_pratica": [
+   "Donos de aeronaves e embarcações civis passam a pagar imposto anual de 1% (cargas e transporte comercial) ou 2% (demais casos) sobre o valor do bem.",
+   "Aeronaves e embarcações militares, plataformas de petróleo e barcos de pesca artesanal ficam isentos do imposto.",
+   "É proibido registrar a transferência de propriedade do bem sem prova de pagamento do imposto.",
+   "Estados e o Distrito Federal recebem 20% da receita do imposto cobrado sobre embarcações."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o Supremo Tribunal Federal entendeu que o IPVA, imposto estadual sobre veículos, não abrange aeronaves e embarcações. A autora afirma que, por isso, a tributação desses bens deve vir de um novo imposto federal, com parte da receita distribuída a estados.",
+  "depende_de": "O Poder Executivo deve regulamentar a lei em até noventa dias após a publicação, e ela entra em vigor no primeiro dia do exercício seguinte.",
+  "gerado_em": "2026-12-08T03:27:48Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

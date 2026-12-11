@@ -1,0 +1,48 @@
+{
+ "id": 2165895,
+ "titulo": "Muda para o IPCA o índice de correção de créditos trabalhistas",
+ "tldr": [
+  "Substitui a Taxa Referencial pelo IPCA como índice usado para atualizar valores devidos em condenações judiciais na Justiça do Trabalho.",
+  "Trabalhadores e empresas envolvidos em processos trabalhistas com condenação judicial.",
+  "Tramita em conjunto com o PL 1939/2007 na Comissão de Trabalho da Câmara; último andamento em 09/04/2025 designou relator para o PL ao qual está apensado."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:44:35Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2165895",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1632003",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.467, de 2017"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "bd3ad3633251755a",
+ "hash_tramitacao": "4d626effec4e8e37",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A CLT determina qual índice corrige os valores que uma empresa deve pagar a um trabalhador depois de uma condenação na Justiça do Trabalho.",
+  "na_pratica": [
+   "Valores devidos por condenação judicial na Justiça do Trabalho passam a ser corrigidos pelo IPCA, calculado pelo IBGE, em vez da Taxa Referencial.",
+   "Trabalhadores que ganham ações passam a receber correção que, segundo o autor, reflete melhor a inflação do período.",
+   "Empresas condenadas judicialmente pagam o valor atualizado pelo novo índice, sem alteração nas regras de juros ou de indenização por danos."
+  ],
+  "hoje": "A regra em vigor hoje determina que a atualização dos créditos de condenação judicial trabalhista seja feita pela Taxa Referencial (TR).",
+  "segundo_o_autor": "Segundo a justificação, a Reforma Trabalhista de 2017 passou a usar a TR para corrigir créditos trabalhistas, mas esse índice não recompõe o valor real da dívida. O autor cita decisão do TST que já determinou o uso do IPCA para esses créditos, baseada em entendimento do STF sobre correção de precatórios. Ele afirma que o projeto apenas confirma na lei o que os tribunais já vêm decidindo.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-08T03:44:35Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

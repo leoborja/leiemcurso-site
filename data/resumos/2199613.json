@@ -1,0 +1,49 @@
+{
+ "id": 2199613,
+ "titulo": "Cria novos cartórios de notas e registros em regiões do Distrito Federal",
+ "tldr": [
+  "Acrescenta cartórios (ofícios de notas, protesto de títulos e registro de imóveis) em Santa Maria, São Sebastião, Riacho Fundo, Águas Claras e Ceilândia, e desmembra um cartório de registro de imóveis existente.",
+  "Moradores dessas regiões administrativas do Distrito Federal e os cartórios (serventias extrajudiciais) já instalados na área.",
+  "Está pronta para votação no Plenário da Câmara dos Deputados desde 28/02/2024, após parecer aprovado na Comissão de Constituição e Justiça em 13/09/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T01:46:20Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2199613",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1738704",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "6df3afc67174993a",
+ "hash_tramitacao": "a8230158d7cfa9e4",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Lei de Organização Judiciária do Distrito Federal define quantos e quais cartórios existem em cada região administrativa. O projeto altera essa lei para criar novos cartórios em áreas que cresceram sem acompanhamento proporcional de serventias.",
+  "na_pratica": [
+   "Santa Maria passa a ter um cartório de notas, registro civil, títulos, documentos e protesto de títulos.",
+   "São Sebastião, Riacho Fundo e Águas Claras passam a ter cada um um cartório de notas e protesto de títulos.",
+   "Ceilândia passa a ter mais um cartório de notas e protesto de títulos, além do já existente.",
+   "Um cartório de registro de imóveis é desmembrado, criando um novo serviço com área própria em Samambaia e Recanto das Emas."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, regiões como Santa Maria, São Sebastião, Riacho Fundo e Águas Claras cresceram em população sem receber serviços notariais e de registro correspondentes, diferente do que ocorreu com os serviços judiciais. O autor cita dados do IBGE e da Codeplan sobre população dessas regiões para justificar a criação dos novos cartórios, em atendimento a meta do Conselho Nacional de Justiça sobre reestruturação de serviços extrajudiciais.",
+  "depende_de": "O texto não indica prazo de vigência próprio nem condição adicional além da aprovação da alteração legal.",
+  "gerado_em": "2026-12-08T01:46:19Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

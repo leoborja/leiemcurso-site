@@ -1,0 +1,51 @@
+{
+ "id": 2624348,
+ "titulo": "Define regras para plataformas digitais entregarem dados à polícia em emergências e muda crimes digitais",
+ "tldr": [
+  "Plataformas poderão repassar dados à polícia sem ordem judicial em situações excepcionais previstas no texto, com validação judicial em 48 horas. Também altera crimes de abuso infantil online.",
+  "Plataformas digitais e provedores de internet, Polícias Civis e Federal, Ministério Público e usuários de internet.",
+  "Urgência aprovada por unanimidade no Plenário em 02/12/2026; aguarda relator na Comissão de Comunicação desde 07/12/2026, com análise simultânea em outras comissões."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-08T17:56:44Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2624348",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3128549",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 8.069, de 1990",
+  "Lei nº 12.965, de 2014",
+  "Lei nº 13.675, de 2018"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "2a72cf503f830502",
+ "hash_tramitacao": "85c29f0cc7d77830",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Marco Civil da Internet obriga empresas a guardar registros de conexão e acesso dos usuários. Em regra, a polícia precisa de ordem judicial para obter esses dados.",
+  "na_pratica": [
+   "Plataformas podem enviar dados à polícia por conta própria só quando houver, em conjunto, risco grave à vida, abuso sexual infantil, maus-tratos a animais e indícios de autoria.",
+   "Dados entregues sem ordem judicial precisam ser validados por um juiz em até 48 horas, ou não valem como prova, salvo para salvar vidas.",
+   "Toda plataforma que opera no Brasil deve manter canal para receber comunicações de emergência da polícia.",
+   "O texto cria crime para quem obtém ou usa dados com pedidos fraudulentos e revoga a redução de pena para quem guarda pouco material de abuso infantil."
+  ],
+  "hoje": "Quem possui material de abuso sexual infantil tem pena de 3 a 6 anos, reduzida de um sexto a um terço se a quantidade for pequena.",
+  "segundo_o_autor": "Segundo a justificação, a lei não trata de casos urgentes em que esperar ordem judicial é inviável, como risco à vida ou abuso sexual infantil online. O autor afirma que o projeto cria um regime de repasse emergencial com controle posterior e relatórios. Ele cita estudos que ligam violência contra animais a crimes mais graves contra pessoas.",
+  "depende_de": "Entra em vigor seis meses após a publicação.",
+  "gerado_em": "2026-12-08T17:56:44Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

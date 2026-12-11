@@ -1,0 +1,49 @@
+{
+ "id": 2285803,
+ "titulo": "Cria locação de interesse social para imóveis da União não usados em serviço público",
+ "tldr": [
+  "Altera a lei dos imóveis da União para obrigar a locação de interesse social, sem licitação, de edificações federais não usadas em serviço público e com potencial residencial, destinadas a famílias de baixa renda.",
+  "Famílias com renda mensal de até 2 salários mínimos; a Secretaria do Patrimônio da União e prefeituras com programas habitacionais.",
+  "Aguarda designação de relator na Comissão de Previdência, Assistência Social, Infância, Adolescência e Família da Câmara desde 06/02/2026; já foi aprovado com substitutivo na Comissão de Seguridade Social e Família em 14/06/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:55:47Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2285803",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2023346",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Decreto-Lei nº 9.760, de 1946"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "51150a2a770ce170",
+ "hash_tramitacao": "3f2bd1b3b959df61",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O patrimônio da União inclui imóveis que podem ser alugados, cedidos ou aforados quando não usados em serviço público; a Secretaria do Patrimônio da União (S.P.U.) fixa hoje o valor de aluguel desses imóveis.",
+  "na_pratica": [
+   "Edificações da União não usadas em serviço público e com potencial residencial devem ser destinadas a locação de interesse social, sem licitação, com sorteio público se houver mais famílias interessadas que unidades.",
+   "O valor do aluguel não pode passar de meio salário mínimo, e só pode locar para famílias com renda mensal de até 2 salários mínimos.",
+   "A Secretaria do Patrimônio da União pode fazer parceria com o município do imóvel para destinar as locações a famílias de programa habitacional municipal.",
+   "As famílias beneficiárias é que fazem as adaptações necessárias para tornar o imóvel habitável."
+  ],
+  "hoje": "Hoje a lei permite alugar imóveis da União não usados em serviço público, mas não prevê locação de interesse social nem limite de renda ou de valor do aluguel para esse fim; cabe à Secretaria do Patrimônio da União fixar livremente o valor.",
+  "segundo_o_autor": "Segundo a justificação, a propriedade pública deve cumprir função social, o que exige destinar a algum uso os imóveis da União sem finalidade específica. O autor afirma que o projeto garante essa função social ao mesmo tempo em que beneficia famílias de renda mensal de até 2 salários mínimos, fixando regras para o Poder Executivo seguir.",
+  "depende_de": "O texto não indica fonte de recursos; entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-08T02:55:47Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

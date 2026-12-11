@@ -1,0 +1,51 @@
+{
+ "id": 2116671,
+ "titulo": "Obriga empresa contratante a garantir direitos trabalhistas de terceirizados",
+ "tldr": [
+  "A empresa que contrata serviços terceirizados passa a responder pelos direitos trabalhistas e previdenciários dos terceirizados e deve separar dinheiro para pagar férias, 13º e FGTS desses trabalhadores.",
+  "Empresas e órgãos públicos que contratam serviços terceirizados e os trabalhadores terceirizados.",
+  "Aguarda parecer na Comissão de Desenvolvimento Econômico, Indústria, Comércio e Serviços da Câmara, devolvida ao relator em 30/11/2026. Tramita apensada a outros projetos."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T01:56:12Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2116671",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1506268",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.036, de 1990",
+  "Decreto-Lei nº 5.452, de 1943",
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "7f2cfe68c4b70fd0",
+ "hash_tramitacao": "331f0bbf83898950",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A terceirização é quando uma empresa contrata outra para prestar serviços com seus próprios funcionários. Hoje, segundo o texto, a lei das licitações já isenta a administração pública de pagar encargos fiscais e comerciais não quitados pela contratada, mas há dúvida sobre os encargos trabalhistas.",
+  "na_pratica": [
+   "A empresa que contrata o serviço passa a responder pelos direitos trabalhistas e previdenciários não pagos pela prestadora.",
+   "A contratante deve reter parte do pagamento mensal para formar reserva para 13º salário, férias e verbas de rescisão.",
+   "A contratante passa a ser responsável pelos depósitos do FGTS dos terceirizados.",
+   "Quem descumprir a lei paga multa de R$ 1.000,00 por trabalhador prejudicado."
+  ],
+  "hoje": "Hoje, pela lei das licitações, a inadimplência da empresa contratada quanto a encargos fiscais e comerciais não transfere a responsabilidade à administração pública; o projeto deixa de fora dessa regra os direitos trabalhistas.",
+  "segundo_o_autor": "Segundo a justificação, a terceirização tem sido usada por órgãos públicos e empresas privadas para lesar direitos trabalhistas, e trabalhadores frequentemente veem as empresas encerrarem atividades sem pagar o que devem. A autora afirma que uma proposta anterior dela, que exigia só garantia de encargos trabalhistas, era insuficiente por não prever sanção e por não abranger contratações privadas. Ela destaca ainda a garantia de férias para quem é sucessivamente contratado por diferentes empresas no mesmo posto.",
+  "depende_de": "O texto entra em vigor na data de publicação e não indica prazo adicional para regulamentação.",
+  "gerado_em": "2026-12-08T01:56:12Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

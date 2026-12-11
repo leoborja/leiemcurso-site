@@ -1,0 +1,48 @@
+{
+ "id": 2123795,
+ "titulo": "Reduz de cinco para um ano o tempo mínimo de existência para credenciar entidades no Pronater",
+ "tldr": [
+  "Entidades poderão se credenciar no Pronater, programa de assistência técnica rural, com apenas um ano de constituição, mas o número de famílias atendidas cresce progressivamente até cinco anos.",
+  "Entidades privadas que prestam assistência técnica e extensão rural a agricultores familiares.",
+  "Virou a Lei 14.615/2023, publicada em 10/07/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T00:50:51Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2123795",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1525756",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 12.188, de 2010"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "b07baca70a593489",
+ "hash_tramitacao": "ecc3f82e8c46927f",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Pronater é o programa federal de assistência técnica e extensão rural para agricultura familiar e reforma agrária, que credencia entidades para prestar esse serviço. A lei em vigor exigia cinco anos de constituição para o credenciamento.",
+  "na_pratica": [
+   "Entidades privadas passam a poder se credenciar no Pronater com apenas um ano de existência.",
+   "Entidades com entre um e cinco anos de constituição atendem um número máximo de famílias definido progressivamente por regulamento.",
+   "Entidades públicas continuam dispensadas da exigência de tempo mínimo de constituição."
+  ],
+  "hoje": "A lei em vigor exigia que a entidade estivesse constituída há mais de cinco anos para se credenciar no Pronater, sem a possibilidade de atendimento progressivo que o texto cria.",
+  "segundo_o_autor": "Segundo a justificação, a exigência de cinco anos de constituição desestimulava a entrada de novas entidades executoras, porque entidades privadas têm dificuldade de sobreviver financeiramente antes de poderem contratar com o governo. O autor afirma que a proposta reduz esse prazo para um ano, mas limita progressivamente o número de famílias atendidas conforme o tempo de existência da entidade, por exemplo, até mil famílias no primeiro ano e até duas mil no segundo. Segundo a justificação, isso incentivaria a entrada de novas entidades e a concorrência entre elas.",
+  "depende_de": "O número máximo de famílias atendidas por entidades com um a cinco anos de constituição será definido em regulamento.",
+  "gerado_em": "2026-12-08T00:50:51Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

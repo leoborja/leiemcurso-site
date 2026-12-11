@@ -1,0 +1,47 @@
+{
+ "id": 2647251,
+ "titulo": "Exige verificação biométrica de identidade para habilitar ou alterar linhas de telefone celular",
+ "tldr": [
+  "Hoje a lei exige cadastro só de linhas pré-pagas. Pelo projeto, qualquer habilitação, troca de chip ou mudança de titular exigirá validação biométrica com documento com foto. Linhas antigas terão 90 dias para se adequar ou serão suspensas.",
+  "Usuários de telefonia, pessoas e empresas, e as operadoras de telecomunicações.",
+  "Em 26/11/2026 passou a tramitar junto (apensado) com o PL 6848/2025, na Câmara."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T18:52:25Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2647251",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3182429",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 10.703, de 2003"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "82dc5edfc9ae8a87",
+ "hash_tramitacao": "e4a13cfbde6a3945",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "Toda linha de celular está ligada a um cadastro do usuário mantido pela operadora. A lei que trata desse cadastro cobre só as linhas pré-pagas.",
+  "na_pratica": [
+   "Operadoras de telefonia só podem habilitar, trocar chip, transferir ou portar uma linha depois de confirmar a identidade do usuário por biometria comparada a documento oficial com foto.",
+   "Empresas que contratam linhas devem comprovar que existem legalmente e ter a identidade de seus representantes verificada por biometria.",
+   "Operadoras devem prevenir fraudes, impedir excesso de linhas numa mesma identidade e permitir que qualquer pessoa conteste o uso de seus dados.",
+   "Linhas já ativas devem ser verificadas em 90 dias, e as sem usuário verificado ficam suspensas, exceto para ligações a serviços de emergência."
+  ],
+  "hoje": "A lei exige que só as operadoras de linhas pré-pagas mantenham cadastro com nome, endereço e número de documento ou CPF do usuário, sem conferência biométrica.",
+  "segundo_o_autor": "Segundo a justificação, a lei não exige conferir se quem apresenta o documento é o titular, o que facilita golpes como a clonagem de WhatsApp e o sequestro de linha. O autor afirma que a exigência atual de selfie vem só de um plano das operadoras e vale apenas para pré-pagos. Segundo ele, a verificação biométrica em lei, para todas as linhas, impede o uso do documento de outra pessoa. Ele argumenta que não fixar um tipo de biometria protege contra imagens falsas feitas por inteligência artificial.",
+  "depende_de": "Entra em vigor 180 dias depois de publicada; as linhas já existentes têm mais 90 dias para a verificação.",
+  "gerado_em": "2026-12-04T18:56:27Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "id": 2123827,
+ "titulo": "Cria crime para quem recebe seguro-desemprego junto com outro benefício ou renda própria",
+ "tldr": [
+  "Cria crime específico para quem recebe seguro-desemprego ao mesmo tempo em que recebe outro benefício ou tem renda própria suficiente, com pena de reclusão de dois a sete anos e multa.",
+  "Trabalhadores que recebem seguro-desemprego e empregadores que simulam demissões ou deixam de registrar empregados.",
+  "Aguarda parecer na Comissão de Trabalho da Câmara dos Deputados; relator designado em 22/07/2026. Já recebeu parecer pela rejeição em 2017 e foi arquivada e desarquivada em 2019."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:13:48Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2123827",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1525901",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 7.998, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "be8a65d792f02181",
+ "hash_tramitacao": "7e1ae650f93ad37c",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O seguro-desemprego é um benefício pago pelo governo federal a trabalhadores demitidos sem justa causa, administrado com recursos do Fundo de Amparo ao Trabalhador. A lei em vigor já exige que o beneficiário não tenha outra renda própria suficiente nem receba certos outros benefícios.",
+  "na_pratica": [
+   "Quem recebe seguro-desemprego ao mesmo tempo em que recebe outro benefício ou tem renda própria suficiente comete crime, com pena de reclusão de dois a sete anos e multa.",
+   "Quem simula demissão sem justa causa para fraudar o recebimento do seguro-desemprego também fica sujeito à mesma pena.",
+   "Quem deixa de registrar um trabalhador para fraudar o benefício também é punido com essa pena."
+  ],
+  "hoje": "A lei em vigor já exige que o trabalhador não esteja recebendo outro benefício nem tenha renda própria suficiente para ter direito ao seguro-desemprego, mas não trata isso como crime específico.",
+  "segundo_o_autor": "Segundo a justificação, empregadores e trabalhadores fazem acordos informais para fraudar o seguro-desemprego, como deixar de registrar o empregado ou simular demissão sem justa causa. O autor afirma que, hoje, essa conduta já é tratada como estelionato contra a administração pública, mas defende um crime específico com pena maior para reprimir essas fraudes.",
+  "depende_de": "O texto entra em vigor na data de publicação e não depende de regulamentação adicional.",
+  "gerado_em": "2026-12-08T02:13:48Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

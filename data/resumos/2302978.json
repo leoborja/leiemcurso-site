@@ -1,0 +1,47 @@
+{
+ "id": 2302978,
+ "titulo": "Inclui créditos com garantia de recebíveis na recuperação judicial de empresas",
+ "tldr": [
+  "A regra que sujeita todos os créditos de uma empresa à recuperação judicial passa a mencionar expressamente os créditos garantidos por cessão fiduciária de títulos de crédito (a chamada trava bancária), incluindo-os nessa sujeição.",
+  "Empresas em recuperação judicial e bancos ou credores com garantia por cessão fiduciária de títulos de crédito.",
+  "Aguarda parecer na Comissão de Indústria, Comércio e Serviços da Câmara; novo relator designado em 21/05/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:21:58Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2302978",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2089901",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 11.101, de 2005"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "afb5501285bbe461",
+ "hash_tramitacao": "075c47d21e0fcc7c",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A lei de recuperação judicial e falências diz que todos os créditos existentes na data do pedido entram no processo, com algumas exceções, como créditos garantidos por propriedade de bens (alienação fiduciária).",
+  "na_pratica": [
+   "Créditos garantidos por cessão fiduciária de títulos de crédito (trava bancária) passam a constar explicitamente entre os créditos sujeitos à recuperação judicial.",
+   "Bancos e credores com esse tipo de garantia não poderão alegar que ela está fora do processo de recuperação."
+  ],
+  "hoje": "Hoje a lei sujeita à recuperação judicial todos os créditos existentes na data do pedido, sem citar expressamente a cessão fiduciária de títulos de crédito, o que gera dúvida sobre se ela está incluída.",
+  "segundo_o_autor": "Segundo a justificação, existe incerteza sobre se créditos garantidos por cessão fiduciária de títulos de crédito (a trava bancária) entram ou não na recuperação judicial, já que a lei só exclui expressamente quem é proprietário fiduciário de bens. O autor cita um artigo de jornal que defende que esses créditos deveriam estar sujeitos à recuperação, para viabilizar a superação da crise das empresas e preservar empregos.",
+  "depende_de": "Entra em vigor na data de publicação oficial.",
+  "gerado_em": "2026-12-08T02:21:58Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

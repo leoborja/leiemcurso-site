@@ -1,0 +1,47 @@
+{
+ "id": 2230136,
+ "titulo": "Dispensa assinatura de vizinhos para corrigir medidas de imóveis rurais georreferenciados",
+ "tldr": [
+  "Proprietários rurais que ajustam a medida ou o formato do terreno com coordenadas definidas pelo sistema geodésico oficial deixam de precisar da assinatura dos vizinhos confrontantes na planta e no memorial descritivo apresentados ao cartório.",
+  "Proprietários de imóveis rurais que regularizam o registro de suas terras com coordenadas georreferenciadas certificadas pelo INCRA.",
+  "Aguarda designação de relator na Comissão de Constituição e Justiça da Câmara desde 16/04/2025, tramitando com o PL 839/2021 apensado, após parecer aprovado na Comissão de Agricultura em 09/04/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:35:01Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2230136",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1835775",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 6.015, de 1973"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "869aaa9747056ed9",
+ "hash_tramitacao": "63af4764880631e1",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O registro de imóveis rurais usa coordenadas geográficas definidas pelo Sistema Geodésico Brasileiro, com precisão certificada pelo INCRA, para delimitar os limites de cada propriedade.",
+  "na_pratica": [
+   "Proprietários rurais que corrigem a medida do imóvel com coordenadas georreferenciadas certificadas pelo INCRA deixam de precisar da assinatura dos vizinhos confrontantes na planta e no memorial descritivo.",
+   "A dispensa vale mesmo quando a correção da medida muda a área total do imóvel registrado."
+  ],
+  "hoje": "Hoje a lei exige, para registrar mudança na medida do imóvel, planta e memorial descritivo assinados por profissional habilitado e também pelos vizinhos confrontantes.",
+  "segundo_o_autor": "Segundo a justificação, a exigência de assinatura dos vizinhos trava a regularização de imóveis rurais e cria obrigação excessiva aos proprietários, prejudicando o acesso a financiamento, que depende da regularidade do registro. O autor afirma que outra regra da mesma lei já dispensa essa assinatura em outros casos, por simples declaração do requerente, e que a mudança seguiu sugestão retirada durante a tramitação de uma medida provisória anterior.",
+  "depende_de": "O texto entra em vigor na data de publicação e não depende de regulamentação adicional.",
+  "gerado_em": "2026-12-08T03:35:01Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

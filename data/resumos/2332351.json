@@ -1,0 +1,49 @@
+{
+ "id": 2332351,
+ "titulo": "Fixa na lei a idade máxima de veículos usados em autoescolas",
+ "tldr": [
+  "O Código de Trânsito Brasileiro passa a listar diretamente, por categoria, a idade máxima dos veículos usados na formação de condutores.",
+  "Centros de formação de condutores (autoescolas).",
+  "Transformada na Lei Ordinária 14.921/2024, publicada em 11/07/2024. Último andamento registrado em 17/07/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T00:50:51Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2332351",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2197773",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.503, de 1997"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "f5b92f087b514b53",
+ "hash_tramitacao": "91ca8d3a4edcd6e1",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Segundo a justificação, o Conselho Nacional de Trânsito havia reduzido, por resolução, a idade máxima dos veículos usados por autoescolas, para 5, 8 e 15 anos conforme a categoria.",
+  "na_pratica": [
+   "Veículos da categoria A usados em autoescolas podem ter no máximo 8 anos de uso, excluído o ano de fabricação.",
+   "Veículos da categoria B podem ter no máximo 12 anos de uso.",
+   "Veículos das categorias C, D e E podem ter no máximo 20 anos de uso.",
+   "Esses limites passam a estar na própria lei, em vez de dependerem só de resolução do Contran."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a pandemia elevou os custos das autoescolas e reduziu sua receita, dificultando a renovação da frota exigida pela Resolução nº 789/2020 do Contran, que havia fixado limites de idade mais baixos que os previstos na lei. O autor afirma que ampliar o prazo evita endividamento das autoescolas sem relaxar as exigências de manutenção dos veículos.",
+  "depende_de": "Entra em vigor na data de sua publicação, sem outra condição prevista no texto.",
+  "gerado_em": "2026-12-08T00:50:51Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

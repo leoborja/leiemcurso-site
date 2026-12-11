@@ -1,0 +1,48 @@
+{
+ "id": 2318272,
+ "titulo": "Impede antecipar o vencimento de tributos por causa de feriados ou fins de semana",
+ "tldr": [
+  "Prazos de pagamento de tributos só podem começar ou vencer em dia útil, considerando feriados da União, do estado e do município do contribuinte, sem antecipar o vencimento final para dia útil anterior.",
+  "Contribuintes (pessoas e empresas) que pagam tributos federais, estaduais e municipais, e os entes públicos que os cobram.",
+  "Aguarda designação de relator na Comissão de Constituição e Justiça e de Cidadania da Câmara desde 10/02/2026, após parecer favorável a substitutivo apresentado em 09/12/2025, com projeto apensado (PLP 63/2023)."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:55:47Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2318272",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2150270",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 5.172, de 1966"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "cbe447824efc37f1",
+ "hash_tramitacao": "4a57be7b74362bf6",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "",
+  "na_pratica": [
+   "Prazos de pagamento de tributos só se iniciam ou vencem em dias úteis, considerando feriados da União, do estado e do município do domicílio do contribuinte.",
+   "Fica proibido antecipar o vencimento final de um tributo para o dia útil anterior a um feriado ou fim de semana; o novo vencimento deve ser sempre o dia útil seguinte.",
+   "Quando uma lei fixar o vencimento como o último dia útil de um período, esse vencimento passa a ser o primeiro dia útil seguinte ao fim do período."
+  ],
+  "hoje": "Hoje a lei prevê que prazos de pagamento só se iniciam ou vencem em dia de expediente normal na repartição onde corre o processo, sem mencionar expressamente feriados de outros entes federativos.",
+  "segundo_o_autor": "Segundo a justificação, a regra atual do Código Tributário Nacional considera apenas o expediente da repartição fiscal, mas os tributos são pagos por bancos, o que faz feriados municipais ou estaduais serem tratados erroneamente como dias úteis para tributos de outros entes. A autora cita exemplos de retenções de IRRF, PIS, Cofins, CSLL e IRPJ cujo vencimento é hoje antecipado para o dia útil anterior a feriados ou fins de semana. Ela argumenta que essa antecipação penaliza indevidamente o contribuinte com multas e juros e prejudica seu fluxo de caixa.",
+  "depende_de": "O texto entra em vigor na data de publicação e não menciona outra condição.",
+  "gerado_em": "2026-12-08T02:55:47Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

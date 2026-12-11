@@ -1,0 +1,48 @@
+{
+ "id": 2302991,
+ "titulo": "Permite postergar por até 10 anos o abatimento fiscal do ágio após fusão ou incorporação de empresas",
+ "tldr": [
+  "Empresas que incorporam, fundem ou se cindem com outra na qual pagaram ágio por rentabilidade futura podem escolher quando começar a abater esse valor do lucro real, em até 10 anos, mas depois de iniciado o abatimento deve seguir de forma linear, no máximo 1/60 por mês.",
+  "Empresas que realizam incorporação, fusão ou cisão envolvendo ágio pago por rentabilidade futura (goodwill) e a Receita Federal.",
+  "Aguarda parecer na Comissão de Indústria, Comércio e Serviços da Câmara; novo relator designado em 21/05/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:21:58Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2302991",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2089933",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 12.973, de 2014",
+  "Decreto-Lei nº 1.598, de 1977"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "b46b5d3eee268f09",
+ "hash_tramitacao": "52d4f43179caac6c",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Quando uma empresa paga mais do que o valor de mercado por outra, esperando lucros futuros, esse valor extra (ágio) pode ser abatido do lucro real tributável ao longo do tempo, após fusão, incorporação ou cisão.",
+  "na_pratica": [
+   "Empresas passam a poder escolher quando começar a abater o ágio do lucro real, em até 10 anos após a incorporação, fusão ou cisão.",
+   "Uma vez iniciado o abatimento, a empresa deve fazê-lo de forma linear e constante, sem interrupção, à razão máxima de 1/60 por mês."
+  ],
+  "hoje": "A Receita Federal entende, por meio de solução de consulta, que o abatimento do ágio deve começar logo no primeiro período de apuração após a fusão, incorporação ou cisão, sem poder ser adiado.",
+  "segundo_o_autor": "Segundo a justificação, a lei não diz explicitamente quando a empresa deve começar a abater o ágio, mas a Receita Federal entendeu, em solução de consulta de 2019, que a exclusão deve começar imediatamente após a fusão, incorporação ou cisão. O autor afirma ser justo dar mais liberdade às empresas para escolher quando iniciar esse abatimento, desde que o prazo não seja excessivo e a exclusão, uma vez começada, seja feita de forma linear.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-08T02:21:58Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

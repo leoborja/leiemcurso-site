@@ -1,0 +1,51 @@
+{
+ "id": 1280819,
+ "titulo": "Cria sistema federal de fiscalização agropecuária em portos, aeroportos e fronteiras",
+ "tldr": [
+  "É criado o Vigiagro, sistema de controle sobre a entrada e saída de animais, plantas e produtos agropecuários no país, com taxa própria, sanções administrativas e crimes específicos para quem descumprir as regras.",
+  "Importadores, exportadores, transportadoras e operadores de portos, aeroportos e postos de fronteira que lidam com mercadorias agropecuárias.",
+  "Aguarda designação de relator na Comissão de Finanças e Tributação da Câmara desde 25/11/2024, após parecer aprovado na Comissão de Agricultura em 12/11/2024, com o PL 1928/2015 apensado."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T04:23:59Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=1280819",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1339344",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 12.016, de 2009",
+  "Lei nº 10.406, de 2002",
+  "Decreto-Lei nº 2.848"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "b6ca72096b5ffc71",
+ "hash_tramitacao": "a2d356ab4c7ff26e",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Hoje o Ministério da Agricultura, Pecuária e Abastecimento já opera um sistema de vigilância agropecuária internacional com base em normas infralegais, sem lei específica que defina os procedimentos de fiscalização.",
+  "na_pratica": [
+   "Mercadorias, animais e materiais de interesse agropecuário que entram, saem ou transitam pelo país ficam sujeitos a controle e fiscalização pelo Vigiagro.",
+   "Armazéns, terminais e recintos usados em importação, exportação ou trânsito agropecuário precisam ser habilitados pelo Vigiagro para operar.",
+   "O texto cria crimes específicos, como introduzir no país animais ou vegetais com agentes de doença, com penas de reclusão e multa.",
+   "É instituída a Taxa de Vigilância Agropecuária Internacional, cujo valor e forma de cobrança serão definidos em regulamento."
+  ],
+  "hoje": "A Lei nº 12.016/2009 hoje já impede liminar sobre entrega de mercadorias importadas; o projeto acrescenta a essa vedação a importação, exportação e trânsito agropecuário sem oitiva prévia.",
+  "segundo_o_autor": "Segundo a justificação, não existe hoje uma lei clara que defina os procedimentos de fiscalização sobre a entrada e saída de mercadorias agropecuárias, apesar de o Ministério da Agricultura já operar controles baseados em normas infralegais. O autor afirma que o projeto, baseado em anteprojeto do sindicato dos fiscais federais agropecuários, dá base legal consistente para essa fiscalização, criando a taxa, o passaporte de trânsito de animais e as sanções cabíveis.",
+  "depende_de": "A lei entra em vigor 60 dias depois de publicada, e a Taxa de Vigilância Agropecuária Internacional passa a ser devida a partir do primeiro dia útil do exercício seguinte; valores e forma de cobrança serão definidos em regulamento.",
+  "gerado_em": "2026-12-08T04:23:59Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

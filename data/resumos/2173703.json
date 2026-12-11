@@ -1,0 +1,49 @@
+{
+ "id": 2173703,
+ "titulo": "Cria pensão para dependentes de quem morreu esperando anistia de lei de 1994",
+ "tldr": [
+  "Dependentes de pessoas que pediram anistia prevista em lei de 1994 e morreram antes do processo terminar passam a poder receber pensão, calculada como se a anistia tivesse sido concedida.",
+  "Dependentes legais de servidores e empregados públicos falecidos que haviam pedido anistia prevista na lei de 1994 sobre demissões entre 1990 e 1992.",
+  "Pronta para votação na Comissão de Previdência, Assistência Social, Infância, Adolescência e Família da Câmara, com parecer favorável a substitutivo desde 17/04/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T04:54:17Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2173703",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1656250",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.878, de 1994"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "6ac696584977698f",
+ "hash_tramitacao": "a4483fe4aa780ebb",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A lei de 1994 concedeu anistia a servidores e empregados públicos demitidos de forma irregular ou por motivação política entre março de 1990 e setembro de 1992. O texto cria pensão para quem não recebeu esse benefício por ter morrido antes do processo terminar.",
+  "na_pratica": [
+   "Dependentes legais de quem pediu a anistia e morreu antes de o processo ser concluído passam a poder requerer uma pensão especial.",
+   "O pedido só será aceito se ficar comprovado que a pessoa falecida teria direito à anistia.",
+   "O valor da pensão seguirá as regras do regime previdenciário ao qual o falecido teria sido incluído, sem efeito retroativo.",
+   "A concessão do benefício depende da criação de dotações orçamentárias específicas para esse fim."
+  ],
+  "hoje": "A lei de anistia de 1994 não prevê benefício para dependentes de quem morreu antes de o pedido ser julgado; o projeto cria essa pensão.",
+  "segundo_o_autor": "Segundo a justificação, o processo de anistia de servidores e empregados demitidos de forma irregular entre 1990 e 1992 teve interrupções, e muitas pessoas morreram antes de ter seu direito reconhecido pelo poder público. A autora afirma que, embora não seja possível reparar o sofrimento já ocorrido, é possível amenizar seus efeitos garantindo pensão aos dependentes desses falecidos.",
+  "depende_de": "O texto diz que a concessão do benefício depende da criação de dotações orçamentárias específicas.",
+  "gerado_em": "2026-12-08T04:54:17Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

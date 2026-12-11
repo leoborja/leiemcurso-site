@@ -1,0 +1,50 @@
+{
+ "id": 2403910,
+ "titulo": "Reorganiza o sistema tributário nacional e cria tributos sobre bens e serviços",
+ "tldr": [
+  "Cria o IBS e a CBS, novos tributos sobre consumo que substituem outros existentes, define regras de transição até 2033 e cria um Comitê Gestor para administrar a cobrança entre estados e municípios.",
+  "Contribuintes em geral, empresas, Estados, Distrito Federal, Municípios e o Comitê Gestor do Imposto sobre Bens e Serviços.",
+  "Transformada na Emenda Constitucional 132/2023, promulgada em 20/12/2023; último andamento registrado em 16/02/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T00:50:51Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2403910",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2359720",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Constituição Federal",
+  "Lei nº 9.440, de 1997"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "c4657cd143d3369e",
+ "hash_tramitacao": "b7751a11922df741",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O sistema tributário nacional é o conjunto de regras da Constituição sobre impostos e contribuições. A emenda cria dois tributos sobre consumo, o IBS e a CBS, para substituir gradualmente outros já existentes, com arrecadação dividida entre União, Estados, Distrito Federal e Municípios.",
+  "na_pratica": [
+   "Estados, Distrito Federal e Municípios passam a ter um Comitê Gestor para administrar e distribuir a arrecadação do novo Imposto sobre Bens e Serviços.",
+   "Microempresas e empresas de pequeno porte do Simples Nacional podem optar por recolher o IBS e a contribuição social pelas regras normais em vez do regime único.",
+   "Compras e importações feitas pela administração pública direta, autarquias e fundações públicas têm a arrecadação do IBS direcionada ao ente federativo que contratou.",
+   "A partir de 2027 e de 2033, tributos hoje existentes são revogados em etapas, conforme calendário fixado no texto."
+  ],
+  "hoje": "O texto fixa que a contribuição ao PIS continuará cobrada pelas regras atuais até que uma lei trate da matéria, e mantém, até 2027 e 2033, impostos que serão depois revogados.",
+  "segundo_o_autor": "",
+  "depende_de": "A criação efetiva do IBS e da CBS depende de lei complementar, e partes da emenda só entram em vigor em 2027 e em 2033.",
+  "gerado_em": "2026-12-08T00:50:51Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

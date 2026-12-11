@@ -1,0 +1,49 @@
+{
+ "id": 561001,
+ "titulo": "Cria regra para destinar metade dos recursos do FAT a municípios com menor desenvolvimento humano",
+ "tldr": [
+  "Pelo menos metade dos recursos que o Fundo de Amparo ao Trabalhador repassa ao BNDES para programas de desenvolvimento econômico deve ir a projetos de arranjos produtivos locais em municípios com IDH-M abaixo da média nacional.",
+  "O BNDES e municípios com Índice de Desenvolvimento Humano Municipal abaixo da média nacional interessados em financiamento para arranjos produtivos locais.",
+  "Aguarda parecer na Comissão de Finanças e Tributação da Câmara; relator foi designado em 22/12/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T01:14:21Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=561001",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1043267",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.019, de 1990",
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "138fd55cc878d2fc",
+ "hash_tramitacao": "89b22a89ae1048c2",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Fundo de Amparo ao Trabalhador (FAT) repassa parte da arrecadação do PIS/Pasep ao BNDES para financiar programas de desenvolvimento econômico.",
+  "na_pratica": [
+   "O BNDES passa a ter de destinar pelo menos 50% dos recursos do FAT para programas de desenvolvimento econômico a projetos de arranjos produtivos locais em municípios com IDH-M abaixo da média nacional.",
+   "Se não houver demanda suficiente de projetos que cumpram esse critério, o BNDES pode aplicar o restante em projetos de outros municípios.",
+   "A lei passa a definir arranjo produtivo local como grupo de agentes econômicos de uma mesma cadeia produtiva, situados em um território, com cooperação voltada a gerar renda e emprego locais."
+  ],
+  "hoje": "Hoje a lei determina que ao menos 28% da arrecadação do PIS/Pasep sejam repassados ao BNDES para programas de desenvolvimento econômico, sem exigir destinação mínima a municípios de menor IDH-M.",
+  "segundo_o_autor": "",
+  "depende_de": "Entra em vigor na data de publicação; não depende de regulamentação adicional.",
+  "gerado_em": "2026-12-08T01:14:21Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

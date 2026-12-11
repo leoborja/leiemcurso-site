@@ -1,0 +1,49 @@
+{
+ "id": 2308483,
+ "titulo": "Regulamenta regra que exclui contribuições baixas do cálculo da aposentadoria",
+ "tldr": [
+  "Detalha como funciona o descarte de contribuições previdenciárias que reduzem o valor do benefício, desde que o tempo mínimo exigido já esteja contemplado, e proíbe usar o tempo descartado para outros fins.",
+  "Segurados do INSS, de regimes próprios de servidores e de regimes militares que pedem aposentadoria.",
+  "Aguarda relatoria na Comissão de Previdência, Assistência Social, Infância, Adolescência e Família, devolvida sem parecer em 08/08/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T04:39:12Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2308483",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2110201",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "ce97749dee207910",
+ "hash_tramitacao": "fb5391c8e2fd610d",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A reforma da Previdência de 2019 criou uma regra que permite excluir do cálculo da aposentadoria as contribuições que reduziriam o valor do benefício, desde que o tempo mínimo já esteja garantido. O projeto detalha essa regra.",
+  "na_pratica": [
+   "Segurados podem excluir do cálculo da média salarial as contribuições que reduzem o valor do benefício, desde que o tempo mínimo exigido já esteja incluído na média.",
+   "O tempo excluído não pode ser usado para aumentar pontos de idade e tempo de contribuição, nem para cumprir período adicional exigido na aposentadoria.",
+   "O tempo excluído também não pode ser usado para completar tempo em outro regime previdenciário ou para aposentadorias militares.",
+   "O regulamento do Poder Executivo deve detalhar outras regras do descarte, preservando o equilíbrio financeiro do sistema."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, alguns advogados têm defendido que uma única contribuição sobre o teto da Previdência garantiria aposentadoria no valor máximo, interpretação que o autor considera equivocada da regra do descarte criada pela reforma de 2019. O autor afirma que essa regra serve apenas para que o tempo além do mínimo não reduza o benefício, não para elevá-lo ao teto com poucas contribuições. Ele argumenta que essa leitura beneficiaria poucos segurados em detrimento do equilíbrio atuarial do sistema.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-08T04:39:12Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "id": 2264367,
+ "titulo": "Cria regras para obter e usar provas digitais em investigações e processos, com novos crimes digitais",
+ "tldr": [
+  "Passa a existir lei específica sobre como provas digitais (dados em computadores, celulares e redes) podem ser obtidas e usadas em investigações e processos, com novos crimes relacionados a ataques a sistemas informáticos.",
+  "Autoridades policiais, Ministério Público, Judiciário, provedores de internet e pessoas investigadas em processos criminais ou civis.",
+  "No Plenário da Câmara, pronta para pauta, com urgência aprovada em 09/12/2024; requerimento de audiência pública conjunta aprovado em 06/05/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T01:46:19Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2264367",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1936366",
+ "inteiro_teor": "cortado",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "f05163e0ae7d9437",
+ "hash_tramitacao": "31345729a2ae4f09",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O texto trata de prova digital, informação armazenada ou transmitida em meios eletrônicos (como mensagens, arquivos ou registros de acesso) usada em investigações e processos.",
+  "na_pratica": [
+   "Investigadores e partes em processos devem comprovar a autenticidade e integridade das provas digitais, incluindo metadados e cadeia de custódia.",
+   "Provedores de internet devem guardar por um ano registros que permitam identificar os usuários de seus serviços.",
+   "Interessados podem pedir ordem judicial para acessar prova digital sob controle de terceiros, de forma individualizada, sem pedidos genéricos.",
+   "Quem falsificar, alterar ou destruir dados digitais, ou invadir dispositivo eletrônico sem autorização, fica sujeito a pena de reclusão e multa."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, leis como o Marco Civil da Internet e a Lei Geral de Proteção de Dados regularam o ambiente digital, mas não definiram protocolos específicos para a prova digital, que tem natureza distinta da prova física. O autor afirma que a migração das relações sociais para o meio eletrônico exige uma norma própria sobre obtenção e admissibilidade dessas provas. Ele cita que, em 2018, a internet era usada em 79,1% dos domicílios brasileiros.",
+  "depende_de": "Entra em vigor 60 dias após a data de publicação.",
+  "gerado_em": "2026-12-08T01:46:19Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

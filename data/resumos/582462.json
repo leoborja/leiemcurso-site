@@ -1,0 +1,51 @@
+{
+ "id": 582462,
+ "titulo": "Permite que aposentados de baixa renda deduzam gastos com remédios do imposto de renda",
+ "tldr": [
+  "Aposentados e pensionistas com provento abaixo de 6 salários-mínimos mensais passam a poder abater despesas com medicamentos próprios ou de dependentes da base de cálculo do imposto de renda, desde que comprovadas por receita médica e nota fiscal.",
+  "Aposentados e pensionistas cujo provento ou pensão mensal seja inferior a 6 salários-mínimos.",
+  "Aguarda pauta na Comissão de Finanças e Tributação da Câmara, após parecer favorável do relator em 30/06/2026; último andamento em 08/07/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T01:05:58Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=582462",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1104202",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.250, de 1995",
+  "Constituição Federal",
+  "Lei Complementar nº 101, de 2000"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "69bda5c90fef15dd",
+ "hash_tramitacao": "30c3f01efaa83c8c",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O imposto de renda da pessoa física é calculado sobre uma base que já permite abater gastos como educação e saúde. O projeto cria uma dedução nova, só para despesas com medicamentos de aposentados de baixa renda.",
+  "na_pratica": [
+   "Aposentados e pensionistas com provento mensal abaixo de 6 salários-mínimos podem deduzir gastos com remédios da base do imposto de renda.",
+   "A dedução vale também para medicamentos de dependentes, desde que haja receita médica e nota fiscal.",
+   "O governo federal terá de calcular e informar no orçamento quanto deixa de arrecadar com a medida.",
+   "A dedução só começa a valer a partir de janeiro do ano seguinte ao da inclusão no demonstrativo orçamentário."
+  ],
+  "hoje": "Hoje a lei permite deduzir gastos com médicos, exames e instrução, mas não prevê dedução específica para medicamentos.",
+  "segundo_o_autor": "",
+  "depende_de": "O Poder Executivo deve estimar o impacto na arrecadação e incluí-lo no orçamento; a dedução só produz efeitos a partir de janeiro do ano seguinte a essa inclusão.",
+  "gerado_em": "2026-12-08T01:05:58Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

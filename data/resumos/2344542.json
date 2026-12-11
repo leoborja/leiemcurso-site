@@ -1,0 +1,49 @@
+{
+ "id": 2344542,
+ "titulo": "Muda a regra para calcular o salário de servidores em países sem fator de conversão definido",
+ "tldr": [
+  "Define regras para calcular a parte do salário de servidores públicos lotados em locais no exterior que não constam na tabela oficial de fatores de conversão usada para corrigir a remuneração.",
+  "Servidores públicos e militares em serviço da União no exterior.",
+  "Virou lei (Lei 14.566/2023) em 05/05/2023, após aprovação do Congresso Nacional."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T00:50:51Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2344542",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2479807",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 5.809, de 1972"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "9cc3f42883a6cd87",
+ "hash_tramitacao": "ceb98a492ae74376",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Lei de Retribuição no Exterior fixa a remuneração de servidores e militares lotados em postos diplomáticos e consulares, usando uma tabela de fatores de conversão por cidade para ajustar os valores conforme o custo de vida local.",
+  "na_pratica": [
+   "Quando a cidade do servidor não está na tabela, usa-se o fator geral definido para o país.",
+   "Se não houver fator geral para o país, usa-se o fator da capital daquele país.",
+   "Se não houver fator geral nem fator da capital, aplica-se o valor fixo de 96,72.",
+   "A tabela de fatores de conversão passa a incluir novas cidades, como Manama, Chengdu e Marselha."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a exposição de motivos, a falta de critério objetivo para calcular a remuneração em localidades fora da tabela dificultava lotar servidores em postos novos no exterior sem aprovação de lei específica. O texto resolve isso ao criar uma ordem de critérios (fator geral do país, depois capital, depois valor fixo). O autor afirma que a medida não gera despesa adicional, pois trata de organização administrativa.",
+  "depende_de": "Entra em vigor na data de publicação; a mudança decorre da necessidade de lotar servidores em postos já criados por decreto presidencial.",
+  "gerado_em": "2026-12-08T00:50:51Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

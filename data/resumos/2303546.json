@@ -1,0 +1,47 @@
+{
+ "id": 2303546,
+ "titulo": "Isenta do Imposto Territorial Rural áreas que sofrem inundações periódicas",
+ "tldr": [
+  "Áreas rurais que ficam periodicamente alagadas e por isso não podem ser exploradas economicamente deixam de entrar no cálculo do Imposto Territorial Rural (ITR).",
+  "Proprietários de imóveis rurais sujeitos a inundações periódicas, como na região do Pantanal.",
+  "Aguarda designação de relator na Comissão de Finanças e Tributação da Câmara desde 16/04/2025, após parecer aprovado na Comissão de Agricultura em 09/04/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:35:01Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2303546",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2092015",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.393, de 1996"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "8205c3efab429065",
+ "hash_tramitacao": "50661f46e977cca7",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O ITR é cobrado sobre a área tributável do imóvel rural, calculada ao excluir da área total trechos que hoje já são descontados por lei, como terras de preservação permanente ou alagadas para construção de hidrelétricas.",
+  "na_pratica": [
+   "Proprietários rurais passam a poder excluir do cálculo do ITR áreas sujeitas a inundações periódicas que impedem sua exploração econômica, ainda que de forma temporária.",
+   "O Ministério da Agricultura passa a certificar essas áreas alagadas, mediante requerimento do proprietário interessado, conforme regulamento a ser definido."
+  ],
+  "hoje": "A lei em vigor já exclui do cálculo do ITR áreas de preservação permanente e áreas alagadas para reservatórios de hidrelétricas, mas não prevê exclusão para áreas sujeitas a inundações periódicas naturais.",
+  "segundo_o_autor": "Segundo a justificação, áreas que ficam boa parte do ano cobertas de água, como no Pantanal, não podem ser exploradas economicamente, mas hoje continuam sendo tributadas como se pudessem. O autor afirma que o projeto corrige essa distorção e cita que a lei já exclui do cálculo do imposto áreas alagadas para reservatórios de hidrelétricas por razão semelhante.",
+  "depende_de": "O texto entra em vigor na data de publicação, e a certificação das áreas alagadas depende de regulamento ainda a ser definido pelo Ministério da Agricultura.",
+  "gerado_em": "2026-12-08T03:35:01Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

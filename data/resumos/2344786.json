@@ -1,0 +1,48 @@
+{
+ "id": 2344786,
+ "titulo": "Reduz a largura da faixa de fronteira em estados do Sul, Centro-Oeste e Rondônia",
+ "tldr": [
+  "A faixa de terra junto à fronteira com regras especiais de uso e restrições a estrangeiros passa a ter larguras diferentes por região, menores no Sul e no Centro-Oeste, mantendo a largura atual só no Acre, Amazonas, Amapá, Pará e Roraima.",
+  "Moradores, empresas e governos dos estados fronteiriços do Rio Grande do Sul, Santa Catarina, Paraná, Mato Grosso do Sul, Mato Grosso, Rondônia e estados da Região Norte.",
+  "Aguarda parecer na Comissão de Integração Nacional da Câmara dos Deputados desde 25/02/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:55:47Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2344786",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2226972",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 6.634, de 1979"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "f6c97eebdb284e06",
+ "hash_tramitacao": "d82997407641a717",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A faixa de fronteira é uma área de terra junto aos limites terrestres do país, hoje fixada em uma mesma largura em toda a extensão da fronteira, com restrições a certas atividades e à participação de estrangeiros, salvo autorização do Conselho de Defesa Nacional.",
+  "na_pratica": [
+   "A faixa de fronteira passa a ter larguras menores no Rio Grande do Sul, Santa Catarina, Paraná, Mato Grosso do Sul, Mato Grosso e Rondônia, cada um com um limite próprio definido no texto.",
+   "A faixa continua com a largura atual no Acre, Amazonas, Amapá, Pará e Roraima.",
+   "O Conselho de Defesa Nacional ganha poder para, de forma motivada e por decisão da maioria de seus membros, estabelecer condições mais ou menos rígidas que as já previstas na lei para atividades na faixa de fronteira."
+  ],
+  "hoje": "Hoje a faixa de fronteira tem a mesma largura em toda a extensão da fronteira terrestre do país, sem distinção por região.",
+  "segundo_o_autor": "Segundo a justificação, as condições de ocupação do território variam muito entre regiões, do Rio Grande do Sul, densamente povoado, à Região Norte, pouco povoada, o que justificaria larguras diferentes de faixa de fronteira. O autor afirma que a regra atual tem sido obstáculo a investimentos econômicos e à integração com países vizinhos do Mercosul, e argumenta que mudanças na forma de fazer guerra tornaram menos relevante a largura atual para fins de defesa. Ele também destaca que a Constituição fixa a faixa como limite máximo, enquanto a lei atual fixa um valor único.",
+  "depende_de": "O texto entra em vigor na data de publicação, sem outra condição indicada.",
+  "gerado_em": "2026-12-08T02:55:47Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

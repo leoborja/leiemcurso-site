@@ -1,0 +1,49 @@
+{
+ "id": 500796,
+ "titulo": "Cria fundo federal para financiar coleta e tratamento de lixo e resíduos hospitalares",
+ "tldr": [
+  "Cria um fundo federal, o Funalixo, que pode financiar com empréstimos ou repasses municípios para projetos de coleta, tratamento e destinação de resíduos sólidos e hospitalares.",
+  "Municípios, especialmente os de menor receita, e o órgão federal que vier a administrar o fundo.",
+  "Pronta para votação na Comissão de Finanças e Tributação da Câmara, com parecer do relator apresentado em 30/06/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:13:48Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=500796",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=866940",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.478, de 1997"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "03755a076629ceac",
+ "hash_tramitacao": "f0820adab990cbc1",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O projeto cria um fundo federal para financiar a gestão do lixo urbano e hospitalar nos municípios. O dinheiro viria de parte de royalties do petróleo, de convênios e de outras fontes, e seria administrado por um órgão que o Poder Executivo vai definir.",
+  "na_pratica": [
+   "Municípios passam a poder pedir empréstimos ou repasses não reembolsáveis do fundo para projetos de coleta, tratamento e destinação de resíduos sólidos e hospitalares.",
+   "Municípios com receita corrente líquida de até cinco milhões de reais têm prioridade para receber dinheiro do fundo sem precisar devolver.",
+   "Municípios inscritos no cadastro federal de inadimplentes (Cadin) ficam impedidos de receber recursos do fundo.",
+   "O fundo será administrado por um órgão que o Poder Executivo vai definir em regulamento, que também vai detalhar seu funcionamento."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o Brasil gera em média 228 mil toneladas de lixo urbano por dia, e muitos municípios ainda despejam lixo hospitalar sem tratamento adequado ou o queimam a céu aberto. O autor afirma que falta dinheiro suficiente para os municípios tratarem adequadamente esses resíduos, e que o fundo resolveria isso ao reunir recursos de royalties, convênios e outras fontes para financiar projetos municipais.",
+  "depende_de": "O texto diz que parte dos recursos vem de royalties de petróleo e outras fontes listadas, mas deixa a vinculação institucional e o funcionamento do fundo para regulamento do Poder Executivo.",
+  "gerado_em": "2026-12-08T02:13:48Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

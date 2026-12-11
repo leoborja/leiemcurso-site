@@ -1,0 +1,48 @@
+{
+ "id": 2322790,
+ "titulo": "Cria recurso adesivo nos Juizados Especiais e muda regra de honorários em segundo grau",
+ "tldr": [
+  "Passa a ser possível o recurso adesivo nos Juizados Especiais Civis, e os honorários de advogado em segundo grau passam a ser pagos pelo vencido, e não só pelo recorrente vencido.",
+  "Partes de processos nos Juizados Especiais Civis e seus advogados.",
+  "Aguarda apreciação do Senado desde 15/10/2025, após aprovação da redação final na Comissão de Constituição e Justiça e de Cidadania em 02/09/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T01:14:21Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2322790",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2168429",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.099, de 1995"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "db15368f554d616b",
+ "hash_tramitacao": "b435b6575a350e73",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Lei 9.099/1995 regula os Juizados Especiais Civis e Criminais, que julgam causas menos complexas de forma mais rápida.",
+  "na_pratica": [
+   "A parte que não recorreu primeiro pode aderir ao recurso da outra parte, quando ambas tiverem perdido parte da causa.",
+   "O recurso adesivo segue as mesmas regras do recurso principal e só é aceito se o recurso principal for admitido.",
+   "Em segundo grau, o vencido (e não apenas o recorrente vencido) passa a pagar honorários ao advogado do vencedor, entre dez e vinte por cento do valor da causa."
+  ],
+  "hoje": "Hoje a lei não prevê recurso adesivo nos Juizados Especiais, e em segundo grau só o recorrente vencido paga honorários ao advogado do vencedor.",
+  "segundo_o_autor": "Segundo a justificação, os tribunais hoje não admitem o recurso adesivo nos Juizados Especiais por falta de previsão legal, o que, segundo a autora, contraria os princípios de economia processual e celeridade que orientam esses juizados. Ela afirma que a mudança garante maior acesso à Justiça e à duração razoável do processo nas causas de menor complexidade.",
+  "depende_de": "O texto entra em vigor na data de publicação e não depende de regulamentação adicional.",
+  "gerado_em": "2026-12-08T01:14:21Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

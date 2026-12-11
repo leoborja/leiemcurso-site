@@ -1,0 +1,46 @@
+{
+ "id": 2642499,
+ "titulo": "Limita a 0,95% ao mês os juros do empréstimo consignado com desconto em folha",
+ "tldr": [
+  "O empréstimo consignado com parcelas descontadas do salário não poderia ter juros acima de 0,95% ao mês. Cláusulas com juros maiores ficam anuladas e passa a valer a taxa máxima. A regra só vale para contratos novos.",
+  "Trabalhadores que fazem empréstimo consignado e bancos e instituições financeiras que oferecem esse crédito.",
+  "Aguarda parecer na Comissão de Defesa do Consumidor da Câmara, com prazo para emendas aberto em 24/11/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T19:07:36Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2642499",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3169976",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 10.820, de 2003"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "583d5ab9e95c16ae",
+ "hash_tramitacao": "fddbce59215d1285",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "O crédito consignado é o empréstimo pago com parcelas descontadas direto do salário ou da remuneração do trabalhador com carteira assinada, quando ele autoriza. O dinheiro é emprestado por bancos e financeiras.",
+  "na_pratica": [
+   "Bancos e financeiras não podem cobrar mais de 0,95% de juros ao mês nos empréstimos consignados regidos por essa lei.",
+   "Se um contrato prever juros acima de 0,95% ao mês, essa cláusula não vale, e passa a ser aplicada automaticamente a taxa máxima.",
+   "O limite vale só para contratos assinados depois que a lei entrar em vigor."
+  ],
+  "hoje": "A lei atual permite o desconto das parcelas no salário e deixa para um regulamento os limites de valor do empréstimo e das prestações, mas não fixa um teto para os juros.",
+  "segundo_o_autor": "Segundo a justificação, o consignado tem pouco risco para os bancos, porque a parcela é descontada direto do salário, mas os juros cobrados são muito maiores do que esse risco justificaria. O autor cita que dados do Banco Central mostram juros de 5,9% ao mês para trabalhadores do setor privado. Segundo ele, um teto fixado em lei, junto com a anulação das cláusulas acima do limite, protege o consumidor e combate o superendividamento das famílias.",
+  "depende_de": "Entra em vigor na publicação e vale para contratos assinados a partir daí.",
+  "gerado_em": "2026-12-04T19:11:12Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "id": 2159901,
+ "titulo": "Muda as regras de cobrança extra quando fundos de pensão ficam no vermelho",
+ "tldr": [
+  "Fundos de pensão deficitários passam a dividir o déficit por causas, limitar a contribuição extra a 12% do salário, ter prazo máximo de cobrança e podem adiar a parte ligada a disputas judiciais ou fraude.",
+  "Participantes, assistidos e patrocinadores de entidades fechadas de previdência complementar (fundos de pensão).",
+  "Aguarda parecer na Comissão de Previdência, Assistência Social, Infância, Adolescência e Família; relatoria designada em 08/05/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:31:05Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2159901",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1616758",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei Complementar nº 109, de 2001"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "38226dd0dbe06732",
+ "hash_tramitacao": "6cb7cd343b5c2222",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Fundos de pensão administram a previdência complementar de trabalhadores de empresas e estatais; quando há déficit, a lei hoje manda dividir o rombo entre patrocinador, participantes e assistidos, proporcionalmente às contribuições de cada um.",
+  "na_pratica": [
+   "Fundos de pensão passam a ter de separar o déficit em causas (atuariais, econômicas, disputas judiciais, má gestão, outros fatores) antes de cobrar dos participantes.",
+   "A cobrança por disputas judiciais ou por má gestão passa a ser facultativa, podendo esperar o resultado do processo.",
+   "A contribuição extra cobrada de participantes e assistidos fica limitada a até 12% da remuneração bruta, salvo se faltar cobertura patrimonial no prazo fixado.",
+   "O prazo máximo para cobrar a contribuição extra passa a ser o dobro da duração estimada das obrigações do plano."
+  ],
+  "hoje": "Hoje a lei manda dividir todo o déficit entre patrocinador, participantes e assistidos, na proporção das contribuições de cada um, sem separar por causa nem limitar o percentual cobrado.",
+  "segundo_o_autor": "Segundo a justificação, uma Comissão Parlamentar de Inquérito apontou atos de má gestão e fraude em fundos de pensão como PREVI, PETROS, POSTALIS e FUNCEF. O autor afirma que participantes e assistidos são obrigados a pagar por déficits que muitas vezes não causaram, sem limite legal para o valor cobrado. Ele cita que o PETROS teve déficit de R$ 22,6 bilhões entre 2013 e 2015, com participantes tendo de aportar R$ 14 bilhões ao longo de 18 anos.",
+  "depende_de": "O texto diz que será regulamentado pelo órgão regulador e fiscalizador e que seus efeitos retroagem aos resultados dos últimos cinco exercícios antes da promulgação.",
+  "gerado_em": "2026-12-08T02:31:05Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

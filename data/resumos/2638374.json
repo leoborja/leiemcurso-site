@@ -1,0 +1,48 @@
+{
+ "id": 2638374,
+ "titulo": "Obriga empresas de serviços públicos essenciais a dar desconto automático na conta quando houver interrupção",
+ "tldr": [
+  "Empresas concessionárias de serviços como energia e água devem descontar da fatura, sem pedido do usuário, o valor proporcional ao tempo sem serviço, até o segundo mês após a falha. O desconto não impede indenização por danos.",
+  "Consumidores de serviços públicos essenciais, as empresas que prestam esses serviços por concessão ou permissão e as agências reguladoras.",
+  "Tramita junto com o PL 6421/2025 (apensado) e foi recebido pela comissão responsável na Câmara em 28/10/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T20:00:38Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2638374",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3159431",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.987, de 1995",
+  "Lei nº 8.078, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "4a489f3e2e3a558c",
+ "hash_tramitacao": "751d3d39219f4c37",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "Concessionárias e permissionárias são empresas que prestam serviços públicos, como energia e água, no lugar do poder público e cobram tarifa dos usuários. As agências reguladoras fiscalizam esses serviços.",
+  "na_pratica": [
+   "Concessionárias e permissionárias passam a ter de descontar automaticamente na conta o tempo de serviço interrompido, até o segundo mês depois da falha.",
+   "O desconto deve ser proporcional ao tempo sem serviço e ao valor do plano contratado, aparecer separado na fatura e ser dado sem que o consumidor precise pedir.",
+   "As agências reguladoras definem como medir as falhas e os limites de tolerância e não podem criar exigências burocráticas que impeçam o crédito.",
+   "O consumidor mantém o direito de pedir indenização por danos morais e materiais comprovados, e as autoridades continuam podendo aplicar multas."
+  ],
+  "hoje": "A lei de concessões não prevê desconto automático por interrupção do serviço. O Código de Defesa do Consumidor obriga a prestar serviços essenciais de forma contínua e a reparar os danos quando isso não acontece.",
+  "segundo_o_autor": "Segundo a justificação, as interrupções são frequentes e as empresas continuam cobrando a tarifa cheia, enquanto o consumidor precisa enfrentar longos atendimentos para conseguir ressarcimento. O autor afirma que o desconto automático faz o consumidor pagar só pelo que recebeu e não afeta o equilíbrio dos contratos, porque a tarifa paga o serviço efetivamente prestado. Segundo ele, a medida dá às empresas um incentivo para investir em manutenção.",
+  "depende_de": "Entra em vigor 180 dias depois de publicada. As agências reguladoras têm 180 dias para definir os critérios técnicos de medição das falhas.",
+  "gerado_em": "2026-12-04T20:04:04Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

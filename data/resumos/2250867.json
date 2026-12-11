@@ -1,0 +1,43 @@
+{
+ "id": 2250867,
+ "titulo": "Permite liberação em 48 horas de cargas com insumos médicos durante restrições de fronteira",
+ "tldr": [
+  "Exclui das restrições de trânsito em rodovias, portos e aeroportos as cargas de insumos farmacêuticos e medicamentos contra o coronavírus, e fixa prazo de 48 horas para a Anvisa liberá-las.",
+  "Transportadoras de cargas, indústria farmacêutica e a Agência Nacional de Vigilância Sanitária (Anvisa).",
+  "Em análise na Comissão de Viação e Transportes da Câmara; há requerimento de prejudicialidade apresentado pelo relator em 08/07/2026, data do último andamento."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:13:48Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2250867",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1887899",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "f272ac062ceeda46",
+ "hash_tramitacao": "a2c5bd285c88bd51",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A lei que trata das medidas contra o coronavírus permite restringir a circulação por rodovias, portos e aeroportos durante a emergência de saúde pública.",
+  "na_pratica": [
+   "Aeronaves, veículos e navios de carga com insumos farmacêuticos e medicamentos contra o coronavírus ficam fora das restrições de circulação em rodovias, portos e aeroportos.",
+   "A Anvisa passa a ter prazo de até 48 horas, após notificada, para liberar essas cargas."
+  ],
+  "hoje": "A lei atual permite restrição excepcional e temporária de entrada e saída do país e de locomoção interestadual e intermunicipal por rodovias, portos ou aeroportos, sem exceção para cargas de insumos médicos.",
+  "segundo_o_autor": "Segundo a justificação, entidades hospitalares e o Instituto Butantan relataram apreensão com a importação de produtos médicos, que podia levar até 90 dias para chegar aos hospitais, segundo artigo citado pela autora. Ela afirma que a Associação Nacional de Hospitais Privados reportou aumento de preços e risco ao abastecimento de insumos usados no atendimento da população, devido à redução de voos e fechamento de portos, o que justificaria liberar essas cargas com mais rapidez.",
+  "depende_de": "O texto entra em vigor na data de publicação; o prazo de 48 horas para liberação conta a partir da notificação da Anvisa.",
+  "gerado_em": "2026-12-08T02:13:48Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

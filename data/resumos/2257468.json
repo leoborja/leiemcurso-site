@@ -1,0 +1,51 @@
+{
+ "id": 2257468,
+ "titulo": "Cria regime de trabalho sob demanda para quem presta serviços por aplicativo",
+ "tldr": [
+  "Cria uma categoria de trabalho fora da CLT para quem presta serviço sob demanda a plataformas, com regras próprias de remuneração, previdência, seguro-desemprego e multas para a plataforma que descumprir.",
+  "Trabalhadores que prestam serviços por meio de plataformas e as próprias plataformas de serviços sob demanda, como aplicativos de transporte e entrega.",
+  "Tramita em conjunto com o PL 6015/2019, aguardando análise na Comissão de Indústria, Comércio e Serviços da Câmara desde 15/04/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:38:37Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2257468",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1912324",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Decreto-Lei nº 5.452, de 1943",
+  "Lei nº 10.593, de 2002",
+  "Lei nº 12.587, de 2012"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "4319f9bf79bf0026",
+ "hash_tramitacao": "fd9a35cebf7f8c13",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O projeto trata de trabalhadores que prestam serviços por meio de plataformas digitais, como aplicativos de transporte e entrega; hoje a situação jurídica desses trabalhadores é discutida na Justiça, sem regra específica na CLT.",
+  "na_pratica": [
+   "Trabalhadores sob demanda não ficam sujeitos à CLT, mas ganham regras próprias de remuneração mínima por hora, incluindo 13º e férias proporcionais.",
+   "Plataformas não podem penalizar o trabalhador por recusar uma proposta de serviço, nem exigir tempo mínimo de disponibilidade ou exclusividade.",
+   "O trabalhador sob demanda passa a ser filiado ao Regime Geral de Previdência e tem direito a seguro-desemprego e salário-família.",
+   "Plataformas que descumprirem a lei pagam multa de 0,1% a 1% da receita bruta anual, fiscalizada conforme regra da CLT."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, milhões de trabalhadores de aplicativos como Uber, 99, iFood e Rappi vivem em situação jurídica indefinida, sem direitos trabalhistas ou previdenciários garantidos. A autora cita que entregadores em paralisações reivindicavam equipamentos de proteção e fim de bloqueios sem critério, e aponta pesquisa segundo a qual alguns ciclistas trabalham mais de 12 horas diárias por menos de um salário mínimo mensal. O objetivo declarado é criar regime próprio que reconheça a dependência desses trabalhadores das plataformas sem enquadrá-los como autônomos plenos.",
+  "depende_de": "O texto diz que entra em vigor 60 dias após a publicação.",
+  "gerado_em": "2026-12-08T02:38:37Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

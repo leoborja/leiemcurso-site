@@ -1,0 +1,51 @@
+{
+ "id": 2477340,
+ "titulo": "Cria regras de proteção de crianças e adolescentes em plataformas e produtos digitais",
+ "tldr": [
+  "Empresas de tecnologia que oferecem produtos ou serviços usados por crianças e adolescentes passam a ter obrigações de segurança, privacidade e controle parental, com proibições específicas e multas para quem descumprir.",
+  "Empresas que fornecem aplicações de internet, redes sociais, jogos eletrônicos e outros produtos digitais usados por crianças e adolescentes, além de pais e responsáveis.",
+  "Virou lei, com veto parcial. Transformada na Lei Ordinária 15.211/2025, publicada no Diário Oficial em 17/09/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "justificacao_senado",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T00:44:40Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2477340",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2837130",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 13.709, de 2018",
+  "Lei nº 8.069, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "a9ea5c66ec07f801",
+ "hash_tramitacao": "060ac7ef3aa71838",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A lei trata de produtos e serviços de tecnologia da informação (aplicações de internet, jogos, redes sociais) usados por crianças e adolescentes, e de como eles devem proteger a privacidade e segurança desse público, segundo a Lei Geral de Proteção de Dados e o Estatuto da Criança e do Adolescente.",
+  "na_pratica": [
+   "Fornecedores de produtos digitais usados por crianças e adolescentes devem adotar, por padrão, a configuração mais protetiva de privacidade e proteção de dados.",
+   "Provedores de conteúdo pornográfico devem impedir o acesso e a criação de contas por crianças e adolescentes, usando mecanismos de verificação de idade.",
+   "Fica proibida a oferta de caixas de recompensa (loot boxes) em jogos eletrônicos, segundo os títulos dos artigos.",
+   "Quem descumprir a lei fica sujeito a multas, cujos valores são corrigidos pelo IPCA e destinados ao Fundo Nacional para a Criança e o Adolescente."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o projeto amplia a proteção de crianças e adolescentes no ambiente digital além dos crimes já tratados pela legislação, acompanhando práticas internacionais. O autor afirma que o texto foi debatido por mais de um ano com organizações da sociedade civil, como o Instituto Alana. Ele cita recomendação do Conselho Federal de Psicologia contra as loot boxes e dados da organização GambleAware sobre o padrão de gastos de jogadores nesse mecanismo.",
+  "depende_de": "O texto original previa entrada em vigor um ano depois da publicação; os valores das multas devem ser destinados ao Fundo Nacional para a Criança e o Adolescente.",
+  "gerado_em": "2026-12-08T00:44:40Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "id": 2639957,
+ "titulo": "Cria crédito rural para quitar dívidas de produtores com perdas por clima ou queda de preços",
+ "tldr": [
+  "Produtores com perdas em 2 ou mais safras entre 2019 e 2025 podem pegar empréstimo de até 8 anos, com juros de 6% a 12% ao ano, para quitar dívidas rurais. A União pode ser cotista de fundo garantidor de crédito rural para produtores afetados pelo clima.",
+  "Produtores rurais e cooperativas agropecuárias com perdas comprovadas, bancos e a União.",
+  "Virou a Lei 15.577/2026, publicada no Diário Oficial em 08/12/2026, com veto parcial. A Câmara aprovou em 10/11/2026 e o Senado em 11/11/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-08T16:55:33Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2639957",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3163739",
+ "inteiro_teor": "cortado",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/L15577.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "7f210664a4c7b45a",
+ "hash_tramitacao": "cbb2d3708c4b6a00",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O crédito rural é o empréstimo que bancos dão a produtores para plantar, vender e investir. Inclui programas como o Pronaf, para agricultura familiar, e o Pronamp, para médios produtores.",
+  "na_pratica": [
+   "Produtores e cooperativas que perderam ao menos 30% da renda esperada em 2 ou mais safras entre 2019 e 2025, com laudo de profissional, podem pegar o novo empréstimo.",
+   "Os limites básicos são R$ 400.000,00 no Pronaf, R$ 2.000.000,00 no Pronamp e R$ 4.000.000,00 para os demais, com juros de 6%, 9% e 12% ao ano; há limites adicionais em casos previstos.",
+   "Quem usar laudo falso de propósito devolve o valor com correção e fica até 5 anos sem crédito rural subsidiado ou incentivos públicos; o profissional que assinou responde pelos danos.",
+   "A União fica autorizada a ser cotista de fundo garantidor de crédito rural para produtores afetados pelo clima."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a exposição de motivos, eventos climáticos, conflitos internacionais, juros e custos maiores reduziram a renda dos produtores e aumentaram as dívidas em atraso. A linha de crédito permitiria quitar essas dívidas antes do plantio da safra. O Poder Executivo cita que a inadimplência passou \"de 3,99% em maio de 2024 para 7,17% em maio de 2026\". A medida original cobria dívidas atrasadas a partir de 1º de janeiro de 2024.",
+  "depende_de": "O Conselho Monetário Nacional regulamenta as linhas, que podem ser contratadas por até 120 dias após a regulamentação; os bancos assumem o risco.",
+  "gerado_em": "2026-12-08T16:55:32Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

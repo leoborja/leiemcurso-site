@@ -1,0 +1,48 @@
+{
+ "id": 2345557,
+ "titulo": "Muda o desempate em julgamentos do conselho que analisa recursos contra cobranças da Receita Federal",
+ "tldr": [
+  "Acaba a regra que decidia a favor do contribuinte em empates no Carf, conselho que julga recursos contra a Receita. Também afasta multas de quem confessar e pagar tributos até 30/04/2023.",
+  "Contribuintes com disputas tributárias com a Receita Federal e o Conselho Administrativo de Recursos Fiscais.",
+  "Medida provisória que perdeu a validade em 01/06/2023 sem ser votada pelo Congresso."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T20:59:22Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2345557",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2479821",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.988, de 2020",
+  "Lei nº 10.522, de 2002"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "0b9e66716b0662f7",
+ "hash_tramitacao": "18d869ddfa3cb4e1",
+ "tentativa": 2,
+ "entenda": {
+  "contexto": "O Conselho Administrativo de Recursos Fiscais é o órgão federal que julga, fora da Justiça, recursos de contribuintes contra cobranças de tributos feitas pela Receita Federal.",
+  "na_pratica": [
+   "Os empates nos julgamentos do conselho deixam de ser decididos automaticamente a favor do contribuinte e passam a seguir a regra de desempate do decreto que trata do processo fiscal.",
+   "A Receita Federal pode criar programas de autorregularização e de conformidade, e o aviso de divergência enviado ao contribuinte antes da intimação não conta como início de fiscalização.",
+   "O contribuinte com fiscalização iniciada até a publicação da medida que confessar e pagar todo o tributo devido até 30 de abril de 2023 fica livre da multa de mora e da multa de ofício.",
+   "As disputas fiscais de até mil salários mínimos passam a ser tratadas como casos de baixa complexidade, com uma regra própria da lei de transação tributária que o texto não detalha."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a exposição de motivos, a regra criada em 2020, que resolve o empate a favor do contribuinte, mudou o entendimento do conselho em grandes temas tributários e impede a Fazenda de levar esses temas aos tribunais superiores. O Poder Executivo estima que cerca de R$ 59 bilhões por ano deixariam de ser cobrados. Segundo ele, o rito para casos de baixa complexidade reduz o número de processos enviados ao conselho, e o perdão das multas incentiva o pagamento imediato e evita disputas.",
+  "depende_de": "Entraria em vigor na publicação, e a Receita Federal poderia regulamentar as regras. A medida provisória perdeu a validade em 1º de junho de 2023 sem ser votada.",
+  "gerado_em": "2026-12-04T21:02:30Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

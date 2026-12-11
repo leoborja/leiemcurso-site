@@ -1,0 +1,47 @@
+{
+ "id": 2644548,
+ "titulo": "Limita a 20% do preço de mercado a franquia de seguro de celular e define como calcular esse preço",
+ "tldr": [
+  "A soma da franquia e de outras cobranças ao segurado não pode passar de 20% do preço médio do celular no varejo. O cliente escolhe aparelho novo ou recondicionado, este com bateria de no mínimo 80%.",
+  "Quem tem seguro de celular e as seguradoras que vendem esse tipo de seguro.",
+  "Está na Comissão de Defesa do Consumidor da Câmara, que já tem relator. O prazo para emendas foi aberto em 24/11/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T19:02:47Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2644548",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3174848",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 15.040, de 2024"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "a0d08f2710a7badd",
+ "hash_tramitacao": "9080063b8f50bb1f",
+ "tentativa": 2,
+ "entenda": {
+  "contexto": "O seguro de celular cobre roubo, furto ou quebra do aparelho. Quando o segurado aciona a cobertura, a seguradora costuma cobrar uma franquia, que é a parte do prejuízo paga pelo próprio cliente.",
+  "na_pratica": [
+   "Seguradoras de celular não podem cobrar do cliente, somando franquia e outras cobranças pelo mesmo sinistro, mais de 20% do valor médio de mercado do aparelho.",
+   "O valor médio usa preços à vista de pelo menos 5 lojas independentes, quando houver; ficam de fora o preço sugerido pelo fabricante, ofertas com troca ou plano e cupons pessoais.",
+   "Antes de cobrar a franquia, a seguradora deve entregar ao cliente o cálculo, com as lojas consultadas, os preços encontrados, os descartados e o método usado.",
+   "Na reposição, o cliente escolhe entre aparelho novo e recondicionado; o recondicionado precisa ter bateria com ao menos 80% da capacidade, e a franquia segue o preço dele."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, seguradoras podem calcular a franquia sobre preços mais altos do que os praticados no mercado, como o preço sugerido pelo fabricante ou o de uma única loja. O autor afirma que o limite de 20% e um método de cálculo com várias lojas tornam a cobrança proporcional ao valor real do aparelho. Ele dá o exemplo de um celular vendido por cerca de R$ 5.000,00 cuja franquia não deveria ser calculada sobre R$ 7.000,00 ou R$ 8.000,00, e diz que não quer acabar com a franquia.",
+  "depende_de": "Os contratos de seguro devem se ajustar às regras quando a lei entrar em vigor; o órgão que fiscaliza seguros pode criar critérios extras de cálculo.",
+  "gerado_em": "2026-12-04T19:06:20Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

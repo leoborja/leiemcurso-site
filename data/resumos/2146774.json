@@ -1,0 +1,49 @@
+{
+ "id": 2146774,
+ "titulo": "Torna automática a inclusão de pessoas no cadastro positivo de crédito",
+ "tldr": [
+  "A abertura do cadastro positivo passa a ser automática, e a exclusão só ocorre se a pessoa pedir expressamente. Hoje a abertura depende de autorização do cadastrado.",
+  "Pessoas físicas e jurídicas com histórico de crédito, bancos, financeiras, varejistas e demais empresas que concedem crédito ou consultam esses dados.",
+  "Virou lei, com veto parcial. Transformada na Lei Ordinária 15.252/2025, publicada no Diário Oficial da União em 05/11/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T00:44:40Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2146774",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1583953",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 12.414, de 2011"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "3994f42d99ff4ba3",
+ "hash_tramitacao": "39589a11419294d0",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O cadastro positivo é um banco de dados que reúne o histórico de pagamentos de pessoas e empresas, usado por bancos e empresas para decidir conceder crédito e definir juros.",
+  "na_pratica": [
+   "Pessoas físicas e jurídicas passam a ser incluídas automaticamente no cadastro positivo, sem precisar autorizar a abertura.",
+   "Quem não quiser participar deve pedir a exclusão por escrito, com assinatura em documento específico ou cláusula apartada.",
+   "A autorização dada a uma fonte ou gestor de dados passa a valer para todos os bancos de dados, sem poder ser restrita a um deles.",
+   "Quem quiser impedir o compartilhamento de informações de pagamento também precisa fazer pedido expresso por escrito."
+  ],
+  "hoje": "Hoje a abertura do cadastro depende de autorização do consumidor; com a mudança, a abertura passa a ser automática e cabe ao cadastrado pedir a exclusão.",
+  "segundo_o_autor": "Segundo a justificação, o cadastro positivo existe desde 2010 mas ainda não alcançou ampla adesão, porque hoje depende de o consumidor autorizar sua entrada. O autor afirma que a adesão automática resolveria esse problema e cita que a implantação ampla poderia incluir 22,1 milhões de brasileiros no mercado de crédito. Ele relaciona a proposta à Agenda BC+, do Banco Central.",
+  "depende_de": "O texto diz que entra em vigor na data de publicação; não trata de gasto público.",
+  "gerado_em": "2026-12-08T00:44:40Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

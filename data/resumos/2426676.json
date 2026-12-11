@@ -1,0 +1,48 @@
+{
+ "id": 2426676,
+ "titulo": "Define regras de impostos para manter a vantagem tributária da Zona Franca de Manaus após a reforma",
+ "tldr": [
+  "Cria créditos de IBS e CBS, os novos tributos sobre consumo, para compras de produtos da Zona Franca. Zera o IPI a partir de 2027, menos para produtos em que a Zona Franca faz mais de 2/3 da produção nacional.",
+  "Empresas instaladas na Zona Franca de Manaus, empresas que compram delas e indústrias de todo o país sujeitas ao IPI.",
+  "Aguarda parecer na Comissão da Amazônia e dos Povos Originários e Tradicionais da Câmara, que designou relatora em 12/12/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T20:49:01Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2426676",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2406769",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Constituição Federal",
+  "Decreto-Lei nº 1.455, de 1967"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "fcef9953117f2a6b",
+ "hash_tramitacao": "84db2535ce6c710e",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "A Zona Franca de Manaus é uma área com impostos menores, garantidos pela Constituição, para atrair indústrias ao Amazonas. Os projetos das empresas são aprovados pelo conselho da Suframa, a superintendência federal que administra a área.",
+  "na_pratica": [
+   "O IBS e a CBS, os novos tributos sobre o consumo, passam a seguir as mesmas isenções da Zona Franca, inclusive nos serviços prestados a empresas de lá e nas vendas dentro da área.",
+   "Quem compra de fora produtos da Zona Franca recolhe o IBS e a CBS e ganha um crédito de 1,99% de CBS, exceto empresas do Simples.",
+   "O IPI passa a ter alíquota zero a partir de 1º de janeiro de 2027, menos para produtos com mais de 2/3 da produção nacional na Zona Franca. O governo publica a lista desses produtos a cada 5 anos.",
+   "Mercadorias estrangeiras que entram na Zona Franca ficam isentas também do IBS e da CBS."
+  ],
+  "hoje": "A Constituição manda o IBS e a CBS seguirem as mesmas regras em regimes favorecidos e em créditos. Isso não valeria para essas medidas. Hoje, mercadoria importada que sai da Zona Franca paga todos os impostos de importação.",
+  "segundo_o_autor": "Segundo a justificação, a reforma tributária manteve o IPI sobre produtos feitos fora da Zona Franca para proteger a região, e isso gera desigualdade. O autor dá o exemplo de setores com menos de 10% da produção na Zona Franca, que pagariam IPI sobre mais de 90% do que produzem no resto do país. Segundo ele, o texto limita o IPI aos produtos com produção relevante na área e compensa com créditos. O autor afirma que a proposta saiu de um acordo entre frentes parlamentares e empresas.",
+  "depende_de": "Entra em vigor na publicação. O cálculo do crédito de IBS depende de uma fórmula a ser fixada em regulamento, e a lista de produtos depende do Poder Executivo.",
+  "gerado_em": "2026-12-04T20:52:24Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

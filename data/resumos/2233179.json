@@ -1,0 +1,47 @@
+{
+ "id": 2233179,
+ "titulo": "Divide entre municípios vizinhos o valor usado para calcular a cota do ICMS da pecuária e agricultura",
+ "tldr": [
+  "Cria regra para ratear entre municípios parte do valor usado no cálculo da cota-parte do ICMS gerado por suinocultura, avicultura, aquicultura, silvicultura e pecuária de corte, quando a atividade se estende por mais de um município.",
+  "Municípios onde há produção de suínos, aves, peixes, madeira ou gado de corte.",
+  "Está pronta para pauta no Plenário da Câmara, em regime de prioridade; último andamento em 02/07/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T01:38:19Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2233179",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1844271",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei Complementar nº 63, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "626ec4cc8efe93bb",
+ "hash_tramitacao": "290684cb7ea34181",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O ICMS, imposto estadual, repassa parte de sua receita aos municípios conforme o valor que cada um agrega à produção. Hoje esse valor fica todo no município onde a atividade está sediada, mesmo se ela se estender por outros territórios.",
+  "na_pratica": [
+   "Quando a atividade se estende por mais de um município, metade do valor adicionado fica para o município onde está a sede da unidade industrial.",
+   "A outra metade do valor adicionado é dividida entre os municípios proporcionalmente à quantidade ou peso produzido e fornecido à unidade industrial, incluindo o município sede."
+  ],
+  "hoje": "Hoje, segundo a lei em vigor, todo o valor adicionado dessas atividades é atribuído ao município onde está a unidade processadora, mesmo quando a produção se espalha por vários municípios.",
+  "segundo_o_autor": "Segundo a justificação, municípios onde ocorre parte da produção de suínos, aves ou gado não recebem acréscimo na cota-parte do ICMS, mesmo contribuindo com boa parte da atividade econômica, o que gera disputas judiciais e decisões divergentes. O autor afirma que o projeto estende a outras atividades regras já propostas em projetos anteriores arquivados, buscando reduzir disputas e uniformizar o cálculo entre os estados.",
+  "depende_de": "Entra em vigor na data de publicação, respeitando regras complementares de cada estado para o cálculo do valor adicionado.",
+  "gerado_em": "2026-12-08T01:38:19Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

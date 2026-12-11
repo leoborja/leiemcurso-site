@@ -1,0 +1,47 @@
+{
+ "id": 2249950,
+ "titulo": "Torna o laudo do técnico vistoriador o único critério para confirmar perda na safra",
+ "tldr": [
+  "No programa Garantia-Safra, passa a valer apenas o laudo do técnico vistoriador para confirmar perda agrícola, e o percentual mínimo de perda exigido sobe de 40% para 50%.",
+  "Agricultores familiares inscritos no Fundo Garantia-Safra.",
+  "Pronta para Pauta na Comissão de Constituição e Justiça e de Cidadania da Câmara, com parecer do relator com substitutivo apresentado em 03/11/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:04:16Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2249950",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1884217",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 10.420, de 2002"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "bd3bb319c7231724",
+ "hash_tramitacao": "ef99272e94437e91",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Garantia-Safra paga benefício a agricultores familiares que perdem parte da safra por estiagem ou excesso de chuva, mantido por contribuição da União, estados, municípios e dos próprios agricultores; hoje a perda é avaliada por três fontes de dados diferentes.",
+  "na_pratica": [
+   "Agricultores familiares passam a ter a perda da safra confirmada só pelo laudo do técnico vistoriador da Emater ou de técnico credenciado à Anater.",
+   "O percentual mínimo de perda da produção exigido para receber o benefício sobe de 40% para 50%."
+  ],
+  "hoje": "Hoje a lei exige perda de pelo menos 40% da produção, comprovada na forma do regulamento, que hoje combina laudo do técnico vistoriador com dados do INMET e do IBGE.",
+  "segundo_o_autor": "Segundo a justificação, hoje a perda é avaliada por três fontes: laudo do técnico vistoriador, dados do INMET e dados do IBGE, e municípios com perda confirmada pelo laudo têm o benefício negado na análise final. O autor afirma que o laudo do técnico, feito in loco por quem conhece a realidade local, deveria ser o único critério. Ele cita que, em Minas Gerais, 25.170 agricultores não tiveram o benefício confirmado na safra 2018/2019, apesar de laudos com perda superior a 70% em alguns municípios.",
+  "depende_de": "O texto entra em vigor na data de publicação, sem outra condição indicada.",
+  "gerado_em": "2026-12-08T03:04:16Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "id": 2642368,
+ "titulo": "Cria cadastro nacional de linhas telefônicas e exige validação de identidade para ativar chips",
+ "tldr": [
+  "A Anatel regulamenta um cadastro de números ligados a CPF ou CNPJ, e operadoras validam a identidade de quem ativa chips. Trocar ou mascarar números para burlar bloqueio de ligações comerciais vira prática abusiva.",
+  "Operadoras de telefonia, empresas de telemarketing e cobrança, aplicativos que usam número de telefone como identificação, consumidores e a Anatel.",
+  "Aprovado no Senado, chegou à Câmara para revisão em 10/08/2026 e aguarda despacho do presidente da Câmara."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "justificacao_senado",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T20:20:14Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2642368",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3169649",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.078, de 1990",
+  "Lei nº 12.965, de 2014",
+  "Lei nº 9.472, de 1997"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "0c1042d0bcfdf3ac",
+ "hash_tramitacao": "713c6c88fefcf203",
+ "tentativa": 2,
+ "entenda": {
+  "contexto": "O texto cria o CadÚnico Telefônico, um cadastro regulado pela Agência Nacional de Telecomunicações (Anatel) que liga cada número de celular ativo ao CPF ou CNPJ do titular e registra pedidos de bloqueio de contato.",
+  "na_pratica": [
+   "Operadoras de celular devem validar a identidade, por exemplo com biometria, ao ativar chip, fazer portabilidade ou trocar o titular, e atualizar o cadastro todo dia.",
+   "Empresas que telefonam a consumidores devem excluir o número a pedido, dar protocolo na hora e guardar o registro por pelo menos 2 anos.",
+   "Fica proibido no Código de Defesa do Consumidor trocar números para driblar bloqueios, usar identificador falso e fazer ligações automáticas de até 3 segundos.",
+   "Aplicativos que usam o número de celular para identificar usuários devem consultar o registro de números desativados e suspender o acesso se o usuário não regularizar em 30 dias."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, muitos consumidores recebem ligações repetidas de telemarketing e cobrança destinadas a outras pessoas, mesmo depois de recusá-las. A autora afirma que a proposta obriga a excluir o número que não tem ligação com a pessoa procurada e proíbe o contato insistente, com punições administrativas. Ela diz que a prática viola a intimidade e a privacidade.",
+  "depende_de": "Entra em vigor 360 dias após a publicação; a Anatel deve regulamentar o cadastro, e o cronograma para linhas já existentes depende de regulamento.",
+  "gerado_em": "2026-12-04T20:23:08Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

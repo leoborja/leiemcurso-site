@@ -1,0 +1,50 @@
+{
+ "id": 2326300,
+ "titulo": "Cria lei específica para tratamento de dados pessoais em segurança pública e investigação criminal",
+ "tldr": [
+  "Define regras próprias, separadas da lei geral de proteção de dados, para como órgãos de segurança, defesa e investigação criminal podem coletar, usar e compartilhar dados pessoais, e cria direitos dos titulares nesse contexto.",
+  "Órgãos de segurança pública, defesa nacional e investigação criminal da União, estados, Distrito Federal e municípios, e pessoas cujos dados são tratados por eles.",
+  "Aguarda parecer na Comissão de Ciência, Tecnologia e Inovação da Câmara, com prazo de emendas encerrado em 30/10/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:10:59Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2326300",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2182274",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 13.709, de 2018",
+  "Lei nº 12.965, de 2014"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "82183c2ceabd6a1c",
+ "hash_tramitacao": "6f42c101652842b8",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Lei Geral de Proteção de Dados (LGPD) não se aplica ao tratamento de dados feito para segurança pública, defesa nacional, segurança do Estado e investigação criminal, e exige que uma lei específica trate desse tema.",
+  "na_pratica": [
+   "Órgãos de segurança pública, defesa e investigação criminal passam a seguir regras próprias de tratamento de dados pessoais, incluindo biométricos.",
+   "O compartilhamento de dados entre órgãos federais para segurança pública e investigação criminal passa a ser obrigatório e sem necessidade de pagamento ao detentor do banco de dados.",
+   "O acesso a dados sob sigilo legal ou constitucional continua exigindo autorização judicial.",
+   "Pessoas titulares de dados ganham direitos de acesso, retificação e informação sobre o tratamento de seus dados nesse contexto, com limitações previstas na lei."
+  ],
+  "hoje": "A LGPD não se aplica ao tratamento de dados para segurança pública, defesa nacional e investigação criminal, e determina que esse tratamento seja regido por lei específica ainda não editada.",
+  "segundo_o_autor": "Segundo a justificação, a LGPD deixou de fora o tratamento de dados para segurança do Estado, defesa, segurança pública e investigação criminal, exigindo lei própria que nunca foi aprovada. O autor afirma que o texto preenche essa lacuna, equilibrando os deveres do Estado nessas atividades com os direitos dos cidadãos sobre seus dados. Ele argumenta que tratar as quatro finalidades juntas, no mesmo instrumento, dá mais segurança jurídica do que leis separadas.",
+  "depende_de": "O texto entraria em vigor 180 dias após sua publicação.",
+  "gerado_em": "2026-12-08T03:10:59Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

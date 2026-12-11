@@ -1,0 +1,50 @@
+{
+ "id": 2289392,
+ "titulo": "Cria programa de ampliação de unidades de conservação federais por doação de terras",
+ "tldr": [
+  "Permite que donos de terras doem áreas para ampliar ou criar unidades de conservação, usando isso para compensar déficit de reserva legal, e cria unidades de conservação de categoria mista.",
+  "Proprietários rurais, órgãos ambientais federais e estaduais, e comunidades próximas a unidades de conservação.",
+  "Pronta para pauta na Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural da Câmara desde 27/05/2025, com parecer pela rejeição apresentado em 01/04/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:27:48Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2289392",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2038193",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 12.651, de 2012",
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "75c441b72564355e",
+ "hash_tramitacao": "29f601d5e11016e0",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Código Florestal permite que proprietários rurais com falta de área de reserva legal regularizem a situação doando terras a unidades de conservação ainda não totalmente constituídas. O texto amplia esse mecanismo.",
+  "na_pratica": [
+   "Proprietários de terras limítrofes a unidades de conservação podem oferecer suas áreas em doação para ampliar essas unidades.",
+   "Proprietários rurais podem propor a criação de novas unidades de conservação para doar áreas e compensar déficit de reserva legal, sem receber indenização por benfeitorias.",
+   "Órgãos ambientais ficam autorizados a alterar os limites de unidades de conservação a partir das doações recebidas.",
+   "Áreas antropizadas que continuarem dentro da unidade devem ser indenizadas em valor de mercado antes de serem incorporadas."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a autora afirma que muitas unidades de conservação federais foram criadas sem regularização fundiária completa, gerando conflitos com comunidades tradicionais e bilhões de reais em passivos de desapropriação. Ela afirma que o mecanismo de doação já previsto no Código Florestal para compensar reserva legal funciona bem e propõe ampliá-lo, sem custo para a sociedade, para regularizar e ampliar essas áreas.",
+  "depende_de": "O texto entra em vigor na data de publicação; não indica fonte de recursos para as indenizações de áreas antropizadas previstas.",
+  "gerado_em": "2026-12-08T03:27:48Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

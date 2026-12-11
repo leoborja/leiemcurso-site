@@ -1,0 +1,48 @@
+{
+ "id": 500823,
+ "titulo": "Muda critério para definir quantidade e distribuição de Conselhos Tutelares",
+ "tldr": [
+  "Troca o limite populacional que obriga a criação de mais de um Conselho Tutelar por município e passa a exigir um conselho para cada cem mil habitantes em municípios com mais de cem mil habitantes.",
+  "Municípios com mais de cem mil habitantes e o Distrito Federal.",
+  "Aguarda parecer na Comissão de Finanças e Tributação da Câmara desde 20/10/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:10:59Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=500823",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=867019",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.069, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "f35f1ece64380524",
+ "hash_tramitacao": "46604cbca8c4bb58",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Conselho Tutelar é o órgão municipal responsável por zelar pelos direitos de crianças e adolescentes. A lei em vigor manda que cada município tenha ao menos um conselho, mas não detalha quando criar mais de um.",
+  "na_pratica": [
+   "Municípios com mais de cem mil habitantes e o Distrito Federal passam a ter de criar e manter Conselhos Tutelares na proporção de um conselho para cada cem mil habitantes ou fração.",
+   "Quando houver mais de um Conselho Tutelar no município, a distribuição deve considerar a geografia local, a quantidade de crianças e adolescentes e a incidência de violação de direitos.",
+   "A legislação de cada município deve definir a área de atuação de cada conselho, preferencialmente um por região ou microrregião."
+  ],
+  "hoje": "A lei em vigor manda que cada município tenha, no mínimo, um Conselho Tutelar, com membros eleitos pela comunidade para mandato de quatro anos, mas não fixa regra de proporção populacional para mais de um conselho.",
+  "segundo_o_autor": "Segundo a justificação, uma resolução do CONANDA de 2010 atualizou parâmetros de criação dos Conselhos Tutelares após dez anos sem revisão, revelando defasagem diante do crescimento populacional do país. O autor cita que pesquisa usada pelo CONANDA mostrou a inexistência de Conselhos Tutelares em cerca de 10% dos municípios brasileiros e deficiências no funcionamento da maioria dos já existentes. Ele argumenta que a atualização reflete o crescimento populacional registrado pelo IBGE na década anterior.",
+  "depende_de": "O texto entra em vigor na publicação e não depende de regulamentação adicional.",
+  "gerado_em": "2026-12-08T03:10:59Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "id": 2234655,
+ "titulo": "Cria sistema nacional para reunir dados sobre políticas para a primeira infância",
+ "tldr": [
+  "Institui um sistema que coleta indicadores e gastos públicos de União, estados e municípios em programas para crianças de até 6 anos, com site de acesso público.",
+  "Os Poderes Executivos da União, estados, Distrito Federal e municípios.",
+  "Enviado ao Senado em 25/10/2023, após aprovação da redação final na Comissão de Constituição e Justiça e de Cidadania em 26/09/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T01:05:58Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2234655",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1848543",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.257, de 2016"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "71eb931bc8245d61",
+ "hash_tramitacao": "e9681504f5b9ffab",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Lei nº 13.257, de 2016 (Marco Legal da Primeira Infância), já prevê que a União informe à sociedade os recursos aplicados em políticas para crianças de até 6 anos, mas não cria um sistema próprio para isso.",
+  "na_pratica": [
+   "A União deve desenvolver e manter um sistema informatizado público com indicadores e informações sobre políticas para crianças de 0 a 6 anos.",
+   "Estados, Distrito Federal e municípios devem coletar e enviar dados ao sistema, conforme suas competências.",
+   "Orçamentos da União, estados, Distrito Federal e municípios deverão indicar, em anexo específico, os recursos destinados a políticas para a primeira infância.",
+   "Entes que mantiverem seus dados atualizados anualmente terão prioridade para receber transferências voluntárias e firmar convênios com a União nessa área."
+  ],
+  "hoje": "A Lei nº 13.257, de 2016, já prevê que a União informe à sociedade o total de recursos aplicados anualmente em programas para a primeira infância, mas não institui um sistema de dados para isso.",
+  "segundo_o_autor": "Segundo a justificação, o Marco Legal da Primeira Infância, de 2016, consolidou um conjunto de direitos para crianças de até 6 anos, mas não esgotou o tema de monitoramento. As autoras afirmam que o sistema permitirá visualizar, a partir dos orçamentos públicos, quanto cada ente federado gasta com a primeira infância e comparar compromissos políticos com valores efetivamente aplicados. Elas sustentam que a medida eleva a capacidade institucional de avaliação e formulação de políticas na área.",
+  "depende_de": "A lei entra em vigor na data de sua publicação.",
+  "gerado_em": "2026-12-08T01:05:58Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

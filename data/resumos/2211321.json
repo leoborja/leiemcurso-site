@@ -1,0 +1,47 @@
+{
+ "id": 2211321,
+ "titulo": "Revoga regra que permite exigir antecipação de ICMS de empresas do Simples Nacional",
+ "tldr": [
+  "Empresas optantes pelo Simples Nacional deixam de ter base legal federal para a cobrança antecipada do diferencial de alíquota de ICMS em compras de outros estados.",
+  "Empresas optantes pelo Simples Nacional que compram mercadorias de outros estados para revenda ou industrialização.",
+  "Aguarda devolução de parecer na Comissão de Finanças e Tributação da Câmara desde 16/04/2025, tramitando com os PLPs 89/2021 e 36/2022 apensados."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:35:01Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2211321",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1775914",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei Complementar nº 123, de 2006"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "74ccbfda7b211d13",
+ "hash_tramitacao": "7c13d73adde5c342",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O diferencial de alíquota de ICMS (DIFAL) é cobrado quando uma empresa compra mercadoria de outro estado, cobrindo a diferença entre a alíquota interna do estado de destino e a interestadual.",
+  "na_pratica": [
+   "Fica revogada a regra federal que permite aos estados exigir dessas empresas a antecipação do diferencial de alíquota de ICMS em compras interestaduais.",
+   "Esse valor antecipado não pode ser deduzido depois do ICMS calculado pela alíquota única sobre a receita bruta da empresa."
+  ],
+  "hoje": "Hoje a lei do Simples Nacional prevê, entre as regras de recolhimento do ICMS, a possibilidade de antecipação do diferencial de alíquota sem encerrar a tributação devida pela empresa; o projeto revoga essa previsão.",
+  "segundo_o_autor": "Segundo a justificação, estados têm cobrado das empresas do Simples Nacional a antecipação do diferencial de alíquota de ICMS, mas esse valor não pode ser deduzido depois do imposto calculado pela alíquota única sobre a receita bruta, o que aumenta a carga tributária dessas empresas. O autor cita um recurso do Supremo Tribunal Federal sobre o tema e afirma que a revogação dá mais segurança jurídica para empreendedores.",
+  "depende_de": "O texto entra em vigor em 1º de janeiro do ano seguinte à sua publicação.",
+  "gerado_em": "2026-12-08T03:35:01Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

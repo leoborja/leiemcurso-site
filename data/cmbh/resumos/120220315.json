@@ -1,0 +1,43 @@
+{
+ "id": 120220315,
+ "titulo": "Obriga divulgação detalhada de dados do transporte coletivo por ônibus no Portal de Transparência",
+ "tldr": [
+  "A Prefeitura teria de publicar dados diários sobre viagens programadas, realizadas, atrasadas e omitidas, número de passageiros e dados da frota, além de receitas e despesas mensais do sistema de ônibus.",
+  "Usuários do transporte coletivo por ônibus de Belo Horizonte, a Prefeitura e as empresas e consórcios que operam o sistema.",
+  "Rejeitada pelo Plenário em segundo turno em 05/07/2023, após ter sido aprovada em primeiro turno em 03/02/2023; as emendas também foram rejeitadas ou prejudicadas."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-05T00:43:35Z",
+ "revisado": false,
+ "url_fonte": "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-proposicoes/projeto-de-lei/315/2022",
+ "url_inteiro_teor": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoVinculado?idDocumento=2c907f767fc770bb018019bf42993048",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "3a4b6b3a853d8fff",
+ "hash_tramitacao": "c25a653511730952",
+ "tentativa": 2,
+ "entenda": {
+  "contexto": "O transporte coletivo por ônibus de Belo Horizonte é operado por empresas concessionárias e fiscalizado pelo poder público municipal, que publica informações no Portal de Transparência.",
+  "na_pratica": [
+   "A Prefeitura passa a publicar no Portal de Transparência, em dados abertos, o número diário de viagens programadas, realizadas, omitidas e atrasadas por linha, consórcio, estação e sistema.",
+   "A Prefeitura deve divulgar mensalmente dados da frota, como placa, empresa, ano de fabricação, tipo de combustível e modelo de acessibilidade de cada veículo.",
+   "A Prefeitura passa a publicar receitas (como tarifa, subsídios e incentivos fiscais) e despesas (como pessoal, manutenção e combustível) do sistema, consolidadas ao final de cada ano.",
+   "O Poder Executivo deve monitorar o cumprimento dos prazos e procedimentos previstos no texto."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, faltam transparência e participação popular nas decisões sobre o transporte público, o que o autor associa à má qualidade e ao alto custo do serviço, inclusive citando as manifestações de 2013. O autor afirma que o objetivo central é tornar obrigatória a divulgação aberta de dados como subsídio pago às empresas, fundamentos de reajuste de tarifa e linhas e horários disponíveis. Ele cita pesquisa segundo a qual 12,4% dos entrevistados consideram o transporte um problema social, percentual maior em grandes centros urbanos.",
+  "depende_de": "Entra em vigor na data de publicação; o texto não indica fonte de recursos para a implementação do portal de dados.",
+  "gerado_em": "2026-12-05T00:45:00Z",
+  "versao": "2026-12-04.3",
+  "modelo": "sonnet"
+ }
+}

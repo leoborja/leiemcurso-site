@@ -1,0 +1,49 @@
+{
+ "id": 2212149,
+ "titulo": "Cria regras para distribuição de medicamentos recebidos por doação",
+ "tldr": [
+  "Programas que distribuem medicamentos doados à população passam a seguir regras obrigatórias de triagem, descarte, responsabilidade de farmacêutico e rastreabilidade, sob responsabilidade do poder público ou de parcerias com entidades sem fins lucrativos.",
+  "Poder público, organizações da sociedade civil, instituições religiosas e entidades filantrópicas que distribuem medicamentos doados, e farmacêuticos responsáveis por esses programas.",
+  "Aguarda designação de novo relator na Comissão de Saúde da Câmara, após saída do relator anterior sem parecer, em 12/03/2026; tramita junto com os PL 980/2023 e PL 5613/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:46:51Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2212149",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1778761",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.080, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "88563ad9b9aaa9ed",
+ "hash_tramitacao": "34bd7cfe99c68e1b",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Não existe hoje legislação federal que regule a doação e distribuição de medicamentos à população, segundo a justificação do projeto. O texto cria regras para programas desse tipo mantidos pelo poder público ou por parcerias com entidades sem fins lucrativos.",
+  "na_pratica": [
+   "Programas de distribuição de medicamentos doados devem contar com farmacêutico responsável pela triagem e avaliação dos produtos recebidos.",
+   "Medicamentos vencidos, sem identificação de validade, manipulados, com embalagem violada ou suspeitos de fraude devem ser descartados, não distribuídos.",
+   "Medicamentos distribuídos devem ter bula impressa e seguir as normas legais de dispensação, incluindo controle de estoque e rastreabilidade de origem e destino.",
+   "Só podem receber medicamentos vencidos os programas que os recebem de domicílios, e não de outras fontes."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, muitos lares brasileiros têm medicamentos não utilizados, e o descarte inadequado contamina solo e água, enquanto diversas cidades já mantêm programas informais de doação sem regulamentação nacional. O autor afirma que faltam diretrizes nacionais sobre triagem, descarte e dispensação desses medicamentos, o que gera riscos à saúde por adulteração ou má conservação. Ele cita que o varejo farmacêutico brasileiro vendeu 162 bilhões de doses em 2017, com cerca de 15% desse volume estimado como descartado ou doado.",
+  "depende_de": "Entra em vigor noventa dias após a publicação.",
+  "gerado_em": "2026-12-08T02:46:50Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

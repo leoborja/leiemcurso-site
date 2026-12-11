@@ -1,0 +1,49 @@
+{
+ "id": 2649526,
+ "titulo": "Define regras para cruzar dados no Censo e muda a multa para quem se recusa a responder",
+ "tldr": [
+  "O Censo passa a combinar visitas, respostas pela internet, telefone e registros do governo para achar quem não foi contado. A multa por recusa vira de R$ 200,00 a R$ 2.000,00, após notificação.",
+  "Moradores recenseados, o IBGE e órgãos públicos que têm cadastros de dados pessoais.",
+  "Recebido pela Comissão de Ciência, Tecnologia e Inovação em 02/12/2026, aguarda a escolha de relator."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-08T18:19:52Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2649526",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3187481",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 5.534, de 1968"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "0cce4173c222b7c0",
+ "hash_tramitacao": "5fa0a91bc17f73cc",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Censo Demográfico é a contagem da população feita pelo IBGE, fundação pública federal. Toda pessoa é obrigada por lei a responder, e as respostas são sigilosas e só podem ser usadas para estatística.",
+  "na_pratica": [
+   "O IBGE deve cruzar respostas presenciais, digitais e por telefone com cadastros públicos para achar pessoas não contadas e eliminar duplicidades.",
+   "Órgãos públicos devem repassar ao IBGE os dados necessários, mas as respostas não podem ser usadas para fiscalizar impostos ou benefícios.",
+   "Quem se recusar sem justificativa após notificação com prazo mínimo de trinta dias paga de R$ 200,00 a R$ 2.000,00, em dobro se reincidente em cinco anos.",
+   "Responder ao Censo não pode ser condição para votar ou ter acesso a saúde, educação, previdência ou assistência social."
+  ],
+  "hoje": "A multa por não prestar informações ao IBGE é de até 10 vezes o maior salário-mínimo do país para o primeiro caso e até o dobro na reincidência.",
+  "segundo_o_autor": "Segundo a justificação, dificuldades de acesso, falta de endereço, mudanças frequentes e exclusão digital prejudicam a contagem da população. O autor afirma que integrar as formas de coleta e cruzar registros ajuda a achar quem ficou de fora. Ele diz que a subcontagem pode reduzir o dinheiro do Fundo de Participação dos Municípios, que usa a população na divisão. Sobre a multa, afirma que a lei de 1968 usa uma referência de salário-mínimo ultrapassada.",
+  "depende_de": "Entra em vigor na publicação; os gastos saem do orçamento já reservado ao IBGE no Orçamento da União.",
+  "gerado_em": "2026-12-08T18:19:52Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

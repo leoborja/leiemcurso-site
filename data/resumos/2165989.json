@@ -1,0 +1,48 @@
+{
+ "id": 2165989,
+ "titulo": "Exclui parte dos recursos do Fundeb do cálculo do limite de gastos com pessoal",
+ "tldr": [
+  "Quando os recursos do Fundeb recebidos por um ente superarem 20% de sua receita corrente líquida, o excedente passa a ser descontado tanto das despesas com pessoal quanto da receita usada no cálculo do limite.",
+  "Estados, Distrito Federal e municípios que recebem recursos do Fundeb, especialmente os de menor capacidade de arrecadação.",
+  "Tramita em conjunto com o PLP 63/2007 na Comissão de Constituição e Justiça e de Cidadania da Câmara dos Deputados; em 13/05/2024 o processo foi devolvido ao relator do PLP 95/2003, ao qual está apensado."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T04:54:17Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2165989",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1632247",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei Complementar nº 101, de 2000"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "fdd3d27ab58557f6",
+ "hash_tramitacao": "1694bbcf379443c9",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Lei de Responsabilidade Fiscal limita o gasto com pessoal em relação à receita corrente líquida, hoje 60% para estados e municípios. O Fundeb financia a educação básica, com ao menos 60% de seus recursos destinados a pagar professores.",
+  "na_pratica": [
+   "Entes federados cujos recursos do Fundeb superarem 20% da receita corrente líquida passam a poder excluir o valor excedente do cálculo do limite de gastos com pessoal.",
+   "O mesmo valor excedente também é excluído do cálculo da receita corrente líquida usada para medir esse limite.",
+   "Isso vale apenas para efeito do cálculo dos limites de gastos com pessoal previstos na Lei de Responsabilidade Fiscal, não alterando o uso efetivo dos recursos do Fundeb."
+  ],
+  "hoje": "Hoje a Lei de Responsabilidade Fiscal não prevê exclusão dos recursos do Fundeb no cálculo do limite de gastos com pessoal, mesmo quando esses recursos representam parcela grande da receita corrente líquida do ente.",
+  "segundo_o_autor": "Segundo a justificação, municípios das regiões Norte e Nordeste dependem fortemente dos recursos do Fundeb para a educação básica, e a obrigação constitucional de aplicar ao menos 60% desses recursos em remuneração do magistério eleva as despesas com pessoal e pressiona os limites da Lei de Responsabilidade Fiscal. O autor cita que, com base em estudo de 2016 da Associação dos Municípios do Estado do Ceará, a exclusão proposta corresponderia a cerca de R$ 7,2 bilhões em um total de mais de R$ 800 bilhões no conjunto dos municípios e estados, e defende o corte de 20% como ponto de equilíbrio entre educação e responsabilidade fiscal.",
+  "depende_de": "O texto diz que entra em vigor na data de sua publicação.",
+  "gerado_em": "2026-12-08T04:54:17Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

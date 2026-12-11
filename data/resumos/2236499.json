@@ -1,0 +1,48 @@
+{
+ "id": 2236499,
+ "titulo": "Facilita a regularização de terras ocupadas em assentamentos e áreas do INCRA",
+ "tldr": [
+  "Dispensa o georreferenciamento em lotes já demarcados pelo INCRA, permite regularizar parcelas ocupadas sem autorização e reduz o preço cobrado pela terra em alguns casos.",
+  "Ocupantes de terras em projetos de assentamento e em áreas da União ou do INCRA.",
+  "Aguarda parecer na Comissão de Finanças e Tributação da Câmara desde 05/05/2025, com o PL 1560/2023 apensado."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:35:01Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2236499",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1854555",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 11.952, de 2009"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "13b60eb293b0b22d",
+ "hash_tramitacao": "03e9370bb23c4e0e",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Lei nº 11.952/2009 regula a venda ou concessão de uso de terras da União e do INCRA ocupadas por famílias na Amazônia Legal, cobrando um preço calculado conforme o tamanho da área.",
+  "na_pratica": [
+   "Imóveis em assentamentos já demarcados topograficamente pelo INCRA deixam de precisar do georreferenciamento, levantamento de coordenadas via satélite.",
+   "Quem ocupa, há mais de um ano, parcela de até quatro módulos fiscais sem autorização do INCRA pode pedir regularização, se quitar dívidas do beneficiário anterior.",
+   "O preço cobrado pela terra passa a variar entre 10% e 20% do valor de referência do INCRA, conforme o tamanho do imóvel."
+  ],
+  "hoje": "Hoje a lei exige georreferenciamento dos lotes e cobra entre 10% e 50% do valor de referência da terra, com percentual maior para áreas maiores.",
+  "segundo_o_autor": "Segundo a justificação, o Estado exige georreferenciamento sem ter recursos para executá-lo, mesmo quando os lotes já foram demarcados topograficamente pelo INCRA. O autor considera inadequado onerar os ocupantes com essa exigência redundante e defende dar preferência a quem já ocupa o lote, além de reduzir e uniformizar os valores cobrados pela terra.",
+  "depende_de": "Entra em vigor na publicação; o memorial descritivo das propriedades segue o que for definido em regulamento.",
+  "gerado_em": "2026-12-08T03:35:01Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

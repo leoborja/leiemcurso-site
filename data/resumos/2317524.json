@@ -1,0 +1,49 @@
+{
+ "id": 2317524,
+ "titulo": "Cria categoria de dado neural e regras específicas de proteção na lei de dados pessoais",
+ "tldr": [
+  "Dados obtidos da atividade cerebral por interfaces cérebro-computador passam a ser tratados como dado pessoal sensível, com regras próprias de consentimento e proibições de uso.",
+  "Empresas e instituições que usam neurotecnologia e pessoas que têm seus dados neurais coletados.",
+  "Aguarda parecer na Comissão de Saúde da Câmara dos Deputados; teve o PL 6687/2025 apensado a ela em 16/03/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:46:51Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2317524",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2146384",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.709, de 2018"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "d208385b9b01a916",
+ "hash_tramitacao": "ca10a4303e952ed5",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Lei Geral de Proteção de Dados define hoje o que é dado pessoal sensível, como dados de saúde e biométricos, e exige consentimento específico para tratá-los.",
+  "na_pratica": [
+   "Dado neural, obtido do sistema nervoso por interfaces cérebro-computador, passa a ser dado pessoal sensível, com exigência de consentimento específico e destacado.",
+   "É proibido usar interface cérebro-computador que cause dano à identidade, autonomia ou integridade psicológica da pessoa.",
+   "É proibido compartilhar dados neurais entre empresas para obter vantagem econômica.",
+   "Dados neurais ficam fora das exceções de consentimento hoje previstas para uso jornalístico, artístico ou acadêmico na lei de dados."
+  ],
+  "hoje": "A lei atual lista como dados pessoais sensíveis origem racial, saúde, dado genético e biométrico, entre outros, mas não cita dado neural.",
+  "segundo_o_autor": "Segundo a justificação, a neurotecnologia permite coletar diretamente dados do cérebro, como pensamentos e emoções, criando riscos à privacidade que vão além dos já existentes na internet. O autor afirma que o projeto se inspira em proposta chilena sobre neurodireitos, mas opta por inserir essas regras na lei de dados já existente, em vez de criar lei própria.",
+  "depende_de": "O texto entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-08T02:46:50Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

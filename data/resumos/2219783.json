@@ -1,0 +1,44 @@
+{
+ "id": 2219783,
+ "titulo": "Propõe testagem de sangue para cadastro de doadores de medula óssea no ato da doação",
+ "tldr": [
+  "No momento do cadastramento de doadores de sangue, passa a ser proposta a testagem para incluir a pessoa no banco de dados de doadores de medula óssea.",
+  "Pessoas que se cadastram como doadoras de sangue e os serviços responsáveis pela coleta.",
+  "Tramita em conjunto com o PL 2777/2011 no Plenário da Câmara dos Deputados, em regime de urgência, com último andamento em 13/11/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T01:46:20Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2219783",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1805753",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "6b41ee9682336dc5",
+ "hash_tramitacao": "c858287565ae33d0",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O REDOME é o Registro Nacional de Doadores Voluntários de Medula Óssea, coordenado pelo Instituto Nacional de Câncer, usado para encontrar doadores compatíveis com pacientes que precisam de transplante.",
+  "na_pratica": [
+   "Ao se cadastrar como doador de sangue, a pessoa passa a receber a proposta de fazer a testagem para entrar no banco de doadores de medula óssea.",
+   "A testagem de compatibilidade passa a ser oferecida no mesmo momento do cadastro de doação de sangue, sem exigir novo procedimento separado.",
+   "Os serviços de coleta de sangue passam a ser responsáveis por propor essa testagem aos doadores no momento do cadastramento."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o transplante de medula exige compatibilidade entre doador e receptor, verificada por testagem de sangue e bancos de dados como o REDOME. O autor afirma que oferecer a testagem no próprio cadastramento de sangue amplia o número de potenciais doadores. Ele cita que o REDOME já conta com mais de quatro milhões de cadastrados.",
+  "depende_de": "O texto entra em vigor na data de publicação e não depende de outra condição além disso.",
+  "gerado_em": "2026-12-08T01:46:19Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

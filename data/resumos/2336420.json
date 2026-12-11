@@ -1,0 +1,50 @@
+{
+ "id": 2336420,
+ "titulo": "Cria uma lei própria para o processo administrativo tributário federal",
+ "tldr": [
+  "Substitui o decreto de 1972 que hoje regula as disputas entre contribuintes e a Receita Federal por uma lei, com novas regras de prazos, intimações, provas e julgamento no Conselho Administrativo de Recursos Fiscais.",
+  "Contribuintes em disputa com a Receita Federal, auditores fiscais e o Conselho Administrativo de Recursos Fiscais.",
+  "Aguarda relatoria na Comissão de Finanças e Tributação da Câmara desde 20/03/2025, apensada aos PLs 279/2023 e 2636/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:44:35Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2336420",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2212159",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 10.522, de 2002",
+  "Lei nº 5.172, de 1966"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "59adc79ac83eb395",
+ "hash_tramitacao": "b962d4d07c11f060",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O processo administrativo tributário é o caminho pelo qual contribuintes contestam cobranças de impostos federais antes de ir à Justiça. Hoje ele é regido por um decreto de 1972, e uma comissão de juristas propôs substituí-lo.",
+  "na_pratica": [
+   "O processo passa a ser regido por lei, não mais por decreto, com prazos e intimações detalhados.",
+   "Contribuintes podem apresentar petições por assinatura eletrônica e, em alguns casos, por via postal.",
+   "O decreto nº 70.235, de 1972, é revogado e substituído pelas novas regras.",
+   "Litígios tributários envolvendo órgãos públicos federais podem ser resolvidos por acordo pela Advocacia-Geral da União."
+  ],
+  "hoje": "Hoje o processo administrativo tributário federal é regido pelo Decreto nº 70.235, de 1972, nunca votado pelo Congresso.",
+  "segundo_o_autor": "Segundo a justificação, o contencioso tributário brasileiro já soma trilhões de reais, uma fração relevante do PIB, o que eleva custos para o país, conforme dados que o autor cita do INSPER. Ele afirma que o decreto de 1972 está desatualizado e nunca foi deliberado pelo Congresso. A proposta reproduz anteprojeto de comissão de juristas instituída pelo Senado e pelo Supremo Tribunal Federal, que também tramita no Senado.",
+  "depende_de": "O texto diz que entra em vigor em prazo contado da publicação.",
+  "gerado_em": "2026-12-08T03:44:35Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

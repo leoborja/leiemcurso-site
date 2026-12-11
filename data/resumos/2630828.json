@@ -1,0 +1,43 @@
+{
+ "id": 2630828,
+ "titulo": "Cria programa de acordos para encerrar ações da União contra mineração feita fora das regras",
+ "tldr": [
+  "Mineradoras processadas por extrair minério sem autorização ou fora da área permitida podem fechar acordo. O valor é calculado com base na taxa paga sobre a mineração (CFEM), mais 10% de compensação ambiental.",
+  "Mineradores que respondem a ações de ressarcimento à União abertas até a lei entrar em vigor, a União e a Agência Nacional de Mineração.",
+  "Aguarda parecer da relatora na Comissão de Minas e Energia da Câmara. O prazo para emendas terminou em 11/11/2026 sem nenhuma emenda."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T19:36:23Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2630828",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3143742",
+ "inteiro_teor": "cortado",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "c7271d10886f14db",
+ "hash_tramitacao": "2fa2a28d5e024fce",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "Os minérios pertencem à União. Quem extrai minério paga a CFEM, compensação financeira calculada sobre o que é vendido, e a Agência Nacional de Mineração (ANM) concede as autorizações de lavra.",
+  "na_pratica": [
+   "Mineradores processados pela União por extrair minério sem autorização ou fora das regras podem fechar acordo para encerrar a ação, mesmo após decisão definitiva.",
+   "Só aderem quem minerou na área do próprio processo ou em faixa vizinha tolerada, em área recuperada ou com licença ou acordo ambiental, e com ação aberta até a lei.",
+   "O acordo vale 5 vezes a CFEM calculada, à vista, ou 10 vezes, em até 60 parcelas mensais, descontado o que já foi pago e corrigido pela Selic.",
+   "O minerador paga ainda 10% a mais como compensação ambiental, para fundo ambiental, unidade de conservação ou a ANM, salvo se já compensou em outro processo."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, há muitas ações judiciais em todo o país cobrando de mineradores o valor de minério extraído sem título ou fora da autorização. O autor cita que foram identificadas 641 ações, número que considera subestimado. Ele afirma que a culpa não é só dos mineradores, pois o Estado demora a responder pedidos e erra na localização das áreas, e defende que um programa de acordos encerre esses processos.",
+  "depende_de": "Entra em vigor na data de publicação, sem exigir regulamentação.",
+  "gerado_em": "2026-12-04T19:39:56Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "id": 2317981,
+ "titulo": "Dá prioridade à penhora do próprio imóvel em dívida de IPTU com dúvida de dono",
+ "tldr": [
+  "Na execução fiscal de tributos imobiliários, se houver dúvida sobre quem é o dono do imóvel, a penhora deve recair primeiro sobre o próprio imóvel, e não sobre dinheiro do antigo proprietário.",
+  "Pessoas cobradas por dívidas de tributos imobiliários, como IPTU, quando o imóvel já foi vendido sem atualização de registro.",
+  "Aprovada pela Câmara dos Deputados em 20/12/2023 e enviada ao Senado em 08/02/2024, onde aguarda apreciação desde 27/02/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T01:26:25Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2317981",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2148606",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.105, de 2015"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "0620d2666a628d04",
+ "hash_tramitacao": "0495bdf06fda314e",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Em execuções fiscais, a lei hoje determina que a Justiça priorize penhorar dinheiro do devedor antes de outros bens.",
+  "na_pratica": [
+   "Na cobrança de tributos imobiliários, se houver dúvida ou contestação sobre quem é o dono do imóvel, a Justiça deve penhorar primeiro o próprio imóvel que gerou o tributo.",
+   "Isso vale mesmo quando a regra geral determinaria penhorar primeiro dinheiro em conta do réu cadastrado como proprietário."
+  ],
+  "hoje": "Hoje a lei determina que a penhora recaia primeiro sobre dinheiro em espécie ou em conta, podendo o juiz alterar a ordem conforme o caso.",
+  "segundo_o_autor": "Segundo a justificação, o antigo proprietário de um imóvel já vendido continua sendo cobrado por tributos como o IPTU porque o comprador não atualizou o registro. O autor afirma que isso leva ao bloqueio de contas do antigo proprietário e à inclusão de seu nome na dívida ativa, mesmo sem culpa. Ele argumenta que o problema se repete entre gerações, pois o débito passa a herdeiros quando o réu morre, e propõe priorizar a penhora do próprio imóvel para forçar o verdadeiro possuidor a se identificar.",
+  "depende_de": "O texto entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-08T01:26:25Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

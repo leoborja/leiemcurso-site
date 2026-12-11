@@ -1,0 +1,52 @@
+{
+ "id": 2279186,
+ "titulo": "Cria regime para atualizar o valor de bens e regularizar bens não declarados à Receita",
+ "tldr": [
+  "Pessoas físicas podem atualizar o valor declarado de imóveis e outros bens, pagando imposto sobre a diferença, e pessoas físicas ou jurídicas podem declarar bens ou direitos lícitos antes não declarados corretamente, mediante pagamento de imposto e multa.",
+  "Pessoas físicas residentes no país, com bens adquiridos até 31/12/2020, e pessoas físicas ou jurídicas com bens ou direitos não declarados ou declarados com erro.",
+  "Transformada na Lei Ordinária 15265/2025, publicada no Diário Oficial em 21/11/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "justificacao_senado",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T00:44:40Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2279186",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1997864",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 5.172, de 1966",
+  "Lei nº 7.713, de 1988",
+  "Lei nº 11.196, de 2005"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "bc2e8c52c227d86b",
+ "hash_tramitacao": "8b1d126044c59e4e",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O regime criado, chamado Rearp, permite declarar à Receita Federal o valor atual de bens ou bens não declarados corretamente, mediante pagamento de imposto sobre a diferença de valor.",
+  "na_pratica": [
+   "Pessoas físicas podem atualizar o valor de imóveis e bens móveis adquiridos até 31/12/2020, pagando 3% de imposto sobre a diferença entre o valor antigo e o atualizado.",
+   "Pessoas físicas ou jurídicas podem regularizar bens, contas ou direitos não declarados ou declarados com erro, pagando imposto e multa sobre o valor declarado.",
+   "Quem vender o imóvel atualizado em até 3 anos perde os efeitos do regime, descontado o que já pagou.",
+   "O contribuinte deve guardar os documentos da declaração por 5 anos após vender o bem."
+  ],
+  "hoje": "Hoje o custo de aquisição de bens só pode ser atualizado em situações específicas, como obras no imóvel comprovadas por nota fiscal ou recibo, mantidos por ao menos 5 anos.",
+  "segundo_o_autor": "Segundo a justificação, não há hoje atualização do valor dos bens pelo custo de aquisição, o que gera defasagem entre o valor declarado e o de mercado, dificultando, por exemplo, comprovar patrimônio para obter crédito. O autor afirma que a correção pela inflação não deveria gerar imposto, mas defende a alíquota de 1,5% prevista no projeto como forma de aumentar a arrecadação, já que muitos contribuintes aproveitariam a oportunidade para regularizar seus bens.",
+  "depende_de": "O Poder Executivo deve disciplinar os procedimentos para cumprir a lei; o texto entra em vigor na data de sua publicação.",
+  "gerado_em": "2026-12-08T00:44:40Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

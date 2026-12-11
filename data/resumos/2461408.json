@@ -1,0 +1,48 @@
+{
+ "id": 2461408,
+ "titulo": "Cria política nacional para manter um histórico de saúde individual de cada usuário do SUS",
+ "tldr": [
+  "A direção nacional do SUS passa a ter a tarefa de criar uma política de dados que guarde atendimentos, diagnósticos, tratamentos e exames de cada usuário, com segurança e sigilo.",
+  "Usuários do SUS e o Ministério da Saúde, que comanda o SUS em nível nacional.",
+  "Tramita junto com outro projeto, com urgência aprovada no Plenário da Câmara em 02/12/2026. A relatoria foi designada em 04/12/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-08T17:56:44Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2461408",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2483024",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.080, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "6dd057b777b99895",
+ "hash_tramitacao": "b6bc897a6ccc1582",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Lei Orgânica da Saúde lista as tarefas da direção nacional do SUS, como coordenar a vigilância de doenças e controlar produtos de saúde.",
+  "na_pratica": [
+   "A direção nacional do SUS passa a ter de criar a Política Nacional de Gestão de Dados em Saúde.",
+   "Cada usuário do SUS passa a ter um histórico com atendimentos, diagnósticos, tratamentos receitados e resultados de exames.",
+   "O SUS deve garantir a segurança e o sigilo desses dados."
+  ],
+  "hoje": "Hoje a lei dá à direção nacional do SUS tarefas como coordenar a vigilância de doenças e a sanitária, sem citar uma política de dados de saúde.",
+  "segundo_o_autor": "Segundo a justificação, os dados de saúde estão espalhados em bancos que não se integram, o que impede ver o histórico completo de cada paciente. A base integrada permitiria diagnósticos mais precisos e prevenção de doenças crônicas, como hipertensão e diabetes. O autor cita que os custos anuais com internações no SUS variam em torno de R$ 20 bilhões.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-08T17:56:44Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

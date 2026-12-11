@@ -1,0 +1,48 @@
+{
+ "id": 2416826,
+ "titulo": "Muda as regras de falência de empresas e dá aos credores mais poder para conduzir a venda dos bens",
+ "tldr": [
+  "Cria o plano de falência, aprovado pelos credores e pelo juiz, e permite que a assembleia de credores eleja um gestor fiduciário para vender os bens. Fixa prazo de 180 dias para a venda, salvo outro prazo previsto no plano.",
+  "Empresas e empresários em falência, os credores, os administradores judiciais e a Justiça.",
+  "Aprovado no Plenário da Câmara em 26/03/2024 (378 a 25) e enviado ao Senado em 10/04/2024. Em 07/08/2024 o Poder Executivo cancelou o pedido de urgência e o projeto passou a tramitar com prioridade."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T20:58:53Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2416826",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2383303",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 11.101, de 2005",
+  "Lei nº 13.105, de 2015"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "03c74165aed78536",
+ "hash_tramitacao": "440f293b6c07f1c0",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "A falência é o processo judicial em que uma empresa sem condições de continuar tem seus bens vendidos para pagar os credores. Hoje um administrador judicial nomeado pelo juiz conduz esse processo, fiscalizado pelo juiz e por um comitê de credores.",
+  "na_pratica": [
+   "A assembleia de credores pode eleger um gestor fiduciário, pessoa que conduz a venda dos bens e os pagamentos no lugar do administrador judicial.",
+   "O gestor ou o administrador deve preparar um plano de falência, que o comitê de credores examina e o juiz homologa.",
+   "Quem conduz a falência deve vender todos os bens em até 180 dias, ou no prazo do plano homologado, sob pena de ser afastado do cargo.",
+   "Quem foi afastado pelo juiz ou não prestou contas nos últimos cinco anos fica proibido de ser administrador, gestor ou membro do comitê de credores."
+  ],
+  "hoje": "Hoje o administrador judicial nomeado pelo juiz conduz a falência e só pode contratar profissionais ou empresas especializadas com autorização judicial.",
+  "segundo_o_autor": "Segundo a exposição de motivos, o processo de falência no Brasil é demorado e pouco efetivo, e os credores têm pouca influência e pouca informação. O Poder Executivo afirma que a solução é dar aos credores o poder de aprovar um plano de falência e nomear um gestor, dispensando autorização do juiz para cada venda depois que o plano for aprovado. Também prevê a publicação na internet dos bens, das dívidas e dos processos. O texto cita levantamento da Serasa Experian segundo o qual os pedidos de falência de janeiro a agosto de 2023 foram os maiores para o período desde 2019.",
+  "depende_de": "Entra em vigor trinta dias após a publicação e vale também para os processos de falência que já estão em andamento.",
+  "gerado_em": "2026-12-04T21:02:30Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

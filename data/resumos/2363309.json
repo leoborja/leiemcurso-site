@@ -1,0 +1,48 @@
+{
+ "id": 2363309,
+ "titulo": "Proíbe cobrar ICMS na transferência de mercadoria entre unidades da mesma empresa",
+ "tldr": [
+  "Enviar mercadoria de uma loja ou depósito para outro do mesmo dono deixa de gerar ICMS, o imposto estadual sobre mercadorias, e a empresa mantém os créditos do imposto. A empresa pode optar por pagar o imposto nessas transferências.",
+  "Empresas com mais de um estabelecimento, estados e Distrito Federal, que cobram o ICMS.",
+  "Virou a Lei Complementar 204/2023 em 28/12/2023, com veto parcial. O Congresso derrubou o veto em 12/06/2024, e a parte vetada foi promulgada."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "justificacao_senado",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T20:58:53Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2363309",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2274856",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei Complementar nº 87, de 1996",
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "f48c981cebd58973",
+ "hash_tramitacao": "2967f166c9e14587",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "O ICMS é o imposto dos estados e do Distrito Federal sobre circulação de mercadorias e alguns serviços de transporte e comunicação; uma parte do valor arrecadado vai para os municípios.",
+  "na_pratica": [
+   "Empresas que transferem mercadorias entre filiais próprias deixam de pagar ICMS nessa transferência.",
+   "Essas empresas mantêm os créditos do imposto pago nas etapas anteriores; nas transferências entre estados, o estado de destino e o de origem garantem esses créditos.",
+   "A empresa pode optar por tratar a transferência como operação tributada, aplicando as alíquotas normais do estado ou as interestaduais."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a lei do ICMS diz que há cobrança mesmo quando a mercadoria apenas passa de uma filial para outra da mesma empresa. O autor afirma que STJ e STF entendem que esse simples deslocamento não é venda e não deve ser taxado, mas os estados continuam cobrando. Segundo ele, colocar esse entendimento na lei evita que as empresas precisem recorrer à Justiça.",
+  "depende_de": "Entra em vigor em 1º de janeiro de 2024.",
+  "gerado_em": "2026-12-04T21:02:30Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

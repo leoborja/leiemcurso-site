@@ -1,0 +1,47 @@
+{
+ "id": 2622436,
+ "titulo": "Cria programa em que o cidadão denuncia descarte irregular de lixo e pode receber parte da multa",
+ "tldr": [
+  "Cria um aplicativo nacional para denunciar descarte irregular de lixo em locais públicos, com fotos e localização. Quem denunciar pode receber até 20% da multa paga, se houver dinheiro no orçamento.",
+  "Cidadãos, quem descarta lixo de forma irregular e órgãos de fiscalização ambiental. A adesão de estados e municípios é voluntária.",
+  "Aguarda a escolha de relator na Comissão de Meio Ambiente e Desenvolvimento Sustentável da Câmara, que recebeu o projeto em 16/11/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T19:31:02Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2622436",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3124921",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 13.709, de 2018"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "bbe8021941e496b8",
+ "hash_tramitacao": "0b830b072a0dd0d3",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "O descarte irregular de lixo e entulho em ruas e espaços públicos é fiscalizado pelos estados e municípios, que aplicam as multas previstas na legislação ambiental. A lei da Política Nacional de Resíduos Sólidos define as regras gerais sobre o lixo no país.",
+  "na_pratica": [
+   "Qualquer cidadão poderá denunciar descarte irregular de lixo por um aplicativo e site nacionais, enviando fotos, vídeos, localização e, se possível, a placa ou empresa responsável.",
+   "O órgão local de fiscalização deve analisar a denúncia, verificar o caso e, se a infração for confirmada, aplicar a multa prevista em lei.",
+   "Quem fez a denúncia poderá receber até 20% do valor da multa paga, só depois de encerrado o processo e quitada a multa, mas o pagamento é decisão do governo, não um direito.",
+   "Quem fizer denúncia sabidamente falsa ou para prejudicar outra pessoa pode sofrer sanções administrativas, além de responder na Justiça."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o lixo jogado nas ruas causa poluição, doenças e sensação de abandono, e a fiscalização tradicional não dá conta por falta de pessoal e dinheiro. O autor afirma que transformar o cidadão em fiscal, com uma plataforma digital e recompensa em dinheiro, amplia a capacidade de punir infratores. Ele compara as multas brasileiras com as de outros países e cita que a multa no Rio de Janeiro é de R$ 282,38.",
+  "depende_de": "Depende de regulamentação pelo Poder Executivo; o pagamento da recompensa depende de haver dinheiro no orçamento, e os estados e municípios aderem se quiserem.",
+  "gerado_em": "2026-12-04T19:35:06Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

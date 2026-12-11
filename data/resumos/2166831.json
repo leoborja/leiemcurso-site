@@ -1,0 +1,45 @@
+{
+ "id": 2166831,
+ "titulo": "Permite contratação eletrônica de seguros, microsseguros e previdência privada",
+ "tldr": [
+  "Seguradoras e entidades de previdência complementar passam a poder emitir e assinar digitalmente propostas, apólices e contratos, usando certificação digital reconhecida pela ICP-Brasil.",
+  "Sociedades seguradoras, entidades abertas de previdência complementar, corretores de seguros e consumidores desses produtos.",
+  "Aguarda parecer na Comissão de Finanças e Tributação da Câmara desde 04/09/2025, após prazo para emendas se encerrar sem apresentação."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:19:40Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2166831",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1634769",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "7d612eca122d6697",
+ "hash_tramitacao": "3a1102dbe8b51a15",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Hoje, seguros e planos de previdência privada são contratados por meio de propostas e documentos assinados, processo regulado desde 1966.",
+  "na_pratica": [
+   "Seguradoras e entidades de previdência complementar passam a poder emitir e assinar contratos por meio eletrônico, com certificação digital ICP-Brasil.",
+   "Essas empresas devem armazenar os documentos eletrônicos de forma a permitir a confirmação da validação.",
+   "Empresas ficam obrigadas a reproduzir os documentos eletrônicos quando exigido pela Superintendência de Seguros Privados ou pela Justiça.",
+   "Seguradoras devem disponibilizar em seus sites acesso reservado, com login e senha, aos documentos contratados eletronicamente."
+  ],
+  "hoje": "Hoje a lei exige que seguros sejam contratados mediante propostas assinadas pelo segurado, seu representante ou corretor, com emissão de apólice em papel.",
+  "segundo_o_autor": "Segundo a justificação, a legislação de seguros, de 1966, não acompanha a evolução tecnológica e o uso crescente de meios eletrônicos pelo mercado consumidor e pelas seguradoras. O autor afirma que a contratação eletrônica segura pode reduzir custos administrativos e inibir fraudes, mantendo o sistema tradicional para quem não tiver acesso a meios eletrônicos. Ele cita que a SUSEP já emite carteira profissional de corretores em formato com chip para certificação digital.",
+  "depende_de": "O texto entra em vigor na data de sua publicação; autoriza o Conselho Nacional de Seguros Privados a editar normas complementares sobre sua aplicação.",
+  "gerado_em": "2026-12-08T03:19:40Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

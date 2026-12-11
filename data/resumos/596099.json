@@ -1,0 +1,45 @@
+{
+ "id": 596099,
+ "titulo": "Cria regras para geração de energia com biogás de resíduos orgânicos",
+ "tldr": [
+  "Define biogás e regula sua geração, transporte, filtragem e estocagem, isenta essa energia de tributação e obriga distribuidoras a comprar parte da energia gerada com biogás.",
+  "Produtores rurais, cooperativas, indústrias e concessionárias de distribuição de energia elétrica.",
+  "Na Comissão de Meio Ambiente da Câmara, aguardando parecer; novo relator designado em 01/04/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:44:35Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=596099",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1155630",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "014de5f484674c58",
+ "hash_tramitacao": "b1bd96150ed0da66",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Biogás é um gás obtido do tratamento de resíduos orgânicos, usado para gerar energia elétrica, térmica ou automotiva; o texto cria regras nacionais para quem produz e vende essa energia.",
+  "na_pratica": [
+   "Produtores de biogás, como produtores rurais, cooperativas e indústrias, precisam ter licença ambiental de operação para exercer a atividade.",
+   "Concessionárias de distribuição de energia elétrica devem comprar até 10% da energia comercializada anualmente de geradores de biogás, quando disponível.",
+   "A ANEEL passa a regular preço, condições técnicas e prazo dos contratos de compra dessa energia.",
+   "A energia gerada com biogás fica isenta de tributação, mas não pode receber subsídio sobre o preço."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o autor afirma que o biogás já é usado em projetos no Brasil, trazendo saneamento ambiental e renda a produtores rurais. Ele defende a isenção tributária e a obrigação de compra pelas distribuidoras como incentivo à geração dessa energia no país.",
+  "depende_de": "A ANEEL deve regulamentar preço, condições técnicas de conexão e demais termos comerciais da compra dessa energia.",
+  "gerado_em": "2026-12-08T03:44:35Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

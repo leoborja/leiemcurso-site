@@ -1,0 +1,49 @@
+{
+ "id": 2289919,
+ "titulo": "Permite deduzir do imposto de renda doações a entidades de proteção animal",
+ "tldr": [
+  "Pessoas físicas e jurídicas passam a poder abater do imposto de renda devido doações feitas a organizações, projetos ou fundos de proteção e defesa de animais cadastrados em órgãos públicos.",
+  "Pessoas físicas e jurídicas que fazem doações e organizações de proteção animal cadastradas em órgãos municipais, estaduais ou federais.",
+  "Aguarda parecer na Comissão de Finanças e Tributação da Câmara desde 16/04/2024, tramitando junto com outros seis projetos apensados."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T04:56:39Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2289919",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2040431",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.249, de 1995",
+  "Lei nº 9.250, de 1995"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "3d802be220c2f004",
+ "hash_tramitacao": "8872a6361276ac49",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Hoje a lei permite deduzir do imposto de renda doações a certas causas, como cultura, criança e idoso, mas não cita a causa animal.",
+  "na_pratica": [
+   "Pessoas físicas podem abater do imposto de renda devido doações a organizações de proteção animal cadastradas em órgão público.",
+   "Empresas podem deduzir do lucro real essas mesmas doações no cálculo do imposto.",
+   "A dedução de pessoa física entra no limite conjunto que já existe para outras doações, de até doze por cento do imposto devido."
+  ],
+  "hoje": "Hoje a lei permite deduzir doações a fundos da criança, do idoso e a projetos culturais e audiovisuais, mas não lista doações à causa animal entre as dedutíveis.",
+  "segundo_o_autor": "Segundo a justificação, os animais ainda são tratados juridicamente como bens móveis, apesar de o Superior Tribunal de Justiça já reconhecer alguns como seres sencientes em casos de família. O autor afirma que organizações e ONGs têm assumido o cuidado de animais abandonados sem apoio financeiro do Estado e que permitir a dedução no imposto de renda ajudaria a financiar essa atuação, como já ocorre com outras causas sociais. Ele cita que a Organização Mundial de Saúde estima 30 milhões de animais abandonados apenas no Brasil.",
+  "depende_de": "O texto entra em vigor na data de publicação e não menciona fonte de recursos, pois trata de dedução fiscal, não de gasto direto.",
+  "gerado_em": "2026-12-08T04:56:39Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

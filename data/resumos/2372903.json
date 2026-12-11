@@ -1,0 +1,49 @@
+{
+ "id": 2372903,
+ "titulo": "Prorroga até 2027 a desoneração da folha de pagamento de setores e reduz contribuição de municípios",
+ "tldr": [
+  "Empresas de 17 setores podem continuar pagando a contribuição ao INSS sobre a receita bruta, e não sobre a folha, até 31/12/2027. Municípios menores passam a pagar 8% sobre a folha, e não 20%.",
+  "Empresas dos setores beneficiados pela desoneração, importadores de certos bens e municípios menores.",
+  "Foi vetado totalmente em 23/11/2023. O Congresso derrubou o veto e o texto virou a Lei 14.784/2023, publicada em 28/12/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "justificacao_senado",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T20:58:53Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2372903",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2297461",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 12.546, de 2011",
+  "Lei nº 8.212, de 1991"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "4084224bd6ef6729",
+ "hash_tramitacao": "181b596633a24e0f",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "A desoneração da folha permite que empresas de certos setores paguem a contribuição ao INSS sobre a receita bruta, e não sobre os salários. Os municípios também pagam contribuição ao INSS sobre a folha de seus empregados.",
+  "na_pratica": [
+   "Empresas dos setores listados na lei podem continuar pagando a contribuição ao INSS sobre a receita bruta, em vez de sobre a folha, até 31 de dezembro de 2027.",
+   "Importadores de certos bens seguem pagando 1 ponto percentual a mais de Cofins-Importação até 31 de dezembro de 2027.",
+   "Municípios com coeficiente inferior a 4,0 na tabela de faixas de habitantes do Fundo de Participação passam a pagar 8% sobre a folha.",
+   "O Poder Executivo deve criar formas de medir o efeito da desoneração sobre os empregos nas empresas beneficiadas."
+  ],
+  "hoje": "Pela regra geral, empresas e municípios pagam ao INSS 20% sobre o total das remunerações pagas aos empregados.",
+  "segundo_o_autor": "Segundo a justificação, desemprego e informalidade seguem altos e é preciso proteger empregos num cenário de juros e inflação altos. O autor afirma que manter a troca da contribuição sobre salários pela contribuição sobre a receita ajuda a preservar empregos e a própria arrecadação. Ele cita estudo da USP que associa a desoneração a aumento do emprego formal.",
+  "depende_de": "A prorrogação da desoneração e a redução para municípios valem na publicação; o acréscimo da Cofins-Importação e o monitoramento, no primeiro dia do quarto mês seguinte.",
+  "gerado_em": "2026-12-04T21:02:30Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

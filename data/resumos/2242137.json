@@ -1,0 +1,50 @@
+{
+ "id": 2242137,
+ "titulo": "Cria programa de subsídio a pequenas empresas para pagar salários durante a pandemia",
+ "tldr": [
+  "Empresas pequenas e médias com até 20 empregados passariam a receber, pela Caixa ou pelo Banco do Brasil, um valor mensal por empregado durante 4 meses para pagar salários na pandemia de Covid-19.",
+  "Microempresas, empresas de pequeno porte e médias empresas com até 20 empregados e seus trabalhadores.",
+  "Tramita na Comissão de Desenvolvimento Econômico da Câmara, declarada prejudicada em 31/10/2024, com apensação do PL 2073/2020 desde 16/12/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T04:17:53Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2242137",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1870877",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei Complementar nº 123, de 2006",
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "2d6ad4e32bc34eeb",
+ "hash_tramitacao": "b316f21b14cb4681",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O projeto cria um benefício emergencial pago com dinheiro do Fundo de Amparo ao Trabalhador, fundo federal que financia seguro-desemprego e outros programas para trabalhadores, administrado em parte pela Caixa, pelo Banco do Brasil e pelo BNDES.",
+  "na_pratica": [
+   "Empresas com até 20 empregados, enquadradas como micro, pequena ou média empresa, podem receber subvenção mensal de um salário mínimo por empregado, por 4 meses.",
+   "A Caixa ou o Banco do Brasil pagam esse valor até o dia 10 de cada mês, conforme regulamento do Conselho Deliberativo do Fundo de Amparo ao Trabalhador.",
+   "Empresa que usar o dinheiro para fim diferente do pagamento de salários responde pela mesma pena do crime de emprego irregular de verbas públicas, com multa de 100% e devolução corrigida pela Selic.",
+   "O BNDES deve devolver ao Fundo de Amparo ao Trabalhador o saldo de recursos que recebe da Constituição para custear o programa."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a crise da pandemia de Covid-19 ameaçava gerar demissões em massa, afetando sobretudo micro, pequenas e médias empresas. O autor afirma que usar o dinheiro acumulado do Fundo de Amparo ao Trabalhador no BNDES para financiar a folha de pagamento dessas empresas evitaria um efeito cascata de desemprego. Ele cita que esse fundo tinha, segundo levantamento de fevereiro de 2020, pouco mais de R$ 41 bilhões disponíveis.",
+  "depende_de": "O texto indica a fonte do dinheiro: o saldo financeiro do Fundo de Amparo ao Trabalhador que fica depositado no BNDES, a ser devolvido ao fundo para custear a subvenção.",
+  "gerado_em": "2026-12-08T04:17:53Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "id": 2306848,
+ "titulo": "Cria o INSS como gestor único da previdência dos servidores federais",
+ "tldr": [
+  "O INSS passa a administrar, calcular e pagar as aposentadorias e pensões dos servidores públicos federais, magistrados, membros do Ministério Público, Defensoria Pública e Tribunal de Contas da União.",
+  "Servidores públicos federais efetivos, magistrados, membros do Ministério Público e da Defensoria Pública, aposentados e pensionistas da União.",
+  "Pronto para pauta na Comissão de Administração e Serviço Público da Câmara, com parecer do relator pela aprovação apresentado em 11/03/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:46:51Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2306848",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2104051",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 12.618, de 2012",
+  "Lei Complementar nº 101, de 2000"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "39079d06e378f346",
+ "hash_tramitacao": "ae0ad77d7d8cce31",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O regime próprio de previdência da União paga aposentadorias e pensões a servidores federais; hoje essa gestão é feita por diferentes órgãos de origem de cada servidor, não por uma entidade única.",
+  "na_pratica": [
+   "O INSS passa a conceder, calcular, revisar e pagar as aposentadorias e pensões dos servidores federais, magistrados e membros do Ministério Público e da Defensoria Pública.",
+   "O INSS deve manter cadastro dos segurados, divulgar informações administrativas e financeiras do regime em site oficial e fazer recenseamento periódico.",
+   "Um Conselho Deliberativo, com representantes de cada Poder e dos próprios segurados, define as políticas gerais de administração do regime.",
+   "Os recursos e a contabilidade da previdência dos servidores federais ficam separados dos demais recursos do INSS."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a exposição de motivos, a centralização da gestão previdenciária no INSS seguiria um processo de centralização já em curso no Poder Executivo, trazendo ganhos de escala e especialização. Ela afirma que a mudança tem potencial para gerar economia com redução de aluguéis, passagens, diárias e terceirizações. A transição das atribuições dos órgãos de origem para o INSS seria gradual, por até dois anos, conforme cronograma definido pelo Conselho Deliberativo.",
+  "depende_de": "A instalação dos Conselhos e a transição das atribuições para o INSS seguirão cronograma próprio, com prazo de até dois anos definido pelo Conselho Deliberativo.",
+  "gerado_em": "2026-12-08T02:46:50Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

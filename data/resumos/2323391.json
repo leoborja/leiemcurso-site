@@ -1,0 +1,49 @@
+{
+ "id": 2323391,
+ "titulo": "Protege de boa-fé negócios com imóveis sem restrição averbada na matrícula",
+ "tldr": [
+  "Compra, venda ou outro negócio com imóvel passa a valer mesmo diante de ação ou restrição anterior, se essa restrição não estava averbada na matrícula no momento do negócio.",
+  "Quem compra ou recebe em garantia imóveis, cartórios de registro de imóveis e partes de processos judiciais com disputa sobre imóveis.",
+  "Virou lei em 20/03/2024 (Lei Ordinária 14825/2024), publicada em 21/03/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T00:44:40Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2323391",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2171256",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Constituição Federal",
+  "Lei nº 13.105, de 2015"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "18d57831c8e5f52b",
+ "hash_tramitacao": "bf55322c0d24c252",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O registro de imóveis (matrícula) é o documento que mostra a situação jurídica de um imóvel; o Código de Processo Civil define quando uma venda de imóvel é considerada fraude contra um credor ou processo.",
+  "na_pratica": [
+   "Quem compra ou recebe em garantia um imóvel de boa-fé não pode perder o negócio por uma restrição que não constava da matrícula na época.",
+   "Isso vale para ações judiciais sobre o imóvel, penhoras, execuções e restrições administrativas não averbadas.",
+   "A proteção não se aplica aos casos de falência já previstos em lei nem a situações em que a propriedade independe de registro."
+  ],
+  "hoje": "O Código de Processo Civil já definia como fraude à execução a venda de imóvel com restrição averbada, mas não tratava especificamente de improbidade administrativa nesse ponto.",
+  "segundo_o_autor": "Segundo a justificação, a falta de clareza sobre quando uma restrição pode ser oposta a quem compra um imóvel de boa-fé gera insegurança jurídica, inclusive em casos de improbidade administrativa. O autor afirma que a regra apenas adequa a lei ao Código de Processo Civil de 2015 e cita que o Superior Tribunal de Justiça já exige o registro da penhora para reconhecer fraude à execução, conforme sua Súmula 375.",
+  "depende_de": "Entra em vigor na data de publicação, sem outra condição.",
+  "gerado_em": "2026-12-08T00:44:40Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

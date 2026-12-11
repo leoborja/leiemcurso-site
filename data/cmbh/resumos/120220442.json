@@ -1,0 +1,43 @@
+{
+ "id": 120220442,
+ "titulo": "Muda o pagamento às empresas de ônibus de Belo Horizonte para ser calculado pela distância percorrida",
+ "tldr": [
+  "O texto original previa pagar as empresas de ônibus pelos quilômetros rodados, com trajetos e horários definidos pela Prefeitura, que controlaria o dinheiro das tarifas. A lei saiu de um texto substitutivo.",
+  "Empresas concessionárias de ônibus, a Superintendência de Mobilidade de Belo Horizonte e os passageiros do transporte coletivo.",
+  "Virou a Lei 11458/2023, publicada em 18/03/2023. Em 13/03/2023 o Plenário aprovou o Substitutivo nº 1 no 2º turno, e esse texto substituiu o projeto original."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T22:24:25Z",
+ "revisado": false,
+ "url_fonte": "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-proposicoes/projeto-de-lei/442/2022",
+ "url_inteiro_teor": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoVinculado?idDocumento=2c907f768414caa201843ec8e8ed10bf",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "062a4276967a2fe0",
+ "hash_tramitacao": "b2186d122e27c52a",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "O transporte coletivo por ônibus em Belo Horizonte é feito por empresas concessionárias, que recebem pelo serviço. A Superintendência de Mobilidade (SUMOB), órgão da prefeitura, cuida da rede de linhas.",
+  "na_pratica": [
+   "As empresas de ônibus passam a ser pagas pela distância percorrida pelas linhas, e não por outro critério.",
+   "A SUMOB passa a definir a rede, os horários e os trajetos e emite ordens de serviço com o percurso e a quilometragem diária de cada linha.",
+   "Viagens feitas sem ordem de serviço ou em desacordo com ela não são pagas pela prefeitura.",
+   "A prefeitura passa a controlar o dinheiro das passagens, paga as empresas após conferir o serviço e publica os resultados todo mês na internet."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, hoje o sistema é pago só pelo número de passageiros, o que, segundo o autor, estimula a superlotação e prejudica linhas pouco lucrativas. O autor afirma que pagar por quilômetro rodado devolve à prefeitura o controle de linhas e horários, favorecendo viagens noturnas e mais viagens no pico. Ele compara com qualquer outro serviço público, pago só quando prestado como exigido.",
+  "depende_de": "O texto entra em vigor na data da publicação; a versão aprovada foi um texto substitutivo, que pode ter mudado essas regras.",
+  "gerado_em": "2026-12-04T22:27:29Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

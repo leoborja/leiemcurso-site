@@ -1,0 +1,49 @@
+{
+ "id": 2263608,
+ "titulo": "Permite incluir imóveis usados no financiamento do Minha Casa, Minha Vida",
+ "tldr": [
+  "O programa passa a incentivar também a compra de imóveis usados, não só novos, e define imóvel usado como o que tem mais de 180 dias de habite-se ou já foi habitado, com área e valor máximos.",
+  "Famílias com renda mensal de até R$ 4.650,00 que tomam financiamento habitacional e o mercado imobiliário de imóveis usados.",
+  "Aguarda votação na Comissão de Finanças e Tributação da Câmara desde 13/08/2025, após parecer favorável com substitutivo aprovado na Comissão de Desenvolvimento Urbano."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:27:48Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2263608",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1933418",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 11.977, de 2009",
+  "Lei nº 12.424, de 2011"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "0c00c00278bc1f7f",
+ "hash_tramitacao": "058d526056424fe9",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Minha Casa, Minha Vida é um programa federal que financia a compra de moradia para famílias de renda mensal de até R$ 4.650,00, hoje voltado a imóveis novos ou a requalificação urbana e rural.",
+  "na_pratica": [
+   "O programa passa a prever também o fomento ao mercado imobiliário de imóveis usados, não só novos.",
+   "A lei passa a definir imóvel usado como aquele com mais de 180 dias de habite-se ou já habitado ou alienado.",
+   "Esse imóvel usado só entra no programa se tiver até 65 m² de área útil e valor de venda até R$ 240.000,00."
+  ],
+  "hoje": "Hoje a lei define 'imóvel novo' (até 180 dias de habite-se, sem uso) e não traz categoria de 'imóvel usado' nem limite de área ou valor para ele.",
+  "segundo_o_autor": "Segundo a justificação, o programa ajudou famílias de baixa renda a comprar casa própria e impulsionou a construção civil, mas o mercado de imóveis usados vem perdendo força com a economia estagnada. O autor afirma que incluir imóveis usados no financiamento dá acesso mais rápido à moradia, sem esperar construção nova, e também movimenta esse mercado.",
+  "depende_de": "O texto diz que entra em vigor na data de publicação e não menciona regulamentação ou fonte adicional de recursos.",
+  "gerado_em": "2026-12-08T03:27:48Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "id": 2254071,
+ "titulo": "Cria cadastro fiscal nacional único para empresas e pessoas junto à União",
+ "tldr": [
+  "A União passa a manter cadastro fiscal nacional unificado e um ambiente digital único para recepção de documentos contábeis e fiscais; apresentar documento nesse ambiente pode dispensar obrigação equivalente em estados e municípios.",
+  "Empresas, pessoas físicas contribuintes e as administrações fazendárias federal, estaduais, distrital e municipais.",
+  "Pronta para votação no Plenário da Câmara dos Deputados, com parecer aprovado na Comissão de Constituição e Justiça em 29/03/2023. Último andamento em 11/04/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T01:46:20Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2254071",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1899211",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 5.172, de 1966"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "ec25761e3931ae35",
+ "hash_tramitacao": "0533a63ecd20fba0",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Código Tributário Nacional prevê que as Fazendas Públicas da União, estados, Distrito Federal e municípios troquem informações fiscais entre si. O projeto cria um cadastro único e um sistema digital único de documentos fiscais.",
+  "na_pratica": [
+   "A União passa a manter cadastro fiscal nacional único de pessoas físicas e jurídicas e um ambiente digital único para documentos contábeis e fiscais.",
+   "Entregar documento nesse ambiente digital único dispensa a obrigação equivalente na legislação estadual, distrital ou municipal, salvo se a lei do ente disser o contrário.",
+   "Estados e municípios mantêm acesso direto aos documentos de seu interesse, sem precisar de convênio.",
+   "A forma e a periodicidade de documentos de interesse de mais de um ente seguem regras combinadas no Conselho Nacional de Política Fazendária (CONFAZ) ou órgão equivalente dos municípios."
+  ],
+  "hoje": "Hoje a lei prevê apenas que as Fazendas Públicas troquem informações entre si por lei ou convênio, sem cadastro único nem ambiente digital único de documentos fiscais.",
+  "segundo_o_autor": "Segundo a justificação, o autor afirma que falta uma norma geral sobre obrigações tributárias acessórias, o que gera exigências descoordenadas de cada ente e custo de conformidade para as empresas. Ele argumenta que o projeto mantém a autonomia dos entes e cita o Sistema Público de Escrituração Digital (SPED) como o ambiente digital que seria usado para isso.",
+  "depende_de": "Entra em vigor um prazo após a publicação, conforme o texto.",
+  "gerado_em": "2026-12-08T01:46:19Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

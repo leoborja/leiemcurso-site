@@ -1,0 +1,47 @@
+{
+ "id": 2635043,
+ "titulo": "Obriga plataformas digitais a mostrar um resumo simples da política de privacidade antes do consentimento",
+ "tldr": [
+  "Antes do aceite, aplicativos e redes terão de mostrar em destaque se vendem dados, se os usam para treinar inteligência artificial e por quanto tempo os guardam. Proíbe telas feitas para enganar o usuário.",
+  "Usuários de serviços digitais e empresas que tratam dados pessoais em grande volume ou dados sensíveis, como dados de saúde e de localização.",
+  "Aguarda a escolha de relator na Comissão de Comunicação da Câmara desde 20/08/2026. Depois segue para a Comissão de Constituição e Justiça."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T20:15:25Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2635043",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3152018",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.709, de 2018"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "7a17ebe24271c392",
+ "hash_tramitacao": "ee854fcf21b4969b",
+ "tentativa": 2,
+ "entenda": {
+  "contexto": "A Lei Geral de Proteção de Dados (LGPD) define como empresas e governos podem usar dados pessoais e obriga quem os coleta a informar o titular de forma clara. A Agência Nacional de Proteção de Dados (ANPD) fiscaliza.",
+  "na_pratica": [
+   "Plataformas, redes sociais, lojas virtuais, bancos digitais e apps de saúde devem mostrar, antes do aceite, um resumo destacado do uso dos dados, inclusive para treinar inteligência artificial.",
+   "Fica proibido usar telas feitas para confundir o usuário; aceitar e recusar cookies e rastreadores devem ter o mesmo destaque, sem opções pré-marcadas.",
+   "Empresas que usarem telas enganosas levam multa no valor máximo, sem troca por advertência; se dominarem o mercado digital, o caso é comunicado ao órgão de defesa da concorrência.",
+   "Serviços usados por crianças e adolescentes devem adaptar o resumo à idade e não podem estimular o envio de dados por esse público."
+  ],
+  "hoje": "Hoje a lei exige que as informações sobre o uso dos dados sejam claras e ostensivas e anula o consentimento obtido com informação enganosa, mas não exige formato em camadas nem resumo padronizado.",
+  "segundo_o_autor": "Segundo a justificação, os termos de uso e políticas de privacidade das grandes plataformas são longos e complexos de propósito, e o clique para aceitar virou formalidade. O autor afirma que o resumo em camadas coloca no topo da tela informações como o uso de dados para inteligência artificial e a localização do usuário. Ele compara a proposta com a regra europeia de proteção de dados e diz que deixar o padrão visual para a ANPD dá segurança às empresas.",
+  "depende_de": "A ANPD deve regulamentar o padrão visual do resumo; vale 180 dias após a publicação para grandes empresas e 360 dias para as demais.",
+  "gerado_em": "2026-12-04T20:18:24Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

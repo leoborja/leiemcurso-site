@@ -1,0 +1,47 @@
+{
+ "id": 2642188,
+ "titulo": "Obriga o SUS a enviar paciente com câncer à rede privada conveniada se os prazos legais não forem cumpridos",
+ "tldr": [
+  "Se o SUS não fizer os exames em até 30 dias ou não iniciar o tratamento em até 60 dias, o paciente vai para serviço privado conveniado em até 10 dias úteis. Vale também se faltar agendamento após dois terços do prazo.",
+  "Pacientes do SUS com câncer ou suspeita de câncer, gestores do SUS e estabelecimentos privados credenciados ou conveniados ao SUS.",
+  "Recebido pela Comissão de Saúde da Câmara em 24/11/2026, onde aguarda a escolha de um relator."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T19:02:47Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2642188",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3169189",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 12.732, de 2012"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "b8fb8202d4a567f7",
+ "hash_tramitacao": "0919182faa85f59a",
+ "tentativa": 2,
+ "entenda": {
+  "contexto": "A Lei dos 60 dias garante ao paciente com câncer atendido pelo SUS prazos máximos para fazer os exames que confirmam a doença e para começar o primeiro tratamento.",
+  "na_pratica": [
+   "O paciente do SUS que esperar mais que o prazo legal pelos exames ou pelo tratamento contra o câncer deve ser encaminhado a um serviço privado que atende pelo SUS.",
+   "O encaminhamento também deve ser feito antes do fim do prazo, se já tiverem passado dois terços dele sem consulta marcada para uma data que respeite o prazo.",
+   "O encaminhamento deve sair em até 10 dias úteis, seguindo a ordem da fila, e o paciente deve ser avisado formalmente.",
+   "Se não houver serviço disponível na região, o SUS deve mandar o paciente para outra cidade e garantir o transporte dele e, quando preciso, de um acompanhante."
+  ],
+  "hoje": "A lei garante que o primeiro tratamento comece em até 60 dias depois do diagnóstico e que os exames sejam feitos em até 30 dias, mas não diz o que acontece se esses prazos não forem cumpridos.",
+  "segundo_o_autor": "Segundo a justificação, os prazos da lei são descumpridos com frequência. A autora cita que, segundo o Radar do Câncer, 49,3% dos casos analisados entre 2021 e 2025 tiveram descumprimento da Lei dos 60 dias. Segundo ela, mandar o paciente para a rede privada que atende pelo SUS dá uma consequência prática ao atraso, como já se faz com a radioterapia. Ela afirma que a medida diminui os processos na Justiça e não cria gasto novo.",
+  "depende_de": "Entra em vigor 180 dias depois de publicada, depende de regulamentação e é pago com o orçamento do SUS, pelos valores da tabela de procedimentos do SUS ou dos contratos em vigor.",
+  "gerado_em": "2026-12-04T19:06:20Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

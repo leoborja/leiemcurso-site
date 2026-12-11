@@ -1,0 +1,51 @@
+{
+ "id": 582468,
+ "titulo": "Permite deduzir do Imposto de Renda a compra de livros técnicos e didáticos",
+ "tldr": [
+  "Cria uma nova dedução no Imposto de Renda da Pessoa Física para despesas com livros técnicos ligados à profissão do contribuinte e livros didáticos usados em sua instrução e na de seus dependentes.",
+  "Contribuintes pessoas físicas que compram livros técnicos ou didáticos para si ou seus dependentes.",
+  "Aguarda designação de relator na Comissão de Finanças e Tributação da Câmara desde 20/03/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T01:14:21Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=582468",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1104208",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.250, de 1995",
+  "Lei Complementar nº 101, de 2000",
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "e88e4a537498730a",
+ "hash_tramitacao": "795515c62a412da8",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Imposto de Renda da Pessoa Física permite hoje deduzir certas despesas da base de cálculo do imposto, como gastos médicos e com educação formal, dentro de limites anuais definidos em lei.",
+  "na_pratica": [
+   "Contribuintes passam a poder deduzir do Imposto de Renda gastos com livros técnicos ligados à sua profissão.",
+   "Contribuintes também podem deduzir gastos com livros didáticos usados em sua instrução e na de seus dependentes.",
+   "O valor dessa dedução fica limitado ao mesmo limite anual já previsto para despesas com instrução.",
+   "O governo federal deve estimar o valor da renúncia fiscal e incluí-lo no orçamento, em até 60 dias após a publicação da lei."
+  ],
+  "hoje": "Hoje a lei permite deduzir do Imposto de Renda despesas médicas e com instrução em escolas, até um limite anual por pessoa, mas não despesas com livros em si.",
+  "segundo_o_autor": "",
+  "depende_de": "O governo deve calcular e divulgar no orçamento o valor da renúncia fiscal gerada pela nova dedução, incluindo-a a partir da proposta orçamentária apresentada 60 dias após a publicação da lei.",
+  "gerado_em": "2026-12-08T01:14:21Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

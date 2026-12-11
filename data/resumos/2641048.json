@@ -1,0 +1,47 @@
+{
+ "id": 2641048,
+ "titulo": "Permite que licitações federais de nuvem deem pontos a empresas com data centers no Brasil",
+ "tldr": [
+  "Editais de contratação de nuvem poderão valorizar infraestrutura instalada no país, com justificativa técnica, e exigir certificações e planos de recuperação. Contratos com dados estratégicos exigirão análise de riscos.",
+  "Órgãos federais, autarquias e fundações e empresas que vendem serviços de nuvem e armazenamento de dados.",
+  "Tramita junto (apensado) com o PL 4218/2025 e foi recebido pela comissão da Câmara (CCOM) em 17/11/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T19:26:09Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2641048",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3164818",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 14.133, de 2021"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "df72445e5934ff1e",
+ "hash_tramitacao": "3c761e07eb3c1ef6",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "A Lei de Licitações define as regras gerais para os órgãos públicos de União, estados e municípios comprarem bens e contratarem serviços.",
+  "na_pratica": [
+   "Órgãos federais que contratarem nuvem ou armazenamento de dados podem dar pontuação extra a empresas com infraestrutura principal no Brasil, se justificarem isso no estudo técnico prévio.",
+   "Os editais podem exigir certificações de segurança, planos de recuperação de desastres, auditorias independentes e infraestrutura instalada no país, entre outros requisitos.",
+   "A administração federal deve analisar riscos de segurança, concentração de fornecedores e localização da infraestrutura antes de contratar serviços com dados estratégicos.",
+   "O Poder Executivo pode criar um programa nacional de certificação de provedores de nuvem para atender o governo federal."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, sistemas de arrecadação, saúde, previdência e defesa dependem da nuvem, que se tornou infraestrutura central do Estado. O autor afirma que permitir valorizar infraestrutura instalada no Brasil, quando justificado, usa o poder de compra do governo para atrair investimentos em centros de dados. Ele diz que o texto não cria reserva de mercado e que empresas estrangeiras também podem se beneficiar se instalarem infraestrutura no país.",
+  "depende_de": "Entra em vigor cento e oitenta dias após a publicação e depende de regulamentação pelo Poder Executivo.",
+  "gerado_em": "2026-12-04T19:29:40Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

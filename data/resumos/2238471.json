@@ -1,0 +1,49 @@
+{
+ "id": 2238471,
+ "titulo": "Aprova automaticamente benefício do INSS se análise do pedido passar de 45 dias",
+ "tldr": [
+  "Pedidos de benefícios previdenciários passam a ser considerados automaticamente aprovados se o INSS não analisá-los em até 45 dias, mesmo com possibilidade de revisão posterior e devolução de valores recebidos indevidamente.",
+  "Segurados que solicitam benefícios previdenciários ao INSS, inclusive aposentadoria, auxílio e benefício assistencial.",
+  "Aguarda designação de relator na Comissão de Constituição e Justiça e de Cidadania da Câmara após saída do relator anterior, com parecer apresentado em 22/04/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:38:37Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2238471",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1881013",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.213, de 1991"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "574fc80965c80e4b",
+ "hash_tramitacao": "555cdbaa23594410",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Lei nº 8.213, de 1991, regula os benefícios pagos pela Previdência Social, como aposentadorias e auxílios, administrados pelo INSS.",
+  "na_pratica": [
+   "Pedidos de benefícios previdenciários passam a ser automaticamente deferidos se o INSS não os analisar em até 45 dias.",
+   "O primeiro pagamento do benefício deve ser feito automaticamente até 45 dias após o segurado apresentar a documentação necessária.",
+   "Mesmo com a aprovação automática, o INSS pode revisar depois os requisitos e cobrar a devolução de valores recebidos indevidamente.",
+   "A regra passa a valer também para pedidos que já estão em tramitação quando a lei entrar em vigor."
+  ],
+  "hoje": "Hoje a lei já prevê que o INSS deve iniciar o pagamento do benefício em até 45 dias, mas sem prever aprovação automática em caso de descumprimento desse prazo; o texto cria essa consequência.",
+  "segundo_o_autor": "Segundo a justificativa, o INSS descumpre o prazo de 45 dias já previsto em lei para iniciar o pagamento de benefícios, alegando que os documentos ainda não foram examinados, o que gera uma fila que o autor cita ser de mais de um milhão e meio de pessoas. O autor afirma que a aprovação automática resolve esse atraso sem prejuízo aos cofres públicos, já que valores pagos indevidamente podem ser cobrados de volta depois.",
+  "depende_de": "O texto entra em vigor na data de publicação e se aplica também às solicitações já em tramitação.",
+  "gerado_em": "2026-12-08T02:38:37Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

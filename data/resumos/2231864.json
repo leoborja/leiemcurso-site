@@ -1,0 +1,49 @@
+{
+ "id": 2231864,
+ "titulo": "Permite ao consumidor compensar parcela paga antes de outra ainda não paga",
+ "tldr": [
+  "Em compras parceladas com prestações de igual valor, o consumidor que pagar uma parcela futura antes da mais antiga passa a poder compensar os valores sem multa por atraso, se pedir isso em prazo determinado pela lei.",
+  "Consumidores que fazem compras ou contratos pagos em prestações iguais, e as empresas credoras.",
+  "Aguarda designação de novo relator na Comissão de Constituição e Justiça e de Cidadania da Câmara desde 07/04/2026, após o relator anterior deixar a comissão."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:38:37Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2231864",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1841187",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.078, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "b14cf2040faaa327",
+ "hash_tramitacao": "2dbf09a8750116c2",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Código de Defesa do Consumidor protege quem compra a prazo e trata de cláusulas em contratos parcelados. O texto trata do caso em que o consumidor paga uma parcela futura antes de outra ainda vencida.",
+  "na_pratica": [
+   "O consumidor que pagar antecipadamente uma parcela futura, enquanto outra de mesmo valor ainda está em aberto, pode pedir a compensação entre elas.",
+   "O consumidor tem um prazo fixado no texto, a contar do pagamento antecipado, para pedir essa compensação.",
+   "A compensação não se aplica se a empresa já tiver dado desconto pela antecipação do pagamento.",
+   "Com a compensação, não incidem multa e juros de mora sobre a parcela que ficou pendente."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, é comum o consumidor pagar por engano uma parcela com vencimento mais distante em vez da parcela do mês corrente, mesmo tendo os boletos entregues antecipadamente. O autor afirma que isso gera cobrança de multa e juros que considera indevida, embora o credor não tenha deixado de receber o valor total combinado. Ele argumenta que algumas empresas já aceitam essa compensação por liberalidade, e o projeto tornaria essa prática obrigatória.",
+  "depende_de": "",
+  "gerado_em": "2026-12-08T02:38:37Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "id": 2314511,
+ "titulo": "Obriga divulgação pública e aberta de dados sobre posse e propriedade de terras rurais",
+ "tldr": [
+  "Dados de cadastros rurais como o CAR, o CCIR e o cadastro georreferenciado passam a ficar totalmente abertos ao público pela internet, inclusive com CPF parcialmente oculto dos proprietários e posseiros.",
+  "Proprietários e posseiros de imóveis rurais e os órgãos públicos que administram os cadastros rurais.",
+  "Recebida pela Comissão de Constituição e Justiça e de Cidadania da Câmara em 05/12/2025, após parecer pela rejeição aprovado na Comissão de Agricultura em 26/11/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:04:16Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2314511",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2135082",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 12.651, de 2012",
+  "Lei nº 6.015, de 1973",
+  "Lei nº 4.947, de 1966"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "d71835c60223c51c",
+ "hash_tramitacao": "3254b016bf042435",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Imóveis rurais são registrados em cadastros públicos como o CAR (dados ambientais), o CCIR e o cadastro georreferenciado dos cartórios, hoje administrados por órgãos federais e estaduais.",
+  "na_pratica": [
+   "Qualquer pessoa passa a poder acessar pela internet, em formato de dados abertos, as informações completas do Cadastro Ambiental Rural (CAR), incluindo CPF ou CNPJ dos possuidores, com apenas parte do CPF oculta.",
+   "O mesmo acesso público e aberto passa a valer para os dados do cadastro georreferenciado dos cartórios de registro de imóveis, do Certificado de Cadastro de Imóveis Rurais (CCIR) e do Sistema Nacional de Cadastro Rural.",
+   "Nos quatro cadastros, apenas os três primeiros e os dois últimos dígitos do CPF ficam ocultos; no Sistema Nacional de Cadastro Rural, o nome também fica oculto."
+  ],
+  "hoje": "Hoje a lei do CAR não garante acesso público e aberto a todos os dados do cadastro, incluindo CPF ou CNPJ dos possuidores, nem prevê formato de dados abertos legível por máquina.",
+  "segundo_o_autor": "Segundo a justificação, a falta de transparência nos cadastros de terras facilita fraudes usadas na grilagem, crime associado à corrupção e a outros ilícitos, segundo relatório da Transparência Internacional citado pelas autoras. Elas afirmam que abrir totalmente os dados de posse e propriedade, em formato aberto e legível por máquina, permite que a sociedade civil cruze informações e identifique inconsistências e fraudes.",
+  "depende_de": "A lei entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-08T03:04:16Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

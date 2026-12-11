@@ -1,0 +1,48 @@
+{
+ "id": 2166764,
+ "titulo": "Permite ressarcir cartorários de registro civil por atos gratuitos ainda não compensados até hoje",
+ "tldr": [
+  "Se houver saldo nos fundos estaduais criados para compensar registros gratuitos (nascimento, óbito e primeiras certidões), os cartórios poderão ser ressarcidos por atos já feitos e ainda não pagos até a publicação da lei.",
+  "Oficiais de registro civil de pessoas naturais e de interdições e tutelas.",
+  "Enviado ao Senado em 20/10/2026 após aprovação da redação final na Câmara em 12/08/2026; aguarda apreciação do Senado desde 21/10/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T01:05:58Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2166764",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1634644",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.534, de 1997"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "fe4d31cfe0732ef2",
+ "hash_tramitacao": "9b2929b747911ee2",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O registro de nascimento, óbito e as primeiras certidões respectivas são gratuitos por lei. Para compensar os cartórios por essa gratuidade, alguns estados criaram fundos com parte dos emolumentos cobrados por outros atos de cartório.",
+  "na_pratica": [
+   "Cartórios de registro civil de pessoas naturais e de interdições e tutelas passam a poder ser ressarcidos por atos gratuitos já praticados e ainda não pagos.",
+   "O ressarcimento só ocorre se houver saldo disponível no fundo estadual ou distrital criado para essa compensação.",
+   "O ressarcimento cobre apenas atos praticados até a data de publicação da nova lei."
+  ],
+  "hoje": "A lei em vigor estabelece a gratuidade do registro de nascimento, óbito e da primeira certidão correspondente, sem prever ressarcimento automático ao cartório por esses atos.",
+  "segundo_o_autor": "Segundo a justificação, a lei que obrigou os estados a compensar os cartórios pelos atos gratuitos não foi cumprida na maioria dos entes, o que deixou muitas serventias sem recursos suficientes. O autor afirma que, quando os fundos estaduais criados para essa compensação têm saldo disponível, é razoável usar esse dinheiro para pagar atos já praticados e ainda não compensados. Ele argumenta que isso não prejudica os usuários dos serviços nem a política de evitar a subnotificação de nascimentos.",
+  "depende_de": "Entra em vigor na data de publicação; o pagamento depende de haver saldo nos fundos estaduais ou distritais de compensação.",
+  "gerado_em": "2026-12-08T01:05:58Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

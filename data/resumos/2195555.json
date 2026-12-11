@@ -1,0 +1,45 @@
+{
+ "id": 2195555,
+ "titulo": "Cria cadastro para controlar milhas de passagens pagas com dinheiro público",
+ "tldr": [
+  "Milhas geradas por passagens aéreas compradas com recursos públicos de qualquer ente federativo passam a ser registradas e administradas pelo órgão que pagou a passagem, não pelo servidor que viajou.",
+  "Órgãos da administração pública direta e indireta da União, estados, Distrito Federal e municípios, e companhias aéreas.",
+  "Tramita em conjunto com o PL 5225/2016, na Comissão de Administração e Serviço Público da Câmara, com último andamento em 25/03/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T01:38:19Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2195555",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1724365",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "12157354b5e37057",
+ "hash_tramitacao": "feae158f327c0c46",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Passagens aéreas pagas com dinheiro público geram milhas que hoje, segundo o autor, ficam vinculadas ao cadastro pessoal do servidor que viajou.",
+  "na_pratica": [
+   "Órgãos públicos de qualquer ente federativo passam a registrar, em um Banco de Registro de Milhagens, as milhas geradas por passagens pagas com dinheiro público.",
+   "No momento da compra, deve-se informar qual órgão público pagou pela passagem.",
+   "Companhias aéreas ficam obrigadas a informar, em até 10 dias, quantos pontos foram gerados por cada compra.",
+   "O órgão que gerou as milhas passa a administrar as passagens compradas com esses créditos."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, milhas de passagens pagas com dinheiro público hoje ficam vinculadas ao servidor que viajou, o que o autor considera contrário ao princípio da moralidade administrativa. Ele afirma que o projeto evita vantagem pessoal indevida ao direcionar essas milhas ao órgão público, sem interferir nos programas de fidelização das companhias aéreas, já que não exige mudança nos contratos delas.",
+  "depende_de": "O texto entra em vigor na data de publicação e não indica necessidade de regulamentação adicional.",
+  "gerado_em": "2026-12-08T01:38:19Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

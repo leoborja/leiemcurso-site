@@ -1,0 +1,45 @@
+{
+ "id": 2599023,
+ "titulo": "Obriga redes pública e privada a registrar vacinas aplicadas em ficha digital no padrão do SUS",
+ "tldr": [
+  "Clínicas, hospitais, laboratórios e planos de saúde passam a registrar cada vacina aplicada no padrão do sistema nacional de imunizações do SUS, em até 24 horas, e o cidadão ganha acesso digital à sua ficha.",
+  "Postos e unidades do SUS, hospitais, clínicas, laboratórios, planos de saúde e quem toma vacina.",
+  "Tramita junto com outro projeto sobre o tema, com urgência aprovada no Plenário da Câmara em 02/12/2026. A relatoria foi designada em 04/12/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-08T17:56:44Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2599023",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3071671",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "69d8d37e286596c2",
+ "hash_tramitacao": "d4acf94808fa6f6d",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Programa Nacional de Imunizações organiza a vacinação no país e mantém um sistema de informação do SUS que registra as doses aplicadas e mede a cobertura vacinal.",
+  "na_pratica": [
+   "Estabelecimentos públicos e privados devem registrar toda vacina aplicada na Ficha Digital Unificada de Vacinação, usando os campos e códigos do sistema do SUS.",
+   "O registro deve ser feito na hora ou em até 24 horas, e a rede privada deve enviar os dados à base nacional.",
+   "Cada pessoa passa a ter acesso direto e digital à sua ficha de vacinação em plataformas oficiais.",
+   "Estabelecimentos privados que descumprirem ficam sujeitos às punições da lei de infrações sanitárias."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a rede privada usa sistemas próprios que não conversam com o do SUS, o que cria um apagão de dados sobre vacinação. A ficha unificada faria todos usarem a mesma linguagem técnica, levando os dados à base nacional. O autor diz que isso ajuda a achar áreas com baixa cobertura e a evitar doses repetidas ou incompletas.",
+  "depende_de": "Entra em vigor 180 dias após a publicação; o Ministério da Saúde, a Anvisa e a ANS devem regulamentar a integração da rede privada em 180 dias.",
+  "gerado_em": "2026-12-08T17:56:44Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

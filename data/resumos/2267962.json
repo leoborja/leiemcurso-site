@@ -1,0 +1,50 @@
+{
+ "id": 2267962,
+ "titulo": "Cria programa de prevenção a desigualdades de gênero e raça nas empresas",
+ "tldr": [
+  "Empresas com 30 ou mais prestadores de serviço passam a ter de formar comissão interna para monitorar remuneração e cargos por gênero e raça, com multas em caso de descumprimento.",
+  "Empresas com 30 ou mais prestadores de serviço, seus trabalhadores e instituições financeiras oficiais federais.",
+  "Em análise na Comissão de Trabalho da Câmara, que a recebeu em 24/06/2025, junto com o PL 4251/2023 apensado; parecer aprovado na Comissão de Desenvolvimento Econômico em 17/06/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:27:48Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2267962",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1955432",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.483, de 2017",
+  "Decreto-Lei nº 5.452, de 1943"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "fdc81420c141a0fd",
+ "hash_tramitacao": "c0dd5c5135b5aca7",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A CLT já proíbe diferença de salário por sexo, etnia, nacionalidade ou idade entre funções idênticas. O texto cria um programa específico de prevenção a desigualdades, com comissão interna e relatório anual nas empresas.",
+  "na_pratica": [
+   "Empresas com 30 ou mais prestadores de serviço devem formar comissão com pelo menos 30% de mulheres e 30% de pessoas negras.",
+   "A comissão deve avaliar política de remuneração e publicar relatório anual com dados de pessoal e remuneração por gênero e raça.",
+   "Empresas que atrasarem o relatório pagam multa diária de R$ 100,00; discriminação salarial constatada gera multa por trabalhador discriminado.",
+   "Instituições financeiras oficiais federais devem priorizar crédito a empresas certificadas no programa, com possível redução de juros."
+  ],
+  "hoje": "Hoje a CLT já exige igual salário para trabalho de igual valor sem distinção de sexo, etnia, nacionalidade ou idade, com multa em caso de discriminação comprovada.",
+  "segundo_o_autor": "Segundo a justificação, a autora cita dados do IBGE segundo os quais mulheres ganhavam 77,7% do rendimento dos homens e pessoas negras ganhavam 57,3% do rendimento de pessoas brancas em 2019. Ela argumenta que as regras já existentes na CLT não bastam para corrigir essas desigualdades e cita como exemplo países como Islândia e Reino Unido, que adotaram divulgação obrigatória de dados salariais pelas empresas.",
+  "depende_de": "A obrigação da comissão e do relatório entra em vigor em prazos escalonados conforme o tamanho da empresa, de um a quatro anos após a publicação; o texto não indica fonte de recursos para a certificação do programa.",
+  "gerado_em": "2026-12-08T03:27:48Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "id": 2190458,
+ "titulo": "Cria desconto na conta de água quando houver interrupção no abastecimento",
+ "tldr": [
+  "Em contas cobradas por estimativa de consumo, o valor deve ser reduzido proporcionalmente ao período em que faltou água, exceto quando a interrupção for causada pelo próprio usuário.",
+  "Usuários de serviço de abastecimento de água cobrados por estimativa de consumo e as prestadoras do serviço.",
+  "Aguarda parecer na Comissão de Defesa do Consumidor da Câmara desde 17/03/2025; tramita apensado ao PL 4550/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:53:40Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2190458",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1706834",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 11.445, de 2007"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "cbdc81c9c89142a0",
+ "hash_tramitacao": "f74c21dc27479aa7",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Lei de Saneamento Básico estabelece as diretrizes nacionais para os serviços de água e esgoto, incluindo regras sobre cobrança dos usuários.",
+  "na_pratica": [
+   "Prestadoras de água passam a ter de deduzir da conta, de forma proporcional, o período em que houve interrupção no fornecimento, quando a cobrança for por estimativa.",
+   "O desconto não se aplica se a interrupção foi causada pelo próprio usuário.",
+   "A lei entra em vigor na data de sua publicação."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, consumidores cobrados por estimativa de consumo pagam o mesmo valor mesmo quando há interrupção no fornecimento de água, porque a estimativa não considera o período sem água. O autor afirma que essa cobrança é desproporcional ao serviço prestado. Ele cita o exemplo de dois consumidores do mesmo bairro, um com fornecimento contínuo e outro com água por apenas 20 dias no mês, que pagariam o mesmo valor hoje.",
+  "depende_de": "O texto diz que entra em vigor na data de sua publicação.",
+  "gerado_em": "2026-12-08T03:53:40Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

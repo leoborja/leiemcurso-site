@@ -1,0 +1,49 @@
+{
+ "id": 2648406,
+ "titulo": "Permite que candidatos peçam checagem de fatos ditos em debates eleitorais de rádio e TV",
+ "tldr": [
+  "Ao fim de cada bloco do debate, o candidato pode pedir que uma afirmação seja verificada. A emissora analisa e divulga o resultado com as fontes, de preferência antes do bloco seguinte.",
+  "Candidatos que participam de debates eleitorais e emissoras ou entidades que organizam esses debates.",
+  "Aguarda designação de relator na Comissão de Comunicação da Câmara, onde chegou em 03/12/2026. Tramita com prioridade."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-08T18:26:07Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2648406",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3185070",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.504, de 1997"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "c06a5c6afb7dac52",
+ "hash_tramitacao": "d64fafef32e256ce",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Os debates eleitorais no rádio e na TV são opcionais para as emissoras e seguem regras combinadas entre os partidos e quem organiza o evento, com ciência da Justiça Eleitoral.",
+  "na_pratica": [
+   "Candidatos passam a poder pedir, ao fim de cada bloco, a checagem de uma afirmação específica de fato dita naquele bloco.",
+   "Emissoras devem analisar a afirmação, sozinhas ou com equipe independente de checagem, e informar o público sobre as fontes e a conclusão.",
+   "Se a análise não terminar a tempo, a emissora avisa que está inconclusa e divulga o resultado depois em seus canais.",
+   "Emissoras também podem checar falas por conta própria e publicar o resultado durante o debate ou até o dia seguinte."
+  ],
+  "hoje": "A lei permite os debates e define quem participa e como as regras são acordadas, mas não traz regra sobre verificação de afirmações dos candidatos.",
+  "segundo_o_autor": "Segundo a justificação, falas sobre dados econômicos, estatísticas e políticas públicas nos debates influenciam o eleitor, e faltam meios claros de verificá-las. O texto cria um pedido de checagem com fontes identificáveis e direito de contestação. O autor afirma que a medida não dá às emissoras poder de censura e separa fatos de opiniões e promessas.",
+  "depende_de": "Entra em vigor na publicação; a Justiça Eleitoral pode regulamentar os procedimentos.",
+  "gerado_em": "2026-12-08T18:26:07Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

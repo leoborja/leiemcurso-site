@@ -1,0 +1,49 @@
+{
+ "id": 2265448,
+ "titulo": "Restringe o uso de radares móveis e portáteis para multar excesso de velocidade",
+ "tldr": [
+  "Radares de velocidade passam a ter de ser fixos, eletrônicos e com display digital para gerar multa, e equipamentos móveis ou portáteis só valem para flagrar velocidades acima de 120 km/h.",
+  "Órgãos de trânsito que operam radares e condutores de veículos.",
+  "Tramita em conjunto com o PL 9648/2018, atualmente associado ao PL 8085/2014; último andamento em 04/03/2026, designação de relator para o projeto ao qual está apensado."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:55:47Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2265448",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1943067",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.503, de 1997"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "a533e55ef2492c0f",
+ "hash_tramitacao": "ee715aaa0a8de07f",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Código de Trânsito permite hoje que órgãos de trânsito usem diferentes tipos de equipamento para medir e multar excesso de velocidade, sem restringir o uso a radares fixos.",
+  "na_pratica": [
+   "Multas por excesso de velocidade só valem se aferidas por radar eletrônico, fixo, luminoso e com display digital visível.",
+   "Radares móveis ou portáteis só podem multar quando a velocidade registrada for superior a 120 km/h.",
+   "Defeito no radar que impeça ver a velocidade registrada impede a autuação do condutor.",
+   "Multa só pode ser aplicada se a velocidade medida, já descontada a margem de erro, for pelo menos 10% maior que o limite da via."
+  ],
+  "hoje": "Hoje a lei permite radares fixos ou móveis sem essa restrição, e a multa se aplica conforme faixas de excesso de 20%, entre 20% e 50%, e acima de 50% do limite.",
+  "segundo_o_autor": "Segundo a justificação, limites de velocidade existem para reduzir risco de acidentes, mas o autor afirma que radares móveis e portáteis são usados de forma a 'emboscar' condutores, favorecendo uma arrecadação de multas desproporcional ao investimento em políticas de trânsito. Ele cita um doutrinador que questiona a confiabilidade da aferição e da fiscalização por esses equipamentos.",
+  "depende_de": "O texto diz que entra em vigor na data de publicação, sem prazo de adaptação para os equipamentos já instalados.",
+  "gerado_em": "2026-12-08T02:55:47Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

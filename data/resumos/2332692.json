@@ -1,0 +1,45 @@
+{
+ "id": 2332692,
+ "titulo": "Obriga postos de combustível a mostrar na bomba o valor dos impostos e emitir cupom fiscal",
+ "tldr": [
+  "Postos de combustível passam a ter de instalar display na bomba mostrando separadamente o valor dos tributos e dos demais itens do preço, e cada abastecimento deve gerar emissão automática de cupom ou nota fiscal.",
+  "Empresas que vendem combustível a varejo e consumidores que abastecem veículos.",
+  "Aguarda designação de relator na Comissão de Defesa do Consumidor da Câmara desde 10/03/2026, após parecer anterior pela rejeição do projeto."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:46:51Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2332692",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2198564",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "4000f84fd905d85c",
+ "hash_tramitacao": "8dae19d0571900dd",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "",
+  "na_pratica": [
+   "Postos de combustível passam a ter de instalar, em cada bomba, display mostrando separadamente o valor dos tributos, os demais itens do preço e o total.",
+   "Cada abastecimento deve gerar automaticamente a emissão de cupom ou nota fiscal pelo equipamento ligado à bomba.",
+   "As empresas têm até 12 meses após a publicação da lei para se adequar a essas exigências.",
+   "As especificações técnicas do display serão definidas em convênio entre a Receita Federal e as secretarias de fazenda dos estados."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, há denúncias recorrentes de adulteração de combustíveis e de sonegação fiscal no setor, que o autor estima em cerca de 25% do volume vendido mensalmente, gerando cerca de R$ 1,5 bilhão por ano em sonegação de impostos. O autor afirma que o display e a emissão automática de cupom fiscal ajudam o consumidor a verificar o controle fiscal da venda e facilitam reclamações em caso de adulteração ou sonegação.",
+  "depende_de": "As empresas têm até 12 meses após a publicação para se adequar, e as especificações técnicas dependem de convênio entre a Receita Federal e os estados.",
+  "gerado_em": "2026-12-08T02:46:50Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

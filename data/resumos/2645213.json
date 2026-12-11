@@ -1,0 +1,47 @@
+{
+ "id": 2645213,
+ "titulo": "Corrige todo ano pela inflação o valor pago pelo SUS a prestadores de serviços de saúde",
+ "tldr": [
+  "Hoje o Ministério da Saúde define os valores em dezembro, sem índice fixo. Com o projeto, passa a haver reajuste automático pelo IPCA, revisões por estudos de custos e um plano nacional para recuperar as perdas acumuladas.",
+  "Hospitais, clínicas e entidades que prestam serviços ao SUS, e o Ministério da Saúde.",
+  "Tramita junto com o PL 692/2026 (apensado em 13/11/2026). Último andamento em 30/11/2026, com publicação inicial na Câmara."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T18:41:54Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2645213",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3176324",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.080, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "3401dfc2a25ec64e",
+ "hash_tramitacao": "2d6d5ca943e6b09d",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "Hospitais e clínicas, inclusive privados e filantrópicos, que atendem pelo SUS recebem valores fixados para cada serviço. A direção nacional do SUS define esses valores, aprovados no Conselho Nacional de Saúde.",
+  "na_pratica": [
+   "O Ministério da Saúde passa a reajustar todo dezembro os valores pagos aos serviços do SUS pela inflação oficial (IPCA) dos doze meses anteriores, conforme o orçamento.",
+   "O Ministério também pode revisar valores com base em estudos de custos, como remédios, próteses, mão de obra, energia e câmbio, e fixar valores por procedimento.",
+   "A metodologia, os critérios e os resultados dessas revisões devem ser publicados na internet.",
+   "A direção nacional do SUS deve criar um plano para reduzir aos poucos a defasagem, priorizando serviços com maior defasagem ou risco de fechar, com metas para vários anos."
+  ],
+  "hoje": "Hoje o Ministério da Saúde define os valores todo mês de dezembro e deve tentar preservar o valor real deles, conforme o orçamento permitir, mas a lei não fixa um índice de reajuste automático.",
+  "segundo_o_autor": "Segundo a justificação, a lei atual manda definir os valores todo ano, mas sem um parâmetro objetivo, e os custos da saúde, como remédios, materiais e tecnologia, podem subir mais que a inflação geral. O autor afirma que o reajuste pelo IPCA dá previsibilidade, e as revisões por estudos de custos e o plano de recomposição atacam a defasagem acumulada. Segundo ele, a medida pode reduzir a dependência de repasses extras, principalmente para hospitais filantrópicos.",
+  "depende_de": "Entra em vigor na publicação. O reajuste fica condicionado à disponibilidade de dinheiro no orçamento, e o plano depende de regulamento.",
+  "gerado_em": "2026-12-04T18:45:32Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

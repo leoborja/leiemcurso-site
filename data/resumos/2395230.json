@@ -1,0 +1,48 @@
+{
+ "id": 2395230,
+ "titulo": "Define requisitos para corretoras de criptomoedas e separa o dinheiro dos clientes do da empresa",
+ "tldr": [
+  "Corretoras de criptomoedas devem ser empresas constituídas no Brasil e cumprir requisitos. O dinheiro passa por conta no nome do cliente, bens dos clientes não pagam dívidas da corretora e derivativos exigem aval da CVM.",
+  "Empresas que prestam serviços com criptomoedas e outros ativos virtuais, seus clientes, o Banco Central e a Comissão de Valores Mobiliários (CVM).",
+  "A Câmara aprovou um texto alternativo em 12/11/2024. O projeto foi enviado ao Senado em 18/11/2024 e aguarda análise lá."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T20:30:10Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2395230",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2343259",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 14.478, de 2022",
+  "Lei nº 13.506, de 2017"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "3742f978bb0fc5a4",
+ "hash_tramitacao": "c92224649669983d",
+ "tentativa": 2,
+ "entenda": {
+  "contexto": "Prestadoras de serviços de ativos virtuais, como as corretoras de criptomoedas, trocam, transferem e guardam esses ativos para clientes. Elas só podem funcionar com autorização de um órgão federal indicado pelo Poder Executivo, que também as fiscaliza.",
+  "na_pratica": [
+   "Corretoras de criptoativos só podem ser autorizadas se forem empresas constituídas no Brasil e comprovarem capital, origem lícita dos recursos, estrutura técnica e reputação dos dirigentes.",
+   "Corretoras passam a ter de receber e enviar reais ou moeda estrangeira só por conta em nome do próprio cliente, em instituição autorizada pelo Banco Central.",
+   "Os criptoativos dos clientes passam a ser patrimônio separado da corretora e não podem ser penhorados por dívidas dela nem entrar em eventual falência.",
+   "Corretoras ficam proibidas de oferecer derivativos sem autorização da CVM, e descumprir regras do setor passa a ser infração punível pelo Banco Central."
+  ],
+  "hoje": "A lei já exige autorização prévia de órgão federal para essas empresas funcionarem, mas não lista requisitos como ser empresa constituída no Brasil nem trata da separação entre bens dos clientes e da corretora.",
+  "segundo_o_autor": "Segundo a justificação, que vem de uma comissão parlamentar de inquérito sobre pirâmides financeiras, há corretoras atendendo brasileiros sem empresa no país e usando contas únicas que misturam o dinheiro de todos os clientes. O texto exige empresa no Brasil, conta individual e separação de patrimônio. Segundo o autor, isso protege investidores e dificulta lavagem de dinheiro e envio ilegal de recursos ao exterior.",
+  "depende_de": "Entra em vigor na data da publicação; os valores mínimos de capital dependem da regulamentação em vigor.",
+  "gerado_em": "2026-12-04T20:33:05Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

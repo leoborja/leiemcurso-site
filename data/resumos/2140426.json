@@ -1,0 +1,48 @@
+{
+ "id": 2140426,
+ "titulo": "Cria o veto popular, pelo qual cidadãos podem rejeitar lei já aprovada pelo Congresso",
+ "tldr": [
+  "Passa a existir o veto popular como forma de participação direta, permitindo que um grupo de eleitores apresente à Câmara dos Deputados proposta para rejeitar uma lei aprovada pelo Congresso.",
+  "Eleitores brasileiros em geral e a Câmara dos Deputados, que recebe a proposta de veto popular.",
+  "Está na Comissão de Constituição e Justiça e de Cidadania da Câmara desde 10/12/2025, com parecer pela admissibilidade apresentado nessa data pela nova relatoria."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:04:16Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2140426",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1566646",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "aeb7142ce2dd24d1",
+ "hash_tramitacao": "f8d9e43a79a74c68",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Constituição já prevê formas de participação popular, como o plebiscito, o referendo e a iniciativa popular de leis, e também o veto do Presidente da República a leis aprovadas pelo Congresso.",
+  "na_pratica": [
+   "Eleitores passam a poder exercer veto popular contra lei aprovada pelo Congresso, apresentando proposta subscrita por pelo menos um por cento do eleitorado nacional.",
+   "Essa proposta deve ter assinaturas de eleitores de pelo menos cinco estados, com no mínimo três décimos por cento dos eleitores de cada um deles.",
+   "A proposta de veto popular é apresentada à Câmara dos Deputados, seguindo no que couber as mesmas regras já existentes para outras formas de participação popular."
+  ],
+  "hoje": "Hoje a Constituição prevê plebiscito, referendo e iniciativa popular como formas de participação direta, e só o Presidente da República pode vetar lei aprovada pelo Congresso; não existe veto popular.",
+  "segundo_o_autor": "Segundo a justificação, a Constituição já permite ao povo propor diretamente projetos de lei ao Congresso, mas não lhe dá poder de rejeitar uma lei já aprovada. O autor afirma que o veto popular, já previsto em leis orgânicas de alguns municípios, amplia a participação popular ao permitir que os cidadãos rejeitem lei considerada inconstitucional ou inconveniente.",
+  "depende_de": "O texto entra em vigor na data de sua publicação, por se tratar de emenda à Constituição.",
+  "gerado_em": "2026-12-08T03:04:16Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

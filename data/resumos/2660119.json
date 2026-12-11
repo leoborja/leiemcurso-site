@@ -1,0 +1,49 @@
+{
+ "id": 2660119,
+ "titulo": "Cria programa nacional para digitalizar e preservar registros antigos de cartórios civis",
+ "tldr": [
+  "Obriga cartórios de registro civil a inventariar, preservar, digitalizar e indexar documentos anteriores a 1976, integrando tudo a um sistema eletrônico nacional já existente, com prazos e regras de qualidade definidos por regulamento.",
+  "Cartórios de registro civil de pessoas naturais em todo o país e pessoas que buscam certidões ou pesquisa histórica e genealógica.",
+  "Apresentada em 26/11/2026, ainda aguardando despacho do presidente da Câmara para distribuição às comissões."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-05T00:30:45Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660119",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3205638",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 6.015, de 1973",
+  "Lei nº 14.382, de 2022",
+  "Lei nº 8.935, de 1994"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "527dd1b684f951a3",
+ "hash_tramitacao": "882dfd14263be59b",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "O Registro Civil das Pessoas Naturais guarda documentos de nascimento, casamento e óbito desde antes de 1976 nos cartórios, e hoje a legislação já exige que esse acervo histórico seja inserido em sistema eletrônico, mas sem prazo definido para concluir essa digitalização.",
+  "na_pratica": [
+   "Todos os serviços de registro civil passam a ter de inventariar, preservar fisicamente e digitalizar os documentos anteriores a 1976, conforme regras do programa criado.",
+   "Os cartórios devem indexar e integrar esses registros ao Sistema Eletrônico dos Registros Públicos (Serp), sem criar sistema próprio paralelo.",
+   "A Corregedoria Nacional de Justiça do CNJ fica responsável por fiscalizar o cumprimento das regras e regulamentar pontos técnicos como classificação de risco, padrões de digitalização e prazos.",
+   "Quem descumprir as obrigações sem justificativa fica sujeito às penalidades previstas no texto, conforme artigo específico sobre descumprimento."
+  ],
+  "hoje": "Hoje a lei já determina que os documentos de registro civil anteriores a 1976 sejam inseridos no sistema eletrônico, mas sem prazo objetivo de conclusão para esse acervo histórico.",
+  "segundo_o_autor": "Segundo a justificação, a legislação já exige a conservação e a inserção eletrônica dos registros anteriores a 1976, mas falta um processo nacional que permita concluir e comprovar essa preservação, e nem todas as serventias têm estrutura ou recursos para isso. O autor cita que, em procedimento publicado pelo CNJ em fevereiro de 2026 sobre cartórios de Alagoas, foram identificados baixa digitalização, limitações financeiras e de pessoal e heterogeneidade estrutural entre as unidades. Ele afirma que o programa organiza prioridades por risco e urgência, sem dividir o acervo em etapas que deixem parte dele de fora da obrigação.",
+  "depende_de": "A lei entra em vigor 180 dias após a publicação; o texto prevê fiscalização e regulamentação pela Corregedoria Nacional de Justiça do CNJ, mas não indica a fonte dos recursos para o custeio da digitalização pelas serventias.",
+  "gerado_em": "2026-12-05T00:38:26Z",
+  "versao": "2026-12-04.3",
+  "modelo": "sonnet"
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "id": 2200551,
+ "titulo": "Cria sistema público de dados sobre pesquisas científicas no Brasil",
+ "tldr": [
+  "Cria uma plataforma digital gratuita reunindo dados sobre instituições de pesquisa, pesquisadores, projetos em andamento e valores de financiamento científico no país.",
+  "CNPq, CAPES, instituições de ensino superior aderentes ao ProUni, centros de pesquisa e o público em geral.",
+  "Aguarda designação de relator na Comissão de Finanças e Tributação da Câmara desde 21/10/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:10:59Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2200551",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1742905",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 11.096, de 2005"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "1029a8b1fc8f2a9e",
+ "hash_tramitacao": "6e893090788f6a41",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O CNPq e a CAPES são as duas principais agências federais de financiamento à pesquisa científica. Cada uma mantém seus próprios dados sobre projetos e pesquisadores financiados.",
+  "na_pratica": [
+   "O sistema reúne, em plataforma pública e gratuita, dados do CNPq e da CAPES sobre projetos de pesquisa, pesquisadores e valores de financiamento.",
+   "Outras instituições de pesquisa podem entrar no sistema por convênio com o órgão que o administrar.",
+   "Instituições de ensino superior que aderem ao ProUni passam a ter de informar dados de sua produção científica ao sistema, como condição do termo de adesão.",
+   "Os dados do sistema devem ser atualizados no máximo a cada dois anos."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, os dados sobre produção científica no Brasil estão hoje espalhados entre diferentes instituições, sem uma plataforma pública e unificada, o que dificulta a avaliação de políticas públicas no setor. O autor afirma que o país avalia sua produção científica principalmente pela nota da CAPES aos cursos de pós-graduação, mas que isso deixa de fora pesquisas fora da pós-graduação acadêmica. Ele defende que reunir dados do CNPq, da CAPES e de instituições do ProUni numa plataforma gera estatísticas confiáveis para gestores e legisladores.",
+  "depende_de": "O texto diz que as despesas correrão por conta de recursos já previstos no orçamento anual do então Ministério de Ciência, Tecnologia e Comunicação.",
+  "gerado_em": "2026-12-08T03:10:59Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

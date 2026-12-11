@@ -1,0 +1,43 @@
+{
+ "id": 2203392,
+ "titulo": "Permite contratos em moeda estrangeira entre exportadores e empresas de infraestrutura",
+ "tldr": [
+  "Passa a ser permitido pactuar pagamento em moeda estrangeira ou indexado ao câmbio em contratos entre exportadores e empresas que operam infraestrutura ferroviária, portuária, aeroportuária, aquaviária ou de energia elétrica.",
+  "Exportadores e empresas concessionárias, permissionárias, autorizatárias ou arrendatárias de infraestrutura.",
+  "Aguarda designação de novo relator na Comissão de Constituição e Justiça e de Cidadania da Câmara desde 19/03/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:53:40Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2203392",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1747852",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "f67893746f770a8b",
+ "hash_tramitacao": "2cb55badd10800d8",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A lei em vigor sobre correção monetária em geral proíbe pagamentos em moeda estrangeira no Brasil, com exceções previstas em lei específica, segundo a justificação.",
+  "na_pratica": [
+   "Exportadores e empresas de infraestrutura ferroviária, aquaviária, portuária, aeroportuária ou de energia elétrica podem firmar contratos com pagamento em moeda estrangeira ou indexado à variação cambial.",
+   "Essa possibilidade vale apenas para contratos entre essas partes privadas específicas, não altera a regra geral de pagamento em reais para outros contratos."
+  ],
+  "hoje": "A regra geral hoje proíbe o pagamento de obrigações em moeda estrangeira no Brasil, salvo exceções previstas em lei; este projeto cria mais uma exceção para contratos de infraestrutura entre exportadores e operadores.",
+  "segundo_o_autor": "Segundo a justificação, empresas de infraestrutura enfrentam risco cambial porque compram insumos no exterior e tomam crédito em moeda estrangeira, enquanto contratar hedge cambial é caro e de prazo curto. O autor afirma que permitir contratos em moeda estrangeira entre essas empresas e exportadores, que recebem receita em moeda estrangeira, cria um hedge natural entre as partes. Ele argumenta que a medida não gera impacto fiscal, pois vale só entre particulares.",
+  "depende_de": "O texto entra em vigor na data de publicação e não cria gasto público, pois trata apenas de contratos entre empresas privadas.",
+  "gerado_em": "2026-12-08T03:53:40Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

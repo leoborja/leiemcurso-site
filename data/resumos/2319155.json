@@ -1,0 +1,49 @@
+{
+ "id": 2319155,
+ "titulo": "Permite antecipar um salário, benefício ou soldo em janeiro, descontado no ano seguinte",
+ "tldr": [
+  "Cria a opção de antecipar, em janeiro, o valor de uma renda mensal (benefício do INSS, BPC, salário de servidor, soldo militar ou Auxílio Brasil), descontado sem juros em parcelas ao longo do ano e no abono natalino.",
+  "Beneficiários do INSS e do BPC, servidores públicos e militares (ativos, inativos e pensionistas) e beneficiários do Auxílio Brasil.",
+  "Aguarda designação de novo relator na Comissão de Previdência, Assistência Social, Infância, Adolescência e Família desde 19/03/2025, após a relatora anterior deixar a comissão com parecer já apresentado."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T04:13:21Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2319155",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2154962",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.742, de 1993"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "4bf77dd1480cf9c2",
+ "hash_tramitacao": "0307d61e4f72b0de",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Benefício de Prestação Continuada (BPC) garante hoje um salário mínimo mensal a idosos e pessoas com deficiência de baixa renda, pago pelo governo federal.",
+  "na_pratica": [
+   "Beneficiários do INSS, do BPC, servidores e militares (ativos, inativos e pensionistas) e beneficiários do Auxílio Brasil podem pedir, em janeiro, a antecipação do valor de uma renda mensal.",
+   "O valor antecipado é descontado em parcelas iguais nos onze meses seguintes e no abono natalino, sem juros ou correção monetária.",
+   "Bancos e instituições pagadoras devem liberar o crédito de forma imediata, ou em até cinco dias úteis em correspondente bancário, sem cobrar pelo serviço.",
+   "Estados e municípios podem aderir ao plano para seus próprios servidores e beneficiários de previdência própria."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, pesquisa citada pelo autor mostra que a maioria dos consumidores tem dívidas e que janeiro é o mês de maior dificuldade financeira, por gastos como IPVA, IPTU e material escolar. O autor afirma que o plano evitaria que famílias recorram a empréstimos nesse período. Segundo a justificação, o autor cita que o plano poderia injetar recursos na economia em janeiro.",
+  "depende_de": "O texto entra em vigor na data de publicação e não indica a fonte dos recursos usados para a antecipação.",
+  "gerado_em": "2026-12-08T04:13:21Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

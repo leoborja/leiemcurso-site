@@ -1,0 +1,47 @@
+{
+ "id": 2641031,
+ "titulo": "Cria sistema nacional para registrar e acompanhar cada etapa da gestão do BPC",
+ "tldr": [
+  "O BPC, benefício de um salário mínimo pago a idosos e pessoas com deficiência de baixa renda, ganha um sistema que integra dados e registra do pedido ao fim do benefício. O sistema não pode criar novas exigências para quem recebe.",
+  "Ministério do Desenvolvimento e Assistência Social, INSS e Dataprev, além de beneficiários e requerentes do BPC.",
+  "Aguarda designação de relator na Comissão de Previdência, Assistência Social, Infância, Adolescência e Família da Câmara, que recebeu o projeto em 16/11/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T19:31:02Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2641031",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3164799",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 8.742, de 1993"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "72092e09698306d7",
+ "hash_tramitacao": "bd5918d4d34542f2",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "O BPC (Benefício de Prestação Continuada) paga um salário-mínimo por mês a idosos e pessoas com deficiência que comprovem não ter meios de se sustentar nem de ser sustentados pela família. É um benefício da assistência social, sem contribuição prévia.",
+  "na_pratica": [
+   "O Ministério do Desenvolvimento e Assistência Social, com o INSS e a Dataprev, passa a ter de manter um sistema que registra todas as etapas do BPC, do pedido ao fim do benefício.",
+   "O sistema deve ligar as bases de dados do Cadastro Único, das avaliações sociais e da deficiência, dos pagamentos, das revisões e das auditorias.",
+   "Cada benefício ganha um código próprio de acompanhamento, que não substitui CPF nem NIS e só pode ser usado para gestão e controle.",
+   "O sistema fica proibido de criar exigências novas para conceder, manter ou revisar o BPC, ou de dificultar o acesso ao benefício."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, as informações sobre o BPC estão espalhadas em vários sistemas, o que dificulta acompanhar os processos e encontrar gargalos. O autor afirma que integrar os dados num só ambiente permite reconstruir o caminho de cada benefício e melhorar a gestão. Ele diz que o controle recai sobre os procedimentos do Estado, não sobre os beneficiários, e não muda os critérios do benefício.",
+  "depende_de": "Entra em vigor cento e oitenta dias após publicada e depende de regulamentação pelo Poder Executivo; as despesas saem do orçamento dos órgãos responsáveis, podendo usar sistemas já existentes.",
+  "gerado_em": "2026-12-04T19:35:06Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

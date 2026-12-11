@@ -1,0 +1,47 @@
+{
+ "id": 2566319,
+ "titulo": "Obriga plataformas digitais a usar sistemas automáticos para detectar material de abuso sexual infantil",
+ "tldr": [
+  "Plataformas que recebem ou transmitem vídeos e imagens terão de usar sistemas automáticos de detecção, auditáveis, em prazos de 90 a 360 dias. Os relatórios passam a incluir dados de detecção e remoção, e haverá um painel público.",
+  "Empresas de tecnologia com envio ou compartilhamento de conteúdo audiovisual e a autoridade que protege crianças e adolescentes no ambiente digital.",
+  "Na Comissão de Comunicação da Câmara, o parecer favorável, com texto alternativo, foi lido em 25/11/2026. No mesmo dia, um deputado pediu mais tempo para analisar (pedido de vista)."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T18:57:47Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2566319",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3010839",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 15.211, de 2025"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "a753685019190173",
+ "hash_tramitacao": "c6b5750c40b86d52",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "A Lei nº 15.211, de 2025, protege crianças e adolescentes na internet. Ela obriga empresas de tecnologia a remover e comunicar às autoridades conteúdos de abuso sexual infantil e prevê uma autoridade pública que supervisiona o tema.",
+  "na_pratica": [
+   "Plataformas que permitem enviar ou compartilhar vídeos e imagens passam a ter de usar detecção automática de abuso sexual infantil, com comparação a bancos de dados e inteligência artificial.",
+   "Esses sistemas devem poder ser auditados por terceiros credenciados.",
+   "A implantação deve ocorrer em 90 dias para plataformas com mais de 10 milhões de usuários, em 180 dias para as com mais de 1 milhão e em 360 dias para as demais.",
+   "Os relatórios das grandes plataformas passam a informar conteúdos detectados, tempo até a remoção, casos denunciados e taxa de erro; a autoridade mantém painel online com esses dados."
+  ],
+  "hoje": "As empresas devem remover e comunicar às autoridades conteúdos de abuso detectados, sem tecnologia obrigatória. Plataformas com mais de 1 milhão de usuários jovens publicam relatórios semestrais sobre denúncias e moderação.",
+  "segundo_o_autor": "Segundo a justificação, o volume de material de abuso sexual infantil na internet cresce e não pode ser moderado só por pessoas. O autor afirma que fixar padrões técnicos mínimos de detecção e mais transparência fortalece a lei atual. Ele cita dados de uma entidade americana segundo os quais foram reportados mais de 32 milhões de arquivos suspeitos em 2023.",
+  "depende_de": "Entra em vigor na publicação, com prazos de 90, 180 ou 360 dias para implantar os sistemas, conforme o tamanho da plataforma.",
+  "gerado_em": "2026-12-04T19:00:58Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

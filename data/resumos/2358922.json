@@ -1,0 +1,43 @@
+{
+ "id": 2358922,
+ "titulo": "Permite usar saldo de previdência privada, seguro de vida ou capitalização como garantia de empréstimo",
+ "tldr": [
+  "O dinheiro disponível para resgate nesses produtos pode servir de garantia de empréstimo em banco. Esse valor fica bloqueado até a dívida ser paga e pode ser usado pelo banco se houver parcelas atrasadas.",
+  "Participantes de previdência privada aberta e de fundos de aposentadoria individual, segurados de seguros de pessoas, donos de títulos de capitalização, bancos, seguradoras e gestoras.",
+  "Virou a Lei 14.652/2023, publicada em 24/08/2023. Antes, foi aprovada na Câmara em 13/06/2023, por 318 votos a 31, e depois pelo Senado."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T20:58:53Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2358922",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2265680",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "86ac45229a324727",
+ "hash_tramitacao": "f6ad3452bd607367",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "Planos de previdência privada, seguros de vida com acúmulo de dinheiro, o FAPI (Fundo de Aposentadoria Programada Individual) e títulos de capitalização juntam dinheiro do cliente. Em certas condições, o cliente pode sacar esse dinheiro, o que se chama resgate.",
+  "na_pratica": [
+   "O cliente desses produtos pode usar o dinheiro que tem direito a sacar como garantia de um empréstimo em banco, que pode ser ou não ligado à empresa do plano.",
+   "Enquanto a dívida não for paga, o cliente não pode sacar o valor dado em garantia e só pode levá-lo para outro plano com o consentimento do banco.",
+   "Se as parcelas vencerem e não forem pagas, o banco pode sacar o valor dado em garantia para quitar a dívida.",
+   "As empresas dos planos ficam proibidas de dificultar o uso dessa garantia, e o empréstimo precisa terminar antes do fim do prazo do plano."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a exposição de motivos do Ministério da Fazenda, falta uma lei que dê segurança para usar esses produtos como garantia de empréstimos. As regras anteriores sobre o tema, segundo ela, nunca foram regulamentadas. O Poder Executivo afirma que a garantia reduz o risco de calote e permite juros mais baixos. Ele afirma também que a medida evita saques antecipados, que pagam mais imposto de renda.",
+  "depende_de": "Precisa ser regulamentada pelo Conselho Nacional de Seguros Privados e pelo Conselho Monetário Nacional. Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-04T21:02:30Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

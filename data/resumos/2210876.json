@@ -1,0 +1,44 @@
+{
+ "id": 2210876,
+ "titulo": "Transfere para a arrendadora a obrigação de pagar o IPVA durante contrato de leasing de veículo",
+ "tldr": [
+  "Enquanto o contrato de arrendamento mercantil (leasing) de veículo estiver em vigor, o IPVA passa a ser pago pela empresa de leasing, dona do veículo, e não mais pela pessoa que está usando o carro.",
+  "Empresas de arrendamento mercantil (leasing) e pessoas que arrendam veículos por esse sistema.",
+  "Pronta para pauta na Comissão de Finanças e Tributação da Câmara; parecer da relatoria pela aprovação, com substitutivo, apresentado em 25/11/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T01:56:12Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2210876",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1774135",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "69066db9b88e0a28",
+ "hash_tramitacao": "b1048ee513f382e5",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "No leasing de veículos, a empresa arrendadora é proprietária do carro até o fim do contrato, quando o cliente pode optar por comprá-lo.",
+  "na_pratica": [
+   "Durante a vigência do contrato de leasing, a sociedade de arrendamento mercantil deve pagar o IPVA do veículo, não o arrendatário.",
+   "Ao final do contrato, quando o arrendatário quita as parcelas e opta pela compra, a arrendadora deve enviar a ele os comprovantes de quitação do IPVA do período do contrato.",
+   "A arrendadora tem até trinta dias úteis, após receber a documentação de quitação do contrato, para enviar esses comprovantes ao arrendatário."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a propriedade do veículo arrendado só passa ao arrendatário no fim do contrato, quando ele opta pela compra, mas hoje o IPVA recai sobre ele mesmo antes disso. O autor afirma que isso contraria o Código Tributário Nacional, que define a propriedade do veículo como o que gera a cobrança do IPVA, por isso o imposto deveria ser pago por quem é proprietário durante o contrato: a arrendadora.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-08T01:56:12Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

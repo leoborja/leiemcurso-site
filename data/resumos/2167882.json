@@ -1,0 +1,50 @@
+{
+ "id": 2167882,
+ "titulo": "Cria desconto na conta de água e esgoto para famílias de baixa renda",
+ "tldr": [
+  "Cria a Tarifa Social de Água e Esgoto, com desconto que diminui conforme o consumo aumenta, para famílias de baixa renda inscritas no Cadastro Único de programas sociais.",
+  "Famílias com renda per capita de até meio salário-mínimo inscritas no Cadastro Único, e as empresas prestadoras de serviço de água e esgoto.",
+  "Foi transformada na Lei 14898/2024, publicada em 14/06/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "justificacao_senado",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T00:50:51Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2167882",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1639647",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "a9cac5808da98331",
+ "hash_tramitacao": "87c77f9b58ec1e92",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Cadastro Único para Programas Sociais (CadÚnico) identifica famílias de baixa renda para acesso a benefícios do governo federal; a tarifa social já existe para energia elétrica.",
+  "na_pratica": [
+   "Famílias com renda per capita de até meio salário-mínimo, inscritas no CadÚnico, têm desconto na conta de água e esgoto, que diminui conforme a faixa de consumo aumenta.",
+   "O benefício vale para apenas uma unidade consumidora por família e exige apresentação de identidade ou CPF e da conta de água junto à prestadora.",
+   "Prefeituras devem cadastrar no CadÚnico, em prazo definido na lei, moradores de baixa renda em áreas de ocupação não regular que solicitarem.",
+   "O custo do desconto é rateado entre as demais classes de consumidores da prestadora, proporcionalmente ao consumo."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, famílias de baixa renda já têm tarifa social para energia elétrica, mas não para água, e o autor cita o caso de uma família em Manaus que recebeu uma conta de água alta sem consumo exagerado. O autor afirma que estender o benefício à água, como já ocorre em Minas Gerais, aumentaria a renda disponível dessas famílias para outras despesas.",
+  "depende_de": "",
+  "gerado_em": "2026-12-08T00:50:51Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

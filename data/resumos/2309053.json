@@ -1,0 +1,51 @@
+{
+ "id": 2309053,
+ "titulo": "Cria regras para execução extrajudicial de garantias e créditos imobiliários",
+ "tldr": [
+  "Cria regras para execução extrajudicial de créditos com garantia de hipoteca e de imóveis em disputa entre credores, e muda a busca e apreensão de bens móveis dados em garantia, o resgate antecipado de Letra Financeira e a emissão de debêntures.",
+  "Instituições financeiras, credores, devedores de operações com garantia, cartórios e empresas que emitem debêntures ou Letras Financeiras.",
+  "Virou lei em 30/10/2023 (Lei 14.711/2023), com veto parcial depois rejeitado pelo Congresso; promulgação da parte vetada em 22/12/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T00:50:51Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2309053",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2112509",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 9.514, de 1997",
+  "Lei nº 10.406, de 2002",
+  "Lei nº 8.009, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "d7e940ca760b4276",
+ "hash_tramitacao": "cdf6dcf0a36a649b",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Quando alguém dá um imóvel ou bem em garantia de um empréstimo e não paga, o credor precisa executar essa garantia, em geral pela via judicial. O texto trata de formas de fazer isso fora da Justiça.",
+  "na_pratica": [
+   "Credores com hipoteca passam a poder executar o imóvel sem processo judicial, seguindo procedimento próprio.",
+   "Em disputas com vários credores sobre o mesmo imóvel, a execução extrajudicial segue regras específicas de concurso de credores.",
+   "Instituições gestoras de garantias passam a poder administrar, registrar e executar garantias em nome próprio, para bancos.",
+   "Quem tem bem móvel alienado fiduciariamente e não paga a dívida fica sujeito a busca e apreensão extrajudicial."
+  ],
+  "hoje": "Hoje a impenhorabilidade do imóvel de família tem exceções específicas listadas em lei; o texto altera essa lista de exceções.",
+  "segundo_o_autor": "Segundo a exposição de motivos, a crise ligada à pandemia exigiu medidas para sustentar a oferta de crédito, e o governo já havia usado linhas de crédito e garantias públicas. O autor afirma que o texto corrige falhas do mercado de crédito e reduz a subutilização das garantias existentes no país. Ele argumenta que isso é urgente porque, em períodos pós-crise, falta lastro para crédito ao setor produtivo.",
+  "depende_de": "O texto diz que entra em vigor na data de publicação; partes específicas, como o serviço de gestão de garantias, dependem de regulamento do Conselho Monetário Nacional.",
+  "gerado_em": "2026-12-08T00:50:51Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "id": 2192335,
+ "titulo": "Obriga distribuidoras de energia a instalar pontos públicos de carregamento para carros elétricos",
+ "tldr": [
+  "Distribuidoras de energia passam a ter de instalar e operar pontos públicos de carregamento de veículos elétricos conforme metas do órgão regulador, e a compra de energia nesses pontos fica livre das regras atuais de limite mínimo de carga e tensão.",
+  "Concessionárias e permissionárias de distribuição de energia elétrica e centros urbanos com mais de cem mil habitantes.",
+  "Tramita em conjunto com o PL 3412/2015 na Comissão de Desenvolvimento Econômico da Câmara desde 18/06/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:13:48Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2192335",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1711992",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "354804972e67aef6",
+ "hash_tramitacao": "350c275abae18e06",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A regulação do setor elétrico hoje limita, para a compra de energia em pequenas quantidades, a escolha livre de fornecedor por meio de regras mínimas de carga e tensão de fornecimento previstas na Lei nº 9.074, de 1995.",
+  "na_pratica": [
+   "Distribuidoras de energia elétrica passam a ter de instalar e operar pontos públicos de carregamento conforme metas fixadas pelo órgão regulador do setor elétrico.",
+   "As metas devem incluir pontos de carregamento em todos os centros urbanos com mais de cem mil habitantes, fixadas em até um ano após a publicação da lei.",
+   "Na compra de energia por meio desses pontos de carregamento, deixam de valer os limites mínimos de carga e tensão que hoje restringem a escolha do fornecedor."
+  ],
+  "hoje": "Hoje a lei impõe limites mínimos de carga e de tensão para quem quer escolher livremente o fornecedor de energia elétrica, o que dificulta a venda de pequenas quantidades de energia para recarga.",
+  "segundo_o_autor": "Segundo a justificação, a falta de pontos de recarga cria um ciclo vicioso: sem muitos veículos elétricos, não se instalam pontos de carregamento, o que desestimula a compra desses carros. O autor afirma que fixar metas para as distribuidoras e liberar a venda de pequenas quantidades de energia, em locais como postos de combustível e shoppings, ajuda a romper esse ciclo.",
+  "depende_de": "O texto entra em vigor na data de publicação; as metas de instalação devem ser fixadas em até um ano após essa data.",
+  "gerado_em": "2026-12-08T02:13:48Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

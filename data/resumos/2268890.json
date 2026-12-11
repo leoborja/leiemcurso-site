@@ -1,0 +1,50 @@
+{
+ "id": 2268890,
+ "titulo": "Cria programa e fundo para incentivar doações na compra de medicamentos de alto custo fora do SUS",
+ "tldr": [
+  "Cria um programa e um fundo federal para captar doações destinadas à compra de medicamentos de alto custo não oferecidos pelo SUS, com dedução no imposto de renda para quem doar, dentro de limites e regras definidas.",
+  "Pacientes que precisam de medicamentos de alto custo não incorporados ao SUS, doadores pessoas físicas e jurídicas, e o Ministério da Saúde.",
+  "Foi retirada de pauta de ofício na Comissão de Seguridade Social e Família da Câmara em 15/10/2025, após parecer do relator pela aprovação."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:10:59Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2268890",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1960200",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 9.532, de 1997",
+  "Lei nº 9.250, de 1995"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "5c8013937c21ea31",
+ "hash_tramitacao": "84d787d3d15454c5",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O SUS não cobre todos os medicamentos existentes, principalmente os de alto custo, e famílias às vezes recorrem a campanhas de doação para comprá-los.",
+  "na_pratica": [
+   "Pacientes ou seus responsáveis poderão apresentar projetos ao Ministério da Saúde para arrecadar doações destinadas à compra de medicamentos de alto custo não oferecidos pelo SUS.",
+   "Pessoas físicas que doarem a esses projetos ou ao fundo criado poderão deduzir parte do valor do imposto de renda devido, dentro de limites definidos na lei.",
+   "Quem usar fraude para reduzir o imposto de renda com base nesse benefício ou desviar os recursos recebidos comete crime, com pena de reclusão e multa.",
+   "O Ministério da Saúde administrará o fundo criado e dará preferência a casos em que o paciente tenha prazo limite para o tratamento ou risco de vida."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, campanhas de doação para medicamentos de alto custo nem sempre conseguem arrecadar o valor necessário, e o autor cita os casos de duas crianças que buscaram recursos para o medicamento Zolgensma, uma delas tendo recebido ajuda do Ministério da Saúde por decisão judicial. O autor afirma que o projeto adapta à saúde o modelo já usado para incentivar a cultura, permitindo dedução de imposto de renda para doações aprovadas pelo Ministério da Saúde.",
+  "depende_de": "Produz efeitos a partir do ano-calendário seguinte ao de sua publicação; o texto não indica a fonte dos recursos do Tesouro Nacional previstos para o fundo.",
+  "gerado_em": "2026-12-08T03:10:59Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

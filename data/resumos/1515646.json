@@ -1,0 +1,48 @@
+{
+ "id": 1515646,
+ "titulo": "Amplia o mercado livre de energia até incluir todos os consumidores a partir de 2021",
+ "tldr": [
+  "O limite de carga para escolher fornecedor de energia cairia em etapas anuais, começando em 2.000 kW, até chegar a zero a partir de 2021. Revoga a regra que hoje distingue consumidores conforme a data da concessão.",
+  "Todos os consumidores de energia elétrica, incluindo residenciais, comerciais e industriais.",
+  "Tramita em conjunto com o PL 970/2015 na Comissão de Constituição e Justiça e de Cidadania da Câmara; último andamento em 24/11/2025, com relator designado para a proposição principal."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:10:59Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=1515646",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1352470",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.074, de 1995"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "1c1812f8294a10d4",
+ "hash_tramitacao": "8d240e86a5651bc0",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O mercado livre de energia elétrica permite a consumidores com carga (consumo) acima de um limite escolher fornecedor, em vez de comprar só da distribuidora local; a lei atual fixa esses limites conforme a época da concessão da rede.",
+  "na_pratica": [
+   "A regra que distingue consumidores conforme a época da concessão de energia seria revogada.",
+   "O limite de carga para escolher fornecedor cairia a cada ano, partindo de 2.000 kW e passando por 1.000 kW e 300 kWh, até chegar a zero.",
+   "A partir de 2021, todos os consumidores, de qualquer carga, poderiam escolher livremente seu fornecedor de energia."
+  ],
+  "hoje": "Hoje a lei permite a opção de fornecedor apenas a consumidores com carga igual ou superior a 3.000 kW, e fixa regras diferentes conforme a concessão tenha sido feita antes ou depois de 1995.",
+  "segundo_o_autor": "Segundo a justificação, desde 2003 o governo poderia ter reduzido os limites de acesso ao mercado livre, mas isso nunca ocorreu, mantendo a maioria dos consumidores presos a um único fornecedor. O autor afirma que a ampliação do mercado livre traria benefício de escolha a cerca de 6.500 consumidores e ampliaria o mercado em 4.600 MW-médios, citando que países vizinhos como Chile e Peru já têm limites bem menores que o Brasil.",
+  "depende_de": "A lei entraria em vigor na data de publicação, com os novos limites de carga valendo progressivamente até 2021, conforme prazos fixados no texto.",
+  "gerado_em": "2026-12-08T03:10:59Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

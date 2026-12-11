@@ -1,0 +1,44 @@
+{
+ "id": 2416993,
+ "titulo": "Obriga o ConecteSUS a reunir informações sobre alergias dos cidadãos",
+ "tldr": [
+  "O sistema digital do SUS passa a guardar dados sobre alergias de cada pessoa, informados por ela ou pelos médicos do SUS, e fica proibido vender esses dados.",
+  "Usuários do SUS, médicos do SUS e quem tem acesso a esses dados, inclusive servidores públicos.",
+  "Tramita junto com outro projeto, com urgência aprovada no Plenário da Câmara em 02/12/2026. A relatoria foi designada em 04/12/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-08T17:56:44Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2416993",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2384314",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "9243b36ea20ae633",
+ "hash_tramitacao": "f3ab5a0bedc0b93d",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O ConecteSUS é o sistema digital do SUS onde o cidadão consulta suas informações de saúde.",
+  "na_pratica": [
+   "O ConecteSUS deve passar a mostrar as informações sobre alergias dos cidadãos.",
+   "Os próprios usuários ou os médicos do SUS podem registrar essas informações.",
+   "Terceiros e servidores públicos com acesso aos dados ficam proibidos de vendê-los."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, registrar as alergias evita que pacientes recebam remédios, alimentos ou outros produtos que lhes façam mal. A autora diz que unificar as informações facilita consultas e exames. Ela também defende proibir a venda dos dados por quem tem acesso a eles.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-08T17:56:44Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "id": 2269048,
+ "titulo": "Cria imposto federal sobre a propriedade de aeronaves e embarcações",
+ "tldr": [
+  "Institui um novo imposto federal de 1% sobre o valor de aeronaves e embarcações, com isenções para transporte coletivo, pesca artesanal e pesquisa científica; parte da receita vai aos estados.",
+  "Proprietários de aeronaves e embarcações, exceto as isentas, e as administrações tributárias estaduais.",
+  "Tramita em conjunto com outro projeto na Comissão de Finanças e Tributação da Câmara, com relator designado em 08/08/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:27:48Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2269048",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1960474",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "430a856415427f00",
+ "hash_tramitacao": "58637fbd839ab703",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O IPVA é imposto estadual sobre carros, mas decisões do Supremo Tribunal Federal afastaram sua cobrança sobre aviões e barcos. O projeto cria um novo imposto federal para tributar esses bens.",
+  "na_pratica": [
+   "Donos de aeronaves e embarcações passam a pagar 1% do valor do bem todo ano, até o fim de fevereiro.",
+   "Aeronaves e embarcações de transporte coletivo, pesca artesanal e pesquisa científica ficam isentas do imposto.",
+   "É proibido registrar a aeronave ou embarcação sem comprovar o pagamento do imposto.",
+   "Estados e o Distrito Federal recebem 20% da receita arrecadada com o novo imposto."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, decisões do Supremo Tribunal Federal impedem a cobrança de IPVA sobre aeronaves e embarcações, criando uma lacuna na tributação. O autor afirma que isso gera distorção, já que donos de carros pagam imposto anual e donos de jatinhos e iates não. Ele propõe um novo imposto federal para corrigir essa omissão e tornar a tributação mais progressiva.",
+  "depende_de": "Entra em vigor na publicação, mas só produz efeitos no primeiro dia do exercício seguinte ou após noventa dias, o que ocorrer depois.",
+  "gerado_em": "2026-12-08T03:27:48Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

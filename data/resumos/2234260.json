@@ -1,0 +1,48 @@
+{
+ "id": 2234260,
+ "titulo": "Cria o Estatuto do Aprendiz com novas regras de trabalho para jovens",
+ "tldr": [
+  "Reúne em uma única lei as regras sobre contratação, jornada, direitos e cotas de aprendizagem, revogando artigos da CLT e de outra lei sobre o tema.",
+  "Adolescentes e jovens de 14 a 24 anos incompletos, pessoas com deficiência, empresas com cota de aprendizagem e entidades formadoras.",
+  "O Senado aprovou o projeto com mudanças. Em 04/12/2026 o texto voltou à Câmara, que precisa votar essas mudanças. O projeto tramita com prioridade (urgência)."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T18:43:51Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2234260",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1847157",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Decreto-Lei nº 5.452, de 1943",
+  "Lei nº 8.036, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "f811b5319dc5c3af",
+ "hash_tramitacao": "ea9399795c875de5",
+ "entenda": {
+  "contexto": "O trabalho do aprendiz é hoje regulado por capítulo da CLT e pela Lei da Aprendizagem, além de normas internas de órgãos do Poder Executivo.",
+  "na_pratica": [
+   "O contrato de aprendizagem não pode passar de 3 anos, exceto para pessoa com deficiência ou aprendiz contratado entre 14 e 15 anos.",
+   "A jornada do aprendiz não pode passar de seis horas diárias.",
+   "Microempreendedores Individuais passam a poder contratar um aprendiz.",
+   "Quem descumprir o Estatuto fica sujeito a multa, cujo valor o texto não detalha no trecho disponível."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, as regras atuais sobre aprendizagem estão dispersas em normas internas de órgãos extintos e em dispositivos da CLT com mais de cinquenta anos. O autor afirma que o novo estatuto reduz a burocracia e amplia a contratação de aprendizes. Ele cita dados do IBGE de 2018 segundo os quais o desemprego chega a 43,6% entre jovens de 14 a 17 anos, contra 12,7% na população geral.",
+  "depende_de": "Entra em vigor 120 dias após a publicação; o Poder Executivo deve regulamentar a carga horária teórica dos programas.",
+  "gerado_em": "2026-12-08T00:58:49Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

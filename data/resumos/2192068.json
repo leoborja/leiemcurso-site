@@ -1,0 +1,49 @@
+{
+ "id": 2192068,
+ "titulo": "Exige autorização do consumidor para loja guardar dados de cartão de crédito e débito",
+ "tldr": [
+  "Fornecedores de produtos e serviços passam a precisar de autorização expressa do consumidor para armazenar dados de cartões de crédito, débito ou outros meios de pagamento, com prazo de validade e direito de cancelamento.",
+  "Consumidores e empresas (fornecedores de produtos e serviços) que guardam dados de pagamento de clientes.",
+  "Aguarda devolução de relator que deixou de ser membro, na Comissão de Constituição e Justiça e de Cidadania da Câmara, desde 19/03/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:53:40Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2192068",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1710621",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.078, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "7c1a67efc0dfd9c4",
+ "hash_tramitacao": "82f709a7cec616e9",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Código de Defesa do Consumidor já regula como empresas podem guardar e usar dados pessoais e de consumo dos clientes em cadastros e bancos de dados.",
+  "na_pratica": [
+   "Empresas passam a precisar de autorização prévia, por escrito ou meio eletrônico, para guardar dados de cartões e outros meios de pagamento do cliente, válida por até doze meses.",
+   "Empresas não podem usar os dados guardados para novas compras sem novo pedido ou consentimento do consumidor.",
+   "Se houver reajuste no valor de um serviço com pagamento recorrente, o cliente deve ser informado antes, sem cobrança automática sem novo consentimento.",
+   "O consumidor pode cancelar a autorização a qualquer momento, e a empresa deve excluir definitivamente os dados guardados e não pode repassá-los a terceiros sem autorização."
+  ],
+  "hoje": "Hoje a lei trata do acesso do consumidor a cadastros e dados arquivados sobre ele e da correção de informações incorretas, sem dispositivo específico sobre armazenamento de dados de cartão de crédito ou débito.",
+  "segundo_o_autor": "Segundo a justificação, o aumento do uso de cartões de crédito e débito, somado à disseminação de dados pessoais, criou riscos para o consumidor, incluindo clonagem de cartões e reutilização de dados sem autorização por fornecedores. O autor afirma que a inclusão da regra no Código de Defesa do Consumidor evitaria fraudes e cobranças ou renovações automáticas não autorizadas. Ele cita um estudo do Banco Central do Brasil sobre a substituição do dinheiro e do cheque por cartões.",
+  "depende_de": "A lei entra em vigor no prazo de cento e oitenta dias a contar da publicação.",
+  "gerado_em": "2026-12-08T03:53:40Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

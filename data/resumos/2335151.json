@@ -1,0 +1,49 @@
+{
+ "id": 2335151,
+ "titulo": "Reduz o imposto de renda sobre remessas ao exterior para gastos em viagens",
+ "tldr": [
+  "Fixa a alíquota do imposto de renda retido na fonte sobre remessas para gastos pessoais no exterior em 6% a 9%, crescendo por ano até 2027, e revoga regras antigas sobre o tema.",
+  "Pessoas físicas residentes no Brasil que fazem remessas ao exterior para viagens e as agências e operadoras de turismo.",
+  "Transformada na Lei 14.537/2023; promulgação comunicada pela Mesa da Câmara em 01/03/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T00:58:49Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2335151",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2479799",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 12.249, de 2010",
+  "Lei nº 12.844, de 2013"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "1f84b34626ef4441",
+ "hash_tramitacao": "659d722d7c18d63b",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O imposto de renda retido na fonte incide sobre dinheiro enviado ao exterior para gastos em viagens de turismo, negócios ou treinamento, até um limite mensal por pessoa.",
+  "na_pratica": [
+   "Remessas para gastos de viagem no exterior pagam alíquota de 6% entre 2023 e 2024, subindo até 9% em 2027.",
+   "Agências e operadoras de viagem cadastradas no Ministério do Turismo não têm limite mensal de valor para usar a alíquota reduzida.",
+   "Remessas para países com tributação favorecida só têm a alíquota reduzida se atenderem condições específicas da lei."
+  ],
+  "hoje": "Segundo a exposição de motivos, até 2019 a alíquota era de 6% e, a partir de 2020, voltou a 25%.",
+  "segundo_o_autor": "Segundo a exposição de motivos, a retomada da alíquota de 25% prejudica o setor de turismo, já afetado pela pandemia, com redução estimada de viagens internacionais e concorrência de agências internacionais menos tributadas. O texto reduz a alíquota de forma gradual até 2027 para dar previsibilidade ao setor. A exposição cita uma perda estimada de faturamento de R$ 1,26 bilhão para operadoras e agências caso a alíquota de 25% seja mantida.",
+  "depende_de": "Entra em vigor na data de publicação; a renúncia fiscal já está prevista no orçamento de 2023, segundo a exposição de motivos.",
+  "gerado_em": "2026-12-08T00:58:49Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

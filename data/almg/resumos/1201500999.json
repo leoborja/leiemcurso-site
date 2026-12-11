@@ -1,0 +1,41 @@
+{
+ "id": 1201500999,
+ "titulo": "Muda regras do IPVA e, no texto original, fixa alíquota de 1% para veículos elétricos",
+ "tldr": [
+  "O texto original fixa em 1% a alíquota do IPVA de veículos elétricos, qualquer que seja a categoria. A versão aprovada foi um substitutivo, e o Governador vetou parte dele.",
+  "Donos de veículos em Minas Gerais, em especial de veículos elétricos.",
+  "Virou a Lei 25.378/2025, com veto parcial do Governador em 23/07/2025. O Plenário manteve o veto em 18/03/2026, por 40 votos a 15."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T21:21:56Z",
+ "revisado": false,
+ "url_fonte": "https://www.almg.gov.br/projetos-de-lei/PL/999/2015",
+ "url_inteiro_teor": "https://www.almg.gov.br/atividade-parlamentar/projetos-de-lei/texto/?tipo=PL&num=999&ano=2015",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "70357204a88324da",
+ "hash_tramitacao": "645741eeec5e4dd9",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "O IPVA é o imposto estadual pago todo ano pelos donos de veículos; em Minas Gerais ele é regulado por uma lei de 2003, que fixa percentuais diferentes conforme o tipo de veículo.",
+  "na_pratica": [
+   "Donos de veículos movidos a motor elétrico passariam a pagar IPVA com percentual de 1% sobre o valor do veículo, qualquer que seja a categoria.",
+   "O texto aprovado no fim foi uma versão substituta, e partes dela foram vetadas pelo governador, com veto mantido."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o objetivo é aplicar a alíquota de 1% aos carros elétricos para incentivar esse mercado. O autor afirma que esses veículos não emitem poluentes nem ruído e compara com o desconto já dado a carros a álcool, gás natural e bicombustível. Ele cita que sete estados já isentam veículos elétricos do IPVA e outros três dão desconto.",
+  "depende_de": "Entra em vigor na data de publicação, segundo o texto original.",
+  "gerado_em": "2026-12-04T21:24:30Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

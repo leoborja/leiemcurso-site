@@ -1,0 +1,45 @@
+{
+ "id": 2292892,
+ "titulo": "Cria sistema federal de dados sobre atendimentos do SUS com base no CPF",
+ "tldr": [
+  "A lei do SUS passa a prever um banco de dados nacional com informações detalhadas de cada atendimento, usando o CPF como identificação principal do paciente no sistema.",
+  "Usuários do SUS, médicos que atendem pela rede pública e o Poder Executivo federal, responsável por implantar o sistema.",
+  "Tramita em conjunto com outro projeto de lei no Plenário da Câmara, em regime de urgência, com último andamento em 04/12/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T01:26:25Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2292892",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2052135",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "c605cf715ae9cf91",
+ "hash_tramitacao": "e5768dcb1fd7f561",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O SUS hoje identifica pacientes também pelo número de inscrição no sistema, além de outros documentos.",
+  "na_pratica": [
+   "Cria-se o Sistema Integrado de Informações para o Atendimento, banco de dados com histórico, diagnóstico, medicamentos e exames de cada atendimento no SUS.",
+   "O CPF passa a ser a chave de consulta do paciente no SUS, sem excluir outros meios de identificação já usados.",
+   "Dados sobre data, local, diagnóstico, duração e procedimentos do atendimento ficam disponíveis para consulta pública.",
+   "O Poder Executivo deve tomar as providências necessárias para implantar o sistema, que entra em vigor noventa dias após a publicação."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a falta de organização no atendimento do SUS facilita fraudes, como cobrança de medicamentos não receitados ou indicação de próteses sem necessidade, prejudicando o Estado e os pacientes. O autor afirma que o sistema proposto cria um banco de dados consultável pelo poder público e por qualquer cidadão, permitindo auditoria sobre o uso do dinheiro público na saúde.",
+  "depende_de": "O texto entra em vigor noventa dias após a publicação e atribui ao Poder Executivo a implantação do sistema, sem indicar fonte de recursos.",
+  "gerado_em": "2026-12-08T01:26:25Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

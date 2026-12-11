@@ -1,0 +1,44 @@
+{
+ "id": 2192913,
+ "titulo": "Fixa prazo para o governo aprovar o processo produtivo básico de produtos da Zona Franca de Manaus",
+ "tldr": [
+  "O prazo de 120 dias para o governo analisar um processo produtivo básico passa a valer com uma regra extra: se esgotado o prazo, a empresa pode pedir à Suframa um processo produtivo básico provisório, definido em até 60 dias.",
+  "Empresas que solicitam aprovação de processo produtivo básico para fabricar produtos na Zona Franca de Manaus.",
+  "Virou a Lei Ordinária 14.697/2023, publicada no Diário Oficial da União em 16/10/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T00:50:51Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2192913",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1714142",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "675cd376ff9d2c9a",
+ "hash_tramitacao": "f24e6d66ddd53794",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O processo produtivo básico é o conjunto mínimo de etapas de fabricação que uma empresa precisa cumprir para que seu produto seja considerado industrializado na Zona Franca de Manaus, com benefícios fiscais. O governo federal, por meio de ministérios e da Suframa, aprova esse processo.",
+  "na_pratica": [
+   "O governo continua tendo até 120 dias, a partir do pedido, para fixar o processo produtivo básico de um produto.",
+   "Se o prazo de 120 dias passar sem decisão, a empresa pode pedir à Suframa um processo produtivo básico provisório.",
+   "A Suframa deve decidir sobre esse processo provisório em até 60 dias."
+  ],
+  "hoje": "A lei já previa prazo de 120 dias para o governo fixar o processo produtivo básico, mas sem consequência caso o prazo não fosse cumprido; o texto cria essa consequência.",
+  "segundo_o_autor": "Segundo a justificação, a aprovação de um processo produtivo básico vinha levando mais de dois anos na prática, apesar do prazo legal de 120 dias, o que tornava o parque industrial da Zona Franca de Manaus obsoleto frente a concorrentes. O autor afirma que criar a opção de um processo produtivo básico provisório, definido pela Suframa em até 60 dias, resolve essa demora.",
+  "depende_de": "A lei entra em vigor na data de sua publicação.",
+  "gerado_em": "2026-12-08T00:50:51Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

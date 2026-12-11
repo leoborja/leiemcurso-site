@@ -1,0 +1,44 @@
+{
+ "id": 2191621,
+ "titulo": "Define o que pode ser chamado de alimento integral",
+ "tldr": [
+  "Cria definição legal de alimento integral e exige percentual mínimo de matéria-prima integral em produtos de cereais e farinhas vendidos com esse nome.",
+  "Fabricantes de alimentos de cereais e farinhas e consumidores de produtos rotulados como integrais.",
+  "Aguarda parecer na Comissão de Saúde da Câmara desde 09/04/2025, quando foi designado novo relator."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:44:35Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2191621",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1709613",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "cbee428938ec4f85",
+ "hash_tramitacao": "213c8a47401bd94b",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Hoje não existe definição legal de alimento integral no Brasil; normas antigas da Anvisa que exigiam percentual mínimo de farinha integral foram revogadas e não substituídas por regra equivalente.",
+  "na_pratica": [
+   "A lei passa a definir alimento integral como aquele que manteve todas as características e a totalidade dos nutrientes essenciais.",
+   "Produtos de cereais e suas farinhas só podem usar a palavra 'integral' se tiverem pelo menos cinquenta por cento de matéria-prima integral.",
+   "A regra entra em vigor um prazo após a publicação da lei."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a falta de definição legal de alimento integral permite que produtos como pão vendido como integral contenham pouca farinha integral, enganando o consumidor. A autora cita que regra semelhante já existiu no Brasil em 1978, exigindo no mínimo cinquenta por cento de farinha integral, e foi depois retirada das normas da Anvisa. Ela afirma que isso prejudica diabéticos, que acreditam controlar a alimentação consumindo pão integral com predominância de farinha refinada.",
+  "depende_de": "Entra em vigor um prazo após publicada; o texto não trata de gasto público.",
+  "gerado_em": "2026-12-08T03:44:35Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

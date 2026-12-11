@@ -1,0 +1,45 @@
+{
+ "id": 622673,
+ "titulo": "Cria renda mensal de um salário mínimo para toda pessoa com deficiência",
+ "tldr": [
+  "Toda pessoa com deficiência passaria a receber uma renda mensal de um salário mínimo, após avaliação médica e social, sem perder outros benefícios já recebidos.",
+  "Pessoas com deficiência em geral, independentemente de já receberem outro benefício da seguridade social.",
+  "Aguarda parecer na Comissão de Finanças e Tributação da Câmara desde 28/05/2024, com apensação do PL 254/2023 em análise desde 26/11/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T04:23:59Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=622673",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1278149",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "a283dd84caf8c1e8",
+ "hash_tramitacao": "35a58296957eed53",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Constituição já prevê benefício assistencial a pessoas com deficiência sem renda própria nem familiar suficiente, mas a lei que regulamenta isso hoje limita o acesso a quem tem renda per capita familiar abaixo de um quarto do salário mínimo.",
+  "na_pratica": [
+   "Toda pessoa com deficiência passaria a receber uma renda mensal de um salário mínimo, não só quem tem baixa renda familiar.",
+   "A concessão dependeria de avaliação médica e social da deficiência, conforme regulamento.",
+   "O benefício não entraria no cálculo da renda familiar para fins de outros benefícios assistenciais.",
+   "O benefício seria revisto a cada dois anos para checar se as condições que o geraram continuam."
+  ],
+  "hoje": "Hoje a lei exige que a renda mensal per capita da família do beneficiário seja inferior a um quarto do salário mínimo para conceder benefício assistencial à pessoa com deficiência.",
+  "segundo_o_autor": "Segundo a justificação, pessoas com deficiência enfrentam gastos extras com saúde, cuidados e tecnologia assistiva, o que compromete o orçamento familiar. O autor cita o relatório da Organização Mundial de Saúde sobre esses custos adicionais. Ele argumenta que a regra atual, que exige renda per capita muito baixa, penaliza pessoas com deficiência que vivem em condições precárias.",
+  "depende_de": "O aumento de despesa deve ser compensado pela margem de expansão de despesas continuadas prevista na lei de diretrizes orçamentárias, e só produz efeitos a partir do exercício seguinte à sua implementação.",
+  "gerado_em": "2026-12-08T04:23:59Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

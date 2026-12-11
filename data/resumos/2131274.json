@@ -1,0 +1,48 @@
+{
+ "id": 2131274,
+ "titulo": "Obriga encaminhamento à rede privada de paciente com câncer sem vaga no SUS",
+ "tldr": [
+  "Se o SUS não conseguir iniciar o tratamento do câncer no prazo, o paciente deve ser enviado à rede privada, com todos os custos pagos pelo estado onde mora.",
+  "Pacientes com câncer atendidos pelo SUS e os estados responsáveis por pagar o tratamento privado.",
+  "Tramita em conjunto com outro projeto na Comissão de Finanças e Tributação da Câmara, com último andamento em 16/03/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:46:51Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2131274",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1548917",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 12.732, de 2012"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "8c07c7d48ad64b3c",
+ "hash_tramitacao": "e2be853abd7f9e92",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Lei 12.732/2012 garante ao paciente com câncer o direito de começar o tratamento pelo SUS em até 60 dias após o diagnóstico.",
+  "na_pratica": [
+   "O estado passa a ter de pagar o tratamento na rede privada quando o SUS não conseguir iniciá-lo no prazo.",
+   "Isso vale inclusive quando o paciente precisar se deslocar para outra cidade para tratar.",
+   "Gestores públicos que não cumprirem a regra podem responder administrativamente ou por crime de responsabilidade."
+  ],
+  "hoje": "Hoje a lei garante início do tratamento pelo SUS em até 60 dias, mas não prevê o que fazer se esse prazo não for cumprido.",
+  "segundo_o_autor": "Segundo a justificação, pacientes com câncer sem recursos para a rede privada enfrentam descaso e abandono quando o SUS não consegue atendê-los no prazo legal. O autor afirma que o texto resolve isso obrigando o encaminhamento à rede privada, com custo pago pelo poder público. O autor cita que, segundo o INCA, há cerca de 600 mil casos novos de câncer por ano no Brasil.",
+  "depende_de": "A lei entra em vigor 90 dias após a publicação; o texto não indica de onde viria o dinheiro para os estados pagarem os tratamentos privados.",
+  "gerado_em": "2026-12-08T02:46:50Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

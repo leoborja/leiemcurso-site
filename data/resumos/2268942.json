@@ -1,0 +1,49 @@
+{
+ "id": 2268942,
+ "titulo": "Cria regras de controle para coleta de informações pelos serviços de inteligência",
+ "tldr": [
+  "Acrescenta normas ao Sistema Brasileiro de Inteligência exigindo justificativa para coletar dados, proibindo uso para beneficiar interesses privados e obrigando relatório anual ao Congresso.",
+  "Órgãos e agentes que compõem o Sistema Brasileiro de Inteligência, como a Abin.",
+  "Tramita em conjunto com outro projeto na Comissão de Constituição e Justiça da Câmara, com relator designado em 07/08/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:27:48Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2268942",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1960249",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.883, de 1999"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "31d6d9a9f37cf084",
+ "hash_tramitacao": "885cf6441aefbdef",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Sistema Brasileiro de Inteligência reúne órgãos como a Abin para coletar e analisar informações de interesse do governo federal. O projeto cria regras para essa coleta de dados.",
+  "na_pratica": [
+   "Órgãos de inteligência só podem coletar informações com justificativa formal, exceto em casos de urgência, quando têm até 48 horas para justificar depois.",
+   "Fica proibido coletar ou usar informações para beneficiar interesses privados de autoridades ou grupos políticos.",
+   "Dados sobre a vida privada das pessoas investigadas que forem irrelevantes devem ser destruídos, sem poder ficar armazenados.",
+   "O órgão gestor do sistema deve enviar relatório anual ao Congresso Nacional com dados sobre as operações de inteligência realizadas."
+  ],
+  "hoje": "Hoje a lei do Sistema Brasileiro de Inteligência não detalha regras de justificativa, prazos ou destruição de dados coletados; o projeto acrescenta esses procedimentos.",
+  "segundo_o_autor": "Segundo a justificação, o autor afirma que o Sistema Brasileiro de Inteligência sofre com falta de integração entre os órgãos e falta de clareza nas regras sobre coleta e uso das informações. Ele defende normas específicas para garantir respeito aos direitos individuais e evitar desvios, como a vedação à coleta de dados sobre orientação política ou ideológica das pessoas.",
+  "depende_de": "O texto entra em vigor 30 dias após a publicação.",
+  "gerado_em": "2026-12-08T03:27:48Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

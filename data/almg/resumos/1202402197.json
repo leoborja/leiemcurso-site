@@ -1,0 +1,45 @@
+{
+ "id": 1202402197,
+ "titulo": "Define regras para criar um aplicativo com botão de pânico para emergências nas escolas de Minas Gerais",
+ "tldr": [
+  "O governo estadual deverá desenvolver o aplicativo Escola Protegida, com botão de pânico que avisa polícia, bombeiros, Samu, Conselho Tutelar, Defesa Civil e pais em emergências nas escolas.",
+  "Escolas públicas e privadas de Minas Gerais, seus alunos, pais, professores e gestores, e órgãos de socorro e segurança.",
+  "Em 1º turno nas comissões. A Comissão de Segurança Pública aprovou parecer favorável na forma do Substitutivo 3 em 02/12/2026; o texto está na Comissão de Fiscalização Financeira e Orçamentária."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-09T02:24:01Z",
+ "revisado": false,
+ "url_fonte": "https://www.almg.gov.br/projetos-de-lei/PL/2197/2024",
+ "url_inteiro_teor": "https://www.almg.gov.br/atividade-parlamentar/projetos-de-lei/texto/?tipo=PL&num=2197&ano=2024",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "87ee6f4f1a6324ae",
+ "hash_tramitacao": "1d1e64531ea7b2ca",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "",
+  "na_pratica": [
+   "O governo estadual deve criar e manter o aplicativo, em parceria com Samu, Polícia Militar, Corpo de Bombeiros, Conselho Tutelar e Defesa Civil.",
+   "Ao ser acionado, o botão dispara alarme na escola, envia a localização e o tipo de emergência aos órgãos e avisa celulares cadastrados e pais.",
+   "O aplicativo deve ter cadastro dos alunos, mapa da escola com saídas e extintores e chat para professores e gestores.",
+   "As escolas e o transporte escolar estadual devem ter reconhecimento facial dos alunos, respeitando a Lei Geral de Proteção de Dados."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a violência nas escolas cresce e exige respostas imediatas. O autor afirma que o aplicativo reduz os efeitos das ocorrências ao acionar o socorro rapidamente. Ele cita levantamento da OCDE de 2019 segundo o qual 28% dos diretores escolares brasileiros testemunharam intimidação ou bullying entre alunos.",
+  "depende_de": "Entra em vigor na publicação; o texto não indica a fonte dos recursos para o aplicativo e os equipamentos.",
+  "gerado_em": "2026-12-09T02:24:01Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

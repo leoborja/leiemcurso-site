@@ -1,0 +1,48 @@
+{
+ "id": 2318008,
+ "titulo": "Garante indenização cível mesmo quando a ação penal perde o prazo",
+ "tldr": [
+  "Cria uma regra no Código Civil dizendo que, se a ação penal perder o prazo sem que o fato denunciado tenha sido analisado pelo juízo criminal, isso não impede a vítima de buscar reparação na Justiça civil.",
+  "Pessoas que sofreram dano e consideram buscar indenização na Justiça civil após uma ação penal não ter sido analisada no mérito.",
+  "Aprovada pela Câmara e enviada ao Senado em 25/08/2023, onde aguarda apreciação desde 04/09/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T01:26:25Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2318008",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2148777",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 10.406, de 2002"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "790b977e7fd31df0",
+ "hash_tramitacao": "ad28e0ab8b072cf1",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Código Civil já estabelece que a responsabilidade civil é independente da criminal, exceto quando o fato ou seu autor já foram decididos no juízo criminal.",
+  "na_pratica": [
+   "Vítimas podem buscar reparação na Justiça civil mesmo que a ação penal sobre o mesmo fato tenha perdido o prazo (decadência).",
+   "Essa garantia só vale quando o juízo criminal não chegou a analisar se o fato denunciado existiu.",
+   "Juízes cíveis não ficam impedidos de julgar o pedido de indenização só porque a ação penal correspondente não avançou."
+  ],
+  "hoje": "Hoje a lei já diz que a responsabilidade civil é independente da criminal, mas sem tratar expressamente do efeito da decadência da ação penal sobre o direito à reparação cível.",
+  "segundo_o_autor": "Segundo a justificação, há divergência na jurisprudência sobre se a decadência da ação penal prejudica o direito da vítima de buscar reparação civil, quando o fato nem chegou a ser analisado no processo criminal. O autor cita um julgamento do Tribunal de Justiça do Rio Grande do Sul em que prevaleceu o entendimento de que a responsabilidade civil é independente nesses casos. Ele argumenta que o projeto pacifica essa divergência, alinhando a lei ao entendimento já adotado pelo Superior Tribunal de Justiça.",
+  "depende_de": "O texto diz que entra em vigor na data de sua publicação, sem outra condição.",
+  "gerado_em": "2026-12-08T01:26:25Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

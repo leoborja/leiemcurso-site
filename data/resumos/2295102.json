@@ -1,0 +1,49 @@
+{
+ "id": 2295102,
+ "titulo": "Permite doar créditos de energia solar para entidades de assistência social",
+ "tldr": [
+  "Consumidores com geração própria de energia, como solar, podem doar os créditos de energia não usados a entidades filantrópicas da mesma área de distribuição, sem cobrar nada por isso.",
+  "Consumidores com micro ou minigeração de energia, distribuidoras de energia elétrica e entidades de assistência social, saúde ou educação sem fins lucrativos.",
+  "Aguarda parecer na Comissão de Meio Ambiente da Câmara desde 01/09/2026, com quatro outros projetos apensados e parecer anterior aprovado na Comissão de Previdência, Assistência Social, Infância, Adolescência e Família em 20/05/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:03:49Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2295102",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2060133",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 10.741, de 2003"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "229717f580edb05f",
+ "hash_tramitacao": "35470adbb0d35330",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Hoje, pela regulação da Aneel, quem gera sua própria energia (como painéis solares) e produz mais do que consome recebe créditos para abater contas futuras; o projeto cria uma lei para permitir doar esses créditos.",
+  "na_pratica": [
+   "Distribuidoras de energia elétrica devem criar um mecanismo para que o consumidor ceda voluntariamente seus créditos de energia a outro consumidor.",
+   "A doação só pode ir para entidades de longa permanência para idosos ou entidades beneficentes de assistência social, saúde ou educação.",
+   "A cessão não pode envolver pagamento nem contrapartida, e deve ocorrer entre unidades da mesma área de distribuição.",
+   "A distribuidora tem até 15 dias após a publicação da lei para divulgar o canal de atendimento para esse pedido."
+  ],
+  "hoje": "Hoje não há lei que institua o sistema de créditos por geração própria de energia; ele existe apenas por resolução da Aneel, que não trata da cessão desses créditos.",
+  "segundo_o_autor": "Segundo a justificação, entidades de assistência social e de atendimento ao idoso enfrentam dificuldade financeira para pagar suas contas de energia, muitas vezes elevadas por equipamentos que funcionam continuamente, como em infraestrutura médico-hospitalar. O autor afirma que consumidores com sistemas de geração própria acumulam créditos de energia que poderiam doar a essas entidades. Ele sustenta que isso ajudaria a garantir o equilíbrio financeiro das instituições beneficiadas.",
+  "depende_de": "O órgão regulador do setor elétrico deve regulamentar a lei em até 15 dias após sua publicação.",
+  "gerado_em": "2026-12-08T02:03:49Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

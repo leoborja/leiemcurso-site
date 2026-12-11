@@ -1,0 +1,48 @@
+{
+ "id": 2647280,
+ "titulo": "Amplia o desconto total na conta de luz para famílias de baixa renda com paciente que usa aparelho em casa",
+ "tldr": [
+  "Hoje a Tarifa Social dá desconto total só até 80 kWh por mês. Famílias com alguém que usa aparelho elétrico contínuo em tratamento em casa ganham um limite extra, de até 300 kWh/mês, conforme o consumo estimado.",
+  "Famílias que recebem a Tarifa Social de Energia Elétrica e têm um integrante em tratamento de saúde domiciliar com equipamento elétrico; a Aneel e as distribuidoras.",
+  "Em 26/11/2026 passou a tramitar junto (apensado) com o PL 6785/2025, na Câmara."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T18:52:25Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2647280",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3182562",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 12.212, de 2010",
+  "Lei nº 10.438, de 2002"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "5d0b324706be3f0d",
+ "hash_tramitacao": "756a42e6cdd6cba1",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "A Tarifa Social de Energia Elétrica dá desconto na conta de luz a famílias de baixa renda. O desconto é pago pela Conta de Desenvolvimento Energético, um fundo do setor elétrico, e as regras são da ANEEL, agência que regula o setor.",
+  "na_pratica": [
+   "Famílias da Tarifa Social com alguém que usa em casa aparelho elétrico para tratamento de saúde ganham uma franquia extra de consumo sem pagar, de até 300 kWh por mês.",
+   "A franquia extra corresponde ao consumo estimado dos aparelhos; o que passar da soma da faixa básica com a franquia é cobrado sem desconto.",
+   "O benefício vale enquanto o aparelho for necessário, seja o atendimento público ou privado e seja o aparelho comprado, alugado ou cedido.",
+   "A ANEEL define como calcular o consumo, como comprovar a necessidade médica e como mostrar a franquia na fatura."
+  ],
+  "hoje": "Na Tarifa Social, o desconto é de 100% até 80 kWh por mês, e o consumo acima disso é cobrado sem desconto, inclusive para famílias com paciente que usa aparelho em casa.",
+  "segundo_o_autor": "Segundo a justificação, o uso contínuo de concentradores de oxigênio e outros aparelhos pesa no orçamento de famílias pobres e tira dinheiro da comida e da moradia. O autor afirma que a franquia extra, calculada pelo consumo de cada tratamento, evita dar o teto a quem precisa de menos. Ele diz que o limite com desconto total poderá chegar a 380 kWh mensais e que o teto se baseou em dados de fabricantes.",
+  "depende_de": "Entra em vigor 180 dias depois de publicada e depende de regulamentação da ANEEL; o custo sai da Conta de Desenvolvimento Energético.",
+  "gerado_em": "2026-12-04T18:56:27Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

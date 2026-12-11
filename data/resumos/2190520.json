@@ -1,0 +1,49 @@
+{
+ "id": 2190520,
+ "titulo": "Cria cadastro nacional obrigatório de beneficiários finais de empresas",
+ "tldr": [
+  "Empresas e entidades com CNPJ passam a ser obrigadas a declarar à Receita Federal quem são as pessoas físicas que de fato as controlam (beneficiários finais), com parte da informação disponível ao público.",
+  "Sociedades civis e comerciais, associações, cooperativas e fundações com CNPJ, representantes de entidades estrangeiras no Brasil, a Receita Federal e as Juntas Comerciais.",
+  "Está na Comissão de Finanças e Tributação da Câmara dos Deputados, aguardando designação de relator; em 25/05/2024 a Comissão de Indústria, Comércio e Serviços aprovou parecer pela rejeição do texto."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T04:48:41Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2190520",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1707393",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.430, de 1996"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "4207a899e3cfe808",
+ "hash_tramitacao": "5c384b944412e14f",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Beneficiário final é a pessoa física que, mesmo sem aparecer formalmente, controla ou é dona de uma empresa; hoje a Receita Federal já coleta esse dado por instrução normativa, não por lei.",
+  "na_pratica": [
+   "Empresas e entidades com CNPJ passam a ter de declarar à Receita Federal quem são seus beneficiários finais, incluindo nome, CPF e endereço.",
+   "Empresas que não atualizarem a informação em até 30 dias após mudança ficam com o CNPJ suspenso e impedidas de movimentar conta bancária ou obter empréstimo.",
+   "O público passa a poder consultar online nome, ano de nascimento, nacionalidade e país de residência dos beneficiários finais das empresas.",
+   "Quem prestar declaração falsa sobre beneficiário final responde civilmente pelos danos causados, além de responsabilidade criminal."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, estruturas corporativas pouco transparentes são usadas para ocultar dinheiro ilícito, e o autor cita estudo do Banco Mundial segundo o qual, em 70% de 200 casos de grande corrupção analisados, esse tipo de estrutura foi usado para canalizar dinheiro ilícito. O autor afirma que a lei amplia regra já existente em instrução normativa da Receita Federal e segue modelo adotado por países como Inglaterra, Portugal e Espanha com base em diretiva da União Europeia.",
+  "depende_de": "O texto diz que a Receita Federal deve aprimorar o sistema eletrônico de preenchimento dos dados, mas não indica prazo para isso nem data de entrada em vigor.",
+  "gerado_em": "2026-12-08T04:48:41Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "id": 2324573,
+ "titulo": "Exige autorização da ANS para reajuste de planos de saúde coletivos e restringe cancelamento",
+ "tldr": [
+  "Reajustes de planos de saúde coletivos passam a precisar de autorização prévia da Agência Nacional de Saúde Suplementar, e a rescisão unilateral desses contratos passa a seguir as mesmas restrições hoje aplicadas aos planos individuais.",
+  "Operadoras de planos de saúde coletivos, empresas e pessoas contratantes desses planos, e a Agência Nacional de Saúde Suplementar.",
+  "Tramita em conjunto com o PL 4201/2012, com regime de urgência, aguardando publicação na Câmara desde 18/06/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:13:48Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2324573",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2175373",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.961, de 2000",
+  "Lei nº 9.656, de 1998"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "174cb357f05efa60",
+ "hash_tramitacao": "fdedda27d5d1a2f5",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Hoje a Agência Nacional de Saúde Suplementar (ANS) autoriza reajustes apenas dos planos de saúde individuais; nos planos coletivos, o índice é negociado direto entre operadora e empresa contratante.",
+  "na_pratica": [
+   "Operadoras de planos de saúde coletivos passam a precisar de autorização prévia da ANS para aplicar reajuste de mensalidade, como já ocorre com planos individuais.",
+   "Planos coletivos só poderão ser suspensos ou cancelados pela operadora nas mesmas condições hoje aplicadas aos individuais: fraude ou atraso de pagamento, com notificação prévia.",
+   "Fica vedada a suspensão ou cancelamento de plano coletivo durante internação do titular, regra que hoje só vale para planos individuais."
+  ],
+  "hoje": "Hoje a ANS autoriza reajuste só dos planos individuais; nos coletivos o índice é livremente negociado, e esses planos podem ser rescindidos sem motivo após 12 meses, com aviso prévio.",
+  "segundo_o_autor": "Segundo a justificação, o reajuste dos planos coletivos é negociado entre operadoras e empresas contratantes, mas o poder de negociação dessas empresas costuma ser pequeno diante das operadoras. O autor cita que, em audiência pública na Câmara, uma representante do Instituto Brasileiro de Defesa do Consumidor apresentou pesquisa mostrando que reajustes de planos coletivos pequenos costumam ser mais altos do que o limite fixado pela ANS para individuais. Ele também argumenta que não há justificativa para que planos coletivos possam ser cancelados sem motivo, ao contrário dos individuais.",
+  "depende_de": "O texto entra em vigor na data de publicação, sem outra condição indicada.",
+  "gerado_em": "2026-12-08T02:13:48Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

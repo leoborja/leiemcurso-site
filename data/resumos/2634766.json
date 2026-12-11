@@ -1,0 +1,47 @@
+{
+ "id": 2634766,
+ "titulo": "Cria sistema de localização e botão de emergência para barcos de pesca artesanal",
+ "tldr": [
+  "Cria um sistema nacional, de adesão voluntária, para localizar barcos em tempo real e enviar alertas de socorro à Marinha. O governo poderá pagar ao menos 50% do equipamento, até R$ 3.000,00 por barco.",
+  "Pescadores artesanais com barcos de pequeno porte inscritos no Registro Geral da Atividade Pesqueira, e a Marinha do Brasil.",
+  "Aguarda parecer na Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural da Câmara, que tem relator e abriu prazo para emendas em 01/12/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T18:36:43Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2634766",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3151574",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 11.959, de 2009"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "264e6884085a6021",
+ "hash_tramitacao": "7f49e91f06a63719",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "Pesca artesanal é a feita por pescador profissional, sozinho ou com a família, com meios próprios ou em parceria, podendo usar barcos pequenos. O texto cria um sistema federal para localizar esses barcos e pedir socorro.",
+  "na_pratica": [
+   "Pescadores artesanais podem aderir, de forma voluntária, a um sistema com localização do barco em tempo real e botão de emergência.",
+   "Os dados de localização são repassados em tempo real ao sistema de tráfego marítimo da Marinha, para apoiar buscas e resgates.",
+   "O governo fica autorizado a pagar ao menos 50% do custo de compra e instalação dos aparelhos, até R$ 3.000,00 por barco, para pescadores inscritos no registro oficial da pesca.",
+   "Quem aderir pode ter vantagens no acesso a crédito subsidiado, apoio financeiro quando não puder pescar e certificação de sustentabilidade."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, os barcos pequenos da pesca artesanal muitas vezes não têm equipamentos de comunicação ou localização, o que dificulta resgates. O autor cita estudo que contou 343 mortes em acidentes com barcos de pesca entre 2014 e 2023 e o naufrágio de um barco no Pará em 2026 com um pescador desaparecido. Segundo ele, a adesão voluntária com ajuda para comprar os aparelhos evita custo extra para os pescadores.",
+  "depende_de": "Depende de regulamentação em 180 dias, que define o órgão gestor e as regras da ajuda; as despesas saem do orçamento dos órgãos responsáveis.",
+  "gerado_em": "2026-12-04T18:40:14Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

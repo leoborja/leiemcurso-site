@@ -1,0 +1,45 @@
+{
+ "id": 2236058,
+ "titulo": "Cria programa de transferência de renda para jovens desempregados matriculados na rede pública",
+ "tldr": [
+  "Jovens de 16 a 20 anos desempregados, matriculados e frequentando escola, passariam a receber um benefício mensal pago pelo governo federal, limitado a dois por família.",
+  "Jovens de 16 a 20 anos desempregados em situação de pobreza, matriculados na rede pública de ensino, e suas famílias.",
+  "Foi retirado de pauta na Comissão de Educação da Câmara dos Deputados em 20/05/2026, após parecer pela aprovação com substitutivo em 05/06/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:21:58Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2236058",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1851017",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "f992fc1b75adfb07",
+ "hash_tramitacao": "1023c12d0e76cd33",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Cadastro Único identifica famílias de baixa renda para programas sociais federais; o benefício seria pago com dinheiro do orçamento da Seguridade Social da União, administrado por um conselho gestor a ser criado.",
+  "na_pratica": [
+   "Jovens de 16 a 20 anos desempregados e matriculados na rede pública poderiam receber um benefício mensal de 90 reais.",
+   "Cada família receberia no máximo dois benefícios, mesmo tendo mais de dois jovens elegíveis.",
+   "Estados, municípios e o Distrito Federal teriam de comprovar a cada três meses um controle paralelo de frequência escolar.",
+   "A lista de beneficiários e valores pagos pelo programa seria de acesso público."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, jovens em situação de vulnerabilidade social enfrentam condições precárias de moradia, saneamento e renda, o que os afasta da escola. O autor afirma que o benefício incentivaria a permanência ativa do jovem na escola e traria melhorias na avaliação do ensino nos municípios.",
+  "depende_de": "O texto diz que as despesas sairiam de dotações de programas federais de transferência de renda e do Cadastro Único já previstas no orçamento da Seguridade Social, sem detalhar valores específicos.",
+  "gerado_em": "2026-12-08T02:21:58Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

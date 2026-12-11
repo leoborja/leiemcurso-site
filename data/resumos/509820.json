@@ -1,0 +1,48 @@
+{
+ "id": 509820,
+ "titulo": "Cria tabela de carência reduzida para aposentadoria por idade de donas de casa de baixa renda",
+ "tldr": [
+  "Pessoas sem renda própria, dedicadas ao trabalho doméstico em família de baixa renda e inscritas na previdência até dezembro de 2011, passam a seguir uma tabela de carência crescente ano a ano para se aposentar por idade.",
+  "Pessoas sem renda própria dedicadas ao trabalho doméstico em residência, de família de baixa renda, inscritas no regime geral de previdência até 31/12/2011.",
+  "Aguarda parecer na Comissão de Finanças e Tributação da Câmara desde 18/11/2024, sem emendas apresentadas no prazo encerrado nessa data."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T01:20:27Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=509820",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=891364",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.213, de 1991",
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "f0a3fc6beb104915",
+ "hash_tramitacao": "fe52c8abdee6004b",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A aposentadoria por idade de donas de casa de baixa renda é prevista na Constituição para quem se dedica exclusivamente ao trabalho doméstico na própria residência; o texto define quantos meses de contribuição são exigidos para ter direito a ela.",
+  "na_pratica": [
+   "Pessoas sem renda própria dedicadas ao trabalho doméstico em família de baixa renda passam a seguir uma tabela de carência que varia de 24 a 180 meses de contribuição, conforme o ano em que completarem os requisitos.",
+   "Essas pessoas podem pedir aposentadoria por idade no valor de um salário-mínimo mesmo tendo contribuído de forma descontínua antes do pedido."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-08T01:20:27Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "id": 2268675,
+ "titulo": "Cria cadastro público nacional com dados de quem foi vacinado contra a covid-19",
+ "tldr": [
+  "É criado um cadastro nacional público, de responsabilidade conjunta de municípios, estados e União, com dados de pessoas imunizadas contra a covid-19, acessível a qualquer pessoa no Portal da Transparência.",
+  "Secretarias estaduais e municipais de saúde, o governo federal e qualquer pessoa que queira consultar os dados de vacinação.",
+  "Aguarda devolução de relator na Comissão de Saúde da Câmara desde 19/03/2025, após parecer aprovado em comissão anterior em 14/06/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:53:40Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2268675",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1959618",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "1a61ad86d5008d45",
+ "hash_tramitacao": "872f8420e0e3e4f7",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O cadastro seria alimentado com dados que secretarias de saúde já registram no sistema federal de informações do SUS sobre cada pessoa vacinada.",
+  "na_pratica": [
+   "Municípios, estados e o governo federal passam a ser responsáveis conjuntamente por manter um cadastro nacional de vacinação contra a covid-19.",
+   "O cadastro deve ficar disponível ao público no Portal da Transparência, com dados liberados em até uma hora após a solicitação.",
+   "O cadastro deve conter nome completo, grupo prioritário, grupo de risco, gênero, raça/etnia, idade, data e local da vacinação e identificação da vacina aplicada.",
+   "Informações sobre a comorbidade que colocou a pessoa no grupo de risco não podem ser tornadas públicas."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a distribuição limitada de vacinas e a ausência de um plano nacional de imunização bem estruturado teriam gerado casos de pessoas furando a fila da vacina, prejudicando grupos prioritários e profissionais de saúde da linha de frente. O autor afirma que um cadastro público permitiria tanto combater essa prática como dar à população acesso a dados sobre quem está sendo vacinado, por idade, raça, gênero e grupo de risco.",
+  "depende_de": "Entra em vigor na data de publicação e não depende de regulamentação adicional.",
+  "gerado_em": "2026-12-08T03:53:40Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

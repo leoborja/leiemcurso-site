@@ -1,0 +1,45 @@
+{
+ "id": 2653185,
+ "titulo": "Cria sistema digital nacional para acompanhar financiamentos imobiliários em tempo real",
+ "tldr": [
+  "Bancos terão de registrar cada etapa, pagamento e pendência dos financiamentos de imóveis numa plataforma digital oficial, como o gov.br, que avisa sobre prazos vencidos e aceita reclamações.",
+  "Compradores, vendedores e devedores de financiamento imobiliário, instituições autorizadas pelo Banco Central e órgãos de defesa do consumidor.",
+  "Recebido pela Comissão de Defesa do Consumidor da Câmara em 08/12/2026, aguarda relator. Depois vai às comissões de Finanças e Tributação e de Constituição e Justiça."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-08T18:02:01Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2653185",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3194628",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "85cc1dd24aa80efb",
+ "hash_tramitacao": "217ec6f7f920a741",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O financiamento imobiliário envolve bancos, correspondentes, vendedores, compradores e cartórios de registro de imóveis, desde a proposta até a quitação da dívida.",
+  "na_pratica": [
+   "Instituições financeiras passam a ter de alimentar a plataforma automaticamente e em tempo real com os dados de cada financiamento.",
+   "Compradores, vendedores e devedores ganham acesso gratuito, por site e aplicativo, a etapas, documentos, pagamentos e pendências.",
+   "A plataforma deve identificar prazos descumpridos, notificar os envolvidos e oferecer canal de reclamação ao Banco Central e aos órgãos de defesa do consumidor.",
+   "Órgãos de fiscalização podem consultar os dados, respeitados o sigilo bancário e a proteção de dados pessoais."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o acompanhamento dos financiamentos é fragmentado em vários sistemas e canais, o que dificulta saber quem é responsável por cada pendência. O autor afirma que uma plataforma única, com informações em tempo real, reduz atrasos e conflitos. Ele diz que a medida aplica o direito à informação do Código de Defesa do Consumidor e ajuda a fiscalização a identificar falhas repetidas.",
+  "depende_de": "Entra em vigor 180 dias após a publicação; o Poder Executivo regulamenta, e a implantação deve ocorrer em até 24 meses. O texto não indica a fonte dos recursos.",
+  "gerado_em": "2026-12-08T18:02:01Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

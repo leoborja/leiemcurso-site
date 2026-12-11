@@ -1,0 +1,48 @@
+{
+ "id": 2286432,
+ "titulo": "Obriga seguradoras a avisar beneficiários antes de contar prazo para reclamar seguro",
+ "tldr": [
+  "O prazo para o beneficiário cobrar o pagamento de um seguro só começa a contar depois que a seguradora o notificar, por carta ou meio eletrônico, sobre a existência do contrato e seu direito ao valor.",
+  "Seguradoras e beneficiários de contratos de seguro ou capitalização.",
+  "Aguarda parecer na Comissão de Finanças e Tributação da Câmara desde 26/03/2025, com os projetos PL 524/2023 e PL 1356/2023 apensados."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:44:35Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2286432",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2025829",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 10.406"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "26deb53dfbadef7d",
+ "hash_tramitacao": "4f20104eec6430b2",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Quando uma pessoa segurada morre, os beneficiários indicados na apólice têm direito a receber o valor do seguro, mas às vezes não sabem que são beneficiários.",
+  "na_pratica": [
+   "Seguradoras passam a ter o dever de notificar o beneficiário, por correio ou meio eletrônico, sobre a existência do seguro e seu direito a receber o valor.",
+   "Essa notificação deve ocorrer em até 30 dias depois que a seguradora souber da morte do segurado.",
+   "O prazo para o beneficiário reclamar o pagamento só passa a correr a partir dessa notificação, e não da morte do segurado."
+  ],
+  "hoje": "Hoje o Código Civil não liga o início do prazo para cobrar o seguro à notificação do beneficiário; o prazo corre independentemente de aviso da seguradora.",
+  "segundo_o_autor": "Segundo a justificação, muitos beneficiários de seguros não sabem que têm esse direito, por falta de informação do segurado, esquecimento ou abalo emocional no momento da morte. O autor afirma que o prazo atual para cobrar é razoável, mas deve só começar a contar depois que o beneficiário for avisado. Ele argumenta que o aviso postal ou eletrônico não gera custo considerável às seguradoras.",
+  "depende_de": "O texto entra em vigor na data de publicação e não depende de regulamentação adicional.",
+  "gerado_em": "2026-12-08T03:44:35Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

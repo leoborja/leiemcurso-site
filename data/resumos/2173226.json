@@ -1,0 +1,51 @@
+{
+ "id": 2173226,
+ "titulo": "Cria regras para abastecimento de água por chuva ou reúso fora da rede pública",
+ "tldr": [
+  "Passa a existir uma categoria legal de abastecimento de água por fontes alternativas, como água de chuva e água de reúso, com regras próprias de instalação, fiscalização e qualidade, separada da rede pública.",
+  "Pessoas físicas e jurídicas que instalam sistemas de água de reúso ou de chuva, entidades reguladoras de saneamento e municípios que fazem planos diretores.",
+  "Aguarda deliberação na Comissão de Desenvolvimento Urbano da Câmara; parecer do relator pela aprovação com substitutivo foi apresentado em 02/12/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T00:58:49Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2173226",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1654899",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 11.445, de 2007",
+  "Lei nº 10.257, de 2001",
+  "Lei nº 9.433, de 1997"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "608f3ea1bd7b7c48",
+ "hash_tramitacao": "c0d4b2e120b0463a",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Lei do Saneamento Básico define o abastecimento público de água potável como serviço público, com regras de planejamento e qualidade estabelecidas pelo poder público e por entidades reguladoras.",
+  "na_pratica": [
+   "Serviços de abastecimento por fontes alternativas no mesmo lote urbano deixam de ser considerados serviço público de saneamento.",
+   "Quem instala abastecimento por fontes alternativas passa a ter de manter instalação hidráulica separada da rede pública e comunicar a entidade reguladora.",
+   "Responsáveis pelo sistema passam a ter de enviar relatório anual sobre a qualidade da água à entidade reguladora.",
+   "Quem descumprir as regras de instalação ou de envio do relatório tem o abastecimento por fonte alternativa suspenso."
+  ],
+  "hoje": "Hoje a lei do saneamento não trata separadamente do abastecimento por fontes alternativas; considera serviço não público apenas soluções individuais que não dependem de terceiros e serviços privados de saneamento.",
+  "segundo_o_autor": "",
+  "depende_de": "O texto entra em vigor na data de publicação e não depende de regulamentação adicional, mas mantém a exigência de licenciamento ambiental e outorga de uso da água quando a lei já os exigir.",
+  "gerado_em": "2026-12-08T00:58:49Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

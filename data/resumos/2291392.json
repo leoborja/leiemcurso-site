@@ -1,0 +1,49 @@
+{
+ "id": 2291392,
+ "titulo": "Reduz o limite de candidatos que as siglas podem registrar em eleições proporcionais",
+ "tldr": [
+  "O limite geral de candidaturas registradas em eleições proporcionais passa de 150% para até 100% do número de vagas mais um, mantendo a regra ampliada só em estados com poucas vagas e municípios menores.",
+  "Siglas políticas e candidatos a cargos proporcionais (deputado federal, estadual, distrital e vereador).",
+  "Aguarda designação de relator na Comissão de Constituição e Justiça e de Cidadania da Câmara desde 19/03/2025; há parecer anterior pela aprovação com substitutivo e cinco projetos apensados."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T01:20:27Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2291392",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2045819",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.504, de 1997",
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "b68a3134f383df1d",
+ "hash_tramitacao": "dbecb5c4d9ba42b1",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "",
+  "na_pratica": [
+   "Siglas passam a poder registrar, em geral, até 100% das vagas a preencher mais um candidato, em vez de até 150%.",
+   "Em estados com até 18 vagas para deputado federal, o limite de 150% continua valendo para deputado federal e estadual ou distrital.",
+   "Em municípios com até 100 mil eleitores, o limite de 150% continua valendo para candidaturas a vereador."
+  ],
+  "hoje": "Hoje a lei permite a cada sigla registrar candidatos em até 150% do número de vagas a preencher, sem distinção por tamanho do estado ou município.",
+  "segundo_o_autor": "",
+  "depende_de": "O texto entra em vigor na data de sua publicação, mas só vale em eleições que ocorram depois de completado um ano dessa vigência, conforme a regra constitucional sobre mudanças no processo eleitoral.",
+  "gerado_em": "2026-12-08T01:20:27Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

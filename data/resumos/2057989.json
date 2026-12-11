@@ -1,0 +1,49 @@
+{
+ "id": 2057989,
+ "titulo": "Define percentuais mínimos de repasse federal de saúde para estados e municípios",
+ "tldr": [
+  "A União passa a ter de destinar pelo menos 20% dos recursos federais de saúde à atenção primária dos municípios e pelo menos 40% a procedimentos de média e alta complexidade a cargo dos estados.",
+  "Secretarias estaduais e municipais de saúde, que recebem repasses federais do SUS.",
+  "Aguarda parecer da relatoria na Comissão de Saúde da Câmara dos Deputados desde 20/05/2025, após aprovação de requerimento em comissão em 14/06/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:35:01Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2057989",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1420769",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei Complementar nº 141, de 2012",
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "fb1f915c0c641781",
+ "hash_tramitacao": "a3aac1028816989c",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Lei Complementar nº 141, de 2012, define como a União divide entre estados e municípios o dinheiro federal destinado às ações e serviços públicos de saúde do SUS.",
+  "na_pratica": [
+   "O Ministério da Saúde passa a ter de reservar, do total que distribui a estados e municípios, pelo menos 20% para a atenção primária dos municípios.",
+   "O Ministério da Saúde também passa a ter de reservar pelo menos 40% desse total para procedimentos de média e alta complexidade a cargo dos estados.",
+   "Esses percentuais mínimos não incluem gastos com assistência farmacêutica e vigilância sanitária, que ficam fora do cálculo."
+  ],
+  "hoje": "Hoje a lei não fixa percentuais mínimos para cada finalidade: o Ministério da Saúde define os valores a repassar a cada ente por metodologia pactuada, sem piso legal para atenção primária ou média/alta complexidade.",
+  "segundo_o_autor": "Segundo a justificação, a autora afirma que a participação da União nos gastos com saúde vem caindo, enquanto a de estados e municípios aumenta, e que esses entes têm dificuldade de ampliar seus próprios recursos. Ela cita que, se a regra já estivesse em vigor em 2014, os municípios teriam recebido cerca de R$ 7.915,85 milhões a mais para a atenção primária do que foi gasto naquele ano.",
+  "depende_de": "O texto entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-08T03:35:01Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

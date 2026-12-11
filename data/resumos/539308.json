@@ -1,0 +1,49 @@
+{
+ "id": 539308,
+ "titulo": "Reduz para 300 o número máximo de deputados federais",
+ "tldr": [
+  "O limite máximo de deputados federais cai de 513 para 300, mantendo a distribuição proporcional à população de cada estado e do Distrito Federal.",
+  "A Câmara dos Deputados e o processo de distribuição de cadeiras entre estados e Distrito Federal.",
+  "No Plenário da Câmara, pronta para pauta, tramitando com outros projetos apensados desde reorganização de apensos em 30/04/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T01:46:19Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=539308",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=975621",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei Complementar nº 78, de 1993",
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "9e4b3647ddc39f49",
+ "hash_tramitacao": "ee92961c0d669da4",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Constituição determina que o número total de deputados seja fixado por lei complementar, proporcional à população, sem que nenhum estado tenha menos de oito ou mais de setenta deputados.",
+  "na_pratica": [
+   "O número máximo de deputados federais passa de 513 para 300.",
+   "O cálculo da proporção de deputados por estado continua sendo feito com base em dados do IBGE no ano anterior às eleições.",
+   "O Tribunal Superior Eleitoral continua responsável por informar aos Tribunais Regionais e partidos o número de vagas por estado após o novo cálculo."
+  ],
+  "hoje": "Hoje a lei fixa o número máximo de deputados federais em 513, calculado proporcionalmente à população de cada estado com dados do IBGE do ano anterior às eleições.",
+  "segundo_o_autor": "Segundo a justificação, o número atual de deputados é excessivo e uma Câmara menor ainda teria condições de representar a diversidade da sociedade brasileira. O autor afirma que a redução simplificaria estruturas administrativas, reduziria despesas públicas e tornaria mais ágil o funcionamento da Casa, sem perda das prerrogativas legislativas e fiscalizatórias.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-08T01:46:19Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

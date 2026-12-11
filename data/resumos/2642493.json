@@ -1,0 +1,47 @@
+{
+ "id": 2642493,
+ "titulo": "Obriga empresa a pagar salário a quem o INSS deu alta e o médico da empresa considerou sem condições de voltar",
+ "tldr": [
+  "A empresa paga o salário integral até nova perícia e é ressarcida pelo INSS, com desconto nas contribuições, se o auxílio for concedido. Se a perícia passar de 45 dias, o INSS paga o benefício do 46º ao 60º dia.",
+  "Empregados que tiveram o auxílio-doença ou a aposentadoria por invalidez encerrados pelo INSS, seus empregadores e o INSS.",
+  "Recebido em 23/11/2026 pela Comissão de Previdência, Assistência Social, Infância, Adolescência e Família da Câmara, onde aguarda a escolha de relator."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T19:12:32Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2642493",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3169965",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.213, de 1991"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "684faea76c96a50f",
+ "hash_tramitacao": "71523ad556c5868a",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "Quem fica doente e afastado do trabalho recebe benefício do INSS após perícia médica. Quando o INSS dá alta mas o médico da empresa considera o trabalhador sem condições de voltar, ele pode ficar sem salário e sem benefício.",
+  "na_pratica": [
+   "Empregadores cujo médico considerar o trabalhador inapto após a alta do INSS passam a ter de pagar o salário integral até uma nova perícia oficial.",
+   "Se a nova perícia conceder o benefício, o INSS devolve ao empregador o que foi pago entre o 16º e o 60º dia de afastamento, descontando das contribuições devidas pela empresa.",
+   "Se o INSS não fizer a nova perícia em 45 dias, ele passa a pagar o benefício do 46º ao 60º dia, salvo se o atraso for culpa só do trabalhador.",
+   "O trabalhador não pode ficar sem salário ou benefício durante todo o afastamento por causa da divergência entre os médicos."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, existe o chamado \"limbo previdenciário\": após a alta do INSS, o trabalhador é considerado inapto pela empresa e fica sem salário e sem benefício. O autor afirma que o texto divide responsabilidades: a empresa paga e é ressarcida automaticamente, e o INSS assume o pagamento se atrasar a perícia. Ele cita que o INSS acumula dívida judicial de R$ 1,4 bilhão com segurados que venceram na Justiça e espera reduzir processos.",
+  "depende_de": "Entra em vigor na publicação; a devolução por desconto nas contribuições depende de regulamentação do Poder Executivo, e o texto não indica a fonte dos recursos.",
+  "gerado_em": "2026-12-04T19:15:54Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

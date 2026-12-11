@@ -1,0 +1,48 @@
+{
+ "id": 2223432,
+ "titulo": "Permite abrir MEI em qualquer atividade, salvo as de alto risco",
+ "tldr": [
+  "Qualquer atividade econômica pode ser registrada como microempreendedor individual (MEI), exceto as de alto risco. Também cria trâmite eletrônico simplificado para o MEI e emissão simplificada de nota fiscal nos municípios.",
+  "Microempreendedores individuais (MEI) e municípios, que poderão criar sistemas próprios de emissão de nota fiscal.",
+  "Aguarda análise na Comissão de Finanças e Tributação da Câmara desde 08/05/2024, após parecer aprovado em comissão anterior em 07/05/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T04:54:17Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2223432",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1815289",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.874"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "d3dc19e019f57c9c",
+ "hash_tramitacao": "a808773e07e81721",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O MEI é a categoria mais simples de empresa individual, prevista na Lei Geral das Micro e Pequenas Empresas. O texto amplia as atividades que podem se registrar como MEI e simplifica procedimentos de abertura e nota fiscal.",
+  "na_pratica": [
+   "Pessoas que exercem qualquer atividade econômica podem se registrar como MEI, exceto as de alto risco, cuja definição fica a cargo de ato específico do governo.",
+   "Atividades de MEI devem ter trâmite especial e simplificado, preferencialmente eletrônico, por opção do empreendedor.",
+   "Municípios passam a poder criar um sistema simplificado de emissão de nota fiscal para o MEI."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, micro e pequenas empresas geram a maior parte dos empregos no Brasil, e o MEI cresceu bastante nos últimos anos, com o autor citando que o registro de MEI superou 120% em cinco anos segundo o Portal do Empreendedor. O autor afirma que a burocracia ainda dificulta o crescimento desses negócios, especialmente na emissão de notas fiscais. Ele defende que tornar o processo eletrônico e simplificar a nota fiscal dará mais fluidez ao trabalho do MEI.",
+  "depende_de": "O texto entra em vigor na data de publicação, mas a definição das atividades de alto risco excluídas do MEI depende de ato específico do governo.",
+  "gerado_em": "2026-12-08T04:54:17Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

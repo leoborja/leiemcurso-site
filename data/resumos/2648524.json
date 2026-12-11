@@ -1,0 +1,49 @@
+{
+ "id": 2648524,
+ "titulo": "Inclui o CPF dos pais no registro de nascimento",
+ "tldr": [
+  "A certidão de nascimento passa a trazer o CPF dos pais, quando existir. O cartório consulta o número nos sistemas oficiais, sem custo e sem atrasar o registro.",
+  "Pais que registram filhos e cartórios de registro civil.",
+  "Tramita junto com o PL 1305/2023, com prioridade, e foi enviada à publicação em 07/12/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-08T18:13:30Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2648524",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3185249",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 6.015, de 1973"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "50369c45eba91381",
+ "hash_tramitacao": "18bd0bec4030c16b",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O assento de nascimento é o registro feito no cartório, que dá origem à certidão. A Lei de Registros Públicos lista o que ele deve conter.",
+  "na_pratica": [
+   "Cartórios devem anotar no registro de nascimento o CPF dos pais, quando houver.",
+   "O cartório verifica o CPF nos sistemas oficiais por conta própria, sem cobrar do declarante.",
+   "A falta de CPF ou a queda dos sistemas não pode impedir nem atrasar o registro da criança.",
+   "O uso dos dados fica limitado à identificação dos pais e segue a lei de proteção de dados."
+  ],
+  "hoje": "O registro de nascimento traz nome, naturalidade e profissão dos pais, mas não o número do CPF deles.",
+  "segundo_o_autor": "Segundo a justificação, nomes iguais dificultam identificar os pais e cruzar dados entre cadastros públicos. O autor afirma que o CPF no registro dá mais precisão aos vínculos de filiação. Ele cita a lei de 2023 que tornou o CPF número único de identificação do cidadão.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-08T18:13:30Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "id": 2302267,
+ "titulo": "Cria regra para tributar lucros de offshores de pessoas físicas em paraísos fiscais",
+ "tldr": [
+  "Pessoas físicas que controlam empresas no exterior localizadas em paraísos fiscais ou com regime fiscal privilegiado passam a pagar Imposto de Renda sobre os lucros dessas empresas, mesmo sem trazer o dinheiro ao Brasil.",
+  "Pessoas físicas residentes no Brasil que controlam, sozinhas ou com parentes e sócios, mais da metade do capital votante de empresa no exterior.",
+  "Aguarda designação de novo relator na Comissão de Constituição e Justiça da Câmara desde 06/06/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T04:48:41Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2302267",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2087368",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.430, de 1996"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "8517dd6cd811b668",
+ "hash_tramitacao": "a5f26972989b416d",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Hoje a lei já tributa de forma semelhante transações com entidades em regime fiscal privilegiado; o projeto cria uma regra específica de tributação antecipada dos lucros de pessoas físicas controladoras de empresas no exterior.",
+  "na_pratica": [
+   "Pessoas físicas controladoras de empresa offshore em paraíso fiscal devem declarar o lucro como recebido na data do balanço da empresa, mesmo sem repatriar o dinheiro.",
+   "Esses contribuintes devem pagar o Imposto de Renda mensalmente, até o último dia útil do mês seguinte, como antecipação.",
+   "A regra vale para quem detém, junto com parentes ou sócios vinculados, mais da metade do capital votante da empresa no exterior.",
+   "No recebimento efetivo dos dividendos, eventual variação cambial positiva deve ser tributada como ganho de capital."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, uma versão anterior da reforma do Imposto de Renda continha essa regra de antidiferimento, mas ela foi retirada do projeto original. O autor afirma que recuperar essa regra aumentaria a arrecadação e cita que, segundo o Banco Central, mais de 60 mil brasileiros tinham US$ 192,6 bilhões em ativos declarados no exterior até o fim de 2019.",
+  "depende_de": "O texto entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-08T04:48:41Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

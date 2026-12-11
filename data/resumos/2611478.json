@@ -1,0 +1,47 @@
+{
+ "id": 2611478,
+ "titulo": "Cria regras para que pessoas controlem e possam ser pagas pelo uso de seus dados pessoais",
+ "tldr": [
+  "Cria a Lei Geral de Empoderamento de Dados e um sistema nacional para compartilhar e vender dados pessoais com consentimento do titular. Também muda a lei de proteção de dados, o Código Civil e o Marco Civil da Internet.",
+  "Usuários de serviços digitais, plataformas de internet e empresas que coletam, guardam ou vendem dados pessoais.",
+  "Aguarda parecer na Comissão de Defesa do Consumidor da Câmara; o relator foi designado e o prazo para emendas foi aberto em 20/11/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T19:12:56Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2611478",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3103416",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 13.709, de 2018"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "881c509ece32283b",
+ "hash_tramitacao": "3f38da649bac4489",
+ "tentativa": 2,
+ "entenda": {
+  "contexto": "Empresas de internet coletam e vendem dados pessoais de usuários para gerar receita, por exemplo com publicidade dirigida. A Lei Geral de Proteção de Dados (LGPD) já regula o uso desses dados no Brasil.",
+  "na_pratica": [
+   "O texto cria o Ecossistema Brasileiro de Monetização de Dados, um sistema para compartilhar e vender dados pessoais com consentimento do titular.",
+   "Empresas que guardam ou recebem dados só podem compartilhá-los com consentimento livre, informado, prévio e inequívoco, dado por meio eletrônico e para finalidades definidas.",
+   "Um órgão regulador pode vetar ou restringir operações do sistema; parte da arrecadação de tributo sobre essas operações vai para programas de transferência de renda.",
+   "O texto altera a LGPD, o Código de Defesa do Consumidor, o Código Civil e o Marco Civil da Internet, sem poder reduzir a proteção da LGPD."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, grandes empresas de tecnologia lucram com os dados pessoais dos usuários sem que os titulares participem desses ganhos. O autor afirma que o texto cria regras sobre a propriedade e a venda de dados. Ele cita estimativa de que o mercado global de monetização de dados deverá alcançar pelo menos US$ 11,72 bilhões em 2026.",
+  "depende_de": "Entra em vigor cento e oitenta dias depois de publicada; a parte tributária depende da vigência da Lei Complementar nº 214, de 2025.",
+  "gerado_em": "2026-12-04T19:15:54Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "id": 2299446,
+ "titulo": "Define regra única para calcular o mínimo gasto com educação pela União, estados e municípios",
+ "tldr": [
+  "Cria regra nacional para calcular o percentual mínimo de impostos que deve ir à educação, usando o valor empenhado no ano, incluindo restos a pagar com dinheiro reservado para isso.",
+  "União, estados, Distrito Federal e municípios, e os Tribunais de Contas que fiscalizam esses gastos.",
+  "Aguarda designação de relator na Comissão de Constituição e Justiça e de Cidadania da Câmara desde 20/05/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T04:54:17Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2299446",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2076261",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "6fbc536763ceac7f",
+ "hash_tramitacao": "1e55d7d7c90e7ee1",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Constituição obriga União, estados e municípios a gastar um percentual mínimo dos impostos com educação, mas não há lei federal única que diga como calcular esse mínimo, e cada Tribunal de Contas usa um critério.",
+  "na_pratica": [
+   "Os entes públicos passam a contar como gasto com educação o valor empenhado (reservado) no ano, incluindo dívidas de anos anteriores ainda não pagas (restos a pagar).",
+   "Essas dívidas só contam se houver dinheiro depositado na conta do ente reservado para pagá-las.",
+   "Se parte dessas dívidas for cancelada ou perder validade no ano, esse valor é descontado do total gasto com educação.",
+   "O gasto deve ocorrer dentro do mesmo ano do orçamento, sem compensação em anos seguintes."
+  ],
+  "hoje": "Hoje cada Tribunal de Contas usa critério próprio para calcular o gasto mínimo com educação, por falta de lei federal unificando o cálculo.",
+  "segundo_o_autor": "Segundo a justificação, não existe lei federal que padronize o cálculo do mínimo de educação, ao contrário do que ocorre na saúde, e cada Tribunal de Contas usa critérios diferentes. O autor afirma que o projeto alinha o cálculo da educação ao modelo já usado na saúde, baseado em despesas empenhadas. Ele argumenta que isso evita punir gestores por atrasos de fornecedores fora de seu controle, citando como exemplo a pandemia de Covid-19.",
+  "depende_de": "O texto entra em vigor na data de publicação e não depende de regulamentação adicional.",
+  "gerado_em": "2026-12-08T04:54:17Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

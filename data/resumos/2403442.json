@@ -1,0 +1,48 @@
+{
+ "id": 2403442,
+ "titulo": "Muda regras de acordos judiciais do seguro habitacional de imóveis do Sistema Financeiro da Habitação",
+ "tldr": [
+  "A Caixa, que administra o fundo público responsável pelo seguro, passa a ter de oferecer acordos em ações judiciais, com valores de referência, e a depositar condenações quando a seguradora estiver falida.",
+  "Mutuários com imóveis financiados pelo Sistema Financeiro da Habitação, a Caixa Econômica Federal e seguradoras processadas.",
+  "A Câmara aprovou em 16/07/2025 um texto alternativo ao original; enviado ao Senado em 15/08/2025, onde aguarda análise."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T20:40:01Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2403442",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2358701",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 12.409, de 2011",
+  "Lei nº 13.105, de 2015"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "ab54654a4ee6ddf2",
+ "hash_tramitacao": "f0575dbbdc3fe7b8",
+ "tentativa": 2,
+ "entenda": {
+  "contexto": "O Seguro Habitacional do Sistema Financeiro da Habitação cobre morte, invalidez e danos físicos em imóveis financiados pelo sistema. Por lei, quem assume esse seguro é o Fundo de Compensação de Variações Salariais (FCVS), fundo federal administrado pela Caixa Econômica Federal.",
+  "na_pratica": [
+   "A Caixa, como administradora do fundo, passa a depositar em juízo o valor da condenação quando a seguradora processada estiver em liquidação ou falência.",
+   "A Caixa passa a ter de oferecer acordos em ações sobre esses imóveis, por exemplo quando o acordo custar menos que manter o processo ou o imóvel estiver interditado.",
+   "Nos acordos, casas recebem 65% do valor estimado da condenação e apartamentos recebem o valor de mercado de imóvel parecido na região, mais honorários e despesas do processo.",
+   "Terrenos de imóveis demolidos pela Caixa podem ser doados a programas como o Minha Casa Minha Vida, vendidos ou passados à União, sem cobrança de impostos na transferência."
+  ],
+  "hoje": "Hoje a lei autoriza o fundo a assumir os direitos e obrigações desse seguro e a cobrir quitação da dívida em caso de morte ou invalidez e danos físicos ao imóvel. Não prevê depósito em juízo nem regras para destinar terrenos.",
+  "segundo_o_autor": "Segundo a justificação, desde que o fundo assumiu o seguro, as seguradoras continuam sendo processadas e pagando despesas que deveriam sair do fundo, e as decisões judiciais costumam ser contrárias a ele. O autor afirma que dar força de lei a essas regras permite fechar acordos. Ele cita que as ações passaram de 11 mil para mais de 86 mil processos.",
+  "depende_de": "Entra em vigor na publicação; o uso dos terrenos segue diretrizes da União. A Câmara aprovou um texto substituto, que aguarda o Senado.",
+  "gerado_em": "2026-12-04T20:42:48Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

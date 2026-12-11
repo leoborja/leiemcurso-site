@@ -1,0 +1,49 @@
+{
+ "id": 2640557,
+ "titulo": "Cria cadastro nacional de pessoas condenadas por crimes violentos para checar reincidência",
+ "tldr": [
+  "Um módulo de acesso restrito no sistema nacional de dados de segurança pública reunirá condenações definitivas por crimes como homicídio, estupro e roubo armado. Os alertas do cadastro não poderão, sozinhos, justificar prisão.",
+  "Pessoas condenadas pelos crimes da lista, órgãos de segurança pública, o sistema de justiça e as administrações penitenciárias.",
+  "Recebido em 04/11/2026 pela Comissão de Segurança Pública e Combate ao Crime Organizado da Câmara. Aguarda a escolha de relator."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T19:50:55Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2640557",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3164311",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 13.675, de 2018",
+  "Decreto-Lei nº 2.848, de 1940",
+  "Lei nº 7.210, de 1984"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "b74ce3e2ee3f34d1",
+ "hash_tramitacao": "5b5acf57f7331ad5",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "O Sinesp é o sistema nacional que guarda e integra dados de segurança pública, presídios, armas, material genético, digitais e drogas. Ele faz parte do Sistema Único de Segurança Pública, que reúne polícias e órgãos da União, dos estados e dos municípios.",
+  "na_pratica": [
+   "O Sinesp passa a ter um cadastro de acesso restrito com as condenações definitivas por crimes violentos listados no texto, como homicídio, feminicídio, estupro, roubo com arma de fogo e tortura.",
+   "Autoridades que consultarem o cadastro devem confirmar a informação nos processos judiciais antes de usá-la, pois o alerta do cadastro é só informativo.",
+   "Nenhuma prisão, aumento de pena ou negativa de benefício pode se basear apenas em alerta automático ou informação não confirmada do cadastro.",
+   "Um regulamento poderá detalhar o funcionamento, mas não pode incluir crimes, dados, usuários ou finalidades além dos previstos no texto."
+  ],
+  "hoje": "Pela lei atual, depois de cumprida ou extinta a pena, a condenação não aparece em folha corrida, atestados ou certidões, salvo para processo por novo crime ou outros casos previstos em lei.",
+  "segundo_o_autor": "Segundo a justificação, condenados mudam de estado e cometem novos crimes em outros lugares, e a divisão das informações entre os estados dificulta achar procurados e verificar a reincidência. O autor afirma que o cadastro, montado dentro do Sinesp, integra os dados sem criar sistema paralelo. Segundo ele, o registro não gera reincidência automática, a decisão continua com o juiz, e fica proibido usar os dados para fins políticos, de emprego ou de crédito.",
+  "depende_de": "Entra em vigor 180 dias após a publicação; as despesas saem do orçamento dos órgãos responsáveis, conforme houver dinheiro disponível, e um regulamento pode detalhar a aplicação.",
+  "gerado_em": "2026-12-04T19:54:20Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "id": 2643800,
+ "titulo": "Cria programa para que presos com renda ou bens paguem parte dos custos da prisão",
+ "tldr": [
+  "Cada condenado preso terá um plano de ressarcimento, homologado por juiz, conforme sua renda e seus bens. Poderá ser descontado até 25% do salário do trabalho na prisão. A dívida restante continua a ser cobrada depois da pena.",
+  "Condenados que cumprem pena de prisão, a administração penitenciária e os juízes de execução penal.",
+  "Tramita junto (apensado) com o PL 2835/2022 e será votado pelo Plenário da Câmara. O texto foi encaminhado à publicação em 30/11/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T18:41:54Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2643800",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3172484",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 7.210, de 1984"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "31ae6a65bf54bb1d",
+ "hash_tramitacao": "7a06aec4c6dddf0c",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "A Lei de Execução Penal já diz que parte do salário do preso que trabalha pode ressarcir o Estado pelos gastos com ele. O projeto cria um programa federal para aplicar essa regra, com o dinheiro indo para o Fundo Penitenciário.",
+  "na_pratica": [
+   "A administração do presídio deve fazer, em até 90 dias do início da pena, um plano de ressarcimento para cada condenado, com base nos bens e na renda dele, aprovado por um juiz.",
+   "Presos que trabalham podem ter até 25% do salário líquido descontado para o ressarcimento, e quem tem bens pode pagar com os rendimentos deles.",
+   "A dívida que sobrar ao fim da pena continua podendo ser cobrada, e o dinheiro arrecadado vai só para o Fundo Penitenciário.",
+   "A administração do presídio pode consultar bases de dados públicas sobre o condenado sem ordem judicial; quem recusar o plano ou o trabalho sem motivo pode sofrer medidas administrativas."
+  ],
+  "hoje": "A lei prevê que parte do salário do preso ressarça o Estado, em proporção a ser fixada, depois da indenização à vítima, da ajuda à família e das pequenas despesas pessoais.",
+  "segundo_o_autor": "Segundo a justificação, a sociedade paga sozinha a manutenção dos presos, inclusive de condenados com muitos bens, empresas e aplicações, o que o autor diz não ser razoável. Ele afirma que a regra de ressarcimento já existe na lei, mas nunca foi aplicada por falta de regulamentação. Segundo ele, o programa organiza a cobrança conforme o que cada preso pode pagar e não cria pena nova.",
+  "depende_de": "Entra em vigor na data da publicação; o parcelamento ou a suspensão da dívida depois da pena depende de regulamento.",
+  "gerado_em": "2026-12-04T18:45:32Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

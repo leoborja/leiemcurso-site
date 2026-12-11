@@ -1,0 +1,43 @@
+{
+ "id": 2295138,
+ "titulo": "Cria código de georreferenciamento para propriedades rurais",
+ "tldr": [
+  "Altera a lei dos serviços postais para reconhecer o direito de ter um código de georreferenciamento que identifica e localiza propriedades rurais e agroindustriais no país.",
+  "Proprietários rurais e agroindustriais.",
+  "Enviada ao Senado Federal em 18/03/2026, após aprovação da redação final na Comissão de Constituição e Justiça da Câmara em 03/03/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T01:14:21Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2295138",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2060275",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "b0243665d7a4a345",
+ "hash_tramitacao": "e9f79f511add68b0",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O georreferenciamento é a localização exata de um imóvel por coordenadas, funcionando como um endereço digital para quem vive no campo.",
+  "na_pratica": [
+   "Proprietários rurais e agroindustriais passam a ter o direito de designar um código de georreferenciamento para identificar e localizar seu imóvel.",
+   "O funcionamento desse código fica definido em regulamentação posterior, que o texto não detalha."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a ausência de mapeamento de estradas e propriedades rurais dificulta o desenvolvimento econômico no campo. O autor cita como inspiração um programa do Estado de São Paulo que criou um \"CEP Rural\" para dar endereço digital a propriedades rurais, começando pela cidade de Itu. Ele afirma que o código facilitaria o acesso de moradores rurais a serviços como compras on-line.",
+  "depende_de": "Entra em vigor 90 dias após a publicação; o funcionamento do código depende de regulamentação posterior, não detalhada no texto.",
+  "gerado_em": "2026-12-08T01:14:21Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "id": 2357053,
+ "titulo": "Cria nova regra fiscal que limita o crescimento dos gastos federais e substitui o teto de gastos",
+ "tldr": [
+  "Os gastos de cada Poder passam a ter um limite corrigido pela inflação (IPCA) mais um crescimento real atrelado à alta da receita. A lei também prevê metas de resultado das contas públicas com margem de tolerância.",
+  "União: Poder Executivo, Judiciário, Legislativo, Ministério Público da União e Defensoria Pública da União.",
+  "Virou a Lei Complementar 200/2023, publicada em 31/08/2023 com vetos parciais. O Congresso derrubou o veto em 14/12/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T20:49:01Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2357053",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2260147",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei Complementar nº 101, de 2000",
+  "Lei nº 14.535, de 2023",
+  "Lei nº 14.436, de 2022"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "5105cf4a5052ae88",
+ "hash_tramitacao": "2a967a4b005e30cf",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "O regime fiscal são as regras que limitam quanto a União pode gastar a cada ano e fixam metas para o resultado das contas públicas federais. O texto substitui o antigo teto de gastos e vale para os três Poderes, o Ministério Público e a Defensoria.",
+  "na_pratica": [
+   "Cada Poder e órgão federal passa a ter um limite anual de gasto, a partir de 2024, corrigido pela inflação (IPCA) mais um crescimento real ligado ao crescimento da receita.",
+   "A Lei de Diretrizes Orçamentárias deve trazer metas anuais para o resultado das contas federais, com margem de tolerância, e mostrar o efeito na dívida pública em dez anos.",
+   "Ficam fora do limite gastos como repasses constitucionais a estados e municípios, créditos extraordinários e despesas de universidades federais pagas com receita própria.",
+   "Se o resultado das contas superar a meta, parte do excesso pode ampliar investimentos, limitada de 2025 a 2028 a R$ 25.000.000.000,00 corrigidos pelo IPCA."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a exposição de motivos, o novo regime garante que as despesas cresçam menos que a receita, para sustentar as contas no médio e longo prazo. O Poder Executivo afirma que as regras dão flexibilidade para diferentes ciclos econômicos e políticos. Segundo ele, a proposta também cria uma regra de transição para 2023 e revoga o antigo teto de gastos.",
+  "depende_de": "Os critérios de crescimento real da despesa dependem da Lei de Diretrizes Orçamentárias enviada no primeiro ano de cada legislatura; o texto recebido está cortado quanto à data de vigência.",
+  "gerado_em": "2026-12-04T20:52:24Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

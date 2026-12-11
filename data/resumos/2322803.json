@@ -1,0 +1,45 @@
+{
+ "id": 2322803,
+ "titulo": "Cria regras para armazenamento de energia conectado à rede elétrica nacional",
+ "tldr": [
+  "O texto cria definições e regras para quem instala sistemas de baterias ou outras tecnologias que armazenam energia elétrica e a devolvem depois à rede nacional, incluindo autorização, remuneração e penalidades.",
+  "Empresas e pessoas que instalam sistemas de armazenamento de energia conectados ao Sistema Interligado Nacional, e a Agência Nacional de Energia Elétrica.",
+  "Aguarda parecer na Comissão de Minas e Energia da Câmara; requerimento de audiência pública foi aprovado em 02/07/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:27:48Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2322803",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2168464",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "9bd44c831c785fd7",
+ "hash_tramitacao": "b8b2887a95122de3",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Sistema Interligado Nacional é a rede elétrica que conecta a maior parte do Brasil; fontes como solar e eólica geram energia de forma variável, e sistemas de armazenamento guardam essa energia para usar depois.",
+  "na_pratica": [
+   "Quem instalar sistema de armazenamento com potência acima de 5.000 quilowatts-pico precisa de autorização do poder concedente; abaixo disso, basta comunicar.",
+   "Quem injetar energia armazenada fora do horário definido pela Agência Nacional de Energia Elétrica paga multa fixada pela própria agência.",
+   "O sistema de armazenamento só pode ser ligado a fonte de energia renovável.",
+   "Donos de sistemas de armazenamento podem receber remuneração cumulativa por diferentes serviços prestados à rede, conforme regulamentação."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, fontes renováveis como solar e eólica geram energia conforme o clima, não conforme a demanda, o que dificulta equilibrar oferta e consumo na rede elétrica. O autor afirma que soluções tradicionais, como grandes hidrelétricas com reservatório ou usinas termelétricas, enfrentam resistência ou custo alto. Ele cita uma nota técnica da Agência Nacional de Energia Elétrica sobre a importância dos sistemas de armazenamento para inserir geração renovável em larga escala.",
+  "depende_de": "O texto entra em vigor na data de publicação; vários pontos, como critérios de autorização e remuneração, dependem de regulamentação.",
+  "gerado_em": "2026-12-08T03:27:48Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "id": 2313293,
+ "titulo": "Aumenta o valor máximo de imóveis com desconto de tributos para construtoras do programa habitacional",
+ "tldr": [
+  "O limite de valor da unidade habitacional que dá direito a pagar tributos reduzidos sobe de R$ 124.000,00 para R$ 153.180,59, mantendo a alíquota de 4% sobre a receita mensal da obra.",
+  "Empresas construtoras contratadas no Programa Minha Casa, Minha Vida ou Casa Verde e Amarela.",
+  "Aguarda designação de relator na Comissão de Desenvolvimento Urbano da Câmara dos Deputados desde 27/07/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:13:48Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2313293",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2127999",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 12.024, de 2009",
+  "Lei nº 13.970, de 2019"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "1118b941dd0de87a",
+ "hash_tramitacao": "bd3f1d1a72d57321",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A lei em vigor permite que construtoras de unidades habitacionais populares paguem um tributo único e reduzido sobre a receita da obra, em vez dos tributos normais, desde que o imóvel não passe de um valor máximo fixado em lei.",
+  "na_pratica": [
+   "Construtoras que constroem unidades habitacionais de até R$ 153.180,59 passam a poder optar pelo pagamento único de 4% da receita mensal da obra.",
+   "O benefício vale para obras no Programa Minha Casa, Minha Vida e no Programa Casa Verde e Amarela.",
+   "Construtoras com obras de valor acima desse teto não têm acesso a esse regime de pagamento único de tributos."
+  ],
+  "hoje": "A lei em vigor hoje fixa o teto em R$ 124.000,00 para o imóvel ter direito ao pagamento único de 4% sobre a receita mensal da obra, valor definido em 2019.",
+  "segundo_o_autor": "Segundo a justificação, o teto de valor do imóvel não é atualizado desde 2019, enquanto a inflação na construção civil, medida pelo índice da FGV, subiu nos anos seguintes. O autor afirma que, sem reajuste, o programa habitacional fica inviável, pois o custo de materiais e mão de obra aumentou. Ele cita que a atualização pelo índice de custo da construção civil resultaria no valor de R$ 153.180,59.",
+  "depende_de": "O texto diz que a nova regra vale a partir de 1º de janeiro de 2022, sem exigir regulamentação.",
+  "gerado_em": "2026-12-08T02:13:48Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

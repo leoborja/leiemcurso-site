@@ -1,0 +1,47 @@
+{
+ "id": 2328856,
+ "titulo": "Restringe planos de saúde de suspender tratamentos obtidos na Justiça fora do rol da ANS",
+ "tldr": [
+  "Quando um paciente obtiver, por decisão judicial ou administrativa, medicamento ou procedimento fora do rol da ANS, o plano só pode suspender esse acesso com pedido justificado do médico responsável e concordância do paciente.",
+  "Pacientes de planos de saúde que obtiveram medicamentos ou procedimentos fora do rol da ANS e as operadoras de planos de saúde.",
+  "Aguarda designação de relator na Comissão de Saúde da Câmara, após o relator anterior deixar a comissão em 20/09/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T04:33:07Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2328856",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2187583",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.656, de 1998"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "ec1f45ebfd8880ef",
+ "hash_tramitacao": "ef086f739df71a5e",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O rol de procedimentos da ANS lista o que os planos de saúde são obrigados a cobrir; a lei dos planos de saúde atribui à ANS a definição da amplitude dessa cobertura.",
+  "na_pratica": [
+   "Operadoras de planos de saúde só podem suspender medicamento ou procedimento fora do rol da ANS concedido por decisão judicial ou administrativa se o médico responsável pedir, de forma justificada.",
+   "A suspensão também depende da concordância do paciente ou de seu representante legal, além do pedido do médico."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o Superior Tribunal de Justiça decidiu que o rol de procedimentos da ANS é taxativo, e operadoras passaram a suspender tratamentos antes obtidos na Justiça ou por via administrativa. O autor afirma que isso afeta pessoas com deficiência, transtorno do espectro autista, doenças raras e câncer que precisam de tratamento fora do rol, e defende exigir pedido médico justificado e consentimento do paciente antes de suspender o acesso.",
+  "depende_de": "O texto entra em vigor na data de publicação e não depende de regulamentação adicional.",
+  "gerado_em": "2026-12-08T04:33:07Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "id": 1212491,
+ "titulo": "Permite recontagem física de votos em eleições após divulgação do resultado",
+ "tldr": [
+  "Órgãos nacionais de partidos políticos passam a poder pedir recontagem física e digital dos votos em até 48 horas após a divulgação oficial do resultado das eleições.",
+  "Órgãos nacionais de partidos políticos e a Justiça Eleitoral.",
+  "No Plenário da Câmara, pronta para pauta desde 09/05/2025, após aprovação de parecer na Comissão de Constituição e Justiça em 11/12/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T01:46:19Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=1212491",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1321880",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.504, de 1997"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "50e9a233fc7ac4be",
+ "hash_tramitacao": "476915b8431510a7",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "As eleições brasileiras usam urnas eletrônicas que gravam o voto digitalmente e geram um boletim de urna com o resultado da apuração de cada urna, conforme a Lei das Eleições.",
+  "na_pratica": [
+   "Órgãos nacionais de partidos políticos podem solicitar recontagem dos votos em até 48 horas após a divulgação oficial do resultado da eleição.",
+   "A recontagem solicitada deve ser feita tanto por meio físico quanto digital.",
+   "O sistema e a tecnologia das urnas devem impedir que erro de software cause alteração indetectável no resultado ou viole o sigilo do voto.",
+   "A Justiça Eleitoral tem seis anos, a partir da publicação da lei, para se adequar a essas regras."
+  ],
+  "hoje": "Hoje a lei prevê votação e totalização por sistema eletrônico, com registro digital do voto e boletim de urna, sem prever mecanismo de recontagem física dos votos.",
+  "segundo_o_autor": "Segundo a justificação, a declaração de inconstitucionalidade da exigência de voto impresso acentuou o debate sobre segurança e transparência nas eleições. O autor afirma que o sistema atual de votação eletrônica não permite recontagem física, o que reduz a transparência, e defende adotar o princípio da independência do software, usado em normas técnicas internacionais.",
+  "depende_de": "Entra em vigor na data de publicação, mas a Justiça Eleitoral tem prazo de seis anos para se adequar às novas regras.",
+  "gerado_em": "2026-12-08T01:46:19Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

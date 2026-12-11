@@ -1,0 +1,50 @@
+{
+ "id": 465170,
+ "titulo": "Cria o Banco de Desenvolvimento do Centro-Oeste",
+ "tldr": [
+  "Autoriza a criação de um banco público federal para administrar o Fundo Constitucional de Financiamento do Centro-Oeste e financiar a região, no lugar do Banco do Brasil.",
+  "Estados de Mato Grosso, Mato Grosso do Sul e Goiás, o Distrito Federal, e empresas e produtores que pedem crédito na região.",
+  "Pronta para pauta na Comissão de Integração Nacional, Desenvolvimento Regional e da Amazônia da Câmara dos Deputados desde 09/12/2024, com parecer pela aprovação com substitutivo; tramita com outro projeto apensado."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T01:20:27Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=465170",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=727816",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 7.827, de 1989",
+  "Lei nº 10.177, de 2001"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "f280b29d755ed8b8",
+ "hash_tramitacao": "1f63b4df39383df8",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Fundo Constitucional de Financiamento do Centro-Oeste é um fundo público federal que financia empresas e produtores da região com empréstimos; hoje o Banco do Brasil cuida dessa administração, segundo o texto em vigor.",
+  "na_pratica": [
+   "O Poder Executivo fica autorizado a criar o Banco de Desenvolvimento do Centro-Oeste, empresa pública com capital só da União.",
+   "O novo banco passa a administrar o Fundo Constitucional de Financiamento do Centro-Oeste, no lugar do Banco do Brasil.",
+   "O banco pode conceder financiamentos para investimento e custeio agropecuário e prestar serviços de análise de projetos na região.",
+   "O ingresso de empregados do banco deve ser feito por concurso público."
+  ],
+  "hoje": "Hoje o Banco do Brasil administra o Fundo Constitucional de Financiamento do Centro-Oeste, junto com instituições regionais para o Norte e o Nordeste.",
+  "segundo_o_autor": "",
+  "depende_de": "O texto entra em vigor em 1º de janeiro do exercício seguinte à promulgação; a instalação do banco depende de capitalização pela União.",
+  "gerado_em": "2026-12-08T01:20:27Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,51 @@
+{
+ "id": 1230386,
+ "titulo": "Cria sistema eleitoral majoritário por distrito para vereador em municípios grandes",
+ "tldr": [
+  "Em municípios com mais de 200.000 eleitores, a eleição de vereador deixa de ser proporcional e passa a ser majoritária, dividida em distritos, com um candidato por legenda por distrito.",
+  "Eleitores, candidatos a vereador e tribunais eleitorais de municípios com mais de 200.000 eleitores.",
+  "Aguarda nova designação de relator na Comissão de Constituição e Justiça da Câmara desde 10/02/2026, com outra proposição apensada; parecer já apresentado em 21/08/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T01:14:21Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=1230386",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1331030",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.504, de 1997",
+  "Lei nº 4.737, de 1965",
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "bc0d54a226e2bb2d",
+ "hash_tramitacao": "5f9e038b6ad0847a",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Hoje a eleição de vereadores segue o sistema proporcional em todos os municípios, pelo qual os votos de cada legenda somam cadeiras conforme sua votação total.",
+  "na_pratica": [
+   "Municípios com mais de 200.000 eleitores passam a eleger vereadores pelo sistema majoritário, dividido em distritos eleitorais.",
+   "O número de distritos é igual ao de vagas na Câmara Municipal, e cada legenda só pode registrar um candidato por distrito.",
+   "Os Tribunais Regionais Eleitorais definem os distritos, que não podem ter diferença de eleitores maior que 5% entre o mais e o menos populoso.",
+   "Cada vereador eleito tem um suplente, e, se o cargo ficar vago, há nova eleição no distrito."
+  ],
+  "hoje": "Hoje a eleição para vereador segue o sistema proporcional em todos os municípios, sem divisão em distritos eleitorais.",
+  "segundo_o_autor": "",
+  "depende_de": "Entra em vigor na data de publicação; o texto previa que, para valer nas eleições municipais de 2016, os distritos fossem regulamentados até prazo legal já ultrapassado.",
+  "gerado_em": "2026-12-08T01:14:21Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "id": 2054446,
+ "titulo": "Obriga sites de conteúdo adulto a verificar idade do usuário pelo CPF",
+ "tldr": [
+  "Sites com conteúdo impróprio para menores passam a ter de confirmar a maioridade do usuário com o CPF antes de liberar acesso. Celulares e computadores vendidos no país deveriam vir com aplicativo de bloqueio automático desse tipo de conteúdo.",
+  "Provedores de conteúdo na internet e fabricantes ou vendedores de celulares e computadores no país.",
+  "Tramita em conjunto com o PL 2390/2015 na Comissão de Comunicação da Câmara, com último andamento em 09/06/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:27:48Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2054446",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1411508",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.069, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "869f99672c05a8c9",
+ "hash_tramitacao": "bfd5ccd007486ade",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Estatuto da Criança e do Adolescente já proíbe publicações para o público infantil com certos conteúdos impróprios e prevê multa para quem descumprir essa regra.",
+  "na_pratica": [
+   "Sites com conteúdo impróprio a menores devem exigir CPF do usuário e confirmar a maioridade consultando a base de dados oficial do CPF.",
+   "O provedor fica proibido de usar essa informação de CPF para outra finalidade além de confirmar a idade.",
+   "Celulares e computadores vendidos no país devem vir com aplicativo que bloqueie automaticamente esse tipo de conteúdo até confirmar a idade do usuário.",
+   "Quem descumprir as novas obrigações paga multa de três a vinte salários de referência, dobrada em caso de reincidência, e pode ter o conteúdo excluído ou o equipamento apreendido."
+  ],
+  "hoje": "Hoje a lei pune o descumprimento das regras sobre publicações impróprias a menores com multa de três a vinte salários de referência, dobrada na reincidência; o projeto estende essa mesma pena às novas obrigações criadas.",
+  "segundo_o_autor": "Segundo a justificação, a internet se popularizou sem que os provedores controlassem o acesso de crianças a conteúdos impróprios, o que facilitaria ações de pessoas mal-intencionadas, inclusive crimes como a pedofilia. O autor afirma que a legislação atual não tem instrumentos para inibir essa veiculação indiscriminada. Ele propõe exigir CPF para controle de idade e aplicativo de bloqueio embarcado nos aparelhos como forma de resolver o problema.",
+  "depende_de": "O texto entra em vigor noventa dias após a publicação e prevê regulamentação futura para detalhar como a consulta ao CPF e o aplicativo de bloqueio devem funcionar.",
+  "gerado_em": "2026-12-08T03:27:48Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

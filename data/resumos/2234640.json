@@ -1,0 +1,48 @@
+{
+ "id": 2234640,
+ "titulo": "Limita a três meses o prazo para cobrar erro de medição de energia elétrica em baixa tensão",
+ "tldr": [
+  "Distribuidoras de energia só poderão cobrar valores faturados a menor por erro de medição em até três meses após o erro, exceto em casos de fraude ou furto de energia comprovados.",
+  "Consumidores de energia elétrica atendidos em baixa tensão e as concessionárias e permissionárias de distribuição.",
+  "Aguarda parecer na Comissão de Defesa do Consumidor da Câmara desde 21/08/2026, data em que novo relator foi designado."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:03:49Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2234640",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1848521",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.427, de 1996"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "8c7ca1b3d1d30e2d",
+ "hash_tramitacao": "f82528413444caae",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Lei das Concessões de Energia (Lei 9.427/1996) regula o funcionamento da ANEEL e das distribuidoras de energia. O texto cria uma regra específica sobre cobrança retroativa quando a distribuidora mede o consumo a menor.",
+  "na_pratica": [
+   "Distribuidoras de energia só podem cobrar valores faturados a menor em até três meses após o erro de medição.",
+   "Essa limitação de prazo não se aplica se ficar comprovado que o consumidor fraudou o medidor ou furtou energia elétrica.",
+   "Consumidores atendidos em baixa tensão, como residências e pequenos estabelecimentos, ficam protegidos de cobranças retroativas antigas."
+  ],
+  "hoje": "Hoje a regulação infralegal permite que distribuidoras cobrem erros de medição a menor com prazo retroativo de até 36 meses, segundo a justificação do projeto.",
+  "segundo_o_autor": "Segundo a justificação, consumidores recebem cobranças retroativas elevadas por suposto erro de medição, muitas vezes referentes a meses distantes, o que dificulta a contestação e pode desequilibrar as finanças das famílias. O autor afirma que a regulação atual permite prazo de até 36 meses para essas cobranças e propõe reduzi-lo para três meses, exceto em casos de fraude ou furto. Ele argumenta que a medida protege consumidores de práticas das distribuidoras que considera inadequadas.",
+  "depende_de": "O texto entra em vigor na data de publicação e não depende de regulamentação adicional.",
+  "gerado_em": "2026-12-08T02:03:49Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

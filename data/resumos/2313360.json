@@ -1,0 +1,45 @@
+{
+ "id": 2313360,
+ "titulo": "Garante acesso de pacientes a prontuário e exige digitalização em hospitais",
+ "tldr": [
+  "Cria regras para pacientes acessarem relatórios e prontuários médicos na transferência ou alta hospitalar e obriga hospitais a manter versão digital desses documentos.",
+  "Pacientes, seus representantes, hospitais da rede pública e privada.",
+  "Tramita em conjunto com outro projeto de lei no Plenário da Câmara, em regime de urgência, com último andamento em 04/12/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T01:26:25Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2313360",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2128201",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "c61c233073ee8e45",
+ "hash_tramitacao": "9ee9e986b2b34fb3",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O prontuário e o relatório médico registram o histórico de atendimento do paciente em um hospital, hoje regidos por normas específicas sobre guarda e acesso a esses documentos.",
+  "na_pratica": [
+   "Pacientes em transferência entre hospitais passam a ter direito a obter relatórios e prontuários para facilitar a mudança.",
+   "Hospitais devem instalar sistemas digitais e disponibilizar o histórico hospitalar em formato digital.",
+   "Na alta, o hospital deve entregar ao paciente um sumário com as informações do histórico hospitalar.",
+   "O paciente deve indicar, na entrada, um representante com acesso a seus documentos médicos."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, relatórios e prontuários muitas vezes não são entregues a tempo na transferência ou alta, trazendo transtornos a pacientes e familiares, sobretudo por serem documentos físicos. O autor afirma que a digitalização e a obrigatoriedade de entrega facilitam o acesso e unificam a base de dados entre hospitais públicos e privados.",
+  "depende_de": "O texto prevê linha de crédito especial para municípios informatizarem hospitais, a ser regulamentada por lei própria.",
+  "gerado_em": "2026-12-08T01:26:25Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

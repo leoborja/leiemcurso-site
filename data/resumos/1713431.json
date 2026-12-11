@@ -1,0 +1,48 @@
+{
+ "id": 1713431,
+ "titulo": "Cria plano nacional de redes elétricas inteligentes com troca de medidores",
+ "tldr": [
+  "Institui plano para troca de medidores eletromecânicos por eletrônicos inteligentes, permite venda de energia excedente de geração própria à concessionária e usa fundo setorial para financiar os projetos.",
+  "Concessionárias e permissionárias de distribuição de energia elétrica, e consumidores com micro ou minigeração própria de energia.",
+  "Aguardando deliberação de recurso contra tramitação conclusiva, na Mesa da Câmara dos Deputados. Último andamento em 20/06/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T01:46:20Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=1713431",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1383255",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 10.438, de 2002"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "f5c9c693b7f38cee",
+ "hash_tramitacao": "5b418459e09b77a3",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Conta de Desenvolvimento Energético é um fundo federal, pago pelos consumidores de energia na conta de luz, usado para financiar objetivos do setor elétrico definidos em lei.",
+  "na_pratica": [
+   "Concessionárias e permissionárias de distribuição devem substituir medidores eletromecânicos por eletrônicos inteligentes onde houver viabilidade técnica e econômica, em prazo definido no texto.",
+   "Consumidores com micro ou minigeração própria de energia podem vender o excedente gerado à concessionária, com preço definido em regulamento.",
+   "A Conta de Desenvolvimento Energético passa a financiar projetos desse plano, e os investimentos entram na base de cálculo da tarifa cobrada pelas concessionárias."
+  ],
+  "hoje": "A Conta de Desenvolvimento Energético hoje tem lista de finalidades definidas em lei, como universalizar o acesso à energia e subsidiar tarifas; o projeto acrescenta o financiamento do novo plano a essa lista.",
+  "segundo_o_autor": "Segundo a justificação, o autor afirma que redes elétricas inteligentes reduzem perdas, aumentam a confiabilidade do fornecimento e permitem mais geração solar e eólica, mas o Brasil ainda não adota essa tecnologia amplamente. Ele sustenta que a medida geraria empregos industriais e melhoraria a qualidade do serviço a custo menor para o consumidor, citando também a integração de veículos elétricos como benefício.",
+  "depende_de": "O Poder Executivo deve regulamentar as metas de substituição dos medidores e os critérios de uso dos recursos da Conta de Desenvolvimento Energético.",
+  "gerado_em": "2026-12-08T01:46:19Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}
