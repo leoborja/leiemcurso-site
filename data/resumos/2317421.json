@@ -1,0 +1,47 @@
+{
+ "id": 2317421,
+ "titulo": "Reconhece como válidos pedidos de exames médicos emitidos em meio digital",
+ "tldr": [
+  "Pedidos de exames diagnósticos complementares feitos em meio eletrônico ou digitalizado, com assinatura do médico, passam a valer sem necessidade de versão em papel.",
+  "Pacientes, médicos e laboratórios ou clínicas que realizam exames diagnósticos.",
+  "Aprovado pela Câmara dos Deputados, foi enviado ao Senado Federal em 23/05/2025 e aguarda apreciação por lá."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T01:14:21Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2317421",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2145612",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.989, de 2020"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "db6202ae1034aaa2",
+ "hash_tramitacao": "04fcadaa6384ce2a",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Uma lei de 2020 autorizou, durante a pandemia de covid-19, o uso da telemedicina e reconheceu a validade de receitas médicas emitidas em meio digital, com assinatura eletrônica do médico.",
+  "na_pratica": [
+   "Pedidos de exames diagnósticos complementares emitidos em suporte digital, com assinatura eletrônica ou digitalizada do médico, passam a ter validade legal.",
+   "Pacientes e laboratórios ficam dispensados de exigir a apresentação do pedido de exame em papel, além das receitas e atestados já cobertos pela lei."
+  ],
+  "hoje": "Hoje a lei já reconhece como válidas apenas as receitas médicas emitidas em meio digital, sem mencionar atestados médicos ou pedidos de exames diagnósticos complementares.",
+  "segundo_o_autor": "Segundo a justificação, a lei de 2020 já garante validade às receitas médicas digitais, mas não trata expressamente dos atestados e pedidos de exames complementares, como exames laboratoriais e de imagem. A autora afirma que essa omissão prejudica pacientes em momento de restrições de locomoção e aglomeração por risco de contágio pelo SARS-CoV-2. Ela argumenta que a omissão não foi intencional e precisa ser corrigida, já que o diagnóstico médico costuma depender desses exames antes da prescrição do tratamento.",
+  "depende_de": "O texto entra em vigor na data de sua publicação oficial.",
+  "gerado_em": "2026-12-08T01:14:21Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

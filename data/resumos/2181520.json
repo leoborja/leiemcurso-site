@@ -1,0 +1,49 @@
+{
+ "id": 2181520,
+ "titulo": "Cria banco nacional de mandados de busca e apreensão de adolescentes em conflito com a lei",
+ "tldr": [
+  "O Estatuto da Criança e do Adolescente passa a prever um registro nacional, mantido pelo Conselho Nacional de Justiça, dos mandados de busca e apreensão de adolescentes em conflito com a lei, permitindo que qualquer agente policial do país cumpra o mandado.",
+  "Adolescentes em conflito com a lei sujeitos a mandado de busca e apreensão, juízes, agentes policiais e o Conselho Nacional de Justiça.",
+  "Pronta para pauta na Comissão de Constituição e Justiça da Câmara. Retirada de pauta de ofício em 17/12/2025, por ausência do relator, após parecer pela aprovação com substitutivo em 01/07/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:04:16Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2181520",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1675946",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 8.069, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "e5a4e61139d7c77c",
+ "hash_tramitacao": "85d5629aa683dd2a",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Estatuto da Criança e do Adolescente trata da proteção a crianças e adolescentes; hoje não existe, no texto da lei, um cadastro nacional de mandados de busca e apreensão de adolescentes, como já existe para mandados de prisão de adultos.",
+  "na_pratica": [
+   "O juiz passa a ter de registrar imediatamente o mandado de busca e apreensão do adolescente em banco de dados do Conselho Nacional de Justiça.",
+   "Qualquer agente policial do país passa a poder cumprir o mandado registrado, mesmo fora da área de atuação do juiz que o expediu.",
+   "A apreensão deve ser comunicada de imediato ao juiz e ao promotor do local onde ocorreu, e o adolescente deve ser informado de seus direitos.",
+   "O juiz tem 24 horas, a partir da expedição do mandado, para enviar a informação ao sistema."
+  ],
+  "hoje": "O Código de Processo Penal já prevê cadastro nacional de mandados de prisão para adultos no Conselho Nacional de Justiça, mas o Estatuto da Criança e do Adolescente não tem regra equivalente para adolescentes.",
+  "segundo_o_autor": "Segundo a justificação, a falta de um cadastro nacional de mandados de busca e apreensão de adolescentes dificulta dar seguimento a ações judiciais contra adolescentes não localizados, prejudicando o sistema socioeducativo. O autor compara a situação com o cadastro já existente para mandados de prisão de adultos no Conselho Nacional de Justiça, que permite a qualquer juiz do país saber se há mandado contra alguém e cumpri-lo fora da comarca de origem.",
+  "depende_de": "Entra em vigor na data de publicação; o texto prevê que o Conselho Nacional de Justiça regulamentará o registro do mandado.",
+  "gerado_em": "2026-12-08T03:04:16Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

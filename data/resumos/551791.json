@@ -1,0 +1,48 @@
+{
+ "id": 551791,
+ "titulo": "Restringe cancelamento e reajuste de planos de saúde coletivos pelas operadoras",
+ "tldr": [
+  "Reajuste de contratos coletivos de planos de saúde passa a depender de aprovação prévia da ANS, e a rescisão unilateral só pode ocorrer por fraude ou atraso de pagamento acima de 60 dias nos últimos 12 meses, com aviso até o quinquagésimo dia de atraso.",
+  "Operadoras de planos de saúde e consumidores com contratos coletivos de planos de saúde.",
+  "Tramita em conjunto com o PL 7419/2006, aguardando definição de encaminhamento na Comissão de Constituição e Justiça e de Cidadania da Câmara desde 18/06/2026, em regime de urgência."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:13:48Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=551791",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1012509",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.656"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "6c60a457c8b0fb58",
+ "hash_tramitacao": "c1b39f6e630addfd",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Lei dos Planos de Saúde já proíbe, para contratos individuais, a suspensão ou rescisão unilateral fora dos casos de fraude ou atraso de pagamento acima de 60 dias, mas essa proteção hoje não vale para contratos coletivos.",
+  "na_pratica": [
+   "Operadoras de planos de saúde coletivos só podem suspender ou cancelar o contrato por fraude ou atraso de pagamento acima de 60 dias nos últimos 12 meses.",
+   "Para suspender ou cancelar por atraso, a operadora deve notificar o consumidor até o quinquagésimo dia de inadimplência.",
+   "Reajustes em contratos coletivos de planos de saúde passam a exigir aprovação prévia da ANS, assim como já ocorre para contratos individuais."
+  ],
+  "hoje": "Hoje a proibição de suspender ou cancelar o contrato fora dos casos de fraude ou atraso de pagamento, e a exigência de aprovação prévia da ANS para reajustes, valem só para contratos individuais e familiares, não para os coletivos.",
+  "segundo_o_autor": "Segundo a justificação, o autor cita dados do Instituto Brasileiro de Defesa do Consumidor segundo os quais só 25% dos planos novos são individuais, pois operadoras migraram para planos coletivos, que não têm as mesmas proteções. Ele afirma que isso gerou \"falsos planos coletivos\" porque a ANS não precisa aprovar reajustes nem há proibição clara de cancelamento nesses contratos.",
+  "depende_de": "O texto entra em vigor no dia 1º de janeiro do ano seguinte ao de sua sanção.",
+  "gerado_em": "2026-12-08T02:13:48Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

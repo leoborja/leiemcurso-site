@@ -1,0 +1,49 @@
+{
+ "id": 2644883,
+ "titulo": "Permite descontar a inflação no cálculo do imposto sobre lucro na venda de bens",
+ "tldr": [
+  "Hoje a lei proíbe corrigir o valor de compra pela inflação desde 1996. Com a mudança, esse valor passa a ser corrigido pelo IPCA, e só o ganho acima da inflação paga imposto. Também cria opção de atualizar bens a valor de mercado.",
+  "Pessoas físicas e empresas que não são tributadas pelo lucro real e vendem bens, como imóveis e participações em empresas.",
+  "Desde 30/11/2026 está na Comissão de Finanças e Tributação da Câmara, que ainda não escolheu relator."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T18:36:43Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2644883",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3175703",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 7.713, de 1988",
+  "Lei nº 9.249, de 1995",
+  "Lei nº 5.172, de 1966"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "2fd79f1b4c68af77",
+ "hash_tramitacao": "fe562cc03deb09ad",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "Quem vende um bem, como imóvel ou participação em empresa, por mais do que pagou, paga imposto de renda sobre o lucro, chamado ganho de capital.",
+  "na_pratica": [
+   "Pessoas físicas e empresas fora do lucro real passam a corrigir pelo IPCA o valor pago pelo bem, do mês da compra até a venda, antes de calcular o lucro tributável.",
+   "A correção vale também para reformas, compras parceladas, bens herdados ou doados, permutas e venda de cotas de empresas.",
+   "Se, após a correção, o resultado da venda for negativo, considera-se que não houve lucro tributável.",
+   "O contribuinte pode escolher, bem a bem, entre a correção pelo IPCA e os redutores que já existem para imóveis, usando o mais vantajoso."
+  ],
+  "hoje": "Hoje o valor pago por bens comprados depois de 1995 não recebe nenhuma correção pela inflação no cálculo do lucro na venda; bens anteriores só são corrigidos até o fim de 1995.",
+  "segundo_o_autor": "Segundo a justificação, o imposto hoje incide sobre lucro que é só inflação, e não ganho real. O autor cita que a variação acumulada do IPCA entre janeiro de 1996 e julho de 2026 é de 515,5%. Ele afirma que corrigir o custo pela inflação faz o imposto atingir só o ganho real e que os redutores atuais compensam pouco e valem apenas para imóveis de pessoas físicas. Segundo ele, decisões do Supremo exigem aumento real de patrimônio para cobrar imposto de renda.",
+  "depende_de": "A correção vale para vendas a partir de 1º de janeiro do ano seguinte à publicação; o regime opcional de atualização a valor de mercado vale já na publicação.",
+  "gerado_em": "2026-12-04T18:40:14Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

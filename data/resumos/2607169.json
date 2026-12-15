@@ -1,0 +1,45 @@
+{
+ "id": 2607169,
+ "titulo": "Muda cálculo da tarifa de água em condomínios e hotéis com hidrômetro único",
+ "tldr": [
+  "A tarifa de água e esgoto de cada unidade em condomínios e hospedagens com medidor único passaria a ser o consumo total dividido pelo número de unidades, proibindo cobrança por consumo mínimo multiplicado.",
+  "Moradores de condomínios e hóspedes ou proprietários de empreendimentos de hospedagem com hidrômetro único.",
+  "Ficou prejudicado em 08/07/2026, após aprovação em Plenário do substitutivo ao PL 1845/2025, ao qual estava apensado."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-05T00:32:02Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2607169",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3093252",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 11.445, de 2007"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "0292303f0509065c",
+ "hash_tramitacao": "4586967f06a0a3ff",
+ "tentativa": 2,
+ "entenda": {
+  "contexto": "A Lei 11.445/2007 define as regras nacionais para os serviços de saneamento básico, incluindo como as tarifas de água e esgoto podem ser calculadas pelas prestadoras do serviço.",
+  "na_pratica": [
+   "Condomínios com várias unidades e hotéis atendidos por um único hidrômetro passam a ter a tarifa de água e esgoto calculada dividindo o consumo total medido pelo número de unidades existentes.",
+   "Prestadoras de saneamento ficam proibidas de cobrar desses condomínios e hotéis uma tarifa baseada em quantidade mínima de consumo multiplicada pelo número de unidades."
+  ],
+  "hoje": "Hoje a lei permite que a tarifa leve em conta uma quantidade mínima de consumo por unidade, e decisão do STJ (Tema 414/REsp 1.937.887) passou a admitir cobrar tarifa mínima multiplicada pelo número de unidades, mesmo com medidor único.",
+  "segundo_o_autor": "Segundo a justificação, decisão do STJ passou a permitir que condomínios e hotéis com hidrômetro único sejam cobrados por tarifa mínima multiplicada pelo número de unidades, mesmo sem relação com o consumo real medido. O autor afirma que isso rompe a proporcionalidade entre cobrança e consumo efetivo, citando que hotéis no Rio Grande do Sul relataram faturas calculadas pelo número de quartos, não pelo consumo de água, gerando aumento de custos para o setor de hospedagem.",
+  "depende_de": "O texto diz que a lei entra em vigor na data de sua publicação.",
+  "gerado_em": "2026-12-05T00:38:26Z",
+  "versao": "2026-12-04.3",
+  "modelo": "sonnet"
+ }
+}

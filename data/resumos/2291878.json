@@ -1,0 +1,44 @@
+{
+ "id": 2291878,
+ "titulo": "Suspende prazos de bolsas e prestação de contas do CNPq quando a plataforma de dados falhar",
+ "tldr": [
+  "Se o CNPq tiver problema técnico temporário em suas plataformas de dados acadêmicos (como o Lattes), os prazos de ações de fomento, incluindo prestação de contas, ficam suspensos até os dados voltarem.",
+  "Pesquisadores que recebem bolsas do CNPq e participam de processos seletivos do órgão.",
+  "Aguarda parecer na Comissão de Educação da Câmara desde 04/09/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T04:33:07Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2291878",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2049107",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "cbc42712a1ea887c",
+ "hash_tramitacao": "cdc040828bda4495",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O CNPq é o órgão federal que concede bolsas de pesquisa e usa plataformas online, como o Lattes, para gerir dados de pesquisadores e processos de fomento.",
+  "na_pratica": [
+   "Pesquisadores continuam recebendo bolsas normalmente mesmo se a plataforma do CNPq ficar fora do ar.",
+   "O prazo para prestar contas é prorrogado por no mínimo 5 dias úteis após os dados voltarem a funcionar.",
+   "Pesquisadores em processo seletivo prejudicados pela falta de dados podem ter o CNPq solicitando prorrogação do prazo de entrega de informações."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, as plataformas do CNPq, como o Lattes, concentram dados de toda a comunidade acadêmica brasileira, usados para fomento, prestação de contas e seleções. O autor afirma que uma indisponibilidade temporária desses dados pode causar prejuízos à pesquisa e aos pesquisadores. Por isso, propõe garantir que ninguém seja penalizado por falha do sistema até ele ser restabelecido.",
+  "depende_de": "O texto entra em vigor na data de publicação e não trata de gasto público adicional.",
+  "gerado_em": "2026-12-08T04:33:07Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "id": 497008,
+ "titulo": "Define que o ISS sobre serviços de cartão de crédito e débito é cobrado onde está a máquina de venda",
+ "tldr": [
+  "O imposto sobre serviços (ISS) cobrado nas operações com cartão de crédito e débito passa a ser devido no município onde está instalada a máquina (POS) usada na compra, e não mais no município da administradora do cartão.",
+  "Municípios, administradoras de cartão de crédito e débito e estabelecimentos comerciais que vendem com uso de máquina de cartão.",
+  "Foi declarada prejudicada pela Comissão de Finanças e Tributação da Câmara em 24/04/2025 e devolvida à Comissão de Constituição e Justiça."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:35:01Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=497008",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=855729",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei Complementar nº 116, de 2003"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "ff3772116f162ebd",
+ "hash_tramitacao": "a4d5ac37791d73be",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O ISS é um imposto municipal cobrado sobre serviços, incluindo os relacionados a cartão de crédito e débito; a lei em vigor define, para a maioria dos serviços, o município do prestador como local de cobrança.",
+  "na_pratica": [
+   "Em compras presenciais pagas com cartão, o ISS sobre os serviços de cartão passa a ser recolhido no município onde está a máquina (POS) usada na venda.",
+   "Municípios onde ocorrem as vendas passam a ter direito à arrecadação desse imposto, em vez de municípios onde ficam sediadas as administradoras de cartão."
+  ],
+  "hoje": "Hoje a lei em vigor determina que o ISS é devido, em regra, no município onde está o estabelecimento que presta o serviço, e não lista exceção para os serviços de cartão de crédito e débito.",
+  "segundo_o_autor": "Segundo a justificação, há dúvidas há quase oito anos sobre qual município tem direito de cobrar o ISS sobre serviços de cartão, e a prática atual concentra a arrecadação em poucos municípios das regiões mais ricas do país. O autor afirma que cobrar o imposto no município onde está o terminal de vendas corrigiria essa distorição e beneficiaria milhares de municípios.",
+  "depende_de": "Entra em vigor na data de publicação, com efeitos a partir do primeiro dia do exercício financeiro seguinte.",
+  "gerado_em": "2026-12-08T03:35:01Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

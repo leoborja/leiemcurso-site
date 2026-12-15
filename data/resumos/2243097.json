@@ -1,0 +1,51 @@
+{
+ "id": 2243097,
+ "titulo": "Permite requisitar hospitais e planos de saúde em estado de defesa ou sítio",
+ "tldr": [
+  "O Poder Executivo passa a poder requisitar instalações, pessoal, bens e serviços de saúde em calamidades, mas só após decretado estado de defesa ou de sítio, com indenização; e cria regras para proteger idosos nos planos de saúde.",
+  "Hospitais, empresas e profissionais de saúde, operadoras de planos de saúde, beneficiários idosos e seus dependentes.",
+  "Aguarda designação de relator na Comissão de Saúde da Câmara desde 18/03/2026, após a relatora anterior deixar a comissão; parecer anterior havia sido pela aprovação, com substitutivo."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:46:51Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2243097",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1873423",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.656",
+  "Constituição Federal",
+  "Lei nº 8.080"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "e3013f61604c7f09",
+ "hash_tramitacao": "21c3e5f93559f267",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A lei do SUS permite, hoje, requisitar bens e serviços privados de saúde em situações de calamidade, com indenização; a lei dos planos de saúde regula como as operadoras podem reajustar valores por faixa de idade.",
+  "na_pratica": [
+   "O Poder Executivo passa a poder requisitar instalações, pessoal, bens e serviços de saúde privados em calamidade, epidemia ou guerra, mas só após decretado estado de defesa ou de sítio pelo presidente.",
+   "Dirigentes afastados de estabelecimentos requisitados passam a ter direito a remuneração igual à paga aos interventores.",
+   "Fica vedado reajuste de plano de saúde por faixa etária para quem tem mais de 60 anos e participa do plano há mais de dez anos.",
+   "Planos de saúde de idosos só podem ser cancelados por inadimplência superior a 90 dias consecutivos, e a operadora que cancelar deve garantir continuidade do plano com outra operadora."
+  ],
+  "hoje": "A lei do SUS já permite a requisição de bens e serviços privados de saúde em calamidade, epidemia ou guerra, com indenização; o projeto condiciona isso à decretação de estado de defesa ou de sítio.",
+  "segundo_o_autor": "Segundo a justificação, a pandemia de covid-19 expôs a falta de previsão legal clara para requisições emergenciais de saúde, hoje feitas por atos do Poder Executivo frequentemente questionados na Justiça. O autor afirma que normatizar essas requisições e proteger idosos nos planos de saúde evitaria o afastamento compulsório de idosos de seus planos, visto hoje no país.",
+  "depende_de": "A requisição de bens e serviços de saúde só pode ocorrer após o presidente decretar estado de defesa ou de sítio; a lei entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-08T02:46:50Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

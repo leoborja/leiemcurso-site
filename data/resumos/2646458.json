@@ -1,0 +1,47 @@
+{
+ "id": 2646458,
+ "titulo": "Cria regras simplificadas para kits solares de baixa potência ligados na tomada de residências",
+ "tldr": [
+  "O morador poderá instalar painéis solares certificados de até 800 VA em varandas e sacadas, com registro simplificado. A distribuidora não poderá fazer certas exigências, e a venda de kits sem certificação é proibida.",
+  "Consumidores residenciais, fabricantes e vendedores de equipamentos solares, distribuidoras de energia, a Aneel e o Inmetro.",
+  "Aguarda escolha de relator na Comissão de Indústria, Comércio e Serviços da Câmara, onde chegou em 26/11/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T18:52:59Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2646458",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3180406",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 14.300, de 2022"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "4dd6a7afddf073e0",
+ "hash_tramitacao": "1e84cdb09525fff9",
+ "tentativa": 2,
+ "entenda": {
+  "contexto": "A geração distribuída é a produção de energia pelo próprio consumidor, como painéis solares em casa. Uma lei de 2022 regula esse sistema e a compensação na conta de luz; a Aneel, agência federal, define as regras.",
+  "na_pratica": [
+   "Moradores podem instalar kits solares pequenos, ligados na tomada, em varandas, sacadas, terraços, jardins ou coberturas, com até 800 VA de potência por residência.",
+   "O próprio consumidor pode fazer a instalação se o kit for certificado e não exigir mudança no quadro elétrico ou na entrada de energia.",
+   "Lojas ficam proibidas de vender esses kits sem certificação do Inmetro e da Aneel, e o fabricante deve fornecer manual em linguagem clara.",
+   "A distribuidora de energia fica proibida de fazer certas exigências para a conexão desses kits."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, um painel solar residencial pequeno não deve ser tratado como uma usina de maior porte. O autor se inspira nas usinas solares de varanda da Alemanha, que segundo ele adotou o limite de 800 VA em 2024, sem copiar a lei alemã. Segundo ele, regras proporcionais ao risco reduzem custos e burocracia e mantêm a segurança da rede.",
+  "depende_de": "Entra em vigor 180 dias após a publicação; a Aneel e o Poder Executivo têm 180 dias para regulamentar.",
+  "gerado_em": "2026-12-04T18:56:27Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

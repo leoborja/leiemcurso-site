@@ -1,0 +1,47 @@
+{
+ "id": 2279186,
+ "titulo": "Cria regime para atualizar o valor de bens e regularizar bens não declarados à Receita",
+ "tldr": [
+  "Pessoas e empresas podem atualizar o valor de imóveis e veículos pagando imposto com alíquota fixa sobre a diferença, ou declarar bens omitidos pagando imposto e multa. A lei também muda impostos sobre empréstimo de ações.",
+  "Pessoas físicas e empresas com imóveis, veículos ou bens não declarados, investidores do mercado financeiro, pescadores artesanais e estudantes do ensino médio público.",
+  "Virou a Lei 15.265 em 21/11/2025. A Câmara aprovou mudanças em 29/10/2025, e o texto voltou ao Senado antes de ir à sanção."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-14T23:31:11Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2279186",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1997864",
+ "inteiro_teor": "cortado",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/L15265.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "bc2e8c52c227d86b",
+ "hash_tramitacao": "8b1d126044c59e4e",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Imposto de Renda registra os bens pelo valor de compra. Quando um bem é vendido, o imposto é cobrado sobre o lucro, que é a diferença entre o preço de venda e esse valor. Quem administra o imposto é a Receita Federal.",
+  "na_pratica": [
+   "Pessoas físicas podem atualizar o valor de imóveis e veículos comprados até 31/12/2024 pagando 4% de imposto sobre a diferença. Empresas pagam 4,8% de IRPJ e 3,2% de CSLL.",
+   "Quem vender o bem atualizado em até 5 anos, no caso de imóvel, ou 2 anos, no caso de veículo, perde o benefício.",
+   "Quem regularizar bens não declarados paga o imposto mais multa de 100%. Se pagar tudo antes de condenação criminal e o bem tiver origem lícita, deixa de responder por certos crimes.",
+   "A adesão deve ser feita em até 90 dias da publicação. A lei também muda regras do seguro-defeso dos pescadores e do incentivo pago a alunos do ensino médio."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a lei não permite atualizar o valor de um imóvel pelo preço de mercado, e a declaração fica distante do patrimônio real. O autor afirma que isso dificulta, por exemplo, conseguir crédito e faz o imposto na venda incidir também sobre a inflação. Ele diz que a cobrança de uma taxa baixa faria muitos aderirem e aumentaria a arrecadação. O projeto original previa alíquota de 1,5%, e não de 4%.",
+  "depende_de": "Vale desde a publicação, mas as regras sobre empréstimo de ações e hedge produzem efeitos só a partir de 1º/01/2026. A Receita Federal regulamenta a maior parte da lei.",
+  "gerado_em": "2026-12-14T23:31:11Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

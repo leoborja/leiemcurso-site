@@ -1,0 +1,47 @@
+{
+ "id": 2349099,
+ "titulo": "Cria o Programa Renda Básica Energética e muda leis do setor elétrico",
+ "tldr": [
+  "O texto aprovado na Câmara cria o Programa Renda Básica Energética e altera leis do setor elétrico, entre elas a de geração própria de energia. A versão original previa painéis solares para famílias de baixa renda.",
+  "Famílias de baixa renda inscritas no Cadastro Único ou com membro que recebe o BPC, e distribuidoras de energia elétrica.",
+  "Aprovado pelo Plenário da Câmara em 07/05/2024, na forma de texto substitutivo. Foi enviado ao Senado em 15/05/2024 e aguarda análise lá."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T20:58:53Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2349099",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2236558",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 14.300, de 2022"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "85cc5cdf04ed2896",
+ "hash_tramitacao": "03238f5d33b161f1",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "A Tarifa Social de Energia Elétrica é um desconto na conta de luz para famílias de baixa renda do Cadastro Único ou com alguém que recebe o BPC. O Programa de Energia Renovável Social, criado em lei de 2022, financia placas solares para consumidores de baixa renda.",
+  "na_pratica": [
+   "Famílias de baixa renda do Cadastro Único ou com beneficiário do BPC passam a ter direito à compra e à instalação de placas solares em casa, quando a moradia permitir.",
+   "O dinheiro para as placas sai do Programa de Energia Renovável Social; o regulamento define como cada projeto é pago.",
+   "Casas que recebem placas solares instaladas deixam de ter o desconto da Tarifa Social na conta de luz.",
+   "Essas famílias passam a poder vender a energia que geram e não consomem, na forma do regulamento."
+  ],
+  "hoje": "Hoje a lei da geração própria de energia trata a energia que sobra como crédito para abater contas futuras, que vence em 60 meses, e não prevê a venda desse excedente.",
+  "segundo_o_autor": "Segundo a justificação, o desconto da Tarifa Social não basta para que famílias de baixa renda paguem a conta de luz. O autor afirma que instalar placas solares nessas casas, com dinheiro do programa social de energia renovável, reduz o custo da energia. Ele cita uma projeção de economia de R$ 817 milhões para esses consumidores ao longo de 25 anos.",
+  "depende_de": "Entra em vigor na publicação, mas o custeio e a venda do excedente dependem de regulamento; o dinheiro vem do Programa de Energia Renovável Social.",
+  "gerado_em": "2026-12-04T21:02:30Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

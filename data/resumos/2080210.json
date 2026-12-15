@@ -1,0 +1,50 @@
+{
+ "id": 2080210,
+ "titulo": "Reduz gradualmente o limite de consumo para empresas poderem escolher livremente o fornecedor de energia",
+ "tldr": [
+  "O limite mínimo de consumo de energia para contratar fornecedor livremente cairia 750 kW por ano, até acabar a restrição. Também reduz o prazo para o consumidor voltar ao mercado regulado, de cinco anos para um ano.",
+  "Consumidores de energia elétrica com carga alta, distribuidoras e comercializadoras de energia.",
+  "Tramita em conjunto com o PL 2987/2015 na Comissão de Constituição e Justiça e de Cidadania da Câmara; último andamento em 24/11/2025, com relator designado para a proposição principal."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:10:59Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2080210",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1445266",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.074, de 1995",
+  "Lei nº 9.427, de 1996"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "9d0611e814522de8",
+ "hash_tramitacao": "fc3f0920808c482c",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Parte dos consumidores de energia elétrica pode hoje escolher livremente de quem comprar energia, no chamado mercado livre; o acesso depende de limites mínimos de consumo (carga) fixados em lei.",
+  "na_pratica": [
+   "O limite mínimo de carga para entrar no mercado livre de energia cairia 750 kW no início de cada ano, até ser eliminado.",
+   "Consumidores sem contrato por tempo determinado só poderiam exercer essa opção um ano após avisar formalmente a distribuidora.",
+   "Quem optar pelo mercado livre poderia voltar ao mercado regulado avisando a distribuidora com um ano de antecedência, em vez do prazo atual.",
+   "Distribuidoras poderiam vender a energia equivalente ao consumo dos clientes que migrarem para o mercado livre."
+  ],
+  "hoje": "Hoje a lei permite o mercado livre a consumidores com carga de 3.000 kW ou mais (ou 500 kW em alguns casos); contratos sem prazo definido exigem um ano de aviso prévio, e o retorno ao mercado regulado exige aviso de cinco anos.",
+  "segundo_o_autor": "Segundo a justificação, o mercado livre de energia traz previsibilidade de custos e reduz preços pela competição entre fornecedores, beneficiando cerca de um quarto do volume de energia hoje comercializado. O autor afirma que os limites atuais de carga impedem a maioria dos consumidores de acessar esses benefícios e propõe reduzi-los progressivamente ao longo de quatro anos. Ele também defende reduzir o prazo de retorno ao mercado regulado, hoje de cinco anos, para um ano.",
+  "depende_de": "A lei entraria em vigor na data de publicação, sem prazo adicional previsto.",
+  "gerado_em": "2026-12-08T03:10:59Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

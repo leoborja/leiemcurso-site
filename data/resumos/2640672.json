@@ -1,0 +1,49 @@
+{
+ "id": 2640672,
+ "titulo": "Cria procedimento rápido para corrigir dados públicos de quem é confundido com investigado por ter mesmo nome",
+ "tldr": [
+  "Quem for prejudicado por ter o mesmo nome de um investigado ou condenado pode pedir correção a órgãos federais. O órgão analisa em 5 dias úteis, corrige em até 10 dias úteis e avisa os outros órgãos que receberam o dado.",
+  "Cidadãos prejudicados por ter o mesmo nome de investigados ou condenados e órgãos da administração pública federal.",
+  "Desde 05/11/2026 aguarda a escolha de relator na Comissão de Constituição e Justiça e de Cidadania."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T19:46:33Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2640672",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3164426",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.709",
+  "Lei nº 8.112",
+  "Lei nº 9.784"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "c78389d490b08528",
+ "hash_tramitacao": "675185e7cfc60286",
+ "tentativa": 2,
+ "entenda": {
+  "contexto": "Homonímia é quando duas pessoas têm o mesmo nome ou nomes muito parecidos. O texto trata de cadastros e bancos de dados guardados por órgãos federais.",
+  "na_pratica": [
+   "Quem comprovar prejuízo ou risco de prejuízo por ser confundido com investigado ou condenado pode pedir, com documentos, correção prioritária ao órgão federal que guarda o dado.",
+   "O órgão tem até cinco dias úteis para analisar o pedido e, se ele parecer fundamentado, até dez dias úteis para corrigir o dado ou desfazer a ligação errada.",
+   "Depois da correção, o órgão deve avisar o cidadão e, em até cinco dias úteis, os outros órgãos que receberam o dado errado, para que também o atualizem.",
+   "O servidor que perder esses prazos sem justificativa fica sujeito a punições administrativas e por improbidade, e o Estado pode ter de indenizar."
+  ],
+  "hoje": "Pela lei de proteção de dados, a pessoa já pode pedir a correção de dados errados e o responsável deve avisar a quem repassou os dados. Os prazos ficam para regulamento.",
+  "segundo_o_autor": "Segundo a justificação, não existe um procedimento rápido para corrigir casos em que pessoas inocentes são ligadas a crimes por causa do nome, e elas sofrem constrangimento e ameaças enquanto esperam. O autor cita o caso de um ex-atleta do Rio de Janeiro que foi confundido com um suspeito de estupro coletivo e recebeu ameaças de morte. Segundo ele, prazos definidos e a obrigação de avisar outros órgãos impedem que o erro se espalhe e reduzem processos na Justiça.",
+  "depende_de": "Entra em vigor na data da publicação; o Poder Executivo tem noventa dias para regulamentar a lei.",
+  "gerado_em": "2026-12-04T19:49:32Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "id": 2622489,
+ "titulo": "Permite que outra pessoa retire remédios do SUS em nome do paciente sem procuração",
+ "tldr": [
+  "Para retirar o remédio, basta levar a receita, física ou eletrônica, e os documentos do paciente e de quem retira, sem procuração nem firma reconhecida. Não vale para remédios controlados nem para uso em hospital.",
+  "Pacientes do SUS, seus familiares e cuidadores, e as farmácias e unidades de saúde públicas.",
+  "Recebido pela Comissão de Saúde em 13/11/2026, aguarda escolha de relator."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T19:31:02Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2622489",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3124996",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "3e0a8a81692c7e0f",
+ "hash_tramitacao": "dc543158661aaad3",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "A assistência farmacêutica do SUS fornece remédios de graça aos pacientes em unidades de saúde e farmácias públicas, organizadas por União, estados e municípios.",
+  "na_pratica": [
+   "Familiares ou outras pessoas podem retirar remédios do SUS em nome do paciente apresentando a receita, física ou eletrônica, e documento de identidade do paciente e de quem retira.",
+   "Unidades de saúde e farmácias públicas ficam proibidas de exigir procuração ou firma reconhecida nesses casos, mas podem adotar controles extras justificados para remédios de maior risco ou valor.",
+   "A receita eletrônica passa a valer como a de papel, e a farmácia pode verificar sua autenticidade por sistema, código ou assinatura eletrônica.",
+   "A farmácia deve registrar nome e documento do paciente e de quem retirou, a data e o profissional responsável; ficam de fora hospitais, urgências e remédios de controle especial."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, em muitos lugares são exigidas procurações, firma reconhecida e autorizações repetidas para que familiares ou cuidadores retirem remédios, o que interrompe tratamentos. O autor afirma que o texto cria um padrão nacional mínimo, sem mexer no controle sanitário, e mantém o registro de quem retirou. Ele argumenta que, se a telemedicina já é permitida por lei, a receita eletrônica também deve ser aceita na farmácia.",
+  "depende_de": "Entra em vigor 90 dias depois de publicada; o Poder Executivo pode regulamentar no que couber.",
+  "gerado_em": "2026-12-04T19:35:06Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

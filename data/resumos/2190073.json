@@ -1,0 +1,45 @@
+{
+ "id": 2190073,
+ "titulo": "Cria regras e registro obrigatório para institutos que fazem pesquisas eleitorais",
+ "tldr": [
+  "Empresas que fazem pesquisas de opinião sobre eleições passam a precisar de registro no Tribunal Superior Eleitoral, com regras detalhadas sobre divulgação, metodologia e penalidades por fraude.",
+  "Institutos de pesquisa, estatísticos responsáveis, candidatos e o Tribunal Superior Eleitoral.",
+  "Aguarda designação de relator na Comissão de Constituição e Justiça da Câmara, após dois relatores anteriores deixarem o cargo sem apresentar parecer; última apensação em 13/03/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:46:51Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2190073",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1702582",
+ "inteiro_teor": "cortado",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "15281d22872c7d6b",
+ "hash_tramitacao": "35ac59fa17aee1db",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O texto trata das pesquisas de opinião que medem intenção de voto em eleições, hoje reguladas em parte pela Lei das Eleições. Essas pesquisas são feitas por empresas privadas contratadas para coletar e divulgar dados sobre preferência dos eleitores.",
+  "na_pratica": [
+   "Empresas que fazem pesquisas eleitorais passam a precisar de registro prévio no Tribunal Superior Eleitoral como instituto de pesquisa.",
+   "Cada pesquisa eleitoral deve ser registrada no Tribunal Superior Eleitoral com pelo menos 5 dias de antecedência, informando metodologia, contratante e valor pago.",
+   "É proibido contratar empresa não registrada como instituto de pesquisa para fazer pesquisa eleitoral.",
+   "Quem divulgar pesquisa fraudulenta ou fora das regras fica impedido de atuar como instituto de pesquisa por pelo menos 8 anos."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a Lei das Eleições já trata de pesquisas eleitorais, mas o autor afirma que ainda falta clareza e previsibilidade nas regras sobre o tema. Ele sustenta que o projeto cria exigências para o funcionamento de institutos de pesquisa e regras sobre divulgação de resultados e acesso aos dados, com o objetivo de evitar manipulação da vontade dos eleitores e ampliar a confiança nas pesquisas.",
+  "depende_de": "O próprio Tribunal Superior Eleitoral regulamentará as regras de padronização das pesquisas eleitorais previstas no texto.",
+  "gerado_em": "2026-12-08T02:46:50Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

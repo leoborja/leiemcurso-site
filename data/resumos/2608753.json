@@ -1,0 +1,43 @@
+{
+ "id": 2608753,
+ "titulo": "Cria banco nacional de dados sobre homicídios, latrocínios, feminicídios e outros crimes com morte",
+ "tldr": [
+  "O banco faria parte do sistema nacional de informações de segurança pública. Quem não enviar dados pode ter verbas do fundo federal de segurança condicionadas. Dados gerais e anônimos seriam públicos.",
+  "Estados, Distrito Federal, municípios e órgãos de segurança pública.",
+  "Aprovado pela Comissão de Segurança Pública em 10/11/2026. Está na Comissão de Finanças e Tributação, que abriu prazo para emendas em 25/11/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T18:58:10Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2608753",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3097097",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "99ac53d6b4c54c72",
+ "hash_tramitacao": "b300ef844a1ef607",
+ "tentativa": 2,
+ "entenda": {
+  "contexto": "O Sinesp é o sistema nacional de informações de segurança pública, que reúne dados de União, estados e municípios; o Fundo Nacional de Segurança Pública repassa dinheiro federal para a área.",
+  "na_pratica": [
+   "É criado um banco nacional para registrar homicídios dolosos, latrocínios, feminicídios e lesões corporais seguidas de morte, do registro inicial até a condenação.",
+   "Estados e municípios enviam os dados por banco próprio integrado ao sistema central ou diretamente ao banco nacional, de preferência em tempo real.",
+   "O ente que não fornecer ou atualizar os dados pode ter repasses do Fundo Nacional de Segurança Pública ligados ao Sinesp condicionados à regularização.",
+   "O público terá acesso a estatísticas sem identificação das pessoas, e informações que prejudiquem investigações ou a intimidade ficam em sigilo."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o país não tem uma base unificada para acompanhar os crimes com morte do registro ao julgamento, e as informações das polícias ficam fragmentadas. O autor afirma que o banco nacional permitirá transparência e prioridade às investigações. Ele cita pesquisa segundo a qual apenas 36% dos homicídios de 2023 foram esclarecidos até o fim de 2024.",
+  "depende_de": "Entra em vigor 180 dias depois de publicada; o condicionamento dos repasses depende de regulamento.",
+  "gerado_em": "2026-12-04T19:00:58Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

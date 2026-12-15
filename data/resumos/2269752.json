@@ -1,0 +1,47 @@
+{
+ "id": 2269752,
+ "titulo": "Cria vistoria com detector de metal para eleitores antes de votar",
+ "tldr": [
+  "Eleitores passam a ser revistados por detector de metal antes de entrar na cabine de votação, para impedir a entrada de armas, celulares, câmeras e filmadoras.",
+  "Eleitores em geral e as mesas receptoras de votos na Justiça Eleitoral.",
+  "Pronta para votação na Comissão de Constituição e Justiça da Câmara desde 28/10/2025, quando recebeu parecer do relator."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:10:59Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2269752",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1961897",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.504, de 1997"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "c90b346fb9e6d630",
+ "hash_tramitacao": "886f1b44562f0377",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A legislação eleitoral já proíbe levar celular, câmera ou filmadora para dentro da cabine de votação; o projeto cria um mecanismo físico de fiscalização dessa proibição.",
+  "na_pratica": [
+   "Eleitores passam por um detector de metal antes de entrar no recinto da mesa receptora.",
+   "A revista impede a entrada de armas de fogo, armas brancas, celulares, câmeras e filmadoras na cabine de votação."
+  ],
+  "hoje": "Hoje a lei já proíbe portar celular, câmera e filmadora dentro da cabine de votação, mas não prevê detector de metal nem menciona armas nessa proibição.",
+  "segundo_o_autor": "Segundo a justificação, o sigilo do voto é um direito constitucional que exige medidas práticas de proteção, e fotografar ou filmar o voto na urna já é crime eleitoral, mas falta um mecanismo que impeça esse registro. A autora também defende a revista para evitar o porte de armas perto da cabine de votação, citando o risco de incidentes em período eleitoral.",
+  "depende_de": "O texto diz que a lei entra em vigor na data de sua publicação, sem outras condições.",
+  "gerado_em": "2026-12-08T03:10:59Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

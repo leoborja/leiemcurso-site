@@ -1,0 +1,48 @@
+{
+ "id": 2238159,
+ "titulo": "Vincula a redução federal de PIS/Cofins sobre combustíveis à queda do ICMS estadual",
+ "tldr": [
+  "O Poder Executivo passa a calcular os coeficientes de redução do PIS/Pasep e da Cofins sobre combustíveis com base na variação da média das alíquotas de ICMS cobradas pelos estados, em vez de usar critérios próprios.",
+  "Produtores e importadores de combustíveis e o Poder Executivo, que calcula esses coeficientes.",
+  "Aguarda designação de relator na Comissão de Finanças e Tributação da Câmara desde 13/11/2026, após parecer aprovado na Comissão de Minas e Energia em 04/11/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:03:49Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2238159",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1861886",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.718, de 1998"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "5ddba71a041941df",
+ "hash_tramitacao": "980640ef8c9b02c7",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O PIS/Pasep e a Cofins são contribuições federais cobradas sobre combustíveis por valor fixo por litro, com redução definida pelo governo federal; o ICMS é o imposto estadual sobre o mesmo produto.",
+  "na_pratica": [
+   "O Poder Executivo deve fixar trimestralmente coeficientes de redução do PIS/Cofins conforme a queda média do ICMS estadual sobre combustíveis.",
+   "A mesma regra passa a valer separadamente para o álcool etílico hidratado combustível.",
+   "A base de comparação é a média das alíquotas de ICMS do primeiro trimestre de 2020 frente ao trimestre anterior à vigência de cada coeficiente."
+  ],
+  "hoje": "Hoje a lei deixa a cargo do Poder Executivo fixar esses coeficientes de redução sem vincular o cálculo à variação do ICMS estadual.",
+  "segundo_o_autor": "Segundo a justificação, hoje o Poder Executivo fixa os coeficientes de redução do PIS/Cofins sobre combustíveis por critério de conveniência própria, sem regra clara definida em lei. O autor afirma que isso viola a exigência constitucional de que a lei, e não o governo, defina os elementos do tributo. Ele propõe atrelar o cálculo à queda da média das alíquotas estaduais de ICMS, argumentando que isso compatibiliza a redução federal com movimentos dos estados, evitando sobrecarga de algum ente federado.",
+  "depende_de": "O texto diz que entra em vigor na data de publicação, sem outra condição.",
+  "gerado_em": "2026-12-08T02:03:49Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

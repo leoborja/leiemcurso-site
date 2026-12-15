@@ -1,0 +1,49 @@
+{
+ "id": 2266412,
+ "titulo": "Devolve ao trabalhador as contribuições pagas se ele não conseguir se aposentar",
+ "tldr": [
+  "Trabalhadores que atingem a idade mínima mas não o tempo de contribuição exigido para se aposentar passam a ter direito à devolução integral, corrigida, do valor que pagaram ao INSS.",
+  "Trabalhadores contribuintes do Regime Geral de Previdência Social que atingem a idade mínima mas não o tempo de contribuição exigido para se aposentar.",
+  "Aguarda parecer na Comissão de Previdência, Assistência Social, Infância, Adolescência e Família da Câmara; devolvido à relatora para reexame em 13/11/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T04:23:59Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2266412",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1948606",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Constituição Federal",
+  "Lei nº 8.213, de 1991"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "6bacd91e7bbecf61",
+ "hash_tramitacao": "d5c9ed36add10262",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O sistema previdenciário exige, para a aposentadoria, idade mínima somada a tempo mínimo de contribuição definido pela Constituição; quem não atinge o tempo de contribuição hoje não recebe de volta o que pagou.",
+  "na_pratica": [
+   "Trabalhadores que chegam à idade mínima de aposentadoria mas não cumprem o tempo mínimo de contribuição passam a ter direito à devolução integral do que contribuíram.",
+   "O valor devolvido deve ser corrigido para manter o valor real das contribuições pagas ao longo do tempo.",
+   "O INSS passa a ter de processar e pagar esses pedidos de devolução aos trabalhadores que não se tornarem segurados."
+  ],
+  "hoje": "Hoje a Constituição exige, cumulativamente, idade mínima e tempo mínimo de contribuição (ou pontuação de idade mais tempo de contribuição) para a aposentadoria; quem não cumpre o tempo de contribuição não recebe de volta o que pagou.",
+  "segundo_o_autor": "Segundo a justificação, muitos trabalhadores, por dificuldades impostas pelo próprio mercado de trabalho, não conseguem atingir o tempo mínimo de contribuição, perdendo tanto a aposentadoria quanto os valores pagos ao longo da vida. O autor defende que o projeto ao menos garante a esses trabalhadores o direito de reaver os recursos empregados.",
+  "depende_de": "O texto diz apenas que entra em vigor na data de sua publicação.",
+  "gerado_em": "2026-12-08T04:23:59Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

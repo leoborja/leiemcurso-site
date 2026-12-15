@@ -1,0 +1,48 @@
+{
+ "id": 2288421,
+ "titulo": "Obriga o SUS a registrar dados detalhados sobre óbitos de idosos",
+ "tldr": [
+  "O Estatuto da Pessoa Idosa passa a exigir que o SUS implemente um sistema de notificação de óbitos de idosos com informações como causa da morte, local de ocorrência e tipo de residência do idoso.",
+  "O Sistema Único de Saúde e gestores de políticas públicas voltadas a pessoas idosas.",
+  "Aguarda designação de relator na Comissão de Constituição e Justiça e de Cidadania da Câmara. Parecer aprovado na Comissão de Finanças e Tributação em 11/12/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T04:13:21Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2288421",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2034601",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 10.741, de 2003"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "9e0814586a656473",
+ "hash_tramitacao": "5fa190249128e5a4",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Estatuto da Pessoa Idosa regula direitos de pessoas com 60 anos ou mais. O projeto cria uma exigência de coleta de dados sobre as mortes dessa população, para orientar políticas de saúde.",
+  "na_pratica": [
+   "O SUS passa a registrar, em cada óbito de idoso, data e hora da morte, causa da morte e condições de saúde anteriores ao óbito.",
+   "O registro deve indicar o local do óbito (domiciliar, hospitalar ou outro) e o tempo de internação, se houver.",
+   "O registro deve informar o tipo de residência do idoso, inclusive se vivia em instituição de longa permanência pública, privada ou filantrópica."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, um grupo de trabalho da Câmara tentou avaliar óbitos de idosos por covid-19 em instituições de longa permanência, mas não conseguiu porque o registro de óbitos não indica o tipo de residência da vítima. Os autores afirmam que, sem essa informação, os dados sobre mortalidade nessas instituições são especulativos. Citam estudo apontando que cerca de 62% dos óbitos de idosos por covid-19 em 2020 eram de pessoas institucionalizadas.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-08T04:13:21Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

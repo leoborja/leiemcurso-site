@@ -1,0 +1,49 @@
+{
+ "id": 2359133,
+ "titulo": "Cria regras de Imposto de Renda para investimentos de pessoas físicas no exterior e muda a tabela mensal",
+ "tldr": [
+  "Rendimentos de aplicações, empresas controladas e trusts no exterior pagariam imposto de 0%, 15% ou 22,5%, conforme o valor ganho no ano, a partir de 2024. Também mudava a tabela mensal do Imposto de Renda e as deduções.",
+  "Pessoas que moram no Brasil e têm investimentos, empresas ou trusts (estruturas que administram bens de terceiros) no exterior, e contribuintes do Imposto de Renda.",
+  "Perdeu a validade em 27/08/2023 porque não foi votada pelo Congresso no prazo. O encerramento foi comunicado em 31/08/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T20:59:22Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2359133",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2479832",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 9.250, de 1995",
+  "Lei nº 11.482, de 2007",
+  "Lei nº 8.981, de 1995"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "671b304d41ae545d",
+ "hash_tramitacao": "a8f264cb545e05fd",
+ "tentativa": 2,
+ "entenda": {
+  "contexto": "O Imposto de Renda da Pessoa Física é cobrado pela União sobre os ganhos de quem mora no Brasil. O texto trata da renda de dinheiro aplicado no exterior, em investimentos, empresas controladas e trusts.",
+  "na_pratica": [
+   "Quem mora no Brasil passaria a declarar, separados, os rendimentos de aplicações, empresas controladas e trusts no exterior a partir de 1º de janeiro de 2024.",
+   "Esses rendimentos pagariam 0% até seis mil reais por ano, 15% até cinquenta mil reais e 22,5% acima disso, sem deduções.",
+   "Lucros de empresas controladas no exterior, em casos como países de tributação favorecida, seriam tributados todo 31 de dezembro, mesmo sem distribuição.",
+   "O texto também muda a tabela mensal do Imposto de Renda e cria um desconto simplificado mensal de 25% do limite da faixa isenta."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a exposição de motivos, brasileiros que investem por meio de empresas no exterior, as chamadas offshores, podem deixar os lucros lá por anos e só pagar imposto quando trazem o dinheiro. O Poder Executivo afirma que isso favorece quem tem alta renda frente a quem investe direto ou no Brasil, e que a cobrança anual corrige essa diferença. O texto cita que pessoas físicas têm ativos no exterior acima de USD 200 bilhões.",
+  "depende_de": "Entraria em vigor em 1º de maio de 2023, com a nova regra sobre o exterior a partir de 1º de janeiro de 2024; perdeu a validade sem ser votada.",
+  "gerado_em": "2026-12-04T21:02:30Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

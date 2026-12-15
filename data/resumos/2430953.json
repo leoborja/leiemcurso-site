@@ -1,0 +1,47 @@
+{
+ "id": 2430953,
+ "titulo": "Proíbe descontar mensalidade de associações de benefícios do INSS e obriga devolver descontos indevidos",
+ "tldr": [
+  "Associações e sindicatos não podem mais descontar valores de aposentadorias e pensões, mesmo com autorização. Quem descontou indevidamente devolve o valor integral corrigido em até 30 dias.",
+  "Aposentados e pensionistas do INSS, associações e sindicatos, bancos que oferecem crédito consignado e investigados por fraudes nesses descontos.",
+  "Virou a Lei 15.327, sancionada com vetos parciais em 06/01/2026 e publicada no Diário Oficial em 07/01/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-14T23:03:33Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2430953",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2416595",
+ "inteiro_teor": "completo",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/L15327.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "7812dbb9487d2364",
+ "hash_tramitacao": "c4c566cf46e57100",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O INSS paga aposentadorias, pensões e outros benefícios da Previdência. O crédito consignado é o empréstimo cujas parcelas são descontadas direto do benefício.",
+  "na_pratica": [
+   "Benefícios ficam bloqueados para consignado e só são liberados com autorização pessoal por biometria e por assinatura eletrônica qualificada ou autenticação de múltiplos fatores.",
+   "Após cada empréstimo consignado, o benefício volta a ser bloqueado, e fica proibido contratar ou desbloquear por procuração ou por telefone.",
+   "A Justiça pode sequestrar bens de investigados por crimes com descontos indevidos, inclusive bens de empresas usadas na fraude.",
+   "Fraudes devem ser comunicadas ao Ministério Público, e o INSS deve seguir a Lei Geral de Proteção de Dados ao tratar dados dos segurados."
+  ],
+  "hoje": "Antes, a lei permitia descontar dos benefícios mensalidades de associações de aposentados, desde que autorizadas pelos filiados.",
+  "segundo_o_autor": "Segundo a justificação, mesmo com a exigência de autorização, associações descontavam valores sem consentimento dos aposentados, e o INSS só conferia as autorizações por amostragem. O autor propunha aceitar só autorizações por escritura pública, documento com firma reconhecida, assinatura eletrônica qualificada ou biometria. Ele cita que o INSS recebeu 130 mil reclamações sobre o tema. O projeto original exigia essas formas de autorização; a lei publicada proibiu os descontos associativos.",
+  "depende_de": "Vale desde a publicação; o Poder Executivo define os procedimentos para aplicar a lei.",
+  "gerado_em": "2026-12-14T23:03:33Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

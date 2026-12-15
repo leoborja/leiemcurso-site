@@ -1,0 +1,49 @@
+{
+ "id": 2644410,
+ "titulo": "Muda as regras de cobrança do imposto sobre terras rurais e isenta imóveis invadidos",
+ "tldr": [
+  "O imposto sobre terra rural (ITR) deixa de ser cobrado de imóvel invadido, muda o cálculo do valor da terra, permite contestar a tabela da Receita com laudo próprio e exclui do imposto mais áreas com restrição ambiental.",
+  "Proprietários e possuidores de imóveis rurais, a Receita Federal e os municípios que cobram o ITR por convênio com a União.",
+  "Aprovado no Senado, chegou à Câmara para revisão em 24/08/2026 e aguarda despacho do Presidente da Câmara."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "justificacao_senado",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T20:14:56Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2644410",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3174695",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.393, de 1996",
+  "Lei nº 12.651, de 2012"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "0c75b4d85e7b97b0",
+ "hash_tramitacao": "81db0b709beaba1e",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "O ITR é o imposto federal anual cobrado de quem é dono ou possuidor de imóvel fora da zona urbana. O cálculo parte do Valor da Terra Nua, informado pelo próprio contribuinte em declaração anual, e municípios podem fiscalizar e cobrar o imposto por convênio com a União.",
+  "na_pratica": [
+   "Donos de imóveis rurais invadidos, total ou parcialmente, deixam de pagar ITR enquanto durar a invasão, comprovada por boletim de ocorrência comunicado à Receita Federal.",
+   "Proprietários podem excluir da área tributada o excedente de reserva legal, áreas imprestáveis, de interesse ecológico ou com restrição ambiental, com base no Cadastro Ambiental Rural.",
+   "Prefeituras conveniadas devem publicar com 90 dias de antecedência os laudos técnicos usados para definir o valor da terra e perdem o convênio por 5 anos se descumprirem os critérios.",
+   "Municípios conveniados devem aplicar o ITR arrecadado prioritariamente em estradas vicinais, eletrificação e conectividade rural e em ações para mulheres do campo."
+  ],
+  "hoje": "Hoje o valor da terra nua declarado deve refletir o preço de mercado das terras em 1º de janeiro, e a lei não trata de imóveis invadidos.",
+  "segundo_o_autor": "Segundo a justificação, o valor da terra declarado pelo contribuinte não segue critérios objetivos e, quando fica abaixo da tabela municipal, gera revisão automática com juros e multas. O autor afirma que muitas prefeituras repassam valores distorcidos e propõe seguir normas técnicas de avaliação de imóveis rurais. Ele também defende não cobrar o imposto de áreas invadidas, em que o dono não pode usar a terra, e de áreas que a lei impede de explorar.",
+  "depende_de": "Entra em vigor na data da publicação; os critérios do valor da terra e dos laudos ficam para regulamento.",
+  "gerado_em": "2026-12-04T20:18:24Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

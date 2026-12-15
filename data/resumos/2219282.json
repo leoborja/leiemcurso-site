@@ -1,0 +1,48 @@
+{
+ "id": 2219282,
+ "titulo": "Permite exigir trabalho em órgão público ou ONG para receber seguro-desemprego",
+ "tldr": [
+  "Altera a lei do seguro-desemprego para permitir que o recebimento do benefício seja condicionado também à prestação de serviços à administração pública ou a entidades sem fins lucrativos, entre 20 e 30 horas semanais.",
+  "Trabalhadores que recebem o benefício do seguro-desemprego.",
+  "Enviada ao Senado Federal em 18/03/2026, após aprovação da redação final na Comissão de Constituição e Justiça da Câmara em 03/03/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T01:14:21Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2219282",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1804524",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 7.998, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "8f68db94166019d1",
+ "hash_tramitacao": "2c1a19794aad26b7",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O seguro-desemprego é pago pelo Fundo de Amparo ao Trabalhador a quem foi demitido sem justa causa e cumpre certos requisitos.",
+  "na_pratica": [
+   "O governo pode exigir, por regulamentação do órgão gestor do fundo (CODEFAT), que o trabalhador preste serviço à administração pública ou a entidades sem fins lucrativos para receber o benefício.",
+   "Essa prestação de serviço deve ter entre 20 e 30 horas semanais, conforme encaminhamento dos órgãos públicos de emprego.",
+   "Como alternativa, o trabalhador pode cumprir a exigência frequentando curso de formação ou qualificação profissional com carga mínima de 160 horas, regra que já existe hoje."
+  ],
+  "hoje": "Hoje a lei já permite condicionar o seguro-desemprego à frequência em curso de qualificação profissional de pelo menos 160 horas, mas não prevê a opção de prestar serviço à administração pública ou a ONGs.",
+  "segundo_o_autor": "Segundo a justificação, o Brasil gasta mais com seguro-desemprego e abono salarial do que com políticas ativas de emprego, na contramão de países da OCDE. O autor cita que, em 2017, o seguro-desemprego custou R$ 38 bilhões, contra R$ 58 milhões em qualificação profissional. Ele afirma que fraudes no benefício são frequentes, citando uma operação que identificou R$ 20,5 milhões em pagamentos fraudulentos entre 2015 e 2019, e argumenta que exigir serviço ou curso reduziria essas fraudes.",
+  "depende_de": "O texto entra em vigor na data de publicação; a exigência de prestação de serviço depende de regulamentação do CODEFAT, o órgão gestor do fundo.",
+  "gerado_em": "2026-12-08T01:14:21Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

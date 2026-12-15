@@ -1,0 +1,50 @@
+{
+ "id": 2137635,
+ "titulo": "Cria fundo para financiar vagas de crianças carentes em creches privadas",
+ "tldr": [
+  "Cria um programa e um fundo federal que repassam recursos a creches privadas para manter crianças de até 5 anos de famílias de baixa renda, financiados por doações que dão direito a abater parte do Imposto de Renda.",
+  "Famílias de baixa renda inscritas no CadÚnico com filhos de até 5 anos, creches privadas e doadores pessoas físicas e jurídicas.",
+  "Aguarda parecer na Comissão de Educação da Câmara desde 09/04/2025; tramita apensado ao PL 797/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:44:35Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2137635",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1559020",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.532, de 1997",
+  "Lei nº 9.249, de 1995"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "0b05de6f2b367a35",
+ "hash_tramitacao": "8b200e3a20214572",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O CadÚnico é o cadastro usado pelo governo federal para identificar famílias de baixa renda e selecionar quem pode receber benefícios sociais.",
+  "na_pratica": [
+   "Creches privadas podem apresentar projetos ao Ministério da Educação para receber recursos do fundo e manter crianças de famílias de baixa renda cadastradas no CadÚnico.",
+   "Pessoas físicas podem deduzir do Imposto de Renda até 6% em doações ao fundo; pessoas jurídicas no lucro real, até 1%.",
+   "Doador que receber vantagem financeira pela doação comete infração, e quem usar o benefício indevidamente paga o imposto devido, com acréscimos.",
+   "Creches reprovadas em avaliações periódicas ficam impedidas de receber novos recursos por três anos."
+  ],
+  "hoje": "A lei em vigor já permite deduzir do Imposto de Renda doações a outros fundos e projetos culturais, esportivos e audiovisuais, dentro dos mesmos limites de 6% para pessoa física e 1% para pessoa jurídica.",
+  "segundo_o_autor": "Segundo a justificação, a falta de vagas em creches públicas impede que muitas mães trabalhem, e os autores citam levantamento apontando mais de 200 mil crianças de até 3 anos fora das creches nas sete maiores capitais. Eles afirmam que o projeto cria uma estrutura de aprovação e avaliação pelo Ministério da Educação para evitar fraudes. Argumentam que não cria despesa nova, pois apenas reorganiza benefícios fiscais já existentes para outros fins.",
+  "depende_de": "As regras de aprovação de projetos dependem de regulamento; entra em vigor na publicação, com efeitos a partir de 1º de janeiro do ano seguinte.",
+  "gerado_em": "2026-12-08T03:44:35Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

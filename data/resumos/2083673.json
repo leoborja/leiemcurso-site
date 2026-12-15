@@ -1,0 +1,49 @@
+{
+ "id": 2083673,
+ "titulo": "Obriga sites a bloquear cópias idênticas de conteúdo já retirado por ordem judicial",
+ "tldr": [
+  "Sites e redes sociais passam a ter de retirar do ar, em até 48 horas após notificação, cópias idênticas de um conteúdo que já foi bloqueado por decisão judicial, sem precisar de nova ordem da justiça para cada cópia.",
+  "Provedores de aplicação de internet (sites e redes sociais) e usuários que tiveram conteúdo retirado por decisão judicial.",
+  "Aguarda votação na Comissão de Cultura da Câmara, com parecer da relatoria pela aprovação apresentado em 04/03/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:55:47Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2083673",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1455726",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 12.965, de 2014"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "76062f3171415493",
+ "hash_tramitacao": "b333d81f64816bc7",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Marco Civil da Internet, lei que rege o uso da internet no Brasil, hoje só obriga a retirada de um conteúdo específico quando há ordem judicial para aquele material.",
+  "na_pratica": [
+   "Provedores de aplicação terão de tornar indisponível, em até 48 horas, cópia idêntica de conteúdo já reconhecido como infringente por decisão judicial anterior.",
+   "A notificação ao provedor precisa identificar o material, comprovar a validade da ordem judicial e a legitimidade de quem pede a retirada.",
+   "O provedor que seguir a notificação não responde por eventual erro entre os conteúdos comparados.",
+   "O autor do conteúdo retirado deve ser avisado dos motivos, podendo recorrer à justiça para discutir a retirada."
+  ],
+  "hoje": "Hoje, para remover uma nova cópia de conteúdo já bloqueado por decisão judicial, é preciso pedir uma nova ordem judicial a cada vez.",
+  "segundo_o_autor": "Segundo a justificação, réplicas de conteúdos infringentes se multiplicam na internet e cada remoção exige nova decisão judicial, o que penaliza vítimas que têm menos acesso à justiça. O autor afirma que grandes provedores têm condições técnicas e financeiras de bloquear essas réplicas sem exigir nova ordem judicial a cada caso. Ele cita que a solução se baseia em prática chamada de notice and stay down, já discutida em outros países.",
+  "depende_de": "O texto entra em vigor na data de publicação e não prevê outra condição para valer.",
+  "gerado_em": "2026-12-08T02:55:47Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

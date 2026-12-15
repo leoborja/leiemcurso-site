@@ -1,0 +1,49 @@
+{
+ "id": 2226871,
+ "titulo": "Garante seguro-desemprego a produtores rurais em situação de emergência ou calamidade",
+ "tldr": [
+  "Cria o direito de pequenos produtores rurais segurados especiais da Previdência Social receberem seguro-desemprego de um salário mínimo quando emergência ou calamidade pública reconhecida pelo governo federal impedir o trabalho rural.",
+  "Produtores rurais que são segurados especiais da Previdência Social (pequenos agricultores familiares, pescadores artesanais e extrativistas).",
+  "Está na Comissão de Trabalho, aguardando parecer, desde 14/08/2025, após encerramento do prazo de emendas sem apresentação."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:27:48Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2226871",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1825621",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 7.998, de 1990",
+  "Lei nº 8.212, de 1991"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "d8fef8979ef04ad4",
+ "hash_tramitacao": "8089f766b4ebba1e",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Fundo de Amparo ao Trabalhador (FAT) já financia o seguro-desemprego para quem perde o emprego formal. Produtores rurais segurados especiais contribuem para a Previdência Social sobre a receita da venda de sua produção, mas hoje não têm acesso a esse benefício nessas situações.",
+  "na_pratica": [
+   "Produtores rurais segurados especiais passam a ter direito a um salário mínimo de seguro-desemprego quando emergência ou calamidade pública os impedir de trabalhar.",
+   "O benefício só vale para quem contribuiu para a Previdência Social, não recebe outro benefício contínuo (exceto pensão por morte ou auxílio-doença) e não tem outra fonte de renda.",
+   "O benefício é limitado a 5 parcelas por ano e deve ser requerido ao INSS, com declaração de que não há outra fonte de renda."
+  ],
+  "hoje": "Hoje a lei do seguro-desemprego não prevê esse benefício para produtores rurais segurados especiais em situação de emergência ou calamidade pública.",
+  "segundo_o_autor": "Segundo a justificação, a Constituição garante seguro-desemprego a trabalhadores urbanos e rurais, mas na área rural o benefício alcançaria poucos trabalhadores. O autor compara a proposta com a lei que já garante seguro-desemprego a pescadores artesanais durante o período de defeso, e afirma que produtores rurais atingidos por seca ou outras calamidades estão em situação similar. Ele argumenta que o FAT, que já financia outras modalidades do seguro-desemprego, teria recursos de reserva disponíveis para isso.",
+  "depende_de": "Entra em vigor na data de publicação; a justificação indica o Fundo de Amparo ao Trabalhador (FAT) como fonte dos recursos, mas isso não consta no texto do projeto.",
+  "gerado_em": "2026-12-08T03:27:48Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

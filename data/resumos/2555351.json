@@ -1,0 +1,50 @@
+{
+ "id": 2555351,
+ "titulo": "Obriga chatbots e inteligência artificial a exibir alertas de prevenção ao suicídio",
+ "tldr": [
+  "Quando a conversa tratar de saúde mental, automutilação ou suicídio, o sistema deve mostrar mensagem de acolhimento e indicar o CVV (188) e os CAPS do SUS.",
+  "Plataformas digitais que usam ou oferecem chatbots e inteligência artificial, e seus usuários.",
+  "Aprovado nas comissões de Ciência e Tecnologia em 15/04/2026 e de Comunicação em 02/12/2026. Tramita com dois projetos apensados e aguarda relator na Comissão de Saúde."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-08T18:37:36Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2555351",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2989901",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.819, de 2019",
+  "Lei nº 12.965, de 2014"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "3b3d04baeca3a8f7",
+ "hash_tramitacao": "455a3c2860bc8043",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Chatbots são programas que conversam com as pessoas por texto ou voz, muitos usando inteligência artificial. A Política Nacional de Prevenção da Automutilação e do Suicídio é executada pela União, estados e municípios.",
+  "na_pratica": [
+   "Plataformas com chatbots devem exibir alerta automático ao identificar conversas sobre saúde mental, automutilação ou suicídio.",
+   "O alerta deve trazer mensagem de acolhimento, o telefone 188 do CVV e informações sobre os CAPS, centros de atenção psicossocial do SUS.",
+   "Quem descumprir fica sujeito a advertência, multa de até 10% do faturamento no Brasil ou suspensão de atividades, como no Marco Civil da Internet.",
+   "Os sistemas devem, sempre que possível, evitar respostas que incentivem ou ensinem automutilação, suicídio ou autodiagnóstico."
+  ],
+  "hoje": "Hoje a política só permite que o poder público faça parcerias com empresas de internet para divulgar serviços de atendimento a pessoas em sofrimento psíquico.",
+  "segundo_o_autor": "Segundo a justificação, cada vez mais pessoas em sofrimento psíquico conversam com chatbots. O autor cita reportagem da BBC Brasil segundo a qual chatbots de grandes empresas responderam de forma inconsistente sobre suicídio, sem indicar ajuda. Segundo ele, os alertas levam acolhimento e contatos de apoio a essas pessoas. Ele afirma que a regra sobre evitar respostas nocivas é flexível para ser tecnicamente viável.",
+  "depende_de": "O Poder Executivo regulamenta no que couber; a lei vale na publicação e a exibição dos alertas deve respeitar a Lei Geral de Proteção de Dados.",
+  "gerado_em": "2026-12-08T18:37:36Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "id": 2326120,
+ "titulo": "Desvincula do veículo as dívidas de trânsito não registradas após a venda",
+ "tldr": [
+  "Dívidas de multas, tributos e encargos de trânsito não registradas no cadastro nacional de veículos (RENAVAM) até a transferência deixam de poder ser cobradas do novo proprietário, ficando com o antigo.",
+  "Compradores e vendedores de veículos usados, revendedoras de carros e órgãos de trânsito e fazenda.",
+  "Aguarda designação de novo relator na Comissão de Constituição e Justiça e de Cidadania da Câmara desde 14/04/2025; já foi aprovada na Comissão de Viação e Transportes em 17/04/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:35:01Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2326120",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2181632",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.503"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "d46960e110f71822",
+ "hash_tramitacao": "98542ec6226ddbff",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Código de Trânsito prevê a responsabilidade do antigo proprietário quando não comunica a venda do veículo, mas, segundo o autor, hoje débitos de trânsito ficam vinculados ao veículo e podem recair sobre quem compra depois.",
+  "na_pratica": [
+   "Débitos de multas e tributos de trânsito que não estiverem no RENAVAM até a data da venda ficam automaticamente desvinculados do veículo.",
+   "O novo proprietário não pode mais ser cobrado por essas dívidas não registradas, mesmo que elas apareçam depois no sistema.",
+   "O órgão de trânsito pode continuar cobrando essas dívidas do antigo proprietário."
+  ],
+  "hoje": "A lei atual trata da responsabilidade do antigo proprietário quando ele não comunica a transferência do veículo ao órgão de trânsito, mas não trata do que ocorre com débitos ainda não registrados no RENAVAM na data da venda.",
+  "segundo_o_autor": "Segundo a justificação, é comum que, após a venda de um veículo, surjam multas e dívidas de trânsito anteriores à transferência, prejudicando o novo proprietário mesmo quando ele obteve um documento de \"nada consta\" do órgão de trânsito. O autor afirma que a demora da administração pública em registrar essas pendências não deve recair sobre quem comprou de boa-fé, e defende que o antigo proprietário continue responsável por essas dívidas.",
+  "depende_de": "O texto diz que entra em vigor na data de sua publicação.",
+  "gerado_em": "2026-12-08T03:35:01Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

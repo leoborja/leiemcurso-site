@@ -1,0 +1,47 @@
+{
+ "id": 2334928,
+ "titulo": "Permite penhorar sites e domínios de internet para pagar dívidas em processos judiciais",
+ "tldr": [
+  "Passa a constar na lista de bens que podem ser penhorados para pagar dívidas, em ordem de preferência, os bens intangíveis ligados a comércio eletrônico, como sites e domínios na internet.",
+  "Pessoas e empresas devedoras em processos de execução judicial e seus credores.",
+  "Aguarda deliberação de recurso na Mesa da Câmara desde 24/10/2023, após parecer aprovado na Comissão de Constituição e Justiça em 26/09/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T01:46:20Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2334928",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2206036",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.105"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "ef7aa7a3fa64ee2d",
+ "hash_tramitacao": "116ca29811c50b80",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Código de Processo Civil lista, em ordem de preferência, os tipos de bens que podem ser penhorados de um devedor em uma execução judicial, como dinheiro, imóveis e veículos.",
+  "na_pratica": [
+   "Sites e domínios na internet ligados a comércio eletrônico passam a constar expressamente na lista de bens penhoráveis em execuções judiciais.",
+   "Esses bens ficam posicionados no penúltimo lugar da ordem de preferência para penhora, antes de 'outros direitos'."
+  ],
+  "hoje": "Hoje a lista de bens penhoráveis do Código de Processo Civil não cita expressamente sites ou domínios de internet, terminando em 'outros direitos' como última categoria.",
+  "segundo_o_autor": "Segundo a justificação, já há decisões judiciais que reconhecem ser possível penhorar sites e domínios de internet, mas a lei não trata disso expressamente. O autor afirma que o texto incorpora esse entendimento à lei para afastar dúvidas, comparando o site a uma marca, cuja penhora já é aceita sem controvérsia. Ele argumenta que a medida pode pressionar o devedor a pagar mesmo sem a venda do site se concretizar.",
+  "depende_de": "O texto entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-08T01:46:19Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

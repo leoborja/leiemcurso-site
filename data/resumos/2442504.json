@@ -1,0 +1,45 @@
+{
+ "id": 2442504,
+ "titulo": "Define quem retém o Imposto de Renda sobre juros pagos ao exterior em compras a prazo",
+ "tldr": [
+  "Quem envia ao exterior juros de compras a prazo passa a ser definido como responsável por reter e recolher o Imposto de Renda, mesmo quando quem recebe os juros é o próprio vendedor.",
+  "Empresas e pessoas no Brasil que compram bens a prazo do exterior e pagam juros a quem está fora do país.",
+  "Virou a Lei 15.329, sancionada em 07/01/2026, depois de aprovada nas comissões da Câmara em 06/11/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-14T22:57:22Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2442504",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2440660",
+ "inteiro_teor": "completo",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/L15329.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "72278312162e02bb",
+ "hash_tramitacao": "084a88fa8686dff5",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Quando alguém no Brasil compra um bem a prazo de fora do país, paga juros a quem está no exterior. Sobre esses juros incide Imposto de Renda, descontado na hora do envio do dinheiro.",
+  "na_pratica": [
+   "O Imposto de Renda incide sobre os juros enviados ao exterior em compras a prazo, inclusive quando quem recebe é o próprio vendedor.",
+   "Quem envia o dinheiro atua como retentor: desconta o imposto e o repassa ao fisco, sem ser tratado como quem deve o imposto."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a regra anterior, de 1968, tratava quem envia o dinheiro como contribuinte, em conflito com o Código Tributário Nacional, o que gerava controvérsia antiga. O texto deixa claro que quem envia apenas retém o imposto devido por quem recebe os juros. A proposta veio de uma comissão de juristas criada pelo Senado e pelo Supremo para propor mudanças no processo tributário.",
+  "depende_de": "Entra em vigor na data de publicação, sem depender de regulamentação.",
+  "gerado_em": "2026-12-14T22:57:22Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

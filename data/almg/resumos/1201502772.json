@@ -1,0 +1,41 @@
+{
+ "id": 1201502772,
+ "titulo": "Revoga a lei estadual que permite usar depósitos judiciais para pagar despesas do Estado",
+ "tldr": [
+  "Cancela a lei de 2015 que permite usar dinheiro depositado em processos judiciais para pagar previdência, precatórios (dívidas judiciais do Estado), assistência judiciária e a dívida com a União, com efeito desde 14/07/2015.",
+  "O Estado de Minas Gerais, o Tribunal de Justiça e as pessoas com dinheiro depositado em processos judiciais.",
+  "Em 01/06/2016, a Comissão de Constituição e Justiça aprovou parecer que considera o projeto inconstitucional. Em 07/06/2016, foi aceito pedido para que esse parecer seja votado pelo Plenário."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T21:55:52Z",
+ "revisado": false,
+ "url_fonte": "https://www.almg.gov.br/projetos-de-lei/PL/2772/2015",
+ "url_inteiro_teor": "https://www.almg.gov.br/atividade-parlamentar/projetos-de-lei/texto/?tipo=PL&num=2772&ano=2015",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "2bb9750e2986068b",
+ "hash_tramitacao": "6312599c707c60b1",
+ "tentativa": 2,
+ "entenda": {
+  "contexto": "Depósitos judiciais são valores em dinheiro que ficam guardados à espera do fim de um processo na Justiça. A lei estadual 21.720, de 2015, permitiu ao Estado usar parte desses depósitos para pagar a previdência, os precatórios e a dívida com a União.",
+  "na_pratica": [
+   "O Estado perde a autorização para usar depósitos judiciais de processos ligados ao Tribunal de Justiça de Minas Gerais.",
+   "A revogação valeria de forma retroativa, a partir de 14 de julho de 2015, data da lei revogada."
+  ],
+  "hoje": "A lei 21.720, de 2015, autoriza o uso de depósitos judiciais em dinheiro para o custeio da previdência, o pagamento de precatórios e da assistência judiciária e a amortização da dívida com a União.",
+  "segundo_o_autor": "Segundo a justificação, a lei estadual trata de um assunto que só a União pode regular e já é questionada no Supremo Tribunal Federal pelo procurador-geral da República. O autor afirma que uma lei complementar federal de 2015 passou a regular o tema, o que faz a lei estadual perder efeito. Segundo ele, a lei também tem erros de redação ao confundir o Tribunal de Justiça com todo o Poder Judiciário, por isso deve ser revogada.",
+  "depende_de": "Entra em vigor na publicação, com efeitos retroativos a 14 de julho de 2015.",
+  "gerado_em": "2026-12-04T21:57:25Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

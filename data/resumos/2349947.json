@@ -1,0 +1,46 @@
+{
+ "id": 2349947,
+ "titulo": "Cria o Bolsa Família no lugar do Auxílio Brasil e fixa valores e regras de acesso",
+ "tldr": [
+  "Famílias no CadÚnico com renda de até R$ 218,00 por pessoa recebem R$ 142,00 por integrante, com mínimo de R$ 600,00 por família, além de adicionais por crianças, gestantes e adolescentes.",
+  "Famílias de baixa renda inscritas no CadÚnico, antigos beneficiários do Auxílio Brasil, a Caixa e estados e municípios que executam o programa.",
+  "Virou a Lei 14.601, sancionada em 19/06/2023. A Câmara aprovou o texto em 30/05/2023 e o Senado, em 01/06/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T00:23:45Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2349947",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2479825",
+ "inteiro_teor": "cortado",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/L14601.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "f98cbdb555305508",
+ "hash_tramitacao": "0bf0a27323d54ed5",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Bolsa Família é um programa federal de transferência de renda a famílias pobres, ligado ao Ministério do Desenvolvimento e Assistência Social. A Caixa paga os benefícios, e estados e municípios ajudam a executar o programa.",
+  "na_pratica": [
+   "Famílias com criança de 0 a 7 anos incompletos recebem mais R$ 150,00 por criança; com gestante, nutriz ou filho de 7 a 18 anos incompletos, mais R$ 50,00.",
+   "Famílias cuja renda passa de R$ 218,00 por pessoa ficam até 24 meses no programa recebendo 50% dos benefícios; acima de meio salário mínimo por pessoa, são desligadas.",
+   "Quem presta de propósito informação falsa no CadÚnico fica sujeito a sanções, e valores não devolvidos viram dívida ativa da União.",
+   "A relação de beneficiários e benefícios do programa é de acesso público, na forma do regulamento."
+  ],
+  "hoje": "Antes, o programa federal de renda era o Auxílio Brasil, criado em 2021, cujos benefícios a lei extingue e substitui.",
+  "segundo_o_autor": "",
+  "depende_de": "Depende de regulamento do Poder Executivo; a maior parte vale desde a publicação, e algumas regras, como o desconto do BPC na renda, a partir de 1º de janeiro de 2024.",
+  "gerado_em": "2026-12-15T00:23:45Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

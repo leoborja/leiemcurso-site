@@ -1,0 +1,48 @@
+{
+ "id": 2084960,
+ "titulo": "Obriga órgãos públicos a publicar na internet gastos com cartão corporativo",
+ "tldr": [
+  "Cria a obrigação de divulgar online quem usou o cartão, o fornecedor, o que foi comprado, o valor e a data, proibindo que esses gastos sejam mantidos em sigilo.",
+  "Órgãos e entidades públicas federais, estaduais e municipais.",
+  "Tramita em conjunto com o PL 3662/2015 na Comissão de Trabalho, Administração e Serviço Público da Câmara, com último andamento em 22/12/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:04:16Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2084960",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1459051",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 12.527, de 2011"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "b780c74ca2cfa079",
+ "hash_tramitacao": "782506d6cf6be851",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Lei de Acesso à Informação já obriga órgãos públicos a divulgar na internet dados como despesas e repasses de recursos, mas não trata especificamente dos cartões corporativos usados para compras e saques.",
+  "na_pratica": [
+   "Órgãos e entidades públicas passam a ter de divulgar em seus sites quem usou o cartão corporativo governamental.",
+   "A divulgação deve incluir o fornecedor do bem ou serviço, com CNPJ ou CPF, o item comprado, o valor e a data do gasto.",
+   "Nenhum gasto feito com cartão corporativo pode ser classificado como sigiloso."
+  ],
+  "hoje": "Hoje a Lei de Acesso à Informação obriga a divulgar despesas em geral na internet, mas não exige especificamente a identificação do portador do cartão nem proíbe sigilo sobre esses gastos.",
+  "segundo_o_autor": "Segundo a justificação, grande parte dos gastos com cartões corporativos do governo federal é mantida em sigilo, o que impede saber o que foi comprado. O autor cita dados da ONG Contas Abertas segundo os quais os gastos do governo federal com cartão corporativo somaram R$ 56,2 milhões em 2015, boa parte classificada como secreta. Ele argumenta que a transparência total resolveria esse problema.",
+  "depende_de": "O texto entra em vigor na data de sua publicação e não depende de regulamentação.",
+  "gerado_em": "2026-12-08T03:04:16Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

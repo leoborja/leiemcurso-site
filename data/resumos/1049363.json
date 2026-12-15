@@ -1,0 +1,43 @@
+{
+ "id": 1049363,
+ "titulo": "Restringe a incidência do ISS sobre serviços de pintura, lavagem e acabamento de objetos",
+ "tldr": [
+  "Muda a lista de serviços sujeitos ao ISS (imposto municipal) para que recondicionamento, pintura, lavagem e serviços semelhantes só sejam tributados por esse imposto quando o objeto não for destinado a industrialização ou comercialização.",
+  "Empresas que prestam serviços de recondicionamento, pintura, lavagem e acabamento de objetos, e municípios que cobram ISS.",
+  "Aguarda designação de relator na Comissão de Constituição e Justiça e de Cidadania da Câmara desde 19/03/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:53:40Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=1049363",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1311467",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "72c818e14e635904",
+ "hash_tramitacao": "f62081ea86a6a9e7",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O ISS é cobrado pelos municípios sobre serviços; o ICMS é cobrado pelos estados sobre mercadorias. Uma lista anexa a uma lei federal define quais serviços pagam ISS.",
+  "na_pratica": [
+   "Serviços como pintura, lavagem, secagem e polimento de objetos só pagariam ISS quando o objeto não for destinado a industrialização ou comercialização.",
+   "Objetos destinados a industrialização ou comercialização passariam a ficar fora dessa hipótese de cobrança de ISS, podendo sujeitar-se ao ICMS estadual."
+  ],
+  "hoje": "Hoje a lista do ISS tributa esses serviços sobre objetos quaisquer, sem a ressalva sobre destinação a industrialização ou comercialização.",
+  "segundo_o_autor": "Segundo a justificação, uma lei de 1968 já previa que o ISS não incidiria sobre objetos destinados a industrialização ou comercialização, permitindo nesses casos a cobrança do ICMS. O autor afirma que a lei de 2003 alterou esse entendimento ao tributar objetos quaisquer, invadindo o campo do ICMS, e que o projeto apenas restabeleceria o texto original de 1968.",
+  "depende_de": "O texto entra em vigor na data de sua publicação.",
+  "gerado_em": "2026-12-08T03:53:40Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

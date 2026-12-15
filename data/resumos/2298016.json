@@ -1,0 +1,48 @@
+{
+ "id": 2298016,
+ "titulo": "Impede que a lei de proteção de dados sirva para negar acesso a dados de agentes públicos",
+ "tldr": [
+  "A lei de proteção de dados passa a dizer expressamente que não pode ser usada para negar acesso a informações sobre agentes públicos no exercício da função e sobre quem recebe ou gerencia recursos públicos.",
+  "Órgãos públicos, agentes públicos e pessoas ou empresas privadas que recebem ou gerenciam recursos públicos.",
+  "Aguarda designação de relator na Comissão de Constituição e Justiça e de Cidadania da Câmara dos Deputados desde 10/02/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:55:47Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2298016",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2070698",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.709, de 2018"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "c1d3c65bfc2421b3",
+ "hash_tramitacao": "8220e6a2cc4fd296",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Lei Geral de Proteção de Dados (LGPD) regula como dados pessoais podem ser coletados e usados por empresas e órgãos públicos, e tem sido usada por alguns órgãos para recusar pedidos de informação.",
+  "na_pratica": [
+   "Órgãos públicos passam a ter uma regra explícita que impede usar a LGPD como justificativa para negar informações sobre agentes públicos em exercício.",
+   "A mesma regra vale para agentes privados que recebem ou administram dinheiro público.",
+   "A lei passa a listar o acesso a informações sobre agentes públicos como um dos fundamentos da proteção de dados pessoais."
+  ],
+  "hoje": "Hoje a LGPD lista como fundamentos o respeito à privacidade, a liberdade de informação e outros princípios, sem mencionar expressamente o acesso a dados de agentes públicos.",
+  "segundo_o_autor": "Segundo a justificação, interpretações equivocadas da LGPD vêm sendo usadas para negar acesso a informações sobre agentes públicos, apesar de a Constituição garantir esse acesso e o STF já ter decidido que dados como remuneração e cargo de servidores são de interesse coletivo. O autor cita a divulgação dos nomes de beneficiários do Auxílio Emergencial, que teria ajudado a identificar pagamentos indevidos no valor de R$ 10,1 bilhões, como exemplo do valor da transparência. O objetivo, segundo ele, é esclarecer na própria LGPD que ela não pode ser usada para esse fim.",
+  "depende_de": "Entra em vigor na data de publicação e não depende de regulamentação.",
+  "gerado_em": "2026-12-08T02:55:47Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

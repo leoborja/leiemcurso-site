@@ -1,0 +1,51 @@
+{
+ "id": 2322833,
+ "titulo": "Obriga Estado a pagar diferença de indenização em dinheiro quando desapropriar imóvel",
+ "tldr": [
+  "Quando a Justiça fixar valor de indenização por desapropriação maior do que o oferecido pelo Estado, a diferença deve ser paga logo, em dinheiro ou em títulos, em vez de entrar na fila de precatórios.",
+  "Proprietários de imóveis desapropriados por interesse social ou utilidade pública, e os entes públicos responsáveis pelas desapropriações.",
+  "Aguarda designação de novo relator na Comissão de Constituição e Justiça e de Cidadania da Câmara desde 10/02/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:55:47Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2322833",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2168616",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Decreto-Lei nº 3.365, de 1941",
+  "Lei nº 8.629, de 1993",
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "3346e7889a7db62f",
+ "hash_tramitacao": "7eebdd0d1bdaa7a9",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Hoje, quando a Justiça fixa indenização de desapropriação maior do que o valor oferecido pelo poder público, essa diferença costuma ser paga pelo regime de precatórios, que pode levar anos.",
+  "na_pratica": [
+   "Se a Justiça fixar indenização maior do que o valor oferecido pelo poder público em desapropriação comum, a diferença deve ser paga em dinheiro, por depósito direto, sem entrar na fila de precatórios.",
+   "Em desapropriações de imóveis rurais para reforma agrária, a diferença na terra deve ser paga com títulos da dívida agrária complementares, e a diferença em benfeitorias deve ser paga em dinheiro.",
+   "O texto revoga a regra atual sobre juros moratórios aplicados a essas diferenças de indenização.",
+   "Para contar certos prazos, passa a valer o período entre o início da ação judicial e o fim do processo ou acordo."
+  ],
+  "hoje": "Hoje a lei prevê juros moratórios sobre a diferença de indenização fixada por decisão judicial, pagos a partir do ano seguinte ao do pagamento devido, conforme o regime de precatórios da Constituição.",
+  "segundo_o_autor": "Segundo a justificação, hoje o Estado costuma depositar valor abaixo do real na desapropriação e paga a diferença fixada depois pela Justiça só via precatório, o que pode levar décadas. O autor argumenta que a Constituição exige indenização prévia, justa e em dinheiro, e que o regime de precatórios não deveria se aplicar a essa diferença. Ele cita que apenas o valor da terra, em certos casos, seria pago em títulos da dívida agrária.",
+  "depende_de": "O texto entra em vigor na data de publicação e não menciona outra condição.",
+  "gerado_em": "2026-12-08T02:55:47Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

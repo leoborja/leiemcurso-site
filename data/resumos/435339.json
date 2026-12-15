@@ -1,0 +1,45 @@
+{
+ "id": 435339,
+ "titulo": "Cria cartão com prontuário digital gratuito para usuários do SUS",
+ "tldr": [
+  "Cria o Cartão SUS Cidadão, com registro digital de atendimentos, diagnósticos e exames, de uso gratuito e com acesso protegido por criptografia.",
+  "Usuários do SUS, inclusive os que têm plano de saúde privado.",
+  "Tramita em conjunto com outro projeto no Plenário da Câmara, em regime de urgência, com último andamento em 04/12/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T01:26:25Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=435339",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=657947",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "a4f70599ebf79f4c",
+ "hash_tramitacao": "6056817a7bcd9224",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O SUS atende pacientes com base em prontuários, hoje mantidos de forma separada por cada unidade de saúde.",
+  "na_pratica": [
+   "Usuários do SUS passam a ter um cartão magnético com registro digital de atendimentos, diagnósticos, exames e prescrições.",
+   "O usuário tem direito a conhecer todos os dados registrados em seu cartão e deve dar consentimento informado aos procedimentos.",
+   "O sistema deve usar criptografia e identificar o profissional responsável por cada acesso ou alteração nos dados.",
+   "Quem tem plano de saúde privado só pode ser atendido pelo SUS se tiver o cartão SUS Cidadão."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificativa, o projeto se inspira no Cartão Cidadão usado para consultar FGTS e PIS. O autor afirma que um registro digital do histórico clínico do usuário do SUS facilitará diagnósticos, cuidados ambulatoriais e prevenção de doenças, funcionando como um prontuário eletrônico unificado.",
+  "depende_de": "O Poder Público deve instituir e regulamentar o cartão; o texto não indica a fonte dos recursos para sua implantação.",
+  "gerado_em": "2026-12-08T01:26:25Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

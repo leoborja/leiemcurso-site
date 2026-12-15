@@ -1,0 +1,47 @@
+{
+ "id": 2417025,
+ "titulo": "Muda a tabela mensal do Imposto de Renda e deixa isento quem tem base de cálculo até R$ 2.259,20",
+ "tldr": [
+  "A partir de fevereiro de 2024, quem tem base de cálculo mensal de até R$ 2.259,20 não paga Imposto de Renda. Os valores das outras faixas também mudam.",
+  "Pessoas físicas que pagam Imposto de Renda sobre a renda mensal, como trabalhadores com carteira assinada e aposentados.",
+  "Virou a Lei 14.848 em 01/05/2024. O Plenário da Câmara aprovou o texto em 12/03/2024, em regime de urgência, e depois ele foi ao Senado."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T00:16:27Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2417025",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2384359",
+ "inteiro_teor": "completo",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/L14848.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "e5b07a48faffd74b",
+ "hash_tramitacao": "3710f19e8738736e",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Imposto de Renda da Pessoa Física é cobrado todo mês sobre a renda, por uma tabela de faixas: quanto maior a renda, maior a porcentagem cobrada. A tabela está na Lei nº 11.482, de 2007.",
+  "na_pratica": [
+   "Quem tem base de cálculo mensal de até R$ 2.259,20 tem alíquota zero desde fevereiro de 2024.",
+   "De R$ 2.259,21 a R$ 2.826,65 a alíquota é de 7,5%, e de R$ 2.826,66 a R$ 3.751,05 é de 15%.",
+   "De R$ 3.751,06 a R$ 4.664,68 a alíquota é de 22,5%. Acima de R$ 4.664,68, é de 27,5%.",
+   "A lei revoga a Medida Provisória nº 1.206, de 6 de fevereiro de 2024."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, com o salário mínimo subindo para R$1.412,00, a renda dos trabalhadores passaria a cair em faixas mais altas do imposto e isso comeria o ganho real do novo salário. O autor diz que a renda mínima para sobreviver não deve ser tributada. Ele defende deixar isento quem ganha até dois salários mínimos. O projeto original também previa a correção automática da tabela nos anos seguintes, o que não aparece na lei publicada.",
+  "depende_de": "Vale desde a publicação, e a nova tabela se aplica a partir do mês de fevereiro de 2024.",
+  "gerado_em": "2026-12-15T00:16:27Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

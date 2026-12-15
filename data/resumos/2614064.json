@@ -1,0 +1,43 @@
+{
+ "id": 2614064,
+ "titulo": "Cria programa contra o desperdício de remédios, insumos e exames no SUS",
+ "tldr": [
+  "O SUS passa a ter de controlar estoques e validade de remédios por sistema informatizado, poderá remanejar remédios entre unidades, deverá confirmar exames agendados e publicar relatórios sobre perdas.",
+  "Unidades e gestores do SUS, profissionais de saúde e pacientes da rede pública.",
+  "Aguarda a escolha de relator na Comissão de Saúde da Câmara, onde chegou em 19/08/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T20:14:56Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2614064",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3109684",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "e97be505ef8b2bd0",
+ "hash_tramitacao": "e3417d944da0b7fc",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "O SUS compra e distribui remédios, materiais e exames para a rede pública; parte disso se perde por vencimento, faltas de pacientes ou exames repetidos.",
+  "na_pratica": [
+   "O Poder Executivo deve implantar controle informatizado de estoque, validade e entrega de remédios nas unidades do SUS.",
+   "Unidades de saúde ficam autorizadas a repassar remédios entre si quando houver risco de vencimento ou pouca procura, e devem confirmar exames com o paciente antes da data.",
+   "Paciente que falta sem justificativa a exame marcado pode ter novos agendamentos reavaliados, respeitando urgência médica.",
+   "Relatórios periódicos com remédios descartados, faltas em exames e custos do desperdício devem ser publicados e levados ao Conselho Nacional de Saúde."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, remédios vencidos, falhas de logística, faltas a exames e exames repetidos causam perdas aos cofres públicos enquanto falta acesso à população. O autor cita que, desde 2019, o Ministério da Saúde descartou insumos que totalizavam cerca de R$ 2,2 bilhões. Segundo ele, sistemas integrados, redistribuição e transparência reduzem perdas e ampliam o atendimento.",
+  "depende_de": "O Poder Executivo deve regulamentar em 180 dias; as despesas saem do orçamento já previsto, podendo ser complementadas.",
+  "gerado_em": "2026-12-04T20:18:24Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

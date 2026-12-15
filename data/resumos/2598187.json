@@ -1,0 +1,45 @@
+{
+ "id": 2598187,
+ "titulo": "Cria indenização por tempo de serviço para comissionados da Câmara dos Deputados ao deixarem o cargo",
+ "tldr": [
+  "Quem ocupa só cargo em comissão na Câmara passa a receber, ao ser desligado, uma remuneração bruta por ano trabalhado, paga em até 10 dias.",
+  "Servidores que ocupam exclusivamente cargos em comissão na Câmara dos Deputados.",
+  "Apresentado em 17/12/2025, aguarda despacho do presidente da Câmara para ser enviado às comissões."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T02:13:16Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2598187",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3069963",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "fdd891f9f3fe8685",
+ "hash_tramitacao": "ec8ea0b565eb49ca",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Cargos em comissão são postos de confiança, como assessores de deputados, preenchidos sem concurso e que podem ser encerrados a qualquer momento.",
+  "na_pratica": [
+   "O comissionado desligado recebe uma remuneração bruta para cada 12 meses de serviço na Câmara.",
+   "O valor usa a média das remunerações dos 12 meses anteriores ao desligamento.",
+   "Depois do primeiro ano, cada mês a mais vale 1/12 da remuneração, e frações de 15 dias ou mais contam como mês.",
+   "A Câmara deve pagar em até 10 dias após a publicação do ato de desligamento."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, comissionados que trabalham anos na Câmara saem sem nenhuma compensação pelo tempo de serviço. O autor afirma que a regra de uma remuneração por ano é simples e reconhece esse tempo sem criar estabilidade nem mudar o tipo de vínculo. Ele diz que a medida também estimula a profissionalização da assessoria parlamentar.",
+  "depende_de": "Entra em vigor na publicação; o texto não indica a fonte dos recursos para os pagamentos.",
+  "gerado_em": "2026-12-15T02:13:16Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

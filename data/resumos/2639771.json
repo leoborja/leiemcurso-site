@@ -1,0 +1,49 @@
+{
+ "id": 2639771,
+ "titulo": "Cria indicadores e relatório que mostram de onde vem o resultado das contas públicas federais",
+ "tldr": [
+  "A União passa a separar, nas contas, o que vem de cortes de gastos, de crescimento econômico, de aumento de impostos e de receitas que não se repetem, e a classificar o ajuste fiscal em cinco categorias.",
+  "Poder Executivo federal, Tribunal de Contas da União e Congresso Nacional.",
+  "Apresentado em 15/07/2026, aguarda despacho do Presidente da Câmara dos Deputados. Será votado pelo Plenário."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T01:56:22Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2639771",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3162874",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei Complementar nº 101, de 2000"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "52742698a6e78666",
+ "hash_tramitacao": "ffa805a5256ceb3a",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Lei de Responsabilidade Fiscal define regras para o governo planejar receitas e gastos e cumprir metas de resultado das contas. O resultado primário é a diferença entre o que o governo arrecada e o que gasta, sem contar os juros da dívida.",
+  "na_pratica": [
+   "O Poder Executivo deve calcular um 'resultado estrutural', que desconta receitas que não se repetem, como venda de estatais, dividendos extras e decisões judiciais.",
+   "Um índice passa a classificar o ajuste das contas da União em cinco tipos, de 'estrutural' a 'baseado em receitas não estruturais'.",
+   "O governo publica um relatório junto com o relatório bimestral do orçamento e mantém um painel público com dados e métodos de cálculo.",
+   "O Tribunal de Contas da União verifica o método de cálculo, e o relatório deve avisar quando o resultado vier sobretudo de receitas extras ou aumento de impostos."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, não basta saber se a meta fiscal foi cumprida: é preciso saber por quais fatores ela foi atingida. O autor afirma que resultados iguais podem vir de corte permanente de gastos ou de receitas pontuais, com efeitos diferentes sobre as contas no longo prazo. Segundo ele, o projeto não muda as metas fiscais nem a competência do Executivo, só dá mais informação ao Congresso e à sociedade.",
+  "depende_de": "Entra em vigor no primeiro dia do ano seguinte ao da publicação e depende de regulamentação e de metodologia a ser publicada pelo Poder Executivo.",
+  "gerado_em": "2026-12-15T01:56:22Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

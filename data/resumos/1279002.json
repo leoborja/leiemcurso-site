@@ -1,0 +1,44 @@
+{
+ "id": 1279002,
+ "titulo": "Permite que UPAs funcionem em modo reduzido por falta de estrutura",
+ "tldr": [
+  "Estados, municípios e o Distrito Federal podem autorizar Unidades de Pronto Atendimento dos tipos 2 e 3 a funcionar como unidades do tipo 1, por até dois anos, quando não conseguirem funcionar plenamente.",
+  "Estados, municípios, o Distrito Federal e as Unidades de Pronto Atendimento (UPAs) do tipo 2 e 3.",
+  "Aguarda devolução de relatora que deixou de ser membro da Comissão de Saúde da Câmara, com último andamento em 04/02/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:04:16Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=1279002",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1334510",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "26f66256dafdcc01",
+ "hash_tramitacao": "11c42c47626b56b0",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "As UPAs são unidades de pronto atendimento de 24 horas, classificadas pelo porte em tipos 1, 2 e 3, que fazem a ponte entre postos de saúde e hospitais no SUS.",
+  "na_pratica": [
+   "Estados, municípios e o Distrito Federal podem pedir autorização para que suas UPAs dos tipos 2 e 3 funcionem como UPAs do tipo 1, modelo mais simples.",
+   "O ente público deve comprovar que não consegue colocar a unidade em funcionamento pleno para obter essa autorização.",
+   "Essa autorização, quando concedida, vale por até dois anos."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, muitas UPAs dos tipos 2 e 3 permanecem fechadas porque prefeituras e estados enfrentam queda na arrecadação e dificuldade de contratar profissionais de saúde habilitados. O autor afirma que permitir o funcionamento reduzido dá um prazo para esses entes se adequarem, evitando manter as unidades totalmente fechadas.",
+  "depende_de": "A autorização depende de pedido do ente público interessado, que deve comprovar a impossibilidade de funcionamento pleno da unidade.",
+  "gerado_em": "2026-12-08T03:04:16Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

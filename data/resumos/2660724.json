@@ -1,0 +1,48 @@
+{
+ "id": 2660724,
+ "titulo": "Obriga reconhecimento facial para cadastrar e ativar linhas de celular pré-pago",
+ "tldr": [
+  "Operadoras só poderiam ativar linhas pré-pagas após checar o rosto do titular por biometria, sem outro meio de identificação no lugar. Para empresas, a checagem seria feita no representante legal.",
+  "Operadoras de telefonia móvel e clientes de linhas pré-pagas, pessoas físicas e empresas.",
+  "Apresentado em 30/11/2026, aguarda autorização do despacho na Câmara."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T01:25:38Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660724",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3207199",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 10.703, de 2003"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "ac6222f14d74e3c8",
+ "hash_tramitacao": "c7ebb50797b4f3bd",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Operadoras de celular pré-pago são obrigadas por lei a manter cadastro atualizado dos usuários, que deve ser entregue à Justiça quando pedido.",
+  "na_pratica": [
+   "Operadoras passam a ter de fazer verificação biométrica facial antes de cadastrar e ativar qualquer linha pré-paga.",
+   "A verificação não pode ser dispensada nem trocada por outro meio de identificação.",
+   "A Anatel, agência que regula as telecomunicações, define os procedimentos técnicos, seguindo a lei de proteção de dados."
+  ],
+  "hoje": "Hoje o cadastro de pré-pago exige nome, endereço completo e número de identidade ou CPF, ou o CNPJ no caso de empresas.",
+  "segundo_o_autor": "Segundo a justificação, a lei não exige biometria, o que permite cadastrar linhas com documentos de terceiros. O autor afirma que essas linhas são usadas em golpes, fraudes e extorsões. Para ele, o reconhecimento facial obrigatório garante que quem pede a linha é o titular dos dados.",
+  "depende_de": "Entra em vigor 30 dias após a publicação; a Anatel deve definir os procedimentos técnicos e operacionais.",
+  "gerado_em": "2026-12-15T01:25:38Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

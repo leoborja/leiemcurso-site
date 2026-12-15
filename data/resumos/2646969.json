@@ -1,0 +1,49 @@
+{
+ "id": 2646969,
+ "titulo": "Obriga cruzar dados de mortes de causa indeterminada com registros policiais para reclassificá-las",
+ "tldr": [
+  "Órgãos de segurança passam a cruzar periodicamente os óbitos violentos sem causa definida com boletins, perícias e investigações, e a integrar seus dados aos do sistema de mortalidade do Ministério da Saúde.",
+  "Órgãos de segurança pública, saúde e medicina legal da União, estados, Distrito Federal e municípios.",
+  "Em análise na Comissão de Saúde da Câmara, que designou relator em 02/12/2026; prazo para emendas aberto em 03/12/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-08T18:07:46Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2646969",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3181765",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.675, de 2018"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "86ff8ae316d9330d",
+ "hash_tramitacao": "fce938b1e2975dd8",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Sinesp é o sistema nacional de informações de segurança pública, que reúne dados criminais, prisionais e sobre drogas. Mortes violentas por causa indeterminada são óbitos em que não se definiu se houve homicídio, suicídio ou acidente.",
+  "na_pratica": [
+   "Os órgãos do Sinesp devem cruzar periodicamente as mortes de causa indeterminada com ocorrências, perícias e investigações, e reclassificar a causa quando couber.",
+   "Os resultados do cruzamento devem ser divulgados uma vez por ano, com sigilo dos dados pessoais.",
+   "A União deve dar apoio técnico, pericial e financeiro prioritário a estados, DF e municípios com índices atípicos ou elevados dessas mortes, incluindo os Institutos Médico-Legais.",
+   "O Sinesp passa a ter de padronizar a classificação dessas mortes e integrar seus dados aos do Ministério da Saúde."
+  ],
+  "hoje": "Os objetivos do Sinesp incluem coletar e integrar dados criminais, prisionais e sobre drogas, mas não citam dados de mortalidade nem mortes de causa indeterminada.",
+  "segundo_o_autor": "Segundo a justificação, o crescimento das mortes de causa indeterminada faz homicídios sumirem das estatísticas e distorce rankings estaduais. O autor cita que o Brasil registrou 17.207 mortes violentas por causa indeterminada em 2024, segundo o Atlas da Violência 2026. Ele afirma que o texto aproveita estruturas existentes e tem baixo custo.",
+  "depende_de": "Entra em vigor 180 dias após publicado; critérios técnicos e troca de dados com saúde dependem de regulamento; o texto não indica a fonte do apoio financeiro da União.",
+  "gerado_em": "2026-12-08T18:07:46Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

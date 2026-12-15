@@ -1,0 +1,47 @@
+{
+ "id": 2640713,
+ "titulo": "Obriga órgãos públicos a avaliar software livre antes de comprar programas de computador",
+ "tldr": [
+  "Órgãos devem estudar opções de código aberto antes de comprar tecnologia e justificar a escolha de software fechado. Programas pagos pelo poder público serão liberados para reuso, salvo sigilo.",
+  "Órgãos públicos da União, estados e municípios, empresas fornecedoras de software e instituições de ensino e pesquisa.",
+  "Aguarda designação de relator na Comissão de Ciência, Tecnologia e Inovação da Câmara, onde chegou em 09/11/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T19:46:33Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2640713",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3164467",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 14.133, de 2021"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "b04645a0657fd98e",
+ "hash_tramitacao": "3621b6a64116fc41",
+ "tentativa": 2,
+ "entenda": {
+  "contexto": "Software livre e de código aberto é o programa cujo código pode ser consultado, modificado e redistribuído. O texto trata de como órgãos públicos compram e desenvolvem esses programas, com regras na Lei de Licitações.",
+  "na_pratica": [
+   "Órgãos públicos de todos os níveis devem avaliar, no estudo prévio de compras de tecnologia, se é viável usar software livre.",
+   "Quem optar por software fechado deve justificar com critérios técnicos e de custo total, incluindo gastos de migração e risco de dependência do fornecedor.",
+   "Programas feitos para o governo e pagos totalmente com dinheiro público devem ser liberados com licença livre, exceto se envolverem sigilo, segurança, dados pessoais ou direitos de terceiros.",
+   "O governo federal pode criar um Repositório Público Nacional de códigos, com adesão voluntária de estados e municípios."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, comprar licenças fechadas gera gasto recorrente, dependência de fornecedores e dificulta auditar sistemas públicos. O autor afirma que exigir a avaliação de software livre e justificar a escolha pelo custo total traz regra uniforme sem ferir a autonomia local. Segundo ele, o repositório de adesão voluntária permite reaproveitar sistemas pagos com dinheiro público.",
+  "depende_de": "Entra em vigor 180 dias após a publicação; o repositório depende de regulamento do Poder Executivo federal, e o texto não indica a fonte dos recursos.",
+  "gerado_em": "2026-12-04T19:49:32Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

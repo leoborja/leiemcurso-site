@@ -1,0 +1,47 @@
+{
+ "id": 2288609,
+ "titulo": "Remove o teto de valor que o Fies pode financiar por mensalidade de curso",
+ "tldr": [
+  "O agente que opera o Fies deixa de poder fixar um valor máximo de financiamento por mensalidade, podendo continuar fixando apenas um valor mínimo.",
+  "Estudantes financiados pelo Fies e as instituições de ensino superior que recebem esses alunos.",
+  "Aguarda parecer na Comissão de Educação da Câmara; em 02/07/2025 foi aprovado requerimento de audiência pública sobre o tema, com o PL 1013/2025 apensado desde 22/04/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:27:48Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2288609",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2035531",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 10.260, de 2001"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "a15d3db141a375da",
+ "hash_tramitacao": "8fdfc7ac86cf0d08",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Fies é o fundo federal que financia mensalidades de estudantes do ensino superior; hoje o Comitê Gestor do Fies fixa, por resolução, um valor máximo e um mínimo de financiamento por semestre.",
+  "na_pratica": [
+   "O agente operador do Fies deixa de poder definir um valor máximo de financiamento por mensalidade, podendo financiar até 100% do valor cobrado pela instituição de ensino.",
+   "O agente operador continua podendo fixar apenas valores mínimos de financiamento, conforme regras do Comitê Gestor do Fies."
+  ],
+  "hoje": "Hoje a lei permite que o agente operador do Fies fixe valores máximos e mínimos de financiamento; uma resolução do Comitê Gestor do Fies fixa hoje um teto de pouco mais de R$ 3.500,00 por mês.",
+  "segundo_o_autor": "Segundo a justificação, o Fies tem hoje um teto de financiamento de mensalidade de cerca de R$ 3.500,00 por mês, fixado por resolução do Comitê Gestor. O autor afirma que a pandemia reduziu a renda de muitas famílias, dificultando o acesso e a permanência de beneficiários do Fies no ensino superior, e que remover o teto permitiria financiar o valor integral da mensalidade cobrada.",
+  "depende_de": "O texto entra em vigor na data de sua publicação, sem outras condições.",
+  "gerado_em": "2026-12-08T03:27:48Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

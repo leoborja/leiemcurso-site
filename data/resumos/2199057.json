@@ -1,0 +1,50 @@
+{
+ "id": 2199057,
+ "titulo": "Cria política nacional para incentivar produção de combustíveis a partir de madeira",
+ "tldr": [
+  "Cria a Política Nacional de Biocombustíveis Florestais, com regras para plantio de florestas voltadas à produção de energia, dispensa de licenciamento ambiental para esse cultivo em áreas degradadas e nova fonte de financiamento via Cide.",
+  "Produtores rurais e empresas que plantam florestas para energia, órgãos ambientais e o Ministério da Agricultura.",
+  "Aguarda designação de relator na Comissão de Meio Ambiente e Desenvolvimento Sustentável da Câmara, com último andamento em 16/07/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T04:39:12Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2199057",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1736286",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 10.336, de 2001",
+  "Lei nº 6.938, de 1981"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "4cf5a50a92cbbf9c",
+ "hash_tramitacao": "b1b2530b0d72b1d2",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Cide é um tributo federal cobrado sobre petróleo, gás natural e álcool combustível, cujo dinheiro hoje financia subsídios a combustíveis, projetos ambientais e transporte, entre outros usos definidos em lei.",
+  "na_pratica": [
+   "Produtores que plantam florestas para energia em áreas degradadas ficam dispensados de licenciamento ambiental, bastando uma declaração própria com responsável técnico.",
+   "O transporte de biocombustíveis florestais passa a exigir nota fiscal e uma guia de trânsito florestal regulamentada pelo Ministério da Agricultura.",
+   "O dinheiro da Cide passa a poder financiar também programas e projetos da nova política de biocombustíveis florestais.",
+   "Pelo menos 60% dos recursos das taxas de reposição florestal devem ir a programas de fomento a florestas plantadas com potencial energético."
+  ],
+  "hoje": "Hoje a Cide pode financiar subsídios a combustíveis, projetos ambientais do petróleo e gás, infraestrutura de transportes e auxílio a famílias de baixa renda; o projeto acrescenta o financiamento da nova política florestal a essa lista.",
+  "segundo_o_autor": "Segundo a justificação, o Brasil depende de importação de carvão mineral para a indústria, o que prejudica a balança comercial, e o autor cita que as importações de carvão metalúrgico subiram US$ 1,6 bilhão entre 2016 e 2017. O autor afirma que os biocombustíveis florestais são uma alternativa renovável ao carvão mineral e que uma política nacional dedicada ao setor fortaleceria essa cadeia produtiva.",
+  "depende_de": "O texto diz que entra em vigor na data de sua publicação; vários pontos, como a guia de trânsito florestal, dependem de regulamentação do Ministério da Agricultura.",
+  "gerado_em": "2026-12-08T04:39:12Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

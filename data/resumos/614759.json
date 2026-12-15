@@ -1,0 +1,48 @@
+{
+ "id": 614759,
+ "titulo": "Permite pagar mensalidade de bolsa do Proies com atraso sem cancelar o desconto",
+ "tldr": [
+  "Universidades que concederam bolsas Proies e não receberam a tempo o certificado que cobre 90% da mensalidade podem usar esse certificado, quando sair, para pagar prestações seguintes, sem perder a bolsa, se tiverem pago ao menos 10% em dinheiro.",
+  "Instituições de ensino superior que aderiram ao Proies em 2012 e os alunos com bolsa do programa.",
+  "Aguarda parecer na Comissão de Finanças e Tributação da Câmara desde 02/12/2025, com os projetos PL 2965/2022 e PL 2966/2022 apensados."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:04:16Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=614759",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1251610",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 12.688, de 2012"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "c3fa9654c476c558",
+ "hash_tramitacao": "645927b574394228",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Proies é um programa federal que permite a universidades privadas pagarem parte de tributos com bolsas de estudo em vez de dinheiro, convertidas mensalmente em títulos do Tesouro Nacional.",
+  "na_pratica": [
+   "Universidades passam a poder usar o certificado do Tesouro atrasado para pagar a prestação do mês seguinte ou prestações já vencidas.",
+   "A universidade mantém o direito ao programa mesmo com o atraso, desde que tenha pago em dinheiro pelo menos 10% do valor da prestação.",
+   "O uso retroativo do certificado não pode ser usado pela mantenedora como motivo para excluir a instituição do programa."
+  ],
+  "hoje": "Hoje a lei prevê que o valor não cobrido pelo certificado deve ser pago em moeda corrente todo mês, sem prever o que fazer se o certificado atrasar.",
+  "segundo_o_autor": "Segundo a justificação, universidades que entraram no Proies em 2012 concederam as bolsas, mas por problemas operacionais não receberam a tempo os certificados do Tesouro que deveriam cobrir 90% das mensalidades. Isso as obrigou a pagar em dinheiro os tributos para não serem excluídas do programa. O autor afirma que a lei precisa prever a obtenção retroativa desses certificados para uso em pagamentos futuros.",
+  "depende_de": "O texto entra em vigor na data de publicação e não cria gasto público, pois trata de uso de certificados já previstos na lei do Proies.",
+  "gerado_em": "2026-12-08T03:04:16Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

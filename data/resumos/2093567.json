@@ -1,0 +1,49 @@
+{
+ "id": 2093567,
+ "titulo": "Obriga município de origem do paciente a pagar ao município que o atendeu pelo SUS",
+ "tldr": [
+  "Quando alguém é atendido pelo SUS em município diferente do seu, o município de origem passa a ter de ressarcir os gastos ao município que atendeu, com juros e multa em caso de atraso.",
+  "Municípios, por meio das secretarias de saúde, e pacientes do SUS atendidos fora do município onde moram.",
+  "Está na Comissão de Finanças e Tributação da Câmara desde 08/12/2025, após prazo de emendas ao projeto encerrado em 05/12/2024 sem emendas apresentadas."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:04:16Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2093567",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1481736",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.656, de 1998"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "8c0e3cfa80ceb8ce",
+ "hash_tramitacao": "67fe512dab3b31ba",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "No sistema de planos de saúde privados existe o chamado ressarcimento ao SUS: quando um segurado usa a rede pública, a operadora do plano reembolsa o SUS, com prazo de 15 dias e multa em caso de atraso.",
+  "na_pratica": [
+   "O município que atendeu paciente domiciliado em outro município (com população igual ou superior a 300 mil habitantes) pode cobrar desse município de origem os gastos do atendimento pelo SUS.",
+   "O município de origem deve pagar o ressarcimento em até 15 dias após receber o ofício de cobrança; se não pagar, incidem juros de 1% ao mês e multa de 5%.",
+   "Valores não pagos no prazo são inscritos em dívida ativa do município credor, que pode cobrar judicialmente.",
+   "O município receptor deve usar a Agência Nacional de Saúde Suplementar para checar se o paciente tem plano de saúde privado, caso em que o crédito não se aplica."
+  ],
+  "hoje": "Hoje a lei dos planos de saúde prevê ressarcimento ao SUS apenas quando operadoras de planos privados usam a rede pública para atender seus próprios clientes; não existe cobrança de um município a outro pelo atendimento de paciente de fora.",
+  "segundo_o_autor": "Segundo a justificação, municípios que investem em saúde pública acabam atendendo também moradores de outras cidades, sobrecarregando sua rede sem receber nada por isso. O autor afirma que o projeto aplica ao caso a mesma lógica já usada no ressarcimento das operadoras de planos de saúde ao SUS, para estimular que todos os municípios invistam em sua própria rede.",
+  "depende_de": "O texto entra em vigor na data de sua publicação.",
+  "gerado_em": "2026-12-08T03:04:16Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

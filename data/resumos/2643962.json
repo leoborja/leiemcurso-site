@@ -1,0 +1,43 @@
+{
+ "id": 2643962,
+ "titulo": "Cria um sistema público na internet com dados das emendas parlamentares destinadas à saúde",
+ "tldr": [
+  "Emendas parlamentares são verbas que os parlamentares indicam no orçamento. O texto reúne em um site aberto os dados das que vão para o SUS: autor, valores, destino, finalidade e andamento, além de um código para acompanhar cada uma.",
+  "A União, estados, Distrito Federal e municípios que recebem emendas para a saúde, além dos cidadãos que consultam os dados.",
+  "Foi desapensado do PL 4615/2026 em 16/11/2026. Chegou à Comissão de Saúde da Câmara em 23/11/2026 e aguarda a escolha de um relator."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T19:12:32Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2643962",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3173081",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "00cde7631fc5e8a8",
+ "hash_tramitacao": "98c99ce5280323b5",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "Emendas parlamentares são indicações feitas por deputados e senadores para destinar dinheiro do orçamento federal a fins específicos; parte delas vai para ações e serviços de saúde do SUS.",
+  "na_pratica": [
+   "A União passa a ter de manter um site público e gratuito, com dados abertos, sobre todas as emendas parlamentares que mandam dinheiro federal para a saúde.",
+   "O site deve mostrar autor, ano, valores reservados e pagos, quem recebeu, onde e para quê foi usado o dinheiro, e a situação da execução e da prestação de contas.",
+   "Cada emenda deve ter um código único para seguir o dinheiro da indicação até a entrega da obra, bem ou serviço e a prestação de contas.",
+   "A União deve montar o sistema com estados e municípios, aproveitando sistemas que já existem e respeitando a proteção de dados pessoais."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, as informações sobre emendas para a saúde estão espalhadas em vários sistemas, o que dificulta acompanhar cada uma da indicação até o uso do dinheiro. O autor afirma que o texto só reúne dados já registrados, sem criar burocracia nova nem mudar regras de execução. Ele cita relatório de auditoria do Ministério da Saúde que apontou propostas de devolução de \"cerca de R$ 26 milhões\" e compara com o sistema criado para políticas da primeira infância.",
+  "depende_de": "Entra em vigor na publicação; o Poder Executivo tem cento e oitenta dias para regulamentar. O texto não indica a fonte dos recursos para o sistema.",
+  "gerado_em": "2026-12-04T19:15:54Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

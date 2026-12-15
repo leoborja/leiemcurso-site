@@ -1,0 +1,50 @@
+{
+ "id": 2373293,
+ "titulo": "Muda o cálculo dos rendimentos pagos ao Tesouro sobre o dinheiro da União no Banco Central",
+ "tldr": [
+  "O dinheiro da União no Banco Central passa a render pela taxa dos títulos públicos que o banco tem, com cálculo e repasse diários ao Tesouro. Depósitos no Banco do Brasil e Caixa seguem pela Selic.",
+  "Tesouro Nacional, Banco Central, Banco do Brasil e Caixa Econômica Federal.",
+  "Enviado pelo Poder Executivo em 10/07/2023. Pedido de urgência apresentado em 14/10/2024; aguarda despacho do presidente da Câmara."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T02:31:55Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2373293",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2298710",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 7.862, de 1989",
+  "Lei nº 8.177, de 1991",
+  "Lei nº 9.027, de 1995"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "8bb10c53a5a590fa",
+ "hash_tramitacao": "54c614b313e6dcd9",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Conta Única do Tesouro reúne no Banco Central o dinheiro em caixa do governo federal, que rende juros pagos ao Tesouro. Órgãos que não podem usar essa conta podem, excepcionalmente, depositar no Banco do Brasil ou na Caixa.",
+  "na_pratica": [
+   "O Banco Central passa a calcular e repassar todo dia ao Tesouro os rendimentos, pela taxa média dos títulos públicos em seu poder.",
+   "Banco do Brasil e Caixa repassam a cada dez dias, com saldos corrigidos diariamente pela Selic até o repasse.",
+   "Ao entrar em vigor, saldos pendentes são transferidos pelo Banco Central ao Tesouro."
+  ],
+  "hoje": "Hoje o Banco Central e os bancos repassam ao Tesouro, a cada dez dias, os rendimentos pela Selic sobre os saldos diários do período anterior, sem corrigir até o repasse.",
+  "segundo_o_autor": "Segundo a exposição de motivos, o Tribunal de Contas da União apontou desequilíbrio porque os rendimentos não consideravam a atualização diária com juros. O texto reúne as regras em uma só lei e faz o cálculo e o repasse diários no Banco Central. O prazo de vigência dá tempo para ajustar os sistemas.",
+  "depende_de": "Entra em vigor no primeiro dia útil do sétimo mês após a publicação.",
+  "gerado_em": "2026-12-15T02:31:55Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

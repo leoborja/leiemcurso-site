@@ -1,0 +1,48 @@
+{
+ "id": 2572246,
+ "titulo": "Muda regras sobre transferência da permissão de táxi e o dever de manter o serviço",
+ "tldr": [
+  "Reescreve regras já previstas na lei: a permissão de táxi pode ser transferida, inclusive para a família em caso de morte do taxista. Se o serviço ficar parado sem justificativa, há multa e perda da permissão.",
+  "Taxistas que têm permissão, seus familiares e as prefeituras que concedem e fiscalizam as permissões.",
+  "Aprovado no Senado, chegou à Câmara em 14/10/2025 e aguarda despacho do presidente da Câmara. Em 22/10/2025 foram apresentados pedidos para que tramite com prioridade."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "justificacao_senado",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T20:39:30Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2572246",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3022608",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 12.468, de 2011"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "ce849d781da48347",
+ "hash_tramitacao": "0890a25bb2b4126f",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "A outorga de táxi é a autorização que o poder público, em geral a prefeitura, dá a um taxista para explorar o serviço. A profissão de taxista é regulada por lei federal.",
+  "na_pratica": [
+   "Taxistas podem transferir a outorga a outra pessoa, que assume as mesmas condições pelo prazo que falta, e a prefeitura é obrigada a aceitar se os documentos estiverem em ordem.",
+   "Taxistas não podem parar de prestar o serviço sem justificativa ou autorização; quem deixar a outorga parada por culpa própria paga multa, perde a outorga e fica 3 anos sem poder obter outra.",
+   "A família do taxista que morrer tem até 1 ano para pedir a outorga para si ou indicar outra pessoa.",
+   "Quem estiver com vistoria ou licença atrasada quando a lei entrar em vigor tem 6 meses para regularizar."
+  ],
+  "hoje": "A lei em vigor já permite transferir a outorga e já prevê regras quase iguais sobre interrupção do serviço, punições, herança pela família e prazo de 6 meses para regularizar.",
+  "segundo_o_autor": "Segundo a justificação, o Supremo Tribunal Federal derrubou a regra federal que permitia transferir e herdar outorgas de táxi, com efeito a partir de abril de 2025, e muitas prefeituras anunciaram que deixariam de autorizar transferências. O autor afirma que o texto volta a garantir a transferência e evita uma onda de ações na Justiça. Ele argumenta que muitas famílias vivem do táxi e que, sem a transferência, o veículo perderia valor para quem vende.",
+  "depende_de": "Entra em vigor na data da publicação; a transferência depende do cumprimento dos requisitos da legislação local, e a fiscalização cabe a quem concede a outorga.",
+  "gerado_em": "2026-12-04T20:42:48Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

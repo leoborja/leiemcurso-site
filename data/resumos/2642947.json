@@ -1,0 +1,49 @@
+{
+ "id": 2642947,
+ "titulo": "Fixa distâncias mínimas e alertas obrigatórios na tornozeleira eletrônica de agressores da Lei Maria da Penha",
+ "tldr": [
+  "O monitoramento do agressor passa a ter zona de alerta de pelo menos 1.000 metros e zona proibida de pelo menos 500 metros, com aviso à vítima e à polícia ao entrar em qualquer uma delas e em falhas do aparelho.",
+  "Mulheres sob medida protetiva com monitoramento do agressor, agressores monitorados, polícias, juízes e estados que operam o sistema.",
+  "Aguarda designação de relator na Comissão de Segurança Pública e Combate ao Crime Organizado da Câmara desde 26/11/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T00:30:31Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2642947",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3170921",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 11.340, de 2006"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "13d501dad760dc08",
+ "hash_tramitacao": "3e60b0b995d12bf4",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A monitoração eletrônica é uma medida protetiva em que o agressor usa tornozeleira e a vítima recebe um aparelho ou aplicativo que avisa se ele se aproxima. O juiz decide a medida.",
+  "na_pratica": [
+   "O sistema deve usar zona de advertência de no mínimo 1.000 metros e zona de exclusão de no mínimo 500 metros dos locais da vítima; o juiz pode ampliar, nunca reduzir.",
+   "Vítima e polícia mais próxima recebem alerta automático quando o agressor entra em qualquer das duas zonas, com prioridade máxima na zona de exclusão.",
+   "Falha técnica, perda de sinal ou bateria fraca nos aparelhos geram alerta à central, à polícia e à vítima.",
+   "Os alertas à vítima são silenciosos por padrão, e ela pode mudar isso quando quiser."
+  ],
+  "hoje": "A lei já prevê a monitoração eletrônica do agressor com aparelho que avisa a vítima sobre a aproximação, mas não fixa distâncias mínimas.",
+  "segundo_o_autor": "Segundo a justificação, a lei manda avisar vítima e polícia quando o agressor entra no perímetro proibido, mas não fixa distância mínima, e cada estado adota um padrão. O autor cita que o Paraná usa raio mínimo combinado de 700 metros. Segundo ele, os pisos copiam práticas já usadas por tribunais, e o alerta silencioso evita que o agressor perceba o aviso.",
+  "depende_de": "Entra em vigor na publicação; estados e municípios têm 90 dias para adaptar os sistemas do Programa Alerta Mulher Segura às distâncias mínimas.",
+  "gerado_em": "2026-12-15T00:30:31Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

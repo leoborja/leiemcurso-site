@@ -1,0 +1,51 @@
+{
+ "id": 2255228,
+ "titulo": "Cria título financeiro para instituições de ensino venderem dívidas de mensalidades no mercado",
+ "tldr": [
+  "Escolas e faculdades passam a poder transformar dívidas de mensalidades em um título chamado Certificado de Recebíveis Educacionais, vendido no mercado financeiro, com isenção de alguns impostos durante a pandemia.",
+  "Instituições de ensino (da educação infantil ao ensino superior), estudantes e responsáveis que financiam mensalidades, e o BNDES.",
+  "Aguarda parecer na Comissão de Educação da Câmara; relatoria designada em 09/04/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T01:20:27Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2255228",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1904164",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.514, de 1997",
+  "Lei nº 9.430, de 1996",
+  "Lei nº 9.779, de 1999"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "c033bedf63ae45bd",
+ "hash_tramitacao": "d4a0f0657c00302b",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Securitização é a transformação de uma dívida (como uma mensalidade escolar a receber) em um título que pode ser vendido a investidores no mercado financeiro.",
+  "na_pratica": [
+   "Instituições de ensino podem usar contratos de mensalidade como garantia para empresas emitirem o Certificado de Recebíveis Educacionais e vendê-lo no mercado.",
+   "Esse certificado pode ser negociado em bolsas de valores e mercados de balcão, seguindo regras de títulos de crédito.",
+   "As mensalidades de estudantes que originaram esses certificados tiveram vencimento prorrogado por 3 meses durante o estado de calamidade da pandemia.",
+   "Os rendimentos desses certificados ficam isentos de Imposto de Renda e de IOF enquanto durar o período da calamidade pública."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "",
+  "depende_de": "O Conselho Monetário Nacional deve regulamentar prazos e condições de emissão e resgate do certificado; as isenções de imposto valem só durante o período definido na Emenda Constitucional nº 106, de 2020.",
+  "gerado_em": "2026-12-08T01:20:27Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

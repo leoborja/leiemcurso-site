@@ -1,0 +1,47 @@
+{
+ "id": 2222726,
+ "titulo": "Cria política nacional de atendimento e informação sobre a doença de Crohn e a retocolite ulcerativa",
+ "tldr": [
+  "O SUS passa a fazer campanhas, mutirões de colonoscopia e prioridade de exames para suspeitos dessas doenças, com prazo máximo de 30 dias. Cria a campanha Maio Roxo.",
+  "Pessoas com doença de Crohn ou retocolite ulcerativa, suas famílias, escolas e o SUS da União, estados e municípios.",
+  "Virou a Lei 15.138, sancionada com vetos parciais em 21/05/2025 e publicada no Diário Oficial em 22/05/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-14T23:50:51Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2222726",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1814294",
+ "inteiro_teor": "completo",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/L15138.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "941dde367efa5796",
+ "hash_tramitacao": "d8fa4aab533bab51",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A doença de Crohn e a retocolite ulcerativa são doenças inflamatórias do intestino. A política é executada em conjunto por União, estados, DF e municípios, por meio do SUS.",
+  "na_pratica": [
+   "Pacientes com suspeita da doença após a primeira consulta têm prioridade em exames de laboratório e imagem, que devem ser feitos em até 30 dias.",
+   "Hospitais públicos devem fazer mutirões de colonoscopia, com prioridade para casos suspeitos de Crohn e retocolite.",
+   "Postos e serviços especializados do SUS devem manter programa permanente de orientação para pacientes recém-diagnosticados.",
+   "Todo mês de maio ocorre a campanha Maio Roxo, com divulgação sobre sintomas, tratamento e prevenção do bullying nas escolas."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, faltam informação sobre as doenças e orientação sobre os remédios, e equipes despreparadas demoram a diagnosticar. O autor cita que em 2019 os casos de pacientes que recebem remédio pelo SUS ultrapassavam 100.000. Segundo ele, não havia regras específicas para essas doenças, e a política atende a um pedido antigo das associações de pacientes. O projeto original também previa celas individuais para presos em crise, o que não consta da lei.",
+  "depende_de": "Entra em vigor 180 dias após a publicação; o texto não indica a fonte dos recursos para mutirões e campanhas.",
+  "gerado_em": "2026-12-14T23:50:51Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

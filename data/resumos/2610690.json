@@ -1,0 +1,46 @@
+{
+ "id": 2610690,
+ "titulo": "Aumenta o limite de receita para caminhoneiro autônomo ser MEI",
+ "tldr": [
+  "O limite de receita bruta anual para o transportador autônomo de cargas se enquadrar como Microempreendedor Individual sobe de R$ 251.600,00 para R$ 500.000,00, com reajuste automático todo ano pelo IPCA.",
+  "Transportadores autônomos de cargas enquadrados ou que desejam se enquadrar como MEI.",
+  "Apresentado na Câmara, aguardando despacho do presidente para distribuição às comissões, desde 19/03/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-05T00:30:46Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2610690",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3101267",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei Complementar nº 123, de 2006"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "f2d8048ac201d693",
+ "hash_tramitacao": "e3e0c1da97b02756",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "O MEI é o regime simplificado de tributação para quem trabalha por conta própria, com limite de receita anual definido em lei; transportadores autônomos de carga podem se enquadrar nesse regime até certo limite de faturamento.",
+  "na_pratica": [
+   "O limite de receita bruta anual para o transportador autônomo de carga se manter como MEI passaria de R$ 251.600,00 para R$ 500.000,00.",
+   "No caso de início de atividade no meio do ano, o limite mensal usado para calcular o teto passaria a ser R$ 41.666,70 por mês, multiplicado pelos meses de atividade no ano.",
+   "Esses valores passam a ser reajustados todo ano, a partir de 1º de janeiro, conforme a variação do IPCA."
+  ],
+  "hoje": "Segundo a justificação, o limite atual de receita bruta anual para o transportador autônomo de carga no MEI é de R$ 251.600,00, sem reajuste automático pela inflação.",
+  "segundo_o_autor": "Segundo a justificação, o limite atual de R$ 251.600,00 é insuficiente para transportadores autônomos de carga, cuja receita bruta é alta por conta de custos operacionais (combustível, manutenção, seguros, pedágios), sem que isso signifique renda líquida elevada. O autor afirma que isso exclui parte desses profissionais do regime simplificado do MEI, empurrando-os para a informalidade ou para regimes tributários mais complexos. Ele defende também o reajuste anual pelo IPCA para evitar que o limite fique defasado com o tempo, exigindo novas leis apenas para recompor a inflação.",
+  "depende_de": "O texto entra em vigor na data de publicação e não depende de regulamentação adicional.",
+  "gerado_em": "2026-12-05T00:38:26Z",
+  "versao": "2026-12-04.3",
+  "modelo": "sonnet"
+ }
+}

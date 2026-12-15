@@ -1,0 +1,43 @@
+{
+ "id": 2483420,
+ "titulo": "Obriga operadoras de celular a autenticar o número de quem liga e a validar a identidade na ativação de chips",
+ "tldr": [
+  "Quem recebe ligação passa a ver se o número é verificado. Ativar chip passa a exigir validação segura da identidade, como biometria, e só informar o CPF deixa de bastar. Operadoras teriam 180 dias para se adaptar.",
+  "Operadoras de telefonia móvel, a Anatel (agência que regula as telecomunicações) e usuários de celular.",
+  "A Câmara aprovou uma versão alterada (substitutivo) em 28/10/2025, com tramitação prioritária, e enviou o texto ao Senado em 04/11/2025. Aguarda análise do Senado."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T19:17:11Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2483420",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2853164",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "07487c2be3e5af57",
+ "hash_tramitacao": "00acb6b6e7c61009",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "",
+  "na_pratica": [
+   "Operadoras de celular passam a ter de informar, no momento da chamada, que o número de quem liga foi validado e pertence a um titular identificado, sem expor dados pessoais.",
+   "Operadoras devem confirmar a identidade de quem ativa um chip novo por meio seguro, como reconhecimento facial ou biometria, conforme regras da Anatel.",
+   "Fica proibido ativar linha só com dados digitados pelo consumidor, como o CPF, sem verificação adicional.",
+   "Operadoras que descumprirem ficam sujeitas a multas e suspensão de serviços, conforme regulamentação da Anatel."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, criminosos aproveitam a facilidade de comprar e ativar chips para aplicar golpes por telefone, como fraudes financeiras e extorsões contra idosos. O autor afirma que a identificação da chamada sem expor dados e a verificação rigorosa na ativação de chips dificultam o uso de linhas para crimes. Ele compara a identificação ao selo de verificação usado em aplicativos de mensagens.",
+  "depende_de": "Entra em vigor na publicação, com 180 dias para as operadoras se adaptarem; os procedimentos dependem de regulamentação da Anatel. O texto enviado ao Senado foi um substitutivo, que pode ser diferente do original.",
+  "gerado_em": "2026-12-04T19:20:22Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

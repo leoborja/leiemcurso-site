@@ -1,0 +1,51 @@
+{
+ "id": 2260883,
+ "titulo": "Limita valor da taxa cobrada pelo registro de garantias de crédito rural",
+ "tldr": [
+  "Fixa teto nacional de R$ 250 para registrar garantias de financiamento rural, muda o prazo de registro de imóveis e cria sistema eletrônico nacional de registro de imóveis.",
+  "Produtores rurais, cartórios de registro de imóveis, o Operador Nacional de Registro Eletrônico, o CNJ e o Banco Central.",
+  "Aguarda parecer na Comissão de Finanças e Tributação da Câmara; novo relator designado em 11/11/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:03:49Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2260883",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1924886",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 6.015, de 1973",
+  "Lei nº 10.169, de 2000",
+  "Lei nº 11.977, de 2009"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "4f3f4dbafbc98578",
+ "hash_tramitacao": "e5ca4bab3b10287c",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O registro de garantias de empréstimos rurais é feito em cartórios de imóveis, que cobram emolumentos sem teto nacional para esse serviço específico. O texto cria esse teto e regras para um sistema eletrônico de registro de imóveis, operado pelo ONR.",
+  "na_pratica": [
+   "Cartórios de registro de imóveis não podem cobrar mais de R$ 250 para registrar garantias de financiamento rural.",
+   "Cartórios devem concluir o registro de imóveis em até 10 dias úteis após o protocolo do título.",
+   "Registradores de todo o país devem instituir sistema de registro eletrônico de imóveis em até 120 dias.",
+   "O penhor rural deixa de precisar de registro em cartório e passa a exigir registro eletrônico em entidade autorizada pelo Banco Central."
+  ],
+  "hoje": "Hoje a lei não fixa teto nacional para emolumentos de garantias rurais, e o prazo geral de registro de imóveis já é de 10 dias, com exceção de 5 dias em casos simples.",
+  "segundo_o_autor": "Segundo a justificação, cartórios cobram valores elevados e demoram meses para registrar garantias rurais, o que encarece o crédito agrícola. O autor cita que a CNA estima que esses custos elevam em até 1,5 ponto percentual a taxa do financiamento rural. Ele defende o teto nacional e a digitalização dos registros como solução para reduzir custo e burocracia.",
+  "depende_de": "Entra em vigor na data de publicação; depende de regulamentação conjunta do CNJ e do Banco Central para a interoperabilidade dos sistemas de registro.",
+  "gerado_em": "2026-12-08T02:03:49Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

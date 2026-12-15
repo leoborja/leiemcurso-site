@@ -1,0 +1,49 @@
+{
+ "id": 2237793,
+ "titulo": "Cria cadastro de médicos para atender pacientes pobres com preço limitado",
+ "tldr": [
+  "Cria-se um cadastro no Ministério da Saúde de profissionais que aceitam atender pacientes de baixa renda cobrando no máximo o dobro do valor pago pelo SUS, com benefício no imposto de renda desses médicos.",
+  "Médicos e estabelecimentos de saúde que aderirem ao cadastro, e pacientes inscritos no Cadastro Único para Programas Sociais.",
+  "Aguarda parecer na Comissão de Saúde da Câmara, após abertura de prazo para emendas encerrada sem emendas em 17/10/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T04:33:07Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2237793",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1859575",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.249"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "7f25d0f519f48326",
+ "hash_tramitacao": "94f8a58fe7ec2247",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A tabela SUS define o valor que o sistema público paga por cada procedimento médico. O projeto cria um programa em que médicos cobram diretamente do paciente, usando essa tabela como referência de preço máximo.",
+  "na_pratica": [
+   "Médicos e estabelecimentos interessados passam a poder se cadastrar no Ministério da Saúde para atender pacientes inscritos no Cadastro Único para Programas Sociais.",
+   "Esses profissionais podem cobrar diretamente do paciente até o dobro do valor da tabela SUS para a especialidade, mediante recibo detalhado.",
+   "As consultas ficam limitadas a 35 atendimentos diários por profissional, salvo autorização do Ministério da Saúde para exceder esse limite.",
+   "A renda desses médicos no programa passa a ser tributada pela metade da alíquota normal do Imposto de Renda, e os juros sobre capital próprio das empresas passam a ser tributados a 16%."
+  ],
+  "hoje": "Hoje os juros pagos como remuneração do capital próprio das empresas são tributados com imposto de renda na fonte à alíquota de 17,5%.",
+  "segundo_o_autor": "Segundo a justificação, pacientes do SUS enfrentam filas longas e falta de estrutura, e não têm condições de pagar planos de saúde ou médicos particulares. O autor afirma que o programa criaria uma alternativa de atendimento com preço limitado e benefício fiscal para atrair médicos, compensando a renúncia fiscal com aumento de 1 ponto percentual no imposto sobre juros de capital próprio das empresas.",
+  "depende_de": "O texto diz que a tributação diferenciada passa a valer a partir de certo ano-calendário e que entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-08T04:33:07Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

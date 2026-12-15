@@ -1,0 +1,49 @@
+{
+ "id": 2139160,
+ "titulo": "Permite ao locador negativar inquilino inadimplente em cadastro de crédito",
+ "tldr": [
+  "O locador de imóvel urbano passa a poder inscrever o inquilino em cadastro de proteção ao crédito quando houver falta de pagamento do aluguel, e deve retirar o nome do cadastro assim que o pagamento for normalizado, sob pena de multa de um mês de aluguel.",
+  "Locadores e locatários de imóveis urbanos.",
+  "Retirada de pauta por acordo na Comissão de Defesa do Consumidor da Câmara em 03/09/2025, após leitura de parecer e discussão."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:19:40Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2139160",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1562798",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.245, de 1991"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "40a48a7ef6761b41",
+ "hash_tramitacao": "3ae42caa1a2a1251",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Lei do Inquilinato regula os contratos de aluguel de imóveis urbanos. Hoje ela permite ao locador desfazer a locação em caso de falta de pagamento do aluguel, mas não trata de inscrição do inquilino em cadastro de proteção ao crédito.",
+  "na_pratica": [
+   "O locador passa a poder requerer a inscrição do inquilino inadimplente em cadastro de proteção ao crédito.",
+   "O locador deve retirar o nome do inquilino do cadastro logo que o pagamento for normalizado.",
+   "O locador que não retirar o nome do cadastro deve pagar multa equivalente a um mês de aluguel, que pode ser compensada em pagamento futuro.",
+   "A lei entra em vigor noventa dias após sua publicação."
+  ],
+  "hoje": "Hoje a lei permite desfazer a locação por falta de pagamento, mas não prevê inscrição do inquilino inadimplente em cadastro de proteção ao crédito.",
+  "segundo_o_autor": "Segundo a justificação, a lei do inquilinato trata de forma desequilibrada a relação entre locador e inquilino, deixando o locador sem proteção contra inadimplência recorrente. O autor afirma que permitir a negativação, com obrigação de retirada após o pagamento, traria mais equilíbrio ao contrato e poderia aumentar a oferta de imóveis para locação.",
+  "depende_de": "O texto entra em vigor noventa dias após sua publicação.",
+  "gerado_em": "2026-12-08T03:19:40Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

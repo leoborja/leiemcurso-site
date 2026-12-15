@@ -1,0 +1,48 @@
+{
+ "id": 2078437,
+ "titulo": "Permite sacar o FGTS em qualquer tipo de desastre, não só os naturais",
+ "tldr": [
+  "A lei atual só permite sacar o FGTS em casos de desastre natural definidos por decreto. O projeto amplia a regra para qualquer desastre, incluindo os causados por negligência, como rompimento de barragem.",
+  "Trabalhadores com conta vinculada ao FGTS atingidos por desastres.",
+  "Está na Mesa da Câmara, apensado a outro projeto (PL 7472/2010), com último andamento em 13/03/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T04:13:21Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2078437",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1438089",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.036, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "e6f511273e8e5d63",
+ "hash_tramitacao": "dd8c6fa74cc7b5e9",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O FGTS é um fundo formado por depósitos obrigatórios dos empregadores sobre o salário dos trabalhadores, e a lei lista as situações em que o trabalhador pode sacar o dinheiro antes da demissão.",
+  "na_pratica": [
+   "Trabalhadores atingidos por qualquer desastre classificado na Cobrade (classificação oficial de desastres) poderão sacar a conta do FGTS.",
+   "O valor máximo do saque e a forma de comprovar que o trabalhador mora na área atingida ficam definidos em regulamento do Poder Executivo.",
+   "A regra passa a valer também para desastres causados por falhas humanas, como rompimento de barragens, e não só por fenômenos naturais."
+  ],
+  "hoje": "Hoje a lei permite o saque apenas em caso de desastre definido por decreto como desastre natural, e deslizamentos de encosta e rompimentos de barragem não estavam incluídos nessa lista.",
+  "segundo_o_autor": "Segundo a justificação, o decreto que define desastre natural não incluía deslizamentos de encosta, que o autor cita como o tipo de desastre que mais causa mortes no Brasil, nem desastres causados por negligência, como o rompimento da barragem do Fundão em Mariana. Ele afirma que a mudança evita que responsáveis por desastres provocados usem a classificação como defesa em processos de indenização.",
+  "depende_de": "O texto deixa para um regulamento do Poder Executivo definir o valor máximo do saque e a forma de comprovar que o trabalhador mora na área atingida.",
+  "gerado_em": "2026-12-08T04:13:21Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

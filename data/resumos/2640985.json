@@ -1,0 +1,48 @@
+{
+ "id": 2640985,
+ "titulo": "Cria regras de transparência e contra discriminação em sistemas automatizados de decisão",
+ "tldr": [
+  "Garante revisão humana e contestação de decisões automatizadas, proíbe uso discriminatório e exige avaliação de riscos antes do uso de sistemas de alto impacto. Também muda a Lei Geral de Proteção de Dados para exigir revisão por pessoa.",
+  "Empresas, pessoas e órgãos públicos que desenvolvem ou usam sistemas automatizados, e pessoas afetadas por decisões desses sistemas.",
+  "Tramita junto (apensada) com o PL 1523/2026, com prioridade, e está sujeita a votação no Plenário da Câmara. O último andamento foi a publicação, em 16/11/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T19:26:37Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2640985",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3164752",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 13.709, de 2018",
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "5bb7793f188e42e5",
+ "hash_tramitacao": "4308648f5d706e38",
+ "tentativa": 2,
+ "entenda": {
+  "contexto": "Sistemas automatizados de decisão são programas de computador, incluindo inteligência artificial, que ajudam a decidir sobre crédito, emprego, saúde ou benefícios. A Lei Geral de Proteção de Dados já trata de parte disso.",
+  "na_pratica": [
+   "Quem for afetado por decisão automatizada relevante passa a ter direito a ser informado, pedir revisão humana, contestar a decisão e corrigir dados errados.",
+   "Fica proibido usar esses sistemas para discriminar por raça, religião, sexo, deficiência, idade ou outro critério proibido, ou com dados obtidos ilegalmente.",
+   "Empresas e órgãos públicos que usam sistemas que afetam crédito, trabalho, saúde ou justiça devem fazer antes uma avaliação de riscos e mantê-la atualizada.",
+   "A revisão de decisão automatizada prevista na Lei Geral de Proteção de Dados deve ser feita por uma pessoa capaz de reavaliar o caso."
+  ],
+  "hoje": "Pela Lei Geral de Proteção de Dados, a pessoa pode pedir revisão de decisões tomadas só por máquina e receber informações sobre os critérios usados, mas a lei não exige que a revisão seja feita por uma pessoa.",
+  "segundo_o_autor": "Segundo a justificação, estudos mostram que algoritmos podem reproduzir falhas e discriminação, afetando acesso a emprego, crédito e serviços. O autor afirma que não existe lei específica sobre isso e propõe regras de transparência, revisão humana e avaliação de riscos. Segundo ele, o modelo é moderado e não cria estruturas pesadas que atrapalhem a inovação.",
+  "depende_de": "Entra em vigor 12 meses depois de publicada; o Poder Executivo tem 180 dias para regulamentar, podendo dar regras diferentes conforme o porte e o risco.",
+  "gerado_em": "2026-12-04T19:29:40Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

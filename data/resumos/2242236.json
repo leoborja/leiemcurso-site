@@ -1,0 +1,49 @@
+{
+ "id": 2242236,
+ "titulo": "Suspende pagamento de empréstimos consignados durante calamidade pública",
+ "tldr": [
+  "Durante estado de calamidade pública nacional e até 90 dias após o fim dele, ficam suspensos os pagamentos de empréstimos consignados de pessoas físicas, que depois devem ser renegociados com prazo maior e sem cobrança de taxas extras.",
+  "Pessoas físicas com empréstimos consignados, principalmente aposentados, e as instituições financeiras que concedem esses empréstimos.",
+  "Aguarda designação de relator na Comissão de Saúde da Câmara, com último andamento em 19/03/2025; recebeu parecer favorável em comissão anterior em 14/06/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:53:40Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2242236",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1871130",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 10.820, de 2003"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "8043b8acb144c17d",
+ "hash_tramitacao": "ad4ba8950522d6c0",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Empréstimos consignados são descontados direto da folha de pagamento ou do benefício do trabalhador ou aposentado, com desconto limitado a parte do valor do benefício. O projeto trata do que acontece com esses pagamentos durante uma calamidade pública.",
+  "na_pratica": [
+   "Pagamentos de empréstimos consignados de pessoas físicas ficam suspensos entre o início de um estado de calamidade pública nacional e 90 dias após seu fim.",
+   "As instituições financeiras devem renegociar os empréstimos, alongando os prazos e ajustando as taxas de juros em benefício do devedor.",
+   "Para empréstimos garantidos por aposentadoria pública, a taxa de juros na renegociação não pode passar de 110% da taxa Selic.",
+   "Na renegociação, fica proibida a cobrança de taxas extras ou a inscrição do devedor em cadastro de inadimplentes."
+  ],
+  "hoje": "A lei em vigor hoje permite o desconto de empréstimos consignados direto do benefício, no limite de 30% do seu valor, sem prever suspensão em casos de calamidade pública.",
+  "segundo_o_autor": "Segundo a justificação, a pandemia de covid-19 gerou crise de saúde e econômica que afeta especialmente pessoas mais fragilizadas, entre elas aposentados com empréstimos consignados. O autor afirma que a interrupção dos pagamentos durante a calamidade, com renegociação depois, ajudaria esses devedores a atravessar o período. Ele argumenta que esses empréstimos têm risco baixo de inadimplência, por serem pagos pela União, o que não justificaria juros altos na renegociação.",
+  "depende_de": "O texto entra em vigor na data de publicação e não depende de regulamentação.",
+  "gerado_em": "2026-12-08T03:53:40Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

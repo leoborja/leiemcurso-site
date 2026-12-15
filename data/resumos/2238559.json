@@ -1,0 +1,50 @@
+{
+ "id": 2238559,
+ "titulo": "Cria regras de transparência e remuneração para prestadores privados no SUS",
+ "tldr": [
+  "Altera a lei do SUS para definir critérios de habilitação e remuneração de serviços de média e alta complexidade pela Tabela SUS, e cria crime de responsabilidade para gestor que não repassar pagamentos a prestadores.",
+  "Prestadores de serviços de saúde públicos e privados do SUS e gestores estaduais, municipais e distritais de saúde.",
+  "Aguarda devolução de relator na Comissão de Constituição e Justiça e de Cidadania desde 10/02/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:55:47Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2238559",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1864112",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 8.080, de 1990",
+  "Lei nº 1.079, de 1950"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "e4328d8ee18a10d5",
+ "hash_tramitacao": "fc01432fe24b517a",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O SUS paga por serviços de média e alta complexidade, muitos prestados por hospitais privados, usando uma tabela federal de valores (Tabela SUS) administrada pelo Ministério da Saúde.",
+  "na_pratica": [
+   "A Tabela SUS passa a listar valores mínimos e máximos de remuneração e critérios para autorizar cada procedimento, revisados periodicamente.",
+   "Estados, Distrito Federal e municípios podem complementar com recursos próprios o valor pago pela União aos prestadores, sem usar dinheiro federal para isso.",
+   "Gestores do SUS têm até o quinto dia útil após receber o dinheiro do Ministério da Saúde para pagar hospitais e prestadores; se não pagarem, o Ministério pode suspender novos repasses.",
+   "Prefeito ou governador que deixar de repassar esse pagamento sem justificativa comete crime de responsabilidade."
+  ],
+  "hoje": "Hoje a lei já prevê divulgação de informações sobre os serviços de saúde, mas não fixa prazo para o gestor pagar os prestadores nem define esse atraso como crime de responsabilidade.",
+  "segundo_o_autor": "Segundo a justificação, os valores da Tabela SUS estão defasados em relação à inflação, o autor cita que pode chegar até a mais de 90%, afastando profissionais do atendimento ao SUS. O autor afirma que cidades pequenas, com menos recursos, têm mais dificuldade de complementar esses valores. Ele defende regras claras de remuneração e prazos de pagamento para reduzir esses problemas.",
+  "depende_de": "O texto cria grupo de trabalho do poder público para adequar a tabela existente às novas regras; não indica a data de entrada em vigor nas fontes disponíveis.",
+  "gerado_em": "2026-12-08T02:55:47Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,51 @@
+{
+ "id": 2163674,
+ "titulo": "Muda o sistema eleitoral para criar votação por distritos combinada com votação em sigla",
+ "tldr": [
+  "As eleições para deputado e vereador passam a combinar voto num candidato do distrito onde o eleitor mora com voto numa sigla, substituindo o cálculo atual por votos em candidatos e legenda.",
+  "Eleitores e candidatos a deputado federal, estadual, distrital e vereador, e a Justiça Eleitoral.",
+  "Aguarda parecer na Comissão de Constituição e Justiça e de Cidadania da Câmara; novo relator designado em 10/04/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T01:20:27Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2163674",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1626744",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.504, de 1997",
+  "Lei nº 4.737, de 1965",
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "c18e64e48738413d",
+ "hash_tramitacao": "b09bc398a8955430",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Hoje as vagas de deputado e vereador são distribuídas por um cálculo que divide os votos em candidatos e em siglas pelo total de vagas da circunscrição, sem divisão do território em distritos.",
+  "na_pratica": [
+   "Eleitores de deputado e vereador passam a votar duas vezes: num candidato do seu distrito e numa sigla.",
+   "O território de cada estado ou município passa a ser dividido em distritos eleitorais pela Justiça Eleitoral, com número de habitantes equilibrado entre eles.",
+   "Vence em cada distrito o candidato com mais votos válidos; as demais vagas são distribuídas entre as siglas conforme os votos recebidos.",
+   "A regra de cálculo atual de vagas por quociente eleitoral e quociente de sigla deixa de valer para essas eleições."
+  ],
+  "hoje": "Hoje as vagas são calculadas dividindo o total de votos válidos pelo número de vagas (quociente eleitoral) e depois os votos de cada sigla por esse quociente, sem distritos.",
+  "segundo_o_autor": "",
+  "depende_de": "O texto diz que entra em vigor na publicação, mas, por mudar o processo eleitoral, não se aplica a eleição que ocorra até um ano da data em que passar a valer.",
+  "gerado_em": "2026-12-08T01:20:27Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

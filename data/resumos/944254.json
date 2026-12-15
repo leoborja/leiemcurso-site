@@ -1,0 +1,45 @@
+{
+ "id": 944254,
+ "titulo": "Regula o uso e a proteção de dados biométricos no Brasil",
+ "tldr": [
+  "Cria regras para coleta, armazenamento e uso de dados biométricos, exige consentimento do titular, define infrações, penas administrativas e cria crime para fraude com esses dados.",
+  "Pessoas físicas e jurídicas que usam sistemas de verificação biométrica, exceto uso doméstico, e os titulares dos dados.",
+  "Recebido pela Comissão de Constituição e Justiça em 23/06/2025, com PL 4612/2019 e PL 4901/2019 apensados, após parecer aprovado com substitutivo na Comissão de Comunicação em 28/05/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:27:48Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=944254",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1296692",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "9517f7a92e2991d4",
+ "hash_tramitacao": "94ed177cc92b0b39",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Sistemas de verificação biométrica identificam uma pessoa comparando características como impressão digital ou rosto com dados guardados; o texto cria regras de uso e proteção para esses dados no Brasil.",
+  "na_pratica": [
+   "Empresas e órgãos públicos só podem armazenar dados biométricos de alguém com consentimento do titular, salvo exceções de interesse público.",
+   "O titular passa a ter direito a acessar, corrigir e cancelar seus próprios dados biométricos.",
+   "Quem descumprir as regras pode sofrer advertência, multa de R$ 1.000,00 a R$ 10.000.000,00, suspensão de venda do produto ou suspensão das atividades.",
+   "Inserir dados biométricos falsos ou alterar dados para obter vantagem ou causar dano passa a ser crime, com pena de reclusão de 1 a 4 anos e multa."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o uso de biometria já é comum em bancos e no processo eleitoral, e a formação de grandes bases de dados biométricos traz riscos de perda e uso indevido dessas informações. O autor afirma que a lei cria segurança jurídica para o uso dessas tecnologias, com direitos para os titulares e penalidades para quem descumprir as regras.",
+  "depende_de": "O Poder Executivo tem 180 dias para regulamentar o uso de sistemas biométricos; a lei entra em vigor 90 dias após a publicação.",
+  "gerado_em": "2026-12-08T03:27:48Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

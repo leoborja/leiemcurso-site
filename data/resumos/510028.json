@@ -1,0 +1,48 @@
+{
+ "id": 510028,
+ "titulo": "Muda a distribuição do dinheiro do salário-educação entre estados e municípios",
+ "tldr": [
+  "90% do montante do salário-educação passa a ser dividido nacionalmente por número de matrículas, em vez de retornar ao estado onde foi arrecadado.",
+  "Secretarias de educação de estados, Distrito Federal e municípios, e o FNDE.",
+  "Aguarda parecer na Comissão de Constituição e Justiça da Câmara desde 10/12/2024, quando foi designada nova relatora."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T04:17:53Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=510028",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=891938",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.766, de 1998"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "c8a0d5d7a515a0da",
+ "hash_tramitacao": "569b1bed7ae030c5",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O salário-educação é uma contribuição paga por empresas que hoje é dividida conforme o local de arrecadação, com parte retornando ao próprio estado.",
+  "na_pratica": [
+   "O FNDE passa a distribuir 90% do montante nacionalmente, proporcional ao número de matrículas na educação básica de cada rede, conforme o censo escolar.",
+   "A União passa a receber um terço do total, e estados, Distrito Federal e municípios dois terços, repassados automaticamente.",
+   "Revoga a regra que hoje redistribui a cota estadual e municipal só entre o próprio estado e seus municípios."
+  ],
+  "hoje": "Hoje a cota estadual e municipal do salário-educação é redistribuída apenas entre o estado e seus próprios municípios, proporcionalmente aos alunos matriculados no ensino fundamental.",
+  "segundo_o_autor": "Segundo a justificação, hoje dois terços da cota estadual retornam ao estado onde o dinheiro foi arrecadado, fazendo com que estados mais ricos recebam mais recursos e os mais pobres dividam menos. A autora afirma que reunir o dinheiro em uma única cesta e distribuí-lo por matrícula cria um valor médio nacional por aluno, reduzindo essa desigualdade.",
+  "depende_de": "A lei só entra em vigor no ano seguinte ao de sua publicação.",
+  "gerado_em": "2026-12-08T04:17:53Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

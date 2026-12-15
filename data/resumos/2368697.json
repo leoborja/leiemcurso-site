@@ -1,0 +1,49 @@
+{
+ "id": 2368697,
+ "titulo": "Cria regras de controle da origem, venda e transporte de ouro no país",
+ "tldr": [
+  "O ouro de garimpo só poderá ser vendido pela primeira vez a instituições autorizadas pelo Banco Central, com nota fiscal eletrônica e uma guia eletrônica de transporte. Sem essa documentação, o ouro pode ser apreendido.",
+  "Garimpeiros, compradores de ouro, instituições financeiras, transportadores e a Agência Nacional de Mineração.",
+  "Aprovado no Plenário da Câmara, com mudanças, em 22/04/2026. Foi enviado ao Senado em 30/04/2026, onde aguarda análise."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T20:29:40Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2368697",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2286678",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Decreto-Lei nº 2.848, de 1940",
+  "Lei nº 7.766, de 1989",
+  "Lei nº 11.685, de 2008"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "47b0627143c7cc03",
+ "hash_tramitacao": "d3de3dc2ba252372",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "O ouro extraído em garimpo, quando vendido a instituições financeiras, é tratado como ativo financeiro. A Agência Nacional de Mineração (ANM) registra as autorizações de garimpo, e a primeira compra é feita por instituições autorizadas pelo Banco Central.",
+  "na_pratica": [
+   "Garimpeiros só podem fazer a primeira venda do ouro a instituições autorizadas pelo Banco Central, que devem registrar cada compra na ANM e pagar em reais por crédito em conta.",
+   "Todo transporte e guarda de ouro passa a exigir uma guia eletrônica emitida na ANM; ouro sem guia, com dados falsos ou levado para fora da região produtora antes da venda é apreendido.",
+   "As operações com ouro passam a exigir nota fiscal eletrônica.",
+   "Instituições compradoras devem verificar a origem lícita do ouro e avisar a ANM e a polícia sobre tentativa de venda de ouro ilegal."
+  ],
+  "hoje": "Hoje o transporte do ouro tratado como ativo financeiro é coberto só por nota fiscal, e o ouro com documentação irregular é apreendido pela Receita Federal.",
+  "segundo_o_autor": "Segundo a exposição de motivos, o garimpo ilegal causa danos ambientais e afeta povos indígenas, inclusive com contaminação por mercúrio. Segundo o texto, regras mais rígidas de controle das operações com ouro desestimulam o garimpo ilegal. O texto cita que, conforme o INPE, entre 2015 e 2021 o desmatamento causado pela mineração na Amazônia cresceu aproximadamente 7 vezes, e menciona a crise na Terra Indígena Yanomami.",
+  "depende_de": "Entra em vigor na publicação; a ANM regulamenta a guia de transporte e mantém o sistema eletrônico, e o Conselho Monetário Nacional define as regras de controle de risco.",
+  "gerado_em": "2026-12-04T20:33:05Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "id": 2280433,
+ "titulo": "Cria auxílio-aluguel emergencial e limita reajuste de aluguéis residenciais e comerciais",
+ "tldr": [
+  "Famílias de baixa renda sem imóvel próprio passam a poder receber auxílio-aluguel mensal, pequenos negócios locatários de imóvel comercial passam a ter auxílio próprio, e o reajuste anual do aluguel fica limitado ao índice oficial de inflação.",
+  "Famílias de baixa renda que moram de aluguel, profissionais autônomos, microempreendedores individuais e pequenos empresários locatários de imóvel comercial.",
+  "Aprovado na Comissão de Saúde em 14/06/2023, aguarda devolução de relator na Comissão de Previdência, Assistência Social, Infância, Adolescência e Família desde 19/03/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:53:40Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2280433",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2004315",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "4c8d0034ffe1d540",
+ "hash_tramitacao": "9ea932a5abdc64cd",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "",
+  "na_pratica": [
+   "Famílias com renda per capita de até meio salário mínimo ou renda total de até três salários mínimos, sem imóvel próprio, passam a poder receber auxílio-aluguel mensal de R$ 1.200,00 por doze meses.",
+   "Autônomos, microempreendedores e pequenos empresários locatários comerciais com receita de até R$ 360.000,00 em 2019 passam a poder receber auxílio-aluguel de até R$ 1.800,00 por mês, por seis meses.",
+   "O reajuste anual de contratos de aluguel residencial e comercial fica limitado ao índice oficial de inflação medido pelo IPCA.",
+   "Durante doze meses após a publicação da lei, fica proibido qualquer aumento no valor de aluguéis residenciais e comerciais."
+  ],
+  "hoje": "Hoje a lei do inquilinato não limita o índice usado para reajustar o aluguel, permitindo a livre negociação entre locador e locatário.",
+  "segundo_o_autor": "Segundo a justificação, milhões de famílias brasileiras já enfrentavam déficit habitacional antes da pandemia, e o índice usado para corrigir aluguéis, o IGPM, subiu muito mais que a inflação oficial em 2020, encarecendo o custo de moradia. As autoras afirmam que isso aprofundou a dificuldade das famílias de baixa renda de pagar aluguel durante a pandemia, e citam que o IGPM subiu 23,4% em 2020 contra 4,8% do IPCA naquele ano, usando essa diferença para justificar o limite de reajuste proposto.",
+  "depende_de": "O texto cria auxílios pagos mensalmente a famílias e pequenos negócios, mas não indica a fonte orçamentária desses recursos.",
+  "gerado_em": "2026-12-08T03:53:40Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

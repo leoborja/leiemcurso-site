@@ -1,0 +1,47 @@
+{
+ "id": 2238003,
+ "titulo": "Obriga o SUS a fornecer medicamentos de alto custo à população carente",
+ "tldr": [
+  "O projeto cria uma regra que obriga o SUS a dispensar medicamentos de alto custo a pessoas que comprovem não ter recursos próprios para comprá-los.",
+  "Pessoas de baixa renda que precisam de medicamentos de alto custo e o Sistema Único de Saúde.",
+  "Tramita na Comissão de Saúde da Câmara, apensada ao PL 9970/2018; último andamento em 26/08/2024, quando outro projeto foi apensado a ela."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T04:39:12Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2238003",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1860589",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.080, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "03ad34cc9b087581",
+ "hash_tramitacao": "dea2a22368c83bcf",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Lei Orgânica da Saúde organiza o SUS, sistema público de saúde financiado pelo poder público e usado por toda a população.",
+  "na_pratica": [
+   "O SUS passa a ter a obrigação de fornecer medicamentos de alto custo a quem comprovar não ter condições financeiras de comprá-los.",
+   "O texto não detalha como deve ser feita a comprovação de insuficiência financeira."
+  ],
+  "hoje": "A lei em vigor hoje trata apenas de campanhas contra a automedicação, sem obrigação do SUS de fornecer medicamentos de alto custo.",
+  "segundo_o_autor": "Segundo a justificação, a população carente não tem recursos para comprar remédios de alto custo sem comprometer outras despesas, como alimentação. O autor afirma que a interrupção do tratamento por falta de dinheiro pode causar danos à saúde do paciente, inclusive morte.",
+  "depende_de": "O texto não indica a fonte dos recursos para o SUS custear os medicamentos de alto custo.",
+  "gerado_em": "2026-12-08T04:39:12Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

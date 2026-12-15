@@ -1,0 +1,48 @@
+{
+ "id": 2319831,
+ "titulo": "Cria desconto na tarifa de energia para entidades beneficentes e templos com geração própria",
+ "tldr": [
+  "Entidades beneficentes e templos de qualquer culto que instalarem geração própria de energia (como painéis solares) passam a poder ser cobrados pela regra antiga, mais vantajosa, até 2045, e ficam isentos do valor mínimo faturável até essa data.",
+  "Entidades beneficentes certificadas e templos de qualquer culto que participam do sistema de geração própria de energia elétrica.",
+  "Aguarda parecer na Comissão de Minas e Energia da Câmara desde 15/07/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:13:48Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2319831",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2158314",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 14.300, de 2022"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "1592089ba2886f46",
+ "hash_tramitacao": "8f10813acd500c6b",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A lei do marco da geração distribuída de energia garante hoje a consumidores que já tinham geração própria, ou que aderissem em até 12 meses após sua aprovação, o direito à regra antiga de cobrança até 2045. O projeto estende esse prazo a um novo grupo.",
+  "na_pratica": [
+   "Entidades beneficentes certificadas e templos de qualquer culto passam a ter direito à regra antiga de cobrança de energia (sem pagar percentual sobre a energia compensada) até 31 de dezembro de 2045.",
+   "Esse direito vale independentemente de quando a entidade aderir ao sistema de geração própria, sem o limite de 12 meses que vale para outros consumidores.",
+   "O valor mínimo faturável cobrado dessas entidades fica reduzido a zero até 31 de dezembro de 2045."
+  ],
+  "hoje": "Hoje a lei garante a regra antiga de cobrança (net metering) até 2045 apenas a quem já tinha geração própria instalada ou aderisse ao sistema em até 12 meses após a aprovação da lei, sem exceção para entidades beneficentes ou templos.",
+  "segundo_o_autor": "Segundo a justificação, a Lei nº 14.300 criou uma forma de cobrança mais cara para novos consumidores com geração própria, mas garantiu a regra antiga, mais vantajosa, até 2045 para quem aderisse em até 12 meses. O autor afirma que esse prazo é inviável para entidades beneficentes e templos, que costumam ter receita insuficiente até para despesas correntes, e por isso defende estender o prazo sem limite de adesão. Ele também propõe isentar essas entidades do valor mínimo faturável, como incentivo adicional.",
+  "depende_de": "O texto entra em vigor na data de sua publicação.",
+  "gerado_em": "2026-12-08T02:13:48Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

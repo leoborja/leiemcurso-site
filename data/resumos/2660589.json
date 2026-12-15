@@ -1,0 +1,50 @@
+{
+ "id": 2660589,
+ "titulo": "Obriga o INSS a avisar com 90 dias de antecedência quem é chamado para perícia ou revisão do BPC",
+ "tldr": [
+  "Beneficiários convocados para perícia ou revisão do BPC devem ser avisados com 90 dias de antecedência, por dois canais. O pagamento só é bloqueado se não houver prova de ciência em 30 dias, e só é suspenso se a pessoa sabia da convocação.",
+  "Quem recebe auxílio por incapacidade, auxílio-acidente, aposentadoria por incapacidade, pensão a dependente inválido ou BPC, e seus representantes legais.",
+  "Apresentado em 30/11/2026, aguarda o despacho inicial na Câmara, ainda sem envio às comissões."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T01:25:38Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660589",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3206979",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 8.213, de 1991",
+  "Lei nº 8.742, de 1993"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "86bca1c68d63b38b",
+ "hash_tramitacao": "2db83abc3794b575",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O BPC é um benefício assistencial pago a idosos e pessoas com deficiência de baixa renda, revisto a cada 2 anos. Já quem recebe benefícios do INSS por incapacidade precisa passar por exame médico periódico para continuar recebendo.",
+  "na_pratica": [
+   "O aviso deve dizer o motivo, o prazo, como agendar e o que acontece se a pessoa não comparecer, por pelo menos dois meios, como SMS, aplicativo, carta ou extrato.",
+   "Se o beneficiário tiver tutor, curador ou representante cadastrado, essa pessoa também deve receber o aviso.",
+   "Sem prova de que o beneficiário soube da convocação em 30 dias, o pagamento é bloqueado e liberado assim que ele comprovar a ciência.",
+   "A suspensão do benefício por não agendar o exame só pode ocorrer se houver prova de que a pessoa ou seu representante soube da convocação."
+  ],
+  "hoje": "Quem recebe benefício por incapacidade é obrigado a fazer exame médico, sob pena de suspensão, e o BPC é revisto a cada 2 anos, sem prazo mínimo de aviso previsto na lei.",
+  "segundo_o_autor": "Segundo a justificação, a lei exige perícias e revisões, mas não garante prazo para o beneficiário saber da convocação e reunir exames e laudos, o que é mais difícil para quem depende da rede pública. O autor afirma que muitos beneficiários são idosos ou pessoas com deficiência com dificuldade de usar aplicativos e só descobrem a convocação com o pagamento já bloqueado. Ele compara com a lei que exige aviso de 90 dias antes de suspender benefícios ligados ao Cadastro Único.",
+  "depende_de": "Entra em vigor 180 dias após publicada; regulamento deve definir os meios de aviso, a comprovação de ciência e os procedimentos de bloqueio e suspensão.",
+  "gerado_em": "2026-12-15T01:25:38Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

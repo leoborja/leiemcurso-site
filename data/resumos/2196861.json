@@ -1,0 +1,49 @@
+{
+ "id": 2196861,
+ "titulo": "Reduz imposto do Simples Nacional para pequenas empresas com mais empregados",
+ "tldr": [
+  "Empresas do Simples Nacional que tiverem número de empregados acima de limites definidos por setor passam a pagar a metade do valor devido a título de imposto de renda e contribuição sobre o lucro.",
+  "Microempresas e empresas de pequeno porte optantes pelo Simples Nacional, da indústria e de serviços, com mais empregados.",
+  "Pronto para votação na Comissão de Finanças e Tributação da Câmara dos Deputados desde 13/05/2026, após parecer pela incompatibilidade financeira e orçamentária em 06/04/2026; tramita apensado ao PLP 196/2020."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:21:58Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2196861",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1728463",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei Complementar nº 123",
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "53949cb86deabaf5",
+ "hash_tramitacao": "7bfb6fa3b4e371a9",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Simples Nacional é o regime simplificado de pagamento de tributos usado por microempresas e empresas de pequeno porte, que hoje paga imposto de renda e contribuição sobre lucro conforme alíquotas definidas por faixa de faturamento.",
+  "na_pratica": [
+   "Empresas industriais com mais de dez ou mais de sessenta empregados, conforme o porte, passam a pagar a metade do imposto de renda e da contribuição sobre lucro líquido devidos no Simples Nacional.",
+   "Empresas de serviços com mais de cinco ou mais de trinta empregados, conforme o porte, têm a mesma redução à metade desses dois tributos.",
+   "O Poder Executivo deve calcular o valor da renúncia de receita causada pela mudança e incluí-lo no demonstrativo que acompanha o projeto de orçamento."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o país enfrenta recessão e desemprego, e faltam estímulos à contratação de trabalhadores pelas pequenas empresas. O autor afirma que reduzir o imposto devido pelas empresas que empregam mais pessoas estimula a geração de empregos e, a médio prazo, aumenta a arrecadação por maior consumo das famílias. Ele usa como critério o número de empregados adotado informalmente pelo Sebrae para classificar o porte das empresas.",
+  "depende_de": "O texto diz que produz efeitos a partir do primeiro exercício seguinte ao cálculo da renúncia fiscal pelo Poder Executivo, que deve ser feito em até sessenta dias da publicação da lei.",
+  "gerado_em": "2026-12-08T02:21:58Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

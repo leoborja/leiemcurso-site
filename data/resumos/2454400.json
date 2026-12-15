@@ -1,0 +1,47 @@
+{
+ "id": 2454400,
+ "titulo": "Cria programa para estados renegociarem dívidas com a União, com juros menores e parcelas em até 30 anos",
+ "tldr": [
+  "Estados que aderirem até 31/12/2025 podem abater a dívida com a União entregando empresas, imóveis, créditos ou dinheiro. O que sobrar pode ser parcelado em até 360 vezes, e é criado um fundo que reparte recursos entre os estados.",
+  "Estados e Distrito Federal com dívidas com a União, em especial os mais endividados e os atingidos por calamidade, além do Tesouro Nacional.",
+  "Virou a Lei Complementar 212 em 13/01/2025, com vetos. O Congresso derrubou parte dos vetos e promulgou esses trechos. O último andamento é de 08/12/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-14T23:31:11Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2454400",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2467860",
+ "inteiro_teor": "cortado",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/leis/lcp/Lcp212.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "07917b2c8dbdcb62",
+ "hash_tramitacao": "d1f3875f103a8df4",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Vários estados têm dívidas com a União assumidas em refinanciamentos previstos em leis federais. O Propag é um programa federal de adesão voluntária que muda as condições dessas dívidas.",
+  "na_pratica": [
+   "Estados que aderirem ao Propag até 31 de dezembro de 2025 podem pagar parte da dívida com participações em estatais, imóveis, créditos a receber e royalties de petróleo e mineração.",
+   "Os créditos de impostos atrasados cedidos à União só podem quitar até 10% da dívida.",
+   "O saldo restante é refinanciado em até 360 parcelas, com aditivo ao contrato.",
+   "É criado o Fundo de Equalização Federativa, com recursos distribuídos todo ano entre os estados para produtividade, clima, infraestrutura, segurança e educação."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, alguns estados estão muito endividados com a União, e os juros fizeram vários deixarem de pagar, em prejuízo dos serviços públicos. O autor afirma que o programa permite trocar bens e créditos por dívida e dá desconto nos juros a quem quitar mais. Segundo ele, a União volta a receber, e um fundo compensa os estados menos endividados.",
+  "depende_de": "Vale desde a publicação, mas várias formas de pagamento dependem de regulamento. Algumas devem ser regulamentadas em até 90 dias, e entregar estatais exige leis da União e do estado.",
+  "gerado_em": "2026-12-14T23:31:11Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

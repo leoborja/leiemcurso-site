@@ -1,0 +1,48 @@
+{
+ "id": 2345177,
+ "titulo": "Muda a contagem do prazo de 60 dias para começar tratamento de câncer no SUS",
+ "tldr": [
+  "Determina que o prazo de 60 dias para iniciar o tratamento oncológico conte a partir do laudo do diagnóstico mesmo sem registro em prontuário, fixa prazo de 30 dias para entregar resultado de exames e obriga profissionais a informar os pacientes sobre esses prazos.",
+  "Pacientes com câncer ou suspeita de câncer atendidos pelo SUS e profissionais de saúde que os atendem.",
+  "Tramita em conjunto com o PL 6316/2019 na Comissão de Finanças e Tributação da Câmara dos Deputados, devolvida à relatoria em 16/03/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:46:51Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2345177",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2227920",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 12.732, de 2012"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "d7fb318739b23bcf",
+ "hash_tramitacao": "7268d93338ae1c42",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Lei nº 12.732/2012, conhecida como Lei dos 60 Dias, garante que o paciente com câncer comece o tratamento no SUS em até 60 dias após o diagnóstico em laudo, e exames de suspeita de câncer devem ser feitos em até 30 dias.",
+  "na_pratica": [
+   "O prazo de 60 dias para começar o tratamento de câncer passa a contar a partir do laudo do diagnóstico, mesmo que ele não esteja registrado no prontuário do paciente.",
+   "Os resultados de exames pedidos por suspeita de câncer devem ser entregues ao paciente em até 30 dias.",
+   "Profissionais de saúde passam a ter de informar o paciente sobre os prazos de início de tratamento e de entrega de exames previstos na lei."
+  ],
+  "hoje": "A lei já prevê 60 dias para iniciar o tratamento e 30 dias para realizar exames de suspeita de câncer, mas não diz a partir de quando o prazo de 60 dias conta nem o prazo para entrega do resultado.",
+  "segundo_o_autor": "Segundo a justificação, pesquisas mostram que 65,7% das mulheres com câncer de mama sem plano de saúde esperam mais de 60 dias para iniciar o tratamento, e a autora cita que só em São Paulo a regra foi descumprida em mais de 18 mil casos. Ela afirma que um dos entraves é a exigência de registro no sistema Siscan, que apresenta falhas, por isso propõe que o prazo conte a partir do laudo, independente do prontuário. A autora também afirma que a falta de prazo para entrega de exames faz pacientes esperarem até oito meses por um diagnóstico, e que muitos nem sabem da existência da lei, o que justifica a obrigação de informá-los.",
+  "depende_de": "O texto entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-08T02:46:50Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

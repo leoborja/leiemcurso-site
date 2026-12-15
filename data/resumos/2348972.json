@@ -1,0 +1,47 @@
+{
+ "id": 2348972,
+ "titulo": "Exige ação judicial própria para derrubar decisão definitiva que livrou contribuinte de pagar tributo",
+ "tldr": [
+  "Se o STF declarar depois que o tributo é válido, a decisão definitiva a favor do contribuinte só perde efeito por meio de ação rescisória, processo para anular sentença já encerrada.",
+  "Contribuintes com decisões judiciais definitivas contra cobrança de tributos e os órgãos de cobrança tributária.",
+  "Aprovado na Câmara, com recurso para levar ao Plenário rejeitado em 29/04/2026 por 245 a 154; enviado ao Senado em 12/06/2026, onde aguarda análise."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T20:24:51Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2348972",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2235963",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.105, de 2015",
+  "Lei nº 9.868, de 1999"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "4ca3bf245002557e",
+ "hash_tramitacao": "3d4500baecb53d52",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "Coisa julgada é a decisão judicial definitiva, contra a qual não cabe mais recurso. Ação rescisória é o processo usado para tentar anular essa decisão em casos previstos em lei.",
+  "na_pratica": [
+   "A Receita só poderá cobrar tributo de quem tem decisão definitiva dispensando o pagamento depois de anular essa decisão por ação rescisória.",
+   "Vale quando o STF declara depois, em decisão de efeito geral, que a lei do tributo é constitucional.",
+   "Contra os demais, a decisão do STF continua valendo para todos de imediato."
+  ],
+  "hoje": "A ação rescisória cabe em casos como corrupção do juiz, prova falsa ou violação clara da lei, sem previsão para decisão contrária posterior do STF sobre tributo. Decisões do STF valem para todos sem essa exceção.",
+  "segundo_o_autor": "Segundo a justificação, o STF decidiu em 08/02/2023 que decisões definitivas a favor do contribuinte perdem efeito automaticamente quando o tribunal entende depois que o tributo é devido. O autor afirma que isso fere a segurança jurídica e permite cobrar valores passados. Segundo ele, exigir ação rescisória dá ao contribuinte tempo para se preparar.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-04T20:28:14Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

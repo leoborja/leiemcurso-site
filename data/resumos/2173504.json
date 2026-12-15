@@ -1,0 +1,49 @@
+{
+ "id": 2173504,
+ "titulo": "Cria autoescolas públicas municipais gratuitas para pessoas de baixa renda",
+ "tldr": [
+  "Municípios com mais de cem mil habitantes passam a poder usar parte do dinheiro das multas de trânsito para criar autoescolas públicas que oferecem gratuitamente exames e cursos de habilitação a quem tem renda per capita abaixo de meio salário mínimo.",
+  "Pessoas de baixa renda que precisam da Carteira Nacional de Habilitação e municípios com mais de cem mil habitantes, que podem se unir em consórcios regionais.",
+  "Tramita em conjunto com outro projeto, no Plenário da Câmara, em regime de prioridade, desde 07/07/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:13:48Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2173504",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1655423",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.503, de 1997"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "9c60c6f42d9c906d",
+ "hash_tramitacao": "ed22daeffa9719ca",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Parte da receita das multas de trânsito já é hoje depositada em um fundo nacional de segurança e educação de trânsito. O texto destina parte desse dinheiro à criação de autoescolas públicas municipais.",
+  "na_pratica": [
+   "Municípios com mais de cem mil habitantes podem criar autoescolas públicas para oferecer gratuitamente exames e cursos de habilitação.",
+   "Só pode usar essas autoescolas gratuitas quem tem renda familiar per capita inferior a meio salário mínimo.",
+   "Parte do valor hoje depositado no fundo nacional de segurança e educação de trânsito passa a ser destinado a essas autoescolas públicas.",
+   "Municípios menores podem formar consórcios regionais para alcançar o número de habitantes exigido."
+  ],
+  "hoje": "Hoje 5% do valor das multas de trânsito vai para o fundo nacional de segurança e educação de trânsito, e a renovação da habilitação exige a quitação de débitos no prontuário do condutor.",
+  "segundo_o_autor": "Segundo a justificação, milhões de famílias vivem com renda per capita abaixo de meio salário mínimo e não conseguem pagar pelos exames de habilitação, o que as impede de acessar vagas de emprego que exigem dirigir. O autor afirma que criar autoescolas públicas municipais, financiadas com parte do dinheiro já destinado por lei à educação de trânsito, resolve isso sem custo extra ao orçamento.",
+  "depende_de": "O texto diz que entra em vigor na data de sua publicação; os recursos viriam de parte do valor já depositado no fundo nacional de segurança e educação de trânsito.",
+  "gerado_em": "2026-12-08T02:13:48Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

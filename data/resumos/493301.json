@@ -1,0 +1,45 @@
+{
+ "id": 493301,
+ "titulo": "Permite internação de pacientes graves do SUS em hospitais privados quando não há vaga pública",
+ "tldr": [
+  "Médicos do SUS poderão autorizar internação de pacientes em estado grave em hospitais privados quando não houver vaga na rede pública, com o governo pagando pelas tabelas do SUS e hospitais privados reservando parte dos leitos para isso.",
+  "Pacientes do SUS em estado grave, hospitais da rede privada e o Poder Executivo, responsável pelo pagamento.",
+  "Aguarda designação de relator na Comissão de Saúde da Câmara, apensado a outros projetos, com último andamento em 13/03/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:46:51Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=493301",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=844147",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "901760b2c2ba16a1",
+ "hash_tramitacao": "27ded34385bb85fe",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O SUS hoje garante acesso universal a serviços de saúde, mas o texto trata especificamente de como encaminhar pacientes graves à rede privada quando não há leito público disponível.",
+  "na_pratica": [
+   "Médicos do SUS poderão autorizar a internação de pacientes graves em hospitais privados quando não houver vaga na rede pública.",
+   "Hospitais privados deverão manter ao menos 5% de seus leitos, incluindo os de tratamento intensivo, disponíveis para esse atendimento.",
+   "Se o hospital procurado não tiver vaga, ele deve buscar e reservar leito em outra unidade e responde junto pelo atendimento do paciente.",
+   "O Poder Executivo paga as despesas dessas internações conforme as tabelas de valores do SUS."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o Poder Público enfrenta dificuldades para garantir atendimento médico satisfatório a toda a população, deixando pessoas sem acesso rápido a socorro. O autor afirma que o projeto reduziria esse sofrimento para quem não tem recursos para a medicina privada, sem gerar prejuízo à rede privada, já que o SUS pagaria pelas internações.",
+  "depende_de": "O Poder Executivo deve regulamentar o texto em 180 dias após a publicação, e o pagamento das despesas seguirá as tabelas de valores do SUS.",
+  "gerado_em": "2026-12-08T02:46:50Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

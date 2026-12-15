@@ -1,0 +1,51 @@
+{
+ "id": 2178204,
+ "titulo": "Permite registro eletrônico de imóveis e muda regras de certidões e arquivos em cartórios",
+ "tldr": [
+  "Cartórios de registro poderão usar sistemas eletrônicos para livros e arquivos, documentos digitalizados poderão ser destruídos após arquivamento, e certidões poderão ser emitidas por meio digital com assinatura eletrônica.",
+  "Cartórios de registro de imóveis, de títulos e documentos, loteadoras e pessoas que fazem transações imobiliárias.",
+  "Aguarda designação de relator na Comissão de Constituição e Justiça da Câmara desde 30/05/2025, após parecer aprovado na Comissão de Finanças e Tributação em 28/05/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:27:48Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2178204",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1668062",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 6.015, de 1973",
+  "Lei nº 13.105, de 2015",
+  "Lei nº 10.406, de 2006"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "6a71c312f9fdf277",
+ "hash_tramitacao": "5a9a68be86e45e70",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O registro de imóveis no Brasil é feito em cartórios que mantêm livros e arquivos físicos sobre a propriedade de bens, com regras definidas pela Lei de Registros Públicos.",
+  "na_pratica": [
+   "Cartórios passam a poder substituir livros, fichas e microfilmes por processos eletrônicos de arquivamento, seguindo regras nacionais de segurança.",
+   "Documentos arquivados em cartório, após digitalizados, poderão ser destruídos pelo próprio serviço registral.",
+   "Certidões poderão ser extraídas por meio digital ou eletrônico, seguindo critérios de assinatura eletrônica, além dos meios já existentes.",
+   "Todos os serviços de registro público devem adotar o registro eletrônico em até cinco anos da entrada em vigor da lei, de forma gradual."
+  ],
+  "hoje": "Hoje a lei determina que diligências judiciais e extrajudiciais com livros ou documentos de registro sejam feitas no próprio cartório; a certidão de inteiro teor já pode ser extraída por meio eletrônico.",
+  "segundo_o_autor": "Segundo a justificação, a legislação de registros públicos usa termos ultrapassados e gera confusão sobre as atribuições de cada tipo de cartório, dificultando transações imobiliárias seguras. O autor afirma que vincular o sistema à Infraestrutura de Chaves Públicas Brasileira (ICP-Brasil) traz segurança às transações eletrônicas, citando como exemplo a facilidade de comprar um carro, graças ao Renavam, em contraste com a insegurança ao comprar um imóvel.",
+  "depende_de": "O texto prevê regulamentação nacional para o cronograma de implantação gradual do registro eletrônico, e diz que entra em vigor 120 dias após a publicação.",
+  "gerado_em": "2026-12-08T03:27:48Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

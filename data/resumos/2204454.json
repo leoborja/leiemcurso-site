@@ -1,0 +1,49 @@
+{
+ "id": 2204454,
+ "titulo": "Atualiza anualmente os valores da merenda escolar e amplia repasse a municípios pobres",
+ "tldr": [
+  "Os valores por aluno do Programa Nacional de Alimentação Escolar passam a ser reajustados todo ano pelo INPC, e municípios com extrema pobreza recebem o dobro do valor por aluno.",
+  "Municípios, estados, escolas da rede federal e alunos da educação básica pública.",
+  "Tramita em conjunto com outro projeto na Comissão de Educação da Câmara, com último andamento em 01/09/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:03:49Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2204454",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1751377",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 11.947, de 2009",
+  "Lei nº 12.858, de 2013"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "a30dc181d220acb5",
+ "hash_tramitacao": "166e75a2abb04327",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O PNAE é o programa federal que repassa dinheiro às escolas públicas para comprar alimentos da merenda; os recursos vêm da União, e, segundo o autor, hoje são reajustados sem critério fixo.",
+  "na_pratica": [
+   "O valor por aluno da merenda escolar passa a ser reajustado todo ano pelo INPC, índice de preços do IBGE.",
+   "Escolas em municípios com 30% ou mais das famílias em extrema pobreza passam a receber o dobro do valor por aluno das demais escolas.",
+   "Os recursos do Fundo Social, dinheiro do petróleo destinado a educação e saúde, passam a ser aplicados de preferência nessas duas medidas."
+  ],
+  "hoje": "A lei atual não fixa índice de correção automática para os valores da merenda: hoje o reajuste depende de decisão do governo, sem prazo nem índice definido em lei.",
+  "segundo_o_autor": "Segundo a justificação, os valores do PNAE estão defasados porque o governo federal os atualiza conforme sua disponibilidade orçamentária, e a última atualização havia ocorrido em 2017. O autor afirma que reajuste anual pelo INPC e o dobro do valor para municípios mais pobres reduzem desigualdades educacionais, cobrindo o custo extra com recursos do Fundo Social.",
+  "depende_de": "O texto diz que os custos adicionais seriam cobertos com recursos do Fundo Social, aplicados de preferência ao PNAE.",
+  "gerado_em": "2026-12-08T02:03:49Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

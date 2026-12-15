@@ -1,0 +1,51 @@
+{
+ "id": 2256735,
+ "titulo": "Cria regras de transparência e responsabilidade para redes sociais e serviços de mensagens no Brasil",
+ "tldr": [
+  "Redes sociais e aplicativos de mensagens com mais de 2 milhões de usuários no Brasil passam a ter obrigações contra contas falsas e automatizadas, identificação de conteúdo pago, guarda de registros e um conselho de fiscalização.",
+  "Provedores de redes sociais e de mensageria privada com atuação no Brasil, inclusive sediados no exterior, e seus usuários.",
+  "Está pronta para votação no Plenário da Câmara desde 24/04/2024; requerimento de urgência foi aprovado em 25/04/2023 por 238 votos a 192."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T01:26:25Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2256735",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1909983",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 12.965, de 2014",
+  "Constituição Federal",
+  "Lei nº 9.504, de 1997"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "afafddde8b12849e",
+ "hash_tramitacao": "a78aa83f80328245",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Redes sociais e aplicativos de mensagens são empresas privadas que conectam usuários e distribuem conteúdo; hoje sua regulação no Brasil se apoia principalmente no Marco Civil da Internet, lei que trata de registros de conexão e de acesso a aplicações.",
+  "na_pratica": [
+   "Redes sociais e serviços de mensageria com mais de 2 milhões de usuários no Brasil devem impedir contas inautênticas e contas automatizadas não identificadas como tais.",
+   "Essas plataformas devem identificar de forma destacada todo conteúdo impulsionado ou publicitário pago, mantendo a identificação mesmo quando o conteúdo é repassado.",
+   "Serviços de mensagens vinculados a número de celular devem suspender contas quando o contrato da linha é cancelado pela operadora ou pelo usuário.",
+   "Provedores de aplicação de internet continuam obrigados a guardar por 6 meses os registros que identifiquem o usuário de um IP, conforme já previsto no Marco Civil."
+  ],
+  "hoje": "O Marco Civil da Internet já obriga provedores a guardar por 6 meses os registros de acesso a aplicações; o texto detalha essa guarda para incluir também o número de IP que identifica cada usuário de forma inequívoca.",
+  "segundo_o_autor": "",
+  "depende_de": "Os artigos sobre o conselho de fiscalização entram em vigor na publicação; as demais regras entram em vigor 90 dias depois de publicadas.",
+  "gerado_em": "2026-12-08T01:26:25Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

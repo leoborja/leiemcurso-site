@@ -1,0 +1,50 @@
+{
+ "id": 2265216,
+ "titulo": "Cria zona franca em Sinop com isenção de impostos sobre importação e produtos industrializados",
+ "tldr": [
+  "Cria uma área de regime fiscal especial no município de Sinop (MT), com suspensão ou isenção de Imposto de Importação e IPI para mercadorias destinadas a consumo local, turismo, estocagem para exportação ou industrialização na região.",
+  "Empresas autorizadas a operar na zona franca de Sinop e o comércio e indústria locais.",
+  "Está na Comissão de Finanças e Tributação da Câmara, aguardando designação de relator, com último andamento em 01/12/2026. A Comissão de Desenvolvimento Econômico já aprovou parecer pela rejeição."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T01:56:12Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2265216",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1941911",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei Complementar nº 101",
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "8402a29f885a3fa4",
+ "hash_tramitacao": "b4443f0de541644a",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Zonas francas são áreas com regras fiscais diferentes do resto do país, como a Zona Franca de Manaus, criadas para atrair investimento a regiões menos desenvolvidas, segundo o autor.",
+  "na_pratica": [
+   "Empresas autorizadas passam a poder importar mercadorias para a zona franca com suspensão do Imposto de Importação e do IPI.",
+   "Produtos industrializados na zona franca com matéria-prima regional ficam isentos de IPI quando vendidos no resto do país.",
+   "Armas, munições, veículos de passeio, bebidas alcoólicas e tabaco ficam fora dos benefícios fiscais.",
+   "Os benefícios fiscais valem por vinte e cinco anos a partir da implantação da zona franca."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o Brasil tem desigualdade entre regiões, e o Sul e o Sudeste concentram mais riqueza que o Norte, o Nordeste e o Centro-Oeste. O autor afirma que criar enclaves de livre comércio com incentivos tributários atrai investimentos que não ocorreriam de outra forma. Ele compara o modelo proposto com a Zona Franca de Manaus e as Áreas de Livre Comércio já existentes.",
+  "depende_de": "Os benefícios fiscais só valem a partir de janeiro do ano seguinte ao de uma estimativa do impacto da renúncia fiscal que o Poder Executivo deve fazer; o resto da lei vale na publicação.",
+  "gerado_em": "2026-12-08T01:56:12Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

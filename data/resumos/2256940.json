@@ -1,0 +1,45 @@
+{
+ "id": 2256940,
+ "titulo": "Cria regras para bancos restituírem a entes públicos valores pagos por fraude",
+ "tldr": [
+  "Institui procedimento para bancos bloquearem e devolverem a órgãos públicos valores recebidos indevidamente por fraude, como em benefícios previdenciários ou do FGTS, com multa de 30% sobre o valor e prazo de até 30 dias para restituição.",
+  "Instituições financeiras, entes públicos como o INSS e pessoas que recebem indevidamente valores de programas públicos.",
+  "Parecer pela aprovação com substitutivo aprovado na Comissão de Previdência, Assistência Social, Infância, Adolescência e Família em 06/05/2026; está na Comissão de Finanças e Tributação desde 13/05/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:21:58Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2256940",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1910611",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "065c014410a4d98d",
+ "hash_tramitacao": "b06298dc6712f939",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Programas públicos como o auxílio emergencial, o INSS e o FGTS fazem pagamentos diretamente em contas de pessoas físicas; o projeto trata do que acontece quando esse dinheiro é recebido por fraude.",
+  "na_pratica": [
+   "Quem recebe indevidamente valores de programas públicos por fraude deve devolver o valor exato mais multa de 30%.",
+   "Bancos devem bloquear o valor assim que o ente público comprovar a fraude e pedir a restituição.",
+   "O banco tem até 30 dias após o pedido para devolver o valor bloqueado ao ente público.",
+   "Se não houver saldo suficiente na conta, o banco devolve o que houver e avisa o ente público sobre a diferença."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a Controladoria-Geral da União identificou mais de 160 mil possíveis fraudes no recebimento do auxílio emergencial de R$ 600 durante a pandemia. O autor afirma que esses casos configuram estelionato contra o poder público e geram dano moral coletivo, e cita o contexto de dificuldades econômicas e de saúde da época. Ele defende um procedimento ágil de restituição para proteger o erário.",
+  "depende_de": "Entra em vigor na data de publicação, sem outra condição.",
+  "gerado_em": "2026-12-08T02:21:58Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

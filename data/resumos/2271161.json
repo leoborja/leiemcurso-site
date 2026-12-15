@@ -1,0 +1,47 @@
+{
+ "id": 2271161,
+ "titulo": "Define regras para produzir, registrar, vender, usar e fiscalizar bioinsumos agrícolas",
+ "tldr": [
+  "Bioinsumos ganham lei própria: venda exige registro federal, produtor pode fabricar para uso próprio sem vender e há taxas e regras de fiscalização.",
+  "Produtores rurais, biofábricas, importadores, exportadores e comerciantes de bioinsumos e órgãos de defesa agropecuária.",
+  "Virou a Lei 15.070, sancionada em 23/12/2024 e publicada em 24/12/2024, depois de aprovada no Plenário da Câmara em 27/11/2024 e no Senado."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-14T23:55:47Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2271161",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1968716",
+ "inteiro_teor": "cortado",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/L15070.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "02e77c6cbe803064",
+ "hash_tramitacao": "99a141f615dde7bc",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Bioinsumos são produtos de origem vegetal, animal ou de microrganismos usados na lavoura, na criação de animais, na aquicultura e em florestas plantadas, como biofertilizantes e agentes biológicos de controle de pragas.",
+  "na_pratica": [
+   "Biofábricas, importadores, exportadores e comerciantes devem se registrar no órgão federal de defesa agropecuária.",
+   "Produtores podem fabricar bioinsumos para uso próprio, sem registro do produto, mas não podem vender.",
+   "O registro pode ser simplificado se já houver produto parecido registrado, e não há taxa de manutenção do registro.",
+   "O crédito rural pode ter juros diferenciados para produtores e cooperativas que usam bioinsumos."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, as regras sobre bioinsumos ficavam ligadas às de agrotóxicos, o que o autor considera errado e um entrave ao setor. Ele propõe lei própria e autorização para o produtor fabricar na fazenda, prática que diz já ser comum. O autor cita que em 2019 o mercado movimentou R$ 675 milhões em biodefensivos. O projeto original tratava sobretudo da produção na fazenda e previa um manual de boas práticas.",
+  "depende_de": "Entrou em vigor na publicação, mas vários pontos dependem de regulamento; rótulos de produtos já registrados têm 12 meses após o regulamento.",
+  "gerado_em": "2026-12-14T23:55:47Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

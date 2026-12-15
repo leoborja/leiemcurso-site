@@ -1,0 +1,41 @@
+{
+ "id": 388915,
+ "titulo": "Cria cartão eletrônico para registrar vacinas aplicadas no SUS",
+ "tldr": [
+  "Cria um cartão eletrônico com dados pessoais e o registro de vacinas, incluindo data de aplicação e lote, no lugar do cartão de papel.",
+  "Usuários do SUS.",
+  "Tramita junto com o PL 2634/2007 e outros projetos no Plenário da Câmara, em regime de urgência aprovado em 02/12/2026. A relatora foi designada em 04/12/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T18:43:51Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=388915",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=549976",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "d04e90bb15ecb9d5",
+ "hash_tramitacao": "f415e07c48a79fb0",
+ "entenda": {
+  "contexto": "As vacinas aplicadas pelo SUS hoje são registradas no cartão de vacina em papel de cada pessoa.",
+  "na_pratica": [
+   "Usuários do SUS passam a ter um cartão eletrônico com dados pessoais e o registro das vacinas aplicadas.",
+   "O cartão deve registrar data de aplicação, lote da vacina e outras informações definidas pela autoridade sanitária."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, durante um surto de febre amarela algumas pessoas tomaram doses repetidas da vacina por desconhecerem seu registro de vacinação, o que pode causar efeitos colaterais. O autor afirma que o cartão eletrônico evita esse risco ao manter o registro preciso das vacinas já aplicadas, citando também casos semelhantes com a vacina antitetânica.",
+  "depende_de": "O texto entra em vigor na data de publicação e não detalha como será implantado.",
+  "gerado_em": "2026-12-08T01:26:25Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

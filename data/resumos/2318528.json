@@ -1,0 +1,49 @@
+{
+ "id": 2318528,
+ "titulo": "Bloqueia CNPJ da empresa e CPF dos sócios por cinco anos em caso de fraude em licitação",
+ "tldr": [
+  "Hoje a pena por fraudar licitação é prisão e multa, sem bloqueio automático de CPF dos sócios. O texto acrescenta o bloqueio do CNPJ da empresa e do CPF de todos os sócios, impedindo-os de licitar com qualquer ente público por cinco anos.",
+  "Empresas e sócios condenados por fraude em licitação ou em obra pública, e órgãos públicos responsáveis por licitações em todo o país.",
+  "Aguarda recebimento na Comissão de Constituição e Justiça e de Cidadania da Câmara dos Deputados, após aprovação de parecer na Comissão de Finanças e Tributação em 01/10/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:10:59Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2318528",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2151711",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Decreto-Lei nº 2.848, de 1940"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "ad4b6f0549fb91a8",
+ "hash_tramitacao": "20056c364bff7fd3",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Código Penal prevê o crime de fraude em licitação, cometido por quem entrega produto diferente do contratado, falsifica mercadoria ou torna a execução do contrato mais cara para a Administração Pública, com pena de reclusão e multa.",
+  "na_pratica": [
+   "Empresas condenadas por fraude em licitação ou em obra pública ficam com o CNPJ bloqueado e impedidas de licitar com a União, estados, Distrito Federal ou municípios por cinco anos.",
+   "Todos os sócios da empresa condenada ficam com o CPF bloqueado e impedidos de licitar nesse mesmo período.",
+   "Empresas e sócios penalizados em um estado não podem participar de licitações em outros estados nem com a União.",
+   "Empresas e sócios condenados são descredenciados do Sicaf e de outros sistemas de cadastro de fornecedores."
+  ],
+  "hoje": "Hoje, quando há condenação por fraude em licitação, apenas o CNPJ da empresa fica bloqueado e descredenciado por até cinco anos; o CPF dos sócios não é afetado, segundo a justificação.",
+  "segundo_o_autor": "Segundo a justificação, apenas o CNPJ da empresa condenada por fraude em licitação fica hoje impedido de contratar com o poder público, enquanto o sócio pode livremente abrir outra empresa e voltar a licitar. O autor afirma que estender o bloqueio ao CPF de todos os sócios, e impedir que valham apenas no estado da penalidade, fecha essa brecha.",
+  "depende_de": "O texto entra em vigor na data de publicação, sem outra condição.",
+  "gerado_em": "2026-12-08T03:10:59Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

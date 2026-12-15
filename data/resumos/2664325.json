@@ -1,0 +1,47 @@
+{
+ "id": 2664325,
+ "titulo": "Muda a Constituição com regras sobre contas públicas, precatórios, salários de servidores e serviços digitais",
+ "tldr": [
+  "Exige divulgar tudo o que agentes públicos recebem, cria revisão e acordos com desconto para dívidas judiciais da União e manda criar contribuição sobre grandes empresas digitais. Novas despesas contínuas e renúncias de receita exigem compensação.",
+  "Agentes públicos, credores de dívidas judiciais da União, grandes empresas de serviços digitais, partidos e os Poderes da União, estados e municípios.",
+  "Promulgada como Emenda Constitucional 143 em 11/12/2026, após votação do 2º turno e da redação final no Plenário da Câmara nessa data. Veio do Senado em 10/12/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T14:06:49Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664325",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3214278",
+ "inteiro_teor": "cortado",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc143.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "5de5b113250a8e6f",
+ "hash_tramitacao": "ab14af2234532750",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Precatórios são dívidas do governo reconhecidas pela Justiça em decisões definitivas, pagas por ordem no orçamento. A emenda trata deles e de outras regras sobre o gasto público.",
+  "na_pratica": [
+   "Todo valor pago a agente público de qualquer Poder deve ser divulgado de forma individual em portal do ente e em portal nacional gerido pela União.",
+   "Precatórios de valor alto passam por câmara de conciliação do Executivo antes de entrar no orçamento, com acordos com desconto mínimo por faixa.",
+   "Lei ou ato que crie despesa obrigatória contínua ou renúncia de receita deve trazer estimativa de impacto e compensação, salvo as exceções previstas; sem isso, é nulo.",
+   "A União deve criar contribuição sobre grandes empresas de serviços digitais, e campanhas podem receber doações de pessoas físicas e de empresas."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o objetivo é acelerar o ajuste das contas, estabilizar a dívida pública e abrir espaço para investimento. O autor propõe um gatilho que, com a dívida em alta, limita o crescimento da despesa abaixo de 1,8%. Ele cita previsão de economia de pelo menos R$ 78,4 bilhões por ano.",
+  "depende_de": "Entra em vigor na publicação; a câmara de conciliação, a contribuição sobre serviços digitais e a definição de precatório de elevado valor dependem de lei ou ato do Poder Executivo.",
+  "gerado_em": "2026-12-15T14:06:49Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

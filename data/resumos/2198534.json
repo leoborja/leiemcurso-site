@@ -1,0 +1,50 @@
+{
+ "id": 2198534,
+ "titulo": "Reescreve boa parte da lei de direitos autorais, com novas regras de contrato e sanções",
+ "tldr": [
+  "Altera dezenas de artigos da lei de direitos autorais, incluindo regras de interpretação de contratos, conceitos como obra audiovisual e artistas intérpretes, e revoga trechos sobre registro de obras e transferência de direitos.",
+  "Autores, artistas, editoras, plataformas de conteúdo e demais partes de contratos de direitos autorais.",
+  "Aguarda parecer na Comissão de Comunicação da Câmara, com relator redesignado em 15/04/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:38:37Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2198534",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1734276",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 9.610, de 1998",
+  "Lei nº 11.101, de 2005"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "70f637ff45871ee8",
+ "hash_tramitacao": "55a79a70cfcaf789",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "",
+  "na_pratica": [
+   "Contratos de direitos autorais passam a ser interpretados restritivamente, conforme a finalidade para a qual foram celebrados.",
+   "Contratos podem ser anulados quando o autor, por necessidade ou inexperiência, aceitar prestação muito desproporcional ao valor recebido.",
+   "Em contrato de adesão, prevalece a interpretação mais favorável ao autor.",
+   "A lei passa a definir expressamente os conceitos de licença e cessão de direitos autorais."
+  ],
+  "hoje": "A lei em vigor não define separadamente os conceitos de licença e cessão de direitos; o projeto cria essas definições e revoga a regra que previa transmissão total e definitiva de direitos sem as novas limitações contratuais.",
+  "segundo_o_autor": "Segundo a justificação, a lei de direitos autorais de 1998 ficou desatualizada e contém lacunas e ambiguidades que geram incertezas jurídicas. A autora afirma que o projeto corrige erros conceituais, inclui regras sobre temas omissos, como obras órfãs, e adota cláusulas gerais inspiradas no Código Civil e em tratados internacionais. Ela cita como exemplo a correção do conceito de fonograma, hoje copiado de tratado do qual o Brasil não é signatário.",
+  "depende_de": "",
+  "gerado_em": "2026-12-08T02:38:37Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "id": 2355765,
+ "titulo": "Limita a escolha do local do processo em contratos e permite ao juiz recusar ações sem ligação com o caso",
+ "tldr": [
+  "A cláusula que escolhe a cidade do processo só vale se tiver ligação com o domicílio de uma das partes ou com o local da obrigação. Ação aberta em local sem vínculo com o caso é prática abusiva.",
+  "Pessoas e empresas que assinam contratos com escolha de foro, quem entra com ações na Justiça e os juízes.",
+  "Virou a Lei 14.879, sancionada em 04/06/2024, após aprovação na Câmara e no Senado."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T00:16:27Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2355765",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2257620",
+ "inteiro_teor": "completo",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/L14879.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "e76510a161c7d80e",
+ "hash_tramitacao": "4ae86f896d8b743e",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Foro de eleição é a cláusula de contrato em que as partes escolhem em qual cidade ou tribunal eventuais disputas serão julgadas. O Código de Processo Civil, que regula os processos na Justiça, permite essa escolha.",
+  "na_pratica": [
+   "A cláusula de escolha de foro só tem efeito se estiver escrita, se referir a um negócio específico e tiver ligação com o domicílio ou a residência de uma das partes ou com o local da obrigação.",
+   "Contratos com consumidores podem ter escolha de foro sem essa ligação quando ela for favorável ao consumidor.",
+   "O juiz pode, por conta própria, recusar a ação aberta em local sem vínculo com as partes ou com o negócio discutido e enviá-la ao local correto."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, partes têm escolhido tribunais sem relação com o caso apenas porque julgam mais rápido. O autor cita o Tribunal de Justiça do Distrito Federal como alvo de muitas ações sem vínculo com a região. Ele afirma que exigir ligação com o domicílio das partes ou o local da obrigação evita a sobrecarga de tribunais e o prejuízo à população local.",
+  "depende_de": "A lei vale desde a publicação e não depende de regulamentação.",
+  "gerado_em": "2026-12-15T00:16:27Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

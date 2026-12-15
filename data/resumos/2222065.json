@@ -1,0 +1,47 @@
+{
+ "id": 2222065,
+ "titulo": "Fixa horário padrão de entrada e saída para cobrança de diária em hotéis",
+ "tldr": [
+  "A diária de hospedagem passa a corresponder a um período de 24 horas que começa às 12h30 e termina às 12h, horário fixo de saída do hóspede.",
+  "Hotéis, pousadas e outros meios de hospedagem, e seus hóspedes.",
+  "Em análise na Comissão de Defesa do Consumidor da Câmara, com parecer do relator pela aprovação; o requerimento de retirada de pauta foi rejeitado em 24/04/2024 e o relator recebeu o processo de volta em 20/05/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T04:54:17Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2222065",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1812663",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 11.771, de 2008"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "c927547b615d6465",
+ "hash_tramitacao": "1de919235fc076ce",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Lei Geral do Turismo já define diária como o preço de hospedagem por um período de 24 horas, mas deixa os horários de entrada e saída a cargo de regulamentação do Ministério do Turismo.",
+  "na_pratica": [
+   "Hotéis e pousadas passam a cobrar a diária por um período de 24 horas que começa às 12h30.",
+   "O hóspede deve desocupar a unidade habitacional até o meio-dia, horário fixado como saída."
+  ],
+  "hoje": "Hoje a lei define a diária como 24 horas compreendidas entre horários de entrada e saída que devem ser regulamentados pelo Ministério do Turismo, sem fixar esses horários na própria lei.",
+  "segundo_o_autor": "Segundo a justificação, a autora afirma que a redação atual permite interpretação que obriga o hóspede a desocupar o quarto no exato horário de entrada do próximo, sem tempo para limpeza. Ela argumenta que os hotéis já adotam intervalos informais entre saída e entrada, cobrando por 24 horas mas entregando menos tempo de uso. A autora defende fixar os horários na lei para equilibrar os interesses de hotéis e hóspedes.",
+  "depende_de": "O texto entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-08T04:54:17Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

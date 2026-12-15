@@ -1,0 +1,49 @@
+{
+ "id": 2629801,
+ "titulo": "Aumenta os limites de faturamento para microempresas e pequenas empresas no Simples Nacional",
+ "tldr": [
+  "O teto da microempresa sobe para R$ 540.000,00 por ano e o da pequena empresa para R$ 7.200.000,00, com novas tabelas de alíquotas do Simples Nacional a partir de 2027.",
+  "Microempresas e empresas de pequeno porte, estados e municípios que recebem impostos pelo Simples Nacional.",
+  "Apresentado em 02/06/2026, aguarda despacho do Presidente da Câmara; será votado no Plenário."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T01:56:22Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2629801",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3141261",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei Complementar nº 123, de 2006"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "77f8a68da53bc80e",
+ "hash_tramitacao": "783ed23c7c0d47ad",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Simples Nacional é o regime que permite a micro e pequenas empresas pagar vários impostos federais, estaduais e municipais em uma guia única, com alíquotas por faixa de faturamento.",
+  "na_pratica": [
+   "Empresas com receita anual de até R$ 540.000,00 passam a ser microempresas; de pequeno porte, até R$ 7.200.000,00.",
+   "Para pagar o ICMS e o ISS dentro do Simples, o teto passa a ser R$ 5.400.000,00.",
+   "As tabelas de alíquotas ganham novas faixas a partir de 2027, com nova versão a partir de 2029.",
+   "Empresas do Simples que em 2026 faturarem acima do teto atual e até R$ 7.200.000,00 continuam no regime em 2027, salvo se pedirem para sair."
+  ],
+  "hoje": "Hoje a microempresa fatura até R$ 360.000,00 por ano; para pagar ICMS e ISS no Simples o teto é R$ 3.600.000,00.",
+  "segundo_o_autor": "Segundo a justificação, os limites estão defasados e empresas os ultrapassam por causa da alta de preços, sem ter crescido de fato. O autor afirma que novos tetos evitam que empresas segurem o faturamento ou se dividam para não sair do Simples. Segundo ele, a regra de transição evita exclusões indevidas em 2027.",
+  "depende_de": "A regra de permanência no Simples vale na publicação; os novos limites e tabelas só a partir de 1º de janeiro de 2027.",
+  "gerado_em": "2026-12-15T01:56:22Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

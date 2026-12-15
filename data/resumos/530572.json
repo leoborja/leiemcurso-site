@@ -1,0 +1,49 @@
+{
+ "id": 530572,
+ "titulo": "Permite que fundo federal de garantias apoie parcerias público-privadas de estados e municípios",
+ "tldr": [
+  "Autoriza o Fundo Garantidor de Parcerias Público-Privadas, hoje restrito a projetos federais, a garantir pagamentos em PPPs estaduais e municipais, com contragarantias da União e dos entes beneficiados, entre outras mudanças nas regras de PPPs e concessões.",
+  "Estados, municípios, empresas privadas parceiras em PPPs e o Fundo Garantidor de Parcerias Público-Privadas (FGP).",
+  "Foi aprovada pelo Plenário da Câmara dos Deputados em 07/05/2025 e enviada ao Senado em 20/05/2025, onde aguarda apreciação."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T01:20:27Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=530572",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=948871",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "fbd7921cadd5202b",
+ "hash_tramitacao": "4efc5e72793e1976",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Fundo Garantidor de Parcerias Público-Privadas (FGP) é mantido pela União e seus órgãos para garantir pagamentos devidos em contratos de PPP; hoje ele só pode garantir obrigações de parceiros públicos federais.",
+  "na_pratica": [
+   "Estados e municípios passam a poder ter seus projetos de PPP garantidos pelo FGP, dentro de limites fixados pelo Senado para endividamento.",
+   "A União deve dar contragarantia ao FGP, e o estado ou município beneficiado deve dar contragarantia à União, inclusive com receitas tributárias vinculadas.",
+   "Órgãos públicos podem efetuar pagamento de contraprestação antes da entrega da obra ou serviço, desde que demonstrem redução de custo ou ganho de qualidade.",
+   "Fica reduzida a zero a alíquota de PIS e Cofins sobre contraprestações pagas em contratos de concessão e PPP."
+  ],
+  "hoje": "Hoje o FGP só presta garantia a obrigações de parceiros públicos federais, sem poder garantir PPPs organizadas por estados e municípios.",
+  "segundo_o_autor": "Segundo a justificação, o autor afirma que as PPPs avançam mais em estados e municípios do que no governo federal, mas enfrentam falta de garantias adequadas para atrair investidores. Ele propõe que a União ofereça contragarantia ao FGP, que por sua vez conta com contragarantia de estados e municípios via vinculação de receitas. O autor cita que, em levantamento de outubro de 2011, havia apenas uma PPP federal em andamento, o Projeto Datacenter do Banco do Brasil e da Caixa.",
+  "depende_de": "O texto entra em vigor na data de publicação; a participação do FGP em PPPs estaduais e municipais depende de a União receber contragarantia dos entes beneficiados.",
+  "gerado_em": "2026-12-08T01:20:27Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

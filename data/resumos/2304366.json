@@ -1,0 +1,47 @@
+{
+ "id": 2304366,
+ "titulo": "Permite usar dinheiro do Fundo Nacional de Saúde para energia solar em hospitais",
+ "tldr": [
+  "Recursos do Fundo Nacional de Saúde, incluindo os de emendas parlamentares, passam a poder financiar projetos de energia fotovoltaica em hospitais, postos e unidades básicas de saúde da União, estados, Distrito Federal e municípios.",
+  "Hospitais, postos de saúde e unidades básicas de saúde públicos, e os gestores do Fundo Nacional de Saúde.",
+  "Aguarda parecer na Comissão de Saúde da Câmara, com último andamento em 26/10/2026; prazo para emendas já se encerrou sem apresentação."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:03:49Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2304366",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2095336",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.142"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "d589673013f69db1",
+ "hash_tramitacao": "c986fc2885dd8d58",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Fundo Nacional de Saúde é a conta pública que recebe e distribui dinheiro federal para ações e serviços de saúde, incluindo repasses a estados e municípios. O texto amplia para que finalidade esse dinheiro pode ser usado.",
+  "na_pratica": [
+   "Gestores do Fundo Nacional de Saúde passam a poder destinar recursos, inclusive de emendas parlamentares, a projetos de energia fotovoltaica.",
+   "Essa possibilidade vale para hospitais, postos de saúde e unidades básicas de saúde da União, estados, Distrito Federal e municípios."
+  ],
+  "hoje": "Hoje a lei do Fundo Nacional de Saúde destina os recursos repassados a estados e municípios a investimentos na rede de serviços e à cobertura assistencial ambulatorial e hospitalar, sem mencionar energia fotovoltaica.",
+  "segundo_o_autor": "Segundo a justificação, a Organização Mundial da Saúde reconhece que fatores ambientais, como qualidade do ar, afetam a saúde da população. O autor afirma que projetos de energia fotovoltaica reduzem emissão de gases poluentes e melhoram a qualidade de vida, o que teria efeito benéfico duplo para a saúde. Ele argumenta que é uma omissão da legislação atual não permitir esse uso dos recursos do Fundo Nacional de Saúde.",
+  "depende_de": "O texto entra em vigor na data de publicação; permite usar recursos já existentes do Fundo Nacional de Saúde, sem criar fonte nova de recursos.",
+  "gerado_em": "2026-12-08T02:03:49Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

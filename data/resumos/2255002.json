@@ -1,0 +1,49 @@
+{
+ "id": 2255002,
+ "titulo": "Separa o patrimônio de cada plano de previdência da entidade que o administra",
+ "tldr": [
+  "Cada plano de previdência complementar passa a ter CNPJ próprio e seu dinheiro fica separado do de outros planos e da entidade que os administra, impedindo que o patrimônio de um plano seja usado para pagar obrigações de outro.",
+  "Entidades fechadas de previdência complementar (fundos de pensão) e os participantes e assistidos de seus planos de benefícios.",
+  "Aguarda devolução de relator na Comissão de Previdência, Assistência Social, Infância, Adolescência e Família da Câmara, com último andamento em 19/03/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:53:40Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2255002",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1903003",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei Complementar nº 109, de 2001"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "1f9e2989e3f4df1d",
+ "hash_tramitacao": "95e5d964a6262830",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Fundos de pensão (entidades fechadas de previdência complementar) administram planos de aposentadoria de empregados de empresas ou servidores públicos. Hoje só a entidade tem CNPJ, não cada plano separadamente.",
+  "na_pratica": [
+   "Cada plano de benefícios passa a ter CNPJ próprio, junto à Receita Federal, com identidade separada em aspectos regulamentares, cadastrais, atuariais, contábeis e de investimentos.",
+   "O dinheiro de um plano de benefícios não poderá ser usado para pagar obrigações de outro plano administrado pela mesma entidade.",
+   "A entidade fechada continua proibida de prestar serviços fora da administração de planos de previdência.",
+   "Ter CNPJ próprio não dá ao plano de benefícios personalidade jurídica separada da entidade que o administra."
+  ],
+  "hoje": "A lei em vigor já prevê que entidades fechadas podem administrar mais de um plano com independência patrimonial, mas só a entidade tem CNPJ, o que gera decisões judiciais que confundem o patrimônio de planos distintos.",
+  "segundo_o_autor": "Segundo a exposição de motivos, decisões do Poder Judiciário têm confundido o patrimônio de planos de benefícios distintos administrados pela mesma entidade, por só a entidade possuir CNPJ. O Poder Executivo afirma que a separação patrimonial, com CNPJ para cada plano, traz segurança jurídica a participantes e patrocinadores. Ele acrescenta que isso pode facilitar a criação de regimes de previdência em municípios pequenos, que passariam a ter mais segurança ao contratar entidades ligadas a outros entes.",
+  "depende_de": "O texto entra em vigor na data de publicação e não depende de regulamentação.",
+  "gerado_em": "2026-12-08T03:53:40Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

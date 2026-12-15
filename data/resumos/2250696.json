@@ -1,0 +1,49 @@
+{
+ "id": 2250696,
+ "titulo": "Fixa regras de cooperação entre governos para enfrentar emergências de saúde pública nacionais",
+ "tldr": [
+  "Cria regras definindo o papel de cada governo (federal, estadual, municipal) no enfrentamento de emergências de saúde pública declaradas pelo Congresso, incluindo isolamento, quarentena e bloqueio total, além de uma comissão para coordenar as ações entre os entes.",
+  "União, estados, Distrito Federal e municípios, e a população afetada por medidas de isolamento ou restrição de circulação.",
+  "Aguarda parecer na Comissão de Administração e Serviço Público da Câmara desde 11/06/2025, após parecer aprovado na Comissão de Seguridade Social e Família em 05/05/2021."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:27:48Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2250696",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1887183",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "1083fee25747c385",
+ "hash_tramitacao": "f983285700b961ce",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "",
+  "na_pratica": [
+   "A declaração de uma situação epidemiológica como Emergência em Saúde Pública de Importância Nacional passa a ser feita por decreto legislativo do Congresso Nacional.",
+   "Governos federal, estaduais, municipais e distrital poderão decretar isolamento, quarentena, distanciamento social seletivo ou ampliado, e até bloqueio total (lockdown).",
+   "O período de ausência ao trabalho por essas medidas passa a ser considerado falta justificada.",
+   "Pessoas jurídicas de direito privado passam a ser obrigadas a compartilhar dados com autoridades sanitárias quando solicitado."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a pandemia revelou falta de regulamentação clara sobre as atribuições de cada ente federativo no combate a epidemias, gerando dúvidas práticas. O autor afirma que o projeto está alinhado com decisão do Supremo Tribunal Federal na ADI 6341 e evita a sobreposição de atuação entre os entes, definindo papéis distintos: a União coordena e define diretrizes, enquanto estados e municípios adotam as medidas práticas, como isolamento e lockdown. Ele destaca que, em caso de conflito entre regras de entes diferentes, prevalece a mais restritiva do ente menor em seu território.",
+  "depende_de": "O texto entra em vigor na data de publicação e revoga dispositivos da Lei nº 13.979/2020; não indica fonte de recursos para as ações previstas.",
+  "gerado_em": "2026-12-08T03:27:48Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

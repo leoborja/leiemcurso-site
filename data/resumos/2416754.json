@@ -1,0 +1,50 @@
+{
+ "id": 2416754,
+ "titulo": "Permite construir reservatórios de irrigação em áreas protegidas de propriedades rurais",
+ "tldr": [
+  "O Código Florestal passa a permitir, em imóveis rurais de até 25 módulos fiscais, a construção de reservatórios de irrigação em Áreas de Preservação Permanente, desde que licenciados e com reposição ambiental proporcional ao tamanho da propriedade.",
+  "Proprietários rurais com até 25 módulos fiscais em estados com déficit hídrico registrado nos últimos cinco anos.",
+  "Aguarda parecer na Comissão de Meio Ambiente e Desenvolvimento Sustentável da Câmara; relator designado em 09/04/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T01:14:21Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2416754",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2382672",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 12.651, de 2012",
+  "Lei nº 9.433, de 1997"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "39311ab943271ebf",
+ "hash_tramitacao": "73549c5885f82290",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Código Florestal define as Áreas de Preservação Permanente, faixas ao redor de rios, nascentes e lagos onde a vegetação deve ser mantida, e só permite intervenção nessas áreas em casos específicos previstos em lei. O projeto cria mais um caso permitido.",
+  "na_pratica": [
+   "Proprietários rurais com até 25 módulos fiscais podem construir reservatórios de irrigação em Áreas de Preservação Permanente, incluindo barramento de rios, com licenciamento ambiental.",
+   "O proprietário precisa de outorga de uso de recursos hídricos e inscrição no Cadastro Ambiental Rural.",
+   "A construção exige reposição ambiental de área equivalente à alagada, variando de isenção até três vezes a área, conforme o tamanho da propriedade.",
+   "A permissão só vale em estados com déficit hídrico registrado nos últimos cinco anos."
+  ],
+  "hoje": "Hoje o Código Florestal só permite intervenção ou supressão de vegetação em Áreas de Preservação Permanente nos casos de utilidade pública, interesse social ou baixo impacto ambiental já previstos em lei.",
+  "segundo_o_autor": "",
+  "depende_de": "A construção depende de licenciamento ambiental, outorga de uso de recursos hídricos e inscrição do imóvel no Cadastro Ambiental Rural.",
+  "gerado_em": "2026-12-08T01:14:21Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

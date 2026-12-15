@@ -1,0 +1,48 @@
+{
+ "id": 2632888,
+ "titulo": "Cria regras contra atraso de salário, assédio moral e retaliação a trabalhadores que denunciam irregularidades",
+ "tldr": [
+  "O patrão que atrasar o salário sem justificativa paga ao empregado uma indenização de 2% mais 1% por dia útil, até 20%. Atrasar o salário 3 vezes em 12 meses permite ao trabalhador pedir a rescisão do contrato por culpa do empregador.",
+  "Trabalhadores com carteira assinada (regidos pela CLT) e seus empregadores.",
+  "Está na Comissão de Trabalho da Câmara, que ainda não escolheu relator. Em 02/09/2026, o PL 3189/2026 passou a tramitar junto com ele."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T20:10:19Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2632888",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3148020",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Decreto-Lei nº 5.452, de 1943",
+  "Lei nº 14.457, de 2022"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "1bf849deee40044b",
+ "hash_tramitacao": "89b5e0af1f76fc86",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "A CLT é a lei que reúne as regras dos contratos de trabalho com carteira assinada no Brasil, como o prazo para pagar salário e os casos em que o empregado pode romper o contrato por culpa do patrão.",
+  "na_pratica": [
+   "Empregadores que atrasarem salário sem justificativa pagam ao empregado 2% do salário líquido mais 1% por dia útil de atraso, até 20%, além de correção e juros.",
+   "Atrasar salário em 3 meses, seguidos ou não, dentro de 12 meses passa a permitir que o empregado rompa o contrato por culpa do empregador e recebe indenização.",
+   "O atraso repetido pode ser comunicado aos órgãos de fiscalização do trabalho; força maior ou fato não causado pelo empregador afasta a punição.",
+   "Tolerar assédio também passa a justificar o rompimento do contrato por culpa do patrão; outras mudanças do texto não estão disponíveis."
+  ],
+  "hoje": "Hoje, o salário mensal deve ser pago até o quinto dia útil do mês seguinte, sem indenização específica fixada para o atraso. O empregado já pode romper o contrato se o patrão descumprir obrigações do contrato.",
+  "segundo_o_autor": "Segundo a justificação, o atraso de salário, o assédio moral e o medo de retaliação continuam sem resposta legal objetiva. O autor afirma que o projeto cria indenização pelo atraso, trata o atraso repetido como falta grave e presume retaliação quando o trabalhador é prejudicado até 12 meses após denunciar, cabendo ao empregador provar outro motivo. Ele cita que a Justiça do Trabalho recebeu 601.538 novas ações por assédio moral entre 2020 e 2025.",
+  "depende_de": "Entra em vigor 180 dias depois de publicada; o Poder Executivo pode regulamentar procedimentos e critérios de fiscalização.",
+  "gerado_em": "2026-12-04T20:13:37Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

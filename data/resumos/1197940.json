@@ -1,0 +1,49 @@
+{
+ "id": 1197940,
+ "titulo": "Cria tarifa de energia com cobrança separada por consumo e por demanda para todos os consumidores",
+ "tldr": [
+  "Toda fatura de energia passaria a discriminar separadamente a cobrança pela demanda máxima e pela energia consumida. Também reduz o limite de carga para escolher fornecedor de energia, até chegar a zero em 2020.",
+  "Todos os consumidores de energia elétrica, concessionárias de distribuição e a Agência Nacional de Energia Elétrica (ANEEL).",
+  "Tramita em conjunto com o PL 970/2015 na Comissão de Constituição e Justiça e de Cidadania da Câmara; último andamento em 24/11/2025, com relator designado para a proposição principal."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:10:59Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=1197940",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1316320",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.074, de 1995"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "0c45ca82696bb0ea",
+ "hash_tramitacao": "68de89c067bcf87f",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Hoje a maioria dos consumidores paga pela energia elétrica num valor único por consumo (tarifa monômia); grandes consumidores já pagam separadamente por consumo e por demanda (tarifa binômia).",
+  "na_pratica": [
+   "Toda unidade consumidora passaria a ter na fatura a cobrança separada por demanda máxima e por energia consumida.",
+   "Unidades sem medidor adequado teriam a parcela de demanda calculada por estimativa, com comparação obrigatória nos três primeiros meses.",
+   "O limite de carga para escolher fornecedor de energia cairia para 2.000 kW em 2018, 1.000 kW em 2019 e zero em 2020.",
+   "A ANEEL teria de fazer campanha para explicar aos consumidores como migrar para o mercado livre de energia."
+  ],
+  "hoje": "Hoje a lei permite escolher fornecedor de energia apenas a consumidores com carga igual ou superior a 3.000 kW; a tarifa binômia, com cobrança separada de demanda e consumo, já existe só para grandes consumidores.",
+  "segundo_o_autor": "Segundo a justificação, a tarifa única hoje cobrada da maioria dos consumidores reparte os custos de forma que não reflete o uso real de cada um, pois quem consome de forma concentrada exige mais da rede elétrica que quem consome de forma constante, mas paga o mesmo preço. O autor afirma que a tarifação binômia, já aplicada a grandes consumidores, tornaria o pagamento mais proporcional ao uso e incentivaria economia de energia, e defende ampliar também o acesso ao mercado livre de forma gradual até 2020.",
+  "depende_de": "A lei entraria em vigor na data de publicação, mas a regra de tarifação binômia só produziria efeitos a partir de 1º de janeiro de 2017.",
+  "gerado_em": "2026-12-08T03:10:59Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

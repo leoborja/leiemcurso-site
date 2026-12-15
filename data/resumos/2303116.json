@@ -1,0 +1,47 @@
+{
+ "id": 2303116,
+ "titulo": "Permite que empresas com dívidas com o INSS entrem no Simples Nacional",
+ "tldr": [
+  "Empresas que têm débitos com o Instituto Nacional do Seguro Social passam a poder optar pelo regime tributário simplificado, hoje vedado a quem tem essa dívida.",
+  "Microempresas e empresas de pequeno porte com débitos junto ao INSS que queiram entrar no Simples Nacional.",
+  "Aguarda designação de relator na Comissão de Finanças e Tributação da Câmara, com último andamento em 08/05/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T04:54:17Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2303116",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2090353",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei Complementar nº 123, de 2006"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "3728311d83f1d12e",
+ "hash_tramitacao": "406ac720872cc9e9",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Simples Nacional é o regime que unifica o pagamento de impostos para microempresas e pequenas empresas. A lei que o criou impede a entrada no regime de empresas com dívidas não suspensas com o INSS e com as Fazendas Públicas.",
+  "na_pratica": [
+   "Empresas com débito junto ao Instituto Nacional do Seguro Social passam a poder optar pelo Simples Nacional, já que essa dívida deixa de ser motivo de impedimento.",
+   "A restrição de entrada no Simples Nacional continua valendo para débitos com as Fazendas Públicas Federal, Estadual ou Municipal cuja exigibilidade não esteja suspensa."
+  ],
+  "hoje": "Hoje a lei impede a entrada no Simples Nacional de empresas com débitos não suspensos com o INSS ou com as Fazendas Públicas Federal, Estadual ou Municipal.",
+  "segundo_o_autor": "Segundo a justificação, a lei atual veda a entrada no Simples Nacional de empresas com débitos com o INSS ou com as Fazendas Públicas. O autor afirma que, para dar um tratamento tributário mais favorecido, esse dispositivo não deveria impedir a entrada de pequenas empresas que tenham débitos especificamente com o INSS.",
+  "depende_de": "O texto entra em vigor na data de sua publicação, sem outra condição prevista.",
+  "gerado_em": "2026-12-08T04:54:17Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "id": 2298977,
+ "titulo": "Permite informar à fonte pagadora os rendimentos de outros empregos para ajustar retenção do IR",
+ "tldr": [
+  "Quem tem mais de uma fonte de renda poderá comunicar mensalmente seus rendimentos totais a cada empregador, que passa a poder reter o imposto de renda considerando a soma, em vez de calcular cada renda isoladamente.",
+  "Pessoas físicas com mais de uma fonte de renda sujeita a retenção de imposto de renda, como trabalhadores com dois ou mais empregos, e as fontes pagadoras.",
+  "Aguarda votação na Comissão de Constituição e Justiça e de Cidadania da Câmara desde 12/06/2025, após prazo para emendas a substitutivo encerrado sem emendas."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:27:48Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2298977",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2074418",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 7.713, de 1988"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "42fd007cbc23dbe8",
+ "hash_tramitacao": "72108be8f6575091",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Hoje, quando alguém tem mais de um emprego, cada empregador retém o imposto de renda calculando a alíquota só sobre o que ele próprio paga, sem somar o que a pessoa recebe nos outros empregos.",
+  "na_pratica": [
+   "O contribuinte com mais de uma fonte de renda pode entregar mensalmente a cada empregador um comprovante com todos os seus rendimentos.",
+   "A fonte pagadora fica autorizada a reter o imposto considerando o total de rendimentos informados no mês, não só o que ela paga.",
+   "O contribuinte responde pela veracidade das informações; se os valores declarados forem maiores que os recebidos, a retenção segue o que foi informado.",
+   "Se o contribuinte não apresentar o comprovante ou o termo de responsabilidade, a retenção volta a ser calculada só com base no que aquela fonte paga."
+  ],
+  "hoje": "Hoje a lei determina que, quando há mais de um pagamento pela mesma fonte pagadora no mês, a alíquota incide sobre a soma; mas cada fonte pagadora diferente calcula a retenção isoladamente, sem considerar os rendimentos pagos por outras.",
+  "segundo_o_autor": "Segundo a justificação, a forma atual de retenção prejudica trabalhadores com mais de uma fonte de renda, como professores que atuam em várias instituições, porque cada rendimento é taxado isoladamente, sem considerar o total mensal recebido. O autor afirma que isso faz esses contribuintes apurarem valores maiores de imposto na declaração de ajuste anual. Ele defende que permitir informar o total dos rendimentos aos empregadores corrige esse descompasso no cálculo da retenção.",
+  "depende_de": "O texto entra em vigor na data de publicação, mas prevê que a Receita Federal regulamente prazos, formas de autenticação das informações e compartilhamento de dados entre fontes pagadoras.",
+  "gerado_em": "2026-12-08T03:27:48Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

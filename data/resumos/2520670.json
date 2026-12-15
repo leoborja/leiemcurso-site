@@ -1,0 +1,47 @@
+{
+ "id": 2520670,
+ "titulo": "Reduz benefícios fiscais federais e cria regras para conceder ou prorrogar incentivos tributários",
+ "tldr": [
+  "Corta incentivos ligados a tributos federais como PIS, Cofins, IRPJ, CSLL, IPI e Imposto de Importação. Novos benefícios para empresas passam a exigir metas, prazo definido e avaliação de resultados.",
+  "Empresas que recebem incentivos tributários federais, o Poder Executivo federal, o Congresso e terceiros ligados à exploração irregular de apostas de quota fixa.",
+  "Virou a Lei Complementar 224/2025 em 26/12/2025, com vetos parciais. A Câmara aprovou o texto em 16/12/2025 e o Senado o enviou à sanção."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-14T23:31:11Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2520670",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2926623",
+ "inteiro_teor": "cortado",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/leis/lcp/Lcp224.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "151c2c0d206f19a0",
+ "hash_tramitacao": "803e2d4a7958ddb2",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Benefícios tributários são impostos que a União deixa de cobrar de certos setores ou empresas para estimular atividades. A Lei de Responsabilidade Fiscal define as regras para o governo conceder esse tipo de renúncia de receita.",
+  "na_pratica": [
+   "Empresas com incentivos em PIS, Cofins, IRPJ, CSLL, IPI, Imposto de Importação e contribuição previdenciária patronal têm esses benefícios reduzidos.",
+   "Projetos que criem ou prorroguem benefício tributário para empresas devem trazer número de beneficiários, metas mensuráveis e prazo de até 5 anos, salvo benefícios ligados a investimentos de longo prazo.",
+   "Benefícios cujas metas não foram atingidas ou não foram avaliadas não podem ser prorrogados; um órgão do Poder Executivo faz a avaliação.",
+   "Terceiros ligados à exploração irregular de apostas de quota fixa respondem junto com o contribuinte pelos tributos devidos."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, os benefícios tributários, financeiros e de crédito cresceram e comprometem as contas públicas. O autor cita que somam R$ 678 bilhões. Ele propõe um corte gradual para os setores se adaptarem, com possibilidade de diferenciar reduções por setor. O projeto original previa corte mínimo de 5% em 2025 e mais 5% em 2026 em todos esses benefícios.",
+  "depende_de": "Vale desde a publicação. O corte produz efeito no quarto mês após a publicação para tributos sujeitos a prazo constitucional de espera; para os demais casos, a partir de 1º de janeiro de 2026.",
+  "gerado_em": "2026-12-14T23:31:11Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

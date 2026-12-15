@@ -1,0 +1,50 @@
+{
+ "id": 2486767,
+ "titulo": "Cria programa de renegociação de dívidas de professores da rede pública, o Desenrola Professores",
+ "tldr": [
+  "Professores endividados com renda de até R$ 10.000,00 podem renegociar dívidas atrasadas com desconto dos credores e novo empréstimo com juros de até 1,2% ao mês, pagos em até 60 meses.",
+  "Professores da educação básica e técnica pública, ativos ou aposentados, credores privados e bancos que aderirem ao programa.",
+  "Aprovado com emenda na Comissão de Educação em 09/12/2026. Chegou à Comissão de Finanças e Tributação em 14/12/2026 e aguarda a escolha de relator."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T14:16:08Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2486767",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2865916",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 13.999, de 2020",
+  "Lei nº 12.087, de 2009"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "fffd9e89a07ffb81",
+ "hash_tramitacao": "b104598c6a8d3a85",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O programa segue o modelo do Desenrola, de renegociação de dívidas. Os bancos emprestam com dinheiro próprio, e o texto prevê garantia do FGO, fundo federal que garante empréstimos a pequenas empresas pelo Pronampe.",
+  "na_pratica": [
+   "Professores com o nome em cadastro de devedores ou dívida atrasada há mais de 90 dias podem aderir por plataforma digital e escolher as dívidas a renegociar.",
+   "Credores que aderirem oferecem descontos em disputa entre eles; bancos dão novo empréstimo com juros de até 1,2% ao mês e prazo de 2 a 60 meses.",
+   "Credores devem tirar o nome do professor do cadastro de devedores em até 5 dias úteis após receber o pagamento.",
+   "Dívidas com garantia de bens, crédito rural e financiamento de imóvel ficam de fora; o Banco Central fiscaliza os bancos e divulga dados mensais."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a inflação e a desvalorização da carreira aumentaram a inadimplência entre professores. O autor afirma que o programa reduz o endividamento e devolve esses profissionais ao consumo, usando o FGO como no Desenrola Brasil. Ele diz que o Desenrola de 2023 e 2024 teve alcance limitado e cita dívidas de até R$ 30.000,00 por CPF.",
+  "depende_de": "Depende de regulamentação pelo Poder Executivo; o texto prevê o programa até 31 de julho de 2026 e novos empréstimos até 31 de dezembro de 2025.",
+  "gerado_em": "2026-12-15T14:16:08Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

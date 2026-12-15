@@ -1,0 +1,47 @@
+{
+ "id": 1201502116,
+ "titulo": "Cria a Nota Fiscal Mineira, com sorteio de prêmios para quem pede CPF na nota",
+ "tldr": [
+  "Consumidores cadastrados que pedem CPF na nota fiscal de compras em lojas de Minas concorrem a prêmios em dinheiro, e entidades de assistência social indicadas também são premiadas.",
+  "Consumidores maiores de 18 anos, entidades de assistência social sem fins lucrativos e lojas que recolhem ICMS em Minas.",
+  "Virou a Lei 24.756, sancionada pelo Governador em 27/05/2024. Tramitou anexada a outro projeto e foi aprovada na forma de substitutivo."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T01:13:33Z",
+ "revisado": false,
+ "url_fonte": "https://www.almg.gov.br/projetos-de-lei/PL/2116/2015",
+ "url_inteiro_teor": "https://www.almg.gov.br/atividade-parlamentar/projetos-de-lei/texto/?tipo=PL&num=2116&ano=2015",
+ "inteiro_teor": "cortado",
+ "texto_final": "https://www.almg.gov.br/legislacao-mineira/texto/LEI/24756/2024/",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "3ab9e4da190c2078",
+ "hash_tramitacao": "572705a2dd6d3bdf",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Nota Fiscal Mineira é uma política estadual de incentivo a pedir nota fiscal, gerida pela Secretaria de Estado de Fazenda, com prêmios pagos dentro dos programas do orçamento do Estado.",
+  "na_pratica": [
+   "Consumidores com 18 anos ou mais, cadastrados e com conta bancária, ganham bilhetes para sorteios ao pedir CPF na nota em lojas de Minas.",
+   "Cada consumidor pode indicar até três entidades de assistência social, que também recebem prêmio se ele for sorteado.",
+   "Lojas que emitem nota eletrônica devem avisar o cliente de que pode incluir o CPF.",
+   "Quem obtiver prêmio por fraude devolve o valor com juros, além de outras punições."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o projeto copia proposta feita em São Paulo para estimular o consumidor a exigir a nota fiscal. O autor afirma que isso faz o cidadão agir como fiscal e aumenta a arrecadação. Ele diz que a medida reduz a concorrência desleal entre quem paga e quem sonega impostos.",
+  "depende_de": "Valores, datas dos sorteios e várias regras dependem de regulamento e de ato da Secretaria de Fazenda; os prêmios seguem os programas do orçamento estadual.",
+  "gerado_em": "2026-12-15T01:13:33Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "id": 2641482,
+ "titulo": "Permite cortar a luz por falta de pagamento só das 8h às 12h em dias úteis",
+ "tldr": [
+  "Hoje o corte não pode começar de sexta a domingo, em feriado ou na véspera de feriado. Com o projeto, as distribuidoras só podem cortar das 8h às 12h em dias úteis. Fraude, ligação clandestina e emergências ficam de fora.",
+  "Consumidores de energia elétrica e empresas concessionárias e permissionárias de distribuição de energia.",
+  "Aguarda escolha de relator na Comissão de Administração e Serviço Público da Câmara, que recebeu o projeto em 23/11/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T19:12:32Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2641482",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3165568",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.987, de 1995"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "659eecb782fd08ba",
+ "hash_tramitacao": "cf02dc48f0fa5809",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "A distribuição de energia elétrica é um serviço público prestado por empresas concessionárias ou permissionárias, pago pelo consumidor na conta de luz e regulado pela Agência Nacional de Energia Elétrica (Aneel).",
+  "na_pratica": [
+   "Distribuidoras de energia só podem cortar a luz por falta de pagamento entre 8h e 12h de dias úteis, mesmo que cumpram as regras da Aneel.",
+   "O limite de horário não vale para cortes por segurança, fraude, ligação clandestina, emergência ou risco à coletividade.",
+   "Distribuidoras devem se organizar para religar a energia o mais rápido possível quando o consumidor quitar a dívida.",
+   "A distribuidora que descumprir fica sujeita às punições do setor elétrico e a indenizar o consumidor."
+  ],
+  "hoje": "Hoje o corte por falta de pagamento exige aviso prévio e não pode começar na sexta, no sábado, no domingo, em feriado ou na véspera de feriado, mas a lei não fixa horário.",
+  "segundo_o_autor": "Segundo a justificação, os cortes costumam ocorrer à tarde, e o consumidor que paga logo pode passar a noite sem luz. O autor afirma que limitar o corte à manhã dá tempo de pagar e pedir a religação no mesmo dia. Segundo ele, a regra não muda aviso prévio nem prazos de religação e mantém as exceções de fraude e emergência.",
+  "depende_de": "Entra em vigor 90 dias depois de publicada.",
+  "gerado_em": "2026-12-04T19:15:54Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

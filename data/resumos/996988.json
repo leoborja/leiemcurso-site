@@ -1,0 +1,49 @@
+{
+ "id": 996988,
+ "titulo": "Cria programa que devolve parte do PIS e da COFINS a quem pede nota fiscal",
+ "tldr": [
+  "Consumidores que comprarem de empresas que recolhem PIS/Pasep e COFINS passam a poder receber crédito do Tesouro Nacional, de até 30% desses valores, para abater no Imposto de Renda ou receber em conta.",
+  "Pessoas físicas e jurídicas que comprem bens, mercadorias ou serviços de contribuintes do PIS/Pasep e da COFINS, com exceções previstas no texto.",
+  "Aguarda designação de relator na Comissão de Finanças e Tributação da Câmara, com os PL 896/2015 e PL 474/2024 apensados; último andamento em 19/12/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T04:13:21Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=996988",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1309163",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 10.406, de 2002"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "97dbd6a684c05508",
+ "hash_tramitacao": "0fa76367080054a3",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O PIS/Pasep e a COFINS são contribuições federais pagas pelas empresas sobre sua receita; o projeto cria um crédito ao comprador financiado com parte desses valores recolhidos pelo vendedor, inspirado em programa estadual de São Paulo.",
+  "na_pratica": [
+   "Compradores de bens, mercadorias ou serviços de contribuintes do PIS/Pasep e da COFINS recebem crédito de até 30% desses tributos recolhidos pelo vendedor.",
+   "O crédito não vale para compras de energia elétrica, combustíveis, serviços bancários, autônomos, feirantes, ambulantes ou pequenas empresas do Simples Nacional, entre outras exceções.",
+   "Pessoas físicas podem usar o crédito para abater o Imposto de Renda ou recebê-lo em conta bancária; créditos não usados em dois anos são cancelados.",
+   "O contribuinte que deixar de informar os dados do comprador no documento fiscal paga multa de R$ 100,00 por documento."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o programa é inspirado na Nota Fiscal Paulista, adotada pelo Estado e pela Prefeitura de São Paulo, que teria elevado a arrecadação e reduzido a sonegação fiscal. O autor afirma que estender a medida devolvendo parte do PIS/Pasep e da COFINS ao consumidor vai conscientizar a população sobre a importância de exigir nota fiscal em todo o país.",
+  "depende_de": "O texto entra em vigor na data de publicação e produz efeitos 30 dias após a regulamentação pelo Poder Executivo, que também definirá o percentual exato do crédito e o cronograma de implementação.",
+  "gerado_em": "2026-12-08T04:13:21Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

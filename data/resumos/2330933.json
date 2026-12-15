@@ -1,0 +1,49 @@
+{
+ "id": 2330933,
+ "titulo": "Cria sistema nacional único de pagamento para o transporte público",
+ "tldr": [
+  "Passa a existir um sistema de pagamento eletrônico unificado para todos os modais de transporte público do país, com tecnologia definida pela União, mas sem alterar quem fixa o valor da tarifa.",
+  "Usuários de transporte público, estados, municípios e operadores dos serviços de transporte.",
+  "Aguardando designação de relator na Comissão de Constituição e Justiça e de Cidadania da Câmara desde 24/06/2026, após parecer aprovado na Comissão de Viação e Transportes em 10/06/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:13:48Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2330933",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2193346",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 12.587"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "ef283819bdb3e364",
+ "hash_tramitacao": "57d215526e007d9d",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O transporte público urbano é regulado por lei federal, mas cada município hoje organiza seu próprio sistema de cobrança de tarifa, segundo o autor do projeto.",
+  "na_pratica": [
+   "A União passa a definir a tecnologia do sistema de pagamento unificado, ouvindo os demais entes federativos.",
+   "Usuários podem pagar a tarifa por aplicativo, cartão inteligente ou tecnologia similar, sempre de forma pré-paga.",
+   "Estados e municípios continuam a definir o valor da tarifa do serviço que controlam, sem interferência da União nisso.",
+   "A lei só entra em vigor 4 anos após publicada, para dar tempo de adaptação."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, cada município tem hoje seu próprio sistema de pagamento de tarifa, o que dificulta a vida de quem mora em um município e trabalha em outro da mesma região metropolitana. O autor afirma que um sistema único, coordenado pela União mas operado pelos entes locais, resolve isso sem alterar o valor das tarifas nem a relação econômica dos contratos de concessão. Ele defende um prazo longo de vacância para permitir a adaptação dos entes federativos.",
+  "depende_de": "O texto entra em vigor 4 anos após a publicação, prazo que o próprio texto reserva para a adaptação ao novo sistema.",
+  "gerado_em": "2026-12-08T02:13:48Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

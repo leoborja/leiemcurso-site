@@ -1,0 +1,49 @@
+{
+ "id": 2662172,
+ "titulo": "Obriga código de rastreio e conta exclusiva para cada emenda parlamentar ao orçamento",
+ "tldr": [
+  "Cada emenda ganha código único que acompanha o dinheiro até quem recebe o pagamento final, com dados num portal na internet, conta bancária própria e proibição de saque em dinheiro vivo.",
+  "Parlamentares autores de emendas, órgãos federais que executam o orçamento, estados, municípios e entidades privadas que recebem esses recursos.",
+  "Apresentado em 03/12/2026, aguarda despacho do Presidente da Câmara para ser enviado às comissões."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T01:25:38Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662172",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3210344",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei Complementar nº 210, de 2024"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "bb65350ecec59745",
+ "hash_tramitacao": "5e6de616218ccf19",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Emendas parlamentares são indicações de deputados e senadores para gastar parte do orçamento federal, muitas vezes com repasse a estados e municípios. Uma lei complementar de 2024 fixa as regras de apresentação e execução dessas emendas.",
+  "na_pratica": [
+   "Parlamentares devem descrever com precisão objeto, finalidade e local nas transferências especiais; indicação genérica impede a execução da emenda.",
+   "Órgãos federais devem publicar até 30 de setembro do ano anterior critérios, custos de referência e prioridades para receber emendas.",
+   "Estados, municípios e entidades devem receber cada emenda em conta exclusiva e pagar só por meio eletrônico, com o nome do destinatário final.",
+   "Beneficiários devem registrar o código da emenda em seus sistemas e portais de transparência como condição para receber o dinheiro."
+  ],
+  "hoje": "Hoje o autor de emenda individual obrigatória informa objeto e valor ao indicar o beneficiário, e a falta de conta específica para transferências especiais impede a execução.",
+  "segundo_o_autor": "Segundo a justificação, as emendas ganharam peso no orçamento após se tornarem de execução obrigatória, sem transparência proporcional, e o rastro do dinheiro se perde nas contas dos beneficiários. O autor afirma que o texto permite acompanhar cada real do objeto até o destinatário final e aproxima as indicações das prioridades das políticas públicas. Segundo ele, o detalhamento fica para regulamento, sem interferir na organização do Poder Executivo.",
+  "depende_de": "Vale para as emendas do orçamento do ano seguinte ao da publicação; padrões de informação e integração de sistemas dependem de regulamento.",
+  "gerado_em": "2026-12-15T01:25:38Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

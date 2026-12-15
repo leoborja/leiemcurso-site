@@ -1,0 +1,44 @@
+{
+ "id": 2166848,
+ "titulo": "Obriga a polícia a solicitar o bloqueio de celular roubado ou furtado em até 72 horas",
+ "tldr": [
+  "A autoridade policial passa a ter prazo de 72 horas para pedir o bloqueio do aparelho pelo número IMEI, e o órgão responsável tem outras 72 horas para bloquear. A vítima não é obrigada a apresentar o IMEI, mas deve comprovar a propriedade do aparelho.",
+  "Autoridades policiais, vítimas de roubo ou furto de celular e o órgão responsável pelo bloqueio dos aparelhos.",
+  "Tramita em conjunto com o PL 377/2007 na Comissão de Finanças e Tributação da Câmara, com último andamento em 11/07/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:27:48Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2166848",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1634795",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "9352242f8149c173",
+ "hash_tramitacao": "457d2e6975a3a7e5",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O IMEI é um número que identifica cada aparelho de celular; segundo o autor, operadoras já mantêm um cadastro de celulares roubados para impedir seu uso, mas o texto não diz quem hoje administra esse bloqueio.",
+  "na_pratica": [
+   "A autoridade policial deve solicitar o bloqueio do aparelho ao órgão responsável em até 72 horas após registrada a ocorrência.",
+   "O órgão responsável pelo bloqueio deve efetivar o bloqueio em até 72 horas após receber a solicitação da polícia.",
+   "A vítima não precisa necessariamente informar o número IMEI, mas deve demonstrar que é proprietária do aparelho."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, bloquear o aparelho pelo IMEI é a forma mais efetiva de impedir a venda de celulares roubados no mercado paralelo, e o comércio ilegal desses aparelhos incentiva outros crimes como roubos e furtos. O autor afirma que a polícia deve informar à operadora o modelo do telefone e os dados do titular em até 72 horas, mesmo sem o número IMEI, e cita que os roubos e furtos de celular aumentaram 78% entre janeiro e outubro de 2017 em relação ao ano anterior.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-08T03:27:48Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

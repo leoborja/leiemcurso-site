@@ -1,0 +1,44 @@
+{
+ "id": 2304359,
+ "titulo": "Obriga o SUS a incluir e distribuir Vitamina D3 isolada, sem associação com cálcio",
+ "tldr": [
+  "Inclui a Vitamina D3 na lista de medicamentos essenciais do SUS e autoriza o governo a importar o produto se faltar no sistema.",
+  "Pacientes atendidos pelo SUS e usuários de farmácias populares que precisarem de suplementação de Vitamina D3 com prescrição médica.",
+  "Pronta para pauta na Comissão de Constituição e Justiça da Câmara, com parecer da relatoria apresentado em 27/03/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T04:56:39Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2304359",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2095313",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "aa5f5da3ee1b6c1b",
+ "hash_tramitacao": "7aeb65d26653dfe7",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A RENAME é a lista de medicamentos que o SUS garante fornecer gratuitamente à população, definida e atualizada pelo Ministério da Saúde.",
+  "na_pratica": [
+   "O Ministério da Saúde passa a ter de incluir e manter a Vitamina D3 na lista de medicamentos essenciais do SUS.",
+   "Pacientes só recebem o medicamento com prescrição de profissional de saúde baseada em exame laboratorial que comprove a carência.",
+   "O governo federal fica autorizado a importar a Vitamina D3 caso sua falta no SUS possa colocar em risco a saúde pública."
+  ],
+  "hoje": "Hoje o SUS já fornece Vitamina D associada a cálcio, segundo a justificação, mas não a Vitamina D3 isolada.",
+  "segundo_o_autor": "Segundo a justificação, estudos associam a deficiência de Vitamina D a doenças autoimunes, fraturas e outros problemas de saúde, e a Sociedade Brasileira de Endocrinologia pediu ao Ministério da Saúde a inclusão da Vitamina D3 isolada na lista do SUS. O autor afirma que a versão hoje distribuída, associada a cálcio, é insuficiente para corrigir a deficiência na maioria dos pacientes. Ele cita que uma meta-análise encontrou redução de 26% no risco de fraturas de quadril com doses superiores a 700 UI por dia.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-08T04:56:39Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

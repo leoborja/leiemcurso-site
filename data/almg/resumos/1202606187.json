@@ -1,0 +1,45 @@
+{
+ "id": 1202606187,
+ "titulo": "Define as receitas e despesas do orçamento de Minas Gerais para 2027",
+ "tldr": [
+  "Fixa quanto o Estado espera arrecadar e pode gastar em 2027 e autoriza o Poder Executivo a acrescentar créditos de até 30% da despesa fixada.",
+  "Todo o Estado: Poderes, órgãos, fundos, empresas controladas pelo Estado e quem depende de serviços públicos estaduais.",
+  "Aguarda parecer em turno único na Comissão de Fiscalização Financeira e Orçamentária. Em 01/12/2026, o Governador enviou emendas; antes, já havia enviado um substitutivo."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T02:46:52Z",
+ "revisado": false,
+ "url_fonte": "https://www.almg.gov.br/projetos-de-lei/PL/6187/2026",
+ "url_inteiro_teor": "https://www.almg.gov.br/atividade-parlamentar/projetos-de-lei/texto/?tipo=PL&num=6187&ano=2026",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "0c987e986b0185d8",
+ "hash_tramitacao": "35c9bc442060997c",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A lei orçamentária anual diz quanto o Estado prevê arrecadar com tributos e outras receitas e onde pode gastar no ano. É enviada pelo Governador e votada pela Assembleia.",
+  "na_pratica": [
+   "O orçamento fiscal de 2027 estima a receita em R$144.998.955.221 e fixa a despesa em R$153.868.051.650.",
+   "As empresas controladas pelo Estado ficam com investimentos fixados em R$9.290.788.295,00.",
+   "O Poder Executivo pode pôr dinheiro extra no orçamento até 30% da despesa fixada; a Assembleia, até 10% do próprio orçamento.",
+   "O Executivo pode descontar dos repasses mensais a Tribunais, Ministério Público, Defensoria e Assembleia o que pagar em condenações judiciais ligadas a eles."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "",
+  "depende_de": "Vale para o ano de 2027, a partir de 1º de janeiro; os valores dos Poderes serão reajustados por decreto após a apuração da inflação e da receita de 2026.",
+  "gerado_em": "2026-12-15T02:46:52Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

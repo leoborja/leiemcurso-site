@@ -1,0 +1,47 @@
+{
+ "id": 2372903,
+ "titulo": "Prorroga até 2027 a desoneração da folha e reduz contribuição ao INSS de municípios",
+ "tldr": [
+  "Empresas de setores previstos em lei podem pagar a contribuição ao INSS sobre a receita bruta, e não sobre a folha, até 31/12/2027. Municípios menores pagam 8% sobre a folha.",
+  "Empresas dos setores com desoneração da folha, importadores de certos bens e municípios com coeficiente abaixo de 4,0 na tabela de habitantes.",
+  "Virou a Lei 14.784, de 27/12/2023, promulgada após o Congresso derrubar o veto total de 23/11/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T00:16:27Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2372903",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2297461",
+ "inteiro_teor": "completo",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/L14784.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "4084224bd6ef6729",
+ "hash_tramitacao": "181b596633a24e0f",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A desoneração da folha deixa certas empresas trocarem a contribuição patronal ao INSS sobre salários por uma contribuição sobre a receita bruta, com alíquotas por setor.",
+  "na_pratica": [
+   "Empresas dos setores listados podem contribuir sobre a receita bruta, em vez da folha de salários, até 31/12/2027.",
+   "A Cofins-Importação de certos bens continua com 1 ponto percentual a mais até 31/12/2027.",
+   "Municípios com coeficiente abaixo de 4,0 na tabela de habitantes pagam contribuição de 8% sobre a folha.",
+   "Um grupo de empresas previsto na lei paga 1% sobre a receita bruta até 31/12/2027."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, inflação e juros altos exigem proteger empregos, e a desoneração deu certo. O autor diz que ela troca a contribuição sobre salários por outra sobre a receita bruta, sem ser mera renúncia. Ele cita estudo da USP que associa a medida a mais emprego formal. O projeto original não tratava da alíquota dos municípios.",
+  "depende_de": "A prorrogação vale na publicação; o acréscimo da Cofins-Importação e o monitoramento de empregos, a ser definido pelo Poder Executivo, valem no 4º mês seguinte.",
+  "gerado_em": "2026-12-15T00:16:27Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

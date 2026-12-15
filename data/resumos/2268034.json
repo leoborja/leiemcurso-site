@@ -1,0 +1,47 @@
+{
+ "id": 2268034,
+ "titulo": "Suspende julgamentos de recursos eleitorais que podem cancelar candidaturas perto da eleição",
+ "tldr": [
+  "Cria regra para suspender, nos dias antes da eleição, o julgamento de recursos contra decisões que mantiveram candidaturas registradas.",
+  "Candidatos com registro de candidatura deferido e a Justiça Eleitoral.",
+  "Na Comissão de Constituição e Justiça da Câmara, devolvida pelo relator sem manifestação em 01/04/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:44:35Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2268034",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1955762",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.504, de 1997"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "45cc626925dd1a44",
+ "hash_tramitacao": "fbbfdc6ce0844a67",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Lei das Eleições define o processo de registro de candidaturas; hoje ela exige que todos os pedidos de registro, inclusive recursos, estejam julgados até certo prazo antes da eleição.",
+  "na_pratica": [
+   "Tribunais eleitorais devem suspender, no período final antes da eleição, o julgamento de recursos contra decisão que rejeitou pedido de cancelamento de uma candidatura.",
+   "Candidatos com registro já aceito ficam protegidos de decisão que o cancele nesse período final da campanha."
+  ],
+  "hoje": "A lei atual exige que, até certo prazo antes da eleição, todos os registros de candidatos e seus recursos já estejam julgados, sem prever suspensão de julgamentos.",
+  "segundo_o_autor": "Segundo a justificação, a Justiça Eleitoral não consegue julgar todos os recursos de registro de candidatura a tempo, e candidatos são surpreendidos às vésperas da eleição com decisões que cancelam candidaturas já aceitas. O autor cita o caso do Tribunal Regional Eleitoral de Minas Gerais, que alterou o status de uma candidatura dias antes das eleições municipais de 2020. Segundo ele, a suspensão proposta evita esse tipo de mudança repentina.",
+  "depende_de": "O texto entra em vigor na data de publicação, sem outra condição prevista.",
+  "gerado_em": "2026-12-08T03:44:35Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

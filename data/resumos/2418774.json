@@ -1,0 +1,47 @@
+{
+ "id": 2418774,
+ "titulo": "Define regras para transferir parte de um município para outro vizinho, sem criar município novo",
+ "tldr": [
+  "Parte de um município pode passar para o vizinho após estudo de viabilidade, plebiscito nas duas cidades e lei estadual. Esses processos podem ocorrer por 15 anos.",
+  "Municípios vizinhos envolvidos em desmembramento, seus moradores, Assembleias Legislativas e Tribunais Regionais Eleitorais.",
+  "Virou a Lei Complementar 230, sancionada em 15/04/2026 e publicada em 16/04/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-14T22:51:28Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2418774",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2390076",
+ "inteiro_teor": "completo",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/leis/lcp/Lcp230.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "fa1fdb0dc2217dd3",
+ "hash_tramitacao": "6cc18a56b6a36ae2",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Constituição exige lei complementar federal para mudar limites de municípios, com plebiscito e estudo de viabilidade. A mudança é aprovada por lei estadual.",
+  "na_pratica": [
+   "A Assembleia Legislativa inicia o processo e providencia um estudo sobre finanças, serviços públicos e sentimento de pertencimento da população.",
+   "Os moradores das duas cidades votam juntos em plebiscito, de preferência no dia das eleições.",
+   "O processo fica suspenso 1 ano antes do Censo de 2030 e não se aplica a disputas entre estados.",
+   "Novos repasses do Fundo de Participação dos Municípios só mudam após o ano seguinte à lei estadual."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, sem a lei complementar exigida pela Constituição desde 1996, o Supremo Tribunal Federal impediu até ajustes de fronteira entre municípios. O autor afirma que bairros em áreas disputadas ficam sem saúde, educação e coleta de lixo. O projeto original tratava só de um desmembramento simplificado para resolver conflitos de limites.",
+  "depende_de": "Entra em vigor na publicação; para as eleições de 2026, o plebiscito exige aprovação na Assembleia com 60 dias de antecedência.",
+  "gerado_em": "2026-12-14T22:51:28Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

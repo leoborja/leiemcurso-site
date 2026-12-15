@@ -1,0 +1,43 @@
+{
+ "id": 2641166,
+ "titulo": "Cria política de autonomia tecnológica do país, com regras para nuvem, dados e inteligência artificial",
+ "tldr": [
+  "Cria um inventário da dependência de tecnologias estrangeiras, um índice de autonomia tecnológica, programas de inteligência artificial e computação e um sistema de proteção de sistemas como Pix e Gov.br.",
+  "Poder Executivo federal, órgãos públicos que contratam serviços de nuvem e operadores de sistemas digitais considerados estratégicos.",
+  "Tramita junto com o PL 4399/2026 desde 03/11/2026. Foi publicado em 17/11/2026 e aguarda análise nas comissões da Câmara."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T19:26:37Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2641166",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3165060",
+ "inteiro_teor": "cortado",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "9a3e196a3cbf91cc",
+ "hash_tramitacao": "56168a3361f4b569",
+ "tentativa": 2,
+ "entenda": {
+  "contexto": "O texto trata da dependência do Brasil de tecnologias estrangeiras, como o armazenamento de dados na internet (a chamada nuvem), a inteligência artificial e os chips, e de sistemas digitais públicos como o PIX e o Gov.br.",
+  "na_pratica": [
+   "O governo federal passa a ter de fazer um inventário das tecnologias estrangeiras de que o país depende e a medir a autonomia do país num índice nacional.",
+   "Órgãos públicos que contratarem serviços de nuvem para serviços críticos passam a ter de exigir garantias de funcionamento contínuo, cópias de segurança e gestão de riscos.",
+   "Sistemas como o PIX, o Gov.br e o Open Finance podem entrar num sistema nacional de proteção contra falhas e ataques.",
+   "O Poder Executivo fica autorizado a criar um fundo e um observatório para a área, com prioridade para a Amazônia Legal, as regiões de fronteira e as comunidades isoladas."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, grande parte da nuvem, da inteligência artificial e dos chips usados no Brasil vem de fornecedores estrangeiros, e decisões de poucas empresas podem afetar serviços públicos e a economia. O autor afirma que a política cria instrumentos permanentes para identificar e reduzir essas dependências, sem criar reserva de mercado. Ele compara a proposta com políticas adotadas pelos Estados Unidos, pela União Europeia e pela China.",
+  "depende_de": "O Poder Executivo tem 180 dias para regulamentar a lei. O fundo e o observatório só existem se o Executivo decidir criá-los, e o texto não indica a fonte dos recursos.",
+  "gerado_em": "2026-12-04T19:29:40Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

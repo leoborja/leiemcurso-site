@@ -1,0 +1,49 @@
+{
+ "id": 2310232,
+ "titulo": "Cria sistema nacional para acompanhar pacientes com suspeita ou diagnóstico de câncer",
+ "tldr": [
+  "É criado um sistema nacional que acompanha pacientes com suspeita ou diagnóstico de câncer no SUS, fazendo busca ativa e monitorando atrasos no diagnóstico e tratamento.",
+  "Pacientes com suspeita ou diagnóstico de câncer atendidos pelo SUS, unidades de saúde e gestores de saúde federais, estaduais, distritais e municipais.",
+  "Aguarda apreciação do Senado Federal desde 07/04/2025, após aprovação de substitutivo e redação final em Plenário da Câmara em 25/03/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T01:05:58Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2310232",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2117148",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 14.238, de 2021"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "172530fae86ffc11",
+ "hash_tramitacao": "61ceedb1cd488ac8",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Estatuto da Pessoa com Câncer (Lei 14.238/2021) garante direitos como diagnóstico precoce e tratamento prioritário a pessoas com câncer no sistema de saúde.",
+  "na_pratica": [
+   "Unidades de saúde devem incluir no sistema qualquer paciente com alteração em exame, suspeita ou confirmação de câncer.",
+   "O serviço público de saúde deve contatar o paciente se um prazo de diagnóstico ou tratamento for ultrapassado.",
+   "Gestores de saúde podem destinar recursos extras temporários para contratar serviços privados quando faltar capacidade de diagnóstico.",
+   "Equipes de atenção primária devem ser capacitadas periodicamente sobre rastreamento do câncer e uso do sistema."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o diagnóstico de câncer no SUS enfrenta atrasos e desigualdades regionais, segundo apontado pelo Tribunal de Contas da União. O autor afirma que o sistema de acompanhamento individual dos pacientes reduziria essas disparidades, citando como exemplo um projeto em São João de Meriti que elevou de 24% para mais de 80% o início do tratamento de câncer de mama em 60 dias.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-08T01:05:58Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

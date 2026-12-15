@@ -1,0 +1,48 @@
+{
+ "id": 2302040,
+ "titulo": "Dá a caminhoneiros autônomos direito a crédito de ICMS sobre combustível recebido em subcontratação",
+ "tldr": [
+  "Quando uma empresa subcontrata um caminhoneiro autônomo e fornece o combustível, o crédito de ICMS sobre esse combustível passa a ser do caminhoneiro, mesmo sem ele pagar o imposto.",
+  "Transportadores autônomos de cargas (caminhoneiros) e as empresas que os subcontratam.",
+  "Aguarda parecer na Comissão de Viação e Transportes da Câmara; novo relator designado em 26/11/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T01:56:12Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2302040",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2086490",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei Complementar nº 87, de 1996"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "23b0419af76b8bf5",
+ "hash_tramitacao": "e3f4e9a8bdde4071",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O ICMS é o imposto estadual sobre circulação de mercadorias e transporte; empresas que compram combustível normalmente abatem parte desse imposto como crédito. O projeto trata de quem fica com esse crédito quando há subcontratação de caminhoneiro autônomo.",
+  "na_pratica": [
+   "Quando a empresa fornece combustível ao caminhoneiro subcontratado, o crédito de ICMS sobre esse combustível passa a pertencer ao caminhoneiro, mesmo que ele não pague o imposto.",
+   "O caminhoneiro pode usar esse crédito para abater outros impostos estaduais ou pedir o dinheiro de volta, que deve ser pago em até 30 dias.",
+   "A empresa que forneceu o combustível deve anular o crédito que tomou para si e informar ao fisco estadual os dados do caminhoneiro, podendo usar o CPF dele."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, caminhoneiros autônomos recebem combustível de empresas contratantes, mas o ICMS pago nesse combustível acaba descontado do valor do serviço, como se fosse custo deles, sem poder aproveitar o crédito. O autor afirma que a mudança corrige essa distorção e preserva a não cumulatividade do imposto, citando o Código Tributário Nacional como base para priorizar quem de fato paga o encargo.",
+  "depende_de": "A lei complementar entra em vigor na publicação e deve ser regulamentada pelos estados e pelo Distrito Federal em até 30 dias.",
+  "gerado_em": "2026-12-08T01:56:12Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

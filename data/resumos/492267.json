@@ -1,0 +1,50 @@
+{
+ "id": 492267,
+ "titulo": "Permite desconto do aluguel direto na folha de pagamento de servidores e empregados CLT",
+ "tldr": [
+  "Servidores públicos e empregados CLT podem autorizar que o aluguel e encargos sejam descontados direto no salário e repassados pelo empregador ao locador.",
+  "Servidores públicos, empregados regidos pela CLT, empregadores e locadores de imóveis residenciais.",
+  "Aprovada em plenário da Câmara em 12/08/2026 e enviada ao Senado em 31/08/2026; aguarda apreciação lá, com último andamento em 01/09/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T01:05:58Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=492267",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=841208",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Decreto-Lei nº 5.452, de 1943",
+  "Lei nº 8.245, de 1991"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "3ff1118b9bfbf7d3",
+ "hash_tramitacao": "898c45062fe398cb",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Hoje a lei de locações permite ao locador exigir do inquilino uma entre quatro garantias (caução, fiança, seguro-fiança ou cessão de quotas de fundo), sem incluir desconto em folha.",
+  "na_pratica": [
+   "Servidores e empregados CLT podem autorizar desconto do aluguel e encargos direto na folha de pagamento, de forma irrevogável.",
+   "O valor descontado não pode passar de 25% do salário líquido, e o total de descontos voluntários não pode passar de 50%.",
+   "O empregador deve repassar o valor ao locador até o quinto dia útil após pagar o salário e responde como devedor solidário se falhar no repasse.",
+   "Quem descumprir a obrigação de repasse fica proibido de incluir o nome do empregado em cadastro de inadimplentes."
+  ],
+  "hoje": "Hoje a lei de locações prevê quatro modalidades de garantia ao locador (caução, fiança, seguro-fiança, cessão de quotas de fundo), sem a consignação em folha.",
+  "segundo_o_autor": "Segundo a justificação, a inadimplência de aluguel é um dos maiores problemas do mercado imobiliário, agravada pela demora das ações de despejo, o que eleva os valores cobrados e mantém imóveis fechados. O autor afirma que a consignação em folha criaria uma garantia nova, dispensando o fiador, hoje presente, segundo ele, em 90% dos contratos formais. Ele compara a medida à consignação de empréstimos, que teria aberto um mercado novo, e espera que isso baixe aluguéis e destrave imóveis vazios.",
+  "depende_de": "O Poder Executivo deve regulamentar a lei; o texto entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-08T01:05:58Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

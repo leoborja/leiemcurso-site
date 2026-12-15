@@ -1,0 +1,45 @@
+{
+ "id": 2280168,
+ "titulo": "Cria política nacional para avaliar e registrar a funcionalidade da população na saúde",
+ "tldr": [
+  "Institui a Política Nacional de Saúde Funcional, que usa a Classificação Internacional de Funcionalidade (CIF) para avaliar e registrar a funcionalidade e as incapacidades das pessoas no SUS, na saúde privada, na assistência e na previdência social.",
+  "Sistema Único de Saúde, planos de saúde privados, assistência social, previdência social e profissionais de saúde.",
+  "Aguarda parecer na Comissão de Constituição e Justiça e de Cidadania da Câmara desde 01/07/2026; já aprovada nas comissões de Trabalho e de Saúde."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:13:48Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2280168",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2003003",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "7de2efe9ad4fabc0",
+ "hash_tramitacao": "c642f3fe1070a11c",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A CIF é uma classificação internacional que descreve a funcionalidade e a incapacidade das pessoas considerando também fatores ambientais, diferente da classificação de doenças (CID), usada hoje para registrar diagnósticos.",
+  "na_pratica": [
+   "O SUS, a saúde privada, a assistência social e a previdência passam a usar a CIF para avaliar e registrar o estado de funcionalidade das pessoas.",
+   "Equipes multiprofissionais devem avaliar o estado de funcionalidade de forma biopsicossocial, considerando corpo, atividades e participação social.",
+   "Nenhuma pessoa pode ser discriminada ou excluída socialmente por ter sua situação de saúde identificada pela CIF.",
+   "O Poder Executivo deve regulamentar a criação de um sistema de informação próprio para tratar os dados gerados pela CIF."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o Brasil usa principalmente a CID para classificar doenças, o que é insuficiente para descrever o contexto das limitações das pessoas. O autor afirma que a falta de dados de funcionalidade compromete o planejamento de políticas de saúde, assistência social e previdência, podendo gerar concessão indevida de benefícios. Ele cita a Lei Brasileira de Inclusão como a primeira norma a incorporar conteúdos da CIF.",
+  "depende_de": "O texto entra em vigor em prazo fixado após a publicação; o Poder Executivo deve regulamentar a criação de sistema de informação próprio para os dados da CIF.",
+  "gerado_em": "2026-12-08T02:13:48Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

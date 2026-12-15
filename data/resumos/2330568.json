@@ -1,0 +1,49 @@
+{
+ "id": 2330568,
+ "titulo": "Permite indicar médico substituto quando titular do Mais Médicos é desligado",
+ "tldr": [
+  "Cria regra no programa Médicos pelo Brasil para convocar substitutos ou indicados pelo gestor municipal até a chegada do médico efetivo aprovado em concurso.",
+  "Municípios que recebem médicos dos programas Mais Médicos e Médicos pelo Brasil, e a população atendida nesses locais.",
+  "Pronta para pauta na Comissão de Constituição e Justiça da Câmara desde 07/08/2025, com parecer pela aprovação do substitutivo da Comissão de Saúde."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:27:48Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2330568",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2192410",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.958, de 2019"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "46c2773d2c65639d",
+ "hash_tramitacao": "5f6233832906efd5",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O programa Médicos pelo Brasil leva médicos a locais de difícil acesso dentro do SUS. Quando um médico se desliga, a vaga só é preenchida por quem está na lista de espera de um concurso.",
+  "na_pratica": [
+   "Municípios podem convocar um substituto do médico titular quando ele se desliga do programa.",
+   "Se não houver substituto, o gestor municipal de saúde pode indicar outro profissional temporariamente.",
+   "O substituto indicado deve ter as qualificações exigidas para a função.",
+   "O profissional temporário atua até que o médico efetivo selecionado no concurso assuma o posto."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o autor afirma que, hoje, quando um médico dos programas Mais Médicos ou Médicos pelo Brasil se desliga, não há previsão legal de substituição imediata, sendo necessário aguardar a convocação de aprovados em concurso, o que pode demorar meses. Ele defende criar a possibilidade de indicação de substitutos para evitar interrupção no atendimento à população.",
+  "depende_de": "O texto entra em vigor na data de publicação e não depende de outras condições.",
+  "gerado_em": "2026-12-08T03:27:48Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

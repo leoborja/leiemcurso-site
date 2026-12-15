@@ -1,0 +1,47 @@
+{
+ "id": 2086981,
+ "titulo": "Muda a base de cálculo do IPVA para o peso do veículo em vez do seu valor",
+ "tldr": [
+  "O imposto sobre propriedade de veículos automotores (IPVA), hoje calculado pelo valor do veículo, passaria a ser calculado com base no peso bruto total do veículo ou no peso por eixo.",
+  "Proprietários de veículos automotores e os governos estaduais e do Distrito Federal, que cobram e definem as regras do IPVA.",
+  "Aguarda parecer na Comissão de Constituição e Justiça e de Cidadania da Câmara, com relator designado em 22/08/2025, após ter sido arquivada em 2019 e desarquivada a pedido no mesmo ano."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:19:40Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2086981",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1464858",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "0e43078e0023dcf5",
+ "hash_tramitacao": "a9ea76557849b50f",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O IPVA é um imposto estadual cobrado sobre a propriedade de veículos automotores, hoje previsto na Constituição sem definição do critério de cálculo, que cada estado define em lei própria.",
+  "na_pratica": [
+   "Estados e o Distrito Federal passam a calcular o IPVA pelo peso bruto total do veículo ou pelo peso por eixo, em vez do valor do veículo.",
+   "A mudança altera o critério constitucional que hoje serve de base para as leis estaduais que fixam o valor do imposto."
+  ],
+  "hoje": "Hoje a Constituição prevê o IPVA sobre a propriedade de veículos automotores sem fixar o critério de cálculo, e a maioria dos estados usa o valor venal, ou seja, o valor de mercado do veículo.",
+  "segundo_o_autor": "Segundo a justificação, o excesso de carga por eixo é uma das principais causas de desgaste das rodovias brasileiras, e o autor cita um estudo da Universidade Federal do Rio Grande do Sul segundo o qual uma sobrecarga de 20% pode reduzir em até 48% a vida útil de um pavimento. Ele argumenta que cobrar o IPVA pelo peso do veículo, em vez do seu valor de mercado, vincularia o imposto ao potencial de desgaste causado nas estradas, incentivando a conservação da malha rodoviária.",
+  "depende_de": "Por ser proposta de emenda constitucional, depende de aprovação em dois turnos em cada Casa do Congresso, por três quintos dos votos, para ser promulgada.",
+  "gerado_em": "2026-12-08T03:19:40Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

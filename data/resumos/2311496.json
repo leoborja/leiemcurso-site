@@ -1,0 +1,49 @@
+{
+ "id": 2311496,
+ "titulo": "Fixa prazos para o INSS conceder benefícios previdenciários e cria pagamento provisório se atrasar",
+ "tldr": [
+  "O INSS passa a ter prazos de 30 ou 60 dias úteis para analisar pedidos de aposentadorias, auxílio-doença, salário-família, salário-maternidade e pensão por morte; se o prazo vencer, alguns benefícios passam a ser pagos provisoriamente em um salário mínimo.",
+  "Segurados do INSS que pedirem aposentadoria por invalidez, por idade, por tempo de serviço, especial, auxílio-doença, salário-maternidade ou pensão por morte.",
+  "Foi enviado ao Senado em 23/06/2025, após aprovação da Redação Final na Comissão de Constituição e Justiça e de Cidadania. Aguarda apreciação do Senado desde então."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T01:05:58Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2311496",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2121288",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.213, de 1991"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "e3a42ca53e3aaca6",
+ "hash_tramitacao": "56ea94d7cb116204",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O INSS analisa e concede benefícios previdenciários, como aposentadorias e pensões, pagos pela Previdência Social aos segurados que cumprem as condições exigidas em lei.",
+  "na_pratica": [
+   "O pedido de aposentadoria por invalidez deve ser analisado em até 60 dias úteis; se o prazo vencer, o segurado passa a receber provisoriamente um salário mínimo até decisão definitiva.",
+   "O pedido de aposentadoria por idade ou por tempo de serviço deve ser analisado em até 30 dias úteis, com a mesma concessão provisória de um salário mínimo se o prazo vencer.",
+   "O pedido de aposentadoria especial ou auxílio-doença deve ser analisado em até 60 dias úteis; vencido o prazo, o segurado recebe o benefício provisório.",
+   "O pedido de salário-maternidade ou pensão por morte deve ser analisado em até 30 dias úteis, com concessão provisória se o prazo não for cumprido."
+  ],
+  "hoje": "Hoje a lei não fixa prazo máximo para o INSS analisar esses pedidos de benefício nem prevê pagamento provisório em caso de demora.",
+  "segundo_o_autor": "Segundo a justificação, há atraso na análise de pedidos de benefícios pelo INSS, e o autor cita que, em dezembro de 2020, havia 1.760.368 requerimentos na fila de concessão. O autor afirma que fixar prazos e prever pagamento provisório, no valor de um salário mínimo, quando o prazo vencer resolve esse atraso sem gerar embaraço à continuidade do serviço público. Ele cita um acordo entre o INSS, o Ministério Público Federal e a Defensoria Pública da União, homologado pelo Supremo Tribunal Federal, que já fixa prazos para conclusão de processos previdenciários.",
+  "depende_de": "O texto entra em vigor 180 dias após sua publicação e não indica a fonte dos recursos para os pagamentos provisórios.",
+  "gerado_em": "2026-12-08T01:05:58Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "id": 2083544,
+ "titulo": "Permite deduzir do imposto de renda doações a projetos de reciclagem",
+ "tldr": [
+  "Pessoas físicas e jurídicas podem abater do imposto de renda devido parte do valor doado a projetos de reciclagem aprovados pelo governo, dentro de limites fixados a cada ano.",
+  "Pessoas físicas e jurídicas que fazem doações e projetos de reciclagem que recebem esses recursos.",
+  "Aguarda parecer na Comissão de Finanças e Tributação da Câmara dos Deputados desde 13/03/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T01:20:27Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2083544",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1455304",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.532, de 1997",
+  "Lei nº 9.249, de 1995"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "794c05e2cbe6ef71",
+ "hash_tramitacao": "29d358fc9d42da2a",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O projeto cria um incentivo fiscal: parte do imposto de renda que seria pago pode ser direcionada a projetos de reciclagem aprovados pelo governo, em vez de ir aos cofres públicos.",
+  "na_pratica": [
+   "Pessoas físicas podem deduzir metade do valor doado a projetos de reciclagem, até 6% do imposto de renda devido na declaração anual.",
+   "Empresas tributadas pelo lucro real podem deduzir metade do valor doado, até 4% do imposto devido, sem usar isso como despesa da empresa.",
+   "Os projetos beneficiados devem usar ao menos 5% do valor recebido em cursos de capacitação para seus integrantes.",
+   "O governo deve publicar todo ano, até 28 de fevereiro, quanto foi deixado de arrecadar e para quais beneficiários."
+  ],
+  "hoje": "Hoje já existem limites parecidos para outras deduções (como cultura e esporte), de 6% para pessoa física e 4% para pessoa jurídica, que passariam a somar-se ao novo limite para reciclagem.",
+  "segundo_o_autor": "",
+  "depende_de": "O limite máximo de valor que pode ser deduzido por ano será fixado anualmente por ato do Poder Executivo; o texto produz efeitos por 5 anos a partir do ano seguinte à publicação.",
+  "gerado_em": "2026-12-08T01:20:27Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

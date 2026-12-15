@@ -1,0 +1,50 @@
+{
+ "id": 2171944,
+ "titulo": "Obriga órgãos públicos a divulgar dados sobre investigação de homicídios",
+ "tldr": [
+  "Polícia, Ministério Público e Judiciário de cada estado passam a ter de publicar na internet, a cada semestre, dados sobre investigação, denúncia e julgamento de homicídios, formando um indicador nacional.",
+  "Órgãos de polícia judiciária, Ministério Público e Poder Judiciário de cada unidade da federação, e a União, que consolida o indicador nacional.",
+  "Aguarda designação de novo relator na Comissão de Constituição e Justiça e de Cidadania da Câmara desde 10/02/2026; parecer já aprovado na Comissão de Segurança Pública e Combate ao Crime Organizado em 08/10/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:55:47Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2171944",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1651229",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Constituição Federal",
+  "Lei nº 12.527"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "dd4d62a4b8e5513c",
+ "hash_tramitacao": "f83d479500f9423f",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Lei de Acesso à Informação já obriga órgãos públicos a divulgar na internet, sem precisar de pedido, dados de interesse coletivo sobre sua atuação.",
+  "na_pratica": [
+   "Polícias estaduais devem publicar anualmente dados como percentual de inquéritos de homicídio com autoria identificada e número de delegacias especializadas.",
+   "Ministérios Públicos estaduais devem divulgar o percentual de homicídios que resultam em denúncia e o número de promotores que atuam no júri.",
+   "Tribunais de Justiça devem publicar dados sobre audiências, processos de homicídio em aberto e número de juízes alocados em varas do júri.",
+   "A União deve divulgar um Indicador Nacional de Esclarecimento de Homicídios com os dados consolidados de todos os estados."
+  ],
+  "hoje": "A Lei de Acesso à Informação já exige divulgação ativa de dados gerais de órgãos públicos, mas não especifica dados detalhados sobre investigação e julgamento de homicídios.",
+  "segundo_o_autor": "Segundo a justificação, o Brasil tinha, em 2016, taxa de 29,7 mortes violentas por 100 mil habitantes, e estudos mostram baixíssimas taxas de esclarecimento de homicídios em vários estados, com casos arquivados por falta de provas ou perícia deficiente. O autor afirma que, sem um indicador nacional padronizado, é impossível comparar o desempenho dos estados na investigação de homicídios, e que o indicador permitiria pactuar metas e cobrar dos gestores a priorização desses crimes.",
+  "depende_de": "O texto entra em vigor na data de publicação; a União deve padronizar o formato dos dados de investigação, e os respectivos conselhos padronizam os dados do Ministério Público e do Judiciário.",
+  "gerado_em": "2026-12-08T02:55:47Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

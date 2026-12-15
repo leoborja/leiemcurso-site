@@ -1,0 +1,47 @@
+{
+ "id": 2567361,
+ "titulo": "Obriga rótulo a avisar quando produto embalado tiver quantidade ou peso reduzido em mais de 10%",
+ "tldr": [
+  "Quando a quantidade ou o peso de um produto embalado cair mais de 10%, o rótulo terá de informar a mudança por pelo menos 2 anos. A regra vale 180 dias após a publicação da lei.",
+  "Fabricantes e vendedores de produtos embalados, e os consumidores.",
+  "Aprovado no Senado, chegou à Câmara para revisão em 02/10/2025. Desde 03/10/2025, aguarda o despacho do Presidente da Câmara."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "justificacao_senado",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T20:44:18Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2567361",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3013043",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.078, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "eaa9e16b5ca587a8",
+ "hash_tramitacao": "68d650dce4765b64",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "O Código de Defesa do Consumidor é a lei que lista os direitos de quem compra produtos e serviços, entre eles o direito à informação clara sobre quantidade, composição e preço.",
+  "na_pratica": [
+   "Fabricantes que reduzirem em mais de 10% a quantidade ou o peso de um produto embalado passam a ter de avisar a mudança no rótulo.",
+   "O aviso no rótulo deve ficar por pelo menos 2 anos depois da redução.",
+   "Reduções de até 10% na quantidade ou no peso não exigem esse aviso no rótulo."
+  ],
+  "hoje": "O consumidor já tem direito a informação clara sobre a quantidade e o preço dos produtos, inclusive o preço por quilo ou litro, mas a lei não exige aviso específico no rótulo quando a quantidade diminui.",
+  "segundo_o_autor": "Segundo a justificação, ficou comum reduzir a quantidade dos produtos, muitas vezes mantendo a mesma embalagem, para disfarçar aumento de preço. O autor afirma que o consumidor acostumado ao produto não percebe a mudança, o que fere o direito à informação. Segundo ele, o aviso obrigatório no rótulo por dois anos torna a redução visível.",
+  "depende_de": "Entra em vigor 180 dias depois de publicada.",
+  "gerado_em": "2026-12-04T20:47:22Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

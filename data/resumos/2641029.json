@@ -1,0 +1,47 @@
+{
+ "id": 2641029,
+ "titulo": "Cria sistema para acompanhar o caminho do dinheiro do SUS da origem até o uso final",
+ "tldr": [
+  "Cada repasse do SUS recebe um código único que o acompanha até a prestação de contas, e o Ministério da Saúde passa a manter um site público para consulta e um relatório anual.",
+  "Ministério da Saúde, estados e municípios que recebem recursos do SUS e cidadãos que acompanham esses gastos.",
+  "Aguarda escolha de relator na Comissão de Saúde da Câmara, que recebeu o texto em 16/11/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T19:26:09Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2641029",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3164797",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.080, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "f5d438ced8f2aa18",
+ "hash_tramitacao": "078680cd051cac4a",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "O SUS é financiado com dinheiro público. Na esfera federal, os recursos são administrados pelo Ministério da Saúde pelo Fundo Nacional de Saúde e repassados a estados e municípios, sob fiscalização dos Conselhos de Saúde.",
+  "na_pratica": [
+   "O Ministério da Saúde passa a manter um sistema nacional que acompanha cada repasse do SUS, da origem do dinheiro até a prestação de contas.",
+   "Cada repasse recebe um código único que o acompanha até o fim, sem poder ser trocado durante a execução.",
+   "Estados e municípios devem ter sistemas que troquem dados com o nacional, e o ministério deve manter uma página pública com origem, destino e andamento dos recursos.",
+   "O Ministério da Saúde deve publicar um relatório anual, e o planejamento do SUS passa a ter de usar essas informações."
+  ],
+  "hoje": "Hoje o Ministério da Saúde acompanha, por seu sistema de auditoria, se o dinheiro repassado a estados e municípios é usado conforme o planejado e aplica punições em caso de desvio.",
+  "segundo_o_autor": "Segundo a justificação, as informações sobre o dinheiro do SUS estão espalhadas em vários sistemas, o que dificulta seguir o caminho dos recursos. O autor propõe reunir esses dados e acompanhar cada repasse, como já se faz com alimentos e remédios. Segundo ele, o projeto não cria estruturas novas nem muda o modelo de financiamento.",
+  "depende_de": "Entra em vigor na publicação, e o Poder Executivo tem cento e oitenta dias para regulamentar; o texto não indica a fonte dos recursos para o sistema e a plataforma.",
+  "gerado_em": "2026-12-04T19:29:40Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "id": 2600426,
+ "titulo": "Muda a remuneração dos servidores da Câmara e cria gratificação ligada ao desempenho",
+ "tldr": [
+  "Extingue a Gratificação de Representação, cria uma gratificação por desempenho de 40% a 100%, muda outras gratificações e as tabelas de salários da carreira e dos secretários parlamentares.",
+  "Analistas e técnicos legislativos, ocupantes de cargos de natureza especial e secretários parlamentares da Câmara, além de aposentados e pensionistas com paridade.",
+  "Aprovado na Câmara em 03/02/2026 e transformado na Lei 15.349 em 17/02/2026, com vetos parciais."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-14T23:03:33Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2600426",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3077770",
+ "inteiro_teor": "completo",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/L15349.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "cfb2aa6b03557a3a",
+ "hash_tramitacao": "46e573424fba5d62",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Carreira Legislativa reúne os servidores concursados da Câmara dos Deputados, como analistas e técnicos legislativos. Os salários são pagos com o orçamento da própria Câmara.",
+  "na_pratica": [
+   "Analistas e técnicos legislativos passam a receber uma gratificação de desempenho de no mínimo 40% e no máximo 100% do maior vencimento básico do cargo.",
+   "A Mesa Diretora define os critérios para pagar acima de 40%, como metas e resultados, conforme houver dinheiro no orçamento.",
+   "A Gratificação de Atividade Legislativa passa a ser calculada pelo fator 0,74 sobre o vencimento básico do servidor.",
+   "Secretários parlamentares são reenquadrados em novas tabelas, dentro do limite da verba de gabinete do deputado."
+  ],
+  "hoje": "Até a lei, os servidores da carreira recebiam a Gratificação de Representação, extinta por ela.",
+  "segundo_o_autor": "Segundo a justificação, a estrutura de salários precisava ser reorganizada e ligada a desempenho, metas e qualificação. O autor afirma que a troca de gratificações corrige distorções e acompanha mudanças em outras carreiras do Legislativo e do controle externo. Ele também defende reconhecer os cargos como típicos de Estado. O projeto original previa ainda uma licença compensatória para quem ocupa funções de chefia, que não aparece na lei publicada.",
+  "depende_de": "Entra em vigor na publicação; os gastos saem do orçamento da Câmara, e a gratificação acima de 40% depende de ato da Mesa Diretora.",
+  "gerado_em": "2026-12-14T23:03:33Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

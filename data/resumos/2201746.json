@@ -1,0 +1,47 @@
+{
+ "id": 2201746,
+ "titulo": "Cria bolsa para compra de livros para estudantes financiados pelo Fies",
+ "tldr": [
+  "Inclui no Fies, financiamento federal da faculdade, um valor extra pago a cada semestre para o aluno comprar livros exigidos pelo curso, limitado a um décimo do total financiado no ano.",
+  "Estudantes com financiamento do Fies e as instituições de ensino superior cadastradas no programa.",
+  "Pronta para ser votada na Comissão de Educação da Câmara desde 08/07/2026, quando foi retirada de pauta por acordo, após parecer pela aprovação com substitutivo."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:13:48Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2201746",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1744979",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 10.260, de 2001"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "fe0ac78fc66c083a",
+ "hash_tramitacao": "2ddc9207b62763fe",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Fies é o fundo federal que financia os estudos de quem cursa faculdade, pagando parte ou toda a mensalidade à instituição de ensino cadastrada.",
+  "na_pratica": [
+   "Estudantes financiados pelo Fies passam a receber, a cada semestre, um valor para comprar os livros exigidos pelo curso.",
+   "O valor da bolsa-livros fica limitado a um décimo do total anual financiado pelo Fies ao aluno."
+  ],
+  "hoje": "Hoje a lei define como financiável pelo Fies até 100% das mensalidades cobradas pela instituição, sem prever valor para compra de livros.",
+  "segundo_o_autor": "Segundo a justificativa, o aluno precisa de recursos além do financiamento do curso para aproveitá-lo melhor, já que os livros ajudam no aprendizado. O autor afirma que a bolsa-livros garante essa condição enquanto durar o financiamento estudantil.",
+  "depende_de": "O texto não indica a fonte dos recursos para custear a bolsa-livros.",
+  "gerado_em": "2026-12-08T02:13:48Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

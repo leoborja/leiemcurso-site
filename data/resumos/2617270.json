@@ -1,0 +1,46 @@
+{
+ "id": 2617270,
+ "titulo": "Define validade de até 180 dias para pedidos médicos de exames nos planos de saúde",
+ "tldr": [
+  "A Lei dos Planos de Saúde passa a dizer que os pedidos de exames complementares valem por até 180 dias a partir da data em que foram emitidos.",
+  "Usuários de planos de saúde, operadoras de planos e médicos que pedem exames.",
+  "Aprovada no Senado e recebida pela Câmara em 16/04/2026, onde aguarda o despacho do Presidente da Câmara para começar a tramitar."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "justificacao_senado",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T20:29:40Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2617270",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3115564",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.656, de 1998"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "32211558610639c3",
+ "hash_tramitacao": "ef4466e4a2107700",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "Os planos de saúde são vendidos por operadoras privadas, pagos pelos clientes, e fiscalizados pela Agência Nacional de Saúde Suplementar. A lei exige que planos com atendimento ambulatorial cubram exames pedidos pelo médico.",
+  "na_pratica": [
+   "Pedidos de exames complementares feitos pelo médico passam a valer por até 180 dias a partir da data em que foram emitidos.",
+   "Operadoras de planos de saúde ficam obrigadas a aceitar esses pedidos dentro desse prazo, sem exigir nova solicitação."
+  ],
+  "hoje": "A lei dos planos de saúde não fixa prazo de validade para os pedidos de exames.",
+  "segundo_o_autor": "Segundo a justificação, sem regra na lei, as operadoras aceitam pedidos de exame por apenas trinta dias e recusam depois disso, obrigando o paciente a pedir novo pedido. O autor afirma que doentes crônicos, como diabéticos, precisam fazer exames meses após ajustes no tratamento. Ele cita como modelo uma resolução do conselho de medicina do Rio de Janeiro, de 2022, que já prevê validade de até 180 dias, e diz querer estender a regra ao país todo.",
+  "depende_de": "Entra em vigor na data da publicação e não depende de regulamentação.",
+  "gerado_em": "2026-12-04T20:33:05Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

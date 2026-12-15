@@ -1,0 +1,48 @@
+{
+ "id": 2637262,
+ "titulo": "Estende o desconto de tributos da energia compensada a mais modalidades de geração própria",
+ "tldr": [
+  "A energia compensada por quem gera a própria energia fica fora do cálculo do IBS e da CBS também no autoconsumo remoto, na geração compartilhada e em condomínios, e o limite de potência da minigeração sobe.",
+  "Consumidores com micro ou minigeração de energia, como painéis solares, inclusive em geração compartilhada e condomínios.",
+  "Apresentada na Câmara em 06/07/2026; aguarda despacho do Presidente da Câmara."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T01:56:22Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2637262",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3157308",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei Complementar nº 214, de 2025"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "3f2972722bf0a73b",
+ "hash_tramitacao": "0454df547b5ad10e",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "IBS e CBS são os novos tributos sobre consumo. O Sistema de Compensação de Energia permite que quem gera energia, como com painéis solares, injete o excedente na rede e receba créditos para abater na conta.",
+  "na_pratica": [
+   "Consumidores em autoconsumo remoto, geração compartilhada e prédios com várias unidades passam a ter a energia compensada excluída da base do IBS e da CBS.",
+   "A minigeração beneficiada passa a ir até 5 MW para fontes despacháveis e até 3 MW para fontes não despacháveis.",
+   "A microgeração continua definida como potência de até 75 kW."
+  ],
+  "hoje": "A energia compensada já fica fora do cálculo do IBS e da CBS, mas só para minigeração de até 1 MW, e a lei não cita expressamente as modalidades compartilhadas.",
+  "segundo_o_autor": "Segundo a justificação, um decreto e uma resolução de 2026 restringiram o benefício para a geração compartilhada e condomínios sem que a lei mandasse isso. O texto deixaria claro, em lei complementar, que todas as modalidades entram. O autor afirma que essas modalidades atendem quem não tem espaço para instalar geração no próprio local.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-15T01:56:22Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

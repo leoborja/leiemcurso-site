@@ -1,0 +1,48 @@
+{
+ "id": 2204545,
+ "titulo": "Muda a divisão do dinheiro que planos de saúde pagam ao SUS por atendimentos a seus beneficiários",
+ "tldr": [
+  "Hoje todo o valor que os planos de saúde ressarcem ao SUS vai para o Fundo Nacional de Saúde. O projeto destina 80% desse valor ao fundo de saúde do estado ou município onde ocorreu o atendimento e 20% ao Fundo Nacional de Saúde.",
+  "Operadoras de planos de saúde, o Fundo Nacional de Saúde e os fundos de saúde de estados e municípios.",
+  "Tramita em conjunto com outro projeto na Comissão de Constituição e Justiça e de Cidadania da Câmara; último andamento em 03/10/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:19:40Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2204545",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1751832",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.656, de 1998"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "72ecd06bcfdc9e0d",
+ "hash_tramitacao": "28922206d234f1b8",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Quando um beneficiário de plano de saúde é atendido pelo SUS em procedimento previsto em seu contrato, a operadora precisa ressarcir o sistema público por esse atendimento, segundo regra já existente na lei dos planos de saúde.",
+  "na_pratica": [
+   "Fundos de saúde estaduais e municipais passam a receber 80% dos valores que as operadoras pagam de ressarcimento ao SUS.",
+   "O Fundo Nacional de Saúde passa a receber 20% desses valores, em vez da totalidade.",
+   "A ANS deve integrar seus sistemas com os do Ministério da Saúde para identificar e cobrar atendimentos do SUS feitos a beneficiários de planos."
+  ],
+  "hoje": "Hoje todo o valor do ressarcimento das operadoras ao SUS é repassado integralmente ao Fundo Nacional de Saúde, sem divisão com o ente onde o atendimento ocorreu.",
+  "segundo_o_autor": "Segundo a justificação, a regra atual não contempla as necessidades dos entes que de fato prestam os serviços de saúde, pois todo o ressarcimento vai para a União. O autor defende dividir os valores entre o ente prestador e a União, em vez de destinar o montante inteiro só a esta. Ele argumenta ainda que hoje só são ressarcidos atendimentos ambulatoriais e internações, e defende integrar os sistemas da ANS e do Ministério da Saúde para cobrar outros atendimentos.",
+  "depende_de": "O texto entra em vigor no prazo de cento e oitenta dias a partir da publicação.",
+  "gerado_em": "2026-12-08T03:19:40Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

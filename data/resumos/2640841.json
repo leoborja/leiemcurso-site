@@ -1,0 +1,46 @@
+{
+ "id": 2640841,
+ "titulo": "Limita o reajuste anual do aluguel residencial à inflação oficial medida pelo IPCA",
+ "tldr": [
+  "Hoje inquilino e proprietário escolhem a regra de reajuste. Com a mudança, o aumento anual não pode passar do IPCA, índice de inflação do IBGE, dos 12 meses anteriores. Também revoga outra regra da lei, sem dizer qual.",
+  "Inquilinos e proprietários de imóveis alugados para moradia.",
+  "Aguarda parecer do relator na Comissão de Defesa do Consumidor da Câmara. O prazo para emendas foi aberto em 24/11/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T19:08:05Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2640841",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3164598",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.245, de 1991"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "5c128d162dec4cf6",
+ "hash_tramitacao": "0f69ba1c3500f94c",
+ "tentativa": 2,
+ "entenda": {
+  "contexto": "A Lei do Inquilinato regula o aluguel de imóveis urbanos, inclusive como o valor do aluguel pode ser reajustado a cada ano entre proprietário e inquilino.",
+  "na_pratica": [
+   "Proprietários de imóveis alugados para moradia não podem aplicar reajuste anual acima da inflação oficial (IPCA, medido pelo IBGE) dos 12 meses anteriores.",
+   "Contratos que prevejam outro índice, como o IGP-M, ficam limitados ao IPCA quando esse índice for maior.",
+   "O texto também revoga outra regra da Lei do Inquilinato, cujo conteúdo não aparece nas fontes."
+  ],
+  "hoje": "A lei permite que proprietário e inquilino combinem livremente um novo valor de aluguel e escolham ou mudem a cláusula de reajuste, sem teto.",
+  "segundo_o_autor": "Segundo a justificação, muitos aluguéis são corrigidos pelo IGP-M, índice influenciado por dólar e preços internacionais, o que gera aumentos sem relação com a renda do inquilino. O autor afirma que usar o IPCA como teto mantém a reposição da inflação ao proprietário sem congelar preços. Segundo ele, a medida dá previsibilidade e reduz disputas judiciais.",
+  "depende_de": "Entra em vigor na data de publicação, sem depender de regulamentação.",
+  "gerado_em": "2026-12-04T19:11:12Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

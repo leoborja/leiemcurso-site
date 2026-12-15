@@ -1,0 +1,47 @@
+{
+ "id": 2422907,
+ "titulo": "Cria programa de incentivo à indústria de fertilizantes e exige mistura mínima de adubo nacional",
+ "tldr": [
+  "Fertilizantes vendidos no país terão de conter percentual mínimo de produto nacional, de 2% a partir de julho de 2027 até 10% até 2037. A União pode financiar fábricas via BNDES.",
+  "Empresas que produzem ou vendem fertilizantes, o setor agropecuário, o BNDES e o Conselho Nacional de Fertilizantes.",
+  "Virou a Lei 15.496/2026, com veto parcial, publicada no Diário Oficial em 04/09/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-14T22:36:29Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2422907",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2398481",
+ "inteiro_teor": "completo",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/L15496.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "e1935dad6565507f",
+ "hash_tramitacao": "a36e04cdee6942cc",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Fertilizantes são adubos usados na agricultura. O Profert é um programa federal de estímulo à sua produção no país, acompanhado pelo Conselho Nacional de Fertilizantes e Nutrição de Plantas.",
+  "na_pratica": [
+   "Fertilizantes vendidos no Brasil devem ter 2% de fertilizante nacional a partir de 1º/07/2027 e 10% até 01/01/2037; depois, o conselho fixa entre 10% e 30%.",
+   "Quem descumprir a mistura fica sujeito às penalidades do Decreto-Lei nº 227, de 1967, e o Poder Executivo fiscaliza.",
+   "Empresas habilitadas podem obter empréstimos do BNDES com dinheiro da União para fábricas, pesquisa e logística; empresas do Simples Nacional não podem aderir.",
+   "O conselho deve publicar relatório anual e fazer avaliação bianual do programa, podendo revisar critérios e limites."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o Brasil importa mais de 80% dos fertilizantes que usa, o que expõe a agricultura a crises como a pandemia e a guerra na Ucrânia. O autor afirma que a carga tributária impede investimentos e propõe desonerar fábricas, como em outros regimes especiais. O projeto original previa redução de tributos; a lei final criou mistura obrigatória e linhas de empréstimo.",
+  "depende_de": "Depende de regulamento sobre habilitação e mistura, de ato do Executivo sobre os empréstimos e de dinheiro disponível no orçamento.",
+  "gerado_em": "2026-12-14T22:36:29Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

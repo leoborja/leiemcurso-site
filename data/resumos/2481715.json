@@ -1,0 +1,47 @@
+{
+ "id": 2481715,
+ "titulo": "Cria regras nacionais para o transporte público coletivo urbano, como ônibus e metrô",
+ "tldr": [
+  "A lei define direitos dos passageiros, obrigações de quem administra e opera o transporte, regras para tarifas e contratos, e permite usar dinheiro de um tributo federal sobre combustíveis para baratear passagens.",
+  "Passageiros, municípios e estados responsáveis pelo transporte, empresas operadoras e a União.",
+  "Virou a Lei 15.432 em 13/06/2026, com veto parcial. A Câmara aprovou o texto em Plenário em 13/05/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-14T22:46:58Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2481715",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2846546",
+ "inteiro_teor": "cortado",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/L15432.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "9c6f4775392e5fc6",
+ "hash_tramitacao": "9ad645786bb5b56a",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O transporte público coletivo é o serviço de ônibus, metrô e similares com trajeto e tarifa fixados pelo poder público, que o presta diretamente ou por meio de empresas contratadas.",
+  "na_pratica": [
+   "O município ou estado responsável deve planejar o transporte como rede única e integrada e indicar um órgão para regular e fiscalizar o serviço.",
+   "Os operadores devem repassar dados ao poder público, que deve divulgar periodicamente informações sobre o serviço.",
+   "Os contratos devem separar a remuneração da empresa da tarifa paga pelo passageiro, e os reajustes da remuneração têm intervalo mínimo de 12 meses.",
+   "O dinheiro de um tributo federal sobre combustíveis pode pagar subsídio às tarifas, com prioridade a municípios que reduzam a passagem."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o transporte público vem perdendo qualidade por causa de congestionamentos, falta de prioridade nas vias, transporte ilegal e descumprimento de contratos. O autor afirma que a Lei de Mobilidade Urbana precisa de atualização com regras mais claras de regulação e segurança jurídica. Ele compara com os marcos legais recentes do saneamento e das startups.",
+  "depende_de": "Entra em vigor 1 ano depois de publicada; o subsídio federal às tarifas é opcional e segue regulamentação do Poder Executivo.",
+  "gerado_em": "2026-12-14T22:46:58Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

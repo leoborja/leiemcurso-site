@@ -1,0 +1,51 @@
+{
+ "id": 2263680,
+ "titulo": "Cria crime de ódio racial e agrava abuso de autoridade associado a injúria racial",
+ "tldr": [
+  "É criado o crime de homicídio por ódio racial, com pena de doze a trinta anos, e a pena de abuso de autoridade dobra quando associada a injúria racial; amplia também dados interceptáveis em investigações.",
+  "Agentes públicos, policiais, suspeitos e vítimas de crimes de ódio racial, e empresas de telecomunicações.",
+  "Aguarda devolução de relator que deixou a Comissão de Direitos Humanos da Câmara desde 04/02/2026, após parecer favorável em 16/05/2022, em mandato anterior."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:04:16Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2263680",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1933698",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 13.869, de 2019",
+  "Decreto-Lei nº 2.848, de 1940",
+  "Decreto-Lei nº 3.689, de 1941"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "429b348355ef1864",
+ "hash_tramitacao": "64b2860da87d7eef",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Lei de Abuso de Autoridade pune agentes públicos que abusam do poder; o Código Penal já prevê injúria racial e qualifica o homicídio em certas circunstâncias; a Lei de Interceptação regula o monitoramento de comunicações em investigações.",
+  "na_pratica": [
+   "Agentes públicos que cometem abuso de autoridade associado a injúria racial durante abordagem ou captura têm a pena aumentada.",
+   "É criado crime específico de homicídio por motivo de ódio racial, com pena de doze a trinta anos.",
+   "Agentes que não informam imediatamente ao suspeito o motivo da abordagem, captura ou prisão passam a cometer abuso de autoridade.",
+   "Investigadores podem requisitar dados de GPS, histórico de navegação e postagens em redes sociais como prova em investigações."
+  ],
+  "hoje": "Hoje a Lei de Abuso de Autoridade não prevê aumento de pena por injúria racial; o Código Penal não tem qualificadora de homicídio por ódio racial; requisição de localização sem autorização judicial só vale para tráfico de pessoas.",
+  "segundo_o_autor": "Segundo a justificação, estudo do IBGE de 2019 mostra que a taxa de homicídios entre pessoas pretas ou pardas é 2,7 vezes maior que entre pessoas brancas. Os autores citam casos de violência racial cometida por agentes públicos, como o de Cláudia Silva Ferreira, arrastada por viatura no Rio de Janeiro. Eles afirmam que o objetivo é reduzir a subjetividade na identificação do caráter racista de atos violentos.",
+  "depende_de": "Entra em vigor na data de publicação e não depende de regulamentação adicional.",
+  "gerado_em": "2026-12-08T03:04:16Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

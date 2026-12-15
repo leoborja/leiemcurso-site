@@ -1,0 +1,48 @@
+{
+ "id": 2258887,
+ "titulo": "Mantém válida por 30 dias a CNH de quem volta ao país após longa ausência",
+ "tldr": [
+  "Quem morou fora do Brasil por mais de 6 meses passa a ter a CNH considerada válida por 30 dias após voltar ao país, mesmo que o documento tenha vencido nesse período, desde que estivesse válida na data da saída.",
+  "Brasileiros que retornam ao país após mais de 6 meses morando no exterior.",
+  "Aprovada na Câmara e enviada ao Senado em 07/05/2026, onde aguarda apreciação desde 10/08/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T01:05:58Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2258887",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1917417",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.503, de 1997"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "d85ff84b75ccda16",
+ "hash_tramitacao": "19cbd259814ffca6",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Código de Trânsito Brasileiro define regras para a validade da Carteira Nacional de Habilitação (CNH), documento que precisa ser renovado a cada 5 anos e hoje não pode ser renovado fora do país.",
+  "na_pratica": [
+   "Motoristas que ficaram mais de 6 meses fora do Brasil podem usar a CNH por até 30 dias após voltar, mesmo vencida nesse intervalo, se ela estava válida na saída.",
+   "Quem for flagrado dirigindo com CNH vencida há mais de 30 dias continua sujeito a multa e retenção do veículo, exceto nesse caso de retorno ao país.",
+   "O Contran (órgão federal de trânsito) deve regulamentar como essa validade temporária será comprovada."
+  ],
+  "hoje": "Hoje, dirigir com a CNH vencida há mais de 30 dias é infração gravíssima com multa e retenção do veículo, sem exceção para quem estava fora do país.",
+  "segundo_o_autor": "Segundo a justificação, brasileiros que moram ou estudam no exterior ficam impedidos de dirigir ao voltar, pois a CNH vence a cada 5 anos e não pode ser renovada fora do país. O autor afirma que uma resolução do Contran já garante esse direito a estrangeiros habilitados fora do Brasil, mas os brasileiros nessa mesma situação ficam desamparados. Ele propõe os 30 dias de validade extra como tempo para renovar a CNH sem transtornos.",
+  "depende_de": "O texto, conforme recebido, entra em vigor depois de decorrido um prazo da publicação e depende de regulamentação do Contran sobre como comprovar a validade temporária.",
+  "gerado_em": "2026-12-08T01:05:58Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

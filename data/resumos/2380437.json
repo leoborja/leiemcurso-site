@@ -1,0 +1,49 @@
+{
+ "id": 2380437,
+ "titulo": "Muda a divisão do dinheiro da merenda escolar para dar mais a redes com alunos mais pobres",
+ "tldr": [
+  "Cria um critério de equidade na merenda escolar: mais dinheiro para redes com mais alunos no CadÚnico e menos receita. Fica garantido ao menos o valor recebido no ano anterior.",
+  "Estados, Distrito Federal e municípios que recebem recursos do Programa Nacional de Alimentação Escolar e alunos das escolas públicas.",
+  "Veio do Senado em 16/08/2023. Na Câmara, tramita junto com o PL 2572/2019 e foi recebida pela Comissão de Educação em 05/09/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "justificacao_senado",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T20:59:22Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2380437",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2314168",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 11.947, de 2009",
+  "Lei nº 14.113, de 2020"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "a12c61651d6ea8b1",
+ "hash_tramitacao": "95d952841d8b78af",
+ "tentativa": 2,
+ "entenda": {
+  "contexto": "O Pnae é o programa federal que repassa dinheiro do orçamento da União a estados, municípios e escolas federais para comprar a merenda dos alunos da rede pública. O FNDE, fundo federal da educação, faz os repasses.",
+  "na_pratica": [
+   "O FNDE passaria a dividir o dinheiro da merenda por dois critérios: um valor por aluno para todos os matriculados e uma parte extra para redes com alunos mais pobres e menos dinheiro.",
+   "A pobreza dos alunos seria medida pela parcela de matrículas de crianças de famílias inscritas no CadÚnico.",
+   "O critério que favorece redes mais pobres teria de ser aplicado em até 2 anos depois da publicação da lei.",
+   "Cada rede manteria, no mínimo, o mesmo volume de recursos e os mesmos valores por aluno do ano anterior à mudança."
+  ],
+  "hoje": "Hoje o valor da merenda é calculado com base no número de alunos matriculados, segundo o censo escolar. O Conselho Deliberativo do FNDE define os critérios e os valores por aluno.",
+  "segundo_o_autor": "Segundo a justificação, o programa paga um valor padrão por aluno e ignora as diferenças entre as redes de ensino. Por isso, segundo o autor, estados e municípios com menos dinheiro acabam tirando recursos próprios para servir a merenda. O texto passaria a variar o valor por aluno conforme a renda dos alunos e a capacidade financeira de cada rede. O autor também afirma que o programa reduziu os gastos nos dois anos letivos anteriores, em que muitas famílias perderam renda.",
+  "depende_de": "O Conselho Deliberativo do FNDE teria de regulamentar os critérios, e o critério para redes mais pobres teria até 2 anos para começar. O texto não indica a fonte de recursos para a parte extra.",
+  "gerado_em": "2026-12-04T21:02:30Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

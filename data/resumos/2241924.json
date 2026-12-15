@@ -1,0 +1,49 @@
+{
+ "id": 2241924,
+ "titulo": "Obriga manter a merenda escolar em emergências, com cesta básica se preciso",
+ "tldr": [
+  "Cria regra para que o PNAE continue oferecendo refeições fora do período letivo em emergência ou calamidade; se isso não for possível, deve entregar cesta básica a alunos de baixa renda.",
+  "Alunos de baixa renda inscritos no Cadastro Único matriculados em escolas públicas, e estados, municípios e Distrito Federal.",
+  "Parecer aprovado na Comissão de Educação em 01/10/2025; aguarda parecer na CINDRE, com várias proposições apensadas, desde 10/02/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:55:47Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2241924",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1870306",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 11.947, de 2009"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "5994936f50f56c62",
+ "hash_tramitacao": "c5765c0869bce8a9",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O PNAE é o programa federal que financia a merenda das escolas públicas com dinheiro repassado pelo FNDE a estados e municípios.",
+  "na_pratica": [
+   "O PNAE deve oferecer refeições mesmo fora do período letivo, se as aulas forem suspensas por emergência ou calamidade decretada pelo governo federal.",
+   "Se não for possível servir refeições na escola, alunos de baixa renda inscritos no Cadastro Único devem receber cesta básica.",
+   "Estados, Distrito Federal e municípios definem os itens da cesta básica para suas redes de ensino.",
+   "O dinheiro do PNAE que sobrou do ano anterior pode ser usado para isso sem precisar de aprovação do Conselho Deliberativo do FNDE."
+  ],
+  "hoje": "Hoje o PNAE tem como objetivo oferecer refeições que cubram as necessidades dos alunos durante o período letivo, sem previsão expressa para fora dele.",
+  "segundo_o_autor": "Segundo a justificação, a redação atual da lei gera dúvidas sobre a legalidade de fornecer merenda fora do período letivo. O autor afirma que a escola pública é, para muitos alunos vulneráveis, o único acesso à alimentação, e que a interrupção das aulas não deveria interromper esse direito. Ele defende a entrega de cesta básica quando não for possível servir a refeição na escola.",
+  "depende_de": "Entra em vigor na data de publicação; autoriza usar o dinheiro do PNAE que sobrou do ano anterior para financiar a medida.",
+  "gerado_em": "2026-12-08T02:55:47Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

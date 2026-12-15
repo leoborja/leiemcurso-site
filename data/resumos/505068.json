@@ -1,0 +1,43 @@
+{
+ "id": 505068,
+ "titulo": "Muda forma de calcular quantas vagas cada legenda ganha nas eleições proporcionais",
+ "tldr": [
+  "Determina que, no cálculo do número de vagas de cada legenda, sejam descontados os votos de um candidato que excederem o quociente eleitoral.",
+  "Legendas políticas, candidatos a cargos legislativos e eleitores em eleições proporcionais.",
+  "Aguarda designação de relator na Comissão de Constituição e Justiça e de Cidadania da Câmara desde 10/02/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:55:47Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=505068",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=880386",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "eead2b201c6c3626",
+ "hash_tramitacao": "d0242d355d21d1b8",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Nas eleições proporcionais, o quociente partidário define quantas vagas cada legenda ganha, somando os votos de todos os seus candidatos. O texto muda como esse cálculo é feito.",
+  "na_pratica": [
+   "No cálculo do quociente partidário, serão subtraídos os votos de um candidato que superarem o quociente eleitoral.",
+   "Isso reduz a influência de votos excedentes de um candidato muito votado na eleição de outros da mesma legenda."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a regra atual permite que um candidato com votação expressiva eleja outros da mesma legenda sem respaldo eleitoral próprio, o que o autor considera uma distorção da vontade do eleitor. Ele afirma que a mudança corrige isso e reapresenta projeto anterior de outro deputado, arquivado por ele não ter sido reeleito.",
+  "depende_de": "O texto entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-08T02:55:47Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

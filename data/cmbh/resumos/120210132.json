@@ -1,0 +1,42 @@
+{
+ "id": 120210132,
+ "titulo": "Atualiza os limites dos bairros de Belo Horizonte, com inclusão e exclusão de bairros",
+ "tldr": [
+  "A lista e o mapa dos bairros da cidade são substituídos por uma nova delimitação: alguns bairros têm os limites alterados, outros são criados e outros deixam de existir.",
+  "Moradores dos bairros que tiveram limites alterados, foram criados ou deixaram de existir em Belo Horizonte.",
+  "Virou a Lei 11490/2023, publicada em 06/05/2023. Em 06/03/2023, o Plenário aprovou o projeto em 2º turno e rejeitou uma emenda."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T22:24:25Z",
+ "revisado": false,
+ "url_fonte": "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-proposicoes/projeto-de-lei/132/2021",
+ "url_inteiro_teor": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoVinculado?idDocumento=2c907f7679a8f5c00179ae87bdb3049d",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "438a8c6fa56f0865",
+ "hash_tramitacao": "44884f461a15acd5",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "Uma lei municipal de 2009 define os nomes e os limites dos bairros de Belo Horizonte em mapas anexos. Segundo a mensagem do prefeito, essa divisão é usada pelo IBGE no Censo.",
+  "na_pratica": [
+   "O mapa oficial de bairros de Belo Horizonte foi substituído por um novo anexo com limites atualizados.",
+   "Segundo a lista enviada pelo prefeito, 100 bairros tiveram limites alterados, 18 foram incluídos, como Dandara, Camilo Torres e Irmã Dorothy, e 12 foram excluídos.",
+   "Um segundo anexo da lei de 2009 foi revogado."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a exposição de motivos do prefeito, o IBGE recomendou atualizar os limites dos bairros para que a lei corresponda à realidade atual. Ele afirma que a divisão de bairros é usada no Censo e permite que o Município receba os resultados organizados por bairro. Segundo ele, os novos limites já incorporam mudanças causadas por obras públicas, principalmente obras viárias.",
+  "depende_de": "Virou a Lei 11.490/2023 e entrou em vigor na publicação, em 06/05/2023, sem depender de regulamentação.",
+  "gerado_em": "2026-12-04T22:27:29Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

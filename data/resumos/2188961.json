@@ -1,0 +1,47 @@
+{
+ "id": 2188961,
+ "titulo": "Muda forma de calcular repasse do Fundo de Participação dos Municípios",
+ "tldr": [
+  "O valor enviado aos municípios pelo Fundo de Participação dos Municípios passaria a ser calculado pela média da arrecadação dos 48 meses anteriores, em vez da arrecadação do período de apuração.",
+  "Municípios brasileiros, que recebem repasses do Fundo de Participação dos Municípios.",
+  "Aguarda designação de novo relator na Comissão de Constituição e Justiça e de Cidadania da Câmara desde 10/02/2026, com a PEC 185/2019 apensada."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:55:47Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2188961",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1699506",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "e27c084e13117bac",
+ "hash_tramitacao": "6cdf013a6a576392",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Fundo de Participação dos Municípios é formado por parte da arrecadação federal do Imposto de Renda e do Imposto sobre Produtos Industrializados e repassado às prefeituras conforme a Constituição.",
+  "na_pratica": [
+   "Municípios passam a receber o Fundo de Participação dos Municípios calculado pela média de arrecadação dos 48 meses anteriores à apuração.",
+   "O cálculo deixa de seguir diretamente a arrecadação federal do mês ou período corrente de apuração."
+  ],
+  "hoje": "Hoje o valor repassado aos municípios pelo fundo segue a arrecadação apurada no próprio período, sem usar média de meses anteriores.",
+  "segundo_o_autor": "Segundo a justificação, os municípios dependem quase exclusivamente de transferências da União e sofrem com as flutuações abruptas da arrecadação do Fundo de Participação dos Municípios, que dificultam o planejamento orçamentário. O autor afirma que calcular o repasse pela média de 48 meses não gera ganho nem perda de receita, pois é um jogo de soma zero, mas reduz oscilações e melhora a gestão de caixa dos municípios.",
+  "depende_de": "A emenda entra em vigor no exercício financeiro seguinte ao de sua publicação.",
+  "gerado_em": "2026-12-08T02:55:47Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

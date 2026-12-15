@@ -1,0 +1,47 @@
+{
+ "id": 2630561,
+ "titulo": "Limita os juros de empréstimos a pessoas físicas e MEIs a duas vezes a taxa Selic",
+ "tldr": [
+  "Juros de empréstimo pessoal, cartão rotativo e cheque especial, entre outros, ficariam limitados ao dobro da Selic, a taxa básica de juros. Juros por atraso, a 1% ao mês. Cobrança acima seria devolvida em dobro.",
+  "Consumidores, microempreendedores individuais, bancos e operadoras de crédito autorizados pelo Banco Central.",
+  "Tramita junto com o PL 4111/2025, ao qual foi juntado em 02/09/2026, e será votado pelo Plenário da Câmara. Em 13/11/2026, outro projeto foi juntado a ele."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T19:31:33Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2630561",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3143165",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.078"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "025c003900cec1fc",
+ "hash_tramitacao": "c991a9d7aa6f07e2",
+ "tentativa": 2,
+ "entenda": {
+  "contexto": "A Selic é a taxa básica de juros da economia, fixada pelo Comitê de Política Monetária do Banco Central. Bancos e financeiras autorizados pelo Banco Central emprestam a pessoas e microempreendedores individuais cobrando juros próprios.",
+  "na_pratica": [
+   "Bancos e financeiras não podem cobrar de pessoas físicas e MEIs juros anuais acima de duas vezes a Selic da data do contrato, inclusive no rotativo, no cheque especial e em renegociações.",
+   "Os juros por atraso ficam limitados a 1% ao mês, e o custo total do empréstimo, com tarifas e seguros, não pode passar de 1,5 vez o teto de juros.",
+   "Quem cobrar acima do teto devolve o excesso em dobro, corrigido pela Selic, e pode levar multa do Banco Central de até 0,5% da carteira de crédito ao consumidor por semestre.",
+   "Instituições infratoras podem ter suspensa por até 180 dias a operação em certas modalidades de crédito; Banco Central e Procon fiscalizam."
+  ],
+  "hoje": "Pelo Código de Defesa do Consumidor, quem é cobrado em quantia indevida já tem direito a receber de volta o dobro do que pagou a mais, salvo engano justificável.",
+  "segundo_o_autor": "Segundo a justificação, há grande distância entre a Selic e os juros cobrados no cartão, no cheque especial e no crédito pessoal, por concentração bancária e pouca concorrência, e não existe limite geral em lei. O autor afirma que um teto ligado à Selic é simples e acompanha a economia, e que o limite ao custo total impede o uso de tarifas para contornar a regra. O autor cita que essas taxas podem chegar a 747% ao ano.",
+  "depende_de": "Entra em vigor 90 dias depois de publicada; o Banco Central tem 60 dias para regulamentar, e contratos antigos devem se adaptar em 90 dias.",
+  "gerado_em": "2026-12-04T19:35:06Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

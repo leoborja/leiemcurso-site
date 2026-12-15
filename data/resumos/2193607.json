@@ -1,0 +1,48 @@
+{
+ "id": 2193607,
+ "titulo": "Permite deduzir gastos com veterinário no imposto de renda",
+ "tldr": [
+  "Pagamentos a veterinários e despesas com hospitalização, exames, vacinas, medicamentos e cirurgias de animais domésticos passam a poder ser deduzidos da base de cálculo do imposto de renda da pessoa física.",
+  "Contribuintes pessoa física que têm animais domésticos e declaram imposto de renda pelo modelo completo.",
+  "Tramita em conjunto com outro projeto na Comissão de Finanças e Tributação da Câmara, com último andamento em 27/10/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:03:49Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2193607",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1717865",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.250, de 1995"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "74c3c13d56954f51",
+ "hash_tramitacao": "2d6084120d9730d7",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A lei do imposto de renda de pessoa física lista quais despesas podem ser abatidas da base de cálculo do imposto, como gastos médicos e com educação. O texto cria uma nova categoria dedutível, ligada a animais domésticos.",
+  "na_pratica": [
+   "Contribuintes passam a poder deduzir, da base de cálculo do imposto de renda, pagamentos feitos a veterinários.",
+   "Também entram na dedução despesas com hospitalização, exames, vacinas, medicamentos e cirurgias de animais domésticos.",
+   "A regra vale a partir do primeiro dia do exercício financeiro seguinte à aprovação da lei."
+  ],
+  "hoje": "Hoje a lei permite deduzir do imposto de renda só despesas médicas e odontológicas do contribuinte, dependentes ou alimentandos, como pagamentos a médicos, dentistas e hospitais; não inclui gastos veterinários.",
+  "segundo_o_autor": "Segundo a justificação, hoje não é possível deduzir despesas com veterinário no imposto de renda, só gastos médicos com pessoas. O autor afirma que tratamentos veterinários podem ter valor alto e inviabilizar que famílias custeiem cuidados adequados a seus animais. Ele argumenta que a dedução ampliaria a possibilidade de famílias darem tratamento apropriado aos animais domésticos.",
+  "depende_de": "O texto diz que entra em vigor no primeiro dia do exercício financeiro seguinte à aprovação.",
+  "gerado_em": "2026-12-08T02:03:49Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "id": 2150163,
+ "titulo": "Permite a empresas oferecer data e turno agendados para entrega de produto ou serviço",
+ "tldr": [
+  "Fica permitido, mas não obrigatório, que fornecedores ofereçam ao consumidor a escolha de data e turno para a entrega de produto ou prestação de serviço, com regras sobre cobrança e documento de registro do pedido.",
+  "Fornecedores de produtos e prestadores de serviços que vendem junto com entrega, e consumidores que compram esses produtos ou serviços.",
+  "Pauta retirada da Comissão de Constituição e Justiça e de Cidadania da Câmara em 28/05/2024, após pedido de vista e parecer lido em 15/05/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T01:26:25Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2150163",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1594004",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.078, de 1990",
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "846ca729f0e4f4b4",
+ "hash_tramitacao": "5f5b8075cf9d1d03",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Código de Defesa do Consumidor já garante ao consumidor o direito de exigir o cumprimento da oferta, trocar o produto ou cancelar o contrato se o fornecedor não cumprir o que prometeu.",
+  "na_pratica": [
+   "Fornecedores passam a poder oferecer ao consumidor, na contratação, uma lista de datas e turnos para agendar a entrega.",
+   "Se cobrarem valor extra pelo agendamento, os fornecedores devem informar esse valor já no momento da contratação.",
+   "Os fornecedores devem entregar ao consumidor um documento ou mensagem eletrônica com os dados do pedido, endereço e, se agendado, data e turno da entrega.",
+   "Quem descumprir a data e o turno agendados devolve o valor extra cobrado, e o consumidor pode optar por cancelar toda a compra."
+  ],
+  "hoje": "Hoje a lei só garante ao consumidor exigir o cumprimento da oferta, trocar o produto ou cancelar o contrato, sem prever agendamento de entrega.",
+  "segundo_o_autor": "",
+  "depende_de": "O texto entra em vigor na data de publicação e não indica outra condição para valer.",
+  "gerado_em": "2026-12-08T01:26:25Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

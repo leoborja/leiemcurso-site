@@ -1,0 +1,50 @@
+{
+ "id": 2332291,
+ "titulo": "Reduz impostos sobre planos de saúde, incluindo ISS, PIS e Cofins",
+ "tldr": [
+  "A alíquota máxima do imposto municipal sobre serviços (ISS) para planos de saúde cai de 5% para 3%, e as contribuições federais PIS e Cofins sobre esses serviços caem a zero até o fim de 2022; municípios recebem compensação pela perda de receita.",
+  "Administradoras de planos de saúde, municípios que cobram o ISS sobre esse serviço e a União, que compensa a perda de arrecadação municipal.",
+  "Aguarda designação de relator na Comissão de Saúde da Câmara desde 19/03/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:44:35Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2332291",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2197531",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei Complementar nº 116, de 2003",
+  "Lei nº 9.718, de 1998",
+  "Lei nº 10.637, de 2002"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "a31959759ba30234",
+ "hash_tramitacao": "c6ece56a1ec79cc4",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O ISS é um imposto municipal cobrado sobre serviços; PIS e Cofins são contribuições federais pagas por empresas, calculadas sobre sua receita.",
+  "na_pratica": [
+   "Administradoras de planos de saúde passam a pagar, no máximo, 3% de ISS sobre esses serviços, em vez do teto atual de 5%.",
+   "Essas empresas deixam de pagar PIS e Cofins sobre a receita desses serviços até 31 de dezembro de 2022.",
+   "Municípios que perderem receita de ISS por essa redução em 2022 são compensados pela União, com desconto em dívidas ou parcelamentos que já devem ao governo federal."
+  ],
+  "hoje": "Hoje a lei fixa o teto do ISS sobre serviços de planos de saúde em 5%, sem alíquota reduzida específica para esse setor; as alíquotas de PIS e Cofins sobre esses serviços hoje não são zero.",
+  "segundo_o_autor": "Segundo a justificação, os planos de saúde tiveram reajustes elevados e sofrem carga tributária alta, o que encarece o serviço. O autor afirma que reduzir ISS, PIS e Cofins sobre esse setor diminui custos e amplia o acesso aos serviços de saúde, prevendo compensação aos municípios para não prejudicar suas finanças.",
+  "depende_de": "O texto entra em vigor na data de sua publicação; a compensação aos municípios usa metodologia a ser definida em ato do Poder Executivo.",
+  "gerado_em": "2026-12-08T03:44:35Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "id": 2279780,
+ "titulo": "Obriga instituições de pagamento a identificar o recebedor na fatura do cartão",
+ "tldr": [
+  "Faturas de cartões e outros instrumentos de pagamento passam a ter de mostrar nome fantasia, razão social, CNPJ, endereço, telefone e e-mail do estabelecimento que recebeu o pagamento.",
+  "Instituições de pagamento que emitem cartões e outros instrumentos de pagamento, e usuários desses instrumentos.",
+  "Tramita apensada a outros projetos na Comissão de Defesa do Consumidor da Câmara, com parecer pela aprovação com substitutivo apresentado em 20/08/2025, aguardando novo andamento desde 10/03/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:46:51Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2279780",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2001325",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 12.865, de 2013"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "b3292f2fb5632741",
+ "hash_tramitacao": "8dda3a9688d580c3",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Cartões de crédito e outros instrumentos de pagamento geram faturas que listam as compras feitas pelo usuário em estabelecimentos comerciais.",
+  "na_pratica": [
+   "Instituições de pagamento passam a ter de disponibilizar, na fatura, o nome fantasia e a razão social do estabelecimento que recebeu o pagamento.",
+   "As faturas também devem trazer o CNPJ, o endereço físico e o telefone do estabelecimento recebedor.",
+   "O endereço eletrônico do recebedor deve constar na fatura quando existir.",
+   "A lei entra em vigor noventa dias após sua publicação."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, usuários de cartões e outros instrumentos de pagamento têm dificuldade de identificar lançamentos na fatura porque os estabelecimentos usam o nome fantasia, diferente do nome com que são conhecidos. O autor afirma que isso gera contestações de lançamentos que não são fraude, apenas falta de identificação, dando trabalho ao emissor do cartão. Ele argumenta que a solução é simples porque os dados dos recebedores já estão cadastrados no sistema das instituições credenciadoras.",
+  "depende_de": "A lei entra em vigor noventa dias após a publicação.",
+  "gerado_em": "2026-12-08T02:46:50Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

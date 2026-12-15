@@ -1,0 +1,50 @@
+{
+ "id": 2426879,
+ "titulo": "Define alíquotas e regras dos novos impostos sobre consumo para bancos e outros serviços financeiros",
+ "tldr": [
+  "Bancos e empresas de crédito, faturização e securitização passam a pagar IBS e CBS sobre a receita bruta, com descontos de despesas e perdas e alíquotas fixas iguais em todo o país.",
+  "Instituições financeiras, empresas de crédito, de faturização, de securitização, gestoras de recursos e Empresas Simples de Crédito.",
+  "Aguarda despacho do presidente da Câmara dos Deputados desde a apresentação, em 16/04/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T02:36:45Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2426879",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2407711",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Constituição Federal",
+  "Lei nº 6.404, de 1976"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "2c541a26646aa95e",
+ "hash_tramitacao": "1642ca7e11a322b3",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A reforma tributária de 2023 criou o IBS, imposto de estados e municípios, e a CBS, contribuição federal. A Constituição permite que serviços financeiros paguem sobre a receita, com regras próprias definidas em lei complementar.",
+  "na_pratica": [
+   "Empresas de crédito e faturização pagam CBS de 4,65% e IBS de 1,15%; as de securitização pagam CBS de 4,65% e IBS de 0%.",
+   "Empresas Simples de Crédito, que emprestam só com dinheiro próprio a pequenos negócios, pagam CBS de 3,65% e IBS de 0%.",
+   "Empresas de crédito, faturização e securitização podem descontar do cálculo despesas com captação de recursos, comissões, perdas com calotes e juros pagos a sócios.",
+   "Os tributos são pagos todo mês, por guias emitidas em um portal comum, uma para o IBS e outra para a CBS; fica dispensada a nota fiscal."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a reforma tributária deve manter para o setor financeiro a mesma carga que existe hoje com PIS/Cofins e ISS. O autor afirma que, por isso, as alíquotas e a base de cálculo seguem as regras atuais e só o ganho da instituição deve ser tributado. Ele defende alíquota menor para as Empresas Simples de Crédito, que, segundo ele, atendem pequenos negócios em regiões sem grandes bancos.",
+  "depende_de": "O Comitê Gestor do IBS e a União devem definir por regulamento os critérios técnicos para apuração e pagamento.",
+  "gerado_em": "2026-12-15T02:36:45Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

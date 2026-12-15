@@ -1,0 +1,49 @@
+{
+ "id": 2299492,
+ "titulo": "Muda a gestão e o financiamento da base de dados de identificação civil nacional",
+ "tldr": [
+  "O fundo que financia a Identificação Civil Nacional (ICN) passa do Tribunal Superior Eleitoral para o Poder Executivo federal, que também passa a poder replicar a base de dados em seus próprios ambientes.",
+  "Tribunal Superior Eleitoral, Poder Executivo federal, estados, municípios e órgãos que usam a base de dados da Identificação Civil Nacional.",
+  "Aguarda parecer na Comissão de Administração e Serviço Público da Câmara desde 23/05/2024; foram apresentadas 2 emendas."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T04:48:41Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2299492",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2076542",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.444, de 2017"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "e5bdd350499b438f",
+ "hash_tramitacao": "4cf9a53a06f57a23",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A ICN é a base de dados biométricos e civis mantida hoje pelo Tribunal Superior Eleitoral, financiada por um fundo próprio (FICN); o texto altera quem administra esse fundo e amplia quem pode usar a base.",
+  "na_pratica": [
+   "O Fundo da Identificação Civil Nacional deixa de ser administrado pelo Tribunal Superior Eleitoral e passa ao Poder Executivo federal.",
+   "O Tribunal Superior Eleitoral pode replicar a base de dados da ICN em ambientes do Poder Executivo federal e firmar convênios com órgãos públicos e privados.",
+   "Estados e municípios podem integrar dados biométricos da ICN a seus próprios bancos quando isso for autorizado em convênio.",
+   "Recursos de duas fontes do fundo ficam vinculados por cinco anos a partir da entrada em vigor da lei."
+  ],
+  "hoje": "Hoje o fundo é administrado pelo Tribunal Superior Eleitoral; o texto transfere essa gestão ao Executivo federal. Hoje estados e municípios não integram dados biométricos da ICN a seus bancos, salvo exceção que o texto cria.",
+  "segundo_o_autor": "Segundo a exposição de motivos, a sustentabilidade financeira da ICN hoje é limitada porque o fundo que a financia está sujeito ao teto de gastos da Justiça Eleitoral. O Poder Executivo afirma que as mudanças resolvem isso ao transferir a gestão do fundo para si e ampliar quem pode usar a base. Cita que a integração ao sistema GOV.BR depende da aprovação dessa alteração em até 180 dias.",
+  "depende_de": "O texto indica impacto orçamentário previsto até 2024, mas não detalha de onde virão os recursos; entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-08T04:48:41Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

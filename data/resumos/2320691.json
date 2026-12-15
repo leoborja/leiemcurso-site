@@ -1,0 +1,49 @@
+{
+ "id": 2320691,
+ "titulo": "Cria licença-luto de 8 dias para advogados que perderem familiares",
+ "tldr": [
+  "Advogados que forem os únicos responsáveis por um processo passariam a ter direito a suspender o processo por 8 dias em caso de morte de cônjuge, parente ou dependente econômico.",
+  "Advogados que atuam como único patrono de um processo e os clientes desses processos.",
+  "Aguarda designação de novo relator na Comissão de Constituição e Justiça e de Cidadania da Câmara desde 18/04/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:31:05Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2320691",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2161788",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.105, de 2015",
+  "Lei nº 8.906, de 1994"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "b2dc69640d87819a",
+ "hash_tramitacao": "cb476702485aa97a",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Código de Processo Civil lista motivos que suspendem um processo judicial, como morte das partes ou de seus procuradores; o Estatuto da Advocacia lista os direitos garantidos aos advogados.",
+  "na_pratica": [
+   "Advogados que sejam o único patrono de um processo passam a poder suspendê-lo por 8 dias em caso de morte de cônjuge, parente ou dependente econômico.",
+   "A suspensão passa a exigir apresentação de certidão de óbito e notificação ao cliente para valer.",
+   "O Estatuto da Advocacia passa a listar a licença-luto como direito expresso do advogado nessas mesmas condições."
+  ],
+  "hoje": "A lei já prevê suspensão do processo por morte ou perda de capacidade das partes, do representante legal ou do procurador, e por motivo de força maior, mas não trata do luto de familiares do advogado.",
+  "segundo_o_autor": "Segundo a justificação, o Tribunal de Justiça do Rio Grande do Sul já reconheceu, em caso de falecimento de familiar de advogada, causa para suspender prazo, aplicando por analogia a licença-funeral de juízes e promotores. O autor afirma que juízes e membros do Ministério Público já têm 8 dias de licença por lei nesses casos, e defende que advogados não precisem alegar força maior para justificar essa ausência.",
+  "depende_de": "O texto entra em vigor na data de publicação e não depende de regulamentação adicional.",
+  "gerado_em": "2026-12-08T02:31:05Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

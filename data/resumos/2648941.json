@@ -1,0 +1,50 @@
+{
+ "id": 2648941,
+ "titulo": "Permite reter a restituição do Imposto de Renda de quem deve pensão alimentícia",
+ "tldr": [
+  "O juiz pode mandar a Receita Federal segurar a restituição do IR de quem deve pensão e depositá-la no processo, até o valor da dívida. A pensão passa à frente das dívidas com a Receita.",
+  "Devedores de pensão alimentícia com restituição a receber, quem recebe a pensão, juízes e a Receita Federal.",
+  "Tramita junto com o PL 2811/2026 e foi recebida pela Comissão de Previdência, Assistência Social, Infância, Adolescência e Família em 07/12/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-08T18:13:30Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2648941",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3186211",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.105, de 2015",
+  "Lei nº 9.430, de 1996"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "ea8473d1e2c4b6c2",
+ "hash_tramitacao": "f723f89e4fc83913",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A pensão alimentícia é o valor que a Justiça manda alguém pagar para o sustento de outra pessoa, como um filho. Quando não é paga, cobra-se em processo judicial.",
+  "na_pratica": [
+   "O juiz, a pedido do credor, do Ministério Público ou da Defensoria, inclui o devedor em cadastro da Receita Federal.",
+   "A Receita retém a restituição até o valor da dívida, deposita em conta do processo e devolve o que sobrar.",
+   "O devedor é avisado e tem 5 dias úteis para provar que pagou ou contestar o valor.",
+   "Sem contestação, o juiz libera o dinheiro ao credor em até 5 dias úteis."
+  ],
+  "hoje": "Antes de pagar restituição, a Receita verifica se o contribuinte tem dívidas federais e usa o valor para quitá-las.",
+  "segundo_o_autor": "Segundo a justificação, muitos devedores sem emprego formal escapam do desconto em folha, e o peso recai sobre as mães. O texto usa a restituição, valor que o governo conhece, para pagar a pensão. O autor afirma que a medida não gera custo novo e aproveita sistemas existentes.",
+  "depende_de": "Entra em vigor 180 dias após publicada; o Poder Executivo e o Conselho Nacional de Justiça devem regulamentar a troca de informações.",
+  "gerado_em": "2026-12-08T18:13:30Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

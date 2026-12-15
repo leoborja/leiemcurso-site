@@ -1,0 +1,49 @@
+{
+ "id": 2340746,
+ "titulo": "Permite que empresas troquem parte do seguro de acidente de trabalho por plano privado",
+ "tldr": [
+  "Empresas, produtores rurais e empregadores domésticos que contratarem cobertura privada para benefícios por acidente de trabalho ficam isentos da parte da contribuição previdenciária destinada a esse risco.",
+  "Empresas, produtores rurais, segurados especiais e empregadores domésticos que pagam a contribuição ao SAT, e seus empregados.",
+  "Aguarda recebimento de parecer na Comissão de Trabalho da Câmara dos Deputados desde 04/04/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T04:56:39Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2340746",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2220252",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 8.212, de 1991"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "506fede0ac40db14",
+ "hash_tramitacao": "f6d1bc3954078c11",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Hoje, empresas pagam uma contribuição (SAT) de 1% a 3% sobre a folha de pagamento para financiar, pelo INSS, benefícios de acidente de trabalho.",
+  "na_pratica": [
+   "Empresas que contratarem seguro privado para pagar benefícios por acidente de trabalho ficam isentas da alíquota do SAT.",
+   "Produtores rurais e empregadores domésticos têm a mesma isenção se contratarem cobertura equivalente.",
+   "O trabalhador mantém direito a todos os benefícios do INSS se a seguradora contratada recusar indevidamente o pagamento.",
+   "O Conselho Nacional de Seguros Privados fixa as normas para a oferta desses seguros pelas seguradoras privadas."
+  ],
+  "hoje": "Hoje a contribuição ao SAT, de 1% a 3% da folha, financia pelo INSS o pagamento dos benefícios por acidente de trabalho, sem alternativa de substituição por seguro privado.",
+  "segundo_o_autor": "Segundo a justificação, a Constituição já prevê desde 2019 que benefícios não programados podem ser atendidos concorrentemente pelo INSS e pelo setor privado, mas falta lei complementar para isso. O autor afirma que o projeto desonera quem contratar seguro privado equivalente ao SAT, mantendo separada a parcela que financia a aposentadoria especial. Ele cita que a arrecadação do SAT entre 2015 e 2021 oscilou entre R$ 21,2 e R$ 23,1 bilhões.",
+  "depende_de": "Entra em vigor na data de publicação; o Ministério do Trabalho e Previdência deve editar regulamento para normatizar a oferta pelas seguradoras privadas.",
+  "gerado_em": "2026-12-08T04:56:39Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

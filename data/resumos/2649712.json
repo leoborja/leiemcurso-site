@@ -1,0 +1,48 @@
+{
+ "id": 2649712,
+ "titulo": "Permite que bolsas e entidades de autorregulação recebam dados sigilosos de clientes do mercado financeiro",
+ "tldr": [
+  "O repasse de dados de operações de clientes às entidades que fiscalizam o mercado de ações deixa de ser quebra de sigilo, e quem recebe passa a responder por vazamento ou uso indevido.",
+  "Corretoras, bolsas de valores, entidades de autorregulação ligadas à CVM e investidores cujos dados são compartilhados.",
+  "Apresentado na Câmara em 03/11/2026; aguarda despacho do presidente da Câmara. Será votado pelo Plenário."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T01:46:17Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2649712",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3187978",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei Complementar nº 105, de 2001"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "5fc97bafd30141ff",
+ "hash_tramitacao": "3ed9072b5a44cae8",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A lei do sigilo bancário obriga bancos, corretoras e bolsas a manter em segredo as operações de clientes e lista exceções, como trocas de dados cadastrais entre instituições.",
+  "na_pratica": [
+   "Instituições financeiras passam a poder repassar informações a entidades de autorregulação do mercado de valores sem violar o sigilo, para fins de fiscalização ligados à lei da CVM.",
+   "Administradoras de mercado e autorreguladoras que recebem os dados ficam com o mesmo dever de sigilo das instituições financeiras.",
+   "Quem vazar, usar mal ou desviar os dados responde nas esferas civil, penal e administrativa."
+  ],
+  "hoje": "A lei lista exceções ao sigilo, como troca de dados cadastrais entre instituições e informações a cadastros de crédito, mas não inclui o envio a entidades de autorregulação.",
+  "segundo_o_autor": "Segundo a justificação, com novas bolsas concorrendo no país, é preciso checar se as corretoras executam as ordens dos clientes da melhor forma. O autor afirma que a lei atual impede cruzar dados entre plataformas e sobrecarrega a CVM. Segundo ele, exigir o mesmo sigilo de quem recebe os dados reduz o risco à privacidade.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-15T01:46:17Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

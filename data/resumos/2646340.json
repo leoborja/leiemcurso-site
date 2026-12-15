@@ -1,0 +1,48 @@
+{
+ "id": 2646340,
+ "titulo": "Obriga bancos a detectar transações suspeitas e a ressarcir clientes vítimas de golpe quando houver falha",
+ "tldr": [
+  "Bancos terão de identificar e confirmar operações fora do padrão do cliente, oferecer canal fácil de contestação e devolver o valor integral se falharem na segurança. Idosos têm prioridade na análise.",
+  "Clientes de bancos e instituições de pagamento, em especial pessoas idosas, e as próprias instituições. O Banco Central fará a regulamentação.",
+  "Recebido pela Comissão de Defesa do Consumidor da Câmara em 27/11/2026. Aguarda a escolha de relator."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T18:47:39Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2646340",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3179628",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.078, de 1990",
+  "Lei nº 10.741, de 2003"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "e16fb351ccbb5fa1",
+ "hash_tramitacao": "fc76262872f45e27",
+ "tentativa": 2,
+ "entenda": {
+  "contexto": "O Código de Defesa do Consumidor define a responsabilidade das empresas por falhas em seus serviços. O Estatuto da Pessoa Idosa garante direitos a quem tem 60 anos ou mais.",
+  "na_pratica": [
+   "Bancos e instituições de pagamento devem identificar operações suspeitas ou fora do padrão do cliente, como valor alto perto do saldo ou envio a quem nunca recebeu dele.",
+   "Diante de operação suspeita, a instituição deve confirmar a identidade e a vontade do cliente e pode segurar a operação pelo tempo necessário a essa confirmação.",
+   "O cliente deve ter canal simples para contestar ou bloquear operações; avisada de fraude, a instituição deve bloquear, rastrear e tentar recuperar o dinheiro na hora.",
+   "A instituição devolve todo o valor se a fraude for comprovada e falha de segurança dela contribuiu, inclusive no golpe da falsa central; contestação de idosos tem prioridade."
+  ],
+  "hoje": "O fornecedor já responde pelos danos de serviços com defeito, mesmo sem culpa, mas fica livre se provar que a culpa foi só do consumidor ou de outra pessoa. A lei não detalha deveres de segurança contra fraudes.",
+  "segundo_o_autor": "Segundo a justificação, a digitalização dos bancos facilitou golpes como o da falsa central, em que criminosos se passam por funcionários do banco. O autor afirma que os idosos são alvos frequentes. Segundo ele, o projeto usa a tecnologia dos próprios bancos para barrar operações estranhas e garante a devolução do dinheiro quando houver falha de segurança, sem limitar a autonomia do idoso.",
+  "depende_de": "Entra em vigor 90 dias depois de publicada, e o Banco Central deve regulamentar os critérios e procedimentos.",
+  "gerado_em": "2026-12-04T18:50:53Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

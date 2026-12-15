@@ -1,0 +1,48 @@
+{
+ "id": 996907,
+ "titulo": "Determina que piso salarial regional prevaleça sobre acordo coletivo quando for mais alto",
+ "tldr": [
+  "Quando o piso salarial fixado por lei estadual for maior do que o valor definido em convenção ou acordo coletivo de trabalho, passaria a prevalecer o piso estadual.",
+  "Trabalhadores e empresas de estados que tenham instituído piso salarial regional, e sindicatos que negociam convenções e acordos coletivos.",
+  "Está pronta para pauta na Comissão de Trabalho da Câmara, com parecer da relatoria pela aprovação; requerimentos de retirada de pauta foram aprovados em 06/05/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:31:05Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=996907",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1309010",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei Complementar nº 103, de 2000",
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "a7dfa3b918f05445",
+ "hash_tramitacao": "93bea7685afbf7b0",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Lei Complementar nº 103/2000 permite que estados e o Distrito Federal fixem, por lei própria, um piso salarial regional para categorias que não têm piso definido em lei federal, convenção ou acordo coletivo.",
+  "na_pratica": [
+   "O piso salarial fixado por lei estadual passa a prevalecer sobre convenção ou acordo coletivo de trabalho, quando o piso regional for superior.",
+   "Trabalhadores cobertos por acordo ou convenção coletiva com piso inferior ao piso estadual passam a ter direito ao valor do piso regional."
+  ],
+  "hoje": "Hoje a lei do piso regional só vale para empregados sem piso definido em lei federal, convenção ou acordo coletivo; quando há convenção ou acordo coletivo, ele prevalece mesmo com valor menor que o piso estadual.",
+  "segundo_o_autor": "Segundo a justificação, hoje coexistem pisos salariais diferentes para a mesma categoria numa mesma região, prevalecendo muitas vezes o valor negociado, mesmo quando inferior ao piso fixado por lei estadual. O autor afirma que isso contraria o princípio de aplicar ao trabalhador a norma mais favorável e esvazia o próprio conceito de piso salarial. Ele cita que, nos estados do Rio de Janeiro e Rio Grande do Sul, a instituição do piso regional desde 2001 não aumentou a informalidade e melhorou o poder aquisitivo das categorias menos organizadas.",
+  "depende_de": "O texto entra em vigor na data de sua publicação.",
+  "gerado_em": "2026-12-08T02:31:05Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

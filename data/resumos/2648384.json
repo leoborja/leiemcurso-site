@@ -1,0 +1,48 @@
+{
+ "id": 2648384,
+ "titulo": "Muda a eleição de deputados e vereadores para um sistema misto, com metade das vagas para os mais votados",
+ "tldr": [
+  "Metade das cadeiras iria aos candidatos mais votados; o resto seria dividido pelos votos das legendas e preenchido por listas ordenadas por elas, com uma candidatura de sexo diferente a cada três posições.",
+  "Candidatos, legendas e eleitores nas eleições para deputado federal, estadual, distrital e vereador.",
+  "Retirado a pedido do autor em 28/10/2026. O último andamento, de 19/11/2026, encaminhou o texto à publicação."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T19:17:40Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2648384",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3184985",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.504, de 1997",
+  "Lei nº 4.737, de 1965"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "7e36bdb65558d75b",
+ "hash_tramitacao": "b9e590a66021ad25",
+ "tentativa": 2,
+ "entenda": {
+  "contexto": "Deputados federais, estaduais, distritais e vereadores são eleitos hoje pelo sistema proporcional, em que as vagas são divididas entre as legendas conforme os votos recebidos.",
+  "na_pratica": [
+   "Metade das cadeiras de cada Estado, Distrito Federal ou município passa a ir para os candidatos mais votados, qualquer que seja a legenda.",
+   "A outra metade é dividida entre as legendas pelos votos dados a elas e a seus candidatos, descontados os votos de quem já se elegeu entre os mais votados.",
+   "Cada legenda passa a registrar uma lista ordenada de candidatos, com uma candidatura de sexo diferente a cada três posições seguidas; as vagas seguem essa ordem.",
+   "Suplentes passam a ser os não eleitos da lista, na ordem definida, e quem se desfiliar perde o direito à suplência."
+  ],
+  "hoje": "Hoje cada legenda registra candidatos até o número de vagas mais 1, sem lista ordenada, com no mínimo 30% e no máximo 70% de candidaturas de cada sexo.",
+  "segundo_o_autor": "Segundo a justificação, no sistema atual a votação muito alta de um só candidato altera de forma desproporcional a bancada de uma legenda e dificulta o foco em programas. O autor afirma que garantir a eleição dos mais votados e distribuir o restante pelos votos da legenda, descontados os dos já eleitos, valoriza o voto na legenda. Ele sustenta que a alternância a cada três posições torna efetiva a cota mínima de 30% por sexo.",
+  "depende_de": "Entra em vigor na publicação, mas não vale para eleições realizadas até um ano depois; o autor retirou o projeto, que foi arquivado.",
+  "gerado_em": "2026-12-04T19:20:22Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

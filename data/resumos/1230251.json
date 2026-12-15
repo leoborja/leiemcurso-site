@@ -1,0 +1,48 @@
+{
+ "id": 1230251,
+ "titulo": "Obriga a criação de um sistema nacional de monitoramento e alerta de desastres naturais",
+ "tldr": [
+  "O sistema de informações sobre desastres, que hoje a lei apenas autoriza a criar, passa a ser obrigatório, com rede de coleta de dados meteorológicos, hidrológicos e geológicos mantida pela União junto com estados e municípios, e com dados abertos ao público.",
+  "União, estados, municípios e o Distrito Federal, por meio dos órgãos de defesa civil.",
+  "Aguarda apreciação do Senado desde 29/04/2025, após aprovação da redação final na Comissão de Constituição e Justiça e de Cidadania em 18/06/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T01:20:27Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=1230251",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1330794",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 12.608, de 2012"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "3f799a3092dee0ea",
+ "hash_tramitacao": "ee3ab766d112a6ca",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Política Nacional de Proteção e Defesa Civil organiza como a União, estados e municípios agem antes, durante e depois de desastres como enchentes e deslizamentos.",
+  "na_pratica": [
+   "A União fica obrigada a implantar, junto com estados e municípios, uma rede de coleta de dados meteorológicos, hidrológicos e geológicos capaz de emitir alertas antecipados de desastres.",
+   "O sistema de informações sobre desastres passa a reunir, no mínimo, dados de monitoramento, áreas de risco, impactos de desastres ocorridos, planos de contingência municipais e municípios em situação de emergência.",
+   "Qualquer cidadão passa a poder acessar os dados desse sistema, em qualquer momento."
+  ],
+  "hoje": "Hoje a lei apenas autoriza a criação de um sistema de informações de monitoramento de desastres, sem obrigar sua implantação nem detalhar quais dados ele deve reunir.",
+  "segundo_o_autor": "Segundo a justificação, a lei atual apenas autoriza, mas não institui de fato, o sistema de monitoramento de desastres, e o monitoramento meteorológico, hidrológico e geológico é um dos principais instrumentos de prevenção. O autor afirma que isso ficou evidente após um tornado em Santa Catarina em 2015, quando o único radar meteorológico do estado estava quebrado e a defesa civil não pôde emitir alerta. Ele cita que o evento afetou cerca de 50 mil pessoas, com mortes, hospitalizações e desabrigados.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-08T01:20:27Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

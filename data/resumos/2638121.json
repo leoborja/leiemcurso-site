@@ -1,0 +1,48 @@
+{
+ "id": 2638121,
+ "titulo": "Cria cadastro nacional que cruza dados de benefícios sociais para revisar pagamentos e achar fraudes",
+ "tldr": [
+  "Bases do CadÚnico, INSS, Receita e de estados e municípios passam a ser integradas pelo CPF, com revisão periódica de benefícios como o BPC e bloqueio automático de pagamentos suspeitos, com direito de defesa.",
+  "Quem recebe benefícios sociais ou deduções, como o BPC, e órgãos federais, estaduais e municipais que gerenciam esses dados.",
+  "Tramita junto com o PL 1803/2026 (apensado) na Comissão de Trabalho da Câmara desde 10/11/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T19:41:19Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2638121",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3159006",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 13.709, de 2018",
+  "Lei nº 8.213, de 1991"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "d40aa0d33adcbd33",
+ "hash_tramitacao": "5a5978cb8075453c",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "Benefícios sociais como o BPC, pago pelo INSS a idosos e pessoas com deficiência de baixa renda, dependem de cadastros como o CadÚnico, mantidos por órgãos diferentes da União, estados e municípios.",
+  "na_pratica": [
+   "Órgãos federais, estaduais e municipais que administram benefícios, renda, tributos ou cadastros sociais passam a ter de integrar seus dados a um cadastro nacional único, usando o CPF.",
+   "Benefícios não contributivos, como o BPC, passam por revisão periódica de elegibilidade, com cruzamento automático de dados para achar pagamentos duplicados, indevidos ou fraudes.",
+   "Um comitê gestor nacional deve ser instalado em até 60 dias; órgãos federais têm 12 meses e estados e municípios 24 meses, após o regulamento, para se integrar.",
+   "O tratamento dos dados deve seguir a Lei Geral de Proteção de Dados, com garantia de defesa ao beneficiário antes de bloqueios ou cancelamentos."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, as bases de benefícios são fragmentadas, o que dificulta detectar fraudes e pagamentos indevidos. O autor afirma que o cadastro cria a integração com salvaguardas, como análise humana obrigatória antes de cancelar benefício e prazo mínimo de 30 dias para defesa. Ele cita auditoria do TCU que estimou que 6,3% dos beneficiários do BPC não atendem aos critérios.",
+  "depende_de": "Depende de regulamentação pelo Poder Executivo em até 180 dias; as despesas virão de dotação específica no orçamento e de programas de modernização administrativa.",
+  "gerado_em": "2026-12-04T19:44:46Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

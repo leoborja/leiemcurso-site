@@ -1,0 +1,47 @@
+{
+ "id": 2380438,
+ "titulo": "Obriga municípios a monitorar áreas de risco e emitir alertas de desastres, e cria deveres para empresas",
+ "tldr": [
+  "Municípios passam a monitorar em tempo real, com União e estados, áreas de risco alto e muito alto e emitir alertas por sirene e celular. Empreendimentos com risco de desastre precisam de plano de contingência para obter licença.",
+  "União, estados, municípios, empresas com atividades de risco e moradores de áreas de risco.",
+  "Virou a Lei 14.750 em 12/12/2023, com vetos parciais. O Congresso derrubou parte dos vetos em 09/05/2024, e os trechos foram promulgados."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T00:16:27Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2380438",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2314169",
+ "inteiro_teor": "cortado",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/L14750.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "c0187ab6afc44813",
+ "hash_tramitacao": "8b9899b0a45f32d8",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A política de proteção e defesa civil reúne União, estados e municípios em ações de prevenção e resposta a desastres. Um fundo federal de calamidades financia essas ações.",
+  "na_pratica": [
+   "O Plano Nacional de Proteção e Defesa Civil deve ser criado em até 18 meses e atualizado a cada 3 anos.",
+   "Empresas com risco de desastre devem ter plano de contingência e cadastro da população vizinha, e realocar escolas e hospitais de áreas de risco.",
+   "Fica proibida a permanência de escolas e hospitais em área de risco de desastre.",
+   "A União repassa dinheiro extra do SUS a locais em calamidade ou situação de emergência para atender a saúde física e mental dos atingidos."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, desastres como os de Petrópolis mostram que muitas pessoas vivem em áreas de risco, e o plano nacional de defesa civil nunca foi feito. O texto fixa prazos para os planos e dá aos municípios o dever de monitorar riscos e emitir alertas. O autor cita estudo que estima prejuízo de R$ 330 bilhões entre 1995 e 2019.",
+  "depende_de": "Entra em vigor na data da publicação; monitoramento e alertas podem ser pagos com o fundo federal de calamidades.",
+  "gerado_em": "2026-12-15T00:16:27Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

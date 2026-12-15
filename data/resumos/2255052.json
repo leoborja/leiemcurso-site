@@ -1,0 +1,47 @@
+{
+ "id": 2255052,
+ "titulo": "Permite que farmácias organizadas como empresa paguem menos impostos sobre serviços de saúde",
+ "tldr": [
+  "Inclui farmácias organizadas como sociedade empresária e sujeitas à Anvisa entre as atividades com base de cálculo reduzida de imposto de renda e contribuição social no lucro presumido.",
+  "Farmácias organizadas como sociedade empresária e sujeitas às normas da Anvisa.",
+  "Aguarda designação de relator na Comissão de Finanças e Tributação; último andamento em 20/03/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:46:51Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2255052",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1903222",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.249, de 1995"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "4334599fd81b954c",
+ "hash_tramitacao": "bda39ce1a3df84b7",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "No lucro presumido, o imposto de renda e a contribuição social das empresas são calculados sobre uma porcentagem da receita, que varia conforme a atividade; serviços em geral usam uma base maior que serviços de saúde.",
+  "na_pratica": [
+   "Farmácias organizadas como sociedade empresária, sujeitas às normas da Anvisa, passam a calcular imposto de renda e contribuição social pela base menor usada em serviços de saúde.",
+   "Isso reduz a base de cálculo do lucro presumido sobre a receita de prestação de serviços dessas farmácias."
+  ],
+  "hoje": "Hoje a lei usa base de 32% da receita para serviços em geral, exceto serviços hospitalares e outros listados, que usam base de 8%; farmácias prestando serviços não estão entre as exceções.",
+  "segundo_o_autor": "Segundo a justificação, o autor afirma que a lei já reconhece a relevância dos serviços de saúde sujeitos à Anvisa, mas não inclui as farmácias nessa lista. Ele argumenta que as farmácias tiveram papel central na pandemia, com testes e vacinação, e defende que a mudança não representa renúncia fiscal, pois trata de fatos geradores hoje inexistentes para o fisco.",
+  "depende_de": "O texto diz que entra em vigor na data de sua publicação, sem outra condição.",
+  "gerado_em": "2026-12-08T02:46:50Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

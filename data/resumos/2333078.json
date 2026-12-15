@@ -1,0 +1,49 @@
+{
+ "id": 2333078,
+ "titulo": "Proíbe empresas públicas de basear preço de bens essenciais na política internacional de preços",
+ "tldr": [
+  "Empresas públicas que produzem e vendem bens e serviços classificados por lei como essenciais (combustíveis, energia elétrica, comunicações e transporte coletivo) não poderão fixar seus preços no mercado interno com base na política internacional de preços.",
+  "Empresas públicas que produzem e comercializam combustíveis, energia elétrica, comunicações ou transporte coletivo.",
+  "Aguarda parecer na Comissão de Indústria, Comércio e Serviços da Câmara desde 03/06/2026, após parecer pela rejeição aprovado na Comissão de Desenvolvimento Econômico em 03/12/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:21:58Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2333078",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2200161",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei Complementar nº 194, de 2022",
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "ade11c0bdf404e06",
+ "hash_tramitacao": "ffb4d61c70597abd",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Uma lei complementar já classifica combustíveis, energia elétrica, comunicações e transporte coletivo como bens e serviços essenciais para fins de cobrança de ICMS; o projeto usa essa mesma lista para limitar como empresas públicas fixam preços desses itens.",
+  "na_pratica": [
+   "Empresas públicas que produzem e vendem bens classificados por lei como essenciais não podem usar a política internacional de preços como base para a venda no mercado interno.",
+   "A importação, exportação e venda de petróleo e seus derivados básicos devem priorizar a distribuição à população a preços acessíveis.",
+   "O texto não define multa ou outra sanção para o descumprimento dessa regra."
+  ],
+  "hoje": "Hoje a lei complementar classifica combustíveis, gás natural, energia elétrica, comunicações e transporte coletivo como bens essenciais só para fins de cobrança de ICMS, sem tratar de política de preços de empresas públicas.",
+  "segundo_o_autor": "Segundo a justificação, a Petrobras estaria priorizando lucro para os acionistas em detrimento de preços acessíveis à população, com margem de lucro que o autor afirma superar a de petrolíferas concorrentes de outros países. Ele cita levantamento segundo o qual a empresa gerou R$ 1,4 trilhão em impostos e dividendos ao governo nos últimos dez anos. O autor argumenta que, por ser estatal com participação do governo em seu capital, a empresa deveria priorizar o papel social de preços acessíveis.",
+  "depende_de": "O texto entra em vigor na data de publicação e não indica necessidade de regulamentação adicional.",
+  "gerado_em": "2026-12-08T02:21:58Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

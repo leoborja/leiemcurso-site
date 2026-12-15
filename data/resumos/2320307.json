@@ -1,0 +1,48 @@
+{
+ "id": 2320307,
+ "titulo": "Limita a 5 anos a soma dos mandatos de diretor e presidente em agências reguladoras",
+ "tldr": [
+  "Cria regra dizendo que quem já foi diretor de uma agência reguladora e depois se torna presidente não pode, somando os dois períodos, ficar mais de 5 anos no cargo, e impede recondução nesse caso.",
+  "Diretores e presidentes de agências reguladoras federais, como Anatel, Aneel e Anvisa.",
+  "Aguarda designação de relator na Comissão de Constituição e Justiça e de Cidadania da Câmara desde 07/04/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:38:37Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2320307",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2160172",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.848, de 2019"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "08a68613c46d5924",
+ "hash_tramitacao": "e5eafd25b4045fa6",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "As agências reguladoras são autarquias federais, como Anatel e Aneel, dirigidas por um colegiado cujos membros são nomeados pelo presidente da República e aprovados pelo Senado, com mandato fixo e sem subordinação hierárquica.",
+  "na_pratica": [
+   "Quem exerce o cargo de diretor e depois é nomeado presidente da mesma agência não pode somar mais de 5 anos entre os dois cargos.",
+   "Fica proibida a recondução de quem já exerceu mandato de diretor e assumiu a presidência.",
+   "O texto deixa de considerar diretor e presidente como cargos de natureza jurídica distinta, tratando o mandato como único."
+  ],
+  "hoje": "A lei hoje define mandato de 5 anos para os membros da diretoria colegiada das agências, mas não trata explicitamente da soma de mandatos de diretor e presidente exercidos pela mesma pessoa.",
+  "segundo_o_autor": "Segundo a justificação, houve um caso em que a indicação de um conselheiro para presidente de agência foi refeita para lhe conceder um novo mandato de 5 anos, ignorando o tempo já cumprido como diretor. O autor afirma que isso contraria a lei, citando acórdão do Tribunal de Contas da União que concluiu pela ilegalidade da prática. Ele sustenta que a soma dos mandatos não pode superar 5 anos, independentemente do cargo exercido.",
+  "depende_de": "O texto diz que entra em vigor na data de publicação, sem outras condições.",
+  "gerado_em": "2026-12-08T02:38:37Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

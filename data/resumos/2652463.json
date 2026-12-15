@@ -1,0 +1,40 @@
+{
+ "id": 2652463,
+ "titulo": "Registra proposição de teste de comissão sem conteúdo informado",
+ "tldr": [
+  "A ementa diz apenas \"Teste de Comissão\". O texto não está disponível, e não é possível dizer o que mudaria.",
+  "O texto não especifica quem é atingido",
+  "Apresentada em 10/11/2026 em órgão de teste. Aparece como aguardando deliberação."
+ ],
+ "fontes": [
+  "ementa",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T19:41:19Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2652463",
+ "url_inteiro_teor": null,
+ "inteiro_teor": "indisponivel",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "e7117a166a38c2ff",
+ "hash_tramitacao": "f520d2f479bbe36f",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "",
+  "na_pratica": [
+   "A ementa diz apenas \"Teste de Comissão\" e não descreve nenhuma regra.",
+   "O texto completo não está disponível, então não é possível dizer quem seria afetado."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "",
+  "depende_de": "",
+  "gerado_em": "2026-12-04T19:44:46Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

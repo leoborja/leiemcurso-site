@@ -1,0 +1,50 @@
+{
+ "id": 2654169,
+ "titulo": "Obriga contas e sistemas de pagamento do SUS a adotar regras mínimas contra golpes e invasões",
+ "tldr": [
+  "Fundos de saúde passam a exigir verificação em duas etapas, dupla aprovação de transferências acima de um limite e registros de acesso. Bancos devem vigiar movimentações suspeitas.",
+  "Fundos de saúde da União, estados e municípios, entidades que movimentam dinheiro do SUS e bancos que mantêm essas contas.",
+  "Aguarda a escolha de relator na Comissão de Saúde da Câmara, que recebeu o texto em 07/12/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-08T18:02:01Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2654169",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3196498",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.709, de 2018",
+  "Lei nº 13.506, de 2017"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "6dd967182d543fcb",
+ "hash_tramitacao": "8f7fe4ed789b8fd3",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Os fundos de saúde são contas da União, dos estados e dos municípios por onde passa o dinheiro do SUS usado para pagar servidores, fornecedores e serviços.",
+  "na_pratica": [
+   "Os gestores dos fundos devem usar verificação em duas etapas (ou método equivalente), separar quem cadastra, autoriza e confere pagamentos, guardar registros por 5 anos e treinar a equipe contra golpes.",
+   "Transferências acima de um limite e mudança de dados de quem recebe passam a exigir aprovação de 2 agentes diferentes.",
+   "Bancos devem monitorar movimentações fora do padrão e pedir confirmação extra antes de pagar a um beneficiário novo; quem descumprir responde às punições do Banco Central.",
+   "O gestor que sofrer desvio deve avisar banco, polícia, Ministério Público e conselho de saúde em até 24 horas."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, ataques hackers desviaram dinheiro de fundos municipais de saúde, e muitas contas não têm controles mínimos de segurança. O autor cita que mais de R$ 1 milhão teria sido desviado do fundo de São João dos Patos (MA). Ele afirma que regras mínimas e apoio técnico da União aos municípios menores reduzem o risco, sem criar órgão novo.",
+  "depende_de": "Entra em vigor 180 dias após a publicação; o Poder Executivo deve regulamentar o limite de valor, o prazo de aviso dos bancos e quais entes são de menor porte.",
+  "gerado_em": "2026-12-08T18:02:01Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

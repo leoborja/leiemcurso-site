@@ -1,0 +1,48 @@
+{
+ "id": 2352292,
+ "titulo": "Muda regras para quem produz a própria energia, como em painéis solares, e troca créditos com a distribuidora",
+ "tldr": [
+  "Proíbe a distribuidora de recusar pedidos de ligação por falta de documentos e dá 30 dias para corrigir. Muda cobranças mínimas e tarifas de uso da rede, amplia prazos para usinas começarem a funcionar e permite usinas solares flutuantes.",
+  "Pessoas e empresas que geram a própria energia, como em painéis solares, e as distribuidoras de energia elétrica.",
+  "Tramita junto com o PL 1113/2023. Em 10/05/2023 o Plenário da Câmara aprovou, por 330 votos a 43, que o projeto tramite com prioridade."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T21:02:57Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2352292",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2246677",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 14.300, de 2022",
+  "Lei nº 11.478, de 2007"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "4678237e8d23d049",
+ "hash_tramitacao": "e98e527cc340fc01",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "A micro e a minigeração distribuída são pequenas usinas, como painéis solares, instaladas por consumidores. A energia que sobra vai para a rede da distribuidora e vira crédito para abater a conta de luz, no chamado Sistema de Compensação de Energia Elétrica.",
+  "na_pratica": [
+   "As distribuidoras de energia ficam proibidas de recusar pedidos de conexão por erro formal ou falta de documentos; devem avisar o consumidor, que tem 30 dias para corrigir.",
+   "Consumidores que geram energia passam a poder pedir mudança na divisão dos créditos entre seus imóveis, e a distribuidora tem 30 dias para fazer a mudança.",
+   "Quem gera e consome abaixo do mínimo cobrado na conta paga só esse valor mínimo; para microgeradores de até 1.200 watts, o mínimo cai pelo menos 50%.",
+   "Pequenos geradores (microgeração) deixam de pagar custo de transporte pela energia que mandam para a rede, e minigeradores passam a pagar a tarifa das usinas ao injetar energia."
+  ],
+  "hoje": "Pela lei em vigor, diante de erro formal ou falta de documentos, a distribuidora notifica o consumidor para corrigir em 30 dias, sem proibição expressa de recusar o pedido.",
+  "segundo_o_autor": "Segundo a justificação, as mudanças servem para consolidar e facilitar a interpretação da lei de 2022 sobre micro e minigeração. O autor afirma que mantém os objetivos daquela lei, que, segundo ele, foi amplamente debatida e aprovada por acordo na Câmara.",
+  "depende_de": "Entra em vigor na publicação; a Aneel deve definir critérios para identificar usinas divididas em partes menores só para caber nos limites da lei.",
+  "gerado_em": "2026-12-04T21:04:12Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

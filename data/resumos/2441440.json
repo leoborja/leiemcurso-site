@@ -1,0 +1,48 @@
+{
+ "id": 2441440,
+ "titulo": "Limita compensação de créditos de PIS/Cofins e cria regras para empresas usarem benefícios fiscais",
+ "tldr": [
+  "Empresas com benefício fiscal passam a declarar à Receita o que usam, sob pena de multa. Créditos de PIS/Cofins só podem abater essas mesmas contribuições. Municípios e o DF podem julgar processos do imposto sobre terra rural (ITR).",
+  "Empresas que têm benefícios fiscais ou créditos de PIS/Cofins, além de municípios e do Distrito Federal com convênio do ITR.",
+  "Perdeu a validade em 01/10/2024 sem ser votada pelo Congresso. Em 03/12/2024 a Câmara recebeu o aviso do fim do prazo para o decreto legislativo que regula os efeitos dela."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T20:53:46Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2441440",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2438706",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 9.069, de 1995",
+  "Lei nº 10.522, de 2002"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "51cbbdd06b7b3451",
+ "hash_tramitacao": "68d9483e18852b09",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "Benefícios fiscais são isenções e reduções de tributos federais dadas a empresas. O PIS/Pasep e a Cofins são contribuições federais cobradas sobre a receita das empresas e administradas pela Receita Federal.",
+  "na_pratica": [
+   "Empresas com benefícios fiscais passariam a informar à Receita, em declaração eletrônica, quais benefícios usam e o valor deles.",
+   "Quem não entregasse ou atrasasse a declaração pagaria por mês de 0,5% a 1,5% da receita bruta, até 30% dos benefícios. Dado errado ou omitido: multa de 3%, mínimo R$ 500,00.",
+   "Para usar os benefícios, a empresa precisaria estar em dia com tributos federais e FGTS, não ter punição por improbidade ou crime ambiental e aderir à caixa postal da Receita.",
+   "Desde 4 de junho de 2024, créditos de PIS/Cofins só abateriam dívidas dessas contribuições, e acabaria a devolução em dinheiro de alguns créditos presumidos."
+  ],
+  "hoje": "Hoje, para receber benefício fiscal federal, a empresa ou pessoa precisa comprovar que está em dia com os tributos federais, e o órgão público deve consultar antes o cadastro federal de devedores.",
+  "segundo_o_autor": "Segundo a exposição de motivos, os benefícios tributários federais cresceram muito nas últimas duas décadas e a Receita é cobrada pela sociedade e pelos órgãos de controle sobre seus resultados. O governo afirma que a declaração e as exigências permitem excluir quem não cumpre as regras e ajudam a cumprir a meta constitucional de reduzir esses benefícios. Ele cita que o total foi estimado em R$ 523 bilhões de reais no orçamento de 2024.",
+  "depende_de": "A Receita Federal definiria quais benefícios informar e os prazos da declaração; o julgamento do ITR pelos municípios dependeria de convênio. A medida perdeu a validade em outubro de 2024.",
+  "gerado_em": "2026-12-04T20:57:23Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

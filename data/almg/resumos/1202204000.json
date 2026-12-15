@@ -1,0 +1,47 @@
+{
+ "id": 1202204000,
+ "titulo": "Muda regras de cobrança e pagamento dos serviços de cartório em Minas Gerais",
+ "tldr": [
+  "A lei altera valores e regras de cobrança nos cartórios: permite pagar o registro depois da análise do título, reduz valores em registros de crédito rural e limita o ganho de responsáveis interinos.",
+  "Usuários de cartórios, produtores rurais, bancos, advogados e responsáveis por cartórios em Minas Gerais.",
+  "Virou a Lei 24.632, sancionada com veto parcial em 28/12/2023. O Plenário manteve o veto em 02/04/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T01:13:33Z",
+ "revisado": false,
+ "url_fonte": "https://www.almg.gov.br/projetos-de-lei/PL/4000/2022",
+ "url_inteiro_teor": "https://www.almg.gov.br/atividade-parlamentar/projetos-de-lei/texto/?tipo=PL&num=4000&ano=2022",
+ "inteiro_teor": "cortado",
+ "texto_final": "https://www.almg.gov.br/legislacao-mineira/texto/LEI/24632/2023/",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "035c8ef46df2ff42",
+ "hash_tramitacao": "ce122cf27b201cd0",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Emolumentos são as taxas pagas pelos serviços de cartório, como registros e protestos. Parte do valor vai para a taxa de fiscalização do Judiciário, e as tabelas são fixadas em lei estadual.",
+  "na_pratica": [
+   "O usuário pode pagar só a reserva do registro e quitar o restante em cinco dias após o cartório aprovar o título.",
+   "Registros de crédito rural têm desconto de 50%, e de 75% para agricultores familiares do Pronaf.",
+   "O responsável interino por cartório fica limitado a 90,25% do salário de ministro do STF; o excedente vai ao fundo do Judiciário.",
+   "Comunicações de atos de processos judiciais feitas por cartório têm desconto de 20%."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, uma lei federal de 2022 ampliou os atos de cartório cobrados como um ato só após o registro de loteamentos e incorporações. O autor afirma que a lei estadual deveria seguir essa regra. O projeto original previa só essa mudança na cobrança de loteamentos e condomínios.",
+  "depende_de": "Entra em vigor na publicação; a compensação das comunicações com justiça gratuita depende de regulamentação do Tribunal de Justiça.",
+  "gerado_em": "2026-12-15T01:13:33Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

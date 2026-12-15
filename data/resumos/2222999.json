@@ -1,0 +1,49 @@
+{
+ "id": 2222999,
+ "titulo": "Obriga contratos de imóvel na planta a fixar prazo de entrega independente do financiamento",
+ "tldr": [
+  "Contratos de compra de imóvel em construção passam a ter de fixar prazo certo de entrega não vinculado ao financiamento, com indenização em forma de aluguel se o prazo não for cumprido.",
+  "Compradores de imóveis em construção no âmbito do programa Minha Casa, Minha Vida e as construtoras ou vendedoras desses imóveis.",
+  "Aguarda parecer na Comissão de Finanças e Tributação da Câmara desde 02/06/2025, após prazo para emendas encerrado sem emendas apresentadas; já aprovado na Comissão de Desenvolvimento Urbano em 29/04/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:27:48Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2222999",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1814819",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 11.977, de 2009"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "bb98f5a0961389cf",
+ "hash_tramitacao": "0cd761174fbd5da2",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O programa Minha Casa, Minha Vida é o programa federal de habitação que financia a compra de moradias por famílias dentro de faixas de renda definidas em lei.",
+  "na_pratica": [
+   "Contratos de compra de imóvel em construção no programa devem fixar prazo certo de entrega, que não pode depender da liberação do financiamento.",
+   "Se o imóvel não for entregue no prazo contratado (incluindo a tolerância), o comprador tem direito automático a indenização mensal equivalente a um aluguel até receber as chaves.",
+   "Fica proibida a cobrança de juros de obra depois do prazo de entrega ajustado em contrato, incluído o período de tolerância.",
+   "Se o prazo de entrega não for cumprido, a correção do saldo devedor por índice do setor da construção deve ser trocada pelo IPCA, salvo se este for mais desfavorável ao comprador."
+  ],
+  "hoje": "A lei em vigor do programa Minha Casa, Minha Vida não traz regra específica sobre prazo de entrega, indenização por atraso ou índice de correção do saldo devedor nesses contratos.",
+  "segundo_o_autor": "Segundo a justificação, o Superior Tribunal de Justiça fixou em 2019 teses sobre atraso na entrega de imóveis do Minha Casa, Minha Vida, matéria que a autora cita estar presente em mais de oito mil processos em tramitação nos tribunais, segundo dados do CNJ. A autora afirma que a falta de previsão legal específica gera insegurança jurídica e ônus aos beneficiários do programa. Ela argumenta que cabe ao Legislativo transformar em lei os entendimentos já firmados pelo Judiciário, evitando que o comprador precise recorrer à Justiça.",
+  "depende_de": "O texto entra em vigor na data de sua publicação e não depende de regulamentação para passar a valer nos novos contratos.",
+  "gerado_em": "2026-12-08T03:27:48Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

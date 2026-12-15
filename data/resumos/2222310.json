@@ -1,0 +1,51 @@
+{
+ "id": 2222310,
+ "titulo": "Reformula regras do usucapião extrajudicial em cartório",
+ "tldr": [
+  "Reescreve o procedimento de reconhecimento de usucapião em cartório, mudando documentos exigidos, prazos e quem pode assinar a planta do imóvel, entre outras regras.",
+  "Pessoas que buscam reconhecer propriedade de imóvel por usucapião, cartórios de registro de imóveis e tabeliães.",
+  "Aguarda designação de relator na Comissão de Constituição e Justiça da Câmara desde 06/11/2025, tramitando com outras proposições apensadas."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:10:59Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2222310",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1813154",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 10.406, de 2002",
+  "Lei nº 6.015, de 1973",
+  "Lei nº 13.105, de 2015"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "9b6c2bd3de16d2f0",
+ "hash_tramitacao": "7338a72c17539766",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O usucapião extrajudicial é o pedido de reconhecimento de propriedade de um imóvel feito direto em cartório, sem passar por processo judicial.",
+  "na_pratica": [
+   "O pedido de usucapião extrajudicial passa a poder ser feito mesmo sem o imóvel ter registro anterior (origem tabular).",
+   "A planta do imóvel passa a poder ser assinada também por possuidores confinantes, não só por proprietários.",
+   "Imóveis rurais ficam dispensados de comprovar georreferenciamento pelo INCRA no pedido, mas precisam apresentá-lo antes do registro final.",
+   "O oficial de registro deve tentar conciliar divergências entre as partes antes de remeter o caso à Justiça."
+  ],
+  "hoje": "Hoje a lei exige que a planta do imóvel usucapiendo seja assinada pelos titulares de direitos registrados do imóvel e dos confinantes, sem prever a assinatura de possuidores sem título.",
+  "segundo_o_autor": "Segundo a justificação, o autor afirma que a lei atual exige mais requisitos para o usucapião extrajudicial do que para o judicial, o que inviabiliza o procedimento. Ele argumenta que exigir assinatura só de proprietários confinantes, quando muitos imóveis no Brasil não têm registro, torna a norma inaplicável na prática, e defende permitir que possuidores também atestem a posse.",
+  "depende_de": "O texto entra em vigor na data de sua publicação.",
+  "gerado_em": "2026-12-08T03:10:59Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "id": 2190914,
+ "titulo": "Muda a base de cálculo da contribuição do Salário-Educação para a receita bruta das empresas",
+ "tldr": [
+  "A contribuição do Salário-Educação passa a incidir sobre a receita bruta mensal das empresas, em vez da folha de pagamento, com alíquota de 0,3%, excluindo itens como exportações e certos impostos da base.",
+  "Empresas contribuintes do Salário-Educação.",
+  "Aguarda parecer na Comissão de Educação da Câmara, com relatoria designada em 18/05/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:21:58Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2190914",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1707275",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 6.404, de 1976",
+  "Lei nº 9.766, de 1998"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "1b3974e6b658138c",
+ "hash_tramitacao": "263fb278b78ef238",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Salário-Educação é uma contribuição social paga por empresas para financiar a educação básica pública, hoje calculada sobre a folha de pagamento dos empregados.",
+  "na_pratica": [
+   "Empresas passam a pagar o Salário-Educação sobre a receita bruta mensal, com alíquota de 0,3%, em vez de sobre a folha de pagamento.",
+   "Receitas de exportação, de transporte internacional de carga e certos valores de ICMS e IPI ficam fora da base de cálculo da contribuição.",
+   "Fica revogada a regra que dizia que o Salário-Educação não tem caráter remuneratório e não se vincula ao salário do empregado."
+  ],
+  "hoje": "Hoje a contribuição do Salário-Educação incide, à alíquota de 2,5%, sobre o total de remunerações pagas aos empregados segurados, não sobre a receita bruta das empresas.",
+  "segundo_o_autor": "Segundo a justificação, a reforma trabalhista pode aumentar a informalidade, o que reduziria a arrecadação do Salário-Educação se ela continuar ligada à folha de pagamento. O autor defende migrar a base para a receita bruta, repartindo o encargo de forma menos pesada sobre empresas que empregam mais mão de obra. O autor cita que, em 2013, a arrecadação da contribuição totalizou 16,731 bilhões de reais, valor usado para calibrar a alíquota proposta de 0,3% sobre a receita bruta.",
+  "depende_de": "O texto diz que entra em vigor na data de publicação, sem outra condição.",
+  "gerado_em": "2026-12-08T02:21:58Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

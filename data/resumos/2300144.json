@@ -1,0 +1,49 @@
+{
+ "id": 2300144,
+ "titulo": "Limita o número de arbitragens simultâneas de um mesmo árbitro e exige mais transparência",
+ "tldr": [
+  "Árbitros ficam limitados a atuar em até dez arbitragens ao mesmo tempo, têm de informar quantos casos conduzem e as câmaras arbitrais passam a publicar a composição dos tribunais e a sentença final na internet.",
+  "Árbitros, câmaras e instituições arbitrais, e partes envolvidas em processos de arbitragem no Brasil.",
+  "Aguarda parecer na Comissão de Constituição e Justiça e de Cidadania da Câmara desde 29/04/2025, sem emendas apresentadas, após passar por audiências públicas na comissão."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:35:01Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2300144",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2078847",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.307, de 1996"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "cf98d5dca192796a",
+ "hash_tramitacao": "58415063f959c0bc",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A lei de arbitragem permite que pessoas e empresas resolvam disputas fora da Justiça com um árbitro escolhido por elas, mas hoje não limita quantos casos um árbitro pode acumular nem obriga divulgação pública das decisões.",
+  "na_pratica": [
+   "Árbitros não poderão atuar em mais de dez arbitragens ao mesmo tempo, seja como árbitro único, coárbitro ou presidente do tribunal.",
+   "Árbitros devem informar às partes, antes de aceitar o caso e durante todo o processo, em quantas outras arbitragens atuam e qualquer fato que gere dúvida sobre sua imparcialidade.",
+   "Câmaras arbitrais devem publicar na internet a composição do tribunal e o valor da disputa logo que a arbitragem for instituída.",
+   "Após o fim do processo, a câmara arbitral deve publicar a sentença completa na internet, podendo as partes pedir sigilo sobre trechos específicos."
+  ],
+  "hoje": "Hoje a lei exige apenas que o árbitro revele fatos que gerem dúvida justificada sobre sua imparcialidade antes de aceitar o caso, sem limite de quantos processos pode acumular nem obrigação de publicar decisões.",
+  "segundo_o_autor": "Segundo a justificação, o número de arbitragens no Brasil cresceu muito, e é comum um mesmo árbitro atuar em dezenas de casos simultaneamente, o que aumenta o tempo de tramitação e gera mais ações para anular decisões. A autora afirma que limitar a quantidade de casos por árbitro e ampliar o dever de revelação garante mais disponibilidade e segurança jurídica. Ela argumenta ainda que a publicidade das decisões ajudaria a criar uma jurisprudência arbitral, hoje inexistente, e desestimularia ações anulatórias usadas apenas para questionar o mérito da decisão.",
+  "depende_de": "O texto entra em vigor na data de publicação e não se aplica às arbitragens já em curso.",
+  "gerado_em": "2026-12-08T03:35:01Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

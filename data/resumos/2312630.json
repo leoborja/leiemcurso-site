@@ -1,0 +1,48 @@
+{
+ "id": 2312630,
+ "titulo": "Permite que profissionais liberais se cadastrem como microempreendedores individuais",
+ "tldr": [
+  "Profissionais liberais, como quem presta serviços técnicos ou de nível superior por conta própria, passam a poder se inscrever como MEI, e o limite de faturamento do MEI passa a ser corrigido todo ano pela inflação.",
+  "Profissionais liberais de nível técnico ou superior e microempreendedores individuais já cadastrados.",
+  "Tramita em conjunto com outro projeto de lei complementar na Câmara dos Deputados, sob regime de urgência, com último andamento em 29/04/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T01:38:19Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2312630",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2125476",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei Complementar nº 123, de 2006"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "7d221633a798698f",
+ "hash_tramitacao": "0114098e54665785",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O MEI é uma categoria do Simples Nacional para pequenos negócios individuais, com pagamento fixo mensal de tributos e limite de faturamento anual.",
+  "na_pratica": [
+   "Profissionais liberais de nível técnico ou superior passam a poder se cadastrar como MEI, desde que cumpram os demais requisitos da categoria.",
+   "Técnicos industriais regidos por lei própria também passam a poder se cadastrar como MEI.",
+   "O limite de faturamento anual do MEI passa a ser atualizado todo 1º de fevereiro pela variação do IPCA do ano anterior."
+  ],
+  "hoje": "Hoje só pode ser MEI quem se enquadra como empresário conforme o Código Civil ou exerce atividades rurais específicas; profissionais liberais em geral não podem. O limite de R$ 81.000,00 não é atualizado automaticamente.",
+  "segundo_o_autor": "Segundo a justificação, hoje não é permitido que profissionais liberais se cadastrem como MEI, porque a lei em vigor exige que o MEI seja considerado empresário pelo Código Civil, o que exclui quem exerce profissão intelectual. O autor afirma que esses profissionais prestam serviços especializados e devem poder acessar o regime tributário do MEI. Ele defende também a correção anual do limite de faturamento pelo IPCA para que não fique defasado.",
+  "depende_de": "A lei entra em vigor na data de sua publicação, e a correção pelo IPCA passa a valer a partir de 1º de janeiro do ano seguinte.",
+  "gerado_em": "2026-12-08T01:38:19Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

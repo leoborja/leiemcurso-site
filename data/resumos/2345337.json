@@ -1,0 +1,51 @@
+{
+ "id": 2345337,
+ "titulo": "Muda regras de ICMS e ISS para o transporte de gás natural no mercado livre",
+ "tldr": [
+  "O transporte e a movimentação de gás natural por gasodutos deixam de poder ser tributados pelo ISS municipal, e passam a ter regras próprias de ICMS estadual quando os pontos de entrada e saída do gás ficam no mesmo estado.",
+  "Transportadoras e distribuidoras de gás natural e os estados e municípios que cobram ICMS e ISS sobre essas operações.",
+  "Aguarda parecer na Comissão de Minas e Energia da Câmara, com novo relator designado em 17/06/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:27:48Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2345337",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2228256",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 14.134, de 2021",
+  "Lei Complementar nº 116, de 2003",
+  "Lei Complementar nº 87, de 1996"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "7aea6085204b0b64",
+ "hash_tramitacao": "cbd985e1751f201a",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Lei do Gás de 2021 criou um novo modelo de contratação do transporte de gás natural por gasodutos, em que diferentes empresas contratam separadamente a entrada e a saída do gás na rede.",
+  "na_pratica": [
+   "Municípios deixam de poder cobrar ISS sobre o transporte e a movimentação de gás natural por gasodutos.",
+   "Estados passam a cobrar ICMS sobre a movimentação de gás natural quando o ponto de entrada e o de saída estão no mesmo estado.",
+   "Biogás, biometano e outros gases equivalentes ao gás natural passam a ter o mesmo tratamento tributário do gás natural, se atenderem às especificações da Agência Nacional do Petróleo.",
+   "A mudança no ICMS só produz efeitos a partir do primeiro dia do quarto mês após a publicação da lei."
+  ],
+  "hoje": "Hoje a lei do ISS não trata especificamente do transporte e da movimentação de gás natural por gasodutos, e a Lei Kandir define o ICMS sobre serviços de transporte intermunicipal e interestadual sem regra específica para gasodutos.",
+  "segundo_o_autor": "Segundo a justificação, a Lei do Gás de 2021 criou um novo modelo de contratação do transporte que ainda não tem regras tributárias claras, por causa da natureza do gás natural, que se mistura no duto e tem fluxo físico diferente do fluxo contratual. O autor afirma que isso gera risco de conflito entre estados e municípios sobre quem pode cobrar o imposto, e que o projeto remove essa incerteza para permitir que o novo modelo funcione na prática.",
+  "depende_de": "As regras de ICMS produzem efeitos a partir do primeiro dia do quarto mês seguinte à publicação; as demais entram em vigor na publicação.",
+  "gerado_em": "2026-12-08T03:27:48Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

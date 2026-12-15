@@ -1,0 +1,47 @@
+{
+ "id": 426047,
+ "titulo": "Permite deduzir do Imposto de Renda o valor pago de aluguel por quem também aluga seu próprio imóvel",
+ "tldr": [
+  "Quem possui um único imóvel e o aluga a terceiros, mas mora em outro imóvel alugado, passa a poder deduzir do Imposto de Renda o valor pago de aluguel, limitado ao valor recebido pela locação de seu imóvel.",
+  "Contribuintes do Imposto de Renda que são proprietários de um único imóvel alugado a terceiros e que também pagam aluguel para morar.",
+  "Aguarda designação de relator na Comissão de Finanças e Tributação da Câmara dos Deputados desde 20/03/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:44:35Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=426047",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=637051",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.250, de 1995"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "3ddac2bcd06389c1",
+ "hash_tramitacao": "b05d2ea692056b60",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Lei nº 9.250/1995 define o que pode ser deduzido da base de cálculo do Imposto de Renda de pessoa física, como despesas médicas e de educação.",
+  "na_pratica": [
+   "Contribuintes que possuem um único imóvel alugado a terceiros podem deduzir do Imposto de Renda o valor pago pelo aluguel do imóvel em que moram.",
+   "A dedução fica limitada ao valor recebido pela locação do imóvel próprio, declarado no ajuste anual do Imposto de Renda."
+  ],
+  "hoje": "A lei atual lista despesas que podem ser deduzidas do Imposto de Renda, como gastos com saúde e educação, mas não inclui o aluguel pago por quem também é locador de imóvel próprio.",
+  "segundo_o_autor": "Segundo a justificação, pessoas que precisam morar de aluguel, mesmo possuindo imóvel próprio, acabam alugando esse imóvel para custear o aluguel onde moram. O autor afirma que cobrar imposto sobre esse aluguel recebido não deveria ocorrer, pois o valor é apenas repassado para pagar outro aluguel, sem configurar renda nova. Ele compara a situação com quem mora no próprio imóvel, que não paga imposto sobre o valor economizado de aluguel.",
+  "depende_de": "O texto entra em vigor na data de sua publicação.",
+  "gerado_em": "2026-12-08T03:44:35Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

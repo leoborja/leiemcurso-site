@@ -1,0 +1,46 @@
+{
+ "id": 2305879,
+ "titulo": "Obriga o controle em tempo real do estoque e do consumo de remédios e produtos de saúde no SUS",
+ "tldr": [
+  "O abastecimento de medicamentos e produtos de saúde passa a ser acompanhado por um sistema integrado que mostra consumo e estoque em tempo real, com dados por estado.",
+  "Ministério da Saúde, secretarias estaduais e municipais de saúde e unidades do SUS.",
+  "Virou a Lei 15.573, de 04/12/2026, com veto parcial, publicada no Diário Oficial em 07/12/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-08T16:55:33Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2305879",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2100771",
+ "inteiro_teor": "completo",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/L15573.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "3e9c2b71d785e4ab",
+ "hash_tramitacao": "37ac9937b763447b",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O SUS compra e distribui medicamentos e produtos de saúde entre União, estados e municípios, segundo as regras da Lei Orgânica da Saúde.",
+  "na_pratica": [
+   "Os gestores do SUS passam a controlar o abastecimento de remédios e produtos de saúde por um sistema integrado de consumo e estoque em tempo real.",
+   "Os dados do sistema são agrupados por estado e pelo Distrito Federal.",
+   "A administração do sistema é compartilhada entre União, estados e municípios."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o Tribunal de Contas da União apontou que, na pandemia de covid-19, o Ministério da Saúde não tinha controle em tempo real dos remédios do kit intubação e recebia dados dos estados por e-mail. O autor afirma que um sistema integrado evitaria falta de remédios. O projeto original previa administração centralizada pelo Ministério da Saúde.",
+  "depende_de": "Entra em vigor 180 dias depois da publicação.",
+  "gerado_em": "2026-12-08T16:55:32Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

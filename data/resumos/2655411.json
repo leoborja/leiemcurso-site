@@ -1,0 +1,45 @@
+{
+ "id": 2655411,
+ "titulo": "Cria programa para consultar por QR Code onde há remédios gratuitos do SUS e da Farmácia Popular",
+ "tldr": [
+  "Postos que entregam remédios e farmácias credenciadas devem exibir QR Code para consulta da lista de itens gratuitos, do estoque, dos horários e dos documentos exigidos para retirada.",
+  "Usuários do SUS e da Farmácia Popular, unidades públicas que entregam remédios e farmácias credenciadas ao programa.",
+  "Apresentado em 18/11/2026, aguarda despacho da Mesa da Câmara para ser enviado às comissões."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T01:36:57Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2655411",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3198842",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "c171e781a071d9ec",
+ "hash_tramitacao": "d4e358c09acfc708",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Farmácia Popular do Brasil é um programa em que farmácias e drogarias credenciadas fornecem medicamentos e insumos gratuitos, junto com as unidades públicas do SUS.",
+  "na_pratica": [
+   "A consulta é gratuita e não exige cadastro, identificação ou dados de saúde.",
+   "O sistema deve separar estoque confirmado, estoque com atualização pendente e situação não informada, com data e hora da atualização.",
+   "Quem não usa celular ou internet deve ter orientação presencial ou por outros canais.",
+   "A consulta não garante reserva do remédio nem dispensa os requisitos para retirá-lo."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o acesso a remédios depende também de informação clara sobre onde e como retirá-los. O autor cita a lei que já obriga a divulgar estoques das farmácias públicas com atualização quinzenal e a base nacional do Ministério da Saúde. Segundo ele, o QR Code evita idas inúteis a unidades sem o remédio, sem criar órgãos ou cargos.",
+  "depende_de": "Entra em vigor 180 dias após publicada; regulamento em até 90 dias e implantação gradual, conforme a disponibilidade no orçamento.",
+  "gerado_em": "2026-12-15T01:36:56Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "id": 2337268,
+ "titulo": "Aumenta para 8 o número de parcelas do seguro-desemprego para demitidos acima de 50 anos",
+ "tldr": [
+  "Trabalhador com mais de 50 anos, demitido sem justa causa e com vínculo de ao menos 24 meses, passa a poder receber 8 parcelas do seguro-desemprego, acima do teto atual de 5.",
+  "Trabalhadores com mais de 50 anos demitidos sem justa causa.",
+  "Aguarda parecer na Comissão de Trabalho da Câmara desde 18/03/2026; prazo para emendas se encerrou sem apresentações."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:46:51Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2337268",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2213887",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 7.998, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "ab8be91cd7bf4243",
+ "hash_tramitacao": "7962f1f9dc18d8c7",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O seguro-desemprego é pago a trabalhadores demitidos sem justa causa, com número de parcelas definido pelo tempo de vínculo empregatício nos últimos 36 meses. O texto cria uma regra extra ligada à idade do trabalhador.",
+  "na_pratica": [
+   "Trabalhadores com mais de 50 anos e vínculo empregatício de ao menos 24 meses passam a poder receber 8 parcelas do seguro-desemprego, em qualquer solicitação.",
+   "O período máximo geral do benefício passa de 3 a 5 meses para 3 a 8 meses, conforme definido pelo Codefat.",
+   "A regra vale tanto na primeira quanto nas solicitações seguintes do benefício, desde que atendido o requisito de idade e tempo de vínculo."
+  ],
+  "hoje": "Hoje a lei limita o seguro-desemprego a no máximo 5 parcelas, concedidas conforme o tempo de vínculo empregatício do trabalhador nos últimos 36 meses, sem considerar a idade.",
+  "segundo_o_autor": "Segundo a justificação, dados do Cadastro Geral de Empregados e Desempregados mostram o fechamento de quase 500 mil postos de trabalho em 2020 e mais 76 mil em 2021 na faixa dos 50 anos, e o autor cita um relatório da OMS sobre o preconceito de idade contra pessoas mais velhas. Ele afirma que poucas empresas brasileiras têm políticas de contratação de profissionais acima de 50 anos, segundo estudo da FGV-Eaesp. O autor argumenta que mais parcelas dariam tempo para o trabalhador buscar qualificação e se recolocar no mercado.",
+  "depende_de": "O texto diz que entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-08T02:46:50Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "id": 1201502505,
+ "titulo": "Cria incentivo fiscal de ICMS para empresas que financiarem projetos de saúde em municípios mineiros",
+ "tldr": [
+  "Empresas contribuintes de ICMS podem abater parte do imposto a pagar se financiarem projetos de saúde aprovados pelo Conselho Municipal de Saúde, com percentual de abatimento por faturamento e repasse por município.",
+  "Empresas contribuintes de ICMS, municípios mineiros e o sistema de saúde local (SUS).",
+  "Em primeiro turno na Comissão de Constituição e Justiça da Assembleia; a comissão cumpriu diligência de pedido de informação à Secretaria de Estado de Governo em 10/04/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-05T00:40:44Z",
+ "revisado": false,
+ "url_fonte": "https://www.almg.gov.br/projetos-de-lei/PL/2505/2015",
+ "url_inteiro_teor": "https://www.almg.gov.br/atividade-parlamentar/projetos-de-lei/texto/?tipo=PL&num=2505&ano=2015",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "3ded4900b60e3f43",
+ "hash_tramitacao": "cd7ba3e299417453",
+ "tentativa": 2,
+ "entenda": {
+  "contexto": "O ICMS é o imposto estadual sobre circulação de mercadorias e serviços, pago pelas empresas; o texto cria um incentivo fiscal para que contribuintes do ICMS financiem projetos de saúde nos municípios, com aprovação de conselhos e de uma câmara técnica formada por representantes do governo estadual e dos municípios.",
+  "na_pratica": [
+   "Empresas que pagam ICMS podem abater do imposto devido até 100% do valor aplicado em projetos de saúde, dentro de limites de 3% a 10%, conforme o porte da empresa.",
+   "Os projetos precisam ser aprovados pelo Conselho Municipal de Saúde, pelo Cosems-MG e por uma Câmara Técnica com Estado, Cosems-MG e Associação Mineira dos Municípios.",
+   "O total de recursos do Estado para o incentivo não pode ser inferior a 0,2% da receita líquida anual do ICMS, distribuído por faixa de população dos municípios.",
+   "Empresas que usarem o benefício de forma fraudulenta pagam multa definida em regulamento; o projeto não pode beneficiar o incentivador, sócios ou parentes diretos."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o autor afirma que a saúde pública é precária por falta de recursos orçamentários para a atenção básica e especializada, apesar das garantias constitucionais. Ele sustenta que o incentivo fiscal atrai investimento para a saúde municipal sem exigir legislar sobre o orçamento do Estado, e que a exigência de aprovação pelo Conselho Municipal de Saúde elimina pedidos informais de recursos que normalmente não são atendidos. Argumenta ainda que, embora o incentivo represente perda de arrecadação direta, os recursos se transformam em investimento na saúde dos municípios.",
+  "depende_de": "O incentivo depende de regulamento para pontos como forma de transferência dos recursos, limites por projeto e multas por fraude; os recursos do Estado não podem ser inferiores a 0,2% da receita líquida anual do ICMS.",
+  "gerado_em": "2026-12-05T00:42:22Z",
+  "versao": "2026-12-04.3",
+  "modelo": "sonnet"
+ }
+}

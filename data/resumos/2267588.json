@@ -1,0 +1,49 @@
+{
+ "id": 2267588,
+ "titulo": "Permite penhorar bens de condenados por crime para pagar dívidas de até cem mil reais",
+ "tldr": [
+  "Bens hoje protegidos contra penhora passam a poder ser penhorados quando a dívida vier de condenação por ato tipificado como crime, inclusive bens não ligados ao crime, acima de cem mil reais, com regras para proteger moradia e parte da renda.",
+  "Pessoas condenadas civil ou penalmente por atos criminosos e seus credores, incluindo cônjuge ou companheiro com direito à meação.",
+  "O relator deixou de integrar a Comissão de Constituição e Justiça e de Cidadania da Câmara, mantendo parecer favorável com substitutivo apresentado em 25/09/2024; último andamento em 19/03/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:53:40Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2267588",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1953575",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.105, de 2015"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "49abaa5b1fada96f",
+ "hash_tramitacao": "45f1ccb562cfd840",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Código de Processo Civil protege certos bens (como salário, poupança até certo limite e casa de família) contra penhora para pagamento de dívidas; o projeto cria exceção para dívidas ligadas a crimes.",
+  "na_pratica": [
+   "Bens normalmente protegidos contra penhora passam a poder ser penhorados quando a dívida vier de condenação por ato que seja também crime.",
+   "Essa exceção também vale se não houver condenação penal definitiva, desde que o ato ilícito penal seja comprovado na ação civil.",
+   "Mesmo bens não ligados ao crime podem ser penhorados, se não houver outros bens disponíveis, na parte que exceder cem mil reais.",
+   "A exceção não vale se, mesmo sem ação penal, for demonstrado na ação civil que o ato foi em estado de necessidade, legítima defesa ou cumprimento de dever legal."
+  ],
+  "hoje": "Hoje a lei protege da penhora bens como casa de família simples, salário, aposentadoria e parte da poupança; o projeto cria exceção a essa proteção para dívidas ligadas a atos criminosos.",
+  "segundo_o_autor": "Segundo a justificação, a reparação civil integral do dano causado por crimes é muitas vezes inviável, sobretudo quando o agente oculta ou lava o patrimônio ilícito, restando apenas bens lícitos e credores sem reparação. O autor afirma que a proposta não leva o condenado à miséria, por isso prevê limites que garantem moradia simples e renda mínima, mas defende que o patrimônio lícito do condenado deve responder pela dívida quando a reparação integral não for possível de outra forma.",
+  "depende_de": "Entra em vigor na data de publicação e não depende de regulamentação adicional.",
+  "gerado_em": "2026-12-08T03:53:40Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

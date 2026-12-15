@@ -1,0 +1,46 @@
+{
+ "id": 2416729,
+ "titulo": "Define o IPCA para corrigir dívidas e a Selic menos inflação como taxa de juros padrão",
+ "tldr": [
+  "Quando contrato ou lei não fixam índice, dívidas passam a ser corrigidas pelo IPCA. Os juros sem taxa definida seguem a Selic descontado o IPCA, nunca abaixo de zero.",
+  "Credores e devedores em geral, condôminos, seguradoras, bancos e outras instituições financeiras, além do Banco Central e do Conselho Monetário Nacional.",
+  "Virou a Lei 14.905, sancionada em 28/06/2024 e publicada no Diário Oficial em 01/07/2024. A Câmara rejeitou dois artigos do texto do Senado em 04/06/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T00:04:03Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2416729",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2382584",
+ "inteiro_teor": "completo",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/L14905.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "cdf66aabe21ecfb3",
+ "hash_tramitacao": "22867335520795ba",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Código Civil define o que acontece quando alguém deixa de pagar uma dívida. A atualização monetária repõe a inflação, e os juros remuneram o credor pelo atraso ou pelo empréstimo.",
+  "na_pratica": [
+   "Devedores que atrasam pagam juros, atualização monetária e honorários de advogado; sem índice combinado, a correção segue o IPCA, do IBGE.",
+   "Juros sem taxa combinada seguem a Selic menos o IPCA, com método definido pelo Conselho Monetário Nacional; se o resultado for negativo, conta como zero.",
+   "A Lei da Usura, de 1933, deixa de valer para dívidas entre empresas, com bancos, fundos e empresas de crédito, e para títulos de crédito.",
+   "O Banco Central deve oferecer um simulador público para calcular a taxa legal de juros."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "",
+  "depende_de": "A regra que dá ao Conselho Monetário Nacional a definição do cálculo vale desde a publicação; o restante passou a valer 60 dias depois.",
+  "gerado_em": "2026-12-15T00:04:03Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

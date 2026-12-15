@@ -1,0 +1,47 @@
+{
+ "id": 2642903,
+ "titulo": "Cria sistema nacional e guia eletrônica para rastrear e transportar o pescado da pesca artesanal",
+ "tldr": [
+  "Cria uma guia eletrônica, com QR Code, que acompanha o peixe do desembarque até a primeira venda e permite emitir a nota fiscal depois. Com a guia, a origem do pescado é presumida legítima.",
+  "Pescadores artesanais, colônias, cooperativas e associações de pesca, compradores de pescado e órgãos de fiscalização ambiental, sanitária e tributária.",
+  "Tramita junto (apensado) com o PL 3194/2026 desde 13/11/2026; foi recebido por comissão da Câmara em 27/11/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T18:47:39Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2642903",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3170861",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 11.959, de 2009"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "61f9f8d25bd5ff5c",
+ "hash_tramitacao": "26a9c01a4feb7278",
+ "tentativa": 2,
+ "entenda": {
+  "contexto": "A pesca artesanal é feita por pescadores profissionais inscritos no Registro Geral da Atividade Pesqueira; a lei federal da pesca define as regras da atividade, e o Ministério da Pesca e Aquicultura coordena o novo sistema previsto.",
+  "na_pratica": [
+   "O governo federal passa a ter um sistema eletrônico nacional para registrar a origem, o transporte e a primeira venda do pescado artesanal.",
+   "Pescadores e entidades passam a poder emitir uma guia eletrônica com QR Code, inclusive sem internet, que acompanha o pescado até a primeira venda.",
+   "Pescado com essa guia tem origem presumida legítima, pode circular no país e a nota fiscal da primeira venda pode ser emitida depois.",
+   "Compradores devem registrar eletronicamente o recebimento do pescado; a fiscalização só pode reter o pescado quando houver indícios de irregularidade."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, falta documento para o pescado entre o desembarque e a emissão da nota fiscal, o que gera insegurança e interpretações diferentes da fiscalização. A autora afirma que a guia de trânsito resolve isso sem substituir a nota fiscal nem mexer no ICMS dos estados. Segundo ela, a medida reduz perdas com pescado perecível e facilita a fiscalização em tempo real.",
+  "depende_de": "Entra em vigor cento e oitenta dias após a publicação e depende de disponibilidade no orçamento, com recursos da União, convênios e fundos públicos.",
+  "gerado_em": "2026-12-04T18:50:53Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

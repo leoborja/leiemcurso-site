@@ -1,0 +1,47 @@
+{
+ "id": 2459484,
+ "titulo": "Amplia os casos em que imóveis sem uso do fundo da Previdência podem ir para políticas públicas sem pagamento",
+ "tldr": [
+  "A Secretaria do Patrimônio da União pode declarar inviável vender imóveis do fundo da Previdência e passá-los à União sem compensar o fundo, para uso em saúde, educação, moradia e outras áreas sociais.",
+  "Secretaria do Patrimônio da União, INSS, fundo da Previdência, estados, municípios e ocupantes de baixa renda desses imóveis.",
+  "Virou a Lei 15.343 em 09/01/2026. Foi aprovada no Plenário da Câmara em 21/08/2025, com urgência, e depois no Senado."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-14T23:03:33Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2459484",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2480281",
+ "inteiro_teor": "completo",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/L15343.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "6321d36340e0d6cb",
+ "hash_tramitacao": "553a169c85f2b863",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Fundo do Regime Geral de Previdência Social é dono de imóveis que o INSS não usa. Esses imóveis são administrados pela Secretaria do Patrimônio da União, que deve, sempre que possível, vendê-los ou cobrar pelo uso para gerar dinheiro.",
+  "na_pratica": [
+   "A Secretaria do Patrimônio da União pode declarar inviável a venda de imóvel de uso comum, ocupado por moradia informal de baixa renda até a lei, usado pelo governo federal ou destinado a políticas sociais.",
+   "Nesses casos o imóvel passa a valer zero e vai para a União, sem contrapartida ao fundo, para uso de interesse social ou coletivo.",
+   "Basta uma comunicação da Secretaria para o cartório registrar o imóvel em nome da União.",
+   "Os imóveis do fundo podem ser usados para comprar cotas em fundos de investimento, por iniciativa do INSS ou da Secretaria."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a regra é que esses imóveis sejam vendidos ou usados mediante pagamento ao fundo, e faltava previsão para destiná-los a saúde, educação e cultura. O autor cita que a mudança pode destravar o uso de aproximadamente 1.200 imóveis, muitos desocupados e difíceis de vender. Segundo ele, a exigência de compensar o fundo trava a reocupação dos centros urbanos e projetos com estados e municípios.",
+  "depende_de": "Vale desde a publicação; a operação depende de ato conjunto da Secretaria do Patrimônio da União, do Ministério da Previdência Social e do INSS.",
+  "gerado_em": "2026-12-14T23:03:33Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

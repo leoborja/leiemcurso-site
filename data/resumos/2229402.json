@@ -1,0 +1,48 @@
+{
+ "id": 2229402,
+ "titulo": "Retira gorjeta do cálculo de INSS, FGTS e imposto de renda",
+ "tldr": [
+  "A gorjeta deixa de contar como remuneração para fins de contribuição ao INSS, de depósito do FGTS e de imposto de renda.",
+  "Empregados que recebem gorjeta, como garçons e outros trabalhadores de bares, restaurantes e hotéis, e seus empregadores.",
+  "Tramita em conjunto com outro projeto (PL 8573/2017) na Comissão de Assistência Social e Combate à Pobreza (CPASF) da Câmara; último andamento em 16/07/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:27:48Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2229402",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1833447",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.212, de 1991"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "cc1086e5a7ba857d",
+ "hash_tramitacao": "dbccef3f071b924b",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A gorjeta é o valor extra pago pelo cliente ao empregado, direta ou cobrado pela empresa como taxa de serviço e depois repassado.",
+  "na_pratica": [
+   "A gorjeta deixa de ser incluída no cálculo da contribuição ao INSS do empregado e do trabalhador avulso.",
+   "A gorjeta deixa de entrar na base de cálculo do FGTS.",
+   "A gorjeta passa a ser isenta de imposto de renda."
+  ],
+  "hoje": "Hoje a lei inclui a gorjeta na remuneração usada para calcular a contribuição ao INSS e o depósito do FGTS.",
+  "segundo_o_autor": "Segundo a justificação, a gorjeta tem natureza de gratificação paga por terceiros, não de salário pago pelo empregador, e por isso não deveria sofrer incidência de INSS, FGTS e imposto de renda. O autor compara a gorjeta à doação, isenta desses tributos, e afirma que a tributação atual representa abuso e malversação conceitual.",
+  "depende_de": "A lei entraria em vigor na data de publicação, sem outra condição indicada no texto.",
+  "gerado_em": "2026-12-08T03:27:48Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

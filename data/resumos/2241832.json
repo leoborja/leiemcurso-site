@@ -1,0 +1,48 @@
+{
+ "id": 2241832,
+ "titulo": "Define como confisco cobrar imposto sobre consumo acima de 50% do normal de pessoas de baixa renda",
+ "tldr": [
+  "Passa a ser considerado confisco proibido cobrar, de pessoa de baixa renda, tributo sobre consumo em valor superior a 50% do que seria cobrado pelas regras gerais, com direito a devolução do excesso.",
+  "Pessoas de baixa renda (renda familiar per capita de até meio salário mínimo) e os entes públicos que cobram tributos sobre consumo.",
+  "Aguarda parecer na Comissão de Constituição e Justiça da Câmara; audiência pública sobre o tema foi aprovada em 14/08/2024 por outra comissão."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T04:39:12Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2241832",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1870158",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 5.172, de 1966"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "60a37900a8594f1c",
+ "hash_tramitacao": "8a1ca5b614f3fb13",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Código Tributário Nacional proíbe cobrar tributo em patamar confiscatório, sem definir o que isso significa para tributos sobre o consumo.",
+  "na_pratica": [
+   "Pessoa de baixa renda que pagar, em tributos sobre consumo, mais de 50% do valor cobrado pelas regras gerais tem direito a reaver o excesso.",
+   "A devolução não se aplica se houve simulação, conluio, interposição de pessoas ou outra fraude.",
+   "Considera-se baixa renda quem tem renda familiar per capita de até meio salário mínimo."
+  ],
+  "hoje": "A lei atual proíbe tributo confiscatório sem definir um limite numérico específico para tributos sobre o consumo de pessoas de baixa renda.",
+  "segundo_o_autor": "Segundo a justificação, falta regulamentação sobre quando um tributo sobre o consumo se torna confiscatório, o que prejudica a população de baixa renda, já que esses tributos não distinguem a capacidade de pagar de cada pessoa. O autor afirma que o projeto devolve parte do valor pago por quem tem menor renda, usando solução semelhante à de propostas de reforma tributária em tramitação no Congresso. Ele adota o critério de renda per capita já usado para o benefício assistencial, citado pelo autor como precedente do Supremo Tribunal Federal.",
+  "depende_de": "Entra em vigor na data de publicação; o texto não detalha o mecanismo operacional da devolução do tributo.",
+  "gerado_em": "2026-12-08T04:39:12Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

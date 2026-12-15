@@ -1,0 +1,45 @@
+{
+ "id": 2345314,
+ "titulo": "Cria programa para organizar fios e cabos em postes e obriga retirada de fiação inutilizada",
+ "tldr": [
+  "Uma empresa gestora passaria a administrar o uso de postes de energia e telecomunicações, fiscalizar as instalações e notificar quem não regularizar fios soltos ou sem identificação.",
+  "Empresas de energia elétrica, telefonia, internet e TV a cabo, a empresa gestora criada e as prefeituras.",
+  "Aguarda parecer na Comissão de Comunicação da Câmara desde 25/05/2026. Tramita apensada a outros projetos sobre o mesmo tema."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:21:58Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2345314",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2228184",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "4e4f2faa5fb513a6",
+ "hash_tramitacao": "53e49ca7dff4cca3",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Postes de energia e de telecomunicações são usados por várias empresas ao mesmo tempo para fixar cabos, o que pode gerar acúmulo de fios desordenados ou abandonados nas vias públicas.",
+  "na_pratica": [
+   "Uma empresa gestora escolhida por edital passa a organizar e fiscalizar o uso dos postes pelas empresas que ali instalam cabos.",
+   "Empresas de telecomunicações devem identificar seus cabos com plaquetas e retirar fiação sem uso, sob pena de multa de R$ 5.000,00.",
+   "A distribuidora de energia e demais empresas que usam os postes têm 30 dias, após notificadas, para regularizar cabos irregulares.",
+   "A gestora deve enviar relatório mensal ao Poder Executivo sobre notificações e denúncias feitas no mês anterior."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o número de empresas de telecomunicações que ocupam postes cresce a cada ano e isso gera cabos desordenados, soltos ou inutilizados nas ruas, inclusive invadindo o espaço da iluminação pública. O autor afirma que essa situação aumenta o risco de choques elétricos para pedestres, crianças, idosos e pessoas com deficiência, além de causar poluição visual. Ele argumenta que a distribuidora de energia recebe aluguel pelos pontos de fixação mas não fiscaliza de forma efetiva, e que o projeto cria regras para isso sem tratar de normas técnicas de energia.",
+  "depende_de": "O texto dá prazo de até 6 meses da publicação para adequação da fiação existente, sem aplicação de multas nesse período.",
+  "gerado_em": "2026-12-08T02:21:58Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "id": 2581912,
+ "titulo": "Permite divulgar áreas de alto risco de crimes e que aplicativos de mapas evitem rotas por elas",
+ "tldr": [
+  "Secretarias de segurança podem divulgar áreas com muitos crimes e repassar os dados a aplicativos, que podem evitar rotas por elas. Se o destino estiver nelas, o app alerta e o motorista pode recusar a viagem.",
+  "Secretarias de segurança pública, empresas de aplicativos de mapas, navegação e transporte, motoristas e usuários.",
+  "Aprovado no Senado, chegou à Câmara para revisão em 04/11/2025 e aguarda despacho do presidente da Câmara desde 05/11/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "justificacao_senado",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T20:40:01Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2581912",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3040004",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "bb6fb0263ee3a256",
+ "hash_tramitacao": "39364f9ca96a6426",
+ "tentativa": 2,
+ "entenda": {
+  "contexto": "",
+  "na_pratica": [
+   "Secretarias estaduais de segurança, com a Secretaria Nacional de Segurança Pública, podem divulgar dados não sigilosos sobre áreas com muitos crimes, definidas por estatística.",
+   "Os dados podem ser repassados a aplicativos de mapas, navegação e transporte, de preferência em acesso aberto e em formato legível por computador.",
+   "Os aplicativos podem bloquear rotas que passem por essas áreas e, se o destino estiver em uma delas, devem emitir um alerta.",
+   "O motorista de aplicativo de transporte pode recusar a viagem quando o destino estiver em área de alto risco."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, há casos recorrentes de motoristas mortos ou atacados depois de seguir rotas de aplicativos que passam por áreas dominadas pelo crime organizado. O autor afirma que as autoridades já conseguem identificar essas áreas com estatísticas e que repassar os dados aos aplicativos protege os usuários. Na versão original, segundo ele, o bloqueio dessas rotas seria o padrão, podendo ser desligado pelo usuário.",
+  "depende_de": "Entra em vigor na data de publicação; a divulgação dos dados pelos governos e o uso pelos aplicativos são opcionais.",
+  "gerado_em": "2026-12-04T20:42:48Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

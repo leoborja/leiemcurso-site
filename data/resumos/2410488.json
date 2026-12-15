@@ -1,0 +1,50 @@
+{
+ "id": 2410488,
+ "titulo": "Restringe liminares monocráticas de ministros do STF contra leis e atos de chefes de Poder",
+ "tldr": [
+  "Decisões que suspendem lei ou ato de presidentes de Poderes passam a exigir decisão colegiada, não de um só ministro, e o mérito precisa ser julgado em até 6 meses após a liminar.",
+  "Supremo Tribunal Federal, Advocacia-Geral da União, Congresso Nacional e tribunais estaduais em ações de inconstitucionalidade.",
+  "Aguarda criação de comissão especial na Câmara desde 04/12/2025, após aprovação do parecer na Comissão de Constituição e Justiça em 09/10/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "justificacao_senado",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T01:14:21Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2410488",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2371406",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "00a89cacdbe997da",
+ "hash_tramitacao": "2704baa2094dd14e",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O STF pode suspender a validade de leis por meio de liminares (decisões provisórias e urgentes). Hoje um só ministro, o relator do processo, pode conceder essas liminares individualmente.",
+  "na_pratica": [
+   "Decisões que suspendem lei federal ou ato do presidente da República ou dos presidentes do Legislativo não podem mais ser monocráticas, salvo em recesso e por prazo limitado.",
+   "O Supremo passa a ter até 6 meses para julgar o mérito depois de conceder uma liminar desse tipo, sob pena de ela perder efeito.",
+   "O Advogado-Geral da União e as Casas Legislativas de onde veio a norma passam a ser citados antes de o STF julgar a inconstitucionalidade em tese.",
+   "Estados ficam proibidos de dar a uma única autoridade poder para propor ação de inconstitucionalidade estadual."
+  ],
+  "hoje": "Hoje a Constituição não impede que um só ministro do STF conceda, individualmente, liminar suspendendo lei ou ato de outros Poderes.",
+  "segundo_o_autor": "Segundo a justificação, decisões cautelares individuais de ministros do STF têm suspendido leis e até emendas constitucionais por anos sem revisão do Plenário. O autor cita que, na última década, mais de 90% das liminares em controle concentrado de constitucionalidade foram monocráticas. Ele argumenta que o texto resolve isso ao exigir decisão colegiada e prazo para o julgamento final, evitando que a liminar se perpetue como decisão definitiva.",
+  "depende_de": "A emenda entra em vigor 180 dias após publicada e vale também para liminares já concedidas, cujos prazos de julgamento recomeçam a contar nessa data.",
+  "gerado_em": "2026-12-08T01:14:21Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

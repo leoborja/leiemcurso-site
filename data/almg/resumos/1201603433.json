@@ -1,0 +1,42 @@
+{
+ "id": 1201603433,
+ "titulo": "Autoriza o Estado a criar a Carteira Eletrônica de Vacinação em Minas Gerais",
+ "tldr": [
+  "O texto autoriza, sem obrigar, a criação de uma carteira eletrônica. Os dados de vacinação ficariam em um banco de dados acessível nos postos de saúde, criado pela Secretaria de Estado de Saúde e alimentado pelos municípios.",
+  "Pessoas vacinadas em Minas Gerais, a Secretaria de Estado de Saúde e as secretarias municipais de saúde.",
+  "Pronto para votação em 1º turno no Plenário, com pareceres favoráveis das comissões a um substitutivo. Em 29/03/2023, outro projeto passou a tramitar junto com este."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T21:52:01Z",
+ "revisado": false,
+ "url_fonte": "https://www.almg.gov.br/projetos-de-lei/PL/3433/2016",
+ "url_inteiro_teor": "https://www.almg.gov.br/atividade-parlamentar/projetos-de-lei/texto/?tipo=PL&num=3433&ano=2016",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "966a34b89d1cc72a",
+ "hash_tramitacao": "1b8ff853cda5ae1d",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "A carteira de vacinação é o cartão de papel em que os postos de saúde anotam as vacinas que cada pessoa tomou.",
+  "na_pratica": [
+   "O governo estadual fica autorizado, mas não obrigado, a criar uma Carteira Eletrônica de Vacinação.",
+   "A Secretaria de Estado de Saúde deve criar um banco de dados das vacinas aberto a todos os postos de saúde e treinar os profissionais para usá-lo.",
+   "As secretarias municipais de saúde devem registrar nesse banco de dados todas as pessoas vacinadas a partir da publicação da lei, sem deixar de usar os procedimentos atuais."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o cartão de vacina em papel se estraga, se perde ou fica ilegível com o tempo, e também traz problemas quando a pessoa muda de cidade. O autor afirma que guardar os dados num banco eletrônico evita essas perdas. Segundo ele, quanto mais informação de saúde ficar em formato digital, mais chance de melhorar a atenção básica.",
+  "depende_de": "Entra em vigor na publicação; as despesas saem de verbas do próprio orçamento, reforçadas se for preciso.",
+  "gerado_em": "2026-12-04T21:54:39Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "id": 2192198,
+ "titulo": "Cria cota de 50% para cada sexo nas vagas de deputado federal por estado",
+ "tldr": [
+  "O número mínimo de oito deputados por estado, o de quatro por território e o de setenta para o estado mais populoso passam a ter metade das vagas reservada para cada sexo.",
+  "Candidatos e candidatas a deputado federal e os partidos políticos.",
+  "Aguarda designação de relator, após saída do anterior, na Comissão de Constituição e Justiça e de Cidadania da Câmara desde 10/02/2026. Tramita apensada ao PLP 109/2019."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:55:47Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2192198",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1710845",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei Complementar nº 78, de 1993",
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "f5d25ebae1d7e6a3",
+ "hash_tramitacao": "78637c55b846e2c2",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Uma lei complementar fixa o número de deputados federais por estado: mínimo de oito, máximo de setenta para o estado mais populoso, e quatro por território federal, conforme a população.",
+  "na_pratica": [
+   "O mínimo de oito deputados por estado passa a ter metade das vagas reservada para cada sexo.",
+   "As quatro vagas de cada território federal passam a ter metade reservada para cada sexo.",
+   "As setenta vagas do estado mais populoso passam a ter metade reservada para cada sexo."
+  ],
+  "hoje": "Hoje a lei fixa o número mínimo de oito deputados por estado, quatro por território e setenta para o estado mais populoso, sem reservar vagas por sexo.",
+  "segundo_o_autor": "Segundo a justificação, as mulheres são mais de 50% da população brasileira, mas ocupavam, no pleito de 2018, apenas 15% das vagas na Câmara dos Deputados e porcentagens semelhantes no Senado e nas Assembleias Legislativas. As autoras argumentam que apenas cotas de candidatas não bastam para aumentar a representação feminina, sendo necessário garantir vagas efetivamente ocupadas por mulheres. Elas citam um grupo de trabalho da Academia Brasileira de Direito Eleitoral e Político que defendeu cota mínima de 40% ou paridade nas vagas do Legislativo.",
+  "depende_de": "O texto entra em vigor na data de publicação; não depende de regulamento.",
+  "gerado_em": "2026-12-08T02:55:47Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

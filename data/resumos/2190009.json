@@ -1,0 +1,50 @@
+{
+ "id": 2190009,
+ "titulo": "Altera regras do Simples Nacional e de outras leis que afetam micro e pequenas empresas",
+ "tldr": [
+  "Diversas leis sobre tributação, crédito e funcionamento de micro e pequenas empresas são alteradas, incluindo regras do Simples Nacional, linhas de crédito do BNDES e emissão de alvará de funcionamento.",
+  "Microempresas, empresas de pequeno porte, cooperativas de crédito e órgãos como Receita Federal, BNDES e municípios.",
+  "Aguarda parecer na Comissão de Finanças e Tributação da Câmara, com relator designado em 03/12/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:04:16Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2190009",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1702325",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei Complementar nº 123, de 2006",
+  "Lei nº 13.483, de 2017"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "ee199d4c0fd5d71f",
+ "hash_tramitacao": "1650ef01ab6b2b22",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Lei Geral da Micro e Pequena Empresa define regras de tributação simplificada (Simples Nacional) e outros benefícios para pequenos negócios; o projeto altera essa lei e outras onze leis relacionadas a crédito e tributos.",
+  "na_pratica": [
+   "Municípios passam a emitir Alvará de Funcionamento que permite início imediato de operação, exceto para atividades de alto risco.",
+   "O tratamento diferenciado do Simples Nacional deixa de ser classificado como renúncia fiscal para fins da Lei de Responsabilidade Fiscal.",
+   "O texto cria um Sistema Nacional de Fomento com metas de desempenho e recursos próprios para financiar micro e pequenas empresas.",
+   "Pelo menos 30% dos recursos do FNDE repassados ao programa de merenda escolar devem ser usados na compra de alimentos da agricultura familiar."
+  ],
+  "hoje": "Hoje a Lei Complementar nº 123/2006 não trata o Simples Nacional como isento da classificação de renúncia fiscal prevista na Lei de Responsabilidade Fiscal.",
+  "segundo_o_autor": "Segundo a justificação, o projeto nasceu de debates em comissão especial que analisava outro projeto sobre micro e pequenas empresas, considerado muito extenso, e foi dividido em duas partes. O autor afirma que o tratamento diferenciado do Simples Nacional decorre diretamente da Constituição e, por isso, não deveria ser tratado como renúncia fiscal. Ele cita que a comissão especial realizou seminários em vários estados e audiências públicas com Receita Federal, BNDES, Sebrae e outras entidades para subsidiar o texto.",
+  "depende_de": "O inteiro teor recebido está cortado e não mostra todas as condições; o texto previsto indica entrada em vigor na publicação, com algumas regras produzindo efeito a partir de data futura.",
+  "gerado_em": "2026-12-08T03:04:16Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

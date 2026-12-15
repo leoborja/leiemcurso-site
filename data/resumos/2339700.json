@@ -1,0 +1,44 @@
+{
+ "id": 2339700,
+ "titulo": "Obriga o SUS a fornecer remédios e suplementos para pacientes operados de obesidade",
+ "tldr": [
+  "O SUS passa a ter de disponibilizar medicamentos e suplementos nutricionais para pacientes com obesidade que fizeram cirurgia bariátrica, seguindo protocolos ou, até eles existirem, a prescrição do profissional de saúde.",
+  "Pacientes com obesidade submetidos a cirurgia bariátrica pelo SUS e os gestores do sistema público de saúde.",
+  "Aguarda parecer na Comissão de Saúde da Câmara desde 18/03/2026, após audiência pública aprovada em 2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:46:51Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2339700",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2218362",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "4db7f2667ce1872e",
+ "hash_tramitacao": "f3ca653630e4b4c4",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O SUS já fornece remédios e suplementos nutricionais para diversas situações, listados em relações oficiais de medicamentos essenciais. O texto trata de incluir nessa lista o cuidado pós-operatório de pacientes de cirurgia bariátrica.",
+  "na_pratica": [
+   "O SUS deve fornecer medicamentos e suplementos nutricionais para prevenir e tratar déficits nutricionais em pacientes operados de obesidade.",
+   "A dispensação seguirá protocolos clínicos definidos pelos gestores do SUS, quando esses protocolos existirem.",
+   "Até a criação desses protocolos, bastará a prescrição de médico ou nutricionista do SUS para liberar remédios já incluídos nas listas oficiais de medicamentos essenciais."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o SUS já disponibiliza suplementos e remédios para prevenir deficiências nutricionais em várias situações, mas pacientes de cirurgia bariátrica não têm acesso garantido a esses produtos por falta de previsão legal. O autor afirma que a cirurgia reduz a absorção de nutrientes e que a técnica mais usada altera o trajeto do alimento no intestino, agravando essa deficiência. Ele argumenta que muitos desses produtos já são de baixo custo e estão disponíveis no SUS para outras finalidades.",
+  "depende_de": "O texto diz que entra em vigor na data de publicação; até a edição de protocolos clínicos, a dispensação depende apenas de prescrição médica ou de nutricionista.",
+  "gerado_em": "2026-12-08T02:46:50Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

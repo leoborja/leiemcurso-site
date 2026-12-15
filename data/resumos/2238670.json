@@ -1,0 +1,48 @@
+{
+ "id": 2238670,
+ "titulo": "Obriga divulgação de dados sobre qualidade da água fornecida pelo saneamento",
+ "tldr": [
+  "Empresas de saneamento passam a ter de publicar na internet, em dados abertos, informações sobre a qualidade da água potável fornecida, separadas por sistema produtor e região atendida.",
+  "Prestadores de serviço público de abastecimento de água e a entidade reguladora do saneamento.",
+  "Tramita em conjunto com o PL 2718/2007 na Comissão de Defesa do Consumidor da Câmara. Último andamento em 31/08/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:03:49Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2238670",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1864794",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 11.445, de 2007"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "7af39eb49092ece9",
+ "hash_tramitacao": "d9ec50a7150346a4",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Lei de Saneamento Básico (Lei nº 11.445/2007) já exige que os serviços de água sigam padrões mínimos de qualidade, definidos pela União, e que a entidade reguladora estabeleça indicadores de qualidade.",
+  "na_pratica": [
+   "Prestadores de serviço de abastecimento de água devem publicar na internet dados sobre a qualidade da água, separados por sistema produtor e região atendida.",
+   "Os dados devem ficar sempre atualizados e em formato de dados abertos, de uso gratuito por qualquer pessoa.",
+   "A entidade reguladora do saneamento passa a definir quais indicadores de qualidade devem ser publicados."
+  ],
+  "hoje": "Hoje a lei já exige que a União defina parâmetros mínimos de potabilidade e que a entidade reguladora estabeleça indicadores de qualidade, mas não exige a publicação desses dados.",
+  "segundo_o_autor": "Segundo a justificação, casos de água com mau cheiro, cor alterada e ardência nos olhos foram relatados em diversos estados, incluindo um episódio no Rio de Janeiro com geosmina, substância que altera cheiro e cor da água. O autor afirma que, embora as empresas façam testes de potabilidade, a população não tem acesso a esses dados, o que considera falta de transparência. Ele argumenta que a publicação obrigatória reduziria acidentes e melhoraria o serviço.",
+  "depende_de": "Entra em vigor 90 dias após a publicação; cabe à entidade reguladora definir quais indicadores devem ser publicados.",
+  "gerado_em": "2026-12-08T02:03:49Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

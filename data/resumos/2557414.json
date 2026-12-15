@@ -1,0 +1,46 @@
+{
+ "id": 2557414,
+ "titulo": "Muda o Auxílio Gás para Auxílio Gás do Povo e cria a entrega de botijão gratuito",
+ "tldr": [
+  "Famílias de baixa renda podem receber o botijão de 13 kg de graça na revenda, como alternativa ao pagamento em dinheiro ou aos biodigestores. Concluída a implantação, a gratuidade passa a ser a forma preferencial.",
+  "Famílias do CadÚnico com renda por pessoa de até meio salário mínimo, revendas de gás, ANP, Caixa e Dataprev.",
+  "Virou a Lei 15.348, sancionada com veto parcial em 13/02/2026. A Câmara aprovou a medida em 02/02/2026, por 415 votos a 29."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-14T22:51:28Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2557414",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3055033",
+ "inteiro_teor": "cortado",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/L15348.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "4547be40987424a8",
+ "hash_tramitacao": "ed7c63ff555a01f3",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Auxílio Gás é um programa federal que ajuda famílias de baixa renda a comprar o gás de cozinha. Os ministérios do Desenvolvimento Social e de Minas e Energia administram o programa.",
+  "na_pratica": [
+   "Famílias do CadÚnico com renda por pessoa de até meio salário mínimo podem retirar o botijão de 13 kg de graça em revenda credenciada, trocando o vazio pelo cheio.",
+   "Revendas credenciadas não podem cobrar nada das famílias pela troca, salvo custos extras de entrega, e devem seguir preços regionais fixados pelo governo.",
+   "Quem recebe em dinheiro tem direito a, no mínimo, 50% do preço médio do botijão, pago de preferência à mulher responsável pela família.",
+   "Cada família só pode estar em uma modalidade: dinheiro, botijão gratuito ou biodigestor e outro fogão de baixa emissão."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "",
+  "depende_de": "Vale na publicação, mas a gratuidade depende de regulamento e de contrato com a Caixa e a Dataprev; a seleção das famílias segue o dinheiro disponível no orçamento.",
+  "gerado_em": "2026-12-14T22:51:28Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

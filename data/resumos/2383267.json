@@ -1,0 +1,49 @@
+{
+ "id": 2383267,
+ "titulo": "Muda a cobrança de Imposto de Renda sobre aplicações em fundos de investimento",
+ "tldr": [
+  "Fundos fechados passariam a ter o imposto cobrado duas vezes por ano (maio e novembro), como já ocorre nos fundos abertos, a partir de 1º de janeiro de 2024, com exceções para fundos de ações e de participações.",
+  "Investidores em fundos de investimento, especialmente fundos fechados, e administradores de fundos.",
+  "Perdeu a validade sem ser votada; o Congresso comunicou em 01/03/2024 o fim da vigência em 04/02/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T20:58:53Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2383267",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2479845",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 11.033, de 2004",
+  "Lei nº 10.406, de 2002",
+  "Lei nº 11.053, de 2004"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "739b6aa7df77a4d6",
+ "hash_tramitacao": "e82438e3439af0cb",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "Fundos de investimento reúnem dinheiro de vários cotistas, aplicado por um gestor. O imposto de renda não cobra sobre a carteira do fundo, e sim sobre o rendimento de cada cotista, e o administrador do fundo retém e recolhe o imposto.",
+  "na_pratica": [
+   "Cotistas de fundos, abertos ou fechados, passam a ter imposto de renda retido no último dia útil de maio e de novembro, a 15% como regra geral (20% em fundos de curto prazo).",
+   "No resgate, na amortização ou na venda das cotas, o cotista paga a diferença até chegar à alíquota da tabela, que vai de 22,5% a 15% conforme o prazo da aplicação.",
+   "Fundos de ações, fundos de participações e fundos de índice (menos os de renda fixa) que cumprirem requisitos ficam fora dessa cobrança semestral.",
+   "Prejuízos só podem ser descontados de ganhos no mesmo fundo ou em outro fundo do mesmo administrador e com o mesmo tipo de tributação."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a exposição de motivos, os cotistas de fundos abertos pagam imposto duas vezes por ano (o chamado come-cotas), enquanto os de fundos fechados só pagam no resgate ou na amortização, o que pode demorar muitos anos. O Poder Executivo afirma que isso tributa de forma diferente pessoas em situação equivalente e beneficia quem tem maior renda. A medida aplica a mesma regra a todos os fundos e reúne as normas em um só texto. O documento cita que fundos fechados com até 20 cotistas têm patrimônio de R$ 530,7 bilhões.",
+  "depende_de": "Vigora na publicação, mas a maior parte vale a partir de 1º de janeiro de 2024; a Receita Federal regulamenta. A medida perdeu a validade sem ser votada pelo Congresso.",
+  "gerado_em": "2026-12-04T21:02:30Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

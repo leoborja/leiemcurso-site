@@ -1,0 +1,49 @@
+{
+ "id": 2438294,
+ "titulo": "Suspende pagamentos do Fies durante a calamidade pública reconhecida no Rio Grande do Sul em 2024",
+ "tldr": [
+  "Estudantes com financiamento do Fies deixam de pagar parcelas, juros, multas e descontos em folha enquanto durar a calamidade. Quem aderir não pode ser marcado como inadimplente.",
+  "Estudantes com contrato do Fies em dia ou com atraso de até 180 dias em 07/05/2024.",
+  "Aguarda despacho do Presidente da Câmara dos Deputados desde a apresentação, em 05/06/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T02:31:55Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2438294",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2432960",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 10.260, de 2001"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "3076c40100aa9428",
+ "hash_tramitacao": "bfab3bd746ad35fa",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Fies é o fundo federal que empresta dinheiro a estudantes para pagar cursos em faculdades privadas; o estudante devolve o valor com juros depois.",
+  "na_pratica": [
+   "Estudantes do Fies ficam dispensados de pagar parcelas, juros, renegociações e multas durante a calamidade reconhecida em 07/05/2024.",
+   "O desconto em folha de salário para pagar o Fies também fica suspenso nesse período.",
+   "O estudante precisa pedir a suspensão ao banco do Fies e não pode ser registrado como inadimplente por isso.",
+   "Os valores não pagos serão cobrados depois, da forma definida pelo Poder Executivo."
+  ],
+  "hoje": "Nos contratos do Fies firmados até 2017, o estudante paga juros durante o curso e na carência de 18 meses após concluí-lo.",
+  "segundo_o_autor": "Segundo a justificação, as enchentes terão efeitos econômicos por muitos meses e podem impedir estudantes de continuar em faculdades privadas. A autora afirma que suspender os pagamentos garante a permanência no ensino superior. Ela cita que o estado teve 9.218 contratos renegociados no Desenrola Fies, renegociação que estaria ameaçada.",
+  "depende_de": "A forma de cobrar depois os valores suspensos depende de regulamentação do Poder Executivo; entra em vigor na publicação.",
+  "gerado_em": "2026-12-15T02:31:55Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "id": 2355599,
+ "titulo": "Impede a guarda compartilhada quando houver risco de violência doméstica ou familiar",
+ "tldr": [
+  "O juiz deixa de aplicar a guarda compartilhada quando há indícios de risco de violência doméstica ou familiar. Nas ações de guarda, ele deve perguntar antes sobre esse risco.",
+  "Pais e mães em disputa de guarda, crianças e adolescentes, juízes e o Ministério Público.",
+  "Virou a Lei 14.713 em 30/10/2023, após aprovação em comissões da Câmara. O último andamento é de 12/12/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T00:16:27Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2355599",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2257250",
+ "inteiro_teor": "completo",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/L14713.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "493e4c13a279f4b1",
+ "hash_tramitacao": "c87256d2bb4fa020",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Na guarda compartilhada, pai e mãe dividem as decisões e a responsabilidade pelo filho após a separação. O Código Civil faz dela a regra quando os dois não entram em acordo.",
+  "na_pratica": [
+   "Juízes não aplicam a guarda compartilhada se houver elementos que mostrem probabilidade de risco de violência doméstica ou familiar.",
+   "Antes da audiência de conciliação, o juiz deve perguntar às partes e ao Ministério Público se existe esse risco.",
+   "As partes têm 5 dias para apresentar provas ou indícios da violência."
+  ],
+  "hoje": "Antes, sem acordo entre os pais, o Código Civil mandava aplicar a guarda compartilhada, salvo se um deles declarasse ao juiz que não queria a guarda.",
+  "segundo_o_autor": "Segundo a justificação, a guarda compartilhada virou regra, mas há casos em que ela é inviável. O autor afirma que, havendo prova de risco à criança ou ao outro genitor, a guarda deve ficar com quem não é responsável pela violência. Ele defende que juiz e Ministério Público precisam saber dessas situações no processo.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-15T00:16:27Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

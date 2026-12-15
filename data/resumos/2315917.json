@@ -1,0 +1,44 @@
+{
+ "id": 2315917,
+ "titulo": "Atribui aos Tribunais Regionais Eleitorais a totalização dos votos de cada estado",
+ "tldr": [
+  "O texto altera o Código Eleitoral para deixar explícito que cada Tribunal Regional Eleitoral totaliza os votos de sua região, sem interferência de outros órgãos, e proíbe o Tribunal Superior Eleitoral de avocar essa competência.",
+  "Tribunais Regionais Eleitorais e o Tribunal Superior Eleitoral.",
+  "Está pronta para votação no Plenário da Câmara dos Deputados desde 01/11/2024, após aprovação do parecer na Comissão de Constituição e Justiça e de Cidadania em 29/10/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T01:46:20Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2315917",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2139893",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "7024b0ab7386a9bb",
+ "hash_tramitacao": "5fc5999b2c387da0",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Código Eleitoral distribui entre o Tribunal Superior Eleitoral e os Tribunais Regionais Eleitorais a tarefa de apurar e totalizar os votos de cada eleição.",
+  "na_pratica": [
+   "Os Tribunais Regionais Eleitorais passam a totalizar, sem interferência de outros órgãos, os votos de senador, deputado, vereador, governador e prefeito apurados em sua região.",
+   "Os Tribunais Regionais Eleitorais continuam enviando ao Tribunal Superior Eleitoral só a apuração parcial dos votos para presidente e vice-presidente.",
+   "Fica proibido delegar ou transferir essas competências ao Tribunal Superior Eleitoral, e qualquer ato administrativo que fizer isso fica nulo."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, nas eleições municipais de 2020 a totalização dos votos foi centralizada no Tribunal Superior Eleitoral pela primeira vez, sem debate prévio, sob justificativa de reduzir custos e riscos de ataques cibernéticos. A autora afirma que, ao contrário, foi nessa eleição centralizada que ocorreram ataques ao sistema, citando que o tribunal registrou 480 mil ataques por segundo. Ela argumenta que a matéria exige lei complementar, por tratar de competência de tribunais eleitorais.",
+  "depende_de": "O texto entra em vigor na data de publicação e não indica necessidade de regulamentação.",
+  "gerado_em": "2026-12-08T01:46:19Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

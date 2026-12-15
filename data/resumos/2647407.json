@@ -1,0 +1,47 @@
+{
+ "id": 2647407,
+ "titulo": "Obriga operadoras a autenticar e identificar ligações e a bloquear chamadas em massa",
+ "tldr": [
+  "Ligações sem autenticação são bloqueadas, e as de empresas mostram nome e logotipo. Quem faz mais de mil ligações por linha no dia, quase todas curtas, fica quinze dias sem poder ligar.",
+  "Operadoras de telefonia, empresas que fazem ligações em massa, usuários de telefone e a Anatel, agência que regula as telecomunicações.",
+  "Está em vigor desde a publicação, em 13/10/2026, e aguarda análise de comissão mista do Congresso, formada em 19/10/2026. O prazo no Congresso vai até 11/12/2026, prorrogável."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T20:01:04Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2647407",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3183445",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.472, de 1997"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "de379bab108c04b8",
+ "hash_tramitacao": "617ce5176f9c6073",
+ "tentativa": 2,
+ "entenda": {
+  "contexto": "A Anatel, agência federal que regula as telecomunicações, fiscaliza as operadoras de telefonia, que distribuem os números de telefone usados por pessoas e empresas.",
+  "na_pratica": [
+   "Operadoras de telefonia passam a ter de autenticar as chamadas e bloquear a entrega das não autenticadas, salvo exceções definidas pela Anatel.",
+   "Ligações autenticadas feitas por empresas devem aparecer para quem recebe com o nome empresarial e o logotipo, se houver.",
+   "Quem fizer mais de mil chamadas por linha ou dez mil no total num dia, com 85% ou mais de chamadas curtas, tem a capacidade de ligar bloqueada por quinze dias.",
+   "Órgãos públicos e serviços de saúde, segurança e defesa civil ficam fora desse bloqueio; operadoras que descumprirem a medida sofrem as punições da Lei Geral de Telecomunicações."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "",
+  "depende_de": "Vale desde a publicação; a Anatel tem sessenta dias para regulamentar; o bloqueio por excesso de chamadas vale em trinta dias e a autenticação depois da regulamentação; o cadastro de números é pago pelas operadoras.",
+  "gerado_em": "2026-12-04T20:04:04Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "id": 2447183,
+ "titulo": "Autoriza criar fundo federal para financiar obras de saúde, educação, segurança e renovação de frotas",
+ "tldr": [
+  "O governo pode criar o FIIS, fundo que empresta ou repassa dinheiro para infraestrutura social, inclusive linhas para renovar frotas de táxi, aplicativo e transporte escolar. Bancos do fundo do Nordeste podem renegociar dívidas.",
+  "Ministérios da Educação, Saúde e Justiça, estados e municípios, motoristas de táxi, aplicativo e transporte escolar, BNDES, Banco do Brasil e Caixa.",
+  "Virou a Lei 14.947/2024 em 02/08/2024, com veto parcial. O Congresso comunicou a análise do veto em 30/06/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-14T23:46:52Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2447183",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2450521",
+ "inteiro_teor": "completo",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/L14947.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "d0e6762b37c727d3",
+ "hash_tramitacao": "229a2f5b04240012",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O FIIS é um fundo federal para financiar escolas, unidades de saúde e segurança pública. Recebe dinheiro do orçamento da União, convênios e empréstimos, é administrado por comitê coordenado pela Casa Civil e operado por BNDES, Banco do Brasil e Caixa.",
+  "na_pratica": [
+   "O FIIS faz empréstimos e repasses sem retorno a projetos de educação, saúde e segurança pública, conforme proporção definida a cada ano pelo comitê gestor.",
+   "Motoristas de táxi, aplicativo e transporte escolar podem obter financiamento para trocar o veículo, com modelos habilitados pelo Ministério do Desenvolvimento, Indústria, Comércio e Serviços.",
+   "Os bancos do fundo devem publicar na internet dados das operações, como valores, taxas, inadimplência e perfil dos beneficiários.",
+   "Os bancos que operam o Fundo de Desenvolvimento do Nordeste podem renegociar prazos e condições de empréstimos com risco da União."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, faltam equipamentos de saúde, educação e segurança, e um fundo permitiria financiar essas obras com rapidez. O autor afirma que os empréstimos não afetam o resultado das contas públicas, pois o risco fica com o banco. Ele compara com o Fundo Clima, que tem parte de empréstimos e parte de repasses. O projeto original não previa as linhas para renovar frotas de veículos.",
+  "depende_de": "Depende de criação pelo Poder Executivo, de regulamento e de dinheiro previsto no orçamento anual; até 2% do fundo pode pagar sua administração.",
+  "gerado_em": "2026-12-14T23:46:52Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

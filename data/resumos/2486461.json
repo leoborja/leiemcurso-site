@@ -1,0 +1,47 @@
+{
+ "id": 2486461,
+ "titulo": "Cria programa que dá créditos tributários à indústria química de 2027 a 2031",
+ "tldr": [
+  "Indústrias químicas habilitadas podem abater do IRPJ e da CSLL até 6% do valor de compra de matérias-primas ou até 3% da receita em projetos de investimento, ou receber o valor em dinheiro.",
+  "Centrais petroquímicas, indústrias químicas e biorrefinarias que cumpram os requisitos, e o Ministério do Desenvolvimento, Indústria, Comércio e Serviços.",
+  "Virou a Lei 15.294/2025 em 19/12/2025, com vetos parciais. A Câmara aprovou o texto em 29/10/2025 e o Senado o enviou à sanção."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-14T23:31:11Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2486461",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2865057",
+ "inteiro_teor": "completo",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/L15294.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "5e8ae7374d062158",
+ "hash_tramitacao": "69326a912143da57",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Presiq é um programa federal de incentivos para a indústria química, com foco em menor emissão de carbono e modernização. As empresas se habilitam junto ao Ministério do Desenvolvimento, Indústria, Comércio e Serviços.",
+  "na_pratica": [
+   "Empresas habilitadas na modalidade industrial ganham crédito de até 6% do valor pago em insumos como nafta, etano e gás natural, com teto global de dois bilhões e quinhentos milhões de reais por ano.",
+   "Empresas com projeto de ampliação ou modernização aprovado ganham crédito de até 3% da receita bruta, com teto global de R$ 500 milhões por ano.",
+   "Para entrar, a empresa deve estar no lucro real, em dia com tributos federais e manter o número de empregados de 1º de janeiro de 2025.",
+   "As empresas devem aplicar em pesquisa ao menos 8% ou 10% dos créditos usados, conforme a modalidade."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a indústria química brasileira perdeu produção e mercado para importados, sobretudo da Ásia. O programa estimula investimento e descarbonização usando vantagens naturais do país. O autor cita que o setor operou com 64% da capacidade instalada. Ele espera geração de empregos e redução do déficit comercial do setor.",
+  "depende_de": "Os créditos valem de 2027 a 2031, devem constar do orçamento anual, e o Ministério do Desenvolvimento deve definir regras da modalidade investimento em 90 dias.",
+  "gerado_em": "2026-12-14T23:31:11Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

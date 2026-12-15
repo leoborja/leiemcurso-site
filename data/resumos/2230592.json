@@ -1,0 +1,47 @@
+{
+ "id": 2230592,
+ "titulo": "Garante atendimento domiciliar pelo SUS a pacientes com mobilidade reduzida",
+ "tldr": [
+  "Pacientes com mobilidade reduzida, temporária ou permanente, passam a ter direito a receber em casa procedimentos de saúde que podem ser feitos nesse ambiente sem perda de qualidade ou segurança.",
+  "Pacientes do SUS com dificuldade de locomoção, como idosos, pessoas com deficiência e pessoas com doenças incapacitantes, e as equipes de saúde que os atendem.",
+  "Aguarda parecer da relatoria na Comissão de Saúde da Câmara dos Deputados desde 20/05/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:35:01Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2230592",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1837370",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.080, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "08cdeae42c30fbbe",
+ "hash_tramitacao": "2547cf19713aaff7",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O SUS já tem um subsistema de atendimento e internação domiciliar, feito por equipes de saúde, previsto na Lei nº 8.080, de 1990.",
+  "na_pratica": [
+   "Pacientes com mobilidade reduzida, de forma temporária ou definitiva, passam a ter direito ao atendimento domiciliar para procedimentos que possam ser feitos em casa sem perda de qualidade ou segurança.",
+   "O médico que acompanha o paciente ou a equipe de saúde da família passa a poder constatar a restrição de mobilidade e indicar quais serviços podem ser feitos no domicílio."
+  ],
+  "hoje": "A lei atual já prevê o atendimento domiciliar no SUS, mas, segundo a justificação, só após indicação médica e concordância do paciente e da família, sem deixar claro quais pacientes têm esse direito.",
+  "segundo_o_autor": "Segundo a justificação, a redação atual da lei deixa margem muito ampla para que profissionais de saúde decidam, por critério próprio, quem tem direito ao atendimento domiciliar. A autora afirma que procedimentos como vacinação, curativos, coleta de exames e aplicação de alguns medicamentos podem ser feitos em casa sem prejuízo ao paciente, e que restrições de mobilidade podem levar ao agravamento de quadros clínicos quando a pessoa não consegue buscar atendimento.",
+  "depende_de": "O texto entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-08T03:35:01Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

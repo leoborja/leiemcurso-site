@@ -1,0 +1,49 @@
+{
+ "id": 2170714,
+ "titulo": "Permite que estados e municípios cobrem diretamente planos de saúde pelo ressarcimento ao SUS",
+ "tldr": [
+  "Estados e municípios que firmarem convênio passam a poder fiscalizar e cobrar das operadoras de planos de saúde o valor devido ao SUS por atendimentos a seus clientes, ficando com todo o valor cobrado.",
+  "Operadoras de planos de saúde, estados e municípios, e o Fundo Nacional de Saúde.",
+  "Tramita junto com o PL 7419/2006 na Comissão de Trabalho, Administração e Serviço Público da Câmara; último andamento em 31/03/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T01:14:21Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2170714",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1648415",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.656, de 1998",
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "91b1c18909efb79c",
+ "hash_tramitacao": "905d52114dcba1ec",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Quando um cliente de plano de saúde usa o SUS, a lei obriga a operadora a ressarcir o sistema público; hoje esse ressarcimento é cobrado e dividido só pela ANS e pelo Fundo Nacional de Saúde.",
+  "na_pratica": [
+   "Estados e municípios que fizerem convênio passam a poder fiscalizar e cobrar das operadoras o ressarcimento devido ao SUS.",
+   "Nesse caso, o estado ou município fica com a totalidade dos valores cobrados, em vez de dividir com o Fundo Nacional de Saúde.",
+   "Sem convênio, a regra atual continua: a cobrança é feita pela ANS, com parte do valor indo ao Fundo Nacional de Saúde e parte ao fundo de saúde local."
+  ],
+  "hoje": "Hoje o ressarcimento ao SUS é cobrado pela ANS e repassado ao Fundo Nacional de Saúde, sem divisão fixa de percentual com os fundos de saúde estaduais ou municipais.",
+  "segundo_o_autor": "",
+  "depende_de": "Entra em vigor na data de publicação; depende de convênio entre o ente da federação e a União para que o estado ou município passe a fiscalizar e cobrar.",
+  "gerado_em": "2026-12-08T01:14:21Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

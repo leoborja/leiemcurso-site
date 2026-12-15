@@ -1,0 +1,47 @@
+{
+ "id": 2640434,
+ "titulo": "Garante que o saldo do FGTS renda no mínimo a inflação medida pelo IPCA mais juros legais",
+ "tldr": [
+  "Hoje o FGTS é corrigido pelas regras da poupança mais 3% ao ano. Passaria a render, no mínimo, a inflação (IPCA) mais os juros legais do Código Civil, sem contar a distribuição de lucros do fundo.",
+  "Trabalhadores com conta no FGTS e a Caixa Econômica Federal, que administra o fundo.",
+  "Tramita junto (apensado) com o PL 842/2026 na Comissão de Trabalho da Câmara, onde foi juntado em 10/11/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T19:41:19Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2640434",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3164123",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.036, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "1838bd65f41f399d",
+ "hash_tramitacao": "568a0396d6573ad3",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "O FGTS é uma conta em nome do trabalhador com carteira assinada, na qual o empregador deposita todo mês 8% do salário. O dinheiro é corrigido e rende juros, é administrado pela Caixa Econômica Federal e segue regras de um conselho com representantes de trabalhadores, empregadores e governo.",
+  "na_pratica": [
+   "O saldo do FGTS passa a ter de render, no mínimo, a inflação medida pelo IPCA do IBGE mais os juros legais previstos no Código Civil.",
+   "A correção pela inflação e os juros passam a ser somados como partes separadas do rendimento.",
+   "A distribuição de lucros do fundo aos trabalhadores deixa de contar para atingir esse mínimo e passa a ser um valor extra.",
+   "Se o cálculo dos juros legais der zero, o saldo continua sendo corrigido pelo menos pela inflação do IPCA."
+  ],
+  "hoje": "Hoje o saldo do FGTS é corrigido pelas mesmas regras de atualização da poupança, mais juros de 3% ao ano.",
+  "segundo_o_autor": "Segundo a justificação, o FGTS é patrimônio do trabalhador, e a correção pela inflação só repõe perdas, sem pagar pelo uso do dinheiro. O autor afirma que os juros legais são o pagamento mínimo reconhecido pela lei pelo uso do dinheiro de outra pessoa. Segundo ele, a mudança não impede o fundo de continuar financiando moradia, saneamento e infraestrutura.",
+  "depende_de": "Entra em vigor na publicação, mas só vale para os rendimentos a partir de 1º de janeiro do ano seguinte; o texto não diz como o fundo pagará o custo extra.",
+  "gerado_em": "2026-12-04T19:44:46Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "id": 2545815,
+ "titulo": "Exclui os impostos pagos na compra do veículo do valor usado para calcular o IPVA",
+ "tldr": [
+  "O IPVA passa a ser calculado sobre o valor do veículo sem os tributos da compra ou importação. Os estados devem divulgar todo ano a estimativa desses tributos por modelo para abatê-la do valor de mercado.",
+  "Donos de veículos e os estados e o Distrito Federal, que cobram o IPVA.",
+  "O Plenário da Câmara aprovou por unanimidade, em 17/03/2026, que o projeto tramite com prioridade (urgência). Está pronto para votação no Plenário."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T20:34:35Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2545815",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2975050",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "cc39bdb2a8372266",
+ "hash_tramitacao": "cf7a2f1ab45d0ab4",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "O IPVA é o imposto anual cobrado pelos estados e pelo Distrito Federal de quem é dono de carro, moto ou outro veículo. O valor sai de uma base de cálculo, que é o valor do veículo usado como referência.",
+  "na_pratica": [
+   "Os estados passam a calcular o IPVA sem incluir no valor do veículo os tributos cobrados na compra ou na importação.",
+   "Na compra de veículo novo, a base é o valor da nota fiscal, somados opcionais, acessórios e despesas da venda, e descontados os tributos.",
+   "Para veículos comprados em anos anteriores, vale o valor médio de mercado da tabela da Secretaria de Fazenda estadual, descontada uma estimativa dos tributos.",
+   "Os estados e o Distrito Federal devem divulgar todo ano essa estimativa dos tributos, levando em conta marca, modelo, potência, espécie ou ano de fabricação."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, os estados calculam o IPVA sobre valores que já incluem tributos como ICMS, IPI, COFINS e PIS/Pasep, o que, para o autor, cobra imposto sobre imposto. Segundo ele, excluir esses tributos faz o IPVA refletir só o valor do bem. O autor afirma que a queda na arrecadação pode ser compensada por menos atraso no pagamento e cita que, em outubro de 2024, 42,2% dos motoristas tinham débitos do tributo em aberto.",
+  "depende_de": "Entra em vigor na publicação, mas só produz efeitos a partir de 1º de janeiro do ano seguinte.",
+  "gerado_em": "2026-12-04T20:37:52Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

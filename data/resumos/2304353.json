@@ -1,0 +1,47 @@
+{
+ "id": 2304353,
+ "titulo": "Cria estatuto e comitê nacional para unificar notas fiscais e declarações de impostos",
+ "tldr": [
+  "União, estados e municípios passam a seguir padrões comuns para notas fiscais eletrônicas, cadastros e guias de pagamento. Também podem compartilhar dados fiscais e enviar declarações já preenchidas.",
+  "Empresas e demais contribuintes, Receita Federal e secretarias de Fazenda de estados, Distrito Federal e municípios.",
+  "Virou a Lei Complementar 199 em 01/08/2023, com vetos parciais. O Congresso derrubou vetos em 14/12/2023 e a parte vetada foi promulgada."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T00:16:27Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2304353",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2095275",
+ "inteiro_teor": "completo",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/leis/lcp/Lcp199.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "649d41045df771d6",
+ "hash_tramitacao": "06bb7895cac5a672",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Obrigações acessórias são as tarefas que o contribuinte cumpre além de pagar o imposto: emitir notas, preencher declarações e manter cadastros.",
+  "na_pratica": [
+   "A lei cria a Nota Fiscal Brasil Eletrônica e o Registro Cadastral Unificado, um cadastro fiscal único.",
+   "Um comitê com 6 representantes da Receita Federal, 6 dos estados e 6 dos municípios define os padrões nacionais. Os membros não são pagos.",
+   "Para definir as regras, o comitê precisa do voto de 3/5 dos membros e de consulta pública antes. Ele é presidido por um representante da União.",
+   "As regras especiais do Simples Nacional para micro e pequenas empresas continuam valendo."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, empresas gastam muito para cumprir regras de impostos que mudam de cidade para cidade. A nota fiscal nacional única e as declarações já preenchidas reduziriam esses custos. O autor cita que existem manuais diferentes para os 5.570 municípios. Ele também espera menos sonegação, já que os governos teriam acesso às notas.",
+  "depende_de": "Vale desde a publicação. Cabe ao Poder Executivo federal dar ao comitê as condições para funcionar, e os padrões dependem das decisões do comitê.",
+  "gerado_em": "2026-12-15T00:16:27Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "id": 2190587,
+ "titulo": "Define em lei a quantidade de dígitos extras no número de candidato a vereador",
+ "tldr": [
+  "A quantidade de algarismos acrescentados ao número da sigla na identificação de candidatos a vereador passa de três para dois, deixando de ser fixada só por resolução do Tribunal Superior Eleitoral.",
+  "Candidatos a vereador e as siglas às quais estão filiados.",
+  "Está na Comissão de Constituição e Justiça da Câmara; relatoria apresentou parecer pela aprovação em 10/12/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:04:16Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2190587",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1706917",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "39cba85961ee83d8",
+ "hash_tramitacao": "2cc91f5ecf28dd92",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A lei das eleições define regras para a identificação numérica dos candidatos; para quem concorre a cargo municipal de vereador, o número de dígitos extras é hoje fixado pelo Tribunal Superior Eleitoral.",
+  "na_pratica": [
+   "Quem se candidata ao cargo de vereador passa a concorrer com o número de sua sigla acrescido de dois algarismos à direita, em vez de três.",
+   "A regra do número de dígitos extras passa a constar na própria lei eleitoral, em vez de em resolução do Tribunal Superior Eleitoral."
+  ],
+  "hoje": "Hoje o Tribunal Superior Eleitoral fixa em até três algarismos a identificação numérica do candidato ao cargo de vereador, quando o número de candidatos não excede cem.",
+  "segundo_o_autor": "Segundo a justificação, a lei eleitoral define os critérios do número dos candidatos a cargos majoritários e a deputado, mas deixou a definição do número do candidato municipal a cargo do Tribunal Superior Eleitoral. O autor afirma que reduzir o número de dígitos facilitaria ao eleitor identificar esse candidato. Ele argumenta que não haveria confusão numérica com deputados, pois as eleições não ocorrem no mesmo pleito.",
+  "depende_de": "O texto entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-08T03:04:16Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

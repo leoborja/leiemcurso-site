@@ -1,0 +1,50 @@
+{
+ "id": 2405983,
+ "titulo": "Troca contribuição de empresas sobre salários e faturamento por tributo sobre movimentação financeira",
+ "tldr": [
+  "Cria uma contribuição sobre movimentações financeiras, semelhante à antiga CPMF, para financiar a Previdência, zera a contribuição patronal sobre a folha e extingue as contribuições ao INCRA e o Salário-Educação.",
+  "Empresas, trabalhadores e segurados do INSS, quem movimenta dinheiro no sistema financeiro, o INCRA e a educação pública financiada pelo Salário-Educação.",
+  "Apresentada em 22/11/2023, aguarda despacho do presidente da Câmara desde então, sem envio às comissões."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T02:36:45Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2405983",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2362917",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Constituição Federal",
+  "Lei nº 8.212, de 1991"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "d15d158963d6fff5",
+ "hash_tramitacao": "058a16aae1d40e7f",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A seguridade social (saúde, Previdência e assistência) é paga com dinheiro dos orçamentos públicos e com contribuições de empresas, sobre salários, faturamento e lucro, e de trabalhadores, sobre o salário.",
+  "na_pratica": [
+   "Empresas deixam de pagar contribuição sobre a folha de salários e sobre a receita ou faturamento, e a alíquota patronal ao INSS cai para 0%.",
+   "Quem movimenta ou transfere valores e créditos financeiros passa a pagar uma nova contribuição, cujo dinheiro vai só para a Previdência Social.",
+   "Trabalhadores têm a contribuição ao INSS reduzida na medida necessária para compensar o que pagarem com a nova contribuição.",
+   "As contribuições ao INCRA, órgão da reforma agrária, e o Salário-Educação, que financia o ensino, deixam de existir."
+  ],
+  "hoje": "A Constituição permite cobrar das empresas contribuições sobre a folha de salários, sobre a receita ou faturamento e sobre o lucro, além da contribuição do trabalhador sobre o salário.",
+  "segundo_o_autor": "Segundo a justificação, os tributos sobre a folha de pagamento pesam sobre as empresas e desestimulam contratações. O texto troca essa cobrança por uma contribuição sobre movimentação financeira, parecida com a antiga CPMF. O autor transcreve estudo que diz que o fim da contribuição patronal reduziria em cerca de 60% o custo tributário trabalhista e daria receitas mais estáveis ao INSS.",
+  "depende_de": "As mudanças só produzem efeito quando entrar em vigor a lei que criar a nova contribuição; as novas alíquotas dos trabalhadores dependem de lei complementar.",
+  "gerado_em": "2026-12-15T02:36:45Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "id": 2632728,
+ "titulo": "Permite deduzir do imposto de renda doações ao Fundo Nacional de Segurança Pública",
+ "tldr": [
+  "Doações em dinheiro ao fundo federal de segurança pública podem ser abatidas do imposto: até 3% para pessoas físicas e até 1% para empresas no lucro real, por cinco anos. O dinheiro vai para ações contra a violência contra a mulher.",
+  "Contribuintes pessoas físicas que fazem a declaração completa, empresas tributadas pelo lucro real e a Receita Federal.",
+  "Aguarda parecer na Comissão de Segurança Pública e Combate ao Crime Organizado da Câmara. O prazo para emendas terminou em 11/11/2026 sem nenhuma emenda."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T19:41:19Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2632728",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3147453",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.756, de 2018",
+  "Lei nº 9.250, de 1995",
+  "Lei nº 9.249, de 1995"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "42f81c25ff3edcb6",
+ "hash_tramitacao": "b99b540f61a8e81e",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "O Fundo Nacional de Segurança Pública (FNSP) é um fundo federal gerido pelo ministério da área que financia ações de segurança, como equipamentos, policiamento, presídios e enfrentamento da violência contra a mulher.",
+  "na_pratica": [
+   "Pessoas físicas podem abater do imposto de renda doações em dinheiro ao FNSP, até 3% do imposto devido, só na declaração completa entregue no prazo.",
+   "Empresas tributadas pelo lucro real podem abater até 1% do imposto devido, sem poder descontar a doação do lucro nem da base da contribuição sobre o lucro.",
+   "O dinheiro doado só pode ir para ações de enfrentamento da violência contra a mulher, conforme decidir o conselho gestor do fundo; a Receita Federal fiscaliza.",
+   "Quem não pagar a doação até o vencimento da primeira cota ou cota única do imposto perde o abatimento e paga a diferença com acréscimos."
+  ],
+  "hoje": "Pessoas físicas já podem abater doações a fundos da criança e do idoso e apoio à cultura e ao audiovisual, com teto conjunto de 12% do imposto; doações ao FNSP não estão entre elas.",
+  "segundo_o_autor": "Segundo a justificação, a violência contra a mulher persiste e cresce, sobretudo em cidades menores. O autor cita que o Brasil registrou 1.568 vítimas de feminicídio em 2025. Segundo ele, permitir que o contribuinte destine parte do imposto ao fundo cria uma fonte estável para prevenção, acolhimento e proteção. Ele compara com as deduções já existentes para os fundos da criança e do adolescente e do idoso.",
+  "depende_de": "Entra em vigor na publicação, e o benefício vale nos cinco anos seguintes; o prazo de pagamento segue instruções da Receita Federal.",
+  "gerado_em": "2026-12-04T19:44:46Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "id": 2335811,
+ "titulo": "Obriga bancos a limitar valores de transações via Pix conforme histórico do cliente",
+ "tldr": [
+  "Cria obrigações de segurança para instituições do Pix, como limites de transação por histórico do cliente e mecanismos para devolver valores roubados por fraude.",
+  "Instituições financeiras e de pagamento participantes do Pix, o Banco Central e consumidores.",
+  "Tramita em conjunto com o PL 3190/2021 na Comissão de Defesa do Consumidor, última movimentação em 22/12/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:04:16Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2335811",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2210320",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "31eb2333c84e75a7",
+ "hash_tramitacao": "e97f3e62e7e841c4",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Pix e outros sistemas de pagamento no Brasil são regulados pelo Banco Central e operados por bancos e instituições de pagamento, sob a Lei 12.865/2013.",
+  "na_pratica": [
+   "Instituições participantes do Pix e do Sistema de Pagamentos Brasileiro passam a ter de limitar o valor das transações de acordo com o histórico de movimentação de cada cliente.",
+   "Consumidores passam a poder desabilitar ou excluir funções de pagamento nos aplicativos e canais digitais das instituições financeiras.",
+   "O Banco Central deve criar uma base de dados, a partir do cadastro de contas já existente, para ajudar as instituições a combater fraudes.",
+   "Bancos e demais participantes do sistema devem oferecer solução tecnológica capaz de devolver valores roubados por fraude e dificultar a triangulação de dinheiro obtido com estelionato."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o Pix reduziu custos e ampliou a inclusão financeira, mas também aumentou fraudes, com prejuízos mensais que, segundo a autora, superam R$ 300 milhões, ligados às chamadas Gangues do Pix. Ela afirma que limitar transações pelo histórico do cliente e permitir desabilitar funções de pagamento são medidas simples para reduzir essa criminalidade. Ela argumenta que o Banco Central deve compartilhar a responsabilidade de prover dados e mecanismos de segurança junto às instituições participantes.",
+  "depende_de": "Entra em vigor na data de publicação; a solução tecnológica de devolução de valores fraudados depende de regulamentação do Poder Executivo.",
+  "gerado_em": "2026-12-08T03:04:16Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

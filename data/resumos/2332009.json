@@ -1,0 +1,48 @@
+{
+ "id": 2332009,
+ "titulo": "Cria piso salarial para vigilantes reajustado todo ano pela inflação",
+ "tldr": [
+  "Fixa um piso salarial mínimo para vigilantes, reajustado todo ano pela variação do INPC, índice de inflação do IBGE.",
+  "Vigilantes contratados por empresas privadas, conforme a Lei nº 7.102/1983.",
+  "Aguarda parecer na Comissão de Trabalho da Câmara desde 30/04/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:35:01Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2332009",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2196606",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 7.102, de 1983",
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "ce7b8bc2acea7680",
+ "hash_tramitacao": "c65776fbb1c1adc8",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Lei nº 7.102/1983 regula a atividade de vigilante, profissional que atua na segurança de bancos, empresas e eventos. O texto cria um piso salarial mínimo para essa categoria.",
+  "na_pratica": [
+   "Vigilantes passam a ter direito a um piso salarial fixado em valor definido no texto, reajustado no mês de publicação da lei pela variação acumulada do INPC.",
+   "A partir do ano seguinte, o piso é reajustado todo ano, no mês de publicação da lei, pela variação do INPC dos doze meses anteriores."
+  ],
+  "hoje": "Hoje a lei que regula a profissão de vigilante não fixa um piso salarial para a categoria.",
+  "segundo_o_autor": "Segundo a justificação, os vigilantes exercem atividade de risco, sujeitos a assaltos e sequestros por organizações armadas, mas recebem salário médio inferior ao proposto pelo projeto, sendo o Distrito Federal a localidade de maior remuneração média da categoria. O autor defende um piso que dê maior dignidade a esses trabalhadores, considerando o desgaste psicológico da função.",
+  "depende_de": "Entra em vigor trinta dias após a publicação.",
+  "gerado_em": "2026-12-08T03:35:01Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

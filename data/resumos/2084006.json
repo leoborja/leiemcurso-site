@@ -1,0 +1,47 @@
+{
+ "id": 2084006,
+ "titulo": "Permite deduzir do imposto de renda até 15% da renda bruta em doações a igrejas e entidades sociais",
+ "tldr": [
+  "Cria um limite específico de 15% da renda bruta para a dedução de dízimos, doações ou ofertas feitas a entidades religiosas ou de assistência social sem fins lucrativos no imposto de renda da pessoa física.",
+  "Contribuintes pessoa física que fazem doações a entidades religiosas ou de assistência social, e essas entidades.",
+  "Aguarda parecer na Comissão de Finanças e Tributação da Câmara desde 18/09/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T04:33:07Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2084006",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1456588",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.250, de 1995"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "d6a2e8ed89490481",
+ "hash_tramitacao": "e595bb8fe227b362",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O imposto de renda da pessoa física permite hoje algumas deduções específicas da base de cálculo, como gastos com saúde e educação, listadas na lei em vigor.",
+  "na_pratica": [
+   "Contribuintes podem deduzir da base de cálculo do imposto de renda os valores doados a entidades religiosas ou de assistência social sem fins lucrativos.",
+   "Essa dedução fica limitada a 15% da renda bruta do contribuinte no ano."
+  ],
+  "hoje": "A lista atual de deduções da base de cálculo do imposto de renda, prevista em lei, não inclui dízimos, doações ou ofertas a entidades religiosas ou de assistência social como item dedutível.",
+  "segundo_o_autor": "Segundo a justificação, não há hoje regulação específica para quem deseja doar a instituições de caridade, filantropia ou igrejas. O autor afirma que essas entidades prestam atividades de assistência social, muitas vezes onde o Estado não chega, e que facilitar as doações por lei ajudaria essas entidades a manter suas atividades.",
+  "depende_de": "Entra em vigor na data de publicação; o texto não menciona gasto público, pois trata de dedução no imposto de renda das pessoas físicas.",
+  "gerado_em": "2026-12-08T04:33:07Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

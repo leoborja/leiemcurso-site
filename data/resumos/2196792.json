@@ -1,0 +1,49 @@
+{
+ "id": 2196792,
+ "titulo": "Permite à Anvisa alterar o prazo de validade de medicamentos já registrados",
+ "tldr": [
+  "A Anvisa passa a poder mudar a validade de um medicamento depois de registrado, por decisão própria ou do fabricante, com base em estudos sobre segurança e eficácia do remédio além do prazo original.",
+  "Fabricantes de medicamentos e a Anvisa.",
+  "Aguarda apreciação do Senado desde 12/05/2025, após aprovação da redação final na Comissão de Constituição e Justiça e de Cidadania em 26/03/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T01:20:27Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2196792",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1728261",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 6.360, de 1976"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "68c6f99dcf7e0c0b",
+ "hash_tramitacao": "c5578c15b7de4629",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Anvisa é o órgão federal que registra medicamentos e define regras sobre embalagem e validade. Hoje o prazo de validade consta do registro feito junto a ela.",
+  "na_pratica": [
+   "A Anvisa passa a poder determinar a mudança do prazo de validade de uso de um medicamento já registrado, com base em estudos científicos.",
+   "O fabricante também pode pedir a mudança de prazo na renovação do registro, apresentando estudos sobre a manutenção da segurança e do efeito do remédio.",
+   "A Anvisa deve comunicar o fabricante antes de alterar o prazo, e ele pode se manifestar durante a avaliação.",
+   "Se o prazo for alterado, o fabricante deve passar a informar o novo prazo nas embalagens."
+  ],
+  "hoje": "Hoje a lei prevê que o registro de medicamento inclui o prazo de validade, mas não trata de revisão posterior desse prazo com base em novos estudos.",
+  "segundo_o_autor": "Segundo a justificação, estudos mostram que medicamentos continuam estáveis mesmo anos após o prazo informado na embalagem, e hoje o fabricante define esse prazo sem seguir sempre critérios científicos, inclusive por interesse em vendas repetidas. O autor afirma que isso gera descarte de remédios ainda em boas condições, com prejuízo para pacientes, para o SUS e para o meio ambiente. Ele cita que um programa do governo americano economizou dois bilhões de dólares ao estender prazos de validade de estoques.",
+  "depende_de": "Entra em vigor depois de decorrido um prazo após a publicação, conforme o próprio texto.",
+  "gerado_em": "2026-12-08T01:20:27Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

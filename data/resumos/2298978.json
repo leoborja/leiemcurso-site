@@ -1,0 +1,44 @@
+{
+ "id": 2298978,
+ "titulo": "Limita transferências via PIX a 500 reais por dia",
+ "tldr": [
+  "Transferências via PIX ficariam limitadas a 500 reais por dia; valores acima disso seriam de responsabilidade do banco, que teria de devolver o excedente ao cliente, em dobro se não devolver em até 24 horas.",
+  "Clientes de instituições bancárias que usam o PIX e as próprias instituições financeiras.",
+  "Rejeitada em parecer da Comissão de Defesa do Consumidor da Câmara em 10/02/2026, que também rejeitou propostas apensadas e aprovou outra (PL 1130/2024); aguarda deliberação da comissão."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:55:47Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2298978",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2074421",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "1579fec22e76182e",
+ "hash_tramitacao": "885b80687a7acce9",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O PIX é o sistema de transferência instantânea entre contas bancárias no Brasil, hoje sem limite de valor fixado em lei.",
+  "na_pratica": [
+   "Transferências via PIX ficariam limitadas a 500 reais por dia por cliente.",
+   "Transferências acima desse valor seriam de responsabilidade do banco, que deveria devolver o excedente ao cliente que reclamasse.",
+   "Se o banco não devolver o valor em até 24 horas após a reclamação, teria de pagar o dobro do valor, com juros de 1% ao mês e correção monetária."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificativa, o autor afirma que transferências irregulares via PIX vêm ocorrendo diariamente no país, incluindo casos de pessoas sequestradas e forçadas a fazer transferências para criminosos. Ele argumenta que limitar o valor diário dificultaria que criminosos soubessem se já houve outras transferências, reduzindo esse tipo de crime, e que os bancos deveriam responder por transferências acima do limite.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-08T02:55:47Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

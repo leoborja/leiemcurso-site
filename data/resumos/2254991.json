@@ -1,0 +1,44 @@
+{
+ "id": 2254991,
+ "titulo": "Permite usar o salário anterior à redução por calamidade para pedir financiamento do Minha Casa Minha Vida",
+ "tldr": [
+  "Para quem teve salário reduzido ou contrato suspenso por programa emergencial durante estado de calamidade, a análise de crédito do financiamento habitacional passa a considerar a renda anterior à redução, não a reduzida.",
+  "Trabalhadores com redução de jornada e salário ou suspensão de contrato, que pedem financiamento pelo Minha Casa Minha Vida.",
+  "Está na Comissão de Desenvolvimento Urbano da Câmara, aguardando designação de relator desde 27/07/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:13:48Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2254991",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1902967",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "dabccf2aec9aff0f",
+ "hash_tramitacao": "2a68292007da2be2",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Minha Casa Minha Vida é o programa federal de financiamento habitacional; para conceder o crédito, os bancos analisam a renda do trabalhador.",
+  "na_pratica": [
+   "Trabalhadores que aderiram a programa de redução de jornada e salário ou suspensão de contrato por calamidade pública passam a ter a renda anterior considerada na análise de crédito.",
+   "O valor levado em conta é o salário recebido imediatamente antes da vigência da Medida Provisória 936/2020.",
+   "A regra vale durante a vigência do estado de calamidade pública."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, trabalhadores que recebiam auxílio emergencial por redução temporária de renda, prevista para durar apenas 4 meses, poderiam ser negados no financiamento habitacional por uma queda passageira na renda. O autor afirma que não há lógica em negar um financiamento de 360 meses por uma redução de 4 meses, com garantia de retorno ao emprego.",
+  "depende_de": "O texto não fixa data de entrada em vigor nem menciona fonte de recursos; aplica-se enquanto durar o estado de calamidade pública mencionado.",
+  "gerado_em": "2026-12-08T02:13:48Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

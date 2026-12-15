@@ -1,0 +1,49 @@
+{
+ "id": 2645664,
+ "titulo": "Obriga devolução imediata de créditos do IBS e da CBS às empresas, no mesmo ciclo do pagamento",
+ "tldr": [
+  "Empresas com saldo a receber dos novos tributos sobre consumo passam a ser ressarcidas no mesmo prazo e sistema em que pagam, em vez de esperar até 180 dias. Se o Fisco não responder em 7 dias, a devolução ocorre nos 7 dias seguintes.",
+  "Empresas que pagam IBS e CBS, a Receita Federal e o Comitê Gestor do IBS.",
+  "Apresentado em 03/09/2026, aguarda despacho do Presidente da Câmara dos Deputados; ainda não foi enviado às comissões."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T01:46:17Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2645664",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3177432",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei Complementar nº 214, de 2025"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "281703ab58bb770f",
+ "hash_tramitacao": "3b05c4d2ad9479be",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "IBS e CBS são os tributos sobre consumo criados pela reforma tributária. A empresa desconta do que deve o tributo já pago nas compras; se sobrar crédito, pode pedir a devolução. A Receita Federal analisa a CBS, e o Comitê Gestor do IBS, de estados e municípios, analisa o IBS.",
+  "na_pratica": [
+   "Empresas com crédito sobrando passam a ter direito à devolução por pedido eletrônico, analisado de forma automática pela Receita Federal e pelo Comitê Gestor do IBS.",
+   "Quando o tributo é recolhido no momento do pagamento da compra, o crédito é abatido na hora e a diferença vai para a conta bancária da empresa no mesmo ciclo.",
+   "A Receita e o Comitê Gestor têm 7 dias para responder; sem resposta, devolvem em mais 7 dias, e o atraso gera correção diária pela Selic.",
+   "Se houver fiscalização, os prazos param e o crédito aprovado é devolvido em até 7 dias após o fim dela, que não pode passar de 360 dias."
+  ],
+  "hoje": "O Fisco tem até 30, 60 ou 180 dias para analisar o pedido, conforme o caso; sem resposta, devolve em 15 dias. Os prazos menores valem para bens do ativo e pedidos dentro de um limite médio.",
+  "segundo_o_autor": "Segundo a justificação, o governo cobra os tributos no momento da venda, mas pode levar até 180 dias para devolver créditos. O autor afirma que o sistema eletrônico da reforma permite devolver com a mesma rapidez com que cobra. Ele cita juros altos e aumento de empresas em recuperação judicial para dizer que a demora pesa no caixa dos empresários.",
+  "depende_de": "Entra em vigor na publicação; o Poder Executivo tem 90 dias para ajustar o decreto que regulamenta a CBS, e um regulamento define o sistema eletrônico.",
+  "gerado_em": "2026-12-15T01:46:17Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

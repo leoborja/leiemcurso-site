@@ -1,0 +1,47 @@
+{
+ "id": 2624699,
+ "titulo": "Fixa imposto sobre lucro de resseguradoras nacionais em 9% e libera abatimento de prejuízos",
+ "tldr": [
+  "Fixa em 9% a contribuição sobre o lucro das resseguradoras sediadas no Brasil (empresas que seguram as seguradoras). Retira o limite de 30% para abater do lucro prejuízos antigos de resseguro não usados em 3 anos.",
+  "Resseguradoras sediadas no Brasil e a Receita Federal.",
+  "Classificada como aguardando sanção presidencial. Em 07/07/2026 a Câmara mandou renumerá-la como projeto de lei, com publicação encaminhada em 08/07/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T20:19:47Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2624699",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3129313",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 7.689, de 1988",
+  "Lei nº 8.981, de 1995",
+  "Lei Complementar nº 105, de 2001"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "8848c23b2f23da96",
+ "hash_tramitacao": "ded96b2e51bcb4ce",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "A CSLL é um tributo federal sobre o lucro das empresas que financia a seguridade social. Resseguradoras são empresas que assumem parte dos riscos das seguradoras; as locais têm sede no Brasil.",
+  "na_pratica": [
+   "Resseguradoras locais passam a pagar CSLL com alíquota de 9%, enquanto as demais empresas de seguros privados seguem com 15%.",
+   "Nas atividades de resseguro, empresas que não conseguirem usar em 3 anos os prejuízos de anos anteriores deixam de ter limite para descontá-los do lucro, no Imposto de Renda e na CSLL."
+  ],
+  "hoje": "O texto em vigor já lista a alíquota de 9% de CSLL para resseguradoras locais. Os prejuízos de anos anteriores só podem reduzir o lucro de cada ano em, no máximo, 30%.",
+  "segundo_o_autor": "Segundo a justificação, resseguradoras locais pagam mais de 40% somando Imposto de Renda e CSLL, enquanto as estrangeiras atuam no Brasil sem recolher esses tributos aqui. O autor afirma que a alíquota de 9% corrige essa diferença e que retirar o limite de 30% para descontar prejuízos combina com o caráter cíclico do resseguro. Ele cita que, em 2024, a participação das resseguradoras nacionais caiu para 28%.",
+  "depende_de": "Entra em vigor na publicação, mas só produz efeitos a partir do primeiro dia do ano seguinte, respeitada a regra da Constituição sobre prazo para cobrança de contribuições sociais.",
+  "gerado_em": "2026-12-04T20:23:08Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

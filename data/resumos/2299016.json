@@ -1,0 +1,48 @@
+{
+ "id": 2299016,
+ "titulo": "Muda percentuais de dinheiro de Itaipu destinados a programas sociais e ao Sul do país",
+ "tldr": [
+  "Altera os percentuais de divisão de um eventual dinheiro extra do acordo de Itaipu entre a Conta de Desenvolvimento Energético, transferência de renda federal e, como item novo, projetos contra mudanças climáticas no Sul do Brasil.",
+  "União, estados do Sul integrantes do Codesul e beneficiários de programas federais de transferência de renda.",
+  "Aguarda recebimento do parecer do relator na Comissão de Previdência, Assistência Social, Infância, Adolescência e Família da Câmara, com último andamento em 11/07/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T04:39:12Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2299016",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2074529",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 14.182, de 2021"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "fd873e649a9d0ca0",
+ "hash_tramitacao": "a7a74f503488f6f5",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A lei em vigor prevê que, se houver um excedente financeiro vindo da revisão de um acordo entre Brasil e Paraguai sobre Itaipu, esse dinheiro extra é repartido entre a Conta de Desenvolvimento Energético (CDE) e programas de transferência de renda do governo federal.",
+  "na_pratica": [
+   "Uma parte dos recursos desse excedente de Itaipu passa a ser reservada para projetos de mitigação de mudanças climáticas de estados do Sul reunidos no Codesul.",
+   "Os percentuais hoje destinados à CDE e a programas de transferência de renda federal mudam para abrir espaço a essa nova destinação.",
+   "A partir de 2031, uma fatia desses recursos também passa a ser destinada à empresa pública que administra a parte brasileira de Itaipu."
+  ],
+  "hoje": "Hoje a lei destina, até 2032, 75% desse excedente à CDE e 25% a transferência de renda; a partir de 2033, os percentuais mudam entre CDE, renda e a gestora de Itaipu, sem reserva ao Codesul.",
+  "segundo_o_autor": "Segundo a justificação, chuvas e ventos fortes atingiram o Sul do Brasil em 2021 por causa de mudanças no clima global, deixando mais de 2 mil desabrigados, e a região também enfrentou estiagem com prejuízo citado pelo autor como superior a R$ 40 bilhões. O autor afirma que, segundo um climatologista, o Sul do Brasil é especialmente sensível à mudança climática, e defende redirecionar parte do excedente de Itaipu para projetos de mitigação climática na região.",
+  "depende_de": "O texto diz que entra em vigor na data de sua publicação.",
+  "gerado_em": "2026-12-08T04:39:12Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

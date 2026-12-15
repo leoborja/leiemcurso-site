@@ -1,0 +1,47 @@
+{
+ "id": 2640926,
+ "titulo": "Muda regras de planos de saúde sobre negativas, reajustes, prazos de autorização e troca de plano",
+ "tldr": [
+  "Reduz de 24 para 12 meses o prazo após o qual o plano não pode excluir cobertura de doença preexistente. Exige autorização de urgência em até 2 horas, negativa justificada em 24 horas e reajuste limitado ao IPCA mais custos comprovados.",
+  "Clientes e operadoras de planos de saúde e a Agência Nacional de Saúde Suplementar.",
+  "Tramita junto com o PL 2789/2026 (apensado) na Comissão de Defesa do Consumidor da Câmara desde 12/11/2026. Depois vai ao Plenário."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T19:36:23Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2640926",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3164693",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.656, de 1998"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "45e24f13f13af373",
+ "hash_tramitacao": "21eb5f017e19045d",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "Os planos de saúde são vendidos por operadoras privadas e pagos pelos clientes. A Agência Nacional de Saúde Suplementar (ANS) regula e fiscaliza o setor.",
+  "na_pratica": [
+   "Planos de saúde só podem restringir a cobertura de doenças que o cliente já tinha por até 12 meses; depois de 1 ano, fica proibida qualquer restrição desse tipo.",
+   "Operadoras têm de autorizar procedimentos urgentes em até 2 horas; se atrasarem, pagam multa diária fixada e aplicada pela ANS.",
+   "Toda negativa de cobertura deve ser explicada em até 24 horas, com a regra usada e parecer de profissional identificado; sem isso, o plano paga o procedimento.",
+   "Reajustes ficam limitados ao IPCA mais aumentos de custo comprovados e aprovados pela ANS; quem troca de plano após 1 ano, em dia, não cumpre nova carência."
+  ],
+  "hoje": "Hoje, os planos podem deixar de cobrir doenças que o cliente já tinha antes da contratação por até 24 meses, e a operadora tem de provar que o cliente sabia da doença.",
+  "segundo_o_autor": "Segundo a justificação, os clientes recebem negativas de cobertura vagas, o que dificulta contestar e leva muitos casos à Justiça. O autor afirma que exigir explicações detalhadas, prazos para casos urgentes e informação prévia sobre os reajustes dá mais transparência ao setor. Segundo ele, facilitar a mudança de plano aumenta a concorrência, sem tirar da ANS o papel de regular nem desequilibrar as contas das operadoras.",
+  "depende_de": "Entra em vigor 90 dias depois de publicada; o valor da multa diária e os critérios de auditoria dos reajustes dependem de regras da ANS.",
+  "gerado_em": "2026-12-04T19:39:56Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

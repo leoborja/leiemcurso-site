@@ -1,0 +1,47 @@
+{
+ "id": 2646307,
+ "titulo": "Obriga redes sociais a oferecer feed sem recomendação baseada no perfil do usuário",
+ "tldr": [
+  "Usuários poderão ver só conteúdo de quem seguem, sem uso de dados pessoais para personalizar o feed. A plataforma terá de parar de usar e apagar esses dados, e fica proibida a recomendação por perfil para crianças e adolescentes.",
+  "Usuários e empresas de redes sociais que atendem pessoas no Brasil, incluindo crianças e adolescentes.",
+  "Tramita junto com o PL 1421/2026 (apensado em 13/11/2026). Último andamento em 30/11/2026, com publicação inicial na Câmara."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T18:42:24Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2646307",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3179452",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 13.709, de 2018"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "cc99022e02cb82ad",
+ "hash_tramitacao": "d68101d2aff10340",
+ "tentativa": 2,
+ "entenda": {
+  "contexto": "Redes sociais usam sistemas de recomendação que escolhem e ordenam o que cada pessoa vê com base em dados sobre seu comportamento, o chamado perfilamento.",
+  "na_pratica": [
+   "Redes sociais passam a ter de oferecer, em cada feed, opção de ver só o conteúdo de contas que o usuário segue, sem uso de perfilamento e sem posts recomendados.",
+   "A opção deve estar a no máximo 2 toques da tela, com o mesmo destaque das outras, ser gratuita, e o acesso ao serviço não pode depender de aceitar a recomendação personalizada.",
+   "Ao escolher essa opção, a plataforma deve parar de usar os dados para personalizar e apagá-los, e o usuário pode pedir para ver o perfil que a empresa montou sobre ele.",
+   "Fica proibido criar perfis de comportamento de crianças e adolescentes para recomendar conteúdo, e a plataforma deve guardar registros por 5 anos."
+  ],
+  "hoje": "Hoje a lei de proteção de dados já garante acesso aos dados pessoais, imediatamente em formato simples ou em até 15 dias de forma completa, e prevê multa de até 2% do faturamento, limitada a R$ 50 milhões por infração.",
+  "segundo_o_autor": "Segundo a justificação, as redes deixaram de mostrar só o que o usuário escolheu seguir e passaram a selecionar conteúdo com base em extensa coleta de dados sobre cada pessoa. O autor afirma que garantir um feed só das contas seguidas, sem truques de interface, devolve a escolha ao usuário. Ele defende tratar os dados usados no perfilamento como dados sensíveis, que exigem consentimento específico de adultos.",
+  "depende_de": "Entra em vigor 180 dias depois de publicada.",
+  "gerado_em": "2026-12-04T18:45:32Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

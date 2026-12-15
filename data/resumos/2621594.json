@@ -1,0 +1,48 @@
+{
+ "id": 2621594,
+ "titulo": "Cria registro inativo com anuidade reduzida para contadores e permite anuidades com valores diferentes",
+ "tldr": [
+  "Contadores fora da profissão poderão pedir registro inativo e pagar 30% da anuidade, mas não poderão assinar trabalhos contábeis. Os conselhos poderão cobrar valores diferentes e terão de publicar estudo financeiro anual.",
+  "Contadores e técnicos em contabilidade registrados e os Conselhos Federal e Regionais de Contabilidade.",
+  "Aguarda a escolha de relator na Comissão de Trabalho da Câmara, onde chegou em 16/11/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T19:26:09Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2621594",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3123473",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Decreto-Lei nº 9.295, de 1946",
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "560feeb810c1541b",
+ "hash_tramitacao": "6972eae11f35cba3",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "Contadores e técnicos em contabilidade registrados nos Conselhos Regionais de Contabilidade pagam uma anuidade obrigatória a esses conselhos, que fiscalizam a profissão. O valor segue limites máximos definidos em lei.",
+  "na_pratica": [
+   "O Conselho Federal de Contabilidade passa a poder cobrar anuidades diferentes conforme exercício ativo ou inativo, porte do escritório, tempo de inscrição e faixa de renda do profissional.",
+   "Os valores diferenciados não podem passar dos tetos da lei nem ficar abaixo de 30% do limite máximo da categoria.",
+   "O profissional que não atua na área pode pedir registro inativo e pagar 30% da anuidade, mas fica proibido de exercer atividades contábeis e de assinar documentos contábeis.",
+   "Os conselhos devem publicar todo ano, até 30 de junho, em formato aberto na internet, um estudo com receitas, despesas, inadimplência e justificativa para reajustes acima da inflação."
+  ],
+  "hoje": "A lei fixa tetos de R$ 380,00 para pessoas físicas e R$ 950,00 para empresas, corrigíveis pelo IPCA, sem prever valores diferentes por situação do profissional; os conselhos só precisam prestar contas anualmente aos registrados.",
+  "segundo_o_autor": "Segundo a justificação, a cobrança atual é praticamente uniforme dentro de cada categoria, o que pesa sobre profissionais registrados que não atuam na área. O autor afirma que permitir valores diferenciados, dentro dos tetos, e exigir um estudo financeiro anual público traz mais equidade e controle social. Ele argumenta que, como o Supremo Tribunal Federal proibiu suspender o exercício profissional por anuidade atrasada, é preciso estimular o pagamento voluntário.",
+  "depende_de": "O Conselho Federal de Contabilidade deve regulamentar em até 180 dias; a lei vale a partir do primeiro dia do ano seguinte à publicação, respeitado o prazo constitucional de noventa dias.",
+  "gerado_em": "2026-12-04T19:29:40Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

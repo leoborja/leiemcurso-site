@@ -1,0 +1,45 @@
+{
+ "id": 2234112,
+ "titulo": "Obriga fornecedores de mapas de GPS a alertar sobre áreas com alto índice de crimes",
+ "tldr": [
+  "Fornecedores de mapas para GPS comercializados no Brasil devem oferecer alerta ao se aproximar de áreas com alto índice de crimes, com dados fornecidos gratuitamente pelo poder público.",
+  "Empresas que fornecem mapas para dispositivos de GPS e aplicativos de navegação comercializados no Brasil.",
+  "Aguarda votação no Plenário da Câmara, apensado ao PL 3750/2023. Último andamento em 15/08/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T01:46:20Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2234112",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1846871",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "098d0e0d8fad0dd3",
+ "hash_tramitacao": "df37a94361710b2c",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Alguns aplicativos de mapas já indicam áreas de maior risco em outros países; o projeto cria obrigação legal no Brasil, usando dados fornecidos pelo poder público em formato aberto.",
+  "na_pratica": [
+   "Fornecedores de mapas comercializados no Brasil, incluindo aplicativos, devem oferecer alerta ao se aproximar de áreas com índice elevado de crimes.",
+   "O poder público deve fornecer gratuitamente as coordenadas dessas áreas em formato de dados abertos, atualizadas periodicamente.",
+   "Quem descumprir a obrigação paga multa, com valores definidos em regulamento.",
+   "Falha do poder público em fornecer ou atualizar os dados não é considerada descumprimento pelo fornecedor de mapas."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o uso de GPS pode levar motoristas e pedestres, sem saber, a áreas de risco, e o autor cita casos de pessoas roubadas ou mortas ao entrar nessas áreas. Ele afirma que cidades e países já adotam alertas semelhantes em mapas, como no Rio de Janeiro e em Israel. O autor defende que os dados venham só do poder público para evitar manipulação por terceiros.",
+  "depende_de": "Entra em vigor 360 dias após a publicação; valores de multa por descumprimento serão definidos em regulamento.",
+  "gerado_em": "2026-12-08T01:46:19Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "id": 2646870,
+ "titulo": "Define regras para o SUS fornecer remédios e produtos à base de canabidiol",
+ "tldr": [
+  "O SUS hoje não pode fornecer produtos sem registro na Anvisa. O projeto abre exceção para produtos de Cannabis medicinal autorizados pela Anvisa e aprovados para o SUS, gratuitos, com receita e acompanhamento.",
+  "Pacientes do SUS, em especial crianças e adolescentes com doenças graves, raras ou neurológicas, e os gestores do SUS.",
+  "Desde 26/11/2026 tramita junto com outro projeto (PL 481/2023) na Câmara."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T18:47:39Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2646870",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3181429",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 8.080, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "8282c0ce53bdb3c2",
+ "hash_tramitacao": "d8bf97eed9a8fe02",
+ "tentativa": 2,
+ "entenda": {
+  "contexto": "O canabidiol é uma substância extraída da cannabis usada em medicamentos. Novos remédios só entram no SUS depois da avaliação do Ministério da Saúde, assessorado por uma comissão técnica, a Conitec.",
+  "na_pratica": [
+   "O SUS passa a poder fornecer de graça produtos de canabidiol com autorização sanitária da Anvisa, desde que tenham sido incorporados ao SUS e sigam o protocolo clínico.",
+   "Para receber o produto, o paciente precisa de prescrição, de um plano de tratamento individual e de acompanhamento periódico. Só a receita não basta.",
+   "Pedidos de incorporação para doenças graves, raras, neurológicas ou resistentes a outros tratamentos, sobretudo em crianças, podem ter prioridade, sem pular etapas.",
+   "O SUS deve registrar a resposta ao tratamento e os efeitos adversos, protegendo os dados de saúde. A lei não autoriza o fornecimento da planta in natura."
+  ],
+  "hoje": "A lei do SUS proíbe fornecer ou pagar produto sem registro na Anvisa, com exceções só para uso fora da bula recomendado pela Conitec e compras por organismos internacionais.",
+  "segundo_o_autor": "Segundo a justificação, é preciso conciliar o acesso dos pacientes ao canabidiol com as exigências de segurança, eficácia e custo do SUS. O autor afirma que a lei do SUS proíbe produtos sem registro, enquanto a Anvisa criou uma categoria própria de autorização sanitária para a cannabis. Segundo ele, o texto abre um caminho regular sem incorporação automática nem autorização indiscriminada de uso.",
+  "depende_de": "Entra em vigor 180 dias após a publicação. Cada produto depende de ser incorporado ao SUS, e quem paga é definido em acordo entre União, estados e municípios na Comissão Intergestores Tripartite.",
+  "gerado_em": "2026-12-04T18:50:53Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

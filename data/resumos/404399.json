@@ -1,0 +1,45 @@
+{
+ "id": 404399,
+ "titulo": "Reúne em uma única lei as regras de impostos federais sobre cooperativas",
+ "tldr": [
+  "Isenta cooperativas de Imposto de Renda e CSLL sobre operações feitas com seus próprios cooperados e detalha a cobrança de outros tributos federais conforme o tipo de cooperativa (crédito, saúde, transporte, trabalho, entre outras).",
+  "Sociedades cooperativas de todos os setores e seus cooperados, pessoas físicas ou jurídicas.",
+  "Aguarda parecer na Comissão de Finanças e Tributação da Câmara; relatora designada em 23/04/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:31:05Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=404399",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=585655",
+ "inteiro_teor": "cortado",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "ee40ef13f29214e3",
+ "hash_tramitacao": "d7d4719b1083cb2d",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Cooperativas são sociedades em que o resultado das operações feitas entre a cooperativa e seus cooperados (chamado de ato cooperativo) tem tratamento tributário próprio, hoje espalhado em várias leis federais.",
+  "na_pratica": [
+   "Cooperativas ficam isentas de Imposto de Renda e de CSLL sobre o resultado das operações feitas com seus cooperados.",
+   "Valores pagos aos cooperados por essas operações passam a ser tributados na pessoa do cooperado, e não na cooperativa.",
+   "Exportações de mercadorias e serviços feitas por cooperativas deixam de pagar PIS/Pasep, Cofins e IPI.",
+   "Cada tipo de cooperativa (saúde, crédito, transporte, trabalho, educação, entre outras) passa a seguir regras tributárias específicas definidas no texto."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a exposição de motivos, a legislação tributária sobre cooperativas está hoje dispersa em várias leis, decretos-leis e medidas provisórias. O Poder Executivo afirma que o projeto reúne essas regras em um único diploma legal, mantendo a definição de cooperativa como sociedade simples já prevista no Código Civil. O texto detalha, para cada tipo de cooperativa, como calcular e recolher os tributos federais.",
+  "depende_de": "O texto entra em vigor na data de publicação, produzindo efeitos a partir do primeiro dia do ano seguinte, e revoga dispositivos de várias outras leis e medidas provisórias sobre o tema.",
+  "gerado_em": "2026-12-08T02:31:05Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

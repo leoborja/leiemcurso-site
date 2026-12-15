@@ -1,0 +1,49 @@
+{
+ "id": 2344907,
+ "titulo": "Dá à participação nos lucros dos trabalhadores a mesma isenção de imposto de renda dos dividendos de sócios",
+ "tldr": [
+  "O pagamento de participação nos lucros ou resultados aos trabalhadores deixa de ser tributado pelo imposto de renda, igualando o tratamento fiscal dado hoje à distribuição de lucros a sócios e acionistas.",
+  "Trabalhadores que recebem participação nos lucros ou resultados de empresas e o governo federal, por conta da perda de receita de imposto.",
+  "Está pronta para votação na Comissão de Finanças e Tributação da Câmara dos Deputados desde 22/10/2025, com parecer da relatora pela aprovação dado em 30/09/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T01:14:21Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2344907",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2227421",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 10.101, de 2000",
+  "Lei Complementar nº 101, de 2000"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "fa72be54b0dfb944",
+ "hash_tramitacao": "0efd8fc40deea75a",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Lei nº 10.101/2000 regula a participação dos trabalhadores nos lucros ou resultados das empresas, hoje tributada pelo imposto de renda retido na fonte com base em tabela progressiva.",
+  "na_pratica": [
+   "Trabalhadores deixam de pagar imposto de renda sobre os valores recebidos como participação nos lucros ou resultados da empresa.",
+   "O Poder Executivo passa a ter de estimar e divulgar, no orçamento, o valor da receita de imposto que o governo deixa de arrecadar por causa dessa isenção.",
+   "A isenção só passa a valer a partir do primeiro ano seguinte àquele em que o governo incluir essa estimativa de perda de receita no orçamento."
+  ],
+  "hoje": "Hoje a participação nos lucros dos trabalhadores é tributada pelo imposto de renda retido na fonte, com base em tabela progressiva separada dos demais rendimentos, diferente do tratamento dado aos dividendos de sócios.",
+  "segundo_o_autor": "",
+  "depende_de": "A isenção só produz efeito a partir do primeiro exercício financeiro seguinte àquele em que o Poder Executivo incluir a estimativa da perda de receita no demonstrativo orçamentário.",
+  "gerado_em": "2026-12-08T01:14:21Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

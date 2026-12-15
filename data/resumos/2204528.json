@@ -1,0 +1,51 @@
+{
+ "id": 2204528,
+ "titulo": "Permite usar o Fundo Nacional de Aviação Civil para baratear passagens caras",
+ "tldr": [
+  "Os recursos do fundo federal de aviação (FNAC) passam a poder reduzir preços em rotas caras, e a subvenção a companhias regionais fica condicionada a baratear passagens ao usuário.",
+  "Usuários de transporte aéreo em locais de difícil acesso, empresas aéreas que recebem subvenção e o Ministério do Turismo.",
+  "Aguarda criação de comissão temporária na Câmara; devolvida à Coordenação de Comissões Permanentes em 02/02/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:04:16Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2204528",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1751791",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 12.462, de 2011",
+  "Lei nº 13.097, de 2015",
+  "Lei nº 11.771, de 2008"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "6be060bba18a1eb7",
+ "hash_tramitacao": "a129840968183380",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O FNAC (Fundo Nacional de Aviação Civil) financia o setor de aviação e pode subsidiar companhias que operam rotas regionais pelo Programa de Desenvolvimento da Aviação Regional (PDAR), administrado pelo Ministério de Portos e Aeroportos.",
+  "na_pratica": [
+   "Os recursos do FNAC passam a poder ser usados também para reduzir preços em rotas aéreas que cobram mais caro por quilômetro voado, sobretudo em locais de difícil acesso.",
+   "A subvenção paga a empresas aéreas pelo PDAR passa a depender de comprovação de que os preços cobrados ao usuário caem.",
+   "Essa comparação de preços deve considerar rotas semelhantes no Brasil ou no exterior, levando em conta diferenças de taxas, tributos e custos trabalhistas.",
+   "O Plano Nacional de Turismo passa a ter também o objetivo de garantir transporte e preços acessíveis em regiões turísticas de difícil acesso."
+  ],
+  "hoje": "Hoje os recursos do FNAC podem ser aplicados no desenvolvimento da aviação e no incremento do turismo, sem menção à redução de preços de passagens; a subvenção do PDAR não exige comprovação de modicidade de preços.",
+  "segundo_o_autor": "Segundo a justificação, regiões distantes do país, sobretudo na Amazônia, enfrentam preços de passagens muito altos quando há voos disponíveis, o que dificulta viagens sem outra alternativa de transporte. O autor afirma que condicionar os recursos do FNAC e do PDAR à redução desses preços resolve esse problema. Ele também propõe incluir a mesma meta no Plano Nacional de Turismo para regiões de difícil acesso.",
+  "depende_de": "Entra em vigor na data de publicação; não cria gasto novo, apenas redireciona o uso de recursos já previstos no FNAC e no PDAR.",
+  "gerado_em": "2026-12-08T03:04:16Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

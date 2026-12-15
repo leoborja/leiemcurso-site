@@ -1,0 +1,51 @@
+{
+ "id": 2334066,
+ "titulo": "Cria moratória e novas regras de Imposto de Renda para empresas endividadas na pandemia",
+ "tldr": [
+  "Permite que empresas com dívidas desde a pandemia obtenham moratória e limite de pagamento de dívidas, e altera a tributação de lucros e dividendos distribuídos por empresas.",
+  "Pessoas jurídicas com dívidas tributárias, previdenciárias, trabalhistas, bancárias e financeiras contraídas até o fim da emergência de saúde da Covid-19.",
+  "Aguarda parecer na Comissão de Desenvolvimento Econômico da Câmara, após trocas de relator; parecer anterior pela aprovação com emenda, de 19/12/2023, foi retirado, e novo relator foi designado em 05/03/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:46:51Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2334066",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2203135",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei Complementar nº 123, de 2006",
+  "Lei nº 9.249, de 1995",
+  "Lei nº 6.404"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "ccbbb1da12d3b4f1",
+ "hash_tramitacao": "f623d9354e88ecc9",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O texto trata da cobrança de Imposto de Renda e da Contribuição Social sobre o Lucro Líquido de empresas, e de dívidas delas com a União e outros credores contraídas durante a pandemia de Covid-19.",
+  "na_pratica": [
+   "Empresas endividadas por dívidas contraídas até o fim da emergência de saúde da Covid-19 podem aderir a uma moratória com limite mensal de comprometimento com pagamento de dívidas.",
+   "A partir de 2023, lucros e dividendos pagos por empresas passam a ter retenção de Imposto de Renda na fonte à alíquota de 12%.",
+   "Microempresas e empresas de pequeno porte do Simples Nacional têm isenção de Imposto de Renda sobre lucros distribuídos até o limite de R$ 25.000,00 por mês por beneficiário.",
+   "Empresas podem pagar tributos devidos usando créditos a receber da União, por cessão de direitos creditórios, até o limite de 20% do tributo."
+  ],
+  "hoje": "Hoje a lei não prevê retenção de Imposto de Renda na fonte sobre lucros e dividendos distribuídos por empresas; o projeto cria essa retenção à alíquota de 12%.",
+  "segundo_o_autor": "Segundo a justificação, o autor propõe ajustar a tributação do Imposto de Renda das pessoas jurídicas à realidade econômica atual, além de permitir que empresas paguem tributos com créditos a receber da União. Ele afirma que a moratória ajuda a garantir a sobrevivência das empresas e dos empregos diante da capacidade reduzida de pagamento de dívidas no período da pandemia de Covid-19. Argumenta que o sistema tributário e financeiro deve equilibrar o cumprimento de obrigações com a manutenção das atividades empresariais.",
+  "depende_de": "A lei entra em vigor no primeiro dia do exercício financeiro seguinte ao de sua publicação; o texto não indica, nos trechos disponíveis, a fonte de recursos para a moratória.",
+  "gerado_em": "2026-12-08T02:46:50Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

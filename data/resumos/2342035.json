@@ -1,0 +1,51 @@
+{
+ "id": 2342035,
+ "titulo": "Cria bolsas de estudo em faculdades privadas e restringe o Fies a quem ganha mais",
+ "tldr": [
+  "Cria um programa de bolsas integrais e parciais para estudantes de baixa renda em faculdades privadas e muda o Fies para que passe a financiar só estudantes com renda familiar por pessoa acima de 3 salários mínimos.",
+  "Estudantes de graduação em instituições privadas, faculdades que aderirem ao programa e atuais tomadores de financiamento do Fies.",
+  "Retirado de pauta na Comissão de Educação da Câmara em 22/10/2025 e devolvido ao relator; parecer havia sido aprovado em 21/06/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:10:59Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2342035",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2222953",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 10.260, de 2001",
+  "Lei nº 9.870, de 1999",
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "b48a40aeee7a8f9f",
+ "hash_tramitacao": "73b3356a23315942",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Fies é um fundo federal que financia, por meio de empréstimos, os estudos de alunos de graduação em instituições privadas de ensino superior.",
+  "na_pratica": [
+   "Estudantes com renda familiar por pessoa de até 1,5 salário mínimo passam a poder receber bolsa integral em faculdades privadas participantes.",
+   "Estudantes com renda de até 3 salários mínimos por pessoa passam a poder receber bolsa parcial de 50% dos encargos educacionais.",
+   "Quem já tem contrato com o Fies pode optar pela bolsa, com remissão total ou parcial da dívida, conforme o caso.",
+   "A partir do ano seguinte à aprovação da lei, o Fies só financia estudantes com renda familiar por pessoa superior a 3 salários mínimos, em cursos considerados estratégicos."
+  ],
+  "hoje": "Hoje o Fies financia estudantes sem o limite mínimo de renda familiar por pessoa de 3 salários mínimos que o projeto passa a exigir.",
+  "segundo_o_autor": "Segundo a justificação, o objetivo é oferecer bolsas a estudantes carentes em faculdades privadas, como alternativa ao Fies, que hoje atende até quem não consegue pagar a parcela não financiada da mensalidade. O autor afirma que o novo programa seria menos custoso para a sociedade que o Fies, citando uma estimativa de custo anual do novo programa inferior à estimativa de custo do Fies para 2022.",
+  "depende_de": "O texto entra em vigor na data de publicação, com efeitos a partir do exercício seguinte, e depende de regulamento do Ministério da Educação para definir regras de seleção e concessão das bolsas.",
+  "gerado_em": "2026-12-08T03:10:59Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

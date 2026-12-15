@@ -1,0 +1,44 @@
+{
+ "id": 949257,
+ "titulo": "Retira custo de transmissão de energia da conta de quem mora em cidade com hidrelétrica",
+ "tldr": [
+  "Os custos de transmissão de energia elétrica deixam de entrar no cálculo da tarifa cobrada de consumidores em municípios onde há usinas hidrelétricas; o valor retirado é dividido entre os demais consumidores do país.",
+  "Consumidores de energia elétrica em municípios com usinas hidrelétricas e os demais consumidores do Sistema Elétrico Interligado Nacional, que passam a dividir o custo.",
+  "Aguarda parecer na Comissão de Constituição e Justiça da Câmara desde 17/10/2024, sem emendas apresentadas no prazo encerrado nessa data. Foi arquivada em 31/01/2019 e desarquivada em 21/02/2019."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T04:33:07Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=949257",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1303939",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "b6deeb5c1699d893",
+ "hash_tramitacao": "63e0f5cb0cb55dff",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "",
+  "na_pratica": [
+   "Consumidores em municípios com usinas hidrelétricas deixam de pagar, na tarifa de energia, a parcela referente ao custo de transmissão.",
+   "Esse custo passa a ser rateado entre todas as classes de consumidores do Sistema Elétrico Interligado Nacional, proporcionalmente ao consumo.",
+   "Consumidores beneficiados pela Tarifa Social de Energia Elétrica (baixa renda) ficam de fora desse rateio."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, consumidores de municípios com usinas hidrelétricas usam energia que não passa pelas linhas de transmissão do sistema nacional, pois consomem a energia gerada localmente. O autor afirma que, por isso, não é adequado cobrar desses consumidores os custos de transmissão, hoje incluídos na tarifa de todos.",
+  "depende_de": "O texto entra em vigor na data de publicação, sem outra condição indicada.",
+  "gerado_em": "2026-12-08T04:33:07Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

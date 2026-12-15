@@ -1,0 +1,49 @@
+{
+ "id": 2088445,
+ "titulo": "Cria sistema parlamentarista de governo no Brasil",
+ "tldr": [
+  "O Presidente da República deixa de concentrar o comando do governo, e surge o cargo de Primeiro-Ministro, escolhido com participação do Congresso, responsável por conduzir a administração e responder perante o Parlamento.",
+  "Presidente da República, Primeiro-Ministro, Ministros de Estado, Congresso Nacional e, de forma geral, toda a estrutura do governo federal.",
+  "Aguarda designação de relator na Comissão de Constituição e Justiça e de Cidadania da Câmara desde 10/02/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:55:47Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2088445",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1468601",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "8a9e844ed6a85a99",
+ "hash_tramitacao": "71260a133dd8f58b",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "",
+  "na_pratica": [
+   "O Congresso Nacional passa a poder convocar o Primeiro-Ministro e Ministros de Estado, sob pena de crime de responsabilidade em caso de ausência sem justificativa.",
+   "A Câmara dos Deputados pode ser dissolvida em certas situações, abrindo novo período legislativo com eleição de novos deputados.",
+   "O Primeiro-Ministro passa a responder, junto com o Presidente, por processos de responsabilidade e por prestar contas anualmente ao Congresso.",
+   "Regras de idade mínima, inelegibilidade de parentes e renúncia a mandatos passam a valer também para o cargo de Primeiro-Ministro."
+  ],
+  "hoje": "Hoje a Constituição concentra a chefia de governo e de Estado no Presidente da República, sem a figura do Primeiro-Ministro nem a possibilidade de dissolução da Câmara dos Deputados.",
+  "segundo_o_autor": "Segundo a justificação, o presidencialismo concentra poder excessivo no Presidente e acumula crises institucionais, com poucos presidentes cumprindo o mandato até o fim. O autor afirma que o parlamentarismo permite, em caso de crise de legitimidade, que as forças políticas majoritárias formem um novo governo sem esperar o fim do mandato, aumentando o controle popular sobre os representantes. Ele compara o modelo a outras democracias consolidadas, que teriam adotado o parlamentarismo para lidar com a complexidade política de forma mais rápida e institucionalizada.",
+  "depende_de": "A emenda entra em vigor na data de sua publicação.",
+  "gerado_em": "2026-12-08T02:55:47Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

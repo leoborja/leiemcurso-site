@@ -1,0 +1,44 @@
+{
+ "id": 2297006,
+ "titulo": "Exige confirmação de recebimento para validar citação por correio em processos trabalhistas",
+ "tldr": [
+  "A notificação de empresas e trabalhadores em processos na Justiça do Trabalho só valeria com comprovação de que o destinatário recebeu a carta, em vez de ser considerada válida só pelo envio.",
+  "Partes de processos na Justiça do Trabalho (empresas e trabalhadores reclamados).",
+  "Aguarda designação de relator na Comissão de Trabalho da Câmara dos Deputados; devolvida sem manifestação em 25/03/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:44:35Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2297006",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2066744",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "dbe885fc3004bcbb",
+ "hash_tramitacao": "b2aeda64823b817b",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Na Justiça do Trabalho, a citação inicial do processo hoje é feita por carta registrada, e um entendimento do Tribunal Superior do Trabalho considera a notificação válida mesmo sem confirmação de recebimento.",
+  "na_pratica": [
+   "A notificação por correio só valeria com aviso de recebimento assinado pelo destinatário.",
+   "Se o destinatário criar obstáculos ou não for encontrado, a notificação passaria a ser feita por edital publicado no jornal oficial ou afixado na sede do juízo.",
+   "A nova regra não se aplicaria a citações já em curso quando a lei entrar em vigor."
+  ],
+  "hoje": "Hoje a notificação por correio é considerada válida automaticamente 48 horas após o envio, segundo entendimento do Tribunal Superior do Trabalho, cabendo ao destinatário provar que não recebeu.",
+  "segundo_o_autor": "Segundo a justificação, o Tribunal Superior do Trabalho presume que a citação por carta foi recebida 48 horas após o envio, cabendo ao destinatário provar o contrário. O autor afirma que isso compromete o direito de defesa de quem não chega a saber do processo, podendo perder prazos e audiências. Ele argumenta que a mudança garante comprovação inequívoca do recebimento.",
+  "depende_de": "Entra em vigor na data de publicação e não se aplica às citações já em curso.",
+  "gerado_em": "2026-12-08T03:44:35Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

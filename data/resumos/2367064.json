@@ -1,0 +1,46 @@
+{
+ "id": 2367064,
+ "titulo": "Cria o Programa de Aquisição de Alimentos e o Programa Cozinha Solidária",
+ "tldr": [
+  "Governos podem comprar sem licitação alimentos de agricultores familiares e pescadores artesanais, e a União passa a apoiar cozinhas que servem refeições gratuitas a pessoas vulneráveis.",
+  "Agricultores familiares, pescadores artesanais e suas cooperativas, pessoas em insegurança alimentar, população de rua e órgãos públicos que compram alimentos.",
+  "Virou a Lei 14.628, sancionada em 20/07/2023. A Câmara aprovou o texto em 07/07/2023, e o Senado o enviou à sanção em 14/07/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T00:23:45Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2367064",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2283398",
+ "inteiro_teor": "cortado",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/L14628.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "2711674f7f34d265",
+ "hash_tramitacao": "7b811d42d48c0038",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O PAA é um programa federal de compras públicas de alimentos da agricultura familiar e da pesca artesanal, pagas diretamente pela União aos produtores. Um grupo gestor do governo define as regras, e conselhos de segurança alimentar fazem o controle social.",
+  "na_pratica": [
+   "Governos federal, estaduais e municipais podem comprar sem licitação alimentos de produção própria de agricultores familiares, a preço de mercado e dentro de limite anual por família.",
+   "Órgãos federais devem gastar, sempre que possível, no mínimo 30% do dinheiro de compra de alimentos com produtos de agricultores familiares.",
+   "Produtos orgânicos ou agroecológicos podem custar até 30% a mais que os convencionais quando não houver cotação de preço no mercado local.",
+   "O Programa Cozinha Solidária oferece refeições gratuitas, de preferência a pessoas vulneráveis e em situação de rua, com parcerias entre governo e sociedade civil."
+  ],
+  "hoje": "Antes, essas compras eram feitas pelo Programa Alimenta Brasil, cujas normas seguem valendo, no que forem compatíveis, até o novo regulamento.",
+  "segundo_o_autor": "",
+  "depende_de": "Depende de regulamento do Poder Executivo e de dinheiro disponível no orçamento; a lei vale desde a publicação.",
+  "gerado_em": "2026-12-15T00:23:45Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

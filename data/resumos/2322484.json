@@ -1,0 +1,49 @@
+{
+ "id": 2322484,
+ "titulo": "Aumenta os descontos na tarifa social de energia elétrica para famílias de baixa renda",
+ "tldr": [
+  "A tarifa social, que já dá desconto na conta de luz por faixa de consumo, passaria a ter descontos maiores e isenção de cobranças extras para quem consome até 50 kWh por mês.",
+  "Consumidores residenciais enquadrados na Subclasse Residencial Baixa Renda nas contas de energia elétrica.",
+  "Tramita em conjunto com o PL 2428/2019 na Comissão de Finanças e Tributação da Câmara, com último andamento em 29/10/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T04:28:32Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2322484",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2167217",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 12.212, de 2010"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "5e3a4a44387a4bd6",
+ "hash_tramitacao": "cefac231efae2681",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Tarifa Social de Energia Elétrica dá descontos na conta de luz para famílias cadastradas como baixa renda, calculados por faixas de consumo mensal em quilowatts-hora (kWh).",
+  "na_pratica": [
+   "Consumidores de baixa renda com consumo de até 30 kWh/mês passam a ter desconto de 80%, em vez do desconto atual nessa faixa.",
+   "Consumidores com consumo entre 31 e 100 kWh/mês passam a ter desconto de 65%.",
+   "Consumidores com consumo entre 101 e 220 kWh/mês passam a ter desconto de 40%, e acima de 220 kWh/mês, desconto de 10%.",
+   "Quem consome até 50 kWh/mês deixa de pagar qualquer cobrança adicional, como bandeiras tarifárias, além da tarifa social."
+  ],
+  "hoje": "Hoje a lei dá desconto de 100% para o consumo de até 80 kWh/mês e de 0% para o consumo que passa desse limite.",
+  "segundo_o_autor": "Segundo a justificação, as tarifas de energia subiram bem mais que a inflação nos últimos anos, e a Aneel vem aprovando reajustes anuais de até 20% ou mais em algumas distribuidoras. O autor afirma que isso ameaça o acesso de consumidores de baixa renda à energia elétrica. Ele cita que a Aneel aprovou reajuste de 25,09% para consumidores de baixa tensão em uma distribuidora no Ceará em 2022.",
+  "depende_de": "O texto entra em vigor na data de sua publicação e não indica de onde viria o dinheiro para cobrir o aumento dos descontos.",
+  "gerado_em": "2026-12-08T04:28:32Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

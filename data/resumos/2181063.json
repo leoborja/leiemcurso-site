@@ -1,0 +1,49 @@
+{
+ "id": 2181063,
+ "titulo": "Reduz o número de senadores, deputados federais, estaduais e distritais",
+ "tldr": [
+  "O número de senadores por estado cai de três para dois, e a fórmula de cálculo do número de deputados estaduais e federais é ajustada, reduzindo o total de parlamentares nessas casas.",
+  "Senado Federal, Câmara dos Deputados, Assembleias Legislativas estaduais e Câmara Legislativa do Distrito Federal.",
+  "Aguarda designação de relator (devolução pendente) na Comissão de Constituição e Justiça e de Cidadania da Câmara desde 19/03/2025. Parecer anterior foi pela admissibilidade."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:53:40Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2181063",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1674570",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "4e0a982984a498bc",
+ "hash_tramitacao": "59f5b5ef3d6776c4",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "",
+  "na_pratica": [
+   "Cada estado e o Distrito Federal passam a eleger dois senadores, em vez de três, com renovação do Senado pela metade a cada quatro anos.",
+   "O cálculo do número de deputados estaduais muda, reduzindo o total de cadeiras nas Assembleias Legislativas e na Câmara Legislativa do Distrito Federal.",
+   "A faixa de deputados federais por estado passa a variar entre quatro e sessenta e cinco, em vez de entre oito e setenta.",
+   "Os senadores já eleitos na última renovação por dois terços do Senado mantêm o mandato integral mesmo com a mudança."
+  ],
+  "hoje": "Hoje cada estado e o Distrito Federal elegem três senadores, com renovação do Senado alternando um terço e dois terços a cada quatro anos, e cada estado tem entre oito e setenta deputados federais.",
+  "segundo_o_autor": "Segundo a justificação, o autor afirma que é preciso reduzir o custo do Estado brasileiro, cortando despesas em todos os Poderes e esferas da federação. Ele propõe reduzir o número de deputados federais em cerca de 23%, de senadores em cerca de 33% e de deputados estaduais em média 24%. O autor cita estimativa de redução de gastos de no mínimo R$ 1,3 bilhão por legislatura só com deputados federais.",
+  "depende_de": "O texto diz que entra em vigor na data da publicação, orientando as primeiras eleições seguintes, ressalvado o mandato integral dos senadores já eleitos na última renovação.",
+  "gerado_em": "2026-12-08T03:53:40Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

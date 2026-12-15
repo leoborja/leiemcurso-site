@@ -1,0 +1,48 @@
+{
+ "id": 2181422,
+ "titulo": "Restabelece carência de 18 meses após a faculdade para começar a pagar o Fies",
+ "tldr": [
+  "Restabelece um período de 18 meses sem cobrança de parcelas após a conclusão do curso, antes de começar a amortizar a dívida do Fies, tanto no modelo antigo (Fundo Fies) quanto no atual (Programa Fies).",
+  "Estudantes financiados pelo Fies, tanto no Fundo Fies quanto no Programa Fies.",
+  "Pronta para pauta na Comissão de Educação da Câmara, retirada de pauta por três vezes em 2024, última em 15/05/2024, com parecer da relatoria pela aprovação com substitutivo."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T04:54:17Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2181422",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1675740",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 10.260, de 2001"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "88a14d1eb594b6e4",
+ "hash_tramitacao": "b64ae885b1435f3b",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Fies é o fundo federal que financia o pagamento de cursos superiores a estudantes, cobrando o valor depois em parcelas. A lei de 2017 mudou as regras de carência e de pagamento com trabalho profissional no fundo.",
+  "na_pratica": [
+   "Estudantes financiados pelo Fundo Fies ou pelo Programa Fies passam a ter 18 meses de carência após se formar antes de começar a pagar o saldo devedor.",
+   "Durante esses 18 meses, as regras de pagamento mínimo ou vinculado à renda do financiado continuam se aplicando quando a amortização começar.",
+   "O texto permite ao Poder Executivo, por regulamento, incluir egressos de outras profissões, além das já previstas, na possibilidade de abater a dívida trabalhando na área de formação."
+  ],
+  "hoje": "A lei em vigor hoje não prevê o período de carência de 18 meses depois da conclusão do curso; essa carência existia antes da Medida Provisória 785/2017 e foi retirada por ela, segundo o texto do projeto.",
+  "segundo_o_autor": "Segundo a justificação, a Medida Provisória 785/2017 remodelou o Fies e retirou a carência de 18 meses após a formatura, o que teria contribuído para a queda drástica na assinatura de novos contratos, com apenas 23% das vagas ofertadas ocupadas no primeiro semestre de 2018. O autor afirma que restabelecer a carência reduz a inadimplência, pois dá tempo ao egresso de entrar no mercado de trabalho antes de pagar, e propõe ampliar a possibilidade de pagamento com trabalho a outras profissões, hoje restrita a professores e médicos de família.",
+  "depende_de": "O texto entra em vigor na data de publicação; a ampliação do pagamento com trabalho a outras profissões depende de regulamento a ser editado.",
+  "gerado_em": "2026-12-08T04:54:17Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

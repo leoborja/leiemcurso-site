@@ -1,0 +1,51 @@
+{
+ "id": 2305202,
+ "titulo": "Cria programa que devolve parte do imposto do Simples Nacional a quem pede nota fiscal",
+ "tldr": [
+  "Pessoas físicas que comprarem de empresas do Simples Nacional passam a receber crédito do Tesouro Nacional equivalente a parte do imposto pago pela empresa, destinado a uma poupança previdenciária; também muda faixas e regras do Simples Nacional.",
+  "Consumidores que compram de empresas do Simples Nacional, as próprias empresas optantes do regime e microempreendedores individuais.",
+  "Pronta para pauta na Comissão de Desenvolvimento Econômico, Indústria, Comércio e Serviços da Câmara; retirada de pauta por acordo em 13/10/2026, após parecer favorável do relator em 07/08/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:03:49Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2305202",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2098293",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei Complementar nº 123, de 2006",
+  "Lei Complementar nº 109, de 2001",
+  "Lei nº 14.116, de 2020"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "a84fbdaa45734750",
+ "hash_tramitacao": "84a420fb428a4e81",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Simples Nacional, criado pela Lei Complementar nº 123/2006, é o regime simplificado de impostos para micro e pequenas empresas. O projeto cria um programa de crédito ligado a esse regime, pago com dinheiro do orçamento da União.",
+  "na_pratica": [
+   "Consumidores que comprarem de empresa do Simples Nacional e exigirem nota fiscal com CPF recebem crédito de até 40% do imposto pago pela empresa naquela compra.",
+   "Esse crédito é destinado a uma poupança previdenciária complementar em nome do consumidor.",
+   "Empresas enquadradas no programa passam a ter alíquota zero até determinado limite de receita bruta anual e faixas de alíquota diferentes das atuais.",
+   "Microempreendedores individuais enquadrados no programa podem contratar até 2 empregados."
+  ],
+  "hoje": "Hoje as alíquotas efetivas do Simples Nacional seguem a fórmula de cálculo prevista na lei do Simples; o projeto substitui essa fórmula por alíquotas fixas somadas a um adicional por atividade para quem aderir ao programa.",
+  "segundo_o_autor": "Segundo a justificação, o Brasil deixou de arrecadar cerca de R$ 345 bilhões em impostos em 2018 por sonegação e informalidade. O autor afirma que dar ao consumidor um incentivo financeiro para exigir nota fiscal aumenta a arrecadação e estimula a formalização de empresas. Ele cita que o crédito viria do orçamento, e não do próprio tributo, para não violar a vedação constitucional de vincular receita de impostos.",
+  "depende_de": "O texto prevê que ato do Poder Executivo definirá cronograma, percentuais de crédito e prazos de operacionalização; não detalha a fonte orçamentária específica dos créditos.",
+  "gerado_em": "2026-12-08T02:03:49Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

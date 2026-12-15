@@ -1,0 +1,48 @@
+{
+ "id": 2204161,
+ "titulo": "Dá a agentes de segurança o direito de remover da internet buscas com seus dados pessoais",
+ "tldr": [
+  "Agentes penitenciários, socioeducativos, guardas municipais, oficiais de justiça, peritos, agentes de trânsito e vigilantes passam a poder exigir que buscadores de internet removam resultados com seus dados pessoais, em até sete dias.",
+  "Agentes penitenciários, socioeducativos, guardas municipais, oficiais de justiça, peritos criminais, agentes de trânsito e vigilantes de segurança privada.",
+  "Tramita apensada ao PL 7315/2017 na Comissão de Constituição e Justiça e de Cidadania da Câmara, com relatoria designada em 17/12/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T04:17:53Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2204161",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1750543",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 12.965, de 2014"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "a88fbe035109a0aa",
+ "hash_tramitacao": "00fb74b49aff1ead",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Marco Civil da Internet, lei que trata de direitos no uso da internet no Brasil, hoje garante a usuários pedir a remoção de dados pessoais só em algumas situações previstas na própria lei.",
+  "na_pratica": [
+   "Agentes de segurança listados no texto podem pedir a buscadores a remoção de resultados com seus dados pessoais.",
+   "Os buscadores de internet terão sete dias, contados do pedido, para remover as informações apontadas.",
+   "O texto não prevê multa específica para o buscador que não remover dentro do prazo."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, dados pessoais de agentes de segurança já foram vazados e expostos em buscadores, inclusive em caso de invasão a sistema policial no Rio de Janeiro em 2013, com ameaças de morte a profissionais. O autor afirma que criar um sistema público para apagar automaticamente esses dados da internet seria caro e praticamente impossível dado o tamanho do país. Por isso, propõe dar ao próprio agente o direito de pedir a remoção direto ao buscador.",
+  "depende_de": "O texto diz que entra em vigor na data da publicação, sem outra condição.",
+  "gerado_em": "2026-12-08T04:17:53Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

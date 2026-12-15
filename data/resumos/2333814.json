@@ -1,0 +1,51 @@
+{
+ "id": 2333814,
+ "titulo": "Cria auxílio de um salário mínimo a pais de pessoa com deficiência grave e carente",
+ "tldr": [
+  "Institui pagamento mensal de um salário mínimo a um dos pais ou responsável por pessoa com deficiência moderada, grave ou doença rara incapacitante com renda baixa, e estende passe livre no transporte interestadual a um acompanhante.",
+  "Pais ou responsáveis legais por pessoa com deficiência moderada/grave ou doença rara incapacitante, com renda familiar per capita de até meio salário mínimo.",
+  "Aguarda designação de relator na Comissão de Saúde desde 12/11/2026, após aprovação de parecer na Comissão de Defesa dos Direitos das Pessoas com Deficiência em 10/11/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:03:49Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2333814",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2201786",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.899, de 1994",
+  "Lei nº 13.146, de 2015",
+  "Lei nº 8.742, de 1993"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "eebb8978a7e954f1",
+ "hash_tramitacao": "83c6283121cc764d",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Trata de apoio financeiro a quem cuida de pessoa com deficiência em casa, e do passe livre hoje dado só à pessoa com deficiência no transporte interestadual.",
+  "na_pratica": [
+   "Um dos pais ou responsável, preferencialmente a mulher, passa a receber um salário mínimo mensal se a renda familiar for baixa.",
+   "A renda é comprovada pelos dados do Cadastro Único para Programas Sociais (CadÚnico).",
+   "O auxílio não entra no cálculo da renda para fins do Benefício de Prestação Continuada e pode ser somado a ele.",
+   "Um acompanhante da pessoa com deficiência também passa a ter direito a passe livre no transporte coletivo interestadual."
+  ],
+  "hoje": "Hoje a lei dá passe livre no transporte coletivo interestadual apenas à pessoa com deficiência comprovadamente carente, sem incluir acompanhante.",
+  "segundo_o_autor": "Segundo a justificação, cerca de um terço das pessoas com deficiência vive em situação de vulnerabilidade, e o autor cita que das 12 milhões de pessoas com deficiência no Brasil, 4,3 milhões estão no CadÚnico. O autor afirma que o cuidado familiar recai sobretudo sobre mulheres e que o auxílio reconhece esse trabalho não remunerado.",
+  "depende_de": "O texto entra em vigor na data de sua publicação; não indica fonte específica de recursos para o pagamento do auxílio financeiro.",
+  "gerado_em": "2026-12-08T02:03:49Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "id": 2287769,
+ "titulo": "Reserva à União a prestação exclusiva de serviços estratégicos de tecnologia da informação",
+ "tldr": [
+  "Processamento de dados e serviços correlatos de interesse coletivo ou de segurança nacional passam a ser prestados só por empresas federais, e o Serpro e a Dataprev ficam protegidos de regras gerais de privatização.",
+  "Serpro, Dataprev e órgãos públicos que contratam serviços de processamento de dados e tecnologia da informação.",
+  "Pronta para votação na Comissão de Constituição e Justiça da Câmara, com parecer apresentado em 02/03/2026, incluindo substitutivo da Comissão de Desenvolvimento Econômico."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:55:47Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2287769",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2031782",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.491, de 1997"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "c9efc16edb0274ae",
+ "hash_tramitacao": "7b99f0a2768f1c89",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Serpro e a Dataprev são empresas públicas federais que processam dados de órgãos como a Receita Federal e o INSS; hoje a lei que trata de privatizações não abre exceção para elas.",
+  "na_pratica": [
+   "Análise de sistemas, processamento de dados e serviços correlatos de interesse coletivo ou segurança nacional passam a ser prestados exclusivamente por empresa estatal da União.",
+   "O Serpro e a Dataprev deixam de estar sujeitos à lei que trata da privatização de empresas estatais federais.",
+   "Ficam revogadas disposições de outras leis que contrariem essa exclusividade da União nesses serviços."
+  ],
+  "hoje": "Hoje a lei de privatizações já abre exceção para o Banco do Brasil, a Caixa Econômica Federal e empresas que exercem atividade exclusiva da União prevista na Constituição, mas não cita Serpro e Dataprev.",
+  "segundo_o_autor": "Segundo a justificação, o processamento de dados de interesse coletivo ou segurança nacional é serviço público, não atividade econômica, e por isso sua concentração em estatal não configura monopólio, mas privilégio exclusivo. O autor cita decisão do Supremo Tribunal Federal (ADI 4829) que reconheceu ser legítimo o legislador restringir essa atividade a empresa pública federal para proteger soberania, segurança nacional e privacidade de dados. Ele defende blindar Serpro e Dataprev da lei de privatizações para preservar essa exclusividade.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-08T02:55:47Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

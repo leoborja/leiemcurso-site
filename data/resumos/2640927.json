@@ -1,0 +1,47 @@
+{
+ "id": 2640927,
+ "titulo": "Cria proteções extras para dados pessoais de crianças, adolescentes, idosos e pessoas com deficiência",
+ "tldr": [
+  "Empresas e órgãos que usam esses dados terão de coletar só o necessário, obter consentimento em linguagem simples, renová-lo a cada 24 meses em casos sensíveis e reforçar a segurança. Infrações contra esses grupos terão punição agravada.",
+  "Crianças, adolescentes, idosos, pessoas com deficiência e empresas e órgãos públicos que tratam seus dados pessoais.",
+  "Aguarda designação de relator na Comissão de Previdência, Assistência Social, Infância, Adolescência e Família da Câmara desde 12/11/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T19:36:23Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2640927",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3164694",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.709, de 2018"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "6fd038eb606752bd",
+ "hash_tramitacao": "ecad0560843c0a67",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "A Lei Geral de Proteção de Dados (LGPD) define como empresas e órgãos públicos podem coletar, usar e guardar dados pessoais. A Autoridade Nacional de Proteção de Dados fiscaliza e aplica as punições.",
+  "na_pratica": [
+   "Empresas e órgãos que usam dados de crianças, adolescentes, idosos e pessoas com deficiência só podem coletar o mínimo necessário e ficam proibidos de usá-los para discriminar, explorar ou enganar.",
+   "Para idosos e pessoas com deficiência, o pedido de autorização deve usar linguagem simples, destacar riscos e exigir confirmação extra quando envolver dados sensíveis ou repasse a terceiros.",
+   "A autorização para uso contínuo de dados sensíveis ou de perfil de comportamento deve ser renovada pelo menos a cada 24 meses e poder ser cancelada sem custo.",
+   "Vazamento ou uso irregular de dados desses grupos passa a agravar a punição aplicada pela Autoridade, sem ultrapassar os limites máximos de multa já previstos na LGPD."
+  ],
+  "hoje": "A LGPD já exige, para crianças, autorização específica de pelo menos um dos pais e informação simples e acessível; não há regras próprias para idosos e pessoas com deficiência.",
+  "segundo_o_autor": "Segundo a justificação, crianças, adolescentes, idosos e pessoas com deficiência têm mais dificuldade de entender termos de uso e ficam mais expostos a publicidade abusiva, golpes digitais e discriminação por algoritmos. O autor afirma que o texto complementa a LGPD, sem criar regime paralelo, com regras extras de autorização, segurança e avaliação de riscos. Segundo ele, os limites de multa da LGPD ficam mantidos, e a vulnerabilidade só pesa no cálculo da punição.",
+  "depende_de": "Entra em vigor 180 dias depois de publicada; a Autoridade Nacional de Proteção de Dados pode editar normas complementares sobre padrões técnicos e classificação de risco.",
+  "gerado_em": "2026-12-04T19:39:56Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

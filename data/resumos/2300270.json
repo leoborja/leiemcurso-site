@@ -1,0 +1,48 @@
+{
+ "id": 2300270,
+ "titulo": "Permite usar parte do FGTS para pagar dívidas bancárias",
+ "tldr": [
+  "O trabalhador poderia sacar até 50% do saldo do FGTS, uma única vez, para pagar dívida própria com instituição bancária, com o pagamento feito diretamente pela Caixa Econômica Federal ao credor.",
+  "Trabalhadores com conta vinculada no FGTS e com dívidas bancárias.",
+  "Tramita em conjunto com o PL 2277/2019 na Comissão de Trabalho da Câmara, com último andamento em 09/05/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:35:01Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2300270",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2079318",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.036, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "e729f2ec00fa5d74",
+ "hash_tramitacao": "24e77d3f7a0d2415",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O FGTS é um fundo formado por depósitos mensais que as empresas fazem em nome de cada trabalhador, hoje usado principalmente em caso de demissão, aposentadoria ou compra de imóvel.",
+  "na_pratica": [
+   "O trabalhador poderia sacar até 50% do saldo disponível na conta do FGTS para pagar dívida bancária própria.",
+   "Esse saque só poderia ser feito uma única vez pelo mesmo trabalhador.",
+   "O pagamento da dívida seria feito diretamente pela Caixa Econômica Federal ao banco credor, e não ao trabalhador."
+  ],
+  "hoje": "Hoje a lei não prevê esse motivo entre as situações que permitem movimentar o saldo do FGTS.",
+  "segundo_o_autor": "Segundo a justificação, o autor afirma que o aumento do desemprego e a queda de renda, agravados pela pandemia, levaram milhões de brasileiros a ficarem com dívidas vencidas e não pagas. O autor cita que, em junho de 2021, mais de 65 milhões de brasileiros tinham dívidas vencidas, com valor médio de R$ 3.937,98. Ele argumenta que permitir o saque do FGTS para pagar essas dívidas aliviaria a pressão financeira das famílias.",
+  "depende_de": "O texto diz que entra em vigor na data de publicação e não depende de regulamentação adicional.",
+  "gerado_em": "2026-12-08T03:35:01Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

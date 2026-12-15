@@ -1,0 +1,45 @@
+{
+ "id": 2292129,
+ "titulo": "Limita reajuste de contratos indexados ao IGP-M ou IGP-DI quando muito acima do IPCA",
+ "tldr": [
+  "Contratos, inclusive bancários, que usam o IGP-M ou o IGP-DI como índice de reajuste passam a ter um teto de reajuste baseado no IPCA mais uma margem fixa, voltando ao índice original quando a diferença diminuir.",
+  "Partes de contratos privados, inclusive bancários, que usam o IGP-M ou o IGP-DI como índice de correção.",
+  "Aguarda parecer na Comissão de Desenvolvimento Econômico da Câmara desde 29/04/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:35:01Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2292129",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2049976",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "b471d710a4d7254d",
+ "hash_tramitacao": "cfe10a11fd142ab7",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "IPCA, IGP-M e IGP-DI são índices que medem a variação de preços na economia e são usados para corrigir valores de contratos ao longo do tempo.",
+  "na_pratica": [
+   "Contratos novos indexados pelo IGP-M ou IGP-DI passam a ter reajuste limitado ao IPCA mais dez pontos percentuais ao ano.",
+   "Contratos já existentes indexados pelo IGP-M ou IGP-DI passam a ter reajuste limitado ao IPCA mais quinze pontos percentuais ao ano.",
+   "O contrato volta a seguir o IGP-M ou IGP-DI normalmente quando a diferença para o IPCA cair para menos de dez pontos percentuais.",
+   "As partes podem aplicar índice de reajuste superior ao limite, desde que ambas concordem expressamente."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, entre janeiro de 2020 e junho de 2021 o IGP-DI acumulou 40,6% contra 8,5% do IPCA, gerando desequilíbrio nos contratos e risco de inadimplência. O autor cita essa diferença acumulada de mais de 32 pontos percentuais entre os dois índices. Ele afirma que a proposta não interfere na liberdade contratual, apenas limita reajustes em momentos extremos, e menciona que tribunais já vêm ajustando correções em contratos bancários por considerarem o consumidor em desvantagem.",
+  "depende_de": "O texto diz que entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-08T03:35:01Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

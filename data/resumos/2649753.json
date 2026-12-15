@@ -1,0 +1,49 @@
+{
+ "id": 2649753,
+ "titulo": "Obriga operadoras e aplicativos a adotar proteções contra troca fraudulenta de chip e roubo de contas",
+ "tldr": [
+  "Operadoras devem, quando viável, avisar o titular e permitir contestar troca de chip ou portabilidade. Aplicativos que usam o celular para recuperar contas devem ter procedimentos para que só o controle do número não baste, quando o risco justificar.",
+  "Operadoras de telefonia, aplicativos e serviços de internet que usam número de celular para login, e seus usuários.",
+  "Chegou à Comissão de Comunicação da Câmara em 03/12/2026 e aguarda escolha de relator."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-08T18:26:07Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2649753",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3188102",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 12.965, de 2014"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "ca28946953daeedf",
+ "hash_tramitacao": "fdde8d5790b8f293",
+ "tentativa": 4,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Muitos aplicativos enviam códigos por SMS para confirmar identidade ou recuperar senha. No golpe da troca de chip, o criminoso assume a linha da vítima e recebe esses códigos.",
+  "na_pratica": [
+   "Operadoras devem, quando viável, informar o titular por canal cadastrado ou independente sobre troca de chip, ativação de eSIM ou portabilidade, e oferecer meio de contestar.",
+   "Aplicativos que usam o número para login devem ter procedimentos de segurança, como verificação extra ou aviso de alteração, quando o risco da operação justificar.",
+   "A falta do número de telefone não pode, sozinha, impedir a recuperação legítima da conta.",
+   "As medidas não podem levar à coleta indiscriminada de biometria nem à vigilância generalizada dos usuários."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o número de celular virou chave de acesso a contas de mensagens, e-mail, redes sociais e bancos. O autor afirma que, ao tomar a linha da vítima, o criminoso pode assumir várias contas e aplicar golpes em seus contatos. Ele cita estudo segundo o qual 50,7% dos brasileiros teriam sido vítimas de fraudes em 2024.",
+  "depende_de": "Entra em vigor cento e oitenta dias após publicada; o Poder Executivo deve regulamentar no mesmo prazo, e a Anatel define prazos e procedimentos das operadoras.",
+  "gerado_em": "2026-12-08T18:26:07Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

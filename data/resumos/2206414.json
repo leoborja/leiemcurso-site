@@ -1,0 +1,49 @@
+{
+ "id": 2206414,
+ "titulo": "Cria programa de incentivo fiscal para doações a projetos de iniciação científica",
+ "tldr": [
+  "Cria um programa que permite a pessoas físicas e jurídicas deduzir do Imposto de Renda valores doados ou usados como patrocínio em projetos de iniciação científica aprovados pelo governo, ou repassados a fundos federais de ciência e educação.",
+  "Pesquisadores, estudantes, instituições de ensino, pessoas físicas e jurídicas contribuintes do Imposto de Renda, e os Ministérios da Ciência, Tecnologia e da Educação.",
+  "Aguarda recebimento pela Comissão de Finanças e Tributação da Câmara desde 28/04/2025; comissão anterior aprovou parecer pela rejeição do projeto em 23/04/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:35:01Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2206414",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1759736",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 11.540, de 2007"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "c5c507211871555e",
+ "hash_tramitacao": "666512c3d932d3a5",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O FNDCT é um fundo federal que financia ciência e tecnologia no país, com recursos de várias fontes, administrado por um conselho ligado ao Ministério da Ciência e Tecnologia.",
+  "na_pratica": [
+   "Pessoas físicas e jurídicas podem deduzir do Imposto de Renda devido valores doados ou usados como patrocínio a projetos de iniciação científica aprovados pelos Ministérios da Ciência e da Educação.",
+   "Empresas tributadas pelo lucro real não podem registrar essa doação ou patrocínio também como despesa operacional.",
+   "Quem usar os benefícios de forma fraudulenta ou desviar os recursos do objetivo do projeto fica sujeito a multa e, em caso de fraude para reduzir o Imposto de Renda, a pena de reclusão.",
+   "Os Ministérios da Ciência e da Educação devem publicar anualmente o montante de recursos de renúncia fiscal usado no ano anterior, por beneficiário."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o objetivo é criar benefícios fiscais para a iniciação científica nos moldes já usados pela legislação de incentivo à cultura, permitindo que o setor privado complemente o investimento público nessa área. O autor afirma que isso ajudaria projetos de pesquisa que já estão em andamento mas não têm recursos suficientes. O projeto também presta homenagem póstuma à pesquisadora de botânica citada na justificação.",
+  "depende_de": "O texto entra em vigor na data de publicação, mas as deduções dependem de aprovação prévia dos projetos pelos Ministérios da Ciência e da Educação e de limites definidos pela legislação do Imposto de Renda.",
+  "gerado_em": "2026-12-08T03:35:01Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

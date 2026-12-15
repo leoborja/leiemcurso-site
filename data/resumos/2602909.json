@@ -1,0 +1,48 @@
+{
+ "id": 2602909,
+ "titulo": "Proíbe incluir outros impostos no valor usado para calcular o IPVA",
+ "tldr": [
+  "O IPVA passa a ser calculado sobre o valor do veículo descontados tributos como IPI, ICMS, Imposto de Importação, PIS/Pasep e Cofins.",
+  "Donos de veículos automotores terrestres, estados e o Distrito Federal.",
+  "Apresentado em 12/02/2026, aguarda despacho do Presidente da Câmara dos Deputados. Será votado no Plenário."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T02:04:22Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2602909",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3082997",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "440c7667d664034d",
+ "hash_tramitacao": "6c5734454a50d0fc",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O IPVA é o imposto anual sobre a propriedade de veículos, cobrado pelos estados e pelo Distrito Federal, que definem as regras em lei própria.",
+  "na_pratica": [
+   "Estados e Distrito Federal devem abater do valor do veículo os tributos cobrados na fabricação, importação e venda antes de calcular o IPVA.",
+   "Cada estado define em lei própria como fazer o abatimento.",
+   "Estados têm 180 dias para adaptar suas leis; depois disso, vale a regra nacional em caso de conflito."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o dono do veículo paga IPVA também sobre IPI, ICMS, PIS/Cofins e Imposto de Importação embutidos no preço, o que o autor chama de imposto sobre imposto. Retirar esses valores da base acabaria com essa cobrança em cascata. Ele afirma que a regra preserva a competência dos estados sobre o imposto.",
+  "depende_de": "Entra em vigor no primeiro dia do ano seguinte ao da publicação; estados têm 180 dias para adaptar suas leis.",
+  "gerado_em": "2026-12-15T02:04:22Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

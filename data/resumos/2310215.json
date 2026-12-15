@@ -1,0 +1,51 @@
+{
+ "id": 2310215,
+ "titulo": "Obriga escolas públicas a oferecer merenda duas vezes ao dia",
+ "tldr": [
+  "Escolas públicas passam a ter de servir duas refeições por dia: uma antes das aulas e outra durante o recreio, e muda a alíquota de contribuição social de bancos para ajudar a custear a medida.",
+  "Alunos da educação básica pública, escolas públicas e instituições financeiras (bancos e seguradoras) que pagam a contribuição social sobre o lucro.",
+  "Tramita em conjunto com outro projeto (PL 4156/2021) na Comissão de Educação da Câmara, com último andamento em 27/04/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:31:05Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2310215",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2117070",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei Complementar nº 105, de 2001",
+  "Lei nº 11.947, de 2009",
+  "Lei nº 7.689, de 1998"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "6ad8cb8167d27949",
+ "hash_tramitacao": "c846fdbd44f862d8",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O PNAE é o programa federal que repassa dinheiro a estados e municípios para a merenda escolar pública; a Contribuição Social sobre o Lucro Líquido é um tributo pago por empresas, com alíquota maior para bancos e seguradoras.",
+  "na_pratica": [
+   "Escolas públicas passam a ter de servir uma primeira merenda na chegada do aluno, antes das aulas, além da merenda já servida no recreio.",
+   "O Poder Executivo deve regulamentar como essa segunda merenda será oferecida dentro do PNAE.",
+   "Bancos de qualquer espécie passam a pagar uma alíquota maior da contribuição social sobre o lucro (25% em vez de 20%) para ajudar a custear a medida.",
+   "Seguradoras e outras instituições financeiras mantêm a alíquota de 20% já prevista para elas."
+  ],
+  "hoje": "A lei da alimentação escolar hoje prevê a merenda como direito dos alunos da educação básica pública, sem obrigar duas refeições diárias. A contribuição social hoje cobra 20% dos bancos, sem a faixa de 25% criada pelo projeto.",
+  "segundo_o_autor": "Segundo a justificação, a primeira merenda, servida antes das aulas, ajudaria no rendimento escolar e na capacidade de aprendizado dos alunos. O autor afirma que a medida ajudaria a combater a insegurança alimentar e a evasão escolar, citando que 19 milhões de brasileiros estariam passando fome. Ele compara o PNAE a um programa reconhecido internacionalmente por sua abrangência.",
+  "depende_de": "O Poder Executivo deve regulamentar a oferta da segunda merenda; o custeio viria do aumento da alíquota da contribuição social sobre bancos, prevista no próprio texto.",
+  "gerado_em": "2026-12-08T02:31:05Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

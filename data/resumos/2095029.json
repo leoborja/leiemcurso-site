@@ -1,0 +1,49 @@
+{
+ "id": 2095029,
+ "titulo": "Determina novo cálculo da distribuição do fundo partidário e do tempo de TV entre agremiações",
+ "tldr": [
+  "Os recursos do Fundo Partidário e o tempo gratuito de rádio e TV passam a ser distribuídos conforme o número atual de deputados de cada agremiação na Câmara, e não mais pelos votos da última eleição.",
+  "Agremiações partidárias representadas na Câmara dos Deputados.",
+  "Devolvida pelo relator sem manifestação na Comissão de Constituição e Justiça e de Cidadania da Câmara em 10/02/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:55:47Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2095029",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1485390",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.504, de 1997",
+  "Lei nº 9.096"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "2ab04166e6b0bf10",
+ "hash_tramitacao": "9500bef76f9eef28",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Hoje a maior parte do Fundo Partidário e do tempo de TV é distribuída às agremiações conforme os votos obtidos na última eleição para a Câmara dos Deputados, e não conforme a composição atual da Casa.",
+  "na_pratica": [
+   "A distribuição do Fundo Partidário passa a seguir a representação atual de cada agremiação na Câmara, calculada na data de publicação da lei, em vez dos votos da última eleição.",
+   "O acesso ao tempo gratuito de rádio e TV passa a seguir o mesmo novo cálculo baseado na representação atual na Câmara.",
+   "Esse novo critério vale só durante a legislatura em curso; depois, volta a valer a regra baseada nos votos da eleição."
+  ],
+  "hoje": "Hoje o Fundo Partidário e o tempo de rádio e TV são distribuídos majoritariamente conforme os votos obtidos pela agremiação na última eleição para a Câmara dos Deputados.",
+  "segundo_o_autor": "Segundo a justificação, a distribuição atual usa como referência o resultado da última eleição, mas a composição da Câmara muda bastante entre eleições, por migrações e criação de novas legendas. A autora afirma que seria mais lógico calcular os recursos e o tempo de TV com base na força atual de cada agremiação, e não numa fotografia desatualizada. Ela defende que o novo cálculo reflita a representação na data de publicação da norma.",
+  "depende_de": "O texto entra em vigor na data de sua publicação; o novo cálculo vale só durante a legislatura, retornando depois à regra atual.",
+  "gerado_em": "2026-12-08T02:55:47Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

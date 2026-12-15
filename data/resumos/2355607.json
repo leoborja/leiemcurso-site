@@ -1,0 +1,44 @@
+{
+ "id": 2355607,
+ "titulo": "Muda a data usada para verificar a idade mínima de candidatos a cargos eletivos",
+ "tldr": [
+  "A idade mínima para concorrer a cargo eletivo passa a ser verificada na data da posse, e não mais na data-limite para o pedido de registro de candidatura.",
+  "Candidatos a cargos eletivos, em especial jovens que completam a idade mínima entre o registro da candidatura e a posse.",
+  "Pronta para votação no Plenário da Câmara, com parecer aprovado na Comissão de Constituição e Justiça e de Cidadania em 12/12/2023; último andamento em 14/12/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "justificacao_senado",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T01:26:25Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2355607",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2257265",
+ "inteiro_teor": "indisponivel",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "43efcd41d8d9007d",
+ "hash_tramitacao": "1acfd830638b4824",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Lei das Eleições define quando a idade mínima exigida para concorrer a um cargo deve ser verificada, regra que já mudou antes.",
+  "na_pratica": [
+   "Candidatos a cargos eletivos passam a ter a idade mínima verificada na data da posse, não mais na data-limite do pedido de registro de candidatura.",
+   "Isso permite que quem completa a idade mínima entre o registro da candidatura e a posse possa ter a candidatura registrada.",
+   "A mudança se aplica especialmente a quem concorre a vereador com idade mínima de dezoito anos."
+  ],
+  "hoje": "A lei atual prevê que, quando a idade mínima exigida for dezoito anos, ela é verificada na data-limite do pedido de registro de candidatura, e não na posse.",
+  "segundo_o_autor": "Segundo a justificação, jovens de 18 a 20 anos representam 5,25% do eleitorado, mas em 2016 representaram só 1,04% dos candidatos a vereador e 0,34% dos eleitos, mostrando sub-representação. O autor afirma que uma mudança de 2015 passou a verificar a idade mínima de dezoito anos na data do registro, e não na posse como previa a lei original, excluindo cidadãos já aptos a votar de concorrer. Segundo ele, o projeto restabelece o texto original para incentivar mais jovens a entrar na vida política.",
+  "depende_de": "O texto não indica prazo de vigência próprio nem depende de regulamentação adicional.",
+  "gerado_em": "2026-12-08T01:26:25Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

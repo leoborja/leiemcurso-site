@@ -1,0 +1,50 @@
+{
+ "id": 948977,
+ "titulo": "Cria regime trabalhista simplificado para formalizar empregados informais de micro e pequenas empresas",
+ "tldr": [
+  "Cria um programa opcional (Simples Trabalhista) que permite a micro e pequenas empresas negociar condições de trabalho diferenciadas, como jornada, participação em lucros e parcelamento de débitos, para formalizar empregados sem carteira assinada.",
+  "Microempresas e empresas de pequeno porte e seus empregados sem registro formal.",
+  "Pronto para pauta na Comissão de Trabalho; parecer do relator pela rejeição do texto e das emendas, mantido em 05/03/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:46:51Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=948977",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1303252",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei Complementar nº 123, de 2006",
+  "Lei nº 8.036, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "7c5a981374bd98b3",
+ "hash_tramitacao": "0826b71ba24b8137",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A CLT fixa as mesmas regras de contratação para empresas de qualquer tamanho, e microempresas e pequenas empresas já têm tratamento tributário diferenciado pelo Estatuto da Microempresa.",
+  "na_pratica": [
+   "Micro e pequenas empresas podem aderir ao programa para formalizar empregados hoje sem carteira assinada, mediante termo de opção ao Ministério do Trabalho.",
+   "Acordos coletivos específicos podem fixar piso salarial próprio e outras condições de jornada para essas empresas.",
+   "Empresas que pagarem débitos trabalhistas de empregados já existentes em até um ano ficam livres de multas e penalidades sobre esses débitos.",
+   "Empregadores que descumprirem os acordos específicos pagam multa de mil reais por trabalhador contratado."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o autor afirma que a informalidade atinge mais de 15 milhões de empregados brasileiros, a maioria em micro e pequenas empresas, pois a CLT impõe regras rígidas e genéricas que essas empresas têm dificuldade de cumprir. Ele argumenta que permitir negociação coletiva específica, nos moldes já adotados para o microempreendedor individual, reduziria custos e estimularia a formalização, citando que a informalidade atinge cerca de 50% dos brasileiros que trabalham.",
+  "depende_de": "Entra em vigor na data de publicação; a adesão das empresas é voluntária e regulamentada por comissão tripartite a ser criada pelo Ministério do Trabalho.",
+  "gerado_em": "2026-12-08T02:46:50Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

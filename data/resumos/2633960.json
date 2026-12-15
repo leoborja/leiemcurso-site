@@ -1,0 +1,48 @@
+{
+ "id": 2633960,
+ "titulo": "Cria sistema nacional e cadastro para combater organizações criminosas violentas",
+ "tldr": [
+  "Cria um sistema de integração entre polícias e órgãos federais e estaduais, coordenado pelo Ministério da Justiça, e um cadastro nacional de facções. Também muda leis penais, de lavagem de dinheiro, antiterrorismo e de presídios.",
+  "Órgãos de segurança pública da União e dos estados, instituições financeiras, presos e integrantes de organizações criminosas.",
+  "Aguarda parecer na Comissão de Segurança Pública e Combate ao Crime Organizado da Câmara, onde o relator foi designado em 28/10/2026. Depois vai ao Plenário."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T19:55:36Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2633960",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3149627",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 12.850, de 2013",
+  "Lei nº 9.613, de 1998"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "1b95ca7786c4d1db",
+ "hash_tramitacao": "286bf561cf268808",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "Organização criminosa, pela lei, é um grupo de 4 ou mais pessoas organizado com divisão de tarefas para cometer crimes com pena máxima acima de 4 anos ou de caráter internacional.",
+  "na_pratica": [
+   "É criado um sistema nacional, coordenado pelo Ministério da Justiça, que reúne Polícia Federal, Receita, COAF e polícias estaduais para trocar informações sobre facções violentas.",
+   "O Ministério da Justiça passa a manter um cadastro nacional de organizações criminosas violentas de alta periculosidade e a enviar relatório anual ao Congresso até 31 de março.",
+   "Bancos e empresas de criptoativos passam a ter novas obrigações de controle contra lavagem de dinheiro e financiamento do crime organizado, com punição para quem descumprir.",
+   "O texto muda leis penais, a Lei de Execução Penal e regras dos presídios federais e cria um programa para prevenir o recrutamento de jovens."
+  ],
+  "hoje": "A lei pune quem cria, financia ou integra organização criminosa com 3 a 8 anos de prisão e multa, com aumento de pena se houver arma de fogo ou participação de criança.",
+  "segundo_o_autor": "Segundo a justificação, facções e milícias passaram a controlar territórios, mercados ilegais e a atacar órgãos públicos, e as leis atuais não dão conta disso. O autor afirma que o sistema nacional e o cadastro integram os órgãos e acabam com a falta de coordenação. Segundo ele, tirar dinheiro e bens das facções está entre as formas que mais as enfraquecem.",
+  "depende_de": "Entra em vigor 180 dias após a publicação; o Poder Executivo deve regulamentar em 180 dias, e os gastos saem dos orçamentos existentes.",
+  "gerado_em": "2026-12-04T19:59:10Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

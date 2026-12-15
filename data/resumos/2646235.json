@@ -1,0 +1,47 @@
+{
+ "id": 2646235,
+ "titulo": "Proíbe data centers de usar água de reservatórios de abastecimento humano",
+ "tldr": [
+  "Data centers terão de ter fontes próprias de água; os que já funcionam têm até três anos. Uso de reservatórios de abastecimento só com lei de todos os municípios afetados. Descumprir é infração à lei de recursos hídricos.",
+  "Empresas que operam centros de processamento de dados (data centers) e municípios abastecidos por reservatórios.",
+  "Tramita junto com o PL 5247/2026 (apensado em 13/11/2026). Último andamento em 30/11/2026, com publicação inicial na Câmara."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T18:42:24Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2646235",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3179097",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.433, de 1997"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "426d07e5c3e16449",
+ "hash_tramitacao": "e1f5495d5e9e89cc",
+ "tentativa": 2,
+ "entenda": {
+  "contexto": "Centros de processamento de dados, os data centers, são instalações com muitos computadores que usam água para se resfriar. A água de reservatórios que abastecem a população é um recurso público, e a lei dá prioridade ao consumo humano quando ela falta.",
+  "na_pratica": [
+   "Data centers passam a ter de ter uma fonte de água própria, de livre escolha, respeitando a legislação.",
+   "Data centers já em funcionamento têm até três anos para se adaptar.",
+   "Data centers ficam proibidos de usar água de reservatório que abastece a população, a não ser que leis municipais de todos os municípios afetados autorizem, com revisão em até dez anos.",
+   "Quem descumprir comete infração na lei de recursos hídricos e fica sujeito às penalidades previstas nela."
+  ],
+  "hoje": "Hoje a lei de recursos hídricos considera infração usar água sem autorização do poder público ou fora das condições dessa autorização, mas não traz regra específica para data centers.",
+  "segundo_o_autor": "Segundo a justificação, os data centers usam muita água para se resfriar e podem causar falta de água para quem mora perto, num cenário de eventos climáticos extremos. O autor propõe obrigar cada empresa a ter sua própria fonte de água e proibir o uso dos reservatórios de abastecimento, salvo autorização dos municípios. Segundo ele, o prazo de três anos permite a adaptação técnica.",
+  "depende_de": "Entra em vigor na publicação; os data centers que já funcionam têm até três anos para cumprir a regra.",
+  "gerado_em": "2026-12-04T18:45:32Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

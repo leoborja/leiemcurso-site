@@ -1,0 +1,49 @@
+{
+ "id": 2341800,
+ "titulo": "Cria programa de energia solar para agricultores familiares e famílias de baixa renda",
+ "tldr": [
+  "Cria, dentro da lei de geração distribuída de energia, um programa que financia instalação de painéis solares e outras fontes renováveis para agricultores familiares e moradores urbanos inscritos no Cadastro Único, usando dinheiro de um fundo federal de energia.",
+  "Agricultores familiares e moradores urbanos inscritos no Cadastro Único para Programas Sociais do Governo Federal.",
+  "Aguarda parecer na Comissão de Finanças e Tributação da Câmara, com último andamento em 08/04/2026; tramita junto com outros três projetos apensados."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:38:37Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2341800",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2222350",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 10.438, de 2002",
+  "Lei nº 14.300"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "37371b8409211558",
+ "hash_tramitacao": "9d19a6afb90eae42",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Conta de Desenvolvimento Energético (CDE) é um fundo federal, pago por todos os consumidores de energia na conta de luz, que financia objetivos como universalizar o acesso à eletricidade e baratear tarifas para famílias de baixa renda.",
+  "na_pratica": [
+   "Agricultores familiares e moradores urbanos inscritos no Cadastro Único passam a poder receber investimento em sistemas de energia solar ou outra fonte renovável, individual ou compartilhada.",
+   "Os recursos para esse programa vêm da Conta de Desenvolvimento Energético (CDE), fundo pago na conta de luz dos consumidores.",
+   "A lista de finalidades que a CDE pode financiar passa a incluir expressamente esse novo programa."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o objetivo é permitir que agricultores familiares e moradores de periferias urbanas, inscritos no Cadastro Único, tenham acesso a energia gerada por sistemas fotovoltaicos e outras fontes renováveis. O autor afirma que isso traria benefícios energéticos, ambientais, sociais e econômicos, incluindo melhores condições produtivas para agricultores familiares e incentivo à permanência de jovens no campo.",
+  "depende_de": "O texto entra em vigor na data de publicação e determina que os recursos venham da Conta de Desenvolvimento Energético (CDE).",
+  "gerado_em": "2026-12-08T02:38:37Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

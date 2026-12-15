@@ -1,0 +1,46 @@
+{
+ "id": 2459610,
+ "titulo": "Define indicadores para orientar as prioridades do sistema nacional de segurança alimentar",
+ "tldr": [
+  "As prioridades do sistema público de segurança alimentar passam a ser definidas com base em pesquisas do IBGE e dados de cadastros de programas sociais, podendo usar também o IDH.",
+  "Órgãos federais, estaduais e municipais que integram o sistema de segurança alimentar e as pessoas atendidas por ele.",
+  "Virou a Lei 15.225, sancionada em 30/09/2025, após aprovação no Plenário da Câmara em 02/09/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-14T23:35:52Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2459610",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2480561",
+ "inteiro_teor": "completo",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/L15225.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "babc25515bfd287f",
+ "hash_tramitacao": "e73a43fa90004107",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Sisan é o sistema que reúne União, estados e municípios, com participação da sociedade civil, para planejar e executar políticas que garantam acesso à alimentação adequada.",
+  "na_pratica": [
+   "Os governos do Sisan devem usar indicadores de segurança alimentar tirados de pesquisas oficiais do IBGE ao definir prioridades.",
+   "Dados de cadastros de programas sociais também passam a servir de base para esses indicadores.",
+   "O IDH e o IDH municipal, índices de qualidade de vida, podem ser usados como fonte complementar."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, municípios com baixo IDH costumam ter mais desnutrição e insegurança alimentar. O autor defende usar o índice como critério para levar recursos a esses municípios. O projeto original previa o IDH como critério; a lei usa dados do IBGE e de cadastros sociais, com o IDH só como complemento.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-14T23:35:52Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

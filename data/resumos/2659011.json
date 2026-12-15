@@ -1,0 +1,45 @@
+{
+ "id": 2659011,
+ "titulo": "Define que data centers e nuvem pagam ISS e IBS na cidade onde fica a estrutura física",
+ "tldr": [
+  "A lista de serviços do ISS passa a citar data centers e aluguel de espaço com operação integrada. No IBS, o imposto vai para o município onde os equipamentos funcionam, com divisão se houver mais de um.",
+  "Empresas de data center, colocation e computação em nuvem, seus clientes e os municípios.",
+  "Urgência aprovada no Plenário da Câmara em 02/12/2026; está pronta para ser votada no Plenário."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-08T17:56:44Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2659011",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3203586",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "76ce0da9ca0e43c0",
+ "hash_tramitacao": "911421e3fed2f447",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Data centers são prédios com computadores que guardam e processam dados de terceiros; colocation é ceder espaço e estrutura nesses prédios. O ISS é o imposto municipal sobre serviços, e o IBS é o novo tributo sobre consumo da reforma tributária.",
+  "na_pratica": [
+   "O item do ISS sobre processamento e hospedagem de dados passa a incluir colocation e a operação de data centers, com energia, climatização, segurança e suporte.",
+   "No IBS, o local da operação é o município onde a estrutura física funciona, não a sede da empresa nem o endereço do cliente.",
+   "Quando a estrutura estiver em vários municípios, o valor é dividido entre eles, sem cobrar o total duas vezes.",
+   "O simples aluguel de imóvel ou equipamento, sem serviço junto, fica fora dessas regras."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, empresas do setor alegam não pagar ISS dizendo que só alugam espaço ou equipamentos. O autor afirma que o texto apenas explica uma regra que já vale e evita disputas judiciais. Ele argumenta que os data centers usam muita energia e água dos municípios onde ficam, por isso o imposto deve ir para esses lugares.",
+  "depende_de": "Entra em vigor na publicação, valendo como interpretação de regra antiga; a parte do IBS e do local da cobrança segue os prazos mínimos da Constituição.",
+  "gerado_em": "2026-12-08T17:56:44Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "id": 2260451,
+ "titulo": "Cria banco de dados unificado com informações de obras públicas",
+ "tldr": [
+  "O Poder Executivo federal passa a manter um site público reunindo dados de obras públicas de todos os entes federativos, como local, prazos, contratante, valores e documentos da licitação, além de canal para denúncia anônima.",
+  "Órgãos públicos federais, estaduais, distritais e municipais responsáveis por obras, e cidadãos que buscam essas informações.",
+  "Aguarda designação de relator na Comissão de Administração e Serviço Público da Câmara desde 13/03/2025, tramitando junto com outras proposições apensadas."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:53:40Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2260451",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1922726",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 12.527, de 2011"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "73a95233a7b3a1e6",
+ "hash_tramitacao": "0ae618ff53b669ef",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Lei de Acesso à Informação garante o acesso de qualquer pessoa a dados da administração pública, com exceção do que é sigiloso, segundo a lei em vigor.",
+  "na_pratica": [
+   "O Poder Executivo federal deve criar e manter um banco de dados eletrônico com informações de obras públicas de todos os entes federativos.",
+   "Cada obra deve ter dados como local, prazos, empresa contratada, valor do contrato e documentos da licitação disponíveis ao público.",
+   "O site deve oferecer canal para que qualquer pessoa faça denúncia anônima a órgãos de controle.",
+   "A autoridade que abrir licitação para obra pública deve cadastrá-la no site, gerando um número de série."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o acesso à informação é condição para o controle da administração pública pela sociedade. O autor afirma que reunir dados de obras públicas de todos os entes em um único portal amplia a transparência e permite comparações entre obras e denúncias de irregularidades.",
+  "depende_de": "O Poder Executivo deve regulamentar a lei em 180 dias a partir da publicação; o texto não indica a fonte dos recursos para criar e manter o sistema.",
+  "gerado_em": "2026-12-08T03:53:40Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

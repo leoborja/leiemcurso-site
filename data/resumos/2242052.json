@@ -1,0 +1,49 @@
+{
+ "id": 2242052,
+ "titulo": "Autoriza repassar o dinheiro da merenda escolar direto às famílias em emergências",
+ "tldr": [
+  "Cria regra para que, durante suspensão de aulas por emergência, o dinheiro do PNAE seja repassado às famílias por cartão ou os alimentos já comprados sejam distribuídos a elas.",
+  "Pais ou responsáveis de alunos da educação básica pública e beneficiários do Bolsa Permanência no ensino superior.",
+  "Tramita apensado ao PL 975/2020, na Comissão de Integração Nacional (CINDRE), com relator designado em 10/02/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:55:47Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2242052",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1870519",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 11.947, de 2009",
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "ca8d9eff5ea329b5",
+ "hash_tramitacao": "1f97610e421e03a9",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O PNAE é o fundo federal da merenda escolar, administrado pelo FNDE, que repassa dinheiro a estados e municípios para comprar os alimentos.",
+  "na_pratica": [
+   "Famílias de alunos matriculados na educação básica pública podem receber o dinheiro do PNAE por cartão magnético, como no Bolsa Família, durante suspensão de aulas por emergência.",
+   "Escolas podem distribuir os alimentos já comprados com recursos do PNAE aos pais nesse período.",
+   "Depois que a suspensão terminar, o dinheiro repassado e não usado deve voltar ao programa de merenda da secretaria de educação do estado ou município."
+  ],
+  "hoje": "Hoje a lei já autoriza distribuir aos pais os alimentos já comprados em emergências, mas não prevê o repasse do dinheiro por cartão magnético.",
+  "segundo_o_autor": "Segundo a justificação, a suspensão de aulas pela pandemia interrompeu o fornecimento de alimentação a estudantes da rede pública, causando prejuízos às famílias. O autor afirma que o texto garante assistência básica aos alunos nesses períodos e exige providências imediatas do poder público.",
+  "depende_de": "Entra em vigor na data de publicação; recursos não usados devem voltar ao programa de merenda do ente federado quando a suspensão terminar.",
+  "gerado_em": "2026-12-08T02:55:47Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

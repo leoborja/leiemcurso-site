@@ -1,0 +1,47 @@
+{
+ "id": 858578,
+ "titulo": "Fixa prazo de 30 dias para exames que confirmam suspeita de câncer no SUS",
+ "tldr": [
+  "Acrescenta à lei do tratamento do câncer um prazo máximo de 30 dias para os exames que confirmam o diagnóstico, mediante pedido do médico responsável.",
+  "Pacientes do SUS com suspeita de neoplasia maligna.",
+  "Tramita em conjunto com outro projeto na Comissão de Finanças e Tributação da Câmara, com último andamento em 16/03/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:46:51Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=858578",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1294257",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 12.732, de 2012"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "0c58ecf28d749636",
+ "hash_tramitacao": "5e6b3ead4df258bb",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Lei 12.732/2012 garante início do tratamento do câncer pelo SUS em até 60 dias após o diagnóstico, mas na época do projeto não previa prazo para os exames que confirmam esse diagnóstico.",
+  "na_pratica": [
+   "O SUS passa a ter prazo máximo de 30 dias para realizar os exames que confirmam a suspeita de câncer.",
+   "O prazo vale mediante solicitação fundamentada do médico responsável pelo caso."
+  ],
+  "hoje": "A lei em vigor já prevê esse prazo de 30 dias no § 3º do art. 2º; a proposição pretendia criar a mesma regra.",
+  "segundo_o_autor": "Segundo a justificação, a demora para realizar exames que confirmam o diagnóstico de câncer representa um desafio mesmo após a lei garantir tratamento rápido, pois o paciente pode esperar meses pela biópsia. O autor afirma que limitar esse prazo a 30 dias, mediante fundamentação médica, resolve essa lacuna.",
+  "depende_de": "A lei entraria em vigor 60 dias após a publicação e não depende de regulamentação.",
+  "gerado_em": "2026-12-08T02:46:50Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

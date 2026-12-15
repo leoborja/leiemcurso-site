@@ -1,0 +1,46 @@
+{
+ "id": 2641992,
+ "titulo": "Aumenta para meio salário mínimo por pessoa o limite de renda para receber o BPC",
+ "tldr": [
+  "Hoje o BPC exige renda familiar de até 1/4 de salário mínimo por pessoa; o limite sobe para 1/2. Gastos de saúde não cobertos pelo SUS, como remédios e fraldas, são descontados da renda, com efeito no ano seguinte.",
+  "Pessoas com deficiência e idosos de baixa renda que pedem o BPC, suas famílias e o INSS.",
+  "Tramita junto com o PL 2168/2026 na Comissão de Previdência, Assistência Social, Infância, Adolescência e Família da Câmara, que o recebeu em 27/11/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T18:42:24Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2641992",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3168674",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.742, de 1993"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "43b104f4b604e12e",
+ "hash_tramitacao": "f3d3539d0a1e8bb4",
+ "tentativa": 2,
+ "entenda": {
+  "contexto": "O BPC, benefício de prestação continuada, garante um salário-mínimo por mês a pessoas com deficiência e a idosos com 65 anos ou mais que não têm como se sustentar nem ser sustentados pela família. É pago pelo governo federal, sem exigir contribuição.",
+  "na_pratica": [
+   "Pessoas idosas e com deficiência passam a ter direito ao BPC se a renda por pessoa da família for de até meio salário-mínimo.",
+   "No cálculo da renda, passam a ser descontados gastos comprovados com remédios, terapias, exames, fraldas, alimentos especiais e aparelhos que o SUS ou o Suas não forneçam de graça.",
+   "O mesmo gasto não pode ser descontado duas vezes no cálculo da renda."
+  ],
+  "hoje": "O limite de renda por pessoa da família para receber o BPC é de 1/4 do salário-mínimo, e a lei proíbe descontos no cálculo da renda que não estejam previstos em lei.",
+  "segundo_o_autor": "Segundo a justificação, o Supremo Tribunal Federal já reconheceu que o limite de 1/4 do salário-mínimo não é critério absoluto, e a regulamentação que poderia ampliá-lo manteve esse valor. O autor afirma que fixar meio salário-mínimo em lei dá segurança e reduz processos na Justiça. Segundo ele, o desconto dos gastos com saúde hoje existe só em portaria, com valores médios, e fica vulnerável porque a lei veda descontos não previstos nela.",
+  "depende_de": "Os novos benefícios dependem de dinheiro disponível no orçamento e só têm efeito financeiro a partir do ano seguinte ao da publicação; o desconto de despesas depende de regulamento.",
+  "gerado_em": "2026-12-04T18:45:32Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

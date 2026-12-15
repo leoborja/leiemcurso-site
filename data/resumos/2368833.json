@@ -1,0 +1,44 @@
+{
+ "id": 2368833,
+ "titulo": "Restringe homenagens em vias federais ao estado de origem do parlamentar autor",
+ "tldr": [
+  "Parlamentares só podem propor nome de pessoa para trecho de via, estação ou obra federal localizada no estado pelo qual foram eleitos, e o homenageado precisa ter notoriedade entre a população daquele estado.",
+  "Deputados e senadores que propõem leis de denominação de vias, estações e obras do Plano Nacional de Viação.",
+  "Aguarda designação de relator na Comissão de Constituição e Justiça da Câmara desde 14/08/2026, com o PL 3471/2023 apensado."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "justificacao_senado",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T01:05:58Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2368833",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2287787",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "86e0c47c5a964871",
+ "hash_tramitacao": "5db00fe1b209f9c4",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Lei 6.682/1979 permite dar nome de pessoa falecida a trechos de rodovias, estações e obras do Plano Nacional de Viação federal, desde que ela tenha prestado grande serviço à nação ou à humanidade.",
+  "na_pratica": [
+   "Parlamentares só podem propor denominação de trecho de via, estação ou obra localizados no estado pela qual foram eleitos.",
+   "A escolha do nome precisa garantir que o homenageado tenha tido notoriedade entre a população do estado atravessado pela via."
+  ],
+  "hoje": "Hoje a lei exige só que o homenageado tenha prestado grande serviço à nação ou à humanidade, sem exigir relação do parlamentar autor ou notoriedade regional.",
+  "segundo_o_autor": "Segundo a justificação, ocorrem casos em que o homenageado tem pouca notoriedade na população do estado onde está o bem público, porque o parlamentar autor representa outro estado. O autor cita o caso de uma rodovia que atravessa onze estados e recebeu, em toda sua extensão, o nome de um ex-governador que considera mais associado a um único estado. Ele afirma que exigir que o autor seja do mesmo estado do bem evita essa distorção.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-08T01:05:58Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

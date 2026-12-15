@@ -1,0 +1,51 @@
+{
+ "id": 2338627,
+ "titulo": "Cria a arbitragem para resolver disputas tributárias entre contribuintes e o fisco",
+ "tldr": [
+  "Contribuintes e a Fazenda Pública passam a poder resolver disputas tributárias e aduaneiras por arbitragem, em vez de só pela via administrativa ou judicial, com regras e redução de multa conforme o momento do pedido.",
+  "Contribuintes, União, estados, municípios, Distrito Federal, conselhos profissionais e a Ordem dos Advogados do Brasil.",
+  "Tramita apensado a outro projeto na Comissão de Constituição e Justiça e de Cidadania da Câmara, com parecer do relator pela rejeição apresentado em 29/11/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T01:56:12Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2338627",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2215968",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 13.105, de 2015",
+  "Decreto-Lei nº 2.848",
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "6fb46dbffb35ac5d",
+ "hash_tramitacao": "aced5df4df54cc42",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Arbitragem é um método para resolver disputas fora da Justiça, com um árbitro escolhido pelas partes decidindo o caso. O texto estende essa possibilidade às disputas entre contribuintes e o fisco, hoje resolvidas só em processo administrativo ou judicial.",
+  "na_pratica": [
+   "A Fazenda Pública de cada ente deve definir por ato próprio quais disputas podem ir para arbitragem e os critérios de valor.",
+   "O contribuinte e o fisco firmam um compromisso arbitral, que interrompe o prazo de prescrição da dívida.",
+   "É proibida arbitragem por equidade e sobre questões de constitucionalidade de normas.",
+   "A sentença arbitral pode reduzir multas em até 60%, conforme o estágio em que a arbitragem foi pedida."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a arbitragem já é usada com sucesso em outras áreas do direito, inclusive em casos envolvendo a administração pública, e o objetivo é prevenir e resolver litígios tributários e aduaneiros. O autor afirma que o texto resulta de anteprojeto elaborado por uma comissão de juristas instituída pelo Senado e pelo Supremo Tribunal Federal, com participação de representantes da Fazenda, da advocacia e do Judiciário. Ele destaca que já existe projeto semelhante em tramitação no Senado.",
+  "depende_de": "A lei entraria em vigor 180 dias após a publicação, e cada ente federativo precisa editar ato próprio definindo as hipóteses e regras de arbitragem para aplicá-la.",
+  "gerado_em": "2026-12-08T01:56:12Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

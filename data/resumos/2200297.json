@@ -1,0 +1,48 @@
+{
+ "id": 2200297,
+ "titulo": "Permite ao consumidor escolher troco arredondado ou produto quando falta moeda",
+ "tldr": [
+  "Se o vendedor não tiver dinheiro para dar troco em compras com preço fracionado, o consumidor escolhe entre receber o preço arredondado para baixo ou outro produto no lugar do troco.",
+  "Consumidores e fornecedores de produtos e serviços com preços fracionados.",
+  "Tramita em conjunto com o PL 2600/2019 na Comissão de Defesa do Consumidor da Câmara, com relatoria designada em 13/03/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:46:51Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2200297",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1741977",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.078, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "7e50f84eac87128d",
+ "hash_tramitacao": "cc62a561bb259458",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "",
+  "na_pratica": [
+   "O consumidor passa a poder exigir o arredondamento do preço para baixo quando faltar troco em espécie.",
+   "Alternativamente, o consumidor pode aceitar outro produto ou serviço no lugar do troco devido.",
+   "A escolha entre as duas opções é sempre do consumidor, não do fornecedor."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, é prática comercial anunciar preços fracionados, o que leva fornecedores a não ter troco suficiente para devolver ao consumidor. O autor afirma que isso gera o descumprimento da oferta, com fornecedores deixando de dar troco ou substituindo-o por produtos que o consumidor não quer. Por isso, propõe que a lei garanta ao consumidor a escolha entre arredondamento do preço ou produto substituto.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-08T02:46:50Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

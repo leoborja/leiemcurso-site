@@ -1,0 +1,47 @@
+{
+ "id": 2319801,
+ "titulo": "Isenta energia solar e eólica própria de acréscimo por bandeira tarifária",
+ "tldr": [
+  "O consumo de energia elétrica faturado para quem gera sua própria energia solar ou eólica deixa de sofrer acréscimo por bandeira tarifária.",
+  "Consumidores com microgeração ou minigeração distribuída de energia eólica ou solar.",
+  "Aguarda deliberação na Comissão de Defesa do Consumidor da Câmara, com parecer pela aprovação com substitutivo, sem emendas até 03/12/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T01:56:12Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2319801",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2158105",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 14.300, de 2022"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "74c64e004f399098",
+ "hash_tramitacao": "1fbeffdab092298f",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "As bandeiras tarifárias são acréscimos cobrados na conta de luz quando o custo de gerar energia sobe, por exemplo com uso de termelétricas em período de seca.",
+  "na_pratica": [
+   "Consumidores com geração própria de energia solar ou eólica deixam de pagar acréscimo de bandeira tarifária sobre o consumo de energia que lhes é faturado.",
+   "A isenção vale especificamente sobre a energia ativa apurada no cálculo de compensação entre o que o consumidor gerou e o que consumiu."
+  ],
+  "hoje": "A lei em vigor já isenta de bandeira tarifária a energia excedente compensada pelo consumidor-gerador, mas não isenta o consumo de energia ativa faturado, que é o que o projeto passa a excluir também, no caso de geração eólica ou solar.",
+  "segundo_o_autor": "Segundo a justificação, as bandeiras tarifárias refletem o custo de usar termelétricas em períodos de escassez de água, algo que não afeta quem gera energia eólica ou solar, fontes que não dependem de chuva. O autor argumenta que cobrar essa bandeira de quem investiu na própria geração limpa é incoerente, já que esses investimentos são privados e ajudam a expandir a geração de energia limpa no país.",
+  "depende_de": "O texto diz que entra em vigor na data de publicação, sem outra condição.",
+  "gerado_em": "2026-12-08T01:56:12Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

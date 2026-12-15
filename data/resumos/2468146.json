@@ -1,0 +1,45 @@
+{
+ "id": 2468146,
+ "titulo": "Define que o limite de tempo do professor com alunos seja calculado em horas-aula",
+ "tldr": [
+  "Hoje a lei limita a 2/3 da jornada o tempo do professor com os alunos. O projeto manda calcular esse limite em tempos de aula e conta como uma hora-aula qualquer aula com menos de sessenta minutos.",
+  "Professores e demais profissionais do magistério da educação básica e as redes de ensino.",
+  "Aprovado pelas comissões da Câmara, com redação final aprovada em 04/11/2026. Foi enviado ao Senado em 16/11/2026 e aguarda análise lá."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T19:07:36Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2468146",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2818956",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 11.738, de 2008"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "ef0ca73084e92da6",
+ "hash_tramitacao": "9de6067ec885caa0",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "A lei do piso nacional do magistério fixa o salário mínimo de professores da rede pública da educação básica e regras sobre a jornada deles, pagos por União, estados, Distrito Federal e municípios.",
+  "na_pratica": [
+   "Redes de ensino que organizam a jornada em tempos de aula passam a ter de calcular o limite de 2/3 da carga para atividades com alunos nessa mesma medida, e não em horas de relógio.",
+   "Quando a aula ou o tempo com alunos durar menos de sessenta minutos, conta como uma hora-aula inteira na jornada."
+  ],
+  "hoje": "Hoje a lei manda que no máximo 2/3 da carga horária sejam com alunos, mas não diz se o cálculo é em horas de relógio ou em tempos de aula.",
+  "segundo_o_autor": "Segundo a justificação, a jornada dos professores é organizada em horas-aula que nem sempre têm sessenta minutos. O autor afirma que calcular o limite de 2/3 nessa mesma medida evita que o professor receba mais turmas e preserva o tempo de preparação de aulas e correção de provas.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-04T19:11:12Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "id": 1555295,
+ "titulo": "Impede exclusão de empresas do Refis por parcelas consideradas de valor pequeno",
+ "tldr": [
+  "Empresas que aderiram ao Programa de Recuperação Fiscal (Refis) e pagam suas parcelas em dia não podem ser excluídas do programa só porque o valor das parcelas é considerado insuficiente para amortizar a dívida.",
+  "Empresas optantes do Refis, programa federal de parcelamento de dívidas tributárias criado em 2000.",
+  "Aguarda parecer na Comissão de Finanças e Tributação da Câmara dos Deputados desde 15/05/2024, após ser devolvido ao relator para reexame."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T00:58:49Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=1555295",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1358648",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.964, de 2000"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "b826217b3807fa23",
+ "hash_tramitacao": "665e8406e74d2653",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Refis é o programa federal que permite a empresas parcelar dívidas de tributos com a Receita Federal, pagando parcelas mensais calculadas sobre a receita bruta.",
+  "na_pratica": [
+   "Empresas em dia com os pagamentos do Refis não podem ser excluídas do programa mesmo que as parcelas mensais sejam consideradas de valor pequeno.",
+   "As empresas nessa situação continuam como devedoras até pagar a dívida total, independentemente do número de parcelas já feitas.",
+   "O texto não altera o cálculo das parcelas, apenas impede a exclusão por esse motivo específico."
+  ],
+  "hoje": "A lei em vigor delega ao Poder Executivo definir as regras de exclusão da empresa do Refis, sem tratar especificamente do caso de parcelas consideradas pequenas.",
+  "segundo_o_autor": "Segundo a justificação, uma portaria de 2013 da Receita Federal e da Procuradoria-Geral da Fazenda Nacional passou a excluir empresas do Refis por considerar as parcelas insuficientes, mesmo sem previsão nesse sentido na lei original. O autor cita o entendimento de uma ministra do Superior Tribunal de Justiça de que a lei do Refis não fixa prazo para pagamento da dívida consolidada. Ele afirma que a medida protege empresas de boa fé que cumprem o parcelamento pactuado.",
+  "depende_de": "O texto entra em vigor na data de publicação e não trata de gasto público.",
+  "gerado_em": "2026-12-08T00:58:49Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

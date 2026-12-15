@@ -1,0 +1,44 @@
+{
+ "id": 2228690,
+ "titulo": "Cria demonstrativo que mostra a cada contribuinte como seu imposto de renda financiou o orçamento da União",
+ "tldr": [
+  "O governo federal passa a ter de enviar, junto com o documento anual do imposto de renda, um demonstrativo mostrando a dívida pública e a parcela do imposto de cada contribuinte usada em cada tipo de despesa federal.",
+  "Contribuintes que pagaram imposto de renda igual ou superior a mil reais no ano e o Poder Executivo federal.",
+  "Está pronta para votação na Comissão de Finanças e Tributação da Câmara desde 16/12/2025, com parecer favorável da relatoria com substitutivo."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:04:16Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2228690",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1830939",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "4a39959d0a0dad10",
+ "hash_tramitacao": "db8e5f7fd94b896b",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Imposto de Renda das Pessoas Físicas é uma das receitas que financiam o Orçamento Geral da União, documento que define todos os gastos do governo federal no ano. O texto trata de informar a cada contribuinte como sua parcela desse imposto foi usada.",
+  "na_pratica": [
+   "O Poder Executivo passa a ter de divulgar, junto com o extrato anual do imposto de renda, um demonstrativo individual por contribuinte.",
+   "O documento deve mostrar a dívida pública total do ano e do ano anterior, os juros pagos pelo governo e a parcela do imposto do contribuinte usada em cada tipo de despesa federal.",
+   "A regra vale só para contribuintes que apuraram imposto de renda igual ou superior a mil reais no ano."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o poder público muitas vezes não dá aos contribuintes acesso adequado a informações sobre o uso de seus recursos, o que dificulta a cobrança por mudanças na gestão pública. O autor cita que a Austrália já adota um demonstrativo semelhante, fornecido junto à declaração de imposto de renda dos contribuintes.",
+  "depende_de": "O texto diz que entra em vigor em 1º de janeiro do ano seguinte à sua publicação.",
+  "gerado_em": "2026-12-08T03:04:16Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

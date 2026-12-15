@@ -1,0 +1,51 @@
+{
+ "id": 2315066,
+ "titulo": "Cria programa federal para financiar transporte público gratuito de idosos",
+ "tldr": [
+  "É criado um programa que repassa até R$ 5 bilhões por ano da União a estados, Distrito Federal e municípios para custear a gratuidade de transporte público coletivo aos idosos, distribuídos conforme a população idosa de cada local.",
+  "Estados, Distrito Federal e municípios com transporte público coletivo urbano regular, e idosos usuários desse transporte.",
+  "Está no Plenário da Câmara dos Deputados aguardando designação de relator; pedido de apensação a outro projeto apresentado em 08/04/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T01:14:21Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2315066",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2137825",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 10.741, de 2003",
+  "Constituição Federal",
+  "Lei nº 12.858, de 2013"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "7fb9035ceab78df7",
+ "hash_tramitacao": "0c49fe03f5384581",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Constituição garante aos maiores de 65 anos gratuidade no transporte coletivo urbano, regra detalhada no Estatuto do Idoso. O projeto cria um programa federal para ajudar a pagar essa gratuidade.",
+  "na_pratica": [
+   "A União repassa até R$ 5 bilhões por ano a estados, Distrito Federal e municípios para custear a gratuidade de transporte coletivo aos idosos.",
+   "Os recursos são distribuídos proporcionalmente à população idosa de cada local e exigem que o ente tenha sistema de transporte público em funcionamento.",
+   "Estados, Distrito Federal e municípios devem criar fundos próprios de transporte público para receber esses recursos, em até 180 dias após a publicação da lei.",
+   "A União deve divulgar em portal da transparência os valores repassados a cada ente."
+  ],
+  "hoje": "Hoje a Constituição e o Estatuto do Idoso já garantem a gratuidade do transporte coletivo aos maiores de 65 anos, mas não há fonte federal específica de recursos para custear essa gratuidade.",
+  "segundo_o_autor": "",
+  "depende_de": "O orçamento da União deve prever os recursos para o programa; estados, Distrito Federal e municípios têm até 180 dias após a publicação para criar seus fundos de transporte público.",
+  "gerado_em": "2026-12-08T01:14:21Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,51 @@
+{
+ "id": 2175977,
+ "titulo": "Restringe cobrança da taxa ambiental federal a atividades licenciadas pela União",
+ "tldr": [
+  "A taxa paga ao Ibama por atividades poluidoras passa a incidir só sobre quem precisa de licença ambiental federal, e passa a ser cobrada por empresa, não por filial, com novos critérios de porte.",
+  "Empresas e pessoas físicas que exercem atividades potencialmente poluidoras sujeitas a licenciamento ambiental, e o Ibama.",
+  "Aguarda apreciação do Senado Federal desde 09/10/2025, após aprovação de recurso rejeitado em Plenário e aprovação da redação final na Comissão de Constituição e Justiça."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T01:14:21Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2175977",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1661921",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 6.938, de 1981",
+  "Lei Complementar nº 140, de 2011",
+  "Lei Complementar nº 123, de 2006"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "6c417f29c00a6ed7",
+ "hash_tramitacao": "f8dbf84557d98baa",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Taxa de Controle e Fiscalização Ambiental é cobrada pelo Ibama de quem exerce atividades que podem poluir ou usar recursos naturais, para custear a fiscalização ambiental federal.",
+  "na_pratica": [
+   "A taxa passa a ser cobrada apenas de atividades que precisam de licenciamento ambiental federal, e não mais de qualquer atividade potencialmente poluidora.",
+   "A taxa passa a ser cobrada da empresa como um todo, e não separadamente de cada filial ou estabelecimento.",
+   "O porte da empresa para fins de cálculo da taxa passa a considerar só a receita ligada à atividade poluidora, com novos valores para pequeno, médio e grande porte.",
+   "Atividades de silagem, armazenagem e comercialização agrícola deixam de ser automaticamente classificadas como indústria de alimentos sujeita à taxa."
+  ],
+  "hoje": "Hoje a taxa incide sobre toda atividade potencialmente poluidora cadastrada no Ibama, cobrada por estabelecimento, considerando a receita bruta total da empresa para definir seu porte.",
+  "segundo_o_autor": "Segundo a justificativa, uma lei complementar de 2011 passou a atribuir a fiscalização ambiental ao ente federativo responsável pelo licenciamento, o que tornaria incoerente a cobrança federal sobre atividades licenciadas por estados ou municípios. O autor afirma que cobrar a taxa por filial também não faz sentido, já que o monitoramento hoje é feito por sistema eletrônico único da empresa.",
+  "depende_de": "O texto entra em vigor na data de sua publicação.",
+  "gerado_em": "2026-12-08T01:14:21Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

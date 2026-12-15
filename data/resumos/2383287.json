@@ -1,0 +1,47 @@
+{
+ "id": 2383287,
+ "titulo": "Muda a tributação de investimentos de brasileiros no exterior e de fundos de investimento no país",
+ "tldr": [
+  "Rendimentos de aplicações e lucros de empresas controladas no exterior passam a pagar 15% de Imposto de Renda na declaração anual. Nos casos previstos na lei, lucros dessas empresas são tributados em 31 de dezembro de cada ano.",
+  "Pessoas físicas residentes no Brasil com investimentos, empresas ou trusts no exterior, cotistas de fundos de investimento e empresas que operam com criptoativos.",
+  "Virou a Lei 14.754/2023, sancionada com vetos parciais em 12/12/2023. O Congresso manteve os vetos, o que foi comunicado à Câmara em 21/05/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T00:16:27Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2383287",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2319365",
+ "inteiro_teor": "cortado",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/L14754.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "d9350fbee982da63",
+ "hash_tramitacao": "1ab285b4260a98c4",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Muitos brasileiros investem no exterior por meio de empresas próprias, as chamadas offshores, ou de trusts, contratos em que bens ficam sob administração de terceiros. Segundo o autor, os lucros dessas empresas só eram tributados quando repassados ao sócio.",
+  "na_pratica": [
+   "Quem mora no Brasil deve declarar à parte os rendimentos de aplicações e de controladas no exterior, que pagam 15% de IR sem dedução na base de cálculo.",
+   "Lucros de empresas no exterior controladas pela pessoa física são tributados em 31 de dezembro de cada ano, nos casos previstos pela lei.",
+   "Rendimentos de fundos de investimento no país passam a ter imposto retido na fonte em datas definidas pela lei, com regras próprias para alguns tipos de fundo.",
+   "Empresas que operam com criptoativos no país devem informar periodicamente à Receita Federal e ao Coaf suas atividades e seus clientes."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a exposição de motivos, donos de offshores podem deixar lucros guardados no exterior por anos e só pagar imposto quando a empresa repassa o dinheiro ao sócio, vantagem que não existe para quem investe diretamente ou no Brasil. A proposta tributa esses lucros todo ano e regula os trusts, cuja falta de regras gera insegurança jurídica. O projeto original previa alíquotas de 0%, 15% e 22,5% conforme a renda e não tratava de fundos no país.",
+  "depende_de": "Depende de regulamentação da Receita Federal; a maior parte das regras produz efeitos a partir de 1º de janeiro de 2024.",
+  "gerado_em": "2026-12-15T00:16:27Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

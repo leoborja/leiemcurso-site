@@ -1,0 +1,50 @@
+{
+ "id": 1805807,
+ "titulo": "Reorganiza as regras de cobrança de dívidas trabalhistas na justiça do trabalho",
+ "tldr": [
+  "Reescreve as regras da CLT sobre como se cobram, na justiça do trabalho, valores definidos em sentença ou em títulos como termos de acordo, incluindo prazos, multas e forma de penhora de bens.",
+  "Empregadores devedores, trabalhadores credores e a Justiça do Trabalho.",
+  "Tramita na Comissão de Trabalho da Câmara, devolvida pelo relator sem manifestação em 05/03/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T01:14:21Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=1805807",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1392963",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Decreto-Lei nº 5.452, de 1943",
+  "Lei nº 8.212, de 1991"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "cd7679fc0e5e91ba",
+ "hash_tramitacao": "6ce5714e1c387ef8",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A CLT tem um capítulo que detalha como a Justiça do Trabalho cobra dívidas já definidas em sentença, incluindo prazos para pagamento, penhora de bens e leilão.",
+  "na_pratica": [
+   "Devedores passam a ter 8 dias para pagar o valor devido após a conta ser homologada, sob pena de multa de 10%.",
+   "Devedores podem parcelar a dívida em até 6 parcelas mensais se depositarem 30% do valor e reconhecerem o débito.",
+   "Se não há bens suficientes para garantir a dívida, o nome do devedor entra no Banco Nacional de Devedores Trabalhistas.",
+   "Atos de penhora e leilão passam a ser feitos preferencialmente por meio eletrônico."
+  ],
+  "hoje": "Hoje a CLT prevê citação do devedor com prazo de 48 horas para pagar ou garantir a execução, sem o prazo de 8 dias nem a multa de 10% previstos no projeto.",
+  "segundo_o_autor": "",
+  "depende_de": "O texto entra em vigor 90 dias após a publicação oficial.",
+  "gerado_em": "2026-12-08T01:14:21Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

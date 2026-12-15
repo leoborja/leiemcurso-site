@@ -1,0 +1,45 @@
+{
+ "id": 2481721,
+ "titulo": "Define que o ISS de guincho, guindaste e içamento é pago no município onde a obra é feita",
+ "tldr": [
+  "O ISS, imposto municipal sobre serviços, cobrado sobre guincho dentro do município, guindaste e içamento passa a ser devido à cidade onde a obra é executada.",
+  "Empresas de guincho, guindaste e içamento, seus clientes e os municípios que cobram o ISS.",
+  "Virou a Lei Complementar 218, sancionada em 24/09/2025, após aprovação no Plenário da Câmara em 09/09/2025 por 425 votos a 1."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-14T23:35:52Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2481721",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2846557",
+ "inteiro_teor": "completo",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/leis/lcp/Lcp218.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "decc76d3b5b6f101",
+ "hash_tramitacao": "afb1a4c6658c2881",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O ISS é o imposto que os municípios cobram sobre serviços. Uma lei complementar de 2003 define as regras gerais do imposto e em que cidade ele deve ser pago em cada tipo de serviço.",
+  "na_pratica": [
+   "Empresas que prestam serviço de guincho intramunicipal, guindaste e içamento passam a recolher o ISS ao município onde a obra é executada.",
+   "O município onde fica a sede da empresa deixa de poder cobrar o ISS desses serviços quando a obra é em outra cidade."
+  ],
+  "hoje": "Segundo a justificação, esses serviços não estavam na lista de exceções sobre o local do ISS, e havia disputa entre a cidade da sede e a da obra.",
+  "segundo_o_autor": "Segundo a justificação, a inclusão desses serviços na lista do ISS em 2016 gerou disputa entre a cidade da sede da empresa e a cidade da obra, ambas cobrando o imposto. O autor afirma que definir de forma expressa o local da obra evita a cobrança dupla e a insegurança jurídica. Ele argumenta que o ISS deve ficar, na medida do possível, com o lugar onde o serviço é executado.",
+  "depende_de": "A lei entrou em vigor na data de sua publicação.",
+  "gerado_em": "2026-12-14T23:35:52Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

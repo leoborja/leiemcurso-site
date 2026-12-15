@@ -1,0 +1,48 @@
+{
+ "id": 2169732,
+ "titulo": "Muda prazos e regras de repasse do ICMS dos estados aos municípios",
+ "tldr": [
+  "Altera a lei que trata do repasse da parte do ICMS que pertence aos municípios, permitindo republicação de índices após impugnação, mudando o prazo de contagem de valores confessados e reduzindo o prazo de repasse pelos bancos.",
+  "Estados, municípios e os estabelecimentos bancários responsáveis por repassar os valores do ICMS aos municípios.",
+  "Pronta para votação no Plenário da Câmara dos Deputados desde 12/12/2023, após parecer aprovado na Comissão de Constituição e Justiça e de Cidadania."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T01:46:20Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2169732",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1646067",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei Complementar nº 63, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "2e3e5560b36bd9ea",
+ "hash_tramitacao": "defc1b4a5fdf118e",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Parte do ICMS, imposto estadual, é repassada obrigatoriamente aos municípios, com base em índices que medem quanto cada município contribuiu para a arrecadação.",
+  "na_pratica": [
+   "Estados passam a ter de republicar, até o fim do exercício, os índices definitivos dos municípios que tiveram impugnação aceita e não considerada antes.",
+   "O valor confessado espontaneamente pelo contribuinte passa a contar no período da confissão, respeitado o limite de cinco anos retroativos.",
+   "O banco responsável pelo repasse do ICMS aos municípios passa a ter até o primeiro dia útil após a arrecadação para entregar os valores, em vez do prazo atual."
+  ],
+  "hoje": "Hoje a lei determina que o banco entregue aos municípios, até o segundo dia útil de cada semana, os valores do ICMS arrecadados na semana anterior.",
+  "segundo_o_autor": "Segundo a justificação, o objetivo é tornar mais claro o sentido da norma e evitar que estados adotem interpretações mais restritivas que prejudiquem os municípios na correção dos índices de ICMS. O autor afirma que a mudança do prazo de repasse atende aos municípios sem prejudicar os estados, já que os valores já ficam depositados em conta conjunta dos municípios por vários dias antes do repasse.",
+  "depende_de": "Entra em vigor na data de publicação, sem outras condições previstas no texto.",
+  "gerado_em": "2026-12-08T01:46:19Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

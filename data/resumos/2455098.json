@@ -1,0 +1,48 @@
+{
+ "id": 2455098,
+ "titulo": "Abre automaticamente processo de impeachment de ministro do STF com assinatura da maioria do Congresso",
+ "tldr": [
+  "Denúncia contra ministro do STF assinada pela maioria absoluta dos deputados e senadores abriria o processo de impeachment sem depender de decisão do Presidente do Senado.",
+  "Ministros do Supremo Tribunal Federal, o Presidente do Senado e os membros do Congresso Nacional.",
+  "Apresentado em 26/08/2024, aguarda despacho do Presidente da Câmara dos Deputados, ainda sem envio às comissões."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T02:31:55Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2455098",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2469752",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 1.079, de 1950"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "e898e23d4733d506",
+ "hash_tramitacao": "0c34fb8f51e2f6e4",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Impeachment é o processo em que o Senado julga crimes de responsabilidade de autoridades, entre elas ministros do STF. A pena é a perda do cargo e a proibição de exercer função pública por até cinco anos.",
+  "na_pratica": [
+   "Denúncias contra ministro do STF assinadas pela maioria absoluta dos membros do Congresso abrem o processo de impeachment automaticamente.",
+   "Nesses casos, o Presidente do Senado deixa de decidir sobre a abertura do processo.",
+   "Denúncias sem essas assinaturas devem ser enviadas de imediato pelo Presidente do Senado a uma comissão especial."
+  ],
+  "hoje": "Recebida a denúncia pela Mesa do Senado, ela é lida na sessão seguinte e enviada a uma comissão especial eleita para dar parecer sobre ela.",
+  "segundo_o_autor": "Segundo a justificação, a lei atual dá ao Presidente do Senado poder exclusivo para decidir sobre abrir impeachment de ministros do STF, o que pode gerar bloqueios e barrar a vontade da maioria do Congresso. A autora afirma que a abertura automática com apoio da maioria absoluta resolve isso. Segundo ela, a mudança equilibra a relação entre os Poderes na fiscalização do Judiciário.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-15T02:31:55Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

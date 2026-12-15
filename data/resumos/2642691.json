@@ -1,0 +1,46 @@
+{
+ "id": 2642691,
+ "titulo": "Considera abusivos juros acima do dobro da taxa média de mercado divulgada pelo Banco Central",
+ "tldr": [
+  "O Código de Defesa do Consumidor passa a presumir abusiva, e portanto anulável, a taxa de juros de empréstimo maior que o dobro da média do Banco Central para o mesmo tipo de operação na data do contrato.",
+  "Consumidores que contratam crédito, além de bancos e instituições financeiras.",
+  "Tramita junto com outro projeto (PL 2940/2026), com prioridade e votação no Plenário da Câmara. Teve publicação inicial encaminhada em 27/11/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T18:41:54Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2642691",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3170370",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.078, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "cc5ac24a557b8156",
+ "hash_tramitacao": "6d39b04a3b535541",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "O Código de Defesa do Consumidor lista cláusulas de contrato que são nulas por serem abusivas. Os juros remuneratórios são o preço cobrado pelo dinheiro emprestado em operações de crédito, e o Banco Central divulga a taxa média de mercado de cada tipo de operação.",
+  "na_pratica": [
+   "Contratos de crédito com consumidores que tenham juros acima do dobro da taxa média do Banco Central para o mesmo tipo de operação passam a ser presumidos abusivos.",
+   "A comparação usa a taxa média que valia na data em que o contrato foi assinado.",
+   "Cláusula considerada abusiva por esse critério entra na lista das cláusulas nulas do Código de Defesa do Consumidor."
+  ],
+  "hoje": "O Código já considera nulas as cláusulas que colocam o consumidor em desvantagem exagerada, mas não fixa um limite objetivo para os juros.",
+  "segundo_o_autor": "Segundo a justificação, hoje dizer se os juros são abusivos depende da análise de cada caso pela Justiça, o que gera insegurança e muitos processos. O autor afirma que o texto transforma em lei um parâmetro que, segundo ele, já é usado pelo Superior Tribunal de Justiça, sem tabelar juros e sem impedir que o juiz analise o caso. Ele cita uma decisão que considerou abusivos juros de 54% ao ano por superarem em mais de duas vezes a taxa média.",
+  "depende_de": "Entra em vigor na data da publicação e não depende de regulamentação.",
+  "gerado_em": "2026-12-04T18:45:32Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "id": 520621,
+ "titulo": "Restringe a frigoríficos o direito a pausa de 20 minutos por exposição ao frio no trabalho",
+ "tldr": [
+  "Limita a pausa de 20 minutos a cada 1h40 de trabalho contínuo a quem atua exclusivamente dentro de câmaras frigoríficas ou movimenta mercadorias entre ambientes com variação de temperatura acima de 10°C, e retira o adicional de insalubridade nesses casos.",
+  "Trabalhadores de frigoríficos e empresas do setor que mantêm câmaras frias ou transporte de mercadorias entre ambientes frios e quentes.",
+  "Aguarda parecer na Comissão de Trabalho da Câmara dos Deputados; relator designado em 05/03/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:46:51Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=520621",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=922072",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "88a7d3c2a05fbdd8",
+ "hash_tramitacao": "4fbbe7221684e63e",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A CLT garante pausa de descanso a quem trabalha em câmaras frigoríficas ou transporta mercadorias entre ambientes de temperatura muito diferente.",
+  "na_pratica": [
+   "Trabalhadores só têm direito à pausa de 20 minutos se atuarem exclusivamente dentro de câmaras com menos de 4°C ou na movimentação de mercadorias entre ambientes com diferença de mais de 10°C.",
+   "Quem não tiver a pausa respeitada só tem direito a receber horas extras, e não a adicional de insalubridade.",
+   "Empresas ficam liberadas de pagar adicional de insalubridade relacionado a essa situação específica."
+  ],
+  "hoje": "Hoje a lei garante a pausa de 20 minutos a cada 1h40 de trabalho contínuo a quem trabalha em câmaras frigoríficas ou movimenta mercadorias entre ambientes de temperatura muito diferente, sem exigir exclusividade.",
+  "segundo_o_autor": "Segundo a justificação, o autor afirma que a Justiça do Trabalho interpreta a regra de forma ampliada, aplicando-a por analogia a situações não previstas originalmente, o que gera disputas entre empresas e o Ministério Público do Trabalho. Ele defende incluir a palavra \"exclusivamente\" para restringir a regra aos dois casos originais e atualizar os critérios técnicos de tolerância ao frio, citando parâmetros da ACGIH e da norma ISO 7730.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-08T02:46:50Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

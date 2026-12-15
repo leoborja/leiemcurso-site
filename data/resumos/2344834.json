@@ -1,0 +1,48 @@
+{
+ "id": 2344834,
+ "titulo": "Muda regra de bolsas do Prouni para faculdades filantrópicas com certificado de assistência social",
+ "tldr": [
+  "Estabelece que a proporção de bolsas do Prouni exigida das faculdades filantrópicas com certificado CEBAS segue a lei do certificado, não mais a regra atual do Prouni, e revoga o artigo que fixa essa proporção hoje.",
+  "Instituições de ensino superior privadas filantrópicas com certificado CEBAS e estudantes bolsistas do Prouni nessas instituições.",
+  "Aguarda parecer na Comissão de Educação da Câmara; relator foi designado em 17/11/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:10:59Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2344834",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2227247",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 11.096, de 2005"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "474bcc0c7a0ed311",
+ "hash_tramitacao": "e346f90adf97142c",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Prouni dá bolsas de estudo em faculdades privadas em troca de isenção de impostos. Faculdades filantrópicas também precisam de um certificado (CEBAS) para ter imunidade fiscal, com regra própria de proporção de bolsas, fixada por lei complementar.",
+  "na_pratica": [
+   "Faculdades filantrópicas com certificado CEBAS passam a seguir a proporção de bolsas definida na lei complementar do certificado, e não mais a regra hoje fixada na lei do Prouni.",
+   "Essas instituições podem oferecer bolsas integrais e parciais de 50% no Prouni para cumprir essa proporção, com liberdade para distribuir por curso, turno e local de oferta.",
+   "O artigo da lei do Prouni que hoje fixa a proporção de uma bolsa integral para cada nove alunos pagantes é revogado."
+  ],
+  "hoje": "Hoje a lei do Prouni exige, para o certificado de entidade beneficente, uma bolsa integral para cada nove alunos pagantes matriculados em cursos de graduação ou sequencial.",
+  "segundo_o_autor": "Segundo a justificação, uma medida provisória de 2021 mudou a proporção de bolsas do Prouni de uma para nove para uma para 10,7 alunos pagantes, mas dez dias depois uma lei complementar fixou proporção diferente (uma para cinco) para o certificado CEBAS, gerando conflito entre as duas normas. O autor afirma que isso obrigou as faculdades filantrópicas a cumprir as duas regras ao mesmo tempo no mesmo semestre. Ele cita que, em 2021, mais de 88 mil alunos estudavam com bolsa em instituições filantrópicas, 21% do total de bolsistas do Prouni.",
+  "depende_de": "A lei entra em vigor na data de publicação, sem outra condição indicada no texto.",
+  "gerado_em": "2026-12-08T03:10:59Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

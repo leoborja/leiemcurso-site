@@ -1,0 +1,45 @@
+{
+ "id": 2219649,
+ "titulo": "Cria regras para compartilhamento de dados pessoais entre empresas e órgãos públicos",
+ "tldr": [
+  "Empresas e órgãos públicos de setores como governo, bancos, seguros e crédito ficam obrigados a abrir seus sistemas para compartilhar dados de clientes com outras instituições, sempre que a pessoa autorizar, podendo haver multa em caso de descumprimento.",
+  "Órgãos públicos, instituições financeiras, operadoras de seguro e previdência, bancos de dados de crédito e empresas reguladas por agências federais.",
+  "Tramita em conjunto com outro projeto principal na Comissão de Comunicação da Câmara; último andamento em 19/04/2024, com nova proposição apensada."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T04:56:39Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2219649",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1805545",
+ "inteiro_teor": "cortado",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "b6f82232b1d38639",
+ "hash_tramitacao": "795c9767523fb812",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O texto trata do compartilhamento de dados pessoais e de empresas entre instituições, modelo semelhante ao Open Banking já adotado pelo Banco Central no setor financeiro, segundo a justificação.",
+  "na_pratica": [
+   "Órgãos públicos, bancos, seguradoras e bancos de dados de crédito ficam obrigados a compartilhar dados do titular com outras empresas, se ele autorizar.",
+   "O titular pode revogar o consentimento a qualquer momento e pedir a eliminação dos dados já compartilhados.",
+   "Quem descumprir as regras pode receber advertência, multa de até 2% do faturamento, limitada a R$ 10 milhões, ou suspensão das atividades.",
+   "Obter consentimento por coação passa a ser crime, com detenção de 3 meses a 1 ano ou multa."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o uso de sistemas de informação e plataformas integradas se expandiu, e os dados dos cidadãos pertencem a eles, não às empresas que os armazenam. O autor cita o Open Banking, iniciado pelo Banco Central em 2019, como exemplo de modelo semelhante já em implantação no setor financeiro, e afirma que a medida aumentaria a concorrência e reduziria preços de serviços.",
+  "depende_de": "O texto entra em vigor 6 meses após a publicação para sistemas novos e 12 meses após a publicação para os sistemas já existentes.",
+  "gerado_em": "2026-12-08T04:56:39Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

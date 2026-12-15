@@ -1,0 +1,50 @@
+{
+ "id": 2293674,
+ "titulo": "Muda regras de multas e fiscalização nas relações de consumo",
+ "tldr": [
+  "Cria regra para evitar punição repetida pelo mesmo fato, institui visita orientadora antes de multar, limita o valor da multa e vincula o cálculo ao faturamento da unidade de negócio, não do grupo econômico.",
+  "Empresas fornecedoras de produtos e serviços e os órgãos de defesa do consumidor.",
+  "Pronta para votação no Plenário da Câmara, em regime de urgência. Matéria não apreciada por encerramento da Ordem do Dia em sessões sucessivas; último andamento em 21/05/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T01:38:19Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2293674",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2054650",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.078, de 1990",
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "7ff916368ae3fae3",
+ "hash_tramitacao": "68dd19bb35a2fdae",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Código de Defesa do Consumidor permite que União, estados, Distrito Federal e municípios fiscalizem e multem empresas por infrações, sem definir hoje como evitar punições repetidas pelo mesmo fato.",
+  "na_pratica": [
+   "Empresas fiscalizadas em mais de um estado ou município pelo mesmo fato têm direito a que uma única autoridade resolva o conflito e aplique uma única sanção.",
+   "Empresas que recebem a primeira visita de fiscalização não podem ser multadas nessa visita, exceto em infrações gravíssimas definidas pelo Poder Executivo.",
+   "A multa passa a ser calculada com base no faturamento da unidade de negócio fiscalizada, não do grupo econômico inteiro.",
+   "A multa não pode ser inferior a meio salário-mínimo nem superior a dez mil vezes o salário-mínimo, e pode ser substituída por investimento em compromisso de ajustamento de conduta."
+  ],
+  "hoje": "Hoje a lei não define como resolver conflitos entre fiscalizações de diferentes entes sobre o mesmo fato, nem limita o valor das multas por faixa de faturamento da unidade de negócio.",
+  "segundo_o_autor": "Segundo a justificação, a atuação de fiscais federais, estaduais e municipais sobre o mesmo fato é descoordenada, e multas são calculadas sobre o faturamento de todo o grupo econômico mesmo quando a infração partiu de uma pequena unidade. O autor afirma que o projeto corrige essa falta de relação entre infração e sanção, cria a visita orientadora e limita o valor máximo das multas.",
+  "depende_de": "O texto entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-08T01:38:19Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "id": 2304424,
+ "titulo": "Permite regularizar lotes de assentamento ocupados sem autorização do Incra",
+ "tldr": [
+  "O Incra passa a poder regularizar a ocupação de lote sem autorização em assentamento com pelo menos dois anos, contados de uma data fixa, se o ocupante estiver na terra há um ano, e passa a poder firmar convênio com municípios para selecionar beneficiários.",
+  "Pessoas que ocupam lotes de assentamentos de reforma agrária sem autorização do Incra e prefeituras que queiram participar da seleção de beneficiários.",
+  "Aguarda parecer na Comissão de Constituição e Justiça da Câmara desde 07/05/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:31:05Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2304424",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2095594",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.629, de 1993"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "642692e7be7d8a59",
+ "hash_tramitacao": "05f2c28399dd4066",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "",
+  "na_pratica": [
+   "Quem ocupa um lote de assentamento sem autorização do Incra há pelo menos um ano pode pedir a regularização dessa posse.",
+   "A regularização só vale em assentamentos criados há no mínimo dois anos, contados a partir de 22/12/2021.",
+   "O Incra pode firmar convênio ou contrato com municípios para realizar o processo de seleção de beneficiários da reforma agrária.",
+   "Quem tiver dívidas de crédito de instalação ligadas ao lote precisa quitá-las ou assumi-las para conseguir a regularização."
+  ],
+  "hoje": "A lei já permite ao Incra regularizar posse sem autorização em assentamento com mais de dois anos e ocupação de ao menos um ano; o projeto fixa o início da contagem em 22/12/2021.",
+  "segundo_o_autor": "Segundo a justificação, agricultores que perdem acesso a uma parcela por dificuldades financeiras ou de saúde acabam substituídos por outros que passam a cultivar a terra, mas estes enfrentam dificuldade de regularização pelo critério de tempo da lei, o que trava o acesso a crédito agrícola. O autor afirma que a lei já precisou ter sua data limite alterada diversas vezes e que a mudança é razoável após mais de quatro anos sem ajuste. Ele defende também a parceria entre Incra e municípios, pois as secretarias municipais teriam condições de tornar a seleção mais eficiente.",
+  "depende_de": "O texto não indica necessidade de regulamentação adicional; entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-08T02:31:05Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

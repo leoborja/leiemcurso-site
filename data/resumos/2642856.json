@@ -1,0 +1,51 @@
+{
+ "id": 2642856,
+ "titulo": "Exige plano de trabalho aprovado antes de liberar dinheiro das emendas Pix",
+ "tldr": [
+  "Estados e municípios só recebem verba das transferências especiais depois de registrar e ter aprovado um plano de trabalho com metas, cronograma e local. Cada repasse ganha um código de rastreio.",
+  "Estados, Distrito Federal e municípios que recebem emendas parlamentares individuais, parlamentares autores e órgãos federais repassadores.",
+  "Apresentado em 12/08/2026, aguarda despacho do presidente da Câmara. Será votado no Plenário."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T01:46:17Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2642856",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3170784",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei Complementar nº 210, de 2024",
+  "Constituição Federal",
+  "Lei nº 14.133, de 2021"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "925d2f3209d92e61",
+ "hash_tramitacao": "06c91d9512593ca4",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Transferências especiais, conhecidas como emendas Pix, são verbas federais indicadas por deputados e senadores no orçamento e repassadas direto a estados e municípios, sem convênio, passando a pertencer ao ente que recebe.",
+  "na_pratica": [
+   "Estados e municípios devem registrar em plataforma pública um plano com objeto, metas, cronograma, custos e local antes de receber o dinheiro.",
+   "O órgão federal repassador só pode empenhar e liberar a verba após aprovar o plano de forma motivada.",
+   "Cada emenda recebe um código único que deve constar de empenhos, contratos, notas fiscais e pagamentos; o código fica ligado à emenda, que identifica o autor.",
+   "O dinheiro fica em conta específica em banco oficial, proibido saque em espécie e transferência a quem não for fornecedor do plano."
+  ],
+  "hoje": "O autor da emenda informa objeto e valor ao indicar o beneficiário, e o ente que recebe comunica em até 30 dias o valor, o plano de trabalho e o cronograma ao Legislativo e aos tribunais de contas.",
+  "segundo_o_autor": "Segundo a justificação, as emendas Pix liberam dinheiro sem plano prévio, o que dificulta a fiscalização e favorece desvios e obras abandonadas. O autor cita auditoria do Tribunal de Contas da União que apontou desvios e indícios de fraude. Segundo ele, o plano prévio, a plataforma pública e o código de rastreio permitem acompanhar todo o caminho do dinheiro, e modelos padronizados agilizam a aprovação para prefeituras pequenas.",
+  "depende_de": "O Poder Executivo tem 90 dias para editar as normas de implantação; as regras valem a partir do ano de orçamento seguinte à publicação.",
+  "gerado_em": "2026-12-15T01:46:17Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "id": 2407560,
+ "titulo": "Cria isenção de impostos federais e linhas de crédito para empresas que reformam pneus",
+ "tldr": [
+  "Empresas que reformam pneus usados (recapagem, recauchutagem, remoldagem, duplagem e vulcanização) ficam isentas de PIS/Cofins sobre suas receitas e sobre compra de máquinas, e bancos públicos devem oferecer linhas de crédito a elas.",
+  "Empresas que prestam serviço de reforma de pneus, exceto as inscritas no Simples Nacional; bancos públicos de fomento.",
+  "Pronta para votação na Comissão de Meio Ambiente e Desenvolvimento Sustentável da Câmara; pedido de urgência apresentado em 09/09/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "justificacao_senado",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T01:20:27Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2407560",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2365996",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "6ed3fadb15cbde48",
+ "hash_tramitacao": "3a669100fcec7857",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A reforma de pneus é um serviço que recupera pneus usados para uso novamente, prestado em pneu do próprio cliente, e hoje é tributado como qualquer outra prestação de serviço pelo PIS/Cofins, contribuições federais sobre receitas de empresas.",
+  "na_pratica": [
+   "Empresas de reforma de pneus deixam de pagar PIS/Cofins sobre as receitas desse serviço.",
+   "Essas empresas também deixam de pagar PIS/Cofins na compra de máquinas e peças para seu ativo fixo.",
+   "Empresas do Simples Nacional não têm direito a essas isenções.",
+   "Bancos públicos de fomento devem incluir essas empresas entre as linhas prioritárias de crédito para capital de giro e investimento, em até 180 dias após a publicação da lei."
+  ],
+  "hoje": "Hoje a lei que trata do PIS/Cofins sobre importação não lista serviços de reforma de pneus entre os isentos dessas contribuições.",
+  "segundo_o_autor": "Segundo a justificação, o setor de reforma de pneus gera empregos e reduz custos de transporte e impacto ambiental, pois reaproveita a carcaça do pneu várias vezes. O autor afirma que o incentivo fiscal e as linhas de crédito tornam viável manter e ampliar essas empresas. Ele cita que o setor emprega mais de 300 mil pessoas, diretas e indiretas, em cerca de 5 mil empresas.",
+  "depende_de": "Bancos públicos de fomento têm até 180 dias da publicação para disponibilizar as linhas de crédito; o texto não indica a fonte dos recursos para a renúncia fiscal.",
+  "gerado_em": "2026-12-08T01:20:27Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

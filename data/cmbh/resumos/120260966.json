@@ -1,0 +1,43 @@
+{
+ "id": 120260966,
+ "titulo": "Obriga a Prefeitura a divulgar dados das filas do SUS e dos gastos com exames, incluindo emendas parlamentares",
+ "tldr": [
+  "A Prefeitura passa a ter de publicar, sem identificar pacientes, o tamanho das filas de exames, o tempo médio de espera e os atendimentos, além de gastos e emendas parlamentares ligados a esses exames, em formato de dados abertos.",
+  "Usuários do SUS em Belo Horizonte, a Secretaria Municipal de Saúde e órgãos de controle.",
+  "Em 1º turno na Comissão de Legislação e Justiça. Em 30/11/2026 a relatoria propôs pedir informações por escrito antes de dar parecer."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T21:58:40Z",
+ "revisado": false,
+ "url_fonte": "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-proposicoes/projeto-de-lei/966/2026",
+ "url_inteiro_teor": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoVinculado?idDocumento=2c907f76a10b76cd01a1a216e8747417",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "04749fcb867a3f44",
+ "hash_tramitacao": "83344c3cb2138d67",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "Uma lei municipal de 2022 garante aos usuários do SUS que moram em Belo Horizonte acesso a informações sobre sua saúde e às listas de espera para consultas e exames.",
+  "na_pratica": [
+   "A prefeitura passa a ter de divulgar dados das filas de exames: pedidos pendentes, atendidos e cancelados, tempo médio de espera, prioridades e onde os exames são feitos, sem identificar pacientes.",
+   "No mesmo site, a prefeitura deve mostrar quanto do orçamento foi previsto, comprometido e pago para esses exames e procedimentos.",
+   "O dinheiro de emendas parlamentares de vereadores, deputados e senadores usado nessas ações deve ser mostrado emenda por emenda, com autor, valor e situação.",
+   "Os dados devem permitir comparação ao longo do tempo e, quando possível, ser baixados para reutilização."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a prefeitura já tem um sistema em que o paciente consulta seu pedido na fila, mas saber só quantas pessoas esperam não basta para avaliar o serviço. O autor afirma que o projeto junta informações que já existem sobre fila, oferta de exames, gasto e emendas parlamentares, sem criar órgão ou cargo. Ele cita que, segundo a prefeitura, as emendas individuais municipais têm destinação obrigatória mínima de 50% para a saúde.",
+  "depende_de": "Entra em vigor na publicação; a divulgação depende de os dados existirem nos sistemas oficiais, e o Poder Executivo pode regulamentar.",
+  "gerado_em": "2026-12-04T22:01:48Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

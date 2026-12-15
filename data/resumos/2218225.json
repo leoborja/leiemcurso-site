@@ -1,0 +1,44 @@
+{
+ "id": 2218225,
+ "titulo": "Garante comissão ao leiloeiro público mesmo sem arrematação do bem",
+ "tldr": [
+  "O leiloeiro público passa a ter direito à comissão também quando as partes fazem acordo ou o bem é adjudicado após a publicação do edital, não só quando há arrematação.",
+  "Leiloeiros públicos oficiais e as partes de processos judiciais de execução.",
+  "Aguardando apreciação do Senado Federal desde 22/11/2023; último andamento registrado em 14/10/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T01:20:27Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2218225",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1801163",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "fd57396b1b7c638d",
+ "hash_tramitacao": "4ce573b50e91e77b",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "No processo de execução judicial, o leiloeiro público é designado pelo juiz para vender bens do devedor e hoje só recebe comissão quando o bem é efetivamente arrematado em leilão.",
+  "na_pratica": [
+   "Se as partes fizerem acordo ou o devedor pagar a dívida após a publicação do edital do leilão, o leiloeiro recebe comissão sobre o valor da segunda praça, quando previsto no edital.",
+   "O pagamento dessa comissão deve ocorrer antes de o juiz homologar o acordo entre as partes.",
+   "Se o bem for adjudicado (entregue diretamente ao credor), o leiloeiro recebe comissão sobre o menor valor entre a dívida atualizada e a avaliação do bem."
+  ],
+  "hoje": "A lei em vigor prevê comissão ao leiloeiro apenas quando o arrematante compra o bem no leilão, sem prever pagamento em casos de acordo, remissão ou adjudicação.",
+  "segundo_o_autor": "Segundo a justificação, o leiloeiro realiza todo o trabalho processual de preparar o leilão, mas o devedor costuma fazer acordo com o credor pouco antes da hasta, suspendendo o leilão e gerando despesas não remuneradas ao leiloeiro. O autor afirma que o Conselho Nacional de Justiça já resolveu parte do problema por resolução, mas falta previsão em lei, o que gera instabilidade jurídica.",
+  "depende_de": "O texto entra em vigor na data de publicação, sem depender de regulamentação.",
+  "gerado_em": "2026-12-08T01:20:27Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

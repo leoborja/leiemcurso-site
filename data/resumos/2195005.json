@@ -1,0 +1,49 @@
+{
+ "id": 2195005,
+ "titulo": "Aumenta alíquotas da contribuição previdenciária paga por grandes empresas",
+ "tldr": [
+  "As alíquotas que empresas pagam ao INSS sobre a folha de pagamento, incluindo as relativas a risco de acidente de trabalho, sobem conforme o faturamento anual, criando faixas maiores para faturamentos altos.",
+  "Empresas com faturamento anual acima do limite fixado no texto, incluindo bancos, seguradoras e clubes de futebol profissional.",
+  "Aguarda parecer na Comissão de Desenvolvimento Econômico da Câmara dos Deputados desde 02/03/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:55:47Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2195005",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1722205",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.212, de 1991"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "ff23d71a0b3c8e6d",
+ "hash_tramitacao": "f0d5232fd29c2314",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A contribuição que financia a Seguridade Social (saúde, previdência e assistência social) é paga, entre outras fontes, pelas empresas sobre o total de salários pagos aos empregados.",
+  "na_pratica": [
+   "Empresas com faturamento anual dentro de uma faixa intermediária definida no texto passam a pagar alíquota de 21,5% sobre a folha de salários, e as de faturamento maior, 23%.",
+   "A contribuição adicional para benefícios ligados a acidentes de trabalho sobe conforme o grau de risco da atividade, chegando a até 5%.",
+   "Bancos, seguradoras e instituições financeiras passam a pagar contribuição adicional de 5% sobre sua base de cálculo, além das demais contribuições.",
+   "Clubes de futebol profissional continuam contribuindo com 7% sobre a receita bruta de jogos, patrocínios e transmissões."
+  ],
+  "hoje": "Hoje a alíquota geral é de 20% sobre a folha de salários para todas as empresas, sem distinção por faturamento, e a contribuição adicional de bancos e seguradoras é menor que a proposta.",
+  "segundo_o_autor": "Segundo a justificação, o sistema tributário brasileiro incide mais sobre o consumo do que sobre a renda e a propriedade, o que pesa proporcionalmente mais sobre quem tem menos. A autora afirma que, como a Constituição permite alíquotas diferenciadas por porte de empresa, é cabível cobrar mais das grandes empresas, que representam uma fração pequena do total. Ela cita dados do BNDES sobre a distribuição das empresas brasileiras por porte em 2015.",
+  "depende_de": "",
+  "gerado_em": "2026-12-08T02:55:47Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

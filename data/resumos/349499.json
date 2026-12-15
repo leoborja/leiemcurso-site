@@ -1,0 +1,47 @@
+{
+ "id": 349499,
+ "titulo": "Impede que vários crimes contra a vida sejam julgados como um só crime continuado",
+ "tldr": [
+  "Hoje a lei permite, em certos casos, tratar vários crimes semelhantes como um crime continuado, com pena menor que a soma de todos. O projeto exclui dessa regra os crimes consumados ou tentados contra a vida, como o homicídio.",
+  "Autores de crimes contra a vida e o sistema de Justiça criminal.",
+  "Tramita em conjunto com o PL 87/2007 no Plenário da Câmara. Último andamento em 31/03/2025, com apensação de novo projeto."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:44:35Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=349499",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=454963",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Decreto-Lei nº 2.848, de 1940"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "1ae1bb418f46f098",
+ "hash_tramitacao": "650cc3981b46816c",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Código Penal prevê a regra do crime continuado: quando alguém pratica vários crimes semelhantes em condições parecidas de tempo e lugar, a pena é calculada de forma mais branda do que a soma separada de cada crime.",
+  "na_pratica": [
+   "Quem praticar mais de um crime consumado ou tentado contra a vida, como homicídio, deixa de poder ter a pena calculada pela regra do crime continuado.",
+   "Nesses casos, a pena de cada crime contra a vida passa a ser somada separadamente, em vez de usar o cálculo mais branco do crime continuado."
+  ],
+  "hoje": "Hoje, quando alguém pratica dois ou mais crimes semelhantes em condições parecidas de tempo, lugar e execução, a lei permite aplicar a pena de apenas um deles, aumentada de um sexto a dois terços, em vez de somar todas as penas.",
+  "segundo_o_autor": "Segundo a justificação, aplicar a regra do crime continuado a homicídios resulta em pena final muito inferior à soma normal das penas, citando como exemplo a chacina de Vigário Geral. O autor afirma que isso funciona como estímulo a esquadrões da morte, inclusive formados por policiais, por permitir benefícios penais mais rápidos. Ele cita entendimento do Supremo Tribunal Federal de que o princípio da continuidade delitiva não deve se aplicar a crimes contra bens personalíssimos como a vida, salvo casos especialíssimos.",
+  "depende_de": "O texto entra em vigor na data de publicação e não indica necessidade de regulamentação adicional.",
+  "gerado_em": "2026-12-08T03:44:35Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

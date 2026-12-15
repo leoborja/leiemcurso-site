@@ -1,0 +1,44 @@
+{
+ "id": 2242151,
+ "titulo": "Suspende despejo de locatário durante estado de emergência ou calamidade pública",
+ "tldr": [
+  "Despejo por falta de pagamento não pode ser executado durante emergência ou calamidade que afete a renda do locatário, e o aluguel atrasado pode ser pago em até um ano após o fim da declaração.",
+  "Locatários de imóveis usados para moradia ou subsistência, e seus locadores.",
+  "Pronta para pauta na comissão de defesa dos direitos das pessoas com deficiência da Câmara; prazo de vista encerrado em 08/04/2025, apensada a outro projeto."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:44:35Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2242151",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1870905",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "9a7178e3c5bfdd41",
+ "hash_tramitacao": "a60f3c43fb867ac8",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Lei do Inquilinato prevê a falta de pagamento do aluguel como uma das hipóteses que autorizam o despejo do locatário.",
+  "na_pratica": [
+   "Locadores ficam impedidos de executar despejo por falta de pagamento durante estado de emergência ou calamidade pública, se o imóvel for usado para moradia ou subsistência.",
+   "Locatários podem quitar os aluguéis não pagos nesse período em até um ano após o fim da declaração de emergência.",
+   "Os aluguéis devidos nesse período são corrigidos pelo índice de inflação mais favorável ao locatário, e cláusula contratual contrária fica nula."
+  ],
+  "hoje": "A lei em vigor prevê a falta de pagamento de aluguel como hipótese de despejo, sem exceção para estado de emergência ou calamidade pública.",
+  "segundo_o_autor": "Segundo a justificação, a autora afirma que o isolamento social durante a pandemia afetou a renda de locatários, tornando desproporcional permitir despejo nessa situação. Ela defende que o aluguel atrasado seja pago em até um ano após o fim da emergência, para não sobrecarregar o locatário com pagamento cumulado ao aluguel corrente.",
+  "depende_de": "O texto entra em vigor na data de publicação e não depende de outra condição.",
+  "gerado_em": "2026-12-08T03:44:35Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

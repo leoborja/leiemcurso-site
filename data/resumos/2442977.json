@@ -1,0 +1,47 @@
+{
+ "id": 2442977,
+ "titulo": "Muda os percentuais de pena que o preso precisa cumprir para passar a um regime mais brando",
+ "tldr": [
+  "Define faixas de 40% a 80% da pena para mudar de regime, impede a mudança após falta grave nos três anos anteriores e proíbe passar do regime fechado direto ao aberto.",
+  "Pessoas condenadas a prisão e o sistema de execução penal.",
+  "Tramita junto com outro projeto, com prioridade aprovada em 09/12/2024; em 10/11/2025 o autor pediu para separá-lo do projeto principal."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T20:39:30Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2442977",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2442127",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 7.210, de 1984"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "15cabf9ce397b5a4",
+ "hash_tramitacao": "a5bcc27814873fdd",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "A progressão de regime é a passagem do preso para um regime de prisão menos rigoroso (do fechado para o semiaberto, por exemplo), decidida pelo juiz depois que ele cumpre uma parte mínima da pena, prevista na Lei de Execução Penal.",
+  "na_pratica": [
+   "Presos primários condenados por crime que não é hediondo passam a ter de cumprir ao menos 40% da pena para mudar de regime; reincidentes nesses crimes, 50%.",
+   "Condenados primários por crime hediondo precisam cumprir 60% da pena; com resultado morte, chefes de organização criminosa ou milicianos, 70%.",
+   "Reincidentes em crime hediondo precisam cumprir 75% da pena; com resultado morte, 80%, sem direito a livramento condicional.",
+   "Preso que cometer falta grave nos três anos anteriores fica impedido de progredir, e fica proibido passar do regime fechado direto para o aberto."
+  ],
+  "hoje": "Hoje o preso primário em crime com violência ou grave ameaça progride após 25% da pena; o reincidente, após 30%. Em crime hediondo, os mínimos vão de 70% a 85%, conforme reincidência e resultado morte.",
+  "segundo_o_autor": "Segundo a justificação, a violência é o principal fator que derruba a qualidade de vida no Brasil, e o autor cita que o país aparece na 122ª posição no ranking de segurança pessoal de um índice internacional. Ele afirma que criminosos agem contando com a impunidade e com benefícios do sistema penal. Segundo o autor, aumentar os percentuais exigidos para a progressão protege a coletividade, já que o sistema prisional, em sua visão, não tem contribuído para a ressocialização.",
+  "depende_de": "Entra em vigor na data de publicação, sem depender de regulamentação.",
+  "gerado_em": "2026-12-04T20:42:48Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "id": 2338917,
+ "titulo": "Permite vender créditos de energia solar à distribuidora e realocá-los entre unidades do mesmo dono",
+ "tldr": [
+  "Consumidores com geração própria de energia (painéis solares, por exemplo) passam a poder vender seus créditos de energia à distribuidora e, no autoconsumo remoto, transferir créditos entre suas próprias unidades.",
+  "Consumidores com microgeração ou minigeração distribuída de energia elétrica e as distribuidoras de energia.",
+  "Está apensada a outros projetos e aguarda parecer na Comissão de Defesa do Consumidor da Câmara desde 14/05/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:21:58Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2338917",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2216788",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 14.300, de 2022"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "7113f338cb1c4fe9",
+ "hash_tramitacao": "fa0402b2e609176e",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Quem gera a própria energia elétrica (como com painéis solares) e produz mais do que consome acumula créditos de energia, que hoje podem ser usados em meses seguintes ou expiram depois de um prazo.",
+  "na_pratica": [
+   "Consumidores no modelo de autoconsumo remoto passam a poder realocar créditos de energia entre suas próprias unidades consumidoras na mesma área de concessão.",
+   "A distribuidora passa a ter até 30 dias para operacionalizar essa realocação de créditos pedida pelo consumidor.",
+   "Consumidores com geração distribuída passam a poder vender à distribuidora também os créditos de energia acumulados, e não só o excedente gerado no momento."
+  ],
+  "hoje": "Hoje a lei permite a realocação de créditos entre unidades do mesmo titular só quando a relação contratual com a distribuidora termina, e as chamadas públicas de compra citam apenas excedentes de energia, não créditos.",
+  "segundo_o_autor": "Segundo a justificação, no autoconsumo remoto não há razão para os créditos ficarem presos a uma única unidade até expirarem, enquanto outras unidades do mesmo titular poderiam usá-los. O autor afirma que a lei já previa a venda de créditos na definição do termo, mas o artigo que trata da comercialização menciona só excedentes, criando uma lacuna a corrigir. Ele defende não estender a realocação a empreendimentos com várias unidades ou geração compartilhada, para não gerar insegurança entre os participantes.",
+  "depende_de": "O texto diz que entra em vigor na data de publicação; a forma de venda dos créditos à distribuidora depende de regulamentação da Aneel.",
+  "gerado_em": "2026-12-08T02:21:58Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

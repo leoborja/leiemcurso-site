@@ -1,0 +1,46 @@
+{
+ "id": 2500155,
+ "titulo": "Muda o cálculo da conta de água em condomínios com um só medidor e proíbe a tarifa mínima por unidade",
+ "tldr": [
+  "Em prédios com um só medidor de água, a conta de cada unidade passa a ser o consumo total dividido pelo número de unidades. Fica proibido cobrar de cada unidade uma tarifa por consumo mínimo, que a lei hoje admite.",
+  "Moradores e comerciantes de condomínios com medidor único e as empresas de água e esgoto.",
+  "Aprovado pelo Plenário da Câmara em 08/07/2026, na forma de um substitutivo. Foi enviado ao Senado em 17/07/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T20:19:46Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2500155",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2891402",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 11.445, de 2007"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "08c3e6228396930c",
+ "hash_tramitacao": "af1282bf84c2441f",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "A tarifa de água e esgoto é cobrada pela empresa de saneamento de cada usuário. Em muitos prédios antigos há um só hidrômetro para todo o condomínio.",
+  "na_pratica": [
+   "Em condomínios com um só hidrômetro, a conta de água e esgoto de cada apartamento ou sala passa a ser calculada dividindo o consumo total do prédio pelo número de unidades.",
+   "As empresas de saneamento ficam proibidas de cobrar desses condomínios a tarifa mínima por unidade.",
+   "A regra vale tanto para unidades residenciais quanto comerciais."
+  ],
+  "hoje": "Hoje a lei permite que a cobrança considere uma quantidade mínima de consumo ou de uso do serviço, sem regra específica para condomínios com hidrômetro único.",
+  "segundo_o_autor": "Segundo a justificação, o STJ passou a permitir em 2024 a cobrança de tarifa mínima por unidade em condomínios com um só hidrômetro. O autor afirma que isso pesa sobre famílias de menor renda e penaliza quem economiza água. Segundo ele, o texto faz a conta refletir o consumo real, para que cada um pague só o que consome.",
+  "depende_de": "Pelo texto original, entra em vigor na publicação; a Câmara aprovou um texto substitutivo, que não consta das fontes.",
+  "gerado_em": "2026-12-04T20:23:08Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

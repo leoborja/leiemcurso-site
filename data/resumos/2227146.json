@@ -1,0 +1,50 @@
+{
+ "id": 2227146,
+ "titulo": "Muda regras do processo no Senado contra ministros do STF e PGR",
+ "tldr": [
+  "Altera como o Senado recebe e processa denúncias de crimes de responsabilidade contra ministros do STF, membros do CNJ e CNMP, o procurador-geral da República e o advogado-geral da União.",
+  "Senado Federal e as autoridades julgadas por essa via: ministros do STF, membros do CNJ e CNMP, procurador-geral da República e advogado-geral da União.",
+  "Pronta para pauta na Comissão de Constituição e Justiça e de Cidadania da Câmara, com parecer pela aprovação com substitutivo; prazo de emendas encerrado sem emendas em 28/08/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T04:33:07Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2227146",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1826640",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 1.079, de 1950",
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "7c1c7f6135e4940d",
+ "hash_tramitacao": "c4ae9ab8fb5ad7a5",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Constituição dá ao Senado a competência para julgar crimes de responsabilidade dessas autoridades, e uma lei de 1950 detalha como esse processo deve ocorrer, incluindo quem recebe a denúncia e os prazos da comissão especial.",
+  "na_pratica": [
+   "A Secretaria-Geral da Mesa do Senado passa a verificar, no momento da apresentação, se a denúncia atende aos requisitos formais, antes de ser lida no plenário.",
+   "A denúncia deve ter firma reconhecida e, quando houver prova testemunhal, listar entre 5 e 10 testemunhas.",
+   "A comissão especial eleita para analisar a denúncia continua tendo 48 horas para se reunir e 10 dias para dar parecer, prorrogáveis por mais 10 dias.",
+   "A comissão pode fazer diligências necessárias, desde que respeite o prazo fixado para apresentar o parecer."
+  ],
+  "hoje": "Hoje a lei fixa o rol de testemunhas em no mínimo 5, sem teto, e não prevê checagem formal da denúncia pela Secretaria-Geral antes da leitura; o texto fixa entre 5 e 10 testemunhas e cria essa checagem prévia.",
+  "segundo_o_autor": "Segundo a justificação, a competência para receber essas denúncias é da Mesa do Senado como colegiado, e não do Presidente do Senado isoladamente, conforme já decidiu o Supremo Tribunal Federal. A autora afirma que a lei de 1950 está desatualizada frente ao Regimento Interno do Senado, criado depois e mais detalhado. Ela cita um pronunciamento de um senador em 2019 defendendo que a Mesa, e não só o presidente, decida sobre essas denúncias.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-08T04:33:07Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

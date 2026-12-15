@@ -1,0 +1,48 @@
+{
+ "id": 2176634,
+ "titulo": "Limita taxa cobrada de estabelecimentos que aceitam cartão de vale-alimentação",
+ "tldr": [
+  "O texto obriga o contrato entre a empresa que emite o cartão de vale-alimentação e os estabelecimentos credenciados a informar a taxa cobrada, limitando esse valor a no máximo o dobro da taxa cobrada da empresa contratante, ou a 2% quando não houver taxa definida.",
+  "Instituições de pagamento que emitem cartões de vale-alimentação e estabelecimentos credenciados, como supermercados e restaurantes.",
+  "Aguarda parecer na Comissão de Trabalho da Câmara dos Deputados, que recebeu novo relator em 04/03/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:55:47Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2176634",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1663105",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 12.865, de 2013"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "d7305be9f04856c2",
+ "hash_tramitacao": "63de594f2a9e5a32",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Programa de Alimentação do Trabalhador (PAT) oferece benefício fiscal a empresas que dão vale-alimentação aos empregados, geridos por cartões de instituições de pagamento.",
+  "na_pratica": [
+   "Instituições de pagamento que emitem vale-alimentação devem informar no contrato a taxa cobrada dos estabelecimentos credenciados.",
+   "Essa taxa não pode passar de duas vezes o valor cobrado da empresa que contratou o cartão para seus empregados.",
+   "Se não houver taxa contratual definida ou ela for irrisória, a cobrança do estabelecimento fica limitada a 2% ao mês."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, instituições de pagamento chegam a cobrar até 6% sobre o valor das vendas dos estabelecimentos credenciados, prejudicando micro e pequenas empresas e encarecendo produtos para os trabalhadores beneficiados pelo PAT. O autor afirma que esses recursos vêm de um benefício fiscal e não são propriedade das instituições de pagamento, justificando a regulação.",
+  "depende_de": "O texto entra em vigor no prazo de noventa dias da data de sua publicação oficial.",
+  "gerado_em": "2026-12-08T02:55:47Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

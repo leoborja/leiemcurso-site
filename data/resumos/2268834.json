@@ -1,0 +1,45 @@
+{
+ "id": 2268834,
+ "titulo": "Cria regime opcional de declaração conjunta do Imposto de Renda por família",
+ "tldr": [
+  "Contribuintes com dependente, cônjuge ou companheiro passam a poder optar por pagar o imposto de renda somando as rendas da família e dividindo o resultado por um coeficiente calculado conforme o número de dependentes, em vez da tributação individual.",
+  "Contribuintes pessoa física com cônjuge, companheiro ou companheira (união de mais de cinco anos ou com filho em comum) ou dependentes.",
+  "Aguarda parecer na Comissão de Finanças e Tributação da Câmara desde 25/03/2025. Um requerimento de apensação ao PL 2337/2021 foi indeferido em 16/07/2021; em 25/03/2025 outro projeto, o PL 1087/2025, foi apensado a este."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:44:35Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2268834",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1959967",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "a65b891a9b03b55a",
+ "hash_tramitacao": "59ecad76f6658e9b",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Imposto de Renda das Pessoas Físicas hoje calcula o imposto sobre a renda de cada contribuinte, com deduções por dependente, aplicando a tabela progressiva individualmente.",
+  "na_pratica": [
+   "Contribuintes com dependente, cônjuge ou companheiro podem optar por somar as rendas tributáveis da família e subtrair as deduções permitidas.",
+   "O valor resultante é dividido por um coeficiente familiar, calculado por pesos que variam conforme cônjuge, dependentes, idosos ou pessoas com deficiência na família.",
+   "Há um limite de redução por dependente descendente, calculado com base em R$ 250,00 multiplicado pelo peso de cada dependente.",
+   "O Poder Executivo deve regulamentar como esse regime especial de tributação familiar vai funcionar."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a legislação atual do Imposto de Renda não tem um regime específico para famílias, o que resulta em tratamento desfavorável a quem tem filhos ou cônjuge em comparação com solteiros, já que a soma das rendas familiares sem divisão proporcional aumenta a alíquota aplicada. O autor afirma que o projeto adota o sistema francês de coeficiente familiar, dividindo a renda total pelo número de pessoas da família antes de calcular o imposto, com limite de redução por dependente para preservar a arrecadação. Ele cita estudos que associam esse modelo a aumento da progressividade tributária em outros países.",
+  "depende_de": "Entra em vigor na data de publicação, com efeitos a partir de 1º de janeiro do ano seguinte; depende de regulamentação pelo Poder Executivo.",
+  "gerado_em": "2026-12-08T03:44:35Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

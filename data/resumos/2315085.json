@@ -1,0 +1,50 @@
+{
+ "id": 2315085,
+ "titulo": "Cria programa para renegociar dívidas tributárias de faculdades privadas afetadas pela pandemia",
+ "tldr": [
+  "Cria o Proies II, que permite a faculdades e universidades privadas em crise parcelar em até 180 meses dívidas tributárias federais vencidas até dezembro de 2021, com redução de 40% nas multas e moratória de 12 meses.",
+  "Instituições de ensino superior privadas endividadas com a União e seus estudantes matriculados.",
+  "Aguarda parecer da relatoria na Comissão de Educação da Câmara dos Deputados desde 09/04/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:44:35Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2315085",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2137932",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 11.096, de 2005",
+  "Lei nº 9.394, de 1996"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "2f01f31b8facc8b7",
+ "hash_tramitacao": "4b22f765a83d6924",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Fundo da Marinha Mercante recebe o AFRMM, um adicional cobrado sobre o frete marítimo, para financiar a indústria naval. O texto usa parte desses recursos para pagar o novo programa de renegociação de dívidas das faculdades.",
+  "na_pratica": [
+   "Faculdades e universidades privadas em crise econômica podem pedir moratória de 12 meses para suas dívidas tributárias federais vencidas até 31/12/2021.",
+   "As instituições pagam a dívida em até 180 prestações mensais, com juros da Selic mais 2% ao ano, a partir do 13º mês.",
+   "As multas de mora e de ofício sobre a dívida ficam reduzidas em 40%.",
+   "A instituição que entrar no programa precisa de autorização prévia do governo para criar, mudar ou extinguir cursos e vagas."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a pandemia provocou cancelamento de matrículas e aumento de inadimplência no ensino privado, levando instituições à recuperação judicial ou ao fechamento. O autor afirma que um programa de renegociação tributária, inspirado no Proies de 2012, garante a continuidade dessas instituições. Ele argumenta que o custo do programa, de até R$ 1 bilhão por ano, é compensado pela redução equivalente de despesas obrigatórias do Fundo da Marinha Mercante.",
+  "depende_de": "O texto prevê que o dinheiro para o programa venha de parte do AFRMM, hoje destinado ao Fundo da Marinha Mercante, e fixa o benefício em até R$ 1 bilhão.",
+  "gerado_em": "2026-12-08T03:44:35Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

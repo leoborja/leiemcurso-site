@@ -1,0 +1,50 @@
+{
+ "id": 1344458,
+ "titulo": "Simplifica licenciamento ambiental de pequenas hidrelétricas, usinas solares e de biomassa",
+ "tldr": [
+  "Cria procedimento ambiental simplificado, sem exigir estudo de impacto ambiental completo, para pequenas centrais hidrelétricas e usinas solares e de biomassa de baixo impacto, e isenta de IPI equipamentos geradores produzidos no Brasil.",
+  "Empresas que implantam pequenas centrais hidrelétricas, usinas solares e de biomassa, e órgãos ambientais licenciadores.",
+  "Aguarda parecer na Comissão de Finanças e Tributação da Câmara; relator foi redesignado em 26/03/2025 após devolução sem manifestação."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:44:35Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=1344458",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1349905",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 6.938, de 1981",
+  "Lei nº 9.427, de 1996"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "1c4dd34bac468076",
+ "hash_tramitacao": "285299f32104f482",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O licenciamento ambiental de empreendimentos que usam recursos naturais é feito por órgãos ambientais e pode exigir estudo de impacto ambiental completo antes da instalação.",
+  "na_pratica": [
+   "Pequenas centrais hidrelétricas e usinas solares e de biomassa de baixo impacto passam a ter licenciamento simplificado, sem exigir estudo de impacto ambiental completo.",
+   "Centrais com potência entre 100 kW e 1.000 kW podem ser autorizadas só com apresentação de documentos, sem licenças prévia, de instalação e de operação.",
+   "Centrais com potência até 100 kW passam a precisar apenas de declaração ao órgão licenciador, sem licença ou autorização.",
+   "Conversores elétricos estáticos e geradores de energia elétrica produzidos no Brasil ficam isentos do Imposto sobre Produtos Industrializados (IPI)."
+  ],
+  "hoje": "Hoje a lei exige licenciamento ambiental prévio, sem procedimento simplificado específico, para construção e instalação de empreendimentos que usam recursos ambientais.",
+  "segundo_o_autor": "Segundo a justificação, o Brasil tem grande potencial de pequenas hidrelétricas, energia solar e biomassa, com baixo impacto ambiental e proximidade dos centros de consumo. O autor afirma que o licenciamento simplificado, já usado para usinas eólicas, evitaria atrasos na implantação desses projetos. Ele cita que partes de geradores usados em pequenas hidrelétricas pagam IPI de 10% e inversores solares pagam 15%, enquanto equipamentos eólicos têm alíquota zero.",
+  "depende_de": "O texto entra em vigor na data de publicação e depende de regulamentação para definir os critérios de baixo impacto ambiental e os termos de referência dos estudos.",
+  "gerado_em": "2026-12-08T03:44:35Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

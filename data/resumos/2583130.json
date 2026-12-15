@@ -1,0 +1,46 @@
+{
+ "id": 2583130,
+ "titulo": "Obriga cartórios a enviar dados de certidões de óbito às secretarias de saúde",
+ "tldr": [
+  "Os cartórios passam a enviar às secretarias de saúde os dados dos óbitos até o último dia útil do mês seguinte ao registro. O CPF fica obrigatório na declaração de óbito, e será criado um sistema digital para compartilhar esses dados.",
+  "Cartórios de registro civil, Ministério da Saúde, secretarias estaduais e municipais de saúde, Poder Executivo e Conselho Nacional de Justiça.",
+  "A Comissão de Saúde aprovou o parecer, com um texto alternativo, em 28/10/2026. Desde 05/11/2026 aguarda a escolha de um relator na Comissão de Constituição e Justiça e de Cidadania."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T19:50:55Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2583130",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3042867",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 11.976, de 2009"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "3873796b9afc918d",
+ "hash_tramitacao": "4079380aa16c89a4",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "A Declaração de Óbito é o documento oficial do SUS que atesta uma morte. Uma via vai para o cartório, que registra o óbito, e outra para a secretaria de saúde do local da morte.",
+  "na_pratica": [
+   "Cartórios de registro civil passam a ter de enviar às secretarias de saúde todas as informações das certidões de óbito até o último dia útil do mês seguinte ao registro.",
+   "O número do CPF da pessoa que morreu passa a ser de preenchimento obrigatório na Declaração de Óbito.",
+   "O Poder Executivo, com o Conselho Nacional de Justiça, deve criar um sistema para cartórios, Ministério da Saúde e secretarias de saúde compartilharem os dados de óbito."
+  ],
+  "hoje": "A lei exige que uma via da Declaração de Óbito vá ao cartório e outra à secretaria de saúde do local da morte, mas não fixa prazo para os cartórios repassarem dados nem obriga o CPF.",
+  "segundo_o_autor": "Segundo a justificação, os dados de mortalidade chegam às secretarias de saúde com muito atraso, o que atrapalha o planejamento de ações de saúde. O autor afirma que o envio rápido pelos cartórios, com o CPF como identificador, e o sistema informatizado tornam as informações mais rápidas e padronizadas. Ele cita a pandemia de Covid-19 como exemplo da necessidade de dados rápidos sobre mortes.",
+  "depende_de": "Entra em vigor na publicação; o Poder Executivo deve regulamentar em até 90 dias, e o texto não indica a fonte dos recursos para o sistema.",
+  "gerado_em": "2026-12-04T19:54:20Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

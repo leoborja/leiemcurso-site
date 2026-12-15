@@ -1,0 +1,49 @@
+{
+ "id": 2200547,
+ "titulo": "Estabelece procedimento para despachar arma de fogo em voo doméstico",
+ "tldr": [
+  "Cria um procedimento detalhado, com etapas e prazos, para passageiros despacharem armas de fogo em voos domésticos, exigindo documentos específicos e passagem pela Polícia Federal antes do embarque e no desembarque.",
+  "Passageiros com porte de arma de fogo, empresas aéreas e a Polícia Federal ou órgão de segurança nos aeroportos.",
+  "Aguarda parecer na Comissão de Viação e Transportes da Câmara; novo relator designado em 24/02/2026. Já teve parecer favorável, com substitutivo, em 26/09/2023, mas ficou em pedido de vista."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:55:47Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2200547",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1742899",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 7.565, de 1986"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "c71f30b21b91401f",
+ "hash_tramitacao": "658b810ffdce3738",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Código Brasileiro de Aeronáutica define hoje a responsabilidade do comandante por bagagens e valores durante o voo, sem tratar especificamente do transporte de armas de fogo.",
+  "na_pratica": [
+   "Passageiros com arma de fogo devem se apresentar para despacho com pelo menos duas horas de antecedência e avisar a empresa aérea.",
+   "Um agente da Polícia Federal, ou outro órgão de segurança, deve verificar a documentação, desmuniciar e lacrar a arma antes do transporte até a aeronave.",
+   "O comandante da aeronave passa a ser responsável pela guarda da arma em cofre até sua entrega ao agente de segurança no destino.",
+   "O limite de indenização por dano à bagagem despachada deixa de valer quando o passageiro comprovar o valor real da bagagem."
+  ],
+  "hoje": "Hoje a lei responsabiliza o comandante pela guarda de bagagens despachadas, sem mencionar armas de fogo, e limita a indenização por dano à bagagem a um valor fixo, sem exceção para bagagem de valor comprovado.",
+  "segundo_o_autor": "Segundo a justificação, uma norma da ANAC de 2018 retirou da Polícia Federal a responsabilidade de transportar e manusear armas despachadas, passando essa tarefa a funcionários de companhias aéreas sem preparo técnico. O autor afirma que isso aumenta o risco de extravio e expõe outros passageiros, e defende retomar regras anteriores em que policiais federais cuidavam do transporte até a entrega no destino.",
+  "depende_de": "O texto diz que entra em vigor na data de publicação; revoga normas da ANAC e da Polícia Federal sobre o tema.",
+  "gerado_em": "2026-12-08T02:55:47Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "id": 2263594,
+ "titulo": "Permite converter o BPC em pensão para dependentes e cuidador quando o beneficiário morrer",
+ "tldr": [
+  "Quando um beneficiário do BPC, benefício assistencial pago a idosos e pessoas com deficiência de baixa renda, morrer, o valor passa a ser dividido como pensão entre seus dependentes e o cuidador informal ou atendente pessoal não remunerado.",
+  "Dependentes e cuidadores informais ou atendentes pessoais não remunerados de beneficiários do BPC.",
+  "Tramita apensada a outros projetos na Comissão de Finanças e Tributação da Câmara desde 05/12/2024, após parecer aprovado na comissão de Previdência em 27/11/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T04:17:53Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2263594",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1933361",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.742, de 1993",
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "f3c4165f75a374fd",
+ "hash_tramitacao": "78abd7cae93f94c1",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O BPC é um benefício assistencial de um salário mínimo pago pela Previdência a idosos de 65 anos ou mais e pessoas com deficiência de baixa renda, sem exigir contribuição prévia.",
+  "na_pratica": [
+   "Em caso de morte do beneficiário do BPC, o benefício passa a ser convertido em pensão assistencial aos dependentes dele.",
+   "O cuidador informal ou atendente pessoal não remunerado do beneficiário também passa a ter direito à pensão.",
+   "A pensão é dividida em partes iguais entre dependentes e cuidador ou atendente, usando as regras de dependente da pensão por morte do INSS."
+  ],
+  "hoje": "Hoje a lei do BPC não prevê conversão do benefício em pensão quando o beneficiário morre; o benefício é pago apenas à pessoa idosa ou com deficiência enquanto ela vive.",
+  "segundo_o_autor": "Segundo a justificação, filhos menores de beneficiários do BPC e cuidadores que abandonaram sua vida profissional ficam sem renda quando o beneficiário morre, pois o BPC se extingue. O autor afirma que a conversão em pensão, usando as mesmas regras de dependente da pensão por morte do INSS, garante a continuidade da subsistência dessas pessoas.",
+  "depende_de": "O texto diz que entra em vigor na data de sua publicação.",
+  "gerado_em": "2026-12-08T04:17:53Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

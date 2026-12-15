@@ -1,0 +1,46 @@
+{
+ "id": 2640954,
+ "titulo": "Proíbe esconder em documentos de processos comandos para manipular inteligência artificial",
+ "tldr": [
+  "Quem esconder em petições, arquivos ou imagens comandos para enganar a inteligência artificial usada pela Justiça comete ato atentatório à dignidade da Justiça e fica sujeito às punições do Código de Processo Civil.",
+  "Partes em processos, seus advogados e demais participantes de processos judiciais.",
+  "Recebido pela Comissão de Constituição e Justiça e de Cidadania da Câmara em 13/11/2026, aguarda a escolha de relator."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T19:31:33Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2640954",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3164721",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.105, de 2015"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "655da355fca86f6b",
+ "hash_tramitacao": "339191f5b75d977b",
+ "tentativa": 2,
+ "entenda": {
+  "contexto": "O Código de Processo Civil lista deveres de quem participa de um processo judicial e pune algumas violações como \"ato atentatório à dignidade da Justiça\", com multa sobre o valor da causa.",
+  "na_pratica": [
+   "Partes, advogados e demais participantes do processo ficam proibidos de esconder em petições, arquivos, imagens ou metadados comandos feitos para enganar a inteligência artificial da Justiça.",
+   "Quem descumprir comete ato atentatório à dignidade da Justiça e fica sujeito às punições do Código de Processo Civil, como multa calculada sobre o valor da causa.",
+   "A punição no processo não impede que o responsável também responda nas esferas civil, penal, administrativa ou disciplinar."
+  ],
+  "hoje": "Hoje só são tratados como ato atentatório à dignidade da Justiça o descumprimento de decisões judiciais e a alteração ilegal do bem em disputa; não há regra sobre manipulação de inteligência artificial.",
+  "segundo_o_autor": "Segundo a justificação, o uso de inteligência artificial pelos tribunais abriu espaço para técnicas como a \"prompt injection\", em que textos escondidos induzem os sistemas a dar certas respostas. O autor afirma que isso viola a boa-fé e a lealdade no processo e que a regra expressa coíbe essas práticas. Ele diz que o texto alcança só condutas intencionais, sem restringir o uso legítimo de ferramentas e automações.",
+  "depende_de": "Entra em vigor na data de publicação e não depende de regulamentação.",
+  "gerado_em": "2026-12-04T19:35:06Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

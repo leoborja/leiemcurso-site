@@ -1,0 +1,49 @@
+{
+ "id": 2600263,
+ "titulo": "Cria o Imposto sobre Grandes Fortunas para patrimônios acima de R$ 10 milhões",
+ "tldr": [
+  "Pessoas com bens acima de R$ 10.000.000,00, já descontadas as dívidas, passam a pagar imposto anual de 1% a 3% sobre o patrimônio, com o dinheiro indo para o fundo federal de combate à pobreza.",
+  "Pessoas físicas que moram no Brasil, quem mora no exterior e tem bens no Brasil, e espólios com patrimônio acima de R$ 10 milhões.",
+  "Aguarda despacho do presidente da Câmara desde 02/02/2026, ainda sem envio às comissões. Será votado pelo Plenário."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T02:04:22Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2600263",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3077463",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei Complementar nº 214, de 2025"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "916fd9d4a0cf6c84",
+ "hash_tramitacao": "38ff3ea328722472",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Imposto sobre Grandes Fortunas está previsto na Constituição como imposto federal, mas depende de lei complementar para ser cobrado. O texto destina o dinheiro ao Fundo de Combate e Erradicação da Pobreza.",
+  "na_pratica": [
+   "Quem tiver, em 1º de janeiro, patrimônio líquido acima de R$ 10.000.000,00 paga 1%; acima de R$ 100.000.000,00, 2%; acima de R$ 200.000.000,00, 3%, com parcelas a deduzir.",
+   "O contribuinte pode abater do imposto o IPTU, o IPVA e o ITR pagos no ano anterior sobre os mesmos bens.",
+   "Casais e coproprietários são cobrados separadamente, cada um pela sua parte dos bens.",
+   "O imposto deve ser pago até o último dia útil de abril."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o imposto está na Constituição há quase 40 anos sem ser criado, e o Brasil tem concentração de riqueza quase única no mundo. O autor afirma que o limite mínimo protege a classe média e que as alíquotas crescentes seguem a capacidade de pagar de cada um. Ele diz que o abatimento de IPTU, IPVA e ITR evita cobrar duas vezes sobre o mesmo bem.",
+  "depende_de": "Entra em vigor em 1º de janeiro do ano seguinte à publicação; regulamento define como avaliar ações, joias, obras de arte e outros bens.",
+  "gerado_em": "2026-12-15T02:04:22Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

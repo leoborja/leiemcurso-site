@@ -1,0 +1,44 @@
+{
+ "id": 2432402,
+ "titulo": "Reduz base de cálculo do Imposto de Renda para transporte de passageiros",
+ "tldr": [
+  "Reduz o percentual do rendimento bruto de transportadores autônomos de passageiros considerado tributável pelo Imposto de Renda, hoje fixado em 60% pela lei.",
+  "Transportadores autônomos de passageiros, como taxistas e motoristas de vans e ônibus, e suas cooperativas.",
+  "Está na Comissão de Viação e Transportes da Câmara, aguardando parecer, com novo relator designado em 25/11/2026; teve parecer anterior devolvido para reexame."
+ ],
+ "fontes": [
+  "ementa",
+  "justificacao_senado",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T00:58:49Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2432402",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2419733",
+ "inteiro_teor": "indisponivel",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "88d678cd6b557ffa",
+ "hash_tramitacao": "7d7d33d89b58f807",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "",
+  "na_pratica": [
+   "Transportadores autônomos de passageiros passam a ter uma fração menor do rendimento bruto considerada tributável pelo Imposto de Renda.",
+   "Cooperativas de transporte de passageiros que recolhem o imposto na fonte dos cooperados passam a aplicar a nova base de cálculo reduzida.",
+   "O texto também altera alíquotas da contribuição social sobre o lucro de pessoas jurídicas que especifica, sem detalhar no material disponível quais."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a lei de 1988 considera tributável 60% da receita bruta do transporte de passageiros, percentual que o autor afirma não refletir mais os custos reais da atividade, agravados pelo aumento de combustível e insumos. Ele cita que, para transporte de cargas, esse percentual já foi reduzido de 40% para 10% em 2013. O autor argumenta que dados de cooperativas mostram margem de lucro líquida entre 19% e 22% da receita, próxima ao percentual de 20% já usado para a contribuição previdenciária.",
+  "depende_de": "",
+  "gerado_em": "2026-12-08T00:58:49Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

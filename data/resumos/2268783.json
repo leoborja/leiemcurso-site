@@ -1,0 +1,44 @@
+{
+ "id": 2268783,
+ "titulo": "Permite rastrear celular pelo IMEI em caso de furto ou roubo",
+ "tldr": [
+  "Fica autorizado o rastreamento de celulares furtados ou roubados pelo número de identificação do aparelho (IMEI) e modelo, desde que ligado, com GPS ativo e conta de e-mail do proprietário.",
+  "Vítimas de furto ou roubo de celular e a Polícia Civil ou órgão competente responsável pelo rastreamento.",
+  "Em análise na Comissão de Constituição e Justiça da Câmara, que a recebeu em 23/06/2025, após parecer aprovado na Comissão de Comunicação em 28/05/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:27:48Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2268783",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1959855",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "9634d1face5721d0",
+ "hash_tramitacao": "8fa8261bf5f43b0b",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O IMEI é um código único presente em cada celular que o identifica na rede de telefonia, segundo a justificação do autor. O texto autoriza o uso desse código para localizar aparelhos furtados ou roubados.",
+  "na_pratica": [
+   "A Polícia Civil ou órgão competente passa a poder rastrear celular furtado ou roubado pelo IMEI e modelo do aparelho.",
+   "O rastreamento só é permitido se o aparelho estiver ligado, com GPS ativo e com conta de e-mail do proprietário cadastrada.",
+   "Aparelhos recuperados ficam à disposição do proprietário depois de comprovada a propriedade."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o autor afirma que o número de roubos de celular no Paraná vem crescendo e que o bloqueio do aparelho pelo número da linha, usado nos celulares analógicos, não funciona mais porque criminosos conseguem liberar o telefone para revenda. Ele argumenta que o rastreamento pelo IMEI, código único presente em cada aparelho, seria uma forma de recuperar os celulares roubados ou furtados.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-08T03:27:48Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

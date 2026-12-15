@@ -1,0 +1,48 @@
+{
+ "id": 2085452,
+ "titulo": "Permite passar de novo pelo pedágio sem pagar se já pagou há até vinte minutos",
+ "tldr": [
+  "Quem já pagou pedágio em uma praça e precisar passar de novo pelo mesmo local em até vinte minutos não paga outra vez. Contratos de concessão de rodovias federais em vigor teriam de ser adaptados a essa regra.",
+  "Usuários de rodovias com concessão e as empresas concessionárias que administram praças de pedágio.",
+  "Aguarda designação de relator na Comissão de Constituição e Justiça e de Cidadania da Câmara desde 24/11/2025, após parecer favorável aprovado na Comissão de Finanças e Tributação em 12/11/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:10:59Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2085452",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1460663",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 10.233, de 2001"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "549389462e280ab7",
+ "hash_tramitacao": "195bbfd79b95c186",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Rodovias federais concedidas cobram pedágio nos pontos de passagem, conforme regras fixadas na lei que organiza o setor de transportes terrestres e nos contratos de concessão.",
+  "na_pratica": [
+   "O usuário que passar de novo pela mesma praça de pedágio em até vinte minutos depois de ter pago não paga outra vez.",
+   "As concessionárias de rodovias federais terão de adaptar seus contratos de concessão a essa regra.",
+   "Os contratos adaptados deverão prever multa para a concessionária que não liberar a passagem gratuita nesse prazo."
+  ],
+  "hoje": "A lei que organiza os transportes terrestres hoje não prevê isenção de pedágio para quem passa de novo pela mesma praça em pouco tempo.",
+  "segundo_o_autor": "Segundo a justificação, o usuário que se engana na rota e precisa retornar ao ponto de partida paga pedágio duas vezes, mesmo contribuindo da mesma forma para o desgaste da rodovia que pagaria em uma única passagem. A autora afirma que o projeto corrige essa distorção ao dar vinte minutos de tolerância, prazo maior que o usado em estacionamentos, cerca de quinze minutos, porque é difícil fazer manobra de retorno em vias expressas.",
+  "depende_de": "A lei entraria em vigor noventa dias após a publicação, e os contratos de concessão já em vigor teriam de ser adaptados à nova regra.",
+  "gerado_em": "2026-12-08T03:10:59Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

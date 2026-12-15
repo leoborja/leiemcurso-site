@@ -1,0 +1,45 @@
+{
+ "id": 2487826,
+ "titulo": "Obriga hospitais do SUS a usar sistemas informatizados para gerenciar leitos de internação",
+ "tldr": [
+  "Serviços públicos de saúde e privados conveniados ao SUS passariam a ter de implementar sistemas informatizados para organizar o fluxo de leitos destinados à internação, com a lei entrando em vigor 180 dias após a publicação.",
+  "Hospitais públicos e privados conveniados ou contratados pelo SUS, e pacientes que dependem de internação.",
+  "Pronto para votação na Comissão de Saúde da Câmara, após sucessivos pedidos de retirada de pauta; último andamento em 29/04/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-05T00:30:46Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2487826",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2869386",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.080, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "45f5e1983657c21b",
+ "hash_tramitacao": "0f08cb0242ea7e60",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "O SUS é o sistema público de saúde do Brasil, que inclui hospitais públicos e também hospitais privados contratados ou conveniados para atender pacientes pelo sistema.",
+  "na_pratica": [
+   "Hospitais públicos e hospitais privados que atendem pelo SUS passam a ter de implementar sistemas informatizados para gerenciar o fluxo de leitos destinados a internação.",
+   "O objetivo definido no texto é tornar mais ágil e eficiente a alocação de pacientes nos leitos disponíveis."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o Brasil perdeu cerca de 34 mil leitos hospitalares do SUS entre 2010 e 2018, caindo de 335 mil para 309 mil leitos até 2023, uma redução de 8%, enquanto a Organização Mundial da Saúde recomenda de 3 a 5 leitos por mil habitantes. O autor cita que o Hospital Albert Einstein, ao automatizar a gestão de seus 627 leitos em 2017, reduziu em 20% o tempo médio de internação e cortou uma hora no tempo de admissão de pacientes. Ele argumenta que levar essa automação para todo o SUS permitiria atender mais pacientes sem precisar construir novas unidades hospitalares.",
+  "depende_de": "O texto diz que a lei entra em vigor 180 dias após a data de sua publicação.",
+  "gerado_em": "2026-12-05T00:38:26Z",
+  "versao": "2026-12-04.3",
+  "modelo": "sonnet"
+ }
+}

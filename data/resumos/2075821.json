@@ -1,0 +1,47 @@
+{
+ "id": 2075821,
+ "titulo": "Exige validade mínima em alimentos da merenda escolar e eleva para 45% as compras da agricultura familiar",
+ "tldr": [
+  "Alimentos da merenda devem chegar com pelo menos metade do prazo de validade restante. Ao menos 45% do dinheiro federal da merenda passa a ir para compras da agricultura familiar.",
+  "Fornecedores da merenda escolar, agricultores familiares, redes de ensino, conselhos de alimentação escolar e alunos.",
+  "Virou a Lei 15.226, sancionada em 30/09/2025, após a Câmara aprovar as mudanças do Senado em 09/09/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-14T23:35:52Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2075821",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1425631",
+ "inteiro_teor": "completo",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/L15226.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "b1020df82baf2e98",
+ "hash_tramitacao": "e8cc764bae5f9ae7",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O PNAE é o programa federal da merenda escolar: o FNDE, órgão do Ministério da Educação, repassa dinheiro a estados e municípios, que compram os alimentos para alunos da educação básica.",
+  "na_pratica": [
+   "Fornecedores devem entregar alimentos com validade restante igual ou maior que metade do período entre fabricação e vencimento.",
+   "Produtos da agricultura familiar ficam dispensados dessa exigência de validade.",
+   "Editais e contratos de compra da merenda devem prever a regra de validade, e os conselhos de alimentação escolar fiscalizam.",
+   "Redes de ensino devem gastar ao menos 45% do repasse do FNDE com agricultores familiares, priorizando assentados, indígenas, quilombolas e grupos de mulheres."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, gestores reclamam que alimentos chegam às escolas perto do vencimento, o que bagunça o cardápio e causa desperdício. A exigência de validade mínima nos contratos, fiscalizada pelos conselhos de alimentação escolar, evitaria isso. O projeto original tratava só da validade e não previa o percentual de 45% para a agricultura familiar.",
+  "depende_de": "O percentual de 45% vale a partir de 1º de janeiro de 2026; as demais regras valem desde a publicação.",
+  "gerado_em": "2026-12-14T23:35:52Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

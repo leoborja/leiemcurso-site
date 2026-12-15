@@ -1,0 +1,45 @@
+{
+ "id": 2320252,
+ "titulo": "Permite recarga de botijões de gás em postos de combustíveis e cria programa para baratear o GLP",
+ "tldr": [
+  "Postos de combustíveis, distribuidoras e revendedores passam a poder recarregar botijões de gás de cozinha de até 20 kg, com zeramento de alguns tributos sobre botijões recarregáveis e seus equipamentos.",
+  "Distribuidoras de GLP, revendedores de combustíveis, transportadores-revendedores-retalhistas e consumidores de gás de cozinha.",
+  "Aguarda parecer na Comissão de Minas e Energia da Câmara desde 25/11/2026; parecer pela rejeição já foi aprovado na Comissão de Defesa do Consumidor em 12/08/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T01:56:12Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2320252",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2159811",
+ "inteiro_teor": "cortado",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "4d929e32e5527993",
+ "hash_tramitacao": "5327ffe94005a0ab",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O GLP, ou gás de cozinha, é vendido hoje em botijões cheios por distribuidoras e revendedores, dentro de regras de segurança definidas pelos órgãos competentes.",
+  "na_pratica": [
+   "Postos de combustíveis, distribuidoras e revendedores passam a poder recarregar, total ou parcialmente, botijões de GLP de até 20 kg.",
+   "Os pontos de recarga devem ter equipamentos de combate a incêndio e seguir distância mínima de bueiros e locais de risco.",
+   "O gás vendido assim deve ter cor e odor que permitam ao consumidor identificar vazamentos.",
+   "Ficam reduzidas a zero algumas alíquotas de importação e de produção sobre botijões recarregáveis e equipamentos de recarga."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o mercado de gás de cozinha é dominado por poucas distribuidoras, o que o autor associa a preços mais altos para o consumidor. Ele afirma que permitir a recarga em postos de combustíveis, como ocorre em outros países, aumentaria a concorrência e reduziria preços. O autor cita que o setor é controlado por apenas seis grandes distribuidoras, segundo um parecer legislativo anterior que ele reproduz.",
+  "depende_de": "A Agência Nacional do Petróleo deve regulamentar a lei em até 90 dias da publicação, e a lei só produz efeitos depois dessa regulamentação.",
+  "gerado_em": "2026-12-08T01:56:12Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

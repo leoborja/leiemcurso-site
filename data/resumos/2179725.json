@@ -1,0 +1,48 @@
+{
+ "id": 2179725,
+ "titulo": "Muda a contagem de prazos para julgar e recorrer de multas ambientais",
+ "tldr": [
+  "O prazo de 30 dias para julgar um auto de infração ambiental passa a contar da conclusão da instrução do processo, e não mais da data da autuação; o prazo para recorrer passa a contar da ciência do resultado do julgamento.",
+  "Pessoas e empresas autuadas por infrações ambientais e os órgãos responsáveis por julgar essas infrações.",
+  "Aguarda designação de relator na Comissão de Constituição e Justiça e de Cidadania da Câmara desde 07/04/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T01:14:21Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2179725",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1670885",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.605, de 1998",
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "f3dd07f07c906b5d",
+ "hash_tramitacao": "d71393ceb1a2ff4d",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Quando alguém é autuado por infração ambiental, há um processo administrativo com prazos para defesa, julgamento e recurso.",
+  "na_pratica": [
+   "A autoridade ambiental passa a ter 30 dias, contados da conclusão da instrução do processo, para julgar o auto de infração, prorrogáveis por igual período com decisão motivada.",
+   "O infrator passa a ter 20 dias para recorrer da decisão condenatória, contados da ciência ou divulgação oficial do resultado do julgamento, e não mais da data da decisão."
+  ],
+  "hoje": "Hoje o prazo de 30 dias para julgar conta da data da lavratura do auto de infração, e o prazo de recurso não menciona explicitamente a ciência do resultado do julgamento.",
+  "segundo_o_autor": "",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-08T01:14:21Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

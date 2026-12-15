@@ -1,0 +1,45 @@
+{
+ "id": 2323391,
+ "titulo": "Protege compras de imóveis contra bloqueios judiciais que não estejam anotados na matrícula",
+ "tldr": [
+  "Quem compra um imóvel fica protegido de bloqueios judiciais sobre o bem ou o patrimônio do vendedor que não estejam registrados na matrícula, inclusive os de ações de improbidade.",
+  "Compradores e vendedores de imóveis, cartórios de registro e credores em ações judiciais.",
+  "Virou a Lei 14.825 em 20/03/2024. A Câmara aprovou a versão do Senado em 28/02/2024, por 343 votos a 11."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T00:04:03Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2323391",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2171256",
+ "inteiro_teor": "completo",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/L14825.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "18d57831c8e5f52b",
+ "hash_tramitacao": "bf55322c0d24c252",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A matrícula é o registro do imóvel no cartório. Uma lei de 2015 lista o que precisa estar anotado nela para que possa ser usado contra quem compra o bem.",
+  "na_pratica": [
+   "Um bloqueio judicial sobre o imóvel ou sobre o patrimônio do dono só pode ser usado contra o comprador se estiver anotado na matrícula por decisão judicial.",
+   "A regra vale para qualquer tipo de bloqueio, inclusive os de ações de improbidade administrativa e as hipotecas judiciárias."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o comprador de boa-fé pode perder o negócio por situações que ele não tinha como conhecer. O autor afirma que exigir a anotação prévia no registro do imóvel dá segurança e limita a atuação do Estado. Ele cita súmula do Superior Tribunal de Justiça que já exige o registro da penhora em casos de fraude à execução. O projeto original mudava a Lei de Improbidade Administrativa.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-15T00:04:03Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

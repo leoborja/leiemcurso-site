@@ -1,0 +1,46 @@
+{
+ "id": 2347139,
+ "titulo": "Permite que governadores nomeiem qualquer pessoa para presidir as juntas comerciais",
+ "tldr": [
+  "Presidente e vice das juntas comerciais não precisam mais sair do grupo de vogais e passam a comandar também esse colegiado. O mandato dos vogais é de 4 anos, com uma recondução.",
+  "Governadores, juntas comerciais dos estados e do Distrito Federal e seus vogais.",
+  "Virou a Lei 15.260 em 12/11/2025. A Câmara aprovou a redação final em 16/10/2024, e o Senado o enviou à sanção."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-14T23:31:11Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2347139",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2233054",
+ "inteiro_teor": "completo",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/L15260.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "3a00f4935ed2c972",
+ "hash_tramitacao": "d67a48cdc39a16a6",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Juntas comerciais são órgãos estaduais que registram empresas. Têm um colégio de vogais, grupo que decide de forma coletiva sobre os registros, e um presidente nomeado pelo governador.",
+  "na_pratica": [
+   "Governadores nomeiam presidente e vice das juntas comerciais sem a exigência de escolhê-los entre os vogais.",
+   "Os nomeados passam a presidir o colégio de vogais enquanto ocuparem os cargos, sem limite de recondução.",
+   "Os demais vogais e suplentes têm mandato de 4 anos, com uma única recondução permitida."
+  ],
+  "hoje": "Antes, segundo o texto da lei citado na justificação, os governadores tinham de escolher presidente e vice das juntas entre os vogais do plenário.",
+  "segundo_o_autor": "Segundo a justificação, exigir que o presidente da junta seja vogal contraria a Constituição, porque cargo em comissão é de livre escolha de quem nomeia. O autor afirma que a mudança respeita a autonomia dos governadores. Ele cita parecer do órgão federal de registro empresarial no mesmo sentido e diz que unir o comando da junta e do colégio de vogais dá sintonia à gestão.",
+  "depende_de": "Entra em vigor na data de publicação, sem outra condição prevista no texto.",
+  "gerado_em": "2026-12-14T23:31:11Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

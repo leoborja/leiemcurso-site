@@ -1,0 +1,47 @@
+{
+ "id": 2345236,
+ "titulo": "Põe a Caixa para gerir as indenizações do seguro obrigatório de trânsito de acidentes ocorridos em 2023",
+ "tldr": [
+  "A Caixa administra o dinheiro do fundo do seguro de trânsito e analisa e paga as indenizações de acidentes ocorridos em 2023, de forma digital e até o limite do dinheiro do fundo.",
+  "Vítimas de acidentes de trânsito em 2023 e seus beneficiários, a Caixa Econômica Federal e o órgão federal que regula seguros.",
+  "Virou a Lei 14.544, de 4 de abril de 2023, publicada no Diário Oficial em 05/04/2023. A Câmara aprovou a medida em 27/03/2023 e rejeitou as emendas."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T00:23:45Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2345236",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2479810",
+ "inteiro_teor": "completo",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/L14544.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "036123fe65077883",
+ "hash_tramitacao": "adfbe16aabaf84da",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O DPVAT é o seguro obrigatório que indeniza pessoas feridas ou mortas em acidentes com veículos terrestres. O dinheiro fica num fundo, o FDPVAT, e as regras são do Conselho Nacional de Seguros Privados.",
+  "na_pratica": [
+   "A Caixa Econômica Federal administra o fundo e analisa e paga os pedidos de indenização de acidentes ocorridos entre 1º de janeiro e 31 de dezembro de 2023.",
+   "As indenizações, os processos na Justiça e os demais custos são pagos só com o dinheiro disponível no fundo, por meio digital.",
+   "A Caixa recebe pagamento por esse trabalho, com forma e valor definidos pelo Conselho Nacional de Seguros Privados a partir de proposta dela.",
+   "Até esse ato sair, a Caixa é paga nos moldes que valiam quando a medida provisória foi publicada, em 21 de dezembro de 2022."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a exposição de motivos, o consórcio de seguradoras que operava o DPVAT foi dissolvido a partir de 1º de janeiro de 2021, e havia risco de as vítimas ficarem sem cobertura. Para evitar isso, o conselho que regula seguros autorizou a contratação de uma instituição para pagar as indenizações. A medida garante essa continuidade para os acidentes ocorridos em 2023.",
+  "depende_de": "Vale desde a publicação, mas depende de regras do Conselho Nacional de Seguros Privados; os pagamentos ficam limitados ao dinheiro do próprio fundo.",
+  "gerado_em": "2026-12-15T00:23:45Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

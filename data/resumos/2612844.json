@@ -1,0 +1,43 @@
+{
+ "id": 2612844,
+ "titulo": "Cria tarifa social de energia com limite de consumo com desconto que varia conforme a região",
+ "tldr": [
+  "O limite de consumo de luz com desconto para famílias de baixa renda passa a variar por região, conforme um índice anual de custo de vida, clima e furto de energia. Distribuidoras recebem compensação federal e estadual.",
+  "Famílias de baixa renda inscritas no Cadastro Único, distribuidoras de energia, a ANEEL, o Ministério de Minas e Energia, o IBGE e os estados.",
+  "Aguarda parecer do relator na Comissão de Minas e Energia da Câmara. O prazo para emendas terminou em 25/11/2026 sem nenhuma emenda apresentada."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T19:02:19Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2612844",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3106976",
+ "inteiro_teor": "cortado",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "7f1cc971ddfc8950",
+ "hash_tramitacao": "ed6f41e7fffa780d",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "A tarifa social de energia é um desconto na conta de luz para famílias de baixa renda inscritas em cadastros sociais como o CadÚnico. É regulada pela ANEEL, a Agência Nacional de Energia Elétrica, e aplicada pelas distribuidoras.",
+  "na_pratica": [
+   "Famílias de baixa renda passam a ter um limite de consumo com desconto que muda conforme a região, calculado por um índice regional.",
+   "O índice considera o custo de vida dos mais pobres (45%), o calor e a necessidade de refrigeração (35%) e o risco de furto de energia (20%).",
+   "O Ministério de Minas e Energia e a ANEEL, com o IBGE, devem calcular e publicar o índice todo ano e divulgar os dados de forma aberta.",
+   "Distribuidoras recebem compensação federal e estadual, e parte dela depende de investir em medidores inteligentes, regularização de ligações e redução de furtos."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a lei atual usa um limite único nacional de até 80 kWh por mês, que prejudica famílias de regiões quentes e com energia mais cara, como o Norte e o Nordeste. O autor afirma que um limite por região evita dar desconto demais onde 80 kWh bastam e protege quem precisa de refrigeração. Ele cita que, em 2024, as perdas por furto de energia custaram R$ 10,3 bilhões e diz que vincular os repasses a medidores e regularização incentiva as distribuidoras a reduzir essas perdas.",
+  "depende_de": "Depende de atos da ANEEL e do Ministério de Minas e Energia; repasses federais exigem previsão prévia no orçamento e respeito à Lei de Responsabilidade Fiscal.",
+  "gerado_em": "2026-12-04T19:06:20Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "id": 2565453,
+ "titulo": "Permite emendas parlamentares via transferência especial para obras e compras de valor baixo",
+ "tldr": [
+  "Deixa de ser motivo para barrar a emenda o fato de o objeto indicado em transferências especiais ter valor menor que o mínimo exigido para convênios e contratos de repasse.",
+  "Deputados e senadores autores de emendas e estados e municípios que recebem esses recursos.",
+  "Apresentado em 30/09/2025, aguarda despacho do Presidente da Câmara dos Deputados para seguir às comissões."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T02:13:16Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2565453",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3009575",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei Complementar nº 210, de 2024"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "6bf3e965cc0553b1",
+ "hash_tramitacao": "62768bac3de1e4da",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Emendas parlamentares são partes do orçamento federal indicadas por deputados e senadores. Na transferência especial, o dinheiro vai direto para o estado ou município. Uma lei de 2024 lista os impedimentos técnicos que podem travar a execução dessas emendas.",
+  "na_pratica": [
+   "Estados e municípios passam a poder receber emendas por transferência especial para projetos abaixo do valor mínimo fixado em regulamento para convênios.",
+   "O governo federal deixa de poder alegar esse valor mínimo como impedimento técnico para não pagar a emenda."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a regra limita emendas para projetos menores, sobretudo em municípios pequenos. O autor cita mínimos de R$ 400.000,00 para obras e R$ 200.000,00 para outros fins, fixados em portaria e decreto. Ele afirma que planos de trabalho, relatórios e fiscalização pelo sistema Transferegov.br continuam garantindo o controle.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-15T02:13:16Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

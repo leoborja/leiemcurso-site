@@ -1,0 +1,45 @@
+{
+ "id": 550342,
+ "titulo": "Permite que empresas deduzam do Imposto de Renda gastos com remédios de funcionários",
+ "tldr": [
+  "Empresas tributadas pelo lucro real poderiam deduzir do Imposto de Renda devido até 100% do valor gasto na compra de medicamentos de alto custo e uso contínuo doados a funcionários, com limite de 4% do imposto devido.",
+  "Empresas tributadas pelo lucro real e seus funcionários com carteira assinada que precisem desses medicamentos.",
+  "Aguarda devolução de relator que deixou de ser membro da Comissão de Saúde da Câmara, com último andamento em 04/02/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:04:16Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=550342",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1008984",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "704cda3ca5c896c8",
+ "hash_tramitacao": "a76262acb68df4ea",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Imposto de Renda de Pessoa Jurídica é pago pelas empresas sobre seu lucro; parte dele pode ser reduzida por deduções previstas em lei. O texto cria uma dedução ligada à compra de remédios para funcionários.",
+  "na_pratica": [
+   "Empresas tributadas pelo lucro real podem usar parte do Imposto de Renda devido para comprar medicamentos de alto custo e uso contínuo para funcionários.",
+   "O funcionário interessado deve pedir o medicamento por requerimento, com laudo e receita médica que comprovem a necessidade.",
+   "A dedução pode chegar a 100% do gasto com a compra, mas não pode superar 4% do imposto devido pela empresa.",
+   "O Ministério da Saúde define quais doenças e medicamentos entram nessa regra, usando como referência os remédios já fornecidos pelo SUS."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o acesso a medicamentos de alto custo pelo sistema público é lento e burocrático, e o autor afirma que envolver empresas na compra direta desses remédios para seus funcionários agiliza o tratamento sem transferir todo o custo a elas. Ele argumenta que a medida reduz gastos públicos com aposentadorias por invalidez e pensões ligadas a essas doenças.",
+  "depende_de": "O Poder Executivo tem 60 dias para regulamentar a lei, que entraria em vigor em 1º de janeiro do ano seguinte à publicação; o texto prevê renúncia de receita tributária sem indicar fonte de compensação.",
+  "gerado_em": "2026-12-08T03:04:16Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

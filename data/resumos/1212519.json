@@ -1,0 +1,44 @@
+{
+ "id": 1212519,
+ "titulo": "Obriga a urna eletrônica a imprimir comprovante do voto para conferência e auditoria",
+ "tldr": [
+  "A urna eletrônica passaria a imprimir um comprovante do voto, que o eleitor depositaria em urna física separada, e a Justiça Eleitoral passaria a sortear parte das urnas para contar manualmente os votos impressos e comparar com o resultado eletrônico.",
+  "Eleitores e a Justiça Eleitoral.",
+  "Tramita em conjunto com o PL 1169/2015, no Plenário da Câmara, com último andamento em 09/05/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:35:01Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=1212519",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1321967",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "f8caf630c08ea799",
+ "hash_tramitacao": "ace10c35b46a46cb",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A lei das eleições já prevê, em algumas situações, a emissão de registro impresso do voto pela urna eletrônica.",
+  "na_pratica": [
+   "A urna eletrônica passaria a emitir um comprovante do voto em papel, com código único, que o eleitor depositaria em uma urna física separada.",
+   "A Justiça Eleitoral passaria a sortear 2% das urnas em municípios com mais de 200 mil eleitores e 4% nos demais, com no mínimo 3 urnas por município, para contar manualmente os votos impressos.",
+   "O juiz eleitoral poderia autorizar a abertura da urna física para recontagem manual sempre que houver suspeita fundada de irregularidade."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, os autores afirmam que a urna eletrônica brasileira não permite verificação independente dos resultados e citam a suspensão pelo STF, em 2011, de dispositivo legal que previa o voto impresso. Eles argumentam que outros países, como Bélgica, Alemanha e Argentina, usam sistemas com registro impresso do voto para permitir auditoria, e defendem que o Brasil adote modelo semelhante.",
+  "depende_de": "O texto diz que entra em vigor na data de sua publicação.",
+  "gerado_em": "2026-12-08T03:35:01Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

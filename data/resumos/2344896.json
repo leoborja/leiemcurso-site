@@ -1,0 +1,50 @@
+{
+ "id": 2344896,
+ "titulo": "Exige decisão do STF e participação do Ministério Público para bloquear redes sociais de parlamentares",
+ "tldr": [
+  "Cria regras para que contas de deputados e senadores em redes sociais só possam ser suspensas por decisão da maioria absoluta do Supremo Tribunal Federal, com participação do Ministério Público, e sujeita a revisão pela Câmara ou pelo Senado.",
+  "Deputados federais, senadores e plataformas de redes sociais, mensageria ou chamadas com mais de 10 milhões de usuários no país.",
+  "Aguarda parecer na Comissão de Constituição e Justiça e de Cidadania da Câmara dos Deputados desde 12/05/2026; já teve parecer aprovado na Comissão de Comunicação em 28/05/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:21:58Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2344896",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2227370",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 12.965, de 2014",
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "e0a567883abee11b",
+ "hash_tramitacao": "7a4723767e48a434",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Marco Civil da Internet regula direitos e deveres no uso da internet no Brasil, sem tratar hoje de bloqueio de contas de parlamentares em redes sociais por decisão judicial.",
+  "na_pratica": [
+   "A exclusão, suspensão ou bloqueio de conta de parlamentar em rede social, mensageria ou chamadas só poderia ocorrer como medida cautelar excepcional, com fundamentação sobre o conteúdo e o crime apontado.",
+   "A decisão exigiria participação do Ministério Público e, salvo em recesso, aprovação pela maioria absoluta dos ministros do Supremo Tribunal Federal.",
+   "A Câmara dos Deputados ou o Senado Federal, conforme o parlamentar afetado, passariam a poder ratificar ou sustar a decisão judicial.",
+   "A regra valeria só para plataformas com mais de 10 milhões de usuários registrados no Brasil."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, decisões judiciais têm suspendido contas de parlamentares em redes sociais sem regras claras, o que afeta a comunicação entre representantes e representados. O autor afirma que cabe ao Congresso, e não apenas ao Judiciário, regular o tema, preservando liberdade de expressão e imunidades parlamentares. Ele defende que o juízo político do Parlamento sobre esses bloqueios deve ser garantido, citando manifestação da presidência do Supremo sobre o tema.",
+  "depende_de": "O texto diz que entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-08T02:21:58Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

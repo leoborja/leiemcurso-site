@@ -1,0 +1,44 @@
+{
+ "id": 1201900961,
+ "titulo": "Permite abater do IPVA os valores pagos em pedágios de rodovias estaduais, até 20% do imposto",
+ "tldr": [
+  "Donos de veículos registrados em Minas poderão descontar do IPVA o que comprovarem ter pago em pedágios de rodovias estaduais, até o limite de 20% do imposto devido.",
+  "Proprietários de veículos registrados no órgão estadual de trânsito que pagam pedágio em rodovias estaduais, e o Estado, que arrecada o IPVA.",
+  "Aguarda parecer de 1º turno na Comissão de Constituição e Justiça. Tramita junto com outros projetos; o último, o PL 5806/2026, foi anexado em 23/06/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T03:06:04Z",
+ "revisado": false,
+ "url_fonte": "https://www.almg.gov.br/projetos-de-lei/PL/961/2019",
+ "url_inteiro_teor": "https://www.almg.gov.br/atividade-parlamentar/projetos-de-lei/texto/?tipo=PL&num=961&ano=2019",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "9700204b4aed75e0",
+ "hash_tramitacao": "b46cad247f379805",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O IPVA é o imposto estadual pago todo ano por quem é dono de veículo. Segundo a justificação, o dinheiro do IPVA serve à manutenção de ruas e estradas, mesma função do pedágio.",
+  "na_pratica": [
+   "Motoristas que guardarem os comprovantes de pedágio em rodovias estaduais podem usá-los para reduzir o IPVA.",
+   "O desconto não pode passar de 20% do valor do IPVA devido pelo veículo.",
+   "Só vale para veículo devidamente registrado no órgão estadual de trânsito."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, quem passa por pedágio paga duas vezes pela mesma coisa, já que IPVA e pedágio servem à manutenção de ruas e estradas. O autor afirma que o desconto corrige em parte essa dupla cobrança. Ele lembra que o IPVA substituiu em 1985 a Taxa Rodoviária Única.",
+  "depende_de": "O Poder Executivo deve regulamentar a lei no prazo de noventa dias após a publicação.",
+  "gerado_em": "2026-12-15T03:06:03Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

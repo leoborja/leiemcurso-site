@@ -1,0 +1,50 @@
+{
+ "id": 2198848,
+ "titulo": "Muda as faixas de consumo e os descontos da Tarifa Social de Energia Elétrica",
+ "tldr": [
+  "As faixas de consumo de energia elétrica que recebem desconto na Tarifa Social passam a ser quatro, com percentuais diferentes de desconto para cada faixa, em vez do modelo atual.",
+  "Consumidores de baixa renda enquadrados na Tarifa Social de Energia Elétrica e as distribuidoras de energia.",
+  "Está pronta para pauta na Comissão de Finanças e Tributação da Câmara desde 02/04/2025, após parecer sem impacto orçamentário."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T01:20:27Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2198848",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1735539",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 12.212, de 2010",
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "5856dbed872eafd8",
+ "hash_tramitacao": "b1e3e001338cdbfe",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "",
+  "na_pratica": [
+   "Consumidores de baixa renda com consumo até 50 kWh/mês passam a ter desconto de 70% nessa parcela do consumo.",
+   "Consumidores com consumo entre 51 e 150 kWh/mês passam a ter desconto de 50% nessa parcela.",
+   "Consumidores com consumo entre 151 e 250 kWh/mês passam a ter desconto de 20% nessa parcela.",
+   "Consumo acima de 250 kWh/mês deixa de ter qualquer desconto na Tarifa Social."
+  ],
+  "hoje": "Hoje a Tarifa Social dá desconto de 100% para o consumo até 80 kWh/mês e nenhum desconto para o consumo acima desse valor.",
+  "segundo_o_autor": "",
+  "depende_de": "O texto entra em vigor na data de sua publicação, sem outras condições previstas.",
+  "gerado_em": "2026-12-08T01:20:27Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

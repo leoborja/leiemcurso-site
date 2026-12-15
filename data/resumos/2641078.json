@@ -1,0 +1,43 @@
+{
+ "id": 2641078,
+ "titulo": "Cria política nacional com princípios para uso de algoritmos e inteligência artificial no sistema financeiro",
+ "tldr": [
+  "Define princípios como supervisão humana, rastreabilidade e prevenção de discriminação para bancos e financeiras que usam algoritmos em decisões de alto impacto, sem alterar o papel do Banco Central e demais reguladores.",
+  "Bancos, instituições de pagamento, cooperativas de crédito, fintechs, seus clientes e órgãos como Banco Central e Comissão de Valores Mobiliários.",
+  "Tramita junto com o PL 4389/2026 (apensada desde 26/10/2026) nas comissões da Câmara; publicação inicial encaminhada em 17/11/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T19:26:09Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2641078",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3164962",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "3aacf17274c8d228",
+ "hash_tramitacao": "ef9de4549462b324",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "Bancos, fintechs e cooperativas de crédito usam programas de computador e inteligência artificial para aprovar crédito e detectar fraudes. Esses programas são chamados de sistemas algorítmicos. O projeto cria princípios para esse uso, sem retirar poderes do Banco Central e dos outros órgãos que fiscalizam o setor.",
+  "na_pratica": [
+   "Instituições financeiras devem procurar adotar controles internos sobre os sistemas automáticos, como supervisão humana, monitoramento e gestão de riscos, de acordo com o risco de cada sistema.",
+   "Em decisões automáticas que afetam muito o cliente, devem ser mantidos, quando cabível, meios de revisão e controle previstos nas normas.",
+   "A política pode ser executada em cooperação entre o Banco Central, a Comissão de Valores Mobiliários, instituições financeiras, fintechs e universidades.",
+   "O texto não prevê multas nem punições."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, os sistemas automáticos já são usados em crédito, prevenção de fraudes e investimentos, e o Brasil não tem uma política específica para supervisioná-los. O autor afirma que o projeto define apenas princípios gerais, sem criar órgãos nem mudar os poderes dos órgãos de fiscalização, para não travar a evolução tecnológica. Ele cita organismos internacionais, como o FMI e a OCDE, que defendem esse tipo de supervisão.",
+  "depende_de": "Entra em vigor na publicação; a aplicação depende do dinheiro disponível no orçamento dos órgãos envolvidos.",
+  "gerado_em": "2026-12-04T19:29:40Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

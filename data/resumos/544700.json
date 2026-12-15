@@ -1,0 +1,47 @@
+{
+ "id": 544700,
+ "titulo": "Permite recalcular despesas obrigatórias sem contingenciamento no orçamento público",
+ "tldr": [
+  "Muda a Lei de Responsabilidade Fiscal para permitir que, ao calcular quanto cortar de gastos quando a receita não atinge a meta, o governo reestime despesas obrigatórias de forma justificada, sem que elas entrem no corte.",
+  "Poderes Executivo, Legislativo e Judiciário e Ministério Público da União, estados e municípios, na elaboração e execução do orçamento.",
+  "Tramita apensada ao PLP 8/2007 na Comissão de Constituição e Justiça e de Cidadania da Câmara dos Deputados; relator designado em 17/12/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T04:17:53Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=544700",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=992143",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei Complementar nº 101, de 2000"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "213091b15a4951f6",
+ "hash_tramitacao": "b8e1d9d33b56fe45",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Lei de Responsabilidade Fiscal obriga o governo a cortar gastos (contingenciamento) quando a receita não é suficiente para cumprir a meta de resultado fiscal do ano.",
+  "na_pratica": [
+   "Órgãos públicos poderão incluir, na lista de despesas protegidas do corte orçamentário, uma reestimativa justificada de despesas obrigatórias, como pessoal ou benefícios previdenciários.",
+   "Essa reestimativa passa a contar no cálculo de quanto cada Poder e o Ministério Público precisam cortar quando a receita não atinge a meta fiscal."
+  ],
+  "hoje": "Hoje a lei já protege do corte orçamentário despesas constitucionais, legais, de dívida e de ciência e tecnologia custeadas por fundo próprio, mas não prevê a reestimativa justificada de despesas obrigatórias que o projeto acrescenta.",
+  "segundo_o_autor": "Segundo a justificação, a Lei de Responsabilidade Fiscal não previu que a reestimativa de despesas obrigatórias, como pessoal e benefícios previdenciários, pudesse impor ou aliviar limites de gasto. O autor afirma que é cabível um dispositivo que incentive o gestor a acompanhar essas despesas e graduar a execução orçamentária para preservar o cumprimento da meta fiscal.",
+  "depende_de": "O texto entra em vigor na data de publicação e não cria gasto novo, apenas altera regra de cálculo do contingenciamento orçamentário.",
+  "gerado_em": "2026-12-08T04:17:53Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

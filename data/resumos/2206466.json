@@ -1,0 +1,49 @@
+{
+ "id": 2206466,
+ "titulo": "Garante transferência de gestante para outro hospital quando falta vaga",
+ "tldr": [
+  "Gestante em trabalho de parto ou com complicação, atendida pelo SUS ou por plano de saúde, passa a ter transferência garantida para outra unidade quando não houver vaga.",
+  "Gestantes atendidas pelo SUS ou por planos de saúde, hospitais, maternidades e operadoras de planos de saúde.",
+  "Aguarda apreciação do Senado desde 03/02/2026, após aprovação na Câmara dos Deputados."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T01:14:21Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2206466",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1759842",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 11.634, de 2007",
+  "Lei nº 9.656, de 1998"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "20f348a5a3270ecc",
+ "hash_tramitacao": "097913fa8561ef8d",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Lei 11.634/2007 garante à gestante vínculo prévio a uma maternidade para o parto; a Lei 9.656/1998 regula planos de saúde. O projeto trata do que acontece quando, mesmo com esse vínculo, não há vaga na hora do parto.",
+  "na_pratica": [
+   "Gestante que chega a serviço do SUS, em trabalho de parto ou com complicação, e não é atendida por falta de vaga, passa a ter transferência garantida para outra unidade.",
+   "Planos de saúde passam a ter de assegurar a mesma transferência quando a gestante não encontra vaga na rede própria, credenciada ou referenciada.",
+   "As regras de como a transferência será feita ficam a cargo de regulamento do Poder Executivo."
+  ],
+  "hoje": "A lei atual garante à gestante vínculo prévio à maternidade, mas só prevê transferência pelo SUS em caso de falta de aptidão técnica do serviço, não por falta de vaga.",
+  "segundo_o_autor": "Segundo a justificação, a rede de atendimento obstétrico nem sempre é adequada, gerando situações precárias em algumas regiões. A autora afirma que ter maternidade de referência não garante atendimento se não houver vaga, e que a lei dos planos de saúde não trata claramente da transferência nesses casos. Ela cita que ocorrem mais de dois milhões e meio de partos por ano no país.",
+  "depende_de": "Entra em vigor cento e oitenta dias após a publicação; a forma da transferência será definida em regulamento do Poder Executivo.",
+  "gerado_em": "2026-12-08T01:14:21Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

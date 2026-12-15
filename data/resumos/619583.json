@@ -1,0 +1,49 @@
+{
+ "id": 619583,
+ "titulo": "Amplia regras de voto em trânsito para eleições estaduais e municipais",
+ "tldr": [
+  "Hoje o voto em trânsito fora do estado vale só para presidente. O projeto permite votar em trânsito também para governador, senador e deputados dentro do estado, e para prefeito e vereador dentro do município.",
+  "Eleitores em trânsito no território nacional, incluindo policiais e bombeiros militares em serviço.",
+  "Está no Plenário da Câmara, tramitando junto com outro projeto (PL 6349/2005), com último andamento em 13/03/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T04:13:21Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=619583",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1263964",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 4.737, de 1965"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "066dbae852f23ce1",
+ "hash_tramitacao": "96fd3a2833df00e4",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O voto em trânsito permite votar fora da seção eleitoral de origem em urnas especiais, mas hoje só vale para certos cargos conforme a distância do domicílio eleitoral.",
+  "na_pratica": [
+   "Eleitores fora do estado de domicílio eleitoral poderão votar em trânsito só para presidente, como já ocorre hoje.",
+   "Eleitores em trânsito dentro do próprio estado poderão votar também para governador, senador, deputado federal, estadual e distrital.",
+   "Eleitores em trânsito no próprio município poderão votar também para prefeito e vereador, o que hoje a lei não prevê.",
+   "Policiais e bombeiros militares em serviço no dia da eleição terão habilitação automática enviada pela corporação à Justiça Eleitoral, com antecedência definida no texto."
+  ],
+  "hoje": "Hoje a lei só garante voto em trânsito para presidente, governador, senador e deputados, em urnas instaladas nas capitais e municípios com mais de cem mil eleitores; não há previsão de voto em trânsito para prefeito e vereador.",
+  "segundo_o_autor": "Segundo a justificação, milhões de eleitores deixam de votar por estarem fora do domicílio eleitoral no dia da eleição, e o autor cita dados do TSE sobre ausências justificadas nas eleições de 2010. Ele destaca o caso de policiais e bombeiros militares, que perdem o direito ao voto por estarem em serviço em outras localidades.",
+  "depende_de": "O texto diz apenas que entra em vigor na data de sua aplicação, sem outras condições.",
+  "gerado_em": "2026-12-08T04:13:21Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

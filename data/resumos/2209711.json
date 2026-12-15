@@ -1,0 +1,49 @@
+{
+ "id": 2209711,
+ "titulo": "Aumenta limite de isenção de impostos para bagagem de quem vem do exterior",
+ "tldr": [
+  "O valor de bens que um viajante pode trazer do exterior sem pagar imposto sobe, e a alíquota máxima cobrada sobre o excedente da bagagem cai de 400% para 60%.",
+  "Viajantes que entram no Brasil procedentes do exterior, por via aérea, marítima, terrestre, fluvial ou lacustre.",
+  "Tramita em conjunto com outro projeto na Comissão de Finanças e Tributação da Câmara. Último andamento em 06/10/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:10:59Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2209711",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1770301",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei Complementar nº 101, de 2000"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "342bb86bb93da45a",
+ "hash_tramitacao": "f9ec2c8734241be3",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "",
+  "na_pratica": [
+   "Viajantes que chegam do exterior por avião ou navio passam a poder trazer bens isentos de impostos até um valor maior do que o atual.",
+   "Viajantes que chegam por via terrestre, fluvial ou lacustre também passam a ter um limite de isenção maior.",
+   "Quem trouxer bens que excedam esse limite paga imposto de importação com alíquota máxima de 60%, em vez da alíquota atual.",
+   "O Poder Executivo deve calcular e divulgar o impacto da perda de receita com essa mudança no orçamento da União."
+  ],
+  "hoje": "Hoje o limite de isenção é de 500 dólares por via aérea ou marítima e 300 dólares por via terrestre, e a alíquota máxima aplicada ao excedente da bagagem é de 400%.",
+  "segundo_o_autor": "Segundo a justificação, os limites de isenção estão desatualizados em relação à inflação acumulada em dólar desde 1984, o que reduziu o poder de compra correspondente a esses valores. A autora afirma que o impacto no orçamento da União será mínimo, pois a sonegação atual é alta e as novas regras estimulariam os viajantes a declarar corretamente o valor dos bens trazidos.",
+  "depende_de": "A lei passa a produzir efeitos a partir do primeiro dia do ano orçamentário seguinte ao da estimativa do impacto da renúncia fiscal, que o Poder Executivo deve apresentar até 60 dias após a publicação da lei.",
+  "gerado_em": "2026-12-08T03:10:59Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "id": 2249875,
+ "titulo": "Exige aprovação da ANS para reajuste de planos de saúde coletivos e limita aumento por idade",
+ "tldr": [
+  "Planos de saúde coletivos passam a precisar de aprovação prévia da Agência Nacional de Saúde Suplementar (ANS) para reajustar preços, e o reajuste por idade a partir de 60 anos fica limitado a um terço do valor cobrado das faixas mais jovens.",
+  "Operadoras de planos de saúde coletivos e beneficiários de planos individuais e coletivos, especialmente a partir de 60 anos.",
+  "Tramita em conjunto com outro projeto; está na Comissão de Constituição e Justiça e de Cidadania da Câmara, com último andamento em 14/05/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:21:58Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2249875",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1883813",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.656, de 1998"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "b41daa9057976526",
+ "hash_tramitacao": "bedd22d37134547a",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Agência Nacional de Saúde Suplementar (ANS) regula os planos de saúde; hoje ela já aprova previamente os reajustes dos planos individuais, mas não dos coletivos, negociados diretamente entre operadoras e empresas ou administradoras.",
+  "na_pratica": [
+   "Operadoras de planos de saúde coletivos passam a precisar de aprovação prévia da ANS para aplicar reajuste de preço.",
+   "Beneficiários a partir de 60 anos passam a ter reajuste anual único, limitado a um terço do valor do reajuste cobrado das faixas etárias mais jovens.",
+   "Os demais beneficiários passam a ter reajuste anual único, limitado ao índice oficial de inflação (IPCA) medido pelo IBGE.",
+   "Fica proibido reajustar o plano por mudança de faixa etária ou por maior uso do plano (sinistralidade)."
+  ],
+  "hoje": "Hoje só os planos individuais têm limite máximo de reajuste definido pela ANS; os planos coletivos são reajustados por negociação entre operadoras e administradoras, sem limite de valor fixado em lei.",
+  "segundo_o_autor": "Segundo a justificação, os preços dos planos de saúde subiram 382% em 18 anos, bem acima da inflação do período, e o reajuste é hoje a maior reclamação de consumidores no Instituto de Defesa do Consumidor. O autor afirma que idosos e beneficiários de planos coletivos, que são mais de 80% do mercado, sofrem reajustes maiores por não poderem negociar o valor, e cita um caso em que a Justiça de São Paulo considerou ilegal um reajuste de 71% por mudança de faixa etária.",
+  "depende_de": "O texto diz que entra em vigor na data de sua publicação.",
+  "gerado_em": "2026-12-08T02:21:58Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

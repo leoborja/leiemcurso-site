@@ -1,0 +1,50 @@
+{
+ "id": 2197769,
+ "titulo": "Cria cartão integrado de saúde e sistema de compensação entre municípios por atendimento fora do domicílio",
+ "tldr": [
+  "Cria um cartão nacional vinculado ao CPF para identificar usuários do SUS e um sistema de crédito e débito entre municípios e estados quando o paciente é atendido fora do município onde mora.",
+  "Usuários do SUS, municípios, estados, o Distrito Federal e servidores públicos responsáveis pelo sistema.",
+  "Tramita em conjunto com outro projeto no Plenário da Câmara, em regime de urgência, com último andamento em 04/12/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T01:26:25Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2197769",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1731577",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Decreto-Lei nº 2.848, de 1940",
+  "Lei nº 8.112, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "804b9cd9dc9f9c89",
+ "hash_tramitacao": "259d288a8a7d8957",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "",
+  "na_pratica": [
+   "Todo brasileiro e estrangeiro residente passa a ter direito ao Cartão Integrado de Saúde, vinculado ao CPF.",
+   "Quando o atendimento ocorre fora do município de residência, o município que atendeu recebe crédito e o município de residência recebe débito no sistema de compensação.",
+   "O paciente atendido fora do município, ou seu responsável, tem direito a extrato dos atendimentos e valores lançados.",
+   "Inserir dados falsos no sistema passa a ser punido com reclusão de 2 a 12 anos e multa, a mesma pena hoje prevista para fraude de dados em sistemas da administração pública."
+  ],
+  "hoje": "A lei penal já prevê pena de reclusão de 2 a 12 anos e multa para quem insere dados falsos em sistemas da administração pública; o projeto aplica essa mesma punição ao novo sistema de saúde.",
+  "segundo_o_autor": "Segundo a justificação, municípios menores sofrem pressão orçamentária ao atender pacientes de outras regiões sem receber compensação, problema identificado pelo autor em conversa com um motorista de aplicativo. Ele cita dados do TCU de que mais de 60% dos hospitais estão sempre superlotados e defende o sistema de compensação como forma de equilibrar o orçamento entre municípios.",
+  "depende_de": "A lei entra em vigor 120 dias após a publicação; decreto do Poder Executivo deve regulamentar a implantação do cartão.",
+  "gerado_em": "2026-12-08T01:26:25Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

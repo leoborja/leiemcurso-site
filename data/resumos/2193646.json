@@ -1,0 +1,49 @@
+{
+ "id": 2193646,
+ "titulo": "Cria desconto de 50% em passagens para pacientes do SUS em tratamento fora da cidade",
+ "tldr": [
+  "Pessoas com indicação médica para tratamento fora de seu município passam a ter direito a pagar metade da menor tarifa aérea ou rodoviária interestadual disponível.",
+  "Pacientes com indicação médica de tratamento fora de domicílio e empresas de transporte aéreo e rodoviário interestadual.",
+  "Tramita em conjunto com outro projeto no Plenário da Câmara, com último andamento em 27/02/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T04:13:21Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2193646",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1717926",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.080, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "d6ac1117082af80d",
+ "hash_tramitacao": "c05b947f8244d0a4",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O SUS, sistema público de saúde, deve garantir acesso universal a tratamento, inclusive quando o paciente precisa se deslocar para outra cidade ou estado.",
+  "na_pratica": [
+   "Pacientes com indicação médica para tratamento fora do município ganham direito a comprar passagem aérea ou rodoviária por metade da menor tarifa praticada no mês anterior.",
+   "A secretaria de saúde do estado ou município de origem fica responsável por comprar essas passagens.",
+   "Empresas de transporte devem reservar um número mínimo de assentos para esses pacientes.",
+   "Empresas que descumprirem a reserva de assentos pagam multa, que pode dobrar em caso de reincidência."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o tratamento fora de domicílio do SUS leva pacientes a outras cidades quando não há recursos de saúde suficientes na região, mas o orçamento do programa é insuficiente para cobrir o custo das passagens. O autor afirma que a tarifa especial reduz esse custo para os órgãos de saúde, permitindo mais tratamentos. Ele argumenta que as empresas vão se equilibrar repassando o custo a outros usuários ou por ajuste contratual.",
+  "depende_de": "A lei entraria em vigor após um prazo contado da publicação; o texto não indica a fonte dos recursos para o pagamento das passagens pelas secretarias de saúde.",
+  "gerado_em": "2026-12-08T04:13:21Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

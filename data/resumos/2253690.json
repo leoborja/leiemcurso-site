@@ -1,0 +1,51 @@
+{
+ "id": 2253690,
+ "titulo": "Torna crime aumentar preços de forma abusiva durante calamidade pública ou emergência social",
+ "tldr": [
+  "Cria crime específico para quem aumenta preços de produtos ou serviços sem justa causa durante calamidade, epidemia ou pandemia, com pena de detenção e multa, e passa a considerar isso também infração à ordem econômica.",
+  "Fornecedores de produtos e serviços e consumidores, em situação de calamidade pública ou emergência social.",
+  "Tramita em conjunto com o PL 734/2020 na Comissão de Defesa do Consumidor da Câmara; último andamento em 19/11/2026, com apensados."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T01:56:12Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2253690",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1897528",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.078, de 1990",
+  "Lei nº 8.137, de 1990",
+  "Lei nº 12.529, de 2011"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "11eedcdd56862c59",
+ "hash_tramitacao": "b5c4224cf4de268b",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Código de Defesa do Consumidor hoje proíbe elevar sem justa causa o preço de produtos ou serviços como prática abusiva, mas sem prever punição penal específica ou critério numérico para definir o abuso.",
+  "na_pratica": [
+   "Fornecedores que aumentarem preços em mais de 20% em relação ao praticado antes da calamidade, sem justa causa, cometem crime com pena de detenção de seis meses a dois anos e multa.",
+   "A mesma conduta passa a ser crime também na lei de crimes contra a ordem tributária e econômica, com pena correspondente.",
+   "A mesma elevação de preços passa a ser considerada também infração contra a ordem econômica, sujeita a punição pelo Conselho Administrativo de Defesa Econômica.",
+   "Aumento de custos e despesas operacionais repassados ao preço é considerado justa causa, afastando o crime."
+  ],
+  "hoje": "Hoje o Código de Defesa do Consumidor proíbe elevar sem justa causa o preço de produtos ou serviços como prática abusiva, mas não prevê pena nem define o que é elevação excessiva.",
+  "segundo_o_autor": "Segundo a justificação, durante o estado de calamidade pública da pandemia, itens como álcool em gel e máscaras tiveram preços elevados de forma considerada abusiva por diversos consumidores e órgãos de proteção ao consumidor. A autora afirma que a lei atual já proíbe essa prática, mas não prevê sanção para quem a descumpre nem define o que é justa causa. Ela cita dados do Procon-RJ apontando aumento de até 119% no preço do álcool em gel e 527% no de máscaras.",
+  "depende_de": "O texto diz que entra em vigor na data de sua publicação.",
+  "gerado_em": "2026-12-08T01:56:12Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

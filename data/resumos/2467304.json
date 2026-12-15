@@ -1,0 +1,46 @@
+{
+ "id": 2467304,
+ "titulo": "Dispensa exigências para repasse federal a obras de drenagem em cidades em emergência ou sujeitas a enchentes",
+ "tldr": [
+  "As condições que a Lei de Saneamento impõe para liberar verba federal deixam de valer para obras de escoamento de água da chuva em municípios em emergência, em calamidade ou sujeitos a enxurradas e inundações.",
+  "Municípios em emergência ou calamidade reconhecida pela União ou listados em cadastro federal como sujeitos a enxurradas e inundações.",
+  "Aprovada pela Câmara em 18/02/2025, virou a Lei 15.112 em 17/03/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-14T23:50:51Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2467304",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2816798",
+ "inteiro_teor": "completo",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/L15112.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "ee7d2588eeccac0c",
+ "hash_tramitacao": "38e2eb0850fc9227",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Drenagem urbana é o conjunto de redes e obras que escoam a água da chuva nas cidades. A Lei de Saneamento Básico define regras para a União liberar verba para água, esgoto, lixo e drenagem.",
+  "na_pratica": [
+   "Municípios em situação de emergência ou calamidade reconhecida pelo governo federal podem receber verba para drenagem sem cumprir as condições da Lei de Saneamento.",
+   "A dispensa também vale para municípios incluídos em cadastro federal de cidades sujeitas a enxurradas e inundações.",
+   "A dispensa vale só para drenagem e manejo da água da chuva, não para água, esgoto ou lixo."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a Lei de Saneamento exige metas de desempenho, informações a sistemas federais e gestão regional para liberar verba, e muitos municípios não as cumprem na área de drenagem. O autor afirma que, sem a mudança, faltaria dinheiro para obras contra enchentes. Ele cita como exemplo as obras de drenagem no Rio Grande do Sul após a calamidade. Ele também cita que 66,2% dos municípios não possuem mapeamento de áreas de risco de inundação.",
+  "depende_de": "O cadastro de municípios sujeitos a enxurradas e inundações é publicado pelo Poder Executivo, nos termos de regulamento; a lei vale desde a publicação.",
+  "gerado_em": "2026-12-14T23:50:51Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

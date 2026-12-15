@@ -1,0 +1,47 @@
+{
+ "id": 2423668,
+ "titulo": "Muda o tempo mínimo de pena para ir a regime mais brando e proíbe liberdade condicional em mais casos",
+ "tldr": [
+  "Muda os percentuais de pena exigidos para ir a regime mais brando, cria um de 80% para crimes com fuzil ou metralhadora e proíbe a liberdade condicional em mais casos. Bom comportamento perdido só volta após 1 ano.",
+  "Pessoas condenadas que cumprem pena de prisão e juízes que acompanham o cumprimento das penas.",
+  "Tramita em conjunto com outro projeto no Plenário da Câmara, com urgência aprovada em 09/12/2024. Último andamento em 18/06/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T20:25:21Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2423668",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2400743",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 7.210, de 1984"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "d9a0d912cbce31f9",
+ "hash_tramitacao": "f808c65973c4517a",
+ "tentativa": 2,
+ "entenda": {
+  "contexto": "A progressão de regime é a passagem do preso para um regime mais brando (do fechado ao semiaberto, por exemplo), decidida pelo juiz depois que ele cumpre uma parte mínima da pena. O livramento condicional é a soltura antes do fim da pena, sob condições.",
+  "na_pratica": [
+   "Presos reincidentes em crime com violência ou grave ameaça passam a ter de cumprir 40% da pena para mudar de regime e perdem o direito ao livramento condicional.",
+   "Condenados por crime cometido com fuzil, metralhadora ou submetralhadora passam a ter de cumprir 80% da pena para mudar de regime, sem livramento condicional.",
+   "Condenados por integrar facção ou organização criminosa voltada a crimes hediondos, ou por milícia, passam a cumprir 60% da pena e ficam sem livramento condicional.",
+   "Para ter livramento condicional, o preso passa a precisar de boa conduta atestada pelo diretor do presídio e de exame criminológico; quem perder o bom comportamento só o recupera após 1 ano."
+  ],
+  "hoje": "Hoje o preso reincidente em crime com violência ou grave ameaça cumpre 30% da pena para progredir; o primário condenado por crime hediondo cumpre 70%; e a exigência de boa conduta e exame criminológico vale só para a progressão.",
+  "segundo_o_autor": "Segundo a justificação, as regras de progressão de regime, mesmo após o pacote anticrime de 2019, devolvem presos à sociedade antes de estarem ressocializados. O autor cita um relatório do Departamento Penitenciário Nacional segundo o qual os maiores índices de volta à prisão ocorrem quando a saída se dá, entre outros casos, por progressão de regime. Segundo ele, aumentar os percentuais e proibir o livramento condicional em certos crimes reforça o papel da pena de prevenir novos crimes.",
+  "depende_de": "Entra em vigor na data da publicação e não depende de regulamentação.",
+  "gerado_em": "2026-12-04T20:28:14Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

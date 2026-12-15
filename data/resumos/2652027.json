@@ -1,0 +1,49 @@
+{
+ "id": 2652027,
+ "titulo": "Cria cadastro nacional de foragidos condenados por crimes sexuais com alerta imediato às polícias",
+ "tldr": [
+  "Condenados por crimes sexuais com mandado de prisão em aberto passam a constar de um cadastro nacional, e todas as polícias recebem alerta eletrônico quando há inscrição, mudança de local ou tentativa de fuga.",
+  "Condenados foragidos por crimes sexuais, tribunais, Ministério Público e polícias civis, federal e de todos os estados.",
+  "Aguarda designação de relator na Comissão de Segurança Pública e Combate ao Crime Organizado da Câmara, onde chegou em 07/12/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-08T17:56:44Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2652027",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3192457",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Decreto-Lei nº 3.689, de 1941"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "baa5dea504c1562d",
+ "hash_tramitacao": "c13162854b3be45e",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Código de Processo Penal manda o juiz registrar todo mandado de prisão num banco de dados do Conselho Nacional de Justiça, e qualquer policial pode cumprir mandado registrado, mesmo fora da área do juiz.",
+  "na_pratica": [
+   "Tribunais, Ministério Público e polícias civis devem inscrever o foragido em até vinte e quatro horas após o mandado ou a fuga, com nome, foto e última localização.",
+   "A polícia do último local conhecido deve avisar, em até uma hora, as polícias dos estados vizinhos e das rodovias de acesso.",
+   "Mandados contra inscritos passam a ter prioridade sobre os demais mandados não urgentes.",
+   "Agentes que descumprirem os prazos ou deixarem de registrar sem justificativa ficam sujeitos a punição administrativa e disciplinar."
+  ],
+  "hoje": "O juiz deve registrar o mandado de prisão no banco do Conselho Nacional de Justiça, mas a lei não prevê alerta às polícias nem prioridade para crimes sexuais.",
+  "segundo_o_autor": "Segundo a justificação, cada estado mantém seus registros e mandados nem sempre chegam a tempo às polícias de outros estados. O autor cita a prisão no Maranhão, em 4 de novembro de 2026, de um condenado por estupro em Goiás, que dependeu da troca de informações entre delegacias. Segundo ele, o cadastro com alerta automático resolve isso usando o banco já existente, sem criar órgão novo.",
+  "depende_de": "Entra em vigor cento e oitenta dias após publicada e depende de regulamento do Poder Executivo e do Conselho Nacional de Justiça; a União pode usar o Fundo Nacional de Segurança Pública.",
+  "gerado_em": "2026-12-08T17:56:44Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "id": 2130732,
+ "titulo": "Cria prioridade na fila de compensação de boletos por ordem de pagamento",
+ "tldr": [
+  "Passa a exigir que bancos liquidem boletos na ordem em que os pagamentos foram recebidos, dando prioridade a pagamentos agendados para débito em data certa.",
+  "Instituições financeiras que processam boletos e pessoas que pagam boletos, incluindo quem agenda débito automático.",
+  "Em análise na Comissão de Constituição e Justiça e de Cidadania da Câmara desde 28/08/2024, com apensação do PL 11076/2018, após parecer aprovado na Comissão de Finanças e Tributação."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T04:33:07Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2130732",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1548008",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 10.214, de 2001"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "6c36b3d092aabd24",
+ "hash_tramitacao": "d1c05be90427fac6",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A compensação de boletos é o processo pelo qual bancos repassam entre si o dinheiro pago em boletos, o que hoje pode levar até três dias úteis segundo a justificação do autor.",
+  "na_pratica": [
+   "Bancos e demais instituições que processam boletos devem adotar a ordem de recebimento dos pagamentos como critério preferencial para liquidá-los.",
+   "Pagamentos de boletos agendados para débito automático em data certa devem ter prioridade sobre os demais, sempre que possível."
+  ],
+  "hoje": "A lei atual que rege compensação de pagamentos (Lei 10.214/2001) não define critério de ordem para liquidar boletos; o texto acrescenta essa regra, inexistente hoje nessa lei.",
+  "segundo_o_autor": "Segundo a justificação, o processo de compensação de boletos pode levar até três dias, mesmo com o dinheiro já fora da disponibilidade de quem pagou. O autor afirma que pagamentos feitos no mesmo dia e horário às vezes são liquidados em datas diferentes, prejudicando quem se antecipa. Ele defende que fixar a ordem cronológica de recebimento corrige essa distorção.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-08T04:33:07Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

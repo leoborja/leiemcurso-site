@@ -1,0 +1,47 @@
+{
+ "id": 2555654,
+ "titulo": "Define regras para o uso de inteligência artificial pelas polícias e demais órgãos de segurança pública",
+ "tldr": [
+  "Exige taxa mínima de acerto de 95% no reconhecimento facial, auditorias anuais e revisão humana. Estados que não cumprirem as regras deixam de receber dinheiro do Fundo Nacional de Segurança Pública.",
+  "Polícias e órgãos de segurança pública da União, estados e municípios, fornecedores dessas tecnologias e pessoas monitoradas.",
+  "Aprovado na Comissão de Ciência, Tecnologia e Inovação em 12/08/2026. Na Comissão de Segurança Pública, o relator deu parecer favorável em 16/11/2026, e o texto está pronto para votação."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T19:26:09Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2555654",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2990573",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 13.756, de 2018"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "6119508f59b5f019",
+ "hash_tramitacao": "cd04d29c4d392033",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "O Sistema Único de Segurança Pública reúne as polícias e demais órgãos de segurança do país. O Fundo Nacional de Segurança Pública repassa dinheiro federal a estados e municípios, desde que cumpram condições fixadas em lei.",
+  "na_pratica": [
+   "Órgãos de segurança que usam inteligência artificial passam a ter de comprovar acerto mínimo de 95% no reconhecimento facial e biométrico e de 90% nas demais tecnologias.",
+   "A diferença de erros entre grupos étnicos, de gênero ou de idade não pode passar de 5%; se os limites forem descumpridos, o uso da tecnologia é suspenso até a correção.",
+   "Os órgãos devem fazer auditoria independente ao menos uma vez por ano, com relatório público resumido, e apresentar plano de correção em até 90 dias se houver viés.",
+   "Estados e órgãos que não cumprirem as regras deixam de receber novos repasses do Fundo Nacional de Segurança Pública até se regularizarem."
+  ],
+  "hoje": "Para receber repasses do fundo, os estados já precisam ter conselho e fundo estadual de segurança, plano de segurança e plano contra a violência à mulher, entre outros; nada sobre inteligência artificial.",
+  "segundo_o_autor": "Segundo a justificação, polícias já testam reconhecimento facial, drones e previsão de crimes sem regras nacionais, o que gera insegurança jurídica e risco de violar direitos, com mais erros em populações minoritárias. O autor afirma que limites de acerto, auditorias, revisão humana das decisões e proibição da vigilância em massa resolvem isso. Segundo ele, ligar o cumprimento da lei ao dinheiro do fundo leva estados e municípios a adotar as mesmas regras.",
+  "depende_de": "Entra em vigor 180 dias após a publicação; o Poder Executivo deve regulamentar critérios técnicos, auditoria e certificação das tecnologias.",
+  "gerado_em": "2026-12-04T19:29:40Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

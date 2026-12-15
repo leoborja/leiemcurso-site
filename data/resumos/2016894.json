@@ -1,0 +1,47 @@
+{
+ "id": 2016894,
+ "titulo": "Amplia obrigação de guardar registros de conexão a mais provedores de internet",
+ "tldr": [
+  "Hoje só provedores registrados como administradores de sistema autônomo têm de guardar os registros de conexão dos usuários. O texto estende essa obrigação a quem oferece conexão à internet de forma paga ou gratuita, mesmo sem endereço IP próprio.",
+  "Provedores de conexão à internet, incluindo redes wi-fi públicas ou gratuitas em locais como shoppings e aeroportos, e pequenos provedores.",
+  "Aguarda devolução de relator que deixou a Comissão de Constituição e Justiça e de Cidadania da Câmara; último andamento em 10/02/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:55:47Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2016894",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1397273",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 12.965, de 2014"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "430335ec3d13d169",
+ "hash_tramitacao": "d0034c400dc3fa0d",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "",
+  "na_pratica": [
+   "Provedores que oferecem conexão à internet de forma gratuita ao público, como redes wi-fi em shoppings ou aeroportos, passam a ter de guardar registros de conexão de seus usuários.",
+   "Esses provedores de conexão gratuita passam a ter de manter cadastro atualizado de seus usuários para permitir a identificação dos registros de conexão."
+  ],
+  "hoje": "Hoje só é obrigado a guardar registros de conexão quem é registrado como administrador de sistema autônomo junto ao órgão nacional de registro de IP, deixando de fora provedores sem IP próprio.",
+  "segundo_o_autor": "Segundo a justificação, a definição atual de administrador de sistema autônomo deixa sem guarda de registros milhões de usuários que acessam a internet por redes wi-fi públicas ou por pequenos provedores sem IP próprio. O autor afirma que essa lacuna dificulta investigações judiciais e cria um porto seguro para quem comete ilícitos pela internet, citando técnicas como o compartilhamento de IP (NAT44) que dificultam a identificação de usuários.",
+  "depende_de": "O texto entra em vigor na data de sua publicação.",
+  "gerado_em": "2026-12-08T02:55:47Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

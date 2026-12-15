@@ -1,0 +1,51 @@
+{
+ "id": 2203744,
+ "titulo": "Permite reaproveitar dados de estudos de impacto ambiental anteriores em novos licenciamentos",
+ "tldr": [
+  "Informações de diagnóstico já levantadas em estudos de impacto ambiental de empreendimentos anteriores podem ser usadas em novos licenciamentos na mesma região, desde que a metodologia, a coleta e a época dos dados sejam compatíveis.",
+  "Empresas que pedem licenciamento ambiental e os órgãos ambientais responsáveis pela análise.",
+  "Aguarda apreciação do Senado desde 23/05/2025, após aprovação da redação final na Comissão de Constituição e Justiça da Câmara em 06/05/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "justificacao_senado",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T00:58:49Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2203744",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1748712",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 6.938, de 1981",
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "6f24d8502e9c6c96",
+ "hash_tramitacao": "cc66897b0f84ce91",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O estudo de impacto ambiental é exigido pela Constituição para empreendimentos que podem degradar o meio ambiente, antes de serem licenciados.",
+  "na_pratica": [
+   "Empresas que pedem licenciamento ambiental podem usar dados de diagnóstico de estudos de impacto ambiental anteriores feitos na mesma região.",
+   "Esse reaproveitamento só vale se a coleta, a metodologia e a época do levantamento forem compatíveis com o novo estudo.",
+   "As informações reaproveitadas passam a integrar o sistema nacional de informações ambientais.",
+   "O órgão responsável pelo licenciamento deve justificar o aproveitamento das informações anteriores."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o estudo de impacto ambiental é caro, demorado e exige repetir diagnósticos em áreas já estudadas antes, mesmo quando aspectos como geologia e clima não mudaram. O autor afirma que o reaproveitamento de dados reduz custos e tempo de licenciamento e evita retrabalho. Ele argumenta ainda que isso forma um banco de dados ambientais que pode orientar políticas públicas para a região.",
+  "depende_de": "O texto entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-08T00:58:49Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

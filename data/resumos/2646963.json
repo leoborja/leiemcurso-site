@@ -1,0 +1,48 @@
+{
+ "id": 2646963,
+ "titulo": "Cria regras para municípios vizinhos oferecerem ônibus entre si quando o serviço estadual faltar",
+ "tldr": [
+  "Municípios vizinhos ou a até 50 km podem pedir ao estado para operar ônibus entre si se houver menos de 4 viagens diárias por sentido; o estado tem 90 dias para responder. A ANTT pode autorizar linhas entre estados.",
+  "Municípios vizinhos, governos estaduais, a ANTT, empresas de ônibus municipais e intermunicipais e os passageiros.",
+  "Desde 26/11/2026 tramita junto (apensado) com o PL 4590/2026 na Câmara."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T18:47:39Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2646963",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3181750",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 12.587, de 2012",
+  "Lei nº 14.133, de 2021"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "dd6609fd63b837f3",
+ "hash_tramitacao": "a00a3da0463a4e2f",
+ "tentativa": 2,
+ "entenda": {
+  "contexto": "O transporte de ônibus entre cidades do mesmo estado é serviço estadual, e entre estados é federal, regulado pela agência nacional de transportes terrestres. Os ônibus municipais não podem atravessar a divisa da cidade, segundo o autor.",
+  "na_pratica": [
+   "Municípios do mesmo estado vizinhos ou com sedes a até 50 quilômetros podem pedir ao estado para operar linhas entre eles, se o serviço faltar ou for insuficiente.",
+   "Serviço com menos de 4 viagens diárias em cada sentido nos dias úteis passa a ser considerado insuficiente.",
+   "O estado tem 90 dias para decidir e só pode negar por serviço suficiente, prejuízo a contrato vigente ou risco técnico comprovado.",
+   "Para cidades em estados diferentes, a agência nacional pode autorizar a empresa de ônibus municipal a fazer a ligação."
+  ],
+  "hoje": "A lei já permite que o estado delegue aos municípios o transporte entre cidades de caráter urbano, por consórcio ou convênio, mas não fixa prazo nem critérios para o pedido, segundo o autor.",
+  "segundo_o_autor": "Segundo a justificação, moradores de cidades pequenas dependem da cidade vizinha para trabalho e saúde, mas as empresas estaduais não se interessam por linhas curtas e os ônibus municipais param na divisa. O autor afirma que a delegação já prevista em lei quase não é usada por falta de procedimento e prazo. Segundo ele, a medida tem baixo custo por aproveitar frota existente.",
+  "depende_de": "Entra em vigor na data da publicação; a autorização para linhas entre estados depende de regulamento.",
+  "gerado_em": "2026-12-04T18:50:53Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

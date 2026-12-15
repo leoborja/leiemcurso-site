@@ -1,0 +1,50 @@
+{
+ "id": 2532444,
+ "titulo": "Reduz de 11 para 8 horas o descanso diário mínimo de motoristas profissionais e cria registro digital",
+ "tldr": [
+  "Motoristas de caminhão e ônibus passam a ter descanso mínimo de 8 horas seguidas por dia. O controle do tempo ao volante pode ser feito por aplicativo do governo com localização.",
+  "Motoristas profissionais de transporte de cargas e de passageiros, empresas de transporte e órgãos de fiscalização de trânsito.",
+  "Aguarda parecer na Comissão de Viação e Transportes desde 2025. O pedido de tramitação com prioridade foi rejeitado no Plenário da Câmara em 08/12/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T14:16:08Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2532444",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2949974",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.503, de 1997",
+  "Decreto-Lei nº 5.452, de 1943"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "5d3c1c8986ebfec5",
+ "hash_tramitacao": "bfae267c579a343e",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Código de Trânsito e a CLT fixam quanto tempo motoristas de caminhão e ônibus podem dirigir e quanto devem descansar. O Contran, conselho federal de trânsito, define como esse tempo é controlado e fiscalizado.",
+  "na_pratica": [
+   "Motoristas profissionais passam a ter de cumprir no mínimo 8 horas seguidas de descanso a cada 24 horas.",
+   "O Contran deve incluir como forma de controle um sistema ligado a plataforma digital do governo, que registra por geolocalização onde o descanso começou e terminou.",
+   "Motoristas sem celular podem registrar o descanso em equipamentos de postos da Polícia Rodoviária Federal, pontos de parada ou de terceiros.",
+   "Em viagens de mais de 7 dias, o repouso semanal passa a somar 32 horas, e o acúmulo de descansos semanais fica limitado a 4 seguidos."
+  ],
+  "hoje": "O motorista deve descansar 11 horas a cada 24, podendo dividir o tempo, com 8 horas seguidas no primeiro período. Em viagens longas, o repouso semanal soma 35 horas.",
+  "segundo_o_autor": "Segundo a justificação, faltam pontos de parada nas rodovias e caminhoneiros perdem horas sem pagamento em pátios e balanças. Reduzir o descanso para 8 horas e usar um aplicativo com login e localização daria mais flexibilidade e ligaria a infração ao motorista, não ao veículo. O autor cita que há apenas 139 pontos de parada certificados.",
+  "depende_de": "Entra em vigor na publicação, mas o sistema digital depende de decreto do Poder Executivo e de regulamentação do Contran.",
+  "gerado_em": "2026-12-15T14:16:08Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

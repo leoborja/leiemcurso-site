@@ -1,0 +1,49 @@
+{
+ "id": 2562174,
+ "titulo": "Cria regime de impostos reduzidos para empresas que instalem ou ampliem datacenters no Brasil",
+ "tldr": [
+  "Suspendia tributos federais na compra de equipamentos para datacenters, em troca de exigências como usar energia limpa ou renovável, ofertar ao mercado interno ao menos 10% da capacidade e investir 2% em pesquisa.",
+  "Empresas de datacenter e fornecedores de equipamentos de tecnologia; empresas do Simples ficam de fora.",
+  "Perdeu a validade em 25/02/2026 sem votação no Congresso, conforme ato de 27/02/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T20:29:40Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2562174",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3055041",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 11.196, de 2005",
+  "Lei nº 15.211, de 2025",
+  "Lei nº 9.430, de 1996"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "26b0a23f573c3528",
+ "hash_tramitacao": "308a82c6fc7ef7b5",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "Datacenters são estruturas de computadores que armazenam e processam dados, incluindo computação em nuvem e inteligência artificial. A medida cria um regime de impostos reduzidos para empresas que instalem ou ampliem esses serviços no país, com habilitação dada pela Receita Federal.",
+  "na_pratica": [
+   "Empresas habilitadas ao regime de datacenter ficam com tributos federais suspensos na compra e importação de equipamentos de tecnologia, conforme lista do Poder Executivo.",
+   "Para se habilitar, a empresa deve oferecer ao mercado interno ao menos 10% da capacidade instalada e usar só energia de fontes limpas ou renováveis.",
+   "A empresa também deve cumprir limite de uso de água de 0,05 litro por quilowatt-hora e investir 2% do valor dos produtos beneficiados em pesquisa e inovação no país.",
+   "Empresas do Simples ou com dívidas federais não podem aderir ao regime."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "",
+  "depende_de": "Dependia de regulamento do Poder Executivo para a habilitação; a medida provisória perdeu a validade em 25 de fevereiro de 2026 sem ser votada.",
+  "gerado_em": "2026-12-04T20:33:05Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

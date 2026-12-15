@@ -1,0 +1,47 @@
+{
+ "id": 2345556,
+ "titulo": "Retira o ICMS do cálculo dos créditos de PIS e Cofins que as empresas podem descontar",
+ "tldr": [
+  "Empresas deixam de contar o ICMS pago na compra de mercadorias ao calcular os créditos de PIS e Cofins que abatem desses tributos, e o ICMS da venda sai da base desses tributos.",
+  "Empresas que pagam PIS e Cofins no sistema em que podem descontar créditos das compras.",
+  "Medida provisória que perdeu a validade em 01/06/2023 sem ser votada pelo Congresso."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T20:58:53Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2345556",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2479820",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 10.637, de 2002",
+  "Lei nº 10.833, de 2003"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "67c4afe79891b10c",
+ "hash_tramitacao": "98d811ec15a79b21",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "PIS/Pasep e Cofins são contribuições federais sobre a receita das empresas que financiam a seguridade social. Em muitos casos, a empresa desconta do valor a pagar créditos calculados sobre o que comprou. O ICMS é o imposto estadual sobre circulação de mercadorias.",
+  "na_pratica": [
+   "Empresas deixam de poder contar o ICMS pago na compra de mercadorias no cálculo dos créditos de PIS/Pasep e Cofins que descontam do imposto devido.",
+   "O ICMS cobrado na operação de venda fica fora da base de cálculo do PIS/Pasep e da Cofins.",
+   "A restrição aos créditos só vale a partir do primeiro dia do quarto mês depois da publicação."
+  ],
+  "hoje": "Hoje a lei permite descontar créditos sobre o valor dos bens comprados para revenda ou usados como insumo, sem excluir expressamente o ICMS desse valor.",
+  "segundo_o_autor": "Segundo a exposição de motivos, o Supremo Tribunal Federal decidiu que o ICMS não entra na base de cálculo do PIS/Pasep e da Cofins. Por isso, segundo o Poder Executivo, ele também não deve gerar crédito. Ele afirma que, sem a mudança, as empresas acumulam créditos e a arrecadação da seguridade social diminui. O Poder Executivo cita aumento estimado de arrecadação de R$ 57,98 bilhões para 2024.",
+  "depende_de": "Entra em vigor na publicação; a restrição aos créditos só vale a partir do primeiro dia do quarto mês seguinte. A medida perdeu a validade sem votação no Congresso.",
+  "gerado_em": "2026-12-04T21:02:30Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

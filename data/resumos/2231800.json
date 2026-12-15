@@ -1,0 +1,48 @@
+{
+ "id": 2231800,
+ "titulo": "Restringe a isenção de imposto nas exportações de alimentos quando o estoque interno for baixo",
+ "tldr": [
+  "A isenção de ICMS para exportação deixa de valer para alimentos da dieta básica quando o estoque nacional desses produtos ficar abaixo de 10% da estimativa de consumo interno.",
+  "Exportadores de alimentos que integram a dieta básica da população e órgãos que controlam estoques e exportações.",
+  "Aguarda designação de relator na Comissão de Finanças e Tributação da Câmara; parecer da Comissão de Indústria, Comércio e Serviços foi aprovado em 08/07/2025 pela rejeição do projeto."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:27:48Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2231800",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1840867",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei Complementar nº 87, de 1996"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "be0846c1cdc9dd8f",
+ "hash_tramitacao": "db736c21a43698a1",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A chamada Lei Kandir isenta de ICMS as exportações de mercadorias, inclusive alimentos, para incentivar as vendas do Brasil ao exterior.",
+  "na_pratica": [
+   "Alimentos da dieta básica da população deixam de ter isenção de ICMS na exportação quando o estoque nacional cair abaixo de 10% da estimativa oficial de consumo interno.",
+   "O Poder Executivo deve divulgar publicamente os dados sobre os estoques desses produtos alimentares.",
+   "A exportação em si não fica proibida; apenas perde o benefício fiscal da isenção nessas condições."
+  ],
+  "hoje": "Hoje a Lei Kandir isenta de ICMS, sem condição relacionada a estoque interno, as exportações de mercadorias e produtos primários e semi-elaborados, entre outras operações.",
+  "segundo_o_autor": "Segundo a justificação, o forte aumento das exportações de carne bovina em 2019, segundo dados da ABRAFRIGO, levou o país a um estoque baixo do produto e à alta de preços internos, inclusive de frango e peixe. Os autores afirmam que o governo priorizou o mercado externo sem preocupação com o abastecimento interno e que o projeto não proíbe exportações, apenas retira o incentivo fiscal quando o estoque interno de alimentos básicos estiver insuficiente.",
+  "depende_de": "O Poder Executivo deve regulamentar a lei em prazo fixado no texto após a publicação, com ampla divulgação pública dos dados de estoque.",
+  "gerado_em": "2026-12-08T03:27:48Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

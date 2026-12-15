@@ -1,0 +1,47 @@
+{
+ "id": 2434706,
+ "titulo": "Cria um operador nacional para monitorar em tempo real os estoques e o comércio de combustíveis",
+ "tldr": [
+  "Cria entidade privada sem fins lucrativos que acompanha em tempo real o setor de combustíveis, avisa autoridades sobre irregularidades e publica preços. Por 5 anos, o ganho de impostos federais vai ao fundo de segurança pública.",
+  "Refinarias, produtores de biocombustíveis, importadores, transportadores e postos de combustível, além de autoridades fiscais, estados e consumidores.",
+  "Tramita com prioridade (urgência aprovada em 30/10/2025) e está pronto para votação no Plenário da Câmara. O relator apresentou parecer preliminar em 15/12/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T20:40:01Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2434706",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2425811",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.478, de 1997"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "bce7920ca9712305",
+ "hash_tramitacao": "4c6167209fcd69df",
+ "tentativa": 2,
+ "entenda": {
+  "contexto": "O setor de combustíveis envolve refinarias, produtores de biocombustível, importadores, transportadores, distribuidoras e postos, regulados pela agência do setor. O texto cria um operador privado sem fins lucrativos, formado por essas empresas, para monitorar o setor.",
+  "na_pratica": [
+   "Refinarias, produtores de biocombustíveis, importadores, transportadores e postos passam a integrar o Operador Nacional do Sistema de Combustíveis, fiscalizado pela agência reguladora do setor.",
+   "O operador deve acompanhar em tempo real estoques e circulação de combustíveis e enviar relatórios ao governo, aos fiscos, ao Ministério Público Federal e a entidades de consumidores.",
+   "O operador deve publicar na internet dados de interesse do consumidor, como preços nos postos, e avisar as autoridades quando achar fraudes fiscais, de qualidade ou na mistura de biocombustível.",
+   "O aumento de arrecadação federal gerado pelo operador vai por cinco anos para o Fundo Nacional de Segurança Pública, e 70% disso é repassado aos estados."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, ainda há fraudes fiscais e adulteração de combustíveis que prejudicam governos e consumidores. O autor afirma que um operador nos moldes do que coordena o setor elétrico, com monitoramento em tempo real, permite cruzar o que as distribuidoras declaram com o que os postos vendem e detectar irregularidades. Segundo ele, mais transparência aumenta a concorrência, com efeito esperado sobre preços e inflação.",
+  "depende_de": "Entra em vigor na publicação, mas o funcionamento do operador depende de autorização e regras definidas pelo Poder Executivo.",
+  "gerado_em": "2026-12-04T20:42:48Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

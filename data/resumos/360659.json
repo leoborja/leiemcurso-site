@@ -1,0 +1,49 @@
+{
+ "id": 360659,
+ "titulo": "Permite sacar o FGTS após um ano sem contrato de trabalho vigente",
+ "tldr": [
+  "O prazo para sacar o FGTS por ficar fora do regime (sem contrato de trabalho formal) cai de três para um ano, e cria regra de transferência automática de saldo não sacado para outra conta vinculada ativa.",
+  "Trabalhadores com conta vinculada ao FGTS e o Agente Operador do fundo.",
+  "Aguarda parecer na Comissão de Finanças e Tributação da Câmara desde 21/03/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T01:26:25Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=360659",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=485903",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.036, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "17d2d75714802ef2",
+ "hash_tramitacao": "cdfbe7aeff787f53",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O FGTS é um fundo com contas individuais formadas por depósitos do empregador, que podem ser sacadas em situações específicas previstas em lei.",
+  "na_pratica": [
+   "Trabalhadores passam a poder sacar o saldo do FGTS depois de 1 ano sem contrato de trabalho vigente, em vez de 3 anos.",
+   "Quem já tinha completado 3 anos fora do regime antes da nova lei entrar em vigor ganha direito ao saque imediato do saldo.",
+   "Se o trabalhador não solicitar a movimentação em até 1 ano após o direito surgir, o Agente Operador do FGTS pode transferir o saldo para outra conta vinculada ativa do mesmo titular.",
+   "Essa transferência não afeta o cálculo da multa rescisória do contrato cuja conta recebeu o saldo."
+  ],
+  "hoje": "Hoje a lei permite o saque do FGTS depois de 3 anos ininterruptos fora do regime do fundo, sem prever transferência automática de saldo entre contas.",
+  "segundo_o_autor": "",
+  "depende_de": "O texto entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-08T01:26:25Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "id": 2270016,
+ "titulo": "Obriga exclusão de contas de internet de usuários mortos",
+ "tldr": [
+  "Provedores de aplicações de internet passam a ter de excluir contas de usuários brasileiros mortos, a pedido de parente, logo após comprovação do óbito, salvo vontade expressa do titular em sentido contrário.",
+  "Provedores de aplicações de internet e familiares (cônjuge, companheiro ou parentes até o segundo grau) de usuários falecidos.",
+  "Tramita apensado ao PL 3051/2020 na Comissão de Comunicação da Câmara, com relator designado em 15/04/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T01:38:19Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2270016",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1962861",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "c5cc1d2026ab98ec",
+ "hash_tramitacao": "b386ffc05bff8ac4",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Marco Civil da Internet hoje não tem regra específica sobre o que fazer com a conta de um usuário depois que ele morre.",
+  "na_pratica": [
+   "Provedores devem excluir a conta do usuário morto após pedido de cônjuge, companheiro ou parente até o segundo grau.",
+   "Mesmo após a exclusão, os dados da conta ficam guardados por 2 anos a partir do óbito.",
+   "Polícia ou Ministério Público podem pedir a manutenção dos dados por mais tempo.",
+   "A conta pode continuar ativa se o próprio titular tiver deixado disposição de última vontade indicando quem a gerencia."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o crescimento das redes sociais fez subir o número de perfis de pessoas falecidas, gerando disputas judiciais sobre acesso a esses dados. O autor cita decisão judicial em Minas Gerais que negou a uma mãe acesso aos dados da filha morta, por entender que isso violaria a intimidade da falecida e de terceiros. Ele defende que, sem manifestação de última vontade, as contas devem ser apagadas para preservar essa intimidade.",
+  "depende_de": "A lei entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-08T01:38:19Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

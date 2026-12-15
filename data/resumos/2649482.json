@@ -1,0 +1,50 @@
+{
+ "id": 2649482,
+ "titulo": "Exige aviso prévio de 90 dias antes de cortar a Tarifa Social de Energia Elétrica",
+ "tldr": [
+  "A família só perde o desconto na conta de luz após aviso individual com 90 dias de prazo para regularizar. Morador que não é titular da conta também passa a ter direito, e a troca de titular fica gratuita.",
+  "Famílias de baixa renda beneficiárias da Tarifa Social, inclusive inquilinos, e as distribuidoras de energia.",
+  "Aguarda designação de relator na Comissão de Minas e Energia da Câmara, onde chegou em 03/12/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-08T18:26:07Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2649482",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3187372",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 12.212, de 2010",
+  "Lei nº 8.078, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "aa913234737346a2",
+ "hash_tramitacao": "04350ff0f29d4aa8",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Tarifa Social de Energia Elétrica dá desconto de 100% na conta de luz até 80 kWh por mês a famílias do Cadastro Único com renda de até meio salário mínimo por pessoa ou com quem receba o BPC. O desconto é pago pela Conta de Desenvolvimento Energético.",
+  "na_pratica": [
+   "Distribuidoras devem avisar na fatura e por mensagem, com 90 dias de antecedência, o motivo e como resolver a pendência; o desconto continua nesse prazo.",
+   "O prazo dobra se a família provar que pediu a atualização do Cadastro Único e ainda não foi atendida.",
+   "Distribuidoras devem trocar sem custo a titularidade para o morador, inclusive inquilino, sem exigir que pague dívidas do titular anterior.",
+   "Quem foi excluído sem aviso volta ao benefício e recebe de volta, corrigido, o que pagou a mais."
+  ],
+  "hoje": "A lei exige que o beneficiário informe à distribuidora a mudança de endereço, sob pena de perder o desconto, mas não prevê aviso prévio antes da exclusão.",
+  "segundo_o_autor": "Segundo a justificação, inquilinos, famílias em casa cedida e quem mudou de cidade podem perder o desconto por divergência de cadastro, embora continuem com direito. O texto cria aviso, prazo e devolução em caso de exclusão indevida. O autor cita reportagem segundo a qual mais de 274 mil beneficiários no Maranhão precisam atualizar os dados.",
+  "depende_de": "Entra em vigor 30 dias após a publicação; a comprovação de residência por outros meios depende de regulamento.",
+  "gerado_em": "2026-12-08T18:26:07Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

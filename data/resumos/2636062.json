@@ -1,0 +1,49 @@
+{
+ "id": 2636062,
+ "titulo": "Cria regras de segurança e supervisão humana para o uso de inteligência artificial em processos judiciais",
+ "tldr": [
+  "Tribunais que usam inteligência artificial devem filtrar documentos, guardar registros, ter revisão humana de toda sugestão automática e comunicar tentativas de manipulação; o CNJ fiscaliza.",
+  "Tribunais de todos os ramos da Justiça, juízes, servidores, empresas fornecedoras de inteligência artificial e partes dos processos.",
+  "Apresentada na Câmara em 01/07/2026, ainda sem envio às comissões."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T01:56:22Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2636062",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3154796",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 13.709"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "a4ffa946eca09716",
+ "hash_tramitacao": "6c9a140715271bfa",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Tribunais usam sistemas de inteligência artificial para analisar e triar processos eletrônicos. O Conselho Nacional de Justiça (CNJ) é o órgão que controla a administração do Judiciário.",
+  "na_pratica": [
+   "Os tribunais ficam proibidos de proferir decisões automáticas sem revisão humana fundamentada.",
+   "Toda sugestão de inteligência artificial deve ser identificada no processo, com modelo, fornecedor e versão.",
+   "Documentos devem ser verificados para remover textos ocultos antes de entrar nesses sistemas, e suspeitas de manipulação devem ser comunicadas.",
+   "O CNJ pode aplicar advertência, multa ou suspender ferramentas, e quem usa ou supervisiona IA nos tribunais deve ter capacitação semestral."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "",
+  "depende_de": "Os tribunais têm até 12 meses para aplicar os requisitos essenciais; o CNJ edita normas técnicas complementares.",
+  "gerado_em": "2026-12-15T01:56:22Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

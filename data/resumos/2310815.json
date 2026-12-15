@@ -1,0 +1,45 @@
+{
+ "id": 2310815,
+ "titulo": "Cria fundo para garantir pagamento de dívidas trabalhistas não pagas por empresas",
+ "tldr": [
+  "Institui o Fundo de Garantia das Execuções Trabalhistas, abastecido por multas judiciais e administrativas trabalhistas, para pagar de forma subsidiária créditos salariais e indenizatórios de decisões já definitivas da Justiça do Trabalho.",
+  "Trabalhadores com créditos reconhecidos pela Justiça do Trabalho e não pagos pelo empregador; administração pelo Ministério do Trabalho e pela Caixa Econômica Federal.",
+  "Foi devolvida pelo relator sem parecer na Comissão de Trabalho da Câmara em 05/03/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:46:51Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2310815",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2119493",
+ "inteiro_teor": "cortado",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "a543295aee02b8e4",
+ "hash_tramitacao": "8da9af4ad4d9655b",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Emenda Constitucional 45/2004 previu, por lei, um fundo para garantir pagamento de créditos trabalhistas quando o empregador não paga; essa lei ainda não existe. O projeto cria o fundo com multas trabalhistas e dotações orçamentárias.",
+  "na_pratica": [
+   "Trabalhadores com decisão trabalhista definitiva e não paga pelo empregador passam a poder receber antecipadamente pelo fundo, de forma subsidiária.",
+   "O fundo é abastecido por multas judiciais e administrativas trabalhistas, dotações orçamentárias e depósitos recursais, e seus valores ficam impenhoráveis.",
+   "Um Conselho Curador, com representantes de trabalhadores, empregadores, Justiça do Trabalho e governo, passa a definir as regras de aplicação dos recursos.",
+   "Após pagar o trabalhador, o fundo passa a poder cobrar o valor do empregador devedor na Justiça do Trabalho."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, trabalhadores com sentença favorável muitas vezes não recebem porque a empresa encerrou atividades ou ficou insolvente, sobrecarregando a Justiça do Trabalho com execuções sem solução. O autor afirma que criar o fundo previsto na Emenda 45/2004 resolve isso sem onerar empregadores, citando como referência o fundo semelhante existente na Espanha (Fogasa) e um estudo do Ipea sobre o tema.",
+  "depende_de": "O Poder Executivo deve regulamentar a lei em até 180 dias da publicação; o texto não detalha de onde virão as dotações orçamentárias previstas como uma das fontes do fundo.",
+  "gerado_em": "2026-12-08T02:46:50Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

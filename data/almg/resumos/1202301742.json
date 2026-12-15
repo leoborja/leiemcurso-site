@@ -1,0 +1,43 @@
+{
+ "id": 1202301742,
+ "titulo": "Obriga serviços de saúde de Minas a registrar dados no sistema nacional de doenças de notificação obrigatória",
+ "tldr": [
+  "No texto original, serviços de saúde têm de informar casos suspeitos ou a ausência de casos no Sinan, sistema de doenças de notificação obrigatória. Quem fica 4 semanas sem registrar recebe advertência e depois multa.",
+  "Hospitais, clínicas e demais serviços de saúde de Minas Gerais e a Secretaria de Estado de Saúde.",
+  "Em 21/10/2026, a Comissão de Saúde aprovou parecer favorável na forma de um substitutivo (Substitutivo 2). Está pronto para votação em 1º turno no Plenário."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T21:14:38Z",
+ "revisado": false,
+ "url_fonte": "https://www.almg.gov.br/projetos-de-lei/PL/1742/2023",
+ "url_inteiro_teor": "https://www.almg.gov.br/atividade-parlamentar/projetos-de-lei/texto/?tipo=PL&num=1742&ano=2023",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "26a728e62925f6c0",
+ "hash_tramitacao": "bfe5618fe52d58c4",
+ "tentativa": 2,
+ "entenda": {
+  "contexto": "O Sinan é o sistema público de informação em que os serviços de saúde registram casos de doenças e agravos que, por regra, precisam ser comunicados às autoridades de saúde, como surtos.",
+  "na_pratica": [
+   "Todos os prestadores de saúde do estado passam a ter de registrar no Sinan uma ficha por paciente com suspeita de doença de notificação obrigatória.",
+   "As unidades sem nenhum caso suspeito devem preencher um formulário de notificação negativa.",
+   "A unidade que ficar 4 semanas seguidas sem registrar nada é considerada irregular e recebe advertência na primeira vez e depois multa de 100 a 350 Ufemg.",
+   "A Secretaria de Estado de Saúde deve acompanhar os registros todo mês e aplicar as multas."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o Sinan é alimentado pela notificação de doenças de comunicação obrigatória e permite conhecer a situação de saúde de cada região. O autor afirma que o uso constante do sistema ajuda a planejar a saúde, definir prioridades e avaliar resultados das ações.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-04T21:16:59Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

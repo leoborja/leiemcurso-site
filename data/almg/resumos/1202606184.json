@@ -1,0 +1,45 @@
+{
+ "id": 1202606184,
+ "titulo": "Obriga o Estado a compensar municípios mineiros quando reduzir o IPVA",
+ "tldr": [
+  "Quando lei estadual reduzir o IPVA, o Estado repõe aos municípios a perda na parte do imposto que é deles: tudo no primeiro ano e, depois, só a perda que sobrar após o aumento de veículos licenciados.",
+  "Os municípios de Minas Gerais, o Tesouro Estadual e a Secretaria de Estado de Fazenda.",
+  "Apresentado em 14/10/2026 e anexado no mesmo dia ao PL 6.183/2026, que trata de desconto no IPVA; tramita junto com ele."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T02:46:52Z",
+ "revisado": false,
+ "url_fonte": "https://www.almg.gov.br/projetos-de-lei/PL/6184/2026",
+ "url_inteiro_teor": "https://www.almg.gov.br/atividade-parlamentar/projetos-de-lei/texto/?tipo=PL&num=6184&ano=2026",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "0067905e4778810c",
+ "hash_tramitacao": "7c0c9c98524e1161",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O IPVA é o imposto anual sobre veículos, cobrado pelo Estado. Pela Constituição, metade do que é arrecadado com veículos licenciados em cada município pertence à prefeitura.",
+  "na_pratica": [
+   "A Secretaria de Estado de Fazenda deve calcular a perda de cada município todo ano e publicá-la no Portal da Transparência em até 90 dias após o fim do ano.",
+   "O Tesouro Estadual paga a compensação com recursos próprios, nos mesmos prazos dos repasses normais, sem poder reter ou atrasar.",
+   "O Estado também fica proibido de reter repasses de ICMS e IPVA aos municípios quando a dívida do contribuinte for quitada por acordo, compensação ou anistia.",
+   "O dinheiro recuperado de empresas que não cumpriram contrapartidas de benefícios fiscais pode reforçar o caixa da compensação."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, toda redução do IPVA diminui na mesma proporção a receita que pertence às prefeituras, que acabam pagando o custo da política estadual. O autor afirma que o projeto faz o Estado arcar com essa conta, com repasse total no primeiro ano e da perda líquida depois. Ele compara com a redistribuição de ICMS da chamada Lei Robin Hood, de 2009.",
+  "depende_de": "Exige verba específica no orçamento da Secretaria de Fazenda e estimativa de impacto; o Poder Executivo deve regulamentar em 90 dias.",
+  "gerado_em": "2026-12-15T02:46:52Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "id": 2319343,
+ "titulo": "Cria programa para converter créditos de ICMS de exportação em ativos virtuais negociáveis",
+ "tldr": [
+  "Estados ficam autorizados a converter créditos tributários de ICMS ligados à exportação em ativos virtuais, que podem ser negociados entre empresas e usados só para pagar esse imposto.",
+  "Estados, secretarias de fazenda estaduais e empresas exportadoras.",
+  "Aguarda parecer na Comissão de Finanças e Tributação da Câmara; relator designado em 04/04/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:44:35Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2319343",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2155889",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei Complementar nº 87, de 1996"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "6dc5aed137870bbe",
+ "hash_tramitacao": "e9ac5112dec07131",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O ICMS é um imposto estadual sobre circulação de mercadorias e alguns serviços, e empresas acumulam créditos desse imposto nas etapas da cadeia produtiva.",
+  "na_pratica": [
+   "Estados podem converter créditos tributários de ICMS de exportadores em ativos virtuais, depositados em instituição financeira regulada pelo Banco Central.",
+   "Empresas donas desses ativos podem negociá-los com outras empresas, diretamente ou em bolsa de valores, inclusive com deságio.",
+   "Esses ativos só podem ser usados para pagar ICMS, nunca por pessoas físicas, e cada estado pode condicionar seu uso a critérios próprios, como manter empregos.",
+   "O programa depende de regulamentação do Banco Central e do Conselho Nacional de Política Fazendária, e a adesão de cada estado é voluntária."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a economia brasileira perdeu competitividade nas exportações, em parte porque empresas não conseguem recuperar totalmente o ICMS pago em etapas anteriores da produção, o que encarece os produtos. O autor afirma que transformar esses créditos em ativos virtuais negociáveis reduz esse custo e permite condicionar seu uso a investimentos e manutenção de empregos. Ele cita que isso tornaria os produtos brasileiros mais competitivos frente a países como China, Coreia do Sul e Taiwan.",
+  "depende_de": "O texto entra em vigor em 1º de janeiro de 2023 e depende de regulamentação do Banco Central e do Conselho Nacional de Política Fazendária.",
+  "gerado_em": "2026-12-08T03:44:35Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

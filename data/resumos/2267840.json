@@ -1,0 +1,50 @@
+{
+ "id": 2267840,
+ "titulo": "Cria regras especiais de renegociação de dívidas e falência simplificada para micro e pequenas empresas",
+ "tldr": [
+  "Cria um procedimento específico de renegociação extrajudicial, renegociação judicial e falência simplificada para micro e pequenas empresas e equiparados, com regras próprias de prazo, credores e liquidação, distintas da lei geral de recuperação de empresas.",
+  "Microempresas, empresas de pequeno porte, profissionais liberais, produtores rurais e seus credores.",
+  "Pronta para pauta na Comissão de Finanças e Tributação da Câmara dos Deputados desde 07/10/2025, com apensação do PLP 217/2020."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T01:20:27Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2267840",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1954860",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 11.101, de 2005",
+  "Lei Complementar nº 123, de 2006"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "fd6c22e4b2d69f99",
+ "hash_tramitacao": "23a2620ccd25460f",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A lei geral de falências e recuperação de empresas hoje não se aplica a microempresas e pequenas empresas da forma simplificada que este projeto cria; a lei das microempresas trata do tratamento diferenciado dado a elas pelos governos.",
+  "na_pratica": [
+   "Microempresas e pequenas empresas endividadas, dentro de limites de valor definidos em lei, passam a poder usar renegociação extrajudicial, judicial ou liquidação simplificada em vez do processo comum de falência.",
+   "Devedores precisam exercer atividade há mais de 12 meses e não ter obtido recuperação judicial ou procedimento semelhante nos últimos 5 anos para acessar esses procedimentos.",
+   "Planos de renegociação passam a obrigar credores das classes da lei de falências, exceto créditos fiscais, sem necessidade de adesão individual.",
+   "A solicitação de baixa cadastral da empresa deixa de gerar responsabilidade solidária automática dos sócios, caso tenha sido feita liquidação simplificada ou falência regular."
+  ],
+  "hoje": "Hoje a lei de falências não prevê procedimento simplificado específico para micro e pequenas empresas; elas seguem as mesmas regras gerais de recuperação judicial e falência aplicadas a qualquer empresa.",
+  "segundo_o_autor": "",
+  "depende_de": "Entra em vigor 30 dias depois de publicada.",
+  "gerado_em": "2026-12-08T01:20:27Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

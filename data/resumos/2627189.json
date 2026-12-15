@@ -1,0 +1,48 @@
+{
+ "id": 2627189,
+ "titulo": "Cria cadastro nacional de entidades que recebem doações de alimentos e regras para transportá-las",
+ "tldr": [
+  "Entidades receptoras e transportadoras terão de se cadastrar, e a doação deverá ter contrato. Doador de boa-fé não responde por danos; hoje ele só responde civilmente se agir com intenção (dolo), e o projeto inclui também a culpa.",
+  "Empresas e pessoas que doam alimentos, intermediários, entidades receptoras e transportadoras dessas doações.",
+  "Aprovado no Senado, chegou à Câmara para revisão em 21/05/2026. Aguarda despacho do Presidente da Câmara desde 22/05/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "justificacao_senado",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T20:24:51Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2627189",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3135162",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 15.224, de 2025"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "03d315dd321efe21",
+ "hash_tramitacao": "79402119257b0953",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "A Política Nacional de Combate à Perda e ao Desperdício de Alimentos regula a doação de alimentos que sobram de empresas para instituições que os repassam a quem precisa.",
+  "na_pratica": [
+   "Instituições que recebem doações de alimentos e os próprios alimentos passam a ter de estar inscritos em um cadastro nacional.",
+   "Cada doação passa a exigir contrato ou termo de parceria com o tipo, a quantidade, a origem e o destino dos alimentos.",
+   "Transportadoras de alimentos doados precisam de registro em cadastro federal e devem seguir normas sanitárias, e o doador que faz o transporte segue as mesmas exigências.",
+   "Doadores e intermediários de boa-fé não respondem nas áreas civil, administrativa ou penal, e quem cumpre as normas sanitárias é considerado de boa-fé."
+  ],
+  "hoje": "Hoje, o doador e o intermediário só respondem na Justiça civil por danos causados pelos alimentos doados quando agem de propósito.",
+  "segundo_o_autor": "Segundo a justificação, grande parte da população vive na pobreza e passa fome. O autor cita pesquisa da Rede Penssan segundo a qual mais da metade dos lares enfrentou algum nível de insegurança alimentar. Segundo ele, o objetivo é estimular empresas a doar alimentos a entidades sem fins lucrativos. A justificação também fala de dedução do imposto para doações à proteção animal, o que não aparece no texto atual.",
+  "depende_de": "Entra em vigor na data da publicação; os cadastros e as regras de transporte dependem de regulamentação do Poder Executivo federal.",
+  "gerado_em": "2026-12-04T20:28:14Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

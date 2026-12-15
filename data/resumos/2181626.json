@@ -1,0 +1,49 @@
+{
+ "id": 2181626,
+ "titulo": "Limita a taxa de conveniência cobrada na venda de ingressos pela internet",
+ "tldr": [
+  "A taxa cobrada por sites na venda de ingressos pela internet fica limitada a dez por cento do valor do ingresso mais barato do evento e não pode variar entre categorias de um mesmo evento.",
+  "Empresas que vendem ingressos pela internet para shows, eventos esportivos e teatros, e consumidores desses ingressos.",
+  "Aguarda parecer na Comissão de Defesa do Consumidor da Câmara desde 29/10/2026, tramitando junto com outros projetos apensados."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:03:49Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2181626",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1676129",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.078, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "0fd1cdbee0e15053",
+ "hash_tramitacao": "df5d28b6b8509a41",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Sites que vendem ingressos pela internet cobram, além do preço do ingresso, uma taxa extra chamada taxa de conveniência, hoje sem limite definido em lei.",
+  "na_pratica": [
+   "Empresas de venda de ingressos online não podem cobrar taxa de conveniência acima de dez por cento do valor do ingresso mais barato do evento.",
+   "Empresas de venda de ingressos devem informar antecipadamente e de forma separada o valor da taxa cobrada ao consumidor.",
+   "Empresas de venda de ingressos não podem cobrar valores diferentes de taxa de conveniência para categorias diferentes de ingresso do mesmo evento.",
+   "Empresas que descumprirem essas regras ficam sujeitas às sanções previstas no Código de Defesa do Consumidor."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a cobrança de taxa de conveniência é lícita, mas a falta de regulamentação permite cobranças exageradas, que o autor cita chegarem a 20% do preço do ingresso segundo reportagem citada. O autor afirma que a taxa deve ser fixa e limitada, pois hoje ela varia conforme o preço do ingresso sem relação com o serviço prestado. Ele cita que o Procon de Minas Gerais já apontou que essas taxas transferem custos internos das empresas ao consumidor.",
+  "depende_de": "O texto entra em vigor na data de sua publicação, sem exigir regulamentação posterior.",
+  "gerado_em": "2026-12-08T02:03:49Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

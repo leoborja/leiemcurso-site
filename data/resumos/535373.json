@@ -1,0 +1,48 @@
+{
+ "id": 535373,
+ "titulo": "Cria cadastro nacional de servidores públicos demitidos",
+ "tldr": [
+  "Cria o Cadastro Nacional de Servidores Demitidos, com dados de ex-servidores demitidos de qualquer órgão público, para consulta antes de novas nomeações.",
+  "Órgãos públicos federais, estaduais e municipais, autoridades que demitem servidores e candidatos a cargos públicos.",
+  "Aguarda apreciação do Senado (PL 2765/2024) desde o envio em 04/07/2024; a Câmara aprovou substitutivo em 26/06/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T01:14:21Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=535373",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=966561",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.429, de 1992"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "816e649cf71eaab8",
+ "hash_tramitacao": "75a78bafe2d346af",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Lei de Improbidade Administrativa (8.429/1992) pune condutas de agentes públicos. O projeto cria um cadastro federal para registrar demissões de servidores, sob responsabilidade de um órgão a ser definido pelo Poder Executivo.",
+  "na_pratica": [
+   "Um órgão do Poder Executivo federal, a ser definido em regulamento, passa a administrar o Cadastro Nacional de Servidores Demitidos.",
+   "Autoridade responsável pela demissão de um servidor passa a ter de incluir no cadastro a identificação do ex-servidor, o motivo e a data da demissão.",
+   "Autoridade que deixar de registrar a demissão no cadastro, ou que der posse a servidor sem checar sua situação nele, comete ato de improbidade administrativa."
+  ],
+  "hoje": "A Lei de Improbidade Administrativa hoje não prevê cadastro de servidores demitidos nem pune quem deixa de registrar uma demissão.",
+  "segundo_o_autor": "Segundo a justificação, não existe hoje um cadastro que reúna informações de servidores demitidos em todas as esferas de governo, o que dificulta verificar se um candidato a cargo público está apto a assumi-lo. O autor afirma que, mesmo havendo leis que impedem certas pessoas de acessar o serviço público, elas são difíceis de cumprir sem esse cadastro. Ele cita que o Brasil tem mais de 5.500 municípios, o que tornaria inviável a verificação sem uma base concentrada.",
+  "depende_de": "Entra em vigor na data de publicação; o órgão responsável pelo cadastro será definido em regulamento do Poder Executivo.",
+  "gerado_em": "2026-12-08T01:14:21Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

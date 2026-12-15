@@ -1,0 +1,48 @@
+{
+ "id": 2317404,
+ "titulo": "Garante mesma condição de conexão à rede solar para novos painéis de energia do consumidor",
+ "tldr": [
+  "Quem já gera sua própria energia solar ou de outra fonte renovável passa a poder instalar uma nova unidade de geração com as mesmas condições de acesso da primeira, sem as regras de transição mais restritivas.",
+  "Consumidores que participam do sistema de compensação de energia elétrica (microgeração e minigeração distribuída) e distribuidoras de energia.",
+  "Aguarda parecer na Comissão de Minas e Energia da Câmara, com último andamento em 24/03/2026, após parecer pela rejeição aprovado na Comissão de Defesa do Consumidor em 17/09/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:38:37Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2317404",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2145526",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 14.300, de 2022"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "16d3e730692b9fcb",
+ "hash_tramitacao": "e3d9996bfaead75c",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Lei 14.300/2022 criou o Sistema de Compensação de Energia Elétrica, pelo qual consumidores que geram sua própria energia solar ou de outra fonte renovável podem abater o que produzem na conta de luz, com regras de transição que vêm reduzindo esse benefício ao longo do tempo.",
+  "na_pratica": [
+   "Consumidores que já têm uma unidade de geração de energia (como painéis solares) podem instalar uma nova unidade com potência igual ou menor que a primeira.",
+   "Essa nova unidade fica sujeita às mesmas condições de acesso da unidade original, desde que haja viabilidade técnica.",
+   "As regras de transição que reduzem gradualmente o benefício do sistema de compensação não se aplicam a essa nova unidade."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a lei de 2022 deu segurança jurídica ao sistema de compensação de energia, mas o autor afirma que é preciso ampliar seu alcance para atrair mais investimento privado em energia renovável. Ele argumenta que garantir as mesmas condições de acesso para novas unidades reduz o risco para quem investe, considerando os valores altos e o tempo longo de retorno desses projetos, e cita a redução da capacidade dos reservatórios hidrelétricos como motivo para diversificar a matriz energética.",
+  "depende_de": "O texto diz que entra em vigor na data de publicação e condiciona o benefício à existência de viabilidade técnica para a nova unidade.",
+  "gerado_em": "2026-12-08T02:38:37Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

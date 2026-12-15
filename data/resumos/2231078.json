@@ -1,0 +1,49 @@
+{
+ "id": 2231078,
+ "titulo": "Permite registrar em cartório a transferência de imóveis entre concessionárias de energia elétrica",
+ "tldr": [
+  "Inclui na Lei de Registros Públicos o registro da transferência direta de imóveis ligados a serviços de energia elétrica entre concessionárias, e permite deduzir tributos pagos nessa transferência de valores devidos a estados e municípios.",
+  "Concessionárias de geração, transmissão e distribuição de energia elétrica, e cartórios de registro de imóveis.",
+  "Aprovada pela Câmara em 11/11/2025 e enviada ao Senado em 17/11/2025; aguarda apreciação lá, com último andamento em 27/05/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T01:05:58Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2231078",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1840025",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 12.783, de 2013",
+  "Lei nº 6.015, de 1973",
+  "Lei nº 8.001, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "89d53de296dbd724",
+ "hash_tramitacao": "f05bf946321c60e8",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Em leilões de energia sem reversão prévia de bens à União, concessionárias precisam transferir diretamente entre si imóveis ligados ao serviço, mas a lei de registros não previa esse tipo de registro.",
+  "na_pratica": [
+   "Concessionárias de energia podem registrar em cartório a transferência direta de imóveis vinculados ao serviço, sem passar pela reversão prévia dos bens à União.",
+   "Concessionárias podem deduzir o valor de tributos pagos nessa transferência da compensação financeira que repassam a estados e municípios."
+  ],
+  "hoje": "Hoje a Lei de Registros Públicos não prevê o registro desse tipo de transferência de imóveis entre concessionárias de energia elétrica.",
+  "segundo_o_autor": "Segundo a justificação, leilões da ANEEL sem reversão prévia de bens geraram transferência direta de imóveis entre concessionárias, mas a lei de registros não previa esse registro. O autor afirma que isso dificulta o cumprimento de obrigações contratuais e impede a cobrança de ITBI pelos municípios. Ele cita que o tema já está em discussão em processo da ANEEL com concessionárias e municípios envolvidos.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-08T01:05:58Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "id": 2334004,
+ "titulo": "Cria cadastro obrigatório do contador responsável por cada empresa na Receita Federal",
+ "tldr": [
+  "Obriga toda pessoa jurídica, exceto MEI, a informar à Receita Federal o nome do contador ou empresa contábil responsável pelas suas obrigações fiscais.",
+  "Empresas privadas de qualquer porte, exceto microempreendedores individuais, e profissionais ou empresas de contabilidade que as atendem.",
+  "Parecer aprovado com substitutivo na Comissão de Indústria, Comércio e Serviços; aguarda designação de relator na Comissão de Finanças e Tributação, último andamento em 03/05/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T04:54:17Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2334004",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2203039",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "b1d90f905dd82f14",
+ "hash_tramitacao": "49ab6eb741d17092",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Receita Federal mantém o cadastro das empresas (CNPJ), mas hoje não exige que elas informem qual contador é responsável técnico por suas obrigações contábeis.",
+  "na_pratica": [
+   "Toda pessoa jurídica de direito privado, exceto MEI, deve informar à Receita Federal o contador ou empresa contábil responsável.",
+   "O cadastro deve incluir CPF ou CNPJ do responsável, número de registro no Conselho Regional de Contabilidade e dados de contato.",
+   "O cadastro é feito de forma eletrônica, por autodeclaração, podendo ser alterado ou excluído pelo próprio responsável.",
+   "Empresas e profissionais têm prazo de pelo menos 90 dias após a disponibilização do sistema para prestar as informações, sem multa nesse período."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o autor afirma que a Receita Federal hoje pode receber informações fiscais de pessoas sem habilitação profissional, o que prejudica a fiscalização e a arrecadação. Ele defende que o cadastro do responsável técnico dá mais confiabilidade aos dados recebidos pelo fisco. O autor cita que o Brasil conta com mais de 80 mil organizações contábeis que assessoram as empresas do país.",
+  "depende_de": "A Receita Federal tem prazo de 90 dias após a publicação para estruturar seus sistemas e iniciar a divulgação da nova obrigação.",
+  "gerado_em": "2026-12-08T04:54:17Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

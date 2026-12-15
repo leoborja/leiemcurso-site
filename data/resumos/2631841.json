@@ -1,0 +1,47 @@
+{
+ "id": 2631841,
+ "titulo": "Cria regras nacionais para reduzir a burocracia e digitalizar processos públicos ligados a empresas",
+ "tldr": [
+  "Prevê aprovação automática quando o governo perde o prazo para decidir, proíbe exigir documento já existente em bases públicas e limita exigências extras de estados e municípios para atividades de baixo risco.",
+  "Empresas, empreendedores e órgãos públicos da União, dos estados, do Distrito Federal e dos municípios.",
+  "Aguarda a escolha de relator na Comissão de Administração e Serviço Público da Câmara desde 20/08/2026. Também passará pelas comissões de Desenvolvimento Econômico e Constituição e Justiça."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T20:15:25Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2631841",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3145385",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.874, de 2019"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "4b37b54fe5808ecb",
+ "hash_tramitacao": "ec1b3f4bd14e059b",
+ "tentativa": 2,
+ "entenda": {
+  "contexto": "A Lei da Liberdade Econômica, de 2019, lista direitos de pessoas e empresas que exercem atividade econômica, como abrir negócio de baixo risco sem autorização prévia do governo, e proíbe abusos dos órgãos públicos ao criar regras.",
+  "na_pratica": [
+   "Pessoas e empresas passam a ter direito a resposta do governo totalmente digital e a não reapresentar documento que já esteja em base de dados pública.",
+   "Quando o órgão não decidir em prazo razoável, o pedido passa a ser considerado aprovado automaticamente, na forma do regulamento.",
+   "Estados, Distrito Federal e municípios só podem fazer exigências além do padrão nacional para atividades de baixo risco se demonstrarem tecnicamente um risco concreto.",
+   "Normas com impacto econômico devem ser revisadas a cada 5 anos no máximo, e a falta de análise prévia de impacto pode anular o ato."
+  ],
+  "hoje": "Hoje a lei já garante presunção de boa-fé e dispensa de autorização para atividades de baixo risco, mas não prevê o direito a resposta totalmente digital nem a aprovação automática quando o órgão não responde.",
+  "segundo_o_autor": "Segundo a justificação, o país ainda tem muita burocracia, regras espalhadas e excesso de documentos, o que encarece a atividade das empresas e afasta investimentos. O autor afirma que o projeto atualiza a Lei da Liberdade Econômica com processos digitais, integração de bases de dados do governo, revisão periódica de normas e ambientes de teste para inovação. Segundo ele, o texto também dá segurança aos servidores que decidem com base técnica e ajuda a reduzir o chamado custo Brasil.",
+  "depende_de": "Entra em vigor na publicação; vários pontos, como a aprovação automática e o ambiente de teste para inovação, dependem de regulamento do Poder Executivo.",
+  "gerado_em": "2026-12-04T20:18:24Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

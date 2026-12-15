@@ -1,0 +1,49 @@
+{
+ "id": 399304,
+ "titulo": "Muda regras de retirada de órgãos e cria incentivos e punições na doação",
+ "tldr": [
+  "Hoje a retirada de órgãos depende de autorização de parente. O texto troca isso por declaração de não-doador em até uma hora após desligar os aparelhos, cria cova gratuita e multa por inutilizar órgãos doados.",
+  "Famílias de pacientes em morte encefálica, estabelecimentos de saúde, equipes de remoção de órgãos e o Poder Público.",
+  "Tramita em conjunto com outros projetos sobre doação de órgãos no Plenário da Câmara dos Deputados; teve regime de urgência aprovado em 13/11/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T01:46:20Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=399304",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=575015",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.434, de 1997"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "f8faf2280ab74a8b",
+ "hash_tramitacao": "9cd448538678c999",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Lei dos Transplantes regula a retirada de órgãos de pessoas falecidas e hoje exige autorização da família para a doação; o Poder Público mantém equipes que cuidam da identificação e retirada de órgãos para transplante.",
+  "na_pratica": [
+   "A família do paciente em morte encefálica deve apresentar declaração de não-doador em até uma hora após o desligamento dos aparelhos, ou a retirada dos órgãos é feita.",
+   "O Poder Público passa a oferecer gratuitamente uma cova à família do doador para o enterro.",
+   "O Poder Público deve criar e manter equipes especializadas na busca ativa de órgãos, remunerando os profissionais, e fica proibido a particulares prestar esse serviço.",
+   "Quem inutilizar órgãos doados por negligência, imperícia ou imprudência paga multa, maior se o responsável for o estabelecimento de saúde."
+  ],
+  "hoje": "Hoje a retirada de órgãos de pessoa falecida depende da autorização do cônjuge ou de parente até o segundo grau, firmada por escrito diante de duas testemunhas.",
+  "segundo_o_autor": "Segundo a justificação, a média de doadores de órgãos por milhão de habitantes caiu por três anos seguidos no Brasil, chegando a 5,4 em 2007, enquanto o autor cita que o Uruguai chegou a 25,2 e a Espanha a 33,8. O autor afirma que o processo atual é burocrático, e propõe que a família do não-doador precise agir para impedir a retirada, além de cova gratuita como incentivo e equipes públicas exclusivas para evitar o tráfico de órgãos.",
+  "depende_de": "O texto entra em vigor na data de publicação; não indica a fonte dos recursos para a cova gratuita nem para a remuneração das equipes.",
+  "gerado_em": "2026-12-08T01:46:19Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

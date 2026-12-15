@@ -1,0 +1,49 @@
+{
+ "id": 2201533,
+ "titulo": "Cria fundo para emergências de desastres de mineração custeado por aumento na CFEM",
+ "tldr": [
+  "Cria o FAEDEM, fundo para cobrir gastos públicos em desastres de mineração, e aumenta a alíquota da CFEM (compensação paga por mineradoras) em 0,5% para ferro e 0,2% para outros minerais, destinando esse valor ao fundo.",
+  "Empresas de mineração, municípios e estados atingidos por desastres minerários, e órgãos de defesa civil.",
+  "Pronta para pauta na Comissão de Finanças e Tributação da Câmara; em 18/11/2025 a comissão retirou de pauta a votação do parecer."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:10:59Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2201533",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1744726",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.001, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "1edf74d9732130d2",
+ "hash_tramitacao": "dc5e26d70af28ebd",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A CFEM é um valor pago por empresas de mineração e dividido hoje entre estados, municípios e órgãos federais. O projeto cria um fundo separado, abastecido por um acréscimo nessa compensação, para pagar ações emergenciais em desastres causados por mineração.",
+  "na_pratica": [
+   "Mineradoras de ferro pagam CFEM com alíquota 0,5 ponto percentual maior, e as demais substâncias minerais com 0,2 ponto maior.",
+   "Esse valor extra vai inteiro para o novo fundo FAEDEM, sem entrar na partilha atual entre estados e municípios.",
+   "O FAEDEM paga ações de defesa civil, itens de primeira necessidade, moradia e mobilidade de atingidos por desastre minerário.",
+   "A empresa responsável pelo desastre deve devolver ao fundo os custos das ações emergenciais pagas em seu nome."
+  ],
+  "hoje": "Hoje as alíquotas da CFEM vão de 1% a 3,5% conforme o mineral, e toda a receita é dividida entre estados, municípios, a entidade reguladora e outros órgãos federais, sem fundo de emergência.",
+  "segundo_o_autor": "Segundo a justificação, audiências sobre o rompimento de barragem em Brumadinho mostraram a falta de um fundo para ações emergenciais em desastres de mineração. O autor afirma que o aumento da CFEM em 0,5% para ferro e 0,2% para outros minerais cria recurso disponível rapidamente, sem afetar as parcelas hoje destinadas a estados e municípios. Ele cita que a proposta passou por consulta pública antes de ser apresentada.",
+  "depende_de": "A composição e o funcionamento do comitê gestor do fundo serão definidos em regulamento; a lei entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-08T03:10:59Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

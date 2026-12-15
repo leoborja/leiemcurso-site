@@ -1,0 +1,46 @@
+{
+ "id": 2632300,
+ "titulo": "Cria crédito para taxistas, motoristas de aplicativo e de transporte escolar comprarem veículos novos",
+ "tldr": [
+  "A União pode destinar até R$ 30.000.000.000,00 a empréstimos para compra de veículos novos, limitados a 1 por beneficiário. O fundo FIIS e garantias do FGO também podem cobrir esses empréstimos.",
+  "Taxistas e suas cooperativas, motoristas de aplicativo, profissionais de transporte escolar, bancos públicos, montadoras e plataformas digitais.",
+  "Virou a Lei 15.503, de 14/09/2026, depois de aprovada no Plenário da Câmara em 31/08/2026 e no Senado em 01/09/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-14T22:36:29Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2632300",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3157741",
+ "inteiro_teor": "cortado",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/L15503.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "3e863299f630cfcc",
+ "hash_tramitacao": "efbb22ab33b54ec4",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O FIIS é um fundo federal que financia infraestrutura social, com BNDES, Banco do Brasil e Caixa como agentes. O FGO é um fundo que garante empréstimos, cobrindo parte do prejuízo se o tomador não pagar.",
+  "na_pratica": [
+   "O Ministério do Desenvolvimento, Indústria, Comércio e Serviços habilita montadoras e publica a lista de modelos que podem ser financiados.",
+   "Motoristas de aplicativo só têm acesso ao crédito se a plataforma em que trabalham for habilitada pelo ministério.",
+   "Ao pedir o crédito pela internet, o motorista autoriza o envio de seus dados pela plataforma ou pela Receita Federal para checar se tem direito.",
+   "BNDES, Banco do Brasil e Caixa devem publicar na internet dados das operações, como valores, taxas, inadimplência e perfil dos beneficiários."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "",
+  "depende_de": "O dinheiro depende de disponibilidade no orçamento; os critérios dependem de atos dos ministérios e do comitê gestor do FIIS.",
+  "gerado_em": "2026-12-14T22:36:29Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

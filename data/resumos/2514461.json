@@ -1,0 +1,43 @@
+{
+ "id": 2514461,
+ "titulo": "Obriga manter dados de veículos no Renavam por 5 anos após baixa",
+ "tldr": [
+  "Cria regra que obriga a administração pública federal a guardar por pelo menos cinco anos informações como chassi, dados do proprietário, histórico e motivo da baixa, mesmo após a baixa definitiva do registro do veículo no Renavam.",
+  "Órgãos federais de trânsito (como a Senatran) e proprietários ou ex-proprietários de veículos com registro baixado.",
+  "Pronta para pauta na Comissão de Viação e Transportes da Câmara; parecer do relator pela aprovação com substitutivo apresentado em 25/11/2026, com prazo de emendas ao substitutivo aberto em 26/11/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-05T00:30:45Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2514461",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2914808",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "fe6ddcadffc36371",
+ "hash_tramitacao": "8668174b4730d818",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "O RENAVAM é o cadastro público federal que reúne os dados de registro de cada veículo automotor no Brasil, administrado pelos órgãos de trânsito.",
+  "na_pratica": [
+   "A administração pública federal passa a manter, por pelo menos cinco anos após a baixa definitiva do veículo, dados como chassi, dados do antigo proprietário e placa anterior.",
+   "Esses dados também incluem histórico de registro, licenciamento, sinistros, vistorias, data e motivo da baixa do veículo.",
+   "A SENATRAN pode ampliar esse prazo de cinco anos por regulamento, com base em critérios técnicos ou demandas administrativas ou judiciais.",
+   "A SENATRAN deve regulamentar a lei no prazo de noventa dias contados de sua publicação."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, hoje não há previsão clara e uniforme na lei sobre manter esses dados após a baixa do veículo, o que dificulta a rastreabilidade do histórico veicular e a prevenção de fraudes como clonagem e remarcação de chassi. O autor cita que países como Alemanha, Estados Unidos e Canadá mantêm bancos de dados veiculares por prazos superiores a dez anos, e cita que mais de 400 mil veículos são baixados por ano no Brasil, usados em litígios judiciais e investigações criminais. Ele argumenta que o impacto orçamentário é baixo, pois os sistemas da SENATRAN já operam com banco de dados estruturado.",
+  "depende_de": "O texto diz que a SENATRAN deve regulamentar a lei no prazo de noventa dias contados da publicação, e que o prazo de cinco anos pode ser ampliado por regulamento.",
+  "gerado_em": "2026-12-05T00:38:26Z",
+  "versao": "2026-12-04.3",
+  "modelo": "sonnet"
+ }
+}

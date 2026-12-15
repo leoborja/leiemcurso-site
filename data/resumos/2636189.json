@@ -1,0 +1,48 @@
+{
+ "id": 2636189,
+ "titulo": "Proíbe o governo de se apropriar de dinheiro esquecido em bancos e cria devolução automática ao dono",
+ "tldr": [
+  "Dinheiro esquecido em bancos e no FGTS segue sendo do titular sem prazo. O Banco Central identifica os donos pelo CPF ou CNPJ e o valor é enviado por Pix. Quem perdeu valores ao Tesouro pode pedir de volta, corrigidos.",
+  "Pessoas e empresas com valores esquecidos em instituições financeiras, trabalhadores com FGTS, o Banco Central e os bancos.",
+  "Tramita em conjunto com o PL 3654/2024 na Comissão de Finanças e Tributação da Câmara. Último andamento em 03/11/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T19:56:08Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2636189",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3154984",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 14.973, de 2024",
+  "Lei nº 8.036, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "cabe8e4c02708191",
+ "hash_tramitacao": "c26bd5b23e1fc186",
+ "tentativa": 2,
+ "entenda": {
+  "contexto": "O Sistema de Valores a Receber, do Banco Central, mostra dinheiro esquecido em bancos, como saldos de contas encerradas e tarifas cobradas a mais. Uma lei de 2024 permitiu que valores não reclamados passassem para a União.",
+  "na_pratica": [
+   "O dinheiro esquecido em bancos, consórcios, cooperativas, corretoras e no FGTS não poderá mais ser tomado pelo governo ou por fundos por falta de movimentação ou pela passagem do tempo.",
+   "O Banco Central deve identificar os donos pelo CPF ou CNPJ, pelo menos a cada três meses, e o banco deve transferir o valor por Pix ou TED, sem pedido do titular.",
+   "Quem já perdeu valores para o Tesouro pode pedir a devolução a qualquer tempo, corrigida pelo IPCA, e falta de orçamento não justifica atraso.",
+   "Bancos que descumprirem devem devolver na hora, com correção pelo IPCA e juros de 1% ao mês, além de sanções administrativas."
+  ],
+  "hoje": "Pela lei de 2024, valores não reclamados em até 30 dias passaram à União; no FGTS, saldos de contas sem depósitos por mais de cinco anos vão para o fundo, com direito do trabalhador de reclamar depois.",
+  "segundo_o_autor": "Segundo a justificação, desde 1954 depósitos esquecidos podiam ir para o Tesouro, e a lei de 2024 reduziu o prazo para trinta dias; a Medida Provisória 1.355 de 2026 mudou o destino para um fundo, mas manteve a apropriação. O autor afirma que o dinheiro continua do dono e que o Estado deve devolvê-lo ativamente pelo CPF e pelo Pix. Ele diz que a devolução não é gasto novo, porque o Tesouro restitui o que nunca foi seu, e cita decisões do Superior Tribunal de Justiça nesse sentido.",
+  "depende_de": "Entra em vigor na data de publicação; as devoluções já apropriadas devem ser incluídas nos orçamentos anuais seguintes.",
+  "gerado_em": "2026-12-04T19:59:10Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

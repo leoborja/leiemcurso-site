@@ -1,0 +1,45 @@
+{
+ "id": 2439035,
+ "titulo": "Permite pedir acesso a dados de celulares de ocupantes de aeronave desaparecida para buscas",
+ "tldr": [
+  "Hoje só a polícia ou o Ministério Público pedem ao juiz a interceptação telefônica. A autoridade aeronáutica poderá provocá-los a pedir isso para celulares de ocupantes de aeronave em emergência e receber os dados.",
+  "Ocupantes de aeronaves em emergência, a autoridade aeronáutica, polícias, Ministério Público e juízes.",
+  "Aprovado nas comissões da Câmara, com redação final aprovada em 03/03/2026, foi enviado ao Senado em 18/03/2026, onde aguarda análise."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T20:35:07Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2439035",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2434183",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 9.296, de 1996"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "1b4175088491a60d",
+ "hash_tramitacao": "1966cbc45c506f7e",
+ "tentativa": 2,
+ "entenda": {
+  "contexto": "Grampear telefones exige ordem judicial e só é permitido em investigação criminal. Hoje quem pode pedir ao juiz são a polícia e o Ministério Público.",
+  "na_pratica": [
+   "A autoridade aeronáutica poderá pedir à polícia ou ao Ministério Público da cidade das buscas que solicitem ao juiz acesso aos celulares dos ocupantes de aeronave em emergência.",
+   "As informações obtidas serão repassadas à autoridade aeronáutica para uso na busca e no salvamento e na investigação do acidente."
+  ],
+  "hoje": "Só a polícia, na investigação criminal, e o Ministério Público, na investigação e no processo penal, podem pedir ao juiz a interceptação telefônica.",
+  "segundo_o_autor": "Segundo a justificação, as buscas por aeronaves desaparecidas demoram e custam caro, sobretudo no caso de aviões menores sem transmissor de localização. O autor afirma que saber a última antena a que o celular de um ocupante se conectou ajuda a reduzir a área de busca. Ele cita um helicóptero encontrado em Paraibuna depois de 12 dias de buscas, quando os dados dos celulares foram obtidos com ordem judicial.",
+  "depende_de": "Entra em vigor na data da publicação; a interceptação continua dependendo de ordem do juiz.",
+  "gerado_em": "2026-12-04T20:37:52Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

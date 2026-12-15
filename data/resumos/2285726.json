@@ -1,0 +1,47 @@
+{
+ "id": 2285726,
+ "titulo": "Cria imposto extra temporário sobre lucro de grandes empresas na pandemia",
+ "tldr": [
+  "Cria, até 31 de dezembro de 2026, um adicional de 10% de imposto de renda sobre a parcela do lucro das empresas que superar R$ 2 milhões por mês de apuração, limitado ao aumento de lucro em relação a 2019.",
+  "Empresas de grande porte com lucro real acima do limite mensal estabelecido.",
+  "Foi recebido pela Comissão de Finanças e Tributação da Câmara em 13/04/2026, após parecer pela rejeição aprovado na Comissão de Desenvolvimento Econômico em 08/04/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:38:37Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2285726",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2022830",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.249, de 1995"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "80f649ca4e0a0e70",
+ "hash_tramitacao": "2a1cd76b85f4f45b",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O imposto de renda da pessoa jurídica já tem hoje um adicional de 10% sobre o lucro real que superar R$ 20 mil por mês de apuração, cobrado sem prejuízo da alíquota básica de 15%.",
+  "na_pratica": [
+   "Empresas cujo lucro real mensal superar R$ 2 milhões pagam adicional de 10% de imposto de renda sobre a parcela excedente, até 31 de dezembro de 2026.",
+   "Esse adicional só incide sobre a diferença positiva entre o lucro operacional do ano e o lucro operacional apurado em 2019, limitando o valor tributado ao aumento de lucro no período."
+  ],
+  "hoje": "Hoje a lei já prevê adicional de 10% de imposto de renda sobre a parcela do lucro que superar R$ 20 mil multiplicado pelo número de meses de apuração, sem limite ligado ao lucro de 2019.",
+  "segundo_o_autor": "Segundo a justificação, a pandemia agravou a desigualdade porque, enquanto a maioria da população enfrentava desemprego e um auxílio emergencial baixo, alguns setores aumentaram seus lucros sem contrapartida. A autora cita relatório do Fundo Monetário Internacional que sugere aos países taxar temporariamente lucros excessivos obtidos durante a crise para compensar o aumento de gastos públicos.",
+  "depende_de": "O texto entra em vigor na data de publicação e vale até 31 de dezembro de 2026.",
+  "gerado_em": "2026-12-08T02:38:37Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

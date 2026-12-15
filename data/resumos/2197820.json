@@ -1,0 +1,50 @@
+{
+ "id": 2197820,
+ "titulo": "Exclui trocas de produtos entre lojas da mesma franquia do cálculo do PIS e da COFINS",
+ "tldr": [
+  "Quando um cliente troca um produto em outra loja da mesma rede de franquias, a entrada da mercadoria deixa de entrar na base de cálculo do PIS e da COFINS, nas mesmas condições hoje aplicadas a devoluções de venda.",
+  "Empresas franqueadas que fazem parte da mesma rede e aceitam trocas em unidades diferentes daquela da compra original.",
+  "Aguarda designação de relator na Comissão de Finanças e Tributação da Câmara desde 19/12/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T04:13:21Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2197820",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1731666",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.718",
+  "Lei nº 10.637, de 2002",
+  "Lei nº 10.833"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "a3f5283aa8bcd5e2",
+ "hash_tramitacao": "ae74b4dd6f97c824",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O PIS/Pasep e a COFINS são contribuições federais cobradas sobre a receita das empresas. Hoje, a troca de produto na mesma loja da compra conta como devolução e não entra nessa receita tributada; a troca em outra loja da mesma rede gera nova cobrança.",
+  "na_pratica": [
+   "Empresas de redes franqueadas deixam de pagar PIS e COFINS sobre a entrada do produto trocado em loja diferente da compra.",
+   "A Receita Federal do Brasil define os requisitos que a franqueada deve cumprir para ter direito a essa exclusão.",
+   "O benefício vale tanto para quem apura PIS e COFINS pelo sistema de créditos quanto para quem está no sistema sem créditos."
+  ],
+  "hoje": "Hoje, a troca de produto na mesma loja da compra é tratada como devolução e não entra na base de cálculo do PIS e da COFINS; a troca em loja diferente da rede gera nova cobrança.",
+  "segundo_o_autor": "Segundo a justificação, franquias oferecem a vantagem de o cliente trocar o produto em qualquer loja da rede, mas essa prática sofre tributação em duplicidade, pois incide PIS e COFINS na venda original e de novo na troca em loja diferente. O autor afirma que equiparar essa troca ao regime de devolução resolve a dupla cobrança. Ele destaca que o creditamento deve seguir requisitos da Receita Federal para evitar distorções no planejamento tributário.",
+  "depende_de": "O texto entra em vigor na data de publicação; a exclusão da base de cálculo depende de requisitos a serem definidos pela Receita Federal do Brasil.",
+  "gerado_em": "2026-12-08T04:13:21Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

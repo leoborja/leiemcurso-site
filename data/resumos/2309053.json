@@ -1,0 +1,46 @@
+{
+ "id": 2309053,
+ "titulo": "Muda regras de garantias de empréstimos e permite cobrar dívidas e tomar bens sem passar pela Justiça",
+ "tldr": [
+  "Credores podem cobrar dívidas garantidas por hipoteca e retomar bens dados em garantia por meio de cartórios, sem processo judicial. A lei cria a figura do agente de garantia e muda a lei dos protestos.",
+  "Bancos e outros credores, pessoas e empresas que dão imóveis ou bens em garantia, cartórios e empresas que emitem títulos de dívida.",
+  "Virou a Lei 14.711 em 30/10/2023, com vetos parciais. O Congresso derrubou vetos e a parte vetada foi promulgada; a Câmara foi informada em 06/02/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T00:16:27Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2309053",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2112509",
+ "inteiro_teor": "cortado",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/L14711.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "d7e940ca760b4276",
+ "hash_tramitacao": "cdf6dcf0a36a649b",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Na alienação fiduciária, o imóvel comprado a prazo fica em nome do credor até a dívida ser quitada. Na hipoteca, o bem continua com o devedor, mas pode ser vendido para pagar a dívida.",
+  "na_pratica": [
+   "O dono de um imóvel pode dá-lo em garantia de uma segunda dívida antes de quitar a primeira.",
+   "O credor que atrasar mais de 30 dias para entregar o termo de quitação paga multa de 0,5% ao mês sobre o valor do contrato.",
+   "O devedor atrasado é chamado pelo cartório de registro de imóveis e tem 15 dias para pagar. Se não pagar, o imóvel passa para o credor e vai a leilão.",
+   "Os cartórios de protesto podem propor acordos entre credor e devedor antes e depois de a dívida ser protestada."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "",
+  "depende_de": "A maior parte vale desde a publicação. Alguns procedimentos dependem de regulamento ou do Conselho Nacional de Justiça.",
+  "gerado_em": "2026-12-15T00:16:27Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

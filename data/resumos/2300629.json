@@ -1,0 +1,47 @@
+{
+ "id": 2300629,
+ "titulo": "Impede a emissão do documento eletrônico de transporte de cargas quando o frete pagar menos que o piso mínimo",
+ "tldr": [
+  "O sistema de registro de fretes de transporte de cargas passa a bloquear a emissão do documento obrigatório da operação sempre que o valor pago ficar abaixo do piso mínimo definido para o setor.",
+  "Transportadores autônomos de cargas, embarcadores, transportadoras e a Agência Nacional de Transportes Terrestres.",
+  "Aguarda parecer na Comissão de Viação e Transportes da Câmara desde 25/11/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T01:56:12Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2300629",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2081075",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.703"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "0d442ee21bd72075",
+ "hash_tramitacao": "b50ba650e591dade",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Desde 2018 existe um documento eletrônico obrigatório para operações de transporte de cargas por rodovia, hoje chamado CIOT, que registra dados do frete e deve respeitar um piso mínimo de preço definido pela Agência Nacional de Transportes Terrestres.",
+  "na_pratica": [
+   "O sistema de emissão do documento eletrônico de transporte passa a impedir a emissão quando o valor do frete for menor que o piso mínimo definido pela Agência Nacional de Transportes Terrestres.",
+   "O documento eletrônico deve detalhar o valor do frete devido ao contratado e ao subcontratado, destacando o piso mínimo aplicável à operação."
+  ],
+  "hoje": "Hoje a lei já prevê que a Agência Nacional de Transportes Terrestres deve suspender a emissão do documento em desacordo com o piso mínimo, por regulamentação, mas não transforma isso em impedimento automático na própria lei.",
+  "segundo_o_autor": "Segundo a justificação, boa parte dos embarcadores e transportadoras não cumpre o piso mínimo de frete, e a fiscalização diária é inviável dado o tamanho do país. O autor afirma que impedir diretamente a emissão do documento quando o piso não é respeitado garante que o transportador autônomo receba ao menos seu custo de operação. Ele cita um estudo da ESALQ-USP segundo o qual os preços de referência refletem apenas o custo do transportador, sem margem de lucro.",
+  "depende_de": "O texto entra em vigor na data de publicação, sem outras condições previstas.",
+  "gerado_em": "2026-12-08T01:56:12Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

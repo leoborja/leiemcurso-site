@@ -1,0 +1,45 @@
+{
+ "id": 2265812,
+ "titulo": "Cria aplicativo federal para enviar pedidos de emergência à polícia e aos bombeiros",
+ "tldr": [
+  "O governo federal passaria a criar um aplicativo e site para o cidadão registrar boletim de ocorrência e enviar alertas de emergência a órgãos de segurança pública, que também poderiam enviar alertas aos usuários.",
+  "Órgãos de segurança pública federais, Estados e Distrito Federal (em parceria) e cidadãos em geral.",
+  "Recebida pela Comissão de Finanças e Tributação da Câmara em 18/09/2025, após parecer pela aprovação na Comissão de Segurança Pública aprovado em 16/09/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:19:40Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2265812",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1945459",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "1b0c2ffc154823a2",
+ "hash_tramitacao": "f68a691a7c508930",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "",
+  "na_pratica": [
+   "O Poder Público federal passa a ter de criar aplicativo e site para o cidadão enviar demandas a órgãos de segurança pública em emergências.",
+   "O aplicativo deve permitir registrar boletim de ocorrência eletrônico e enviar alertas de emergência.",
+   "Órgãos de segurança pública passam a poder enviar alertas aos usuários sobre emergências.",
+   "As soluções criadas para cumprir a lei devem ser disponibilizadas em plataforma pública de software livre."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a telefonia fixa está em declínio enquanto o acesso à internet móvel cresce no país, mas a segurança pública ainda depende quase exclusivamente do atendimento por telefone, como os números 190 e 193. A autora afirma que um aplicativo modernizaria esse acesso e poderia ser usado por todas as forças de segurança do país.",
+  "depende_de": "O texto entra em vigor na data de publicação; permite parceria com Estados e Distrito Federal para o desenvolvimento do aplicativo, mas não indica a fonte dos recursos.",
+  "gerado_em": "2026-12-08T03:19:40Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

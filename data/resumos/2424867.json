@@ -1,0 +1,47 @@
+{
+ "id": 2424867,
+ "titulo": "Cria cadastro nacional na internet com dados de presos, condenados e foragidos",
+ "tldr": [
+  "O Ministério da Justiça cria um site, com acesso pelo Gov.br, para consultar foto, nome, crimes, situação e local de presos e foragidos. Divulgar os dados consultados pode ser crime.",
+  "Presos, condenados, procurados e foragidos, cidadãos que fizerem consultas, o Ministério da Justiça e os estados e o DF.",
+  "Aprovado nas comissões da Câmara, com redação final aprovada em 04/11/2026; enviado ao Senado em 16/11/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T19:26:09Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2424867",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2403543",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Decreto-Lei nº 2.848, de 1940"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "0b6ed001ab651d32",
+ "hash_tramitacao": "8c9a0dce3717761c",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "",
+  "na_pratica": [
+   "O Ministério da Justiça e Segurança Pública passa a ter de manter um site em que qualquer pessoa com login no Gov.br pode consultar dados de presos, condenados, procurados e foragidos.",
+   "A consulta pode ser feita por nome, CPF ou RG e mostra foto, endereço, crimes, condenações, saídas temporárias, fim da pena e a localização atual da pessoa.",
+   "Os estados e o Distrito Federal devem firmar convênio com o ministério para fornecer esses dados.",
+   "Quem divulgar a terceiros os dados consultados pode responder por crimes previstos no Código Penal, na Lei Geral de Proteção de Dados e em outras leis."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, as vítimas de crimes têm direito de saber onde está quem as agrediu e quando ele será solto. O autor afirma que o cadastro permite que as vítimas se protejam e que os órgãos de segurança tenham mais uma ferramenta de investigação e prevenção. Ele diz que o objetivo não é a divulgação em redes sociais, e sim permitir, por exemplo, que um morador saiba quem é seu vizinho.",
+  "depende_de": "O Poder Executivo deve regulamentar por decreto a segurança dos dados, e os estados precisam firmar convênios; o texto não indica a fonte dos recursos.",
+  "gerado_em": "2026-12-04T19:29:40Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

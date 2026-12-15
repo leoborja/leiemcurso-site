@@ -1,0 +1,47 @@
+{
+ "id": 2395783,
+ "titulo": "Permite desconto automático mensal da pensão alimentícia na conta bancária de quem deve",
+ "tldr": [
+  "Quem recebe pensão pode pedir ao juiz que o banco transfira o valor todo mês. Se faltar saldo, outros bens financeiros do devedor ficam bloqueados até o valor atrasado.",
+  "Quem recebe e quem paga pensão alimentícia, bancos, o Conselho Nacional de Justiça e a Justiça.",
+  "Virou a Lei 15.479, sancionada em 29/07/2026 e publicada em 30/07/2026; passa a valer 1 ano após a publicação."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-14T22:41:58Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2395783",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2344496",
+ "inteiro_teor": "completo",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/L15479.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "8ed9f4005bd736bc",
+ "hash_tramitacao": "cc2895380daeaacd",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A pensão alimentícia é o valor que alguém deve pagar, por decisão judicial, para o sustento de outra pessoa, como um filho. Quando não é paga, quem recebe pode pedir cobrança na Justiça.",
+  "na_pratica": [
+   "Quem cobra pensão pode pedir, em qualquer fase da cobrança, a transferência automática mês a mês para sua conta.",
+   "O banco faz a transferência por ordem do juiz e informa os pagamentos ao processo de tempos em tempos.",
+   "Sem saldo na data, dinheiro e aplicações do devedor ficam bloqueados até o valor atrasado, e podem ser bloqueadas também contas de empresário individual.",
+   "O Conselho Nacional de Justiça deve divulgar estatísticas anônimas da Justiça, incluindo o perfil de quem recebe pensão."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, muitos devedores deixam de pagar pensão e hoje o juiz precisa agir a cada atraso. O autor propõe o chamado Pix Pensão, um débito automático decidido pelo juiz. Ele afirma que o débito automático não dificulta, como a prisão, que o devedor gere renda. O autor cita que a Justiça recebe cerca de 576 mil novos processos de alimentos por ano.",
+  "depende_de": "Entra em vigor 1 ano após a publicação; a transferência usa sistema eletrônico gerido pela autoridade que supervisiona o sistema financeiro.",
+  "gerado_em": "2026-12-14T22:41:58Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

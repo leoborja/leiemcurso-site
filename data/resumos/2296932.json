@@ -1,0 +1,48 @@
+{
+ "id": 2296932,
+ "titulo": "Impede cancelamento automático de inscrição de MEI por falta de pagamento entre 2020 e 2022",
+ "tldr": [
+  "Microempreendedores que ficaram 12 meses seguidos sem recolher contribuição ou entregar declaração entre 2020 e 2022 não terão a inscrição cancelada por isso, e cancelamentos já feitos nessas condições em 2020 e 2021 ficam sem efeito.",
+  "Microempreendedores individuais (MEI) que deixaram de recolher ou declarar nesse período.",
+  "Está com a relatoria na Comissão de Desenvolvimento Econômico da Câmara desde 12/06/2025, devolvida ao relator para alterações no parecer, que também trata de outros dois projetos apensados."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:27:48Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2296932",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2066457",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei Complementar nº 123, de 2006"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "4ea15232f7d9e889",
+ "hash_tramitacao": "13c89edcd5e8afc7",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O MEI é um regime simplificado de tributação para pequenos empreendedores individuais, previsto na Lei Complementar nº 123, de 2006. A lei prevê cancelamento automático da inscrição quando o MEI fica 12 meses seguidos sem recolher contribuição ou entregar declaração.",
+  "na_pratica": [
+   "O MEI que ficou 12 meses sem pagar ou declarar nos anos-calendário de 2020 a 2022 não terá a inscrição cancelada automaticamente por esse motivo.",
+   "Cancelamentos de inscrição de MEI já feitos por falta de pagamento ou declaração em 2020 e 2021 ficam sem efeito.",
+   "A regra de cancelamento automático continua valendo normalmente para períodos de inadimplência fora dessa janela de anos."
+  ],
+  "hoje": "A lei em vigor prevê hipótese de cancelamento automático da inscrição do MEI após 12 meses consecutivos sem recolhimento ou declarações.",
+  "segundo_o_autor": "Segundo a justificação, houve cancelamento de inscrições de microempreendedores individuais em agosto de 2021, com inscrição desses empreendedores na dívida ativa da União. Os autores afirmam que isso teve efeito considerável, sobretudo pelos impactos da pandemia sobre a população de menor poder aquisitivo, à qual os MEIs pertencem majoritariamente. Por isso, propõem impedir o cancelamento por essa causa nos anos de 2020 a 2022 e anular os cancelamentos já ocorridos.",
+  "depende_de": "O texto entra em vigor na data de publicação, sem outras condições indicadas.",
+  "gerado_em": "2026-12-08T03:27:48Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

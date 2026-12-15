@@ -1,0 +1,45 @@
+{
+ "id": 2643658,
+ "titulo": "Corrige o nome de doença na lista que dá isenção de Imposto de Renda a aposentados",
+ "tldr": [
+  "A lista de doenças graves que isentam do Imposto de Renda as aposentadorias e reformas troca o termo \"espondiloartrose anquilosante\" por \"espondilite anquilosante\". As demais doenças da lista continuam as mesmas.",
+  "Aposentados e reformados com espondilite anquilosante e a Receita Federal.",
+  "Aguarda a escolha de relator na Comissão de Saúde da Câmara, que recebeu o projeto em 25/11/2026. Depois passa pelas comissões de Finanças e Tributação e de Constituição e Justiça."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T18:57:47Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2643658",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3171965",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 7.713, de 1988"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "ef7275fbee6fe54b",
+ "hash_tramitacao": "22dfe5a51f52acec",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "A lei do Imposto de Renda isenta do imposto as aposentadorias e reformas de pessoas com certas doenças graves, listadas na própria lei.",
+  "na_pratica": [
+   "A lista de doenças que dão isenção de Imposto de Renda na aposentadoria passa a usar o nome espondilite anquilosante no lugar de espondiloartrose anquilosante.",
+   "As demais doenças da lista e as condições da isenção continuam as mesmas."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o nome usado na lei não existe na medicina atual, já que a doença é inflamatória e o termo correto é espondilite anquilosante. O autor afirma que a diferença entre o laudo médico e o texto da lei leva aposentados a recorrer à Justiça, embora os tribunais já tratem os dois nomes como equivalentes. Segundo ele, a mudança não amplia o benefício nem reduz a arrecadação.",
+  "depende_de": "Entra em vigor na data de publicação e não depende de regulamentação.",
+  "gerado_em": "2026-12-04T19:00:58Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "id": 2337434,
+ "titulo": "Permite deduzir gastos com veterinário no imposto de renda de pessoa física",
+ "tldr": [
+  "Pagamentos a médicos, clínicas e hospitais veterinários, exames e próteses para animais domésticos passam a poder ser abatidos da base de cálculo do imposto de renda, desde que o animal esteja em um cadastro nacional.",
+  "Pessoas físicas que declaram imposto de renda e têm animais domésticos.",
+  "Tramita em conjunto com o PL 6631/2009 na Comissão de Finanças e Tributação da Câmara desde 25/05/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:21:58Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2337434",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2214287",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.250, de 1995"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "36c6b51b336da476",
+ "hash_tramitacao": "0ba0202ff2fd7c22",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Hoje a lei do imposto de renda já permite deduzir da base de cálculo gastos com saúde de pessoas, como médicos, dentistas e hospitais, mas não trata de despesas com animais domésticos.",
+  "na_pratica": [
+   "Donos de animais domésticos podem deduzir do imposto de renda gastos com médicos, clínicas e hospitais veterinários, exames e próteses para o animal.",
+   "A dedução só vale para o dono do animal cadastrado em um cadastro nacional a ser criado pelo Poder Público em até noventa dias após a publicação da lei.",
+   "Enquanto o cadastro não existir, a dedução depende apenas da emissão de documento fiscal com identificação da pessoa que declara o imposto."
+  ],
+  "hoje": "A lei do imposto de renda hoje permite deduzir gastos com médicos, dentistas, hospitais e exames para pessoas, mas não prevê dedução de despesas veterinárias para animais domésticos.",
+  "segundo_o_autor": "Segundo a justificação, animais domésticos exercem função de companhia e apaziguamento social, especialmente em um contexto de isolamento social. O autor afirma que permitir a dedução das despesas de saúde desses animais, condicionada a um cadastro nacional, mantém os donos saudáveis e felizes de forma regrada e reduz o risco de fraude.",
+  "depende_de": "O texto prevê que o cadastro nacional de animais seja instituído em até noventa dias da publicação da lei; até lá, a dedução depende só de documento fiscal.",
+  "gerado_em": "2026-12-08T02:21:58Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

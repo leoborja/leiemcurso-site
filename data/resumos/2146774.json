@@ -1,0 +1,47 @@
+{
+ "id": 2146774,
+ "titulo": "Cria direitos para clientes de bancos, como portabilidade automática de salário e aviso de alta de juros",
+ "tldr": [
+  "Clientes podem mandar o salário automaticamente para outra conta, autorizar débito de parcelas entre bancos e devem ser avisados 30 dias antes de aumentos de juros do cartão e do cheque especial.",
+  "Pessoas físicas que usam bancos e instituições financeiras, e as instituições autorizadas pelo Banco Central.",
+  "Virou a Lei 15.252, sancionada com vetos parciais em 04/11/2025, após aprovação na Câmara em 04/12/2024 e no Senado."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-14T23:35:52Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2146774",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1583953",
+ "inteiro_teor": "completo",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/L15252.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "3994f42d99ff4ba3",
+ "hash_tramitacao": "39589a11419294d0",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Bancos e instituições de pagamento funcionam com autorização do Banco Central, que regulamenta suas regras seguindo diretrizes do Conselho Monetário Nacional.",
+  "na_pratica": [
+   "Bancos devem oferecer nos canais digitais a opção de transferir automaticamente o salário para outra conta do cliente; a recusa deve ser justificada em até 2 dias úteis.",
+   "O cliente pode autorizar que o banco credor desconte parcelas de empréstimo de sua conta em outro banco.",
+   "Bancos devem avisar com 30 dias de antecedência a alta de juros do cartão e do cheque especial, oferecendo cancelamento simples, e não podem aumentar limites sem pedido.",
+   "Num crédito especial com juros menores, o cliente pode aceitar a penhora de todo o valor guardado, se passar de 20 salários mínimos."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o cadastro positivo, lista de bons pagadores usada para definir juros, não teve o alcance esperado porque depende de o consumidor aderir. O autor propõe a adesão automática para baratear o crédito. Ele cita que a medida poderia incluir 22,1 milhões de brasileiros no mercado de crédito. O projeto original tratava só da adesão automática ao cadastro positivo.",
+  "depende_de": "O Conselho Monetário Nacional e o Banco Central têm até 180 dias para definir diretrizes e regulamentar a lei.",
+  "gerado_em": "2026-12-14T23:35:52Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

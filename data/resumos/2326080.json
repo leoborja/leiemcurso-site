@@ -1,0 +1,51 @@
+{
+ "id": 2326080,
+ "titulo": "Cria regras para analisar casos de despejo coletivo antes de serem executados",
+ "tldr": [
+  "Decisões judiciais, extrajudiciais ou administrativas que resultem em despejo ou remoção forçada coletiva passam a exigir nova análise sobre posse, função social e dominialidade do imóvel antes de serem cumpridas, com garantia de reassentamento adequado.",
+  "Pessoas atingidas por decisões de despejo ou remoção forçada coletiva e os entes públicos responsáveis por garantir moradia.",
+  "Aguarda designação de relatoria na Comissão de Finanças e Tributação da Câmara, com último andamento em 21/05/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:21:58Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2326080",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2181507",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 14.216, de 2021",
+  "Lei nº 13.465, de 2017",
+  "Lei nº 10.257, de 2001"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "855170ee158511e4",
+ "hash_tramitacao": "45f80058c627e81c",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Uma lei de 2021 havia suspendido temporariamente despejos e remoções forçadas coletivas durante a pandemia, suspensão depois prorrogada pelo Supremo Tribunal Federal até 30 de junho de 2022.",
+  "na_pratica": [
+   "Decisões de despejo ou remoção forçada coletiva anteriores a 30 de junho de 2022 devem passar por nova análise sobre posse, função social do imóvel e dominialidade antes de serem cumpridas.",
+   "Nenhuma remoção forçada pode ocorrer sem que o poder público garanta reassentamento em local com acesso a educação, saúde, trabalho, transporte, energia e água potável.",
+   "União, estados, Distrito Federal e municípios devem criar programas para garantir moradia adequada a quem foi protegido pela suspensão de despejos.",
+   "Entes federativos devem criar núcleos especializados para resolver conflitos fundiários urbanos e rurais."
+  ],
+  "hoje": "A lei em vigor hoje limita a possibilidade de regularização fundiária por legitimação fundiária a núcleos urbanos informais existentes até 22 de dezembro de 2016; o projeto estende esse prazo para 31 de março de 2021.",
+  "segundo_o_autor": "Segundo a justificação, levantamentos indicam que centenas de milhares de pessoas foram protegidas da remoção forçada pela suspensão criada em 2021 e prorrogada pelo Supremo Tribunal Federal até 30 de junho de 2022. O autor afirma que o relator da ação no Supremo pediu ao Congresso que definisse regras para o período posterior ao fim da suspensão, para evitar aumento do número de pessoas desabrigadas. Ele cita que o levantamento do Insper identificou ao menos 24.623 pessoas protegidas apenas nas reclamações que chegaram ao Supremo.",
+  "depende_de": "O texto entra em vigor na data de publicação e estabelece regras a serem observadas a partir de 30 de junho de 2022, sem indicar fonte de recursos para os programas de moradia que determina aos entes federativos.",
+  "gerado_em": "2026-12-08T02:21:58Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

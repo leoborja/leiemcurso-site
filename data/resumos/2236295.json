@@ -1,0 +1,48 @@
+{
+ "id": 2236295,
+ "titulo": "Isenta mais despesas do corte de gastos quando a receita do governo cai",
+ "tldr": [
+  "Passam a ficar fora do bloqueio de gastos as despesas de pesquisa da Embrapa, do IBGE, da Fiocruz, do Ipea e do programa de desenvolvimento regional da Suframa.",
+  "Embrapa, IBGE, Fiocruz, Ipea, Superintendência da Zona Franca de Manaus e os Poderes que aplicam o corte de gastos.",
+  "Aguarda designação de relator na Comissão de Finanças e Tributação da Câmara desde 14/08/2024, após parecer aprovado em outra comissão."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T04:39:12Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2236295",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1853705",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei Complementar nº 101"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "31f2ed94b662c7e7",
+ "hash_tramitacao": "c1c2e2a67954aab0",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Lei de Responsabilidade Fiscal obriga os Poderes a bloquear gastos quando a receita não alcança a meta fiscal prevista, mas livra algumas despesas desse bloqueio.",
+  "na_pratica": [
+   "As despesas da Embrapa, do IBGE, da Fiocruz, do Ipea e do programa de desenvolvimento regional da Suframa deixam de poder ser bloqueadas quando o governo limita gastos.",
+   "Essas despesas continuam sendo pagas mesmo quando a receita pública ficar abaixo da meta fiscal do ano.",
+   "Outras despesas que já eram protegidas, como obrigações constitucionais e serviço da dívida, continuam fora do bloqueio."
+  ],
+  "hoje": "A lei atual já isenta do bloqueio de gastos despesas com inovação e desenvolvimento científico custeadas por fundo próprio, mas não cita nominalmente essas instituições.",
+  "segundo_o_autor": "Segundo a justificação, o bloqueio de gastos pode afetar recursos de instituições que o autor considera estratégicas, como Embrapa, IBGE, Fiocruz, Ipea e Suframa. Ele afirma que a falta ou a limitação de recursos a essas instituições causa prejuízos ao processo de inovação e de desenvolvimento tecnológico do país. O autor destaca o papel de cada instituição em sua área, como a Fiocruz na saúde pública e o IBGE nas estatísticas nacionais.",
+  "depende_de": "Entra em vigor na data de publicação, sem outra condição prevista no texto.",
+  "gerado_em": "2026-12-08T04:39:12Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

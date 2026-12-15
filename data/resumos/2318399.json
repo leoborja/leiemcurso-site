@@ -1,0 +1,49 @@
+{
+ "id": 2318399,
+ "titulo": "Impede o Senado de reexaminar acusação contra presidente já aceita pela Câmara",
+ "tldr": [
+  "O Senado fica obrigado a instaurar o processo de impeachment sempre que a Câmara aprovar a acusação, sem rejeitá-la de novo. Ministros do STF cometem crime de responsabilidade se comentarem publicamente processo em julgamento ou criticarem outros poderes.",
+  "O Senado Federal, nos processos de impeachment de presidente da República, e os ministros do Supremo Tribunal Federal.",
+  "Pronta para votação no Plenário da Câmara dos Deputados desde 21/10/2024, após parecer aprovado na Comissão de Constituição e Justiça em 09/10/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T01:46:20Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2318399",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2151096",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 1.079, de 1950",
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "20d22a8346c86012",
+ "hash_tramitacao": "e9b60c5c499d60b7",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O impeachment de presidente da República tem duas fases: a Câmara decide se aceita a acusação e o Senado julga o processo. O texto altera a lei que define os crimes de responsabilidade de autoridades, incluindo os do presidente e dos ministros do STF.",
+  "na_pratica": [
+   "O Senado deve instaurar o processo contra o presidente sempre que a Câmara admitir a acusação, sem poder fazer novo exame de admissibilidade.",
+   "Ministros do STF cometem crime de responsabilidade se opinarem publicamente sobre processo pendente de julgamento, seu ou de outro, fora dos autos ou de obras técnicas.",
+   "Ministros do STF também cometem crime de responsabilidade se fizerem juízo depreciativo sobre decisões judiciais ou sobre atividades de outros poderes, fora da crítica técnica ou do magistério."
+  ],
+  "hoje": "Hoje a lei não trata de novo juízo de admissibilidade pelo Senado nem prevê essa conduta como crime de responsabilidade para ministros do STF; restrição semelhante a opinar sobre processos já existe para juízes em geral, fora desta lei.",
+  "segundo_o_autor": "Segundo a justificação, o autor afirma que o Supremo Tribunal Federal, ao julgar caso de impeachment de presidente da República, deu ao Senado o poder de fazer novo juízo de admissibilidade sobre a acusação, o que considera contrário à Constituição e à doutrina majoritária. Ele também afirma que ministros do STF têm se manifestado publicamente sobre temas políticos e processos, o que ameaçaria a imparcialidade da Corte, e cita que regra semelhante já existe na Lei Orgânica da Magistratura para juízes em geral.",
+  "depende_de": "O texto entra em vigor na data de publicação, sem outras condições.",
+  "gerado_em": "2026-12-08T01:46:19Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

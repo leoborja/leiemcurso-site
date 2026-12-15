@@ -1,0 +1,47 @@
+{
+ "id": 2644753,
+ "titulo": "Obriga órgãos públicos a enviar ao juiz, por meio eletrônico, dados sobre vítimas para decisões urgentes",
+ "tldr": [
+  "Laudos, registros médicos e medidas de proteção ligados ao caso seriam enviados eletronicamente ao juiz, com prioridade nas audiências de custódia, que decidem se o preso continua detido, e com limites para proteger os dados.",
+  "Polícias, órgãos de perícia, serviços de saúde, Poder Judiciário e vítimas de crimes.",
+  "O autor retirou o projeto, e a retirada foi aceita em 28/10/2026. A decisão foi publicada em 23/11/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T19:08:05Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2644753",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3175446",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 13.709, de 2018"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "88267fdb1d7b2207",
+ "hash_tramitacao": "12be0a389f20987b",
+ "tentativa": 2,
+ "entenda": {
+  "contexto": "Na audiência de custódia, o juiz vê a pessoa presa em flagrante logo após a prisão e decide se ela continua presa ou responde em liberdade.",
+  "na_pratica": [
+   "Órgãos de segurança, perícia e saúde passam a ter de enviar eletronicamente ao juiz laudos, registros médicos, medidas protetivas e ocorrências ligadas à vítima.",
+   "Informações já ligadas a um processo devem ser atualizadas para o juiz sem novo pedido a cada vez; se um exame não ficou pronto, o juiz deve saber em que fase ele está.",
+   "Casos com preso aguardando decisão, audiência de custódia marcada ou risco atual à vítima têm prioridade, e os pedidos de exame devem ser marcados como urgentes.",
+   "O acesso fica restrito aos agentes que precisam dos dados, com registro de consultas; quem descumprir responde administrativa, civil e penalmente."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, um homem preso em Campinas por agredir e manter a ex-companheira em cárcere privado foi solto no dia seguinte, segundo reportagens, sem que o juiz tivesse o laudo e o prontuário da vítima. O autor afirma que a informação existe, mas não chega a tempo por estar em sistemas separados. Segundo ele, o texto liga os sistemas já existentes ao juiz sem criar um banco de dados novo.",
+  "depende_de": "Entraria em vigor 180 dias após publicada, com regras técnicas em até 180 dias ouvida a autoridade de proteção de dados; o projeto foi retirado pelo autor.",
+  "gerado_em": "2026-12-04T19:11:12Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

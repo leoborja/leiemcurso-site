@@ -1,0 +1,48 @@
+{
+ "id": 2230200,
+ "titulo": "Restringe cobrança de tarifa de esgoto por empresas de saneamento",
+ "tldr": [
+  "Empresas de saneamento ficariam proibidas de cobrar tarifa mínima de usuários de baixa renda cadastrados em programa social, de cobrar de quem não tem esgoto tratado, e de reajustar tarifas sem justificativa.",
+  "Empresas prestadoras de serviços de saneamento e usuários dos serviços de esgoto.",
+  "Tramita em conjunto com o PL 3596/2015 na Comissão de Desenvolvimento Urbano da Câmara; último andamento em 29/10/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T04:28:32Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2230200",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1835931",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 11.445, de 2007"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "87bd689a59d3f6ee",
+ "hash_tramitacao": "8442f07e206e6694",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Lei de Saneamento Básico permite que as empresas de água e esgoto cobrem tarifas dos usuários para cobrir custos e investimentos, seguindo critérios como renda e consumo mínimo.",
+  "na_pratica": [
+   "Usuários inscritos no Cadastro Nacional de Informações Sociais deixariam de pagar cobrança por quantidade mínima de consumo de esgoto.",
+   "Empresas de saneamento ficariam proibidas de cobrar tarifa de quem não está ligado à rede de esgoto ou cujo esgoto não recebe tratamento adequado.",
+   "Reajustes de tarifa sem justificativa (sem 'justa causa') passariam a ser proibidos."
+  ],
+  "hoje": "Hoje a lei permite cobrar quantidade mínima de consumo de todos os usuários, sem isenção para cadastrados em programas sociais, e não proíbe expressamente cobrar de quem não tem esgoto tratado.",
+  "segundo_o_autor": "Segundo a justificação, as tarifas de esgoto cobradas pelas empresas de saneamento são excessivas, e o autor cita decisões do Superior Tribunal de Justiça que reconheceriam irregularidades nessas cobranças. Ele afirma que o custo de ampliar a coleta de esgoto, hoje baixo no país segundo pesquisa da Confederação Nacional da Indústria citada por ele, não deveria recair só sobre os usuários.",
+  "depende_de": "O texto diz que entra em vigor na data de publicação, sem outra condição indicada.",
+  "gerado_em": "2026-12-08T04:28:32Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

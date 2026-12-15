@@ -1,0 +1,43 @@
+{
+ "id": 2640817,
+ "titulo": "Cria alerta oficial quando o preço da cesta básica subir muito em alguma capital",
+ "tldr": [
+  "Se a inflação dos alimentos da cesta básica numa capital superar em 50% o teto da meta de inflação, o governo deve emitir alerta, e o Ministério do Desenvolvimento Social tem 30 dias para propor respostas.",
+  "Famílias de baixa renda, o Ministério do Desenvolvimento e Assistência Social e a Companhia Nacional de Abastecimento.",
+  "Aguarda a escolha de relator na Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural da Câmara desde 13/11/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T19:31:02Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2640817",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3164572",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "e17caf4a454b8d04",
+ "hash_tramitacao": "3a1b0253761da827",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "A Cesta Básica Nacional de Alimentos é a lista de alimentos definida em lei complementar da reforma tributária. O texto usa o índice oficial de inflação, o IPCA do IBGE, para acompanhar o preço desses itens.",
+  "na_pratica": [
+   "Quando a inflação dos alimentos da cesta básica em 12 meses, em qualquer capital, superar em 50% o teto da meta de inflação, o órgão responsável deve emitir um relatório de alerta.",
+   "O relatório vai ao Ministério do Desenvolvimento e Assistência Social e à Mesa do Congresso Nacional.",
+   "O ministério tem até 30 dias para fazer parecer com recomendações, como dinheiro extra no orçamento para programas de transferência de renda e uso de estoques da Conab.",
+   "As medidas recomendadas devem respeitar os limites da Lei de Responsabilidade Fiscal."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, altas bruscas e regionais no preço dos alimentos pesam mais no orçamento das famílias pobres, sobretudo no Norte e Nordeste. O autor afirma que um gatilho com critérios matemáticos obriga o governo a fazer um diagnóstico rápido da área afetada. Ele diz que o texto recomenda medidas em vez de impor isenções, para não invadir competências de estados e municípios.",
+  "depende_de": "Entra em vigor na publicação; o texto não diz qual órgão faz o monitoramento e as medidas dependem dos limites da Lei de Responsabilidade Fiscal.",
+  "gerado_em": "2026-12-04T19:35:06Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

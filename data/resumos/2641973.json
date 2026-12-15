@@ -1,0 +1,46 @@
+{
+ "id": 2641973,
+ "titulo": "Cria fundo pago pelos planos de saúde para manter tratamentos quando uma operadora quebra",
+ "tldr": [
+  "Se a operadora sofrer intervenção, falir ou fechar, um fundo privado mantém a assistência até os clientes passarem para outra empresa. O fundo é bancado por contribuição de 0,05% das operadoras e 10% das multas aplicadas pela ANS.",
+  "Clientes de planos de saúde, operadoras, administradoras de benefícios, a rede de atendimento e a Agência Nacional de Saúde Suplementar (ANS).",
+  "Aguarda escolha de relator na Comissão de Defesa do Consumidor da Câmara desde 24/11/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T19:07:36Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2641973",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3168641",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 9.656, de 1998"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "316404e04dcedf1b",
+ "hash_tramitacao": "7be96e33198941fe",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "Planos de saúde são vendidos por empresas privadas, chamadas operadoras, fiscalizadas pela ANS, a Agência Nacional de Saúde Suplementar. Quando uma operadora quebra ou fecha, os clientes precisam ser transferidos para outra empresa.",
+  "na_pratica": [
+   "As operadoras passam a contribuir com 0,05% para um novo fundo privado, que também recebe 10% das multas aplicadas pela ANS.",
+   "O fundo pode pagar o atendimento dos clientes de uma operadora em crise, liquidação ou fechamento até a transferência para outra empresa, evitando a interrupção de tratamentos.",
+   "A operadora que receber esses clientes fica proibida de fazer certas exigências a eles, e a ANS fiscaliza e regulamenta o sistema."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, as regras atuais protegem a saúde financeira das operadoras, mas não impedem que pacientes tenham tratamentos interrompidos quando uma empresa quebra. O autor cita os casos da Golden Cross e da Unimed Rio. Segundo ele, um fundo pago pelas próprias operadoras garante o atendimento até a transferência, sem custo para o Estado. O autor cita que o país encerrou 2025 com aproximadamente 53,18 milhões de beneficiários de planos médico-hospitalares.",
+  "depende_de": "Entra em vigor 180 dias após a publicação; a ANS deve regulamentar contribuições e regras do fundo, que é pago com receitas próprias, sem dinheiro do orçamento.",
+  "gerado_em": "2026-12-04T19:11:12Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

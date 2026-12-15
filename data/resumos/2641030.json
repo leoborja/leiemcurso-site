@@ -1,0 +1,43 @@
+{
+ "id": 2641030,
+ "titulo": "Cria sistema nacional para rastrear o caminho do dinheiro do Fundeb desde a transferência até o gasto final",
+ "tldr": [
+  "Cada repasse do Fundeb, fundo que financia a educação básica pública, ganha um código único. O FNDE manteria uma plataforma pública mostrando origem, valor, destino e prestação de contas do recurso, com relatório anual.",
+  "FNDE, União, estados, Distrito Federal e municípios que recebem e aplicam recursos do Fundeb, conselhos do Fundeb e tribunais de contas.",
+  "Aguarda a designação de relator na Comissão de Educação da Câmara, que recebeu o projeto em 16/11/2026. Depois passa por Finanças e Tributação e por Constituição e Justiça."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T19:31:02Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2641030",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3164798",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "a963ec624427680e",
+ "hash_tramitacao": "2cb02e9711356fbf",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "O Fundeb é o fundo que financia a educação básica pública e cujos recursos vão para as redes de ensino estaduais e municipais. O FNDE, órgão federal da educação, mantém o sistema de informações do fundo.",
+  "na_pratica": [
+   "Cada repasse do Fundeb passa a receber um código nacional único que o acompanha da conta da rede de ensino até o gasto final, como contrato, obra, compra ou pagamento.",
+   "O FNDE deve manter uma plataforma pública com origem, valor, data, destino e estágio de cada repasse, em linguagem simples e formato aberto.",
+   "O FNDE deve integrar os sistemas da União, dos estados e dos municípios e publicar todo ano um relatório nacional sobre o uso do dinheiro do Fundeb.",
+   "Os conselhos de acompanhamento do Fundeb e os tribunais de contas passam a contar com essas informações para fiscalizar."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, as informações sobre o uso do dinheiro do Fundeb estão espalhadas em vários sistemas, o que dificulta seguir o caminho do recurso. O autor cita auditorias e operações policiais que encontraram desvios e fraudes. Segundo ele, dar a cada repasse uma identidade digital permite reconstruir todo o percurso do dinheiro, como já se faz no setor farmacêutico. Ele cita que o fundo deve movimentar cerca de R$ 370 bilhões em 2026.",
+  "depende_de": "Entra em vigor cento e oitenta dias após a publicação e depende de regulamentação do Poder Executivo no mesmo prazo; o texto não indica a fonte dos recursos para a plataforma.",
+  "gerado_em": "2026-12-04T19:35:06Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "id": 2113793,
+ "titulo": "Cria reajuste anual automático dos limites de faturamento do Simples Nacional",
+ "tldr": [
+  "Os limites de receita bruta que definem quem pode entrar no Simples Nacional passam a ser corrigidos todo ano, em janeiro, pela inflação oficial do governo federal, em vez de ficarem fixos até uma nova lei alterá-los.",
+  "Microempresas e empresas de pequeno porte que aderem ao Simples Nacional.",
+  "Aguarda designação de relator na Comissão de Constituição e Justiça e de Cidadania da Câmara desde 19/03/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:53:40Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2113793",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1497979",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei Complementar nº 123, de 2006"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "93fbe8712adce514",
+ "hash_tramitacao": "9005de788ecdda0d",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Simples Nacional é o regime que unifica o pagamento de tributos para microempresas e pequenas empresas. A lei fixa valores de receita bruta anual que definem quem pode entrar nesse regime.",
+  "na_pratica": [
+   "Os limites de receita bruta do Simples Nacional passam a ser atualizados todo 1º de janeiro pela inflação acumulada no período.",
+   "Na primeira correção, será usada a inflação acumulada desde a última vez que os limites foram alterados por lei.",
+   "O Poder Executivo federal passa a ter de publicar todo ano os valores atualizados desses limites."
+  ],
+  "hoje": "A lei em vigor fixa os limites de receita bruta do Simples Nacional em valores determinados, sem mecanismo de correção automática.",
+  "segundo_o_autor": "Segundo a justificação, os limites de receita bruta do Simples Nacional ficam defasados pela inflação, o que faz empresas sem ganho real de faturamento perderem o direito ao regime. O autor afirma que não há hoje mecanismo de atualização periódica desses valores na lei e defende a correção anual como forma de manter o alcance original do regime, especialmente em períodos de inflação mais alta.",
+  "depende_de": "O texto entra em vigor na data de publicação e não depende de regulamentação, além da publicação anual dos valores atualizados pelo Poder Executivo.",
+  "gerado_em": "2026-12-08T03:53:40Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

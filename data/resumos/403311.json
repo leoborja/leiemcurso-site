@@ -1,0 +1,49 @@
+{
+ "id": 403311,
+ "titulo": "Obriga empresas a dar número de protocolo e prazos de resposta no atendimento ao consumidor",
+ "tldr": [
+  "Fornecedores de produtos e serviços passam a ter de gerar protocolo numérico para cada reclamação ou solicitação, gravar ligações por seis meses e responder o consumidor em prazos fixados pela lei.",
+  "Fornecedores de produtos e serviços que mantêm atendimento presencial ou central telefônica, incluindo bancos e seguradoras, e seus consumidores.",
+  "Tramita em conjunto com outro projeto, aguardando definição de encaminhamento na Comissão de Legislação Participativa da Câmara, com último andamento em 13/03/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:46:51Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=403311",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=583149",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.078, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "79cab4b19cdc4bc8",
+ "hash_tramitacao": "b93f4b6722d3e5d5",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Código de Defesa do Consumidor já prevê sanções administrativas, como multa e suspensão de atividade, para fornecedores que descumprirem regras de proteção ao consumidor.",
+  "na_pratica": [
+   "Fornecedores devem gerar número de protocolo sequencial para toda reclamação, solicitação ou pedido de informação e informá-lo ao consumidor.",
+   "Empresas devem manter gravação das ligações da central de atendimento por pelo menos seis meses e o registro das solicitações por um ano.",
+   "O fornecedor deve responder ao consumidor em até sete dias úteis, de forma fundamentada, e enviar o número de protocolo em até 24 horas (12 horas em caso de pedido de rescisão).",
+   "Quem descumprir essas obrigações fica sujeito às sanções administrativas do Código de Defesa do Consumidor, como multa e suspensão de atividade."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, consumidores enfrentam dificuldade para formalizar reclamações por falta de postos de atendimento presencial ou por centrais telefônicas automatizadas pouco responsivas. O autor afirma que exigir número de protocolo, inspirado em normas da ANATEL para telefonia móvel, permitiria ao consumidor rastrear sua solicitação sem ficar desamparado.",
+  "depende_de": "O texto entra em vigor 60 dias após a publicação, e dá prazo de 120 dias, a partir da entrada em vigor, para os fornecedores disponibilizarem acesso eletrônico aos registros aos órgãos fiscalizadores.",
+  "gerado_em": "2026-12-08T02:46:50Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "id": 2660453,
+ "titulo": "Obriga cortes nas emendas parlamentares quando o resultado das contas federais fica perto do piso da meta",
+ "tldr": [
+  "Quando o relatório bimestral do governo mostrar resultado fiscal na faixa mais baixa tolerada da meta, as emendas são cortadas: 20% nas de comissão e 10% nas individuais e de bancada estadual.",
+  "Deputados e senadores que indicam emendas ao orçamento federal e quem recebe esses recursos, como estados, municípios e entidades.",
+  "Apresentado em 27/11/2026, aguarda despacho da Presidência da Câmara para ser enviado às comissões. Será votado pelo Plenário."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T01:36:56Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660453",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3206531",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei Complementar nº 210, de 2024",
+  "Lei Complementar nº 101, de 2000",
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "37e578b0079c49dc",
+ "hash_tramitacao": "ef6adae41619cea4",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Emendas parlamentares são partes do orçamento federal cujo destino é indicado por deputados e senadores. A meta fiscal é o resultado que o governo deve alcançar nas contas, e a lei admite uma margem de tolerância abaixo dela.",
+  "na_pratica": [
+   "As emendas de comissão perdem 20% do valor até a publicação do relatório seguinte, sempre que o resultado fiscal ficar na faixa inferior de tolerância da meta.",
+   "As emendas individuais e de bancada estadual perdem 10%, sem passar da proporção do corte aplicado às demais despesas não obrigatórias do governo.",
+   "O Legislativo indica as prioridades dos cortes, e o valor mínimo destinado à saúde fica preservado."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o Congresso já analisa medidas para conter gastos quando as contas se aproximam do limite inferior da meta fiscal. O autor afirma que o corte nas emendas mostra o esforço do Congresso em dividir o peso do ajuste. Segundo ele, a medida é temporária, vale só enquanto durar o risco fiscal e preserva os recursos mínimos da saúde.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-15T01:36:56Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

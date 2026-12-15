@@ -1,0 +1,49 @@
+{
+ "id": 2325329,
+ "titulo": "Obriga sites de tribunais de justiça a ter recursos de acessibilidade específicos",
+ "tldr": [
+  "Acrescenta à lei que organiza o processo civil uma lista de recursos de acessibilidade obrigatórios nos sites dos tribunais, como áudio, navegação por teclado e descrição de imagens.",
+  "Tribunais de justiça do país e pessoas com deficiência visual que usam seus sites.",
+  "Recebida pela Comissão de Proteção de Dados em 01/12/2026, após parecer favorável aprovado na Comissão de Comunicação em 25/11/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T01:56:12Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2325329",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2178393",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.105, de 2015"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "6d5100b3c3671aa0",
+ "hash_tramitacao": "236c3d90630c9428",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Código de Processo Civil já prevê acessibilidade nos sites dos tribunais, sem detalhar como. O projeto lista recursos técnicos específicos que esses sites teriam de ter.",
+  "na_pratica": [
+   "Sites dos tribunais de justiça passam a ter de oferecer áudio com o título da página e transformação do código em script de áudio.",
+   "Sites dos tribunais passam a ter de permitir navegação por teclado e descrição de imagens.",
+   "Sites dos tribunais passam a ter de indicar o idioma da página e oferecer alternativa sonora ou textual para vídeos sem áudio.",
+   "As regras valem para todas as áreas do site, incluindo envio e acompanhamento de processos."
+  ],
+  "hoje": "A lei hoje prevê acessibilidade nos sites dos tribunais sem especificar quais recursos técnicos ela deve incluir.",
+  "segundo_o_autor": "Segundo a justificação, a lei já prevê acessibilidade nos sites de tribunais, mas sem especificar como ela deve ser aplicada, o que deixa pessoas com deficiência visual em desvantagem no acesso à justiça. O autor afirma que não faz sentido garantir um direito sem mecanismos práticos para exercê-lo.",
+  "depende_de": "O texto entra em vigor 180 dias após a publicação e os recursos listados seguem regulamentação específica a ser definida.",
+  "gerado_em": "2026-12-08T01:56:12Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

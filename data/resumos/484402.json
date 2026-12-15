@@ -1,0 +1,47 @@
+{
+ "id": 484402,
+ "titulo": "Obriga registros de trabalho e emprego a identificar a cor ou raça do trabalhador",
+ "tldr": [
+  "Formulários de admissão, demissão, acidente de trabalho e de inscrição na Previdência passam a ter campo de cor ou raça declarada pelo próprio trabalhador. O IBGE fará pesquisa sobre raça no setor público a cada 5 anos.",
+  "Órgãos públicos, empregadores privados, trabalhadores e o IBGE.",
+  "Virou a Lei 14.553, sancionada em 20/04/2023, depois de aprovada na Câmara e no Senado."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T00:23:45Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=484402",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=792725",
+ "inteiro_teor": "completo",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/L14553.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "df0121c2889fbfc2",
+ "hash_tramitacao": "e5e671d1ecf12fb1",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Estatuto da Igualdade Racial é a lei federal de 2010 que trata do combate à discriminação racial e prevê uma política nacional de promoção da igualdade racial.",
+  "na_pratica": [
+   "Empregadores públicos e privados passam a incluir nos registros do trabalhador um campo para o grupo étnico-racial, escolhido pelo próprio trabalhador.",
+   "A regra vale para a Rais (relatório anual que as empresas entregam ao governo), o Sine (sistema público de emprego) e os cadastros da Previdência.",
+   "Questionários de pesquisas do IBGE também devem trazer o campo de cor ou raça.",
+   "O IBGE deve medir, a cada 5 anos, a presença de cada grupo étnico-racial nos empregos do setor público."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a coleta de dados de cor e raça no mercado de trabalho ficou de fora do Estatuto da Igualdade Racial porque o debate não chegou ao fim. O autor afirma que esses dados permitem enfrentar estigmas raciais e orientar políticas públicas. Para o setor público, ele defende pesquisa direta, já que o Estado pode agir sobre a própria estrutura. O projeto original também ligava os dados a um plano nacional de promoção da igualdade racial.",
+  "depende_de": "Entra em vigor na data de publicação; um regulamento pode estender a exigência a outros documentos do mesmo tipo.",
+  "gerado_em": "2026-12-15T00:23:45Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

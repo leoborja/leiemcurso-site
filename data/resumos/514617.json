@@ -1,0 +1,50 @@
+{
+ "id": 514617,
+ "titulo": "Altera regras de rateio do ICMS entre municípios e cria multa por omissão de dados",
+ "tldr": [
+  "Muda critérios de cálculo e divisão entre municípios da parcela do ICMS que cabe a eles, cria regras específicas para hidrelétricas e mineração e institui multa para quem deixar de declarar dados usados no cálculo.",
+  "Estados, municípios e empresas cujas operações entram no cálculo do ICMS repassado aos municípios, como geradoras de energia e mineradoras.",
+  "Aguarda parecer na Comissão de Finanças e Tributação da Câmara, com relator designado em 28/04/2025; parecer anterior do mesmo relator foi devolvido para reexame em 2022."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:35:01Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=514617",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=905742",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei Complementar nº 63, de 1990",
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "626ec4cc8efe93bb",
+ "hash_tramitacao": "8b189ac6daa5a9e5",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O ICMS é um imposto estadual sobre circulação de mercadorias e serviços; parte dele é repassada aos municípios conforme regras da Lei Complementar 63/1990, considerando o chamado valor adicionado de cada município.",
+  "na_pratica": [
+   "Municípios ganham acesso garantido, em até dez dias, a todas as informações e dados usados pelos estados no cálculo do valor adicionado, sem custo.",
+   "Hidrelétricas passam a ter seu valor adicionado dividido entre municípios da barragem, da área alagada e da bacia hidrográfica, em percentuais fixos.",
+   "Quem adulterar documento que altere o valor adicionado responde por crime de falsificação de documento.",
+   "Contribuinte que for omisso na declaração de dados necessários ao cálculo do valor adicionado paga multa de R$ 1.000,00."
+  ],
+  "hoje": "Hoje a lei destina 25% do ICMS aos municípios, com ao menos 65% pelo valor adicionado e até 35% por lei estadual, sem as regras de hidrelétricas, mineração ou a multa criadas pelo projeto.",
+  "segundo_o_autor": "Segundo a justificação, o critério do valor adicionado hoje favorece municípios onde há produção, mesmo que a população não esteja ali, por causa da automação. O autor defende dar mais peso ao critério populacional e incluir fator ambiental, citando que critérios igualitários já têm resultado em Santa Catarina ao beneficiar municípios menos desenvolvidos.",
+  "depende_de": "O texto entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-08T03:35:01Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

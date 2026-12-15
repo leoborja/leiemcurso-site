@@ -1,0 +1,50 @@
+{
+ "id": 2317669,
+ "titulo": "Cria programa e fundo para financiar exportação de bens de alto valor agregado",
+ "tldr": [
+  "Cria o PROEXALTO, programa de financiamento e redução de juros para exportar bens de alto valor agregado, e o FIEXALTO, fundo privado alimentado com parte dos dividendos do BNDES, além de fundos ligados a créditos de exportação.",
+  "Empresas exportadoras de bens de alto valor agregado, instituições financeiras participantes e o BNDES.",
+  "Aguarda parecer na Comissão de Finanças e Tributação da Câmara desde 12/05/2025, após parecer aprovado na Comissão de Desenvolvimento Econômico em 24/04/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T03:35:01Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2317669",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2147313",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 9.818, de 1999",
+  "Lei nº 9.430, de 1996"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "a47f6383fad1d328",
+ "hash_tramitacao": "7cfff0c7e57ece56",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O crédito à exportação é financiamento ou redução de juros concedido por programas públicos para empresas venderem produtos ao exterior; o texto cria um programa e um fundo voltados a bens de alto valor agregado.",
+  "na_pratica": [
+   "Empresas exportadoras de bens de alto valor agregado passam a poder acessar financiamento e redução de juros pelo PROEXALTO.",
+   "Instituições financeiras que aderirem ao programa podem criar o FIEXALTO, fundo privado alimentado com recursos públicos e de terceiros.",
+   "Entre 2023 e 2033, pelo menos 20% dos dividendos e juros que a União recebe do BNDES devem ir para os fundos FIEXALTO.",
+   "O Congresso Nacional, com auxílio do Tribunal de Contas da União, fiscaliza os fundos criados pelo programa."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o financiamento privado à exportação é limitado porque poucos agentes conseguem dividir os riscos de operações de alto valor, e o Estado tem mais capacidade de assumir esse risco e negociar com devedores estrangeiros. O autor afirma que o PROEXALTO se inspira no PROEX, mas foi desenhado para depender menos do orçamento da União, usando fundos privados que reinvestem recursos obtidos com a venda de direitos creditórios de exportação.",
+  "depende_de": "O texto prevê regulamentação por ato do Poder Executivo para definir 'bem de alto valor agregado' e a estrutura dos fundos FIEXALTO; previa entrar em vigor em 1º de janeiro de 2023.",
+  "gerado_em": "2026-12-08T03:35:01Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "id": 2190168,
+ "titulo": "Restringe decisões individuais de ministros do STF em ações sobre constitucionalidade",
+ "tldr": [
+  "Medidas cautelares em ações diretas e em arguições de descumprimento de preceito fundamental passam a exigir decisão da maioria dos ministros, salvo urgência no recesso, e ficam proibidas quando o plenário já decidiu de forma contrária em caso igual ou parecido.",
+  "O Supremo Tribunal Federal e partes envolvidas em ações diretas de inconstitucionalidade e arguições de descumprimento de preceito fundamental.",
+  "Está na Comissão de Constituição e Justiça da Câmara, com parecer do relator pela aprovação junto com outros dois projetos apensados, desde 25/11/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T01:56:12Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2190168",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1702973",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.868",
+  "Lei nº 9.882, de 1999"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "daa1e45ab5a92a41",
+ "hash_tramitacao": "3aa7750c059598dc",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Supremo Tribunal Federal julga ações que questionam se leis são constitucionais. Hoje, em certas situações, um único ministro pode suspender uma lei antes de o plenário decidir.",
+  "na_pratica": [
+   "O STF só poderá conceder cautelar em ação direta ou em arguição por decisão da maioria absoluta dos ministros, fora do recesso.",
+   "No recesso, apenas o presidente do STF poderá conceder cautelar, em caso de urgência excepcional e risco de dano grave, com revisão depois pelo plenário.",
+   "Fica proibido a um só ministro conceder cautelar em ação igual ou parecida a outra em que o plenário já decidiu de forma contrária."
+  ],
+  "hoje": "Hoje a lei permite que, no recesso, o relator conceda cautelar sozinho em caso de urgência, sem a restrição de que o plenário já tenha decidido de forma contrária em caso correlato.",
+  "segundo_o_autor": "Segundo a justificação, o autor afirma que há judicialização excessiva no Brasil, com decisões de ministros isolados interferindo em outros poderes. Ele cita como exemplo uma decisão monocrática tomada no recesso, que contrariou decisão anterior do plenário em casos correlatos. O autor argumenta que isso fere o princípio da decisão colegiada e propõe restringir cautelares monocráticas a casos de urgência no recesso, vedando-as quando já houver decisão do plenário em sentido contrário.",
+  "depende_de": "O texto entra em vigor na data de sua publicação, sem outras condições.",
+  "gerado_em": "2026-12-08T01:56:12Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

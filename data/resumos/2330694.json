@@ -1,0 +1,49 @@
+{
+ "id": 2330694,
+ "titulo": "Cria novas hipóteses de impedimento de juiz em processos envolvendo quem o indicou",
+ "tldr": [
+  "Juízes ficam impedidos de julgar processos em que seja parte o chefe do Poder Executivo que os indicou para o tribunal, ou a agremiação política à qual tenham sido filiados antes de virar magistrados.",
+  "Magistrados de tribunais e chefes do Poder Executivo.",
+  "Aguarda designação de relator na Comissão de Constituição e Justiça e de Cidadania da Câmara desde 27/10/2026, com outros dois projetos apensados."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:03:49Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2330694",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2192775",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.105, de 2015"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "2fc322b9fe1c9bf7",
+ "hash_tramitacao": "16784579b907ead9",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Código de Processo Civil já lista situações em que um juiz é considerado impedido de julgar um processo por falta de imparcialidade, e situações de suspeição, mais subjetivas, como amizade íntima com uma das partes.",
+  "na_pratica": [
+   "Juízes de tribunais ficam impedidos de julgar processos em que for parte o chefe do Poder Executivo que os indicou para o cargo.",
+   "Juízes também ficam impedidos de julgar processos em que for parte agremiação política à qual tenham sido filiados ou na qual tenham ocupado cargo comissionado antes de virar magistrados.",
+   "Essas regras de impedimento passam a valer também para processos penais e eleitorais, além dos civis.",
+   "Quando houver impedimento de um membro do tribunal, pode ser convocado o respectivo substituto, conforme a lei ou o regimento do tribunal."
+  ],
+  "hoje": "Hoje o Código de Processo Civil já lista hipóteses de impedimento de juiz, mas não inclui o caso de processo envolvendo quem o indicou ao tribunal nem o de agremiação à qual foi filiado.",
+  "segundo_o_autor": "Segundo a justificação, o impedimento do juiz é uma presunção automática de parcialidade, diferente da suspeição, que é mais subjetiva. O autor afirma que juízes indicados por chefes do Poder Executivo ficam em posição de dependência em relação a eles, criando o que chama de círculo vicioso entre indicados e políticos. Ele argumenta que a mesma lógica deve valer para ex-filiados a agremiações políticas que se tornaram magistrados.",
+  "depende_de": "O texto entra em vigor na data de sua publicação, sem exigir regulamentação posterior.",
+  "gerado_em": "2026-12-08T02:03:49Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

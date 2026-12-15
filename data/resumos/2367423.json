@@ -1,0 +1,48 @@
+{
+ "id": 2367423,
+ "titulo": "Define regras para empresas que operam sistemas de liquidação, registro e depósito do mercado financeiro",
+ "tldr": [
+  "Cria uma lei para as empresas que processam e liquidam operações e registram e guardam ativos financeiros. O Banco Central e a Comissão de Valores Mobiliários passam a autorizá-las e regulá-las, com regras de governança, risco e acesso.",
+  "Empresas que operam essas estruturas do mercado financeiro, seus participantes (bancos e instituições de pagamento), o Banco Central e a Comissão de Valores Mobiliários.",
+  "Aprovado pelo Plenário da Câmara em 18/11/2024 na forma de um texto substituto. Foi enviado ao Senado em 28/11/2024 e aguarda análise lá."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T19:02:19Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2367423",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2284019",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 6.385, de 1976",
+  "Lei nº 12.865, de 2013"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "db153eb9e240e99a",
+ "hash_tramitacao": "7950ea8827bec754",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "As infraestruturas do mercado financeiro são sistemas que processam e liquidam pagamentos e operações com títulos, guardam ativos e registram operações. Elas integram o Sistema de Pagamentos Brasileiro, regulado pelo Banco Central e pela Comissão de Valores Mobiliários.",
+  "na_pratica": [
+   "As empresas que operam essas infraestruturas dependem de autorização do Banco Central e devem agir de forma neutra, sem usar sua posição para obter vantagem ou prejudicar a concorrência.",
+   "O Banco Central e a Comissão de Valores Mobiliários passam a poder fixar regras de acesso, de ligação entre sistemas e até limites mínimos ou máximos para tarifas cobradas dos participantes.",
+   "As operadoras devem ter um plano de recuperação para crises, e uma liquidação concluída passa a ser irrevogável e incondicional.",
+   "O Banco Central classifica como sistemicamente importante a infraestrutura cujo porte ou função possa pôr em risco o sistema financeiro."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a exposição de motivos, a regra atual traz insegurança porque está em normas abaixo da lei e se afasta das práticas internacionais que o Brasil se comprometeu a adotar. O texto eleva essas regras ao nível de lei. O autor cita que várias empresas buscam autorização para registrar ativos como recebíveis de cartão e duplicatas eletrônicas, o que, segundo ele, pode facilitar crédito para micro e pequenas empresas, desde que a entrada seja segura.",
+  "depende_de": "Entra em vigor na publicação, mas boa parte depende de normas do Banco Central e da Comissão de Valores Mobiliários, que fixarão prazos de adaptação.",
+  "gerado_em": "2026-12-04T19:06:20Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

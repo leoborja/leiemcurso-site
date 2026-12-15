@@ -1,0 +1,48 @@
+{
+ "id": 2632577,
+ "titulo": "Obriga bancos a ressarcir em até 5 dias úteis vítimas de golpes no Pix e em transferências eletrônicas",
+ "tldr": [
+  "O banco de quem pagou devolve o valor do golpe mesmo sem recuperar o dinheiro, e a perda é dividida meio a meio com o banco que recebeu. Operadoras pagam se a fraude vier de troca de chip sem checar identidade.",
+  "Pessoas físicas, microempresas e pequenas empresas vítimas de fraude, bancos, instituições de pagamento, operadoras de telefonia e provedores de internet.",
+  "Aguarda a escolha de relator na Comissão de Comunicação da Câmara, onde chegou em 18/08/2026. Depois passa pelas comissões de Defesa do Consumidor, Finanças e Tributação e Constituição e Justiça."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T20:15:25Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2632577",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3147140",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 12.865, de 2013",
+  "Lei nº 8.078, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "7fef04d466cbd085",
+ "hash_tramitacao": "10fc7eb7a389b8fe",
+ "tentativa": 2,
+ "entenda": {
+  "contexto": "O Pix e outras transferências eletrônicas são regulados pelo Banco Central, seguindo diretrizes do Conselho Monetário Nacional. Bancos e instituições de pagamento operam as contas de quem envia e de quem recebe.",
+  "na_pratica": [
+   "Pessoas, microempresas e pequenas empresas vítimas de golpe no Pix ou em transferência passam a ter direito a ressarcimento integral em até 5 dias úteis, mesmo sem recuperar o dinheiro.",
+   "A vítima tem 80 dias corridos para contestar; o banco só pode negar se provar que ela participou da fraude ou agiu com dolo ou culpa grave.",
+   "O prejuízo não recuperado é dividido meio a meio entre o banco de quem pagou e o de quem recebeu; quem descumprir regras de prevenção arca com tudo.",
+   "Operadoras de telefonia respondem até o valor da transação se a fraude vier de troca de chip sem checar identidade ou de linha com cadastro falso."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o mecanismo atual do Banco Central só devolve o dinheiro que ainda estiver na conta do golpista, e os valores somem em segundos. O autor cita que a recuperação média ficou em torno de 9% do montante contestado. Segundo ele, o projeto transforma o direito de tentar reaver em direito de ser ressarcido, dividindo a perda entre os bancos. Ele compara com o Reino Unido, que adotou regra parecida.",
+  "depende_de": "Entra em vigor 180 dias após a publicação; o Banco Central, seguindo o Conselho Monetário Nacional, e a Anatel devem regulamentar, inclusive o valor máximo do ressarcimento.",
+  "gerado_em": "2026-12-04T20:18:24Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

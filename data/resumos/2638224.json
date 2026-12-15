@@ -1,0 +1,43 @@
+{
+ "id": 2638224,
+ "titulo": "Obriga auditoria e transparência de sistemas automatizados usados pelo governo federal",
+ "tldr": [
+  "Sistemas e algoritmos usados para decidir sobre benefícios, filas de saúde, vagas em creches e outros passam por auditoria independente antes de funcionar e a cada 12 meses. O cidadão pode pedir revisão e justificativa da decisão.",
+  "Órgãos e empresas públicas federais e cidadãos afetados por decisões automatizadas.",
+  "Foi juntado ao PL 728/2026 em 27/10/2026 e publicado em 28/10/2026. Aguarda encaminhamento na Câmara."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T19:55:36Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2638224",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3159161",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "f6f1fd43b9eab94f",
+ "hash_tramitacao": "ded354930f5a4e75",
+ "tentativa": 1,
+ "entenda": {
+  "contexto": "Órgãos federais usam programas de computador, modelos estatísticos e inteligência artificial para decidir ou apoiar decisões sobre benefícios sociais, filas da saúde, vagas em creches e escolas e seleção para programas públicos.",
+  "na_pratica": [
+   "Órgãos federais, autarquias, fundações e estatais controladas pela União passam a ter de submeter esses sistemas a auditoria independente antes de usá-los e, depois, pelo menos a cada doze meses.",
+   "Esses órgãos devem publicar na internet a finalidade do sistema, os critérios, o funcionamento em linguagem acessível, os relatórios de auditoria e as taxas de erro.",
+   "Quando não puder abrir o código do programa, o órgão deve publicar documentação técnica que permita auditoria e explicar o motivo da restrição.",
+   "O cidadão afetado por decisão tomada principalmente por sistema automatizado ganha direito a conhecer os critérios, pedir revisão, recorrer e receber justificativa."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, sistemas automatizados passaram a influenciar decisões sobre benefícios, saúde e vagas, e quanto maior essa influência, maior deve ser o controle sobre eles. O autor afirma que auditorias, publicação de critérios e direito de revisão permitem entender e corrigir essas decisões. Ele argumenta que a medida pode reduzir custos com falhas, retrabalho e ações na Justiça, e diz que ela respeita a Lei de Acesso à Informação e a lei de proteção de dados.",
+  "depende_de": "Entra em vigor cento e oitenta dias depois de publicada, e o Poder Executivo tem o mesmo prazo para regulamentar; o texto não indica a fonte dos recursos para as auditorias.",
+  "gerado_em": "2026-12-04T19:59:10Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

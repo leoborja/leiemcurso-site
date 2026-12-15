@@ -1,0 +1,50 @@
+{
+ "id": 2386124,
+ "titulo": "Cria regras nacionais para planos de stock options, opções de compra de ações para funcionários",
+ "tldr": [
+  "Define como empresas podem oferecer a funcionários e colaboradores o direito de comprar ações no futuro por preço fixado hoje, com natureza mercantil e tributação só na venda das ações.",
+  "Empresas que oferecem planos de opção de compra de ações e seus funcionários, terceirizados e colaboradores beneficiários.",
+  "Recebida do Senado e tramita junto com outro projeto (PL 286/2015); aguarda análise na Comissão de Trabalho da Câmara, com audiência pública aprovada em 16/10/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "justificacao_senado",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T01:26:25Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2386124",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2324818",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 6.404, de 1976"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "e50b31b768212b97",
+ "hash_tramitacao": "2474e6b6c96dae74",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Stock options são contratos pelos quais uma empresa dá a funcionários ou colaboradores o direito de comprar ações dela no futuro, por preço fixado hoje. A Lei das Sociedades por Ações já permite esse mecanismo, sem detalhar as regras.",
+  "na_pratica": [
+   "Empresas que adotarem o plano devem definir por escrito beneficiários, prazos e preço de exercício das opções.",
+   "Funcionários só podem vender as ações adquiridas após 12 meses do exercício da opção, salvo decisão diferente da empresa.",
+   "O ganho só é tributado pelo imposto de renda no momento em que o beneficiário vende as ações, não quando as adquire.",
+   "As opções não entram no contrato de trabalho nem geram cobrança de encargo trabalhista ou previdenciário."
+  ],
+  "hoje": "A Lei das Sociedades por Ações já permite que empresas com capital autorizado outorguem opção de compra de ações a administradores, empregados ou prestadores de serviço, sem detalhar prazos, tributação ou natureza do instrumento.",
+  "segundo_o_autor": "Segundo a justificação, a falta de lei específica sobre stock options no Brasil gera insegurança jurídica, com discussões sobre se os valores recebidos têm natureza salarial. O autor afirma que isso desestimula empresas a adotar esse incentivo e prejudica profissionais. Ele cita decisões do Tribunal Superior do Trabalho que já reconheceram a natureza mercantil desses planos.",
+  "depende_de": "O texto entra em vigor na data de publicação, sem outra condição.",
+  "gerado_em": "2026-12-08T01:26:25Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

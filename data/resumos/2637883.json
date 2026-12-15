@@ -1,0 +1,46 @@
+{
+ "id": 2637883,
+ "titulo": "Reduz para 9% a contribuição sobre o lucro de resseguradoras brasileiras e tira o adicional do IR",
+ "tldr": [
+  "Resseguradoras locais pagam 9% de CSLL a partir de 2027 e deixam de pagar o adicional do Imposto de Renda a partir de 2030. Prejuízos não compensados em 3 anos podem ser abatidos sem o limite de 30%.",
+  "Resseguradoras locais, isto é, empresas com sede no Brasil que dão seguro às seguradoras.",
+  "Virou a Lei 15.525/2026 em 28/09/2026. Foi aprovada na Câmara em 13/08/2026 e depois no Senado."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-14T22:36:29Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2637883",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3158459",
+ "inteiro_teor": "completo",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/L15525.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "8848c23b2f23da96",
+ "hash_tramitacao": "cc4848a942d07b81",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Resseguro é o seguro das seguradoras: elas repassam parte dos riscos a resseguradoras. A CSLL é uma contribuição federal cobrada sobre o lucro das empresas.",
+  "na_pratica": [
+   "Resseguradoras locais passam a pagar 9% de CSLL a partir de 1º de janeiro de 2027.",
+   "A partir de 1º de janeiro de 2030, elas deixam de pagar o adicional do Imposto de Renda das empresas.",
+   "Prejuízos não compensados em 3 anos podem ser abatidos do lucro sem o limite de 30% por ano, inclusive os anteriores à lei."
+  ],
+  "hoje": "As resseguradoras pagavam a CSLL de 15% das seguradoras e só podiam abater prejuízos antigos até 30% do lucro de cada ano.",
+  "segundo_o_autor": "Segundo a justificação, resseguradoras locais pagam mais de 40% de tributos sobre o lucro, enquanto as estrangeiras atuam no país sem recolhê-los. O autor afirma que a alíquota menor e o fim do limite de compensação corrigem essa diferença e a natureza cíclica do setor. Ele cita que a fatia das nacionais caiu para 28% em 2024. O projeto original não tratava do adicional do Imposto de Renda.",
+  "depende_de": "Vale desde a publicação, mas a nova CSLL e a compensação valem a partir de 2027, e o fim do adicional do IR, a partir de 2030.",
+  "gerado_em": "2026-12-14T22:36:29Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

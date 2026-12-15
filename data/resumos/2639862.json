@@ -1,0 +1,43 @@
+{
+ "id": 2639862,
+ "titulo": "Cria regras para venda direta de energia entre consumidores que geram a própria eletricidade",
+ "tldr": [
+  "Quem gera energia em pequena escala, como com painéis solares, poderia vender a sobra direto a outros consumidores por contratos ou plataformas digitais. Trata ainda de comunidades de energia e armazenamento.",
+  "Pequenos geradores de energia, consumidores, distribuidoras, plataformas digitais de energia e a Aneel.",
+  "Aguarda a escolha de relator na Comissão de Ciência, Tecnologia e Inovação da Câmara desde 04/09/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-04T20:06:00Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2639862",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3163052",
+ "inteiro_teor": "cortado",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "8f9d2b7edd62752a",
+ "hash_tramitacao": "d9403fbf48420838",
+ "tentativa": 2,
+ "entenda": {
+  "contexto": "A micro e a minigeração distribuída são pequenas usinas, como painéis solares em casas e empresas, ligadas à rede da distribuidora. A Agência Nacional de Energia Elétrica regula o setor.",
+  "na_pratica": [
+   "Quem produz energia em micro ou minigeração distribuída passa a poder vender a sobra livremente, com preço combinado e acesso à rede sem discriminação.",
+   "Consumidores passam a poder comprar energia direto desses produtores, por contrato ou plataforma autorizada, e ganham direito de escolher o fornecedor.",
+   "As distribuidoras continuam responsáveis pela operação e manutenção da rede e recebem pagamento pelo uso dela.",
+   "Plataformas de negociação de energia devem guardar registros auditáveis e ter proteção contra ataques digitais; infrações sujeitam a sanções."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a lei atual da geração distribuída foi feita para um modelo de compensação de créditos e não acompanha novidades como armazenamento de energia, contratos digitais automáticos e blockchain. O autor afirma que o texto dá segurança jurídica para que os consumidores também produzam, armazenem e vendam energia, sem substituir o modelo atual. Ele argumenta que a venda da energia que sobra amplia a concorrência, incentiva investimentos privados e ajuda a reduzir as emissões de gases.",
+  "depende_de": "Entra em vigor 180 dias depois de publicado, e boa parte das regras depende de regulamentação da Agência Nacional de Energia Elétrica. O trecho disponível não indica a fonte dos recursos dos programas de incentivo.",
+  "gerado_em": "2026-12-04T20:09:00Z",
+  "versao": "2026-12-04.3",
+  "modelo": "opus"
+ }
+}

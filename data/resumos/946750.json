@@ -1,0 +1,50 @@
+{
+ "id": 946750,
+ "titulo": "Cria regulação de preços para órteses, próteses e produtos de saúde",
+ "tldr": [
+  "A Câmara de Regulação do Mercado de Medicamentos passa também a fixar e ajustar preços de órteses, próteses e outros produtos para saúde, com teto de preço calculado por fórmula oficial.",
+  "Empresas produtoras, importadoras e distribuidoras de órteses, próteses e produtos para saúde, e o órgão regulador CMED.",
+  "Aguarda parecer na Comissão de Saúde da Câmara, tramitando apensada a outro projeto, desde 11/11/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T04:28:32Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=946750",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1300702",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 10.742, de 2003",
+  "Lei nº 6.360, de 1976",
+  "Lei nº 8.080, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "67a0c31a7a858399",
+ "hash_tramitacao": "4bd819f6f08d4c81",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A CMED é o órgão federal que hoje fixa e ajusta preços de medicamentos, usando uma fórmula com índice de inflação e fatores de produtividade.",
+  "na_pratica": [
+   "Empresas produtoras, importadoras e distribuidoras de órteses, próteses e produtos para saúde passam a ter de seguir regras de preço fixadas pela CMED.",
+   "O ajuste de preços desses produtos passa a seguir um teto calculado com o IPCA, um fator de produtividade e um fator de ajuste entre preços do setor.",
+   "A CMED passa a poder exigir informações de custo e preço das empresas e aplicar penalidades administrativas em caso de descumprimento."
+  ],
+  "hoje": "Hoje a Lei nº 10.742 regula apenas o setor farmacêutico (medicamentos), sem abranger órteses, próteses, equipamentos e materiais médico-hospitalares.",
+  "segundo_o_autor": "Segundo a justificação, o setor de órteses, próteses e produtos para saúde no Brasil tem falhas de mercado, com preços diferentes entre regiões próximas e assimetria de informação entre pacientes e empresas. O autor afirma que o mesmo modelo usado para medicamentos pela CMED, que teria baixado preços de remédios em cerca de 35% entre 2004 e 2011 segundo estudo da Anvisa citado por ele, pode reduzir essa assimetria e os preços no novo setor.",
+  "depende_de": "O texto entra em vigor na data de publicação; alguns critérios de regulação ficam a cargo de regulamento a ser editado pela CMED.",
+  "gerado_em": "2026-12-08T04:28:32Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

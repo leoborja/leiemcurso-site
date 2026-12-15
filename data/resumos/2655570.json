@@ -1,0 +1,46 @@
+{
+ "id": 2655570,
+ "titulo": "Cria regras para conter gastos federais, limitar compensação de tributos e reduzir benefícios fiscais",
+ "tldr": [
+  "O governo federal pode bloquear gastos mesmo com a meta fiscal dentro da margem de tolerância, limitar o uso de créditos para abater tributos e aplicar só 80% de vários benefícios fiscais abrangidos pela Lei Complementar 224.",
+  "Governo federal, empresas que usam créditos para pagar tributos ou têm benefícios fiscais, e programas com gasto limitado, como o Proex.",
+  "Virou a Lei Complementar 239, de 24/11/2026, depois de aprovada no Plenário da Câmara em 23/11/2026 por 353 votos a 128."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-14T22:36:29Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2655570",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3199234",
+ "inteiro_teor": "completo",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/leis/lcp/Lcp239.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "aeb5ce5c6daa75d6",
+ "hash_tramitacao": "3d90871f0b372c4e",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Lei Complementar 200, de 2023, fixa limites para o crescimento dos gastos do governo federal e metas de resultado primário, que é a diferença entre o que o governo arrecada e o que gasta, sem contar os juros da dívida.",
+  "na_pratica": [
+   "O Poder Executivo pode bloquear despesas quando o resultado das contas ficar na faixa de baixo da margem de tolerância da meta fiscal.",
+   "A partir de 2027, nos anos em que houver os dois tipos de bloqueio de despesas, o gasto federal cresce no máximo 2% ao ano acima da inflação.",
+   "Empresas que abatem tributos federais com créditos de outros tributos podem ter esse abatimento reduzido, em percentuais definidos por ato do Poder Executivo.",
+   "Vários benefícios fiscais abrangidos pela Lei Complementar 224, de 2025, passam a valer em 80%: quem tinha isenção paga 20% da alíquota normal, e créditos ficam limitados a 80% do valor."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "",
+  "depende_de": "Vale desde a publicação; a redução dos benefícios fiscais começa no quarto mês após a publicação ou em 1º de janeiro de 2027, conforme o tributo.",
+  "gerado_em": "2026-12-14T22:36:29Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

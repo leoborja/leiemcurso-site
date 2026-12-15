@@ -1,0 +1,47 @@
+{
+ "id": 1202001931,
+ "titulo": "Muda as regras de taxas de cartório em Minas e reorganiza o fundo que compensa atos gratuitos",
+ "tldr": [
+  "Muda a forma de calcular taxas de cartório em averbações e partilhas de divórcio. Registrar uma escritura de imóvel passa a exigir o pagamento integral das parcelas destinadas ao Judiciário e a outros órgãos. O fundo Recompe ganha nova gestão.",
+  "Cartórios de notas e de registro, quem registra imóveis ou faz divórcio em cartório, prefeituras e órgãos do sistema de Justiça de Minas Gerais.",
+  "Virou a Lei 25.125, sancionada pelo Governador em 30/12/2024. O texto aprovado foi um substitutivo, com emendas."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T00:54:04Z",
+ "revisado": false,
+ "url_fonte": "https://www.almg.gov.br/projetos-de-lei/PL/1931/2020",
+ "url_inteiro_teor": "https://www.almg.gov.br/atividade-parlamentar/projetos-de-lei/texto/?tipo=PL&num=1931&ano=2020",
+ "inteiro_teor": "cortado",
+ "texto_final": "https://www.almg.gov.br/legislacao-mineira/texto/LEI/25125/2024/",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "035c8ef46df2ff42",
+ "hash_tramitacao": "16a5b4b8b2cc9937",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Os emolumentos são as taxas pagas aos cartórios. O Recompe é um fundo que paga os cartórios pelos atos gratuitos previstos em lei e complementa a renda dos cartórios que não se sustentam.",
+  "na_pratica": [
+   "O cartório de imóveis só registra uma escritura se as parcelas destinadas ao Tribunal de Justiça, ao Recompe, ao Ministério Público, à Defensoria e à Advocacia-Geral do Estado tiverem sido pagas integralmente.",
+   "O Recompe passa a ser um fundo privado, criado por entidades de cartórios e gerido por uma comissão, que deve apresentar demonstrativos mensais dos valores arrecadados e repassados.",
+   "Correções de erro do próprio cartório e alguns atos de entidades de assistência social passam a ser gratuitos.",
+   "As prefeituras pagam uma certidão a cada aviso de troca de dono de imóvel enviado pelos cartórios."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, os emolumentos e a taxa de fiscalização do Judiciário são dinheiro público e precisam de controle e transparência. O autor afirma que o Recompe era administrado por um sindicato privado e precisava ser reestruturado. Segundo ele, o controle desse dinheiro cabe ao Tribunal de Justiça. O projeto original previa levar a gestão desses recursos para o controle do Tribunal de Justiça.",
+  "depende_de": "Entra em vigor na publicação. O Tribunal de Justiça tem noventa dias para regulamentar a cobrança, e a nova gestão do Recompe deve ser implantada em quarenta e cinco dias, com possível prorrogação.",
+  "gerado_em": "2026-12-15T00:54:04Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

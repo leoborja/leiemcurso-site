@@ -1,0 +1,50 @@
+{
+ "id": 2427825,
+ "titulo": "Cria regras próprias para os novos impostos sobre consumo em compra, venda, aluguel e construção de imóveis",
+ "tldr": [
+  "Define como o IBS e a CBS, tributos criados pela reforma tributária, serão cobrados em operações com imóveis feitas por empresas, lista operações que ficam fora da cobrança e fixa o que entra no cálculo.",
+  "Construtoras, incorporadoras, loteadoras, imobiliárias, administradoras e empresas ou profissionais que vendem ou alugam imóveis, além de inquilinos.",
+  "Aguarda despacho do presidente da Câmara dos Deputados desde a apresentação, em 17/04/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T02:36:45Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2427825",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2409305",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Constituição Federal",
+  "Lei nº 8.245, de 1991"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "7d20f3b42650c9b6",
+ "hash_tramitacao": "b6ed88510e968d7a",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A reforma tributária de 2023 criou o IBS, imposto de estados e municípios, e a CBS, contribuição federal, ambos sobre bens e serviços. A Constituição prevê que lei complementar crie regras específicas para operações com imóveis.",
+  "na_pratica": [
+   "Empresas de construção, incorporação, loteamento, venda, aluguel, administração e intermediação de imóveis passam a pagar IBS e CBS por essas regras.",
+   "Ficam sem a cobrança operações como troca de imóveis, herança, doação, empréstimo gratuito, usucapião e desapropriação.",
+   "O imposto é devido quando o dinheiro é recebido, mesmo em parcelas, no município onde o imóvel fica; o valor do terreno sem obras sai da conta.",
+   "No aluguel, o IBS e a CBS são somados ao valor e repassados por inteiro ao inquilino, destacados no documento fiscal."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a reforma tributária exige regras próprias para o setor de imóveis, que tem pagamentos em parcelas e operações de longo prazo. O autor afirma que o texto dá segurança jurídica e deixa sem cobrança operações não comerciais, como usucapião e herança, para estimular a regularização de imóveis. Ele compara a proposta com regimes adotados na maioria dos países da União Europeia que usam imposto sobre valor agregado.",
+  "depende_de": "A Receita Federal e o Comitê Gestor do IBS devem regulamentar a lei em até 120 dias; ela entra em vigor na publicação.",
+  "gerado_em": "2026-12-15T02:36:45Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

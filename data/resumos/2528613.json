@@ -1,0 +1,46 @@
+{
+ "id": 2528613,
+ "titulo": "Muda os valores e as regras do adicional de qualificação dos servidores do Judiciário federal",
+ "tldr": [
+  "O adicional pago por diplomas e cursos passa a ser calculado em múltiplos de um valor de referência, com 5 vezes para doutorado e 3,5 para mestrado, e inclui segunda graduação e certificações profissionais.",
+  "Servidores das carreiras do Poder Judiciário da União, incluindo técnicos judiciários nomeados com exigência de nível médio.",
+  "Virou a Lei 15.292 em 19/12/2025. Foi aprovada no Plenário da Câmara em 04/11/2025, com urgência, e depois no Senado."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-14T23:03:33Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2528613",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2942481",
+ "inteiro_teor": "completo",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/L15292.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "4c232e333c7d9cec",
+ "hash_tramitacao": "e0b944ba1923bafc",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O adicional de qualificação é um valor extra no salário dos servidores do Judiciário federal pago por títulos, diplomas e cursos em áreas de interesse dos tribunais. Sai do orçamento de cada órgão do Judiciário, que define em regulamento as áreas aceitas.",
+  "na_pratica": [
+   "Servidores com doutorado recebem 5 vezes o valor de referência, e com mestrado 3,5 vezes; os dois não se somam.",
+   "Especialização vale 1 vez o valor (até 2), segunda graduação 1 vez e certificação profissional 0,5 vez (até 2); a soma desses três fica limitada a 2 vezes o valor.",
+   "Cada bloco de 120 horas de cursos de capacitação vale 0,2 vez o valor, até 3 blocos, válido por 4 anos e somável aos demais.",
+   "Técnicos judiciários nomeados com exigência de nível médio têm direito ao adicional pelo primeiro curso de graduação."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "",
+  "depende_de": "O pagamento depende de autorização expressa no orçamento anual e de dinheiro suficiente em cada órgão do Judiciário, que paga a despesa; a lei vale desde a publicação.",
+  "gerado_em": "2026-12-14T23:03:33Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}
