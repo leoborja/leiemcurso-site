@@ -1,0 +1,51 @@
+{
+ "id": 2080210,
+ "titulo": "Reduz a cada ano os limites de consumo para escolher livremente o fornecedor de energia elétrica",
+ "tldr": [
+  "O limite de carga para comprar energia no mercado livre cai 750 kW por ano até acabar, e o de quem compra energia de fontes incentivadas cai 125 kW por ano. Quem sair poderá voltar à tarifa regulada avisando com um ano.",
+  "Consumidores de energia elétrica, distribuidoras e demais fornecedores de energia.",
+  "Tramita junto com o PL 2987/2015. Está na Comissão de Constituição e Justiça da Câmara, que designou relator em 24/11/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T01:12:43Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2080210",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1445266",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.074, de 1995",
+  "Lei nº 9.427, de 1996",
+  "Lei nº 10.848, de 2004"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "9d0611e814522de8",
+ "hash_tramitacao": "fc3f0920808c482c",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "No mercado livre de energia, o consumidor escolhe de quem compra eletricidade e negocia preço. Os demais pagam tarifa regulada à distribuidora local. A lei fixa limites de consumo para entrar no mercado livre.",
+  "na_pratica": [
+   "Consumidores ficam com o limite de carga para escolher fornecedor reduzido em 750 kW no início de cada ano, em qualquer tensão, até não haver mais restrição.",
+   "Consumidores ou grupos de consumidores que compram energia de fontes incentivadas têm o limite mínimo reduzido em 125 kW por ano até acabar.",
+   "Consumidores sem contrato com prazo podem mudar de fornecedor um ano após avisar a distribuidora.",
+   "Distribuidoras podem vender a energia contratada equivalente ao consumo dos clientes que migrarem."
+  ],
+  "hoje": "A escolha do fornecedor vale para consumidores com carga a partir de 3.000 kW ou 10.000 kW, conforme a tensão e a data de ligação, e o prazo para exercer a opção pode chegar a 36 meses após o aviso.",
+  "segundo_o_autor": "Segundo a justificação, o mercado livre dá previsibilidade de gastos e a concorrência reduz o preço da energia, mas só grandes consumidores têm acesso. O autor propõe reduzir os limites até, após quatro anos, todos poderem escolher. Ele afirma que o prazo atual de cinco anos para voltar à tarifa regulada é exagerado e propõe um ano.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-23T01:12:43Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

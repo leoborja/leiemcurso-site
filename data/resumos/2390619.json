@@ -1,0 +1,48 @@
+{
+ "id": 2390619,
+ "titulo": "Inclui áreas comuns de prédios para famílias de baixa renda na tarifa social de energia",
+ "tldr": [
+  "A conta de luz das áreas comuns de prédios residenciais para famílias da faixa de menor renda do Minha Casa, Minha Vida passa a ter o desconto da Tarifa Social de Energia Elétrica.",
+  "Condomínios de prédios para famílias com renda mensal de até R$ 2.640,00 do Minha Casa, Minha Vida e seus moradores.",
+  "Aprovado com mudanças na Comissão de Minas e Energia em 03/12/2025. Aguarda relator na Comissão de Finanças e Tributação desde 08/12/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T14:31:05Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2390619",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2334170",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 12.212, de 2010",
+  "Lei nº 14.620, de 2023"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "9057aa801549beae",
+ "hash_tramitacao": "69ba21612a9a0834",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Tarifa Social de Energia Elétrica dá desconto na conta de luz de famílias de baixa renda inscritas no Cadastro Único ou com beneficiário do BPC. Hoje vale para a casa da família.",
+  "na_pratica": [
+   "A ligação de energia das áreas comuns, como iluminação e bombas d'água, de prédios para famílias da Faixa Urbano 1 passa a ter o desconto da tarifa social.",
+   "A Faixa Urbano 1 do Minha Casa, Minha Vida reúne famílias urbanas com renda bruta mensal de até R$ 2.640,00."
+  ],
+  "hoje": "O desconto é de 100% sobre o consumo até 80 kWh por mês e vale só para uma unidade por família de baixa renda, sem incluir áreas comuns de condomínio.",
+  "segundo_o_autor": "Segundo a justificação, famílias que recebem apartamentos de programas habitacionais têm dificuldade para pagar a energia das áreas comuns do condomínio, como iluminação e bombeamento de água. O autor afirma que estender a tarifa social a esses condomínios alivia as despesas e evita que famílias se desfaçam do imóvel.",
+  "depende_de": "Entra em vigor sessenta dias depois de publicada; o texto não indica a fonte dos recursos para o desconto.",
+  "gerado_em": "2026-12-22T14:31:05Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

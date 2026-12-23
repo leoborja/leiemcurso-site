@@ -1,0 +1,50 @@
+{
+ "id": 2638121,
+ "titulo": "Cria cadastro nacional que cruza dados de benefícios sociais para revisar quem tem direito e achar fraudes",
+ "tldr": [
+  "Bases como CadÚnico, INSS e Receita Federal passam a ser integradas, usando o CPF, para revisar periodicamente benefícios como o BPC e bloquear pagamentos duplicados ou indevidos.",
+  "Quem recebe benefícios sociais ou deduções, órgãos federais, estaduais e municipais que gerenciam esses dados.",
+  "Tramita junto com outro projeto (apensado), na Comissão de Trabalho da Câmara desde 03/11/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:43:49Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2638121",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3159006",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 13.709, de 2018",
+  "Lei nº 8.213, de 1991"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "d40aa0d33adcbd33",
+ "hash_tramitacao": "5a5978cb8075453c",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Benefícios sociais, como o BPC (pagamento mensal a idosos e pessoas com deficiência de baixa renda), são registrados em bases separadas, como o CadÚnico e o INSS. O texto cria o Cadastro Nacional Integrado de Benefícios, administrado por um comitê gestor nacional.",
+  "na_pratica": [
+   "Órgãos que gerenciam benefícios, renda ou tributos passam a ser obrigados a integrar suas bases ao cadastro.",
+   "O cadastro pode suspender de forma preventiva novos pagamentos quando o cruzamento de dados apontar indícios, com direito de defesa.",
+   "Órgãos federais têm 12 meses após o regulamento para se adequar; estados e municípios, 24 meses para se integrar ou firmar plano de integração.",
+   "O comitê gestor deve ser instalado em até 60 dias após a publicação."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a falta de integração entre as bases do INSS, da assistência social e da Receita permite pagamentos indevidos e fraudes. O autor cita auditoria do Tribunal de Contas da União segundo a qual 6,3% dos beneficiários do BPC não atendem aos critérios. Ele afirma que o texto prevê salvaguardas, como análise humana antes de cancelar benefício e prazo de defesa.",
+  "depende_de": "Depende de regulamento do Poder Executivo em até 180 dias; as despesas sairão de verba própria no orçamento e de programas de modernização.",
+  "gerado_em": "2026-12-23T00:43:49Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

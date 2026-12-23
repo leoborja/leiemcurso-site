@@ -1,0 +1,48 @@
+{
+ "id": 2130732,
+ "titulo": "Define que boletos sejam liquidados pela ordem em que foram pagos, com prioridade para os agendados",
+ "tldr": [
+  "Bancos e câmaras de compensação passam a processar boletos, de preferência, na ordem em que os pagamentos foram feitos. Pagamentos agendados para débito em conta em data marcada devem, sempre que possível, ter prioridade.",
+  "Quem paga boletos, bancos que recebem os pagamentos e as câmaras que fazem a compensação entre bancos.",
+  "Aprovado na Comissão de Finanças e Tributação em 14/08/2024. Aguarda designação de relator na Comissão de Constituição e Justiça e de Cidadania desde 28/08/2024, com outro projeto apensado."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T01:34:40Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2130732",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1548008",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 10.214, de 2001"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "6c36b3d092aabd24",
+ "hash_tramitacao": "d1c05be90427fac6",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Quando alguém paga um boleto, o dinheiro passa do banco do pagador para o banco de quem cobra por meio de câmaras de compensação e liquidação, que somam e acertam os valores entre os bancos dentro do sistema de pagamentos brasileiro.",
+  "na_pratica": [
+   "As câmaras de compensação passam a seguir, como critério preferencial, a ordem em que os pagamentos de boletos foram feitos nos bancos.",
+   "Boletos agendados por correntistas para débito em conta numa data marcada devem, sempre que possível, ser processados antes dos demais.",
+   "A regra vale para as etapas de processamento, compensação e liquidação dos boletos."
+  ],
+  "hoje": "A lei atual permite que as câmaras façam a compensação somando o saldo devedor e credor de cada banco em relação aos outros, sem fixar ordem de processamento dos boletos.",
+  "segundo_o_autor": "Segundo a justificação, o acerto de boletos entre bancos é feito em lotes e pode levar até três dias úteis, embora o dinheiro já tenha saído da conta do pagador. O autor afirma que boletos pagos no mesmo dia e hora acabam liquidados em datas diferentes, o que prejudica quem paga cedo ou agenda o débito. Segundo ele, seguir a ordem dos pagamentos e priorizar os agendados corrige essa distorção.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-23T01:34:40Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

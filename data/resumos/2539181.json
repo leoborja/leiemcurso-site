@@ -1,0 +1,45 @@
+{
+ "id": 2539181,
+ "titulo": "Cria regras de transparência bancária e garante a portabilidade gratuita de dados financeiros",
+ "tldr": [
+  "Clientes podem transferir seus dados financeiros a outro banco em até 5 dias úteis, sem custo. Bancos devem informar juros e tarifas antes do contrato, dar extrato mensal de serviços e avisar 60 dias antes de fechar uma conta.",
+  "Clientes de bancos e de outras instituições autorizadas pelo Banco Central, essas instituições e os órgãos de defesa do consumidor.",
+  "Aguarda novo parecer na Comissão de Defesa do Consumidor, após nova apensação; o projeto foi devolvido ao relator em 18/11/2026. Tramita com outros projetos apensados."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:29:16Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2539181",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2964800",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "925fa4f546ad9777",
+ "hash_tramitacao": "21010a44b854a808",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Open Banking é o sistema em que o cliente autoriza o compartilhamento de seus dados bancários com outras instituições. O Banco Central regula as instituições financeiras e, pelo texto, divide a fiscalização com os órgãos de defesa do consumidor.",
+  "na_pratica": [
+   "Bancos ficam proibidos de cobrar taxa não informada antes e de debitar na conta valor sem autorização escrita no contrato.",
+   "Clientes podem trocar a qualquer momento seu pacote de serviços bancários, sem custo.",
+   "Quem descumprir devolve em dobro o valor cobrado, paga multa e, se reincidir, pode ter suspensa a autorização para novos contratos de crédito.",
+   "O texto cria uma plataforma pública e gratuita para comparar juros e tarifas, um fundo de educação financeira abastecido por multas e cursos gratuitos dados pelos bancos."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, os clientes enfrentam tarifas ocultas, dificuldade para trocar de banco, contas encerradas sem aviso e falta de educação financeira. O autor afirma que a portabilidade de dados e a transparência aumentam a concorrência e reduzem o endividamento. Ele cita como modelo o Open Banking do Reino Unido, regras da União Europeia e da Austrália.",
+  "depende_de": "Entra em vigor 180 dias após a publicação; o Banco Central pode regulamentar a portabilidade e deve definir o conteúdo dos cursos.",
+  "gerado_em": "2026-12-22T04:29:16Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "id": 2352562,
+ "titulo": "Muda as faixas de desconto da Tarifa Social de Energia Elétrica para famílias de baixa renda",
+ "tldr": [
+  "O desconto passa a ser de 65% até 100 kWh/mês, 40% de 101 a 250 kWh/mês e 20% de 251 a 460 kWh/mês, sem desconto acima disso.",
+  "Famílias de baixa renda beneficiárias da Tarifa Social e as distribuidoras de energia elétrica.",
+  "Tramita junto (apensado) com o PL 1178/2022 e está na Comissão de Finanças e Tributação da Câmara desde 15/05/2023. Será votado pelo Plenário."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T16:01:56Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2352562",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2247598",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 12.212, de 2010",
+  "Lei nº 8.742, de 1993"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "2e07f6277048cfc2",
+ "hash_tramitacao": "775ed83f754d4752",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Tarifa Social de Energia Elétrica dá desconto na conta de luz a famílias do Cadastro Único com renda por pessoa de até meio salário mínimo e a quem recebe o BPC, benefício assistencial a idosos e pessoas com deficiência.",
+  "na_pratica": [
+   "Famílias beneficiárias passam a ter 65% de desconto na parte do consumo até 100 kWh/mês.",
+   "O consumo entre 101 e 250 kWh/mês recebe 40% de desconto, e entre 251 e 460 kWh/mês, 20%.",
+   "A parte do consumo acima de 460 kWh/mês não tem desconto."
+  ],
+  "hoje": "A família beneficiária tem desconto de 100% na parte do consumo até 80 kWh/mês e nenhum desconto no que passar disso.",
+  "segundo_o_autor": "Segundo a justificação, o calor no país e as mudanças climáticas aumentaram o consumo de energia, e os salários não acompanham as tarifas. O autor afirma que as faixas atuais estão defasadas e que quem consome pouco mal consegue acender as lâmpadas. Ele cita dado do Procel de que uma geladeira de uma porta consome 25,20 KWh.",
+  "depende_de": "Entra em vigor na data de publicação; o texto não indica a fonte dos recursos para os novos descontos.",
+  "gerado_em": "2026-12-22T16:01:56Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

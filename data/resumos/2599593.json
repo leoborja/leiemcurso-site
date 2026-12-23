@@ -1,0 +1,50 @@
+{
+ "id": 2599593,
+ "titulo": "Proíbe publicidade do governo em canais incluídos em cadastro de disseminadores de desinformação e ódio",
+ "tldr": [
+  "Cria um cadastro federal de pessoas, perfis e veículos que espalham desinformação ou discurso de ódio de forma repetida, e proíbe que anúncios pagos com dinheiro público sejam veiculados neles.",
+  "Órgãos públicos que contratam publicidade, agências de propaganda, perfis, sites e veículos de comunicação, e plataformas de anúncios automatizados.",
+  "A Comissão de Comunicação aprovou em 25/11/2026 parecer pela rejeição. Desde 30/11/2026 está na Comissão de Finanças e Tributação, sem relator."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:30:05Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2599593",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3072514",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 12.232, de 2010",
+  "Lei nº 12.965, de 2014"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "c3b3b35bc442903c",
+ "hash_tramitacao": "bc62fdda622d0d41",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A publicidade oficial é a propaganda paga por órgãos públicos de todos os Poderes e níveis de governo, contratada por meio de agências de propaganda, segundo uma lei de 2010 que traz as regras dessas licitações.",
+  "na_pratica": [
+   "Um órgão do Poder Executivo federal passa a manter o cadastro, com apoio de checadores de fatos independentes, e a publicar a lista todo mês.",
+   "Quem for incluído no cadastro tem direito a processo administrativo com defesa e pode pedir revisão ou exclusão.",
+   "Órgãos públicos ficam proibidos de anunciar nos inscritos, também via plataformas automáticas, e os planos de mídia devem prever como evitar isso.",
+   "O órgão federal deve pedir às plataformas a retirada imediata de conteúdos como racismo, apologia ao nazismo, homofobia e incitação à violência."
+  ],
+  "hoje": "Hoje a lei de publicidade oficial define o que são serviços de publicidade e como contratá-los, sem restringir onde os anúncios podem ser veiculados por causa do conteúdo do canal.",
+  "segundo_o_autor": "Segundo a justificação, conteúdos enganosos ganham mais alcance nas plataformas e geram lucro aos produtores por meio de anúncios, inclusive os distribuídos de forma automática. O autor afirma que é preciso cortar o fluxo de dinheiro público para esses canais. Ele compara com as políticas de proteção de marca que empresas privadas já adotam para não anunciar em ambientes de ódio ou notícias falsas.",
+  "depende_de": "Entra em vigor 180 dias após a publicação e depende de regulamento do Poder Executivo federal com os critérios do cadastro.",
+  "gerado_em": "2026-12-23T00:30:05Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

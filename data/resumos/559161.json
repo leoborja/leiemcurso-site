@@ -1,0 +1,47 @@
+{
+ "id": 559161,
+ "titulo": "Muda o registro de óbito para mostrar só a causa imediata da morte",
+ "tldr": [
+  "O registro de óbito no cartório passa a informar apenas a causa imediata da morte, e não outras doenças da pessoa.",
+  "Cartórios de registro civil e famílias de pessoas que morreram.",
+  "Tramita junto com o PL 1614/2007 na Comissão de Constituição e Justiça da Câmara, que designou relator em 29/11/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:36:20Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=559161",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1037486",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 6.015, de 1973"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "c53348146e025981",
+ "hash_tramitacao": "d793d6c263d8aa94",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O registro de óbito é feito no cartório e dá origem à certidão de óbito. A lei lista o que ele deve conter, como data, local e causa da morte.",
+  "na_pratica": [
+   "Cartórios passam a registrar se a morte foi natural ou violenta e apenas a causa imediata conhecida, com o nome de quem atestou.",
+   "Outras doenças que a pessoa tinha deixam de aparecer no registro, se não forem a causa imediata."
+  ],
+  "hoje": "O registro de óbito informa se a morte foi natural ou violenta e a causa conhecida, com o nome de quem atestou.",
+  "segundo_o_autor": "Segundo a justificação, a certidão de óbito tem valor só civil e não precisa trazer informações médicas como a infecção pelo HIV, que causa constrangimento às famílias. A autora afirma que os dados de saúde já vêm da declaração de óbito, feita antes da certidão. Ela diz que a causa imediata da morte nesses casos costuma ser outra doença.",
+  "depende_de": "Entra em vigor noventa dias depois de publicada.",
+  "gerado_em": "2026-12-22T15:36:20Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

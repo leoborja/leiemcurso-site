@@ -1,0 +1,49 @@
+{
+ "id": 2599741,
+ "titulo": "Obriga auditorias periódicas de vieses em sistemas de inteligência artificial de alto risco",
+ "tldr": [
+  "Responsáveis por sistemas de IA de alto risco ou usados em serviços públicos essenciais terão de passar por auditorias independentes e periódicas para achar e corrigir discriminação nos resultados.",
+  "Empresas e órgãos que operam sistemas de inteligência artificial de alto risco ou usados em serviços públicos essenciais.",
+  "Tramita junto com o PL 2338/2023 no Plenário da Câmara, com urgência aprovada em 16/12/2026. A relatoria foi designada em 17/12/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:38:57Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2599741",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3072672",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 12.965, de 2014"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "510346c63466f3cb",
+ "hash_tramitacao": "6b82ff2ae8a3dd3c",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Marco Civil da Internet é a lei que fixa princípios, direitos e deveres para o uso da internet no Brasil. O projeto acrescenta a ela uma regra sobre sistemas de inteligência artificial.",
+  "na_pratica": [
+   "Responsáveis por sistemas de IA de alto risco devem submeter seus modelos a auditorias independentes e periódicas para identificar e reduzir vieses discriminatórios.",
+   "A mesma obrigação vale para sistemas de IA usados na prestação de serviços públicos essenciais.",
+   "Um órgão regulador define o que é alto risco, os requisitos mínimos e a frequência das auditorias.",
+   "Os relatórios das auditorias devem ser públicos, exceto informações sensíveis comprovadas e segredo industrial."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, sistemas de IA usados em saúde, crédito, seleção de emprego e segurança tendem a repetir padrões antigos de discriminação. O autor afirma que auditorias independentes obrigatórias transferem às empresas o dever de provar que o sistema não discrimina, sem esperar o dano ao cidadão. Ele compara com o regulamento europeu de inteligência artificial, que impõe obrigações semelhantes.",
+  "depende_de": "Entra em vigor 180 dias após a publicação e depende de ato do órgão regulador que defina critérios, requisitos e frequência das auditorias.",
+  "gerado_em": "2026-12-22T04:38:57Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

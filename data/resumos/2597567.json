@@ -1,0 +1,50 @@
+{
+ "id": 2597567,
+ "titulo": "Define o período diurno para buscas policiais em casas como das 6h às 20h, com luz natural",
+ "tldr": [
+  "Para buscas em casas, o dia passa a ser das 6h às 20h, com luz natural; fora disso, só com decisão justificada do juiz. No repouso noturno, a busca fica proibida se houver previsão de terceiros não investigados em casa.",
+  "Policiais e juízes que expedem ou cumprem mandados de busca, e moradores das casas revistadas.",
+  "Aguarda parecer na Comissão de Constituição e Justiça. O prazo para emendas terminou em 02/07/2026 sem nenhuma emenda."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T06:31:16Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2597567",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3069222",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Decreto-Lei nº 3.689, de 1941",
+  "Lei nº 13.869, de 2019"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "2d268ce908954655",
+ "hash_tramitacao": "91a9a991f5efdb9a",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Constituição só permite entrar à força numa casa, sem consentimento, em flagrante, desastre, socorro ou, durante o dia, com ordem judicial. O mandado de busca e apreensão é essa ordem do juiz.",
+  "na_pratica": [
+   "No repouso noturno, a busca é proibida se for previsível a presença de não investigados, em especial crianças, idosos, pessoas com deficiência ou doentes, salvo flagrante, risco à vida ou emergência.",
+   "Um juiz só pode autorizar busca fora das 6h às 20h com decisão que mostre a urgência e que não há alternativa menos invasiva.",
+   "Sem essa justificativa, a busca é anulada, e o agente pode responder nas esferas administrativa, civil e penal.",
+   "A Lei de Abuso de Autoridade passa a dizer que seus limites de horário não dispensam as garantias de proteção da casa e do descanso noturno."
+  ],
+  "hoje": "O Código de Processo Penal manda fazer buscas \"de dia\", sem definir horário. A Lei de Abuso de Autoridade pune quem cumpre mandado de busca após as 21h ou antes das 5h.",
+  "segundo_o_autor": "Segundo a justificação, a lei não define o que é \"dia\", o que permite buscas de madrugada, inclusive com crianças e idosos que não são investigados em casa. O horário fixo e a exigência de justificativa do juiz resolveriam isso. O autor afirma que flagrante, risco à vida e emergência continuam permitidos, sem travar o trabalho policial.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T06:31:16Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

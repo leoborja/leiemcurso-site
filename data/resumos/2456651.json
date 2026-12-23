@@ -1,0 +1,47 @@
+{
+ "id": 2456651,
+ "titulo": "Permite corrigir falta de procuração do advogado em recurso mesmo com documento de data anterior",
+ "tldr": [
+  "A falha na representação do advogado em recurso passa a ser considerada corrigida com a juntada da procuração, ainda que a data dela seja anterior à apresentação do recurso, dentro do prazo dado pelo relator.",
+  "Advogados e partes que recorrem em processos civis, e os tribunais que julgam recursos.",
+  "Aguarda a escolha de relator na Comissão de Constituição e Justiça e de Cidadania da Câmara, onde chegou em 13/11/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:04:16Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2456651",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2472895",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.105, de 2015"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "d076e726ddde85a6",
+ "hash_tramitacao": "a97b0d05976ffa8b",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A procuração é o documento em que a parte autoriza o advogado a agir por ela no processo. Sem ela, o Código de Processo Civil considera a representação irregular.",
+  "na_pratica": [
+   "Advogados que recorrerem sem procuração nos autos podem corrigir a falha juntando procuração ou substabelecimento, a transferência de poderes a outro advogado.",
+   "Tribunais devem aceitar a correção mesmo que os poderes tenham sido dados antes da data do recurso, desde que no prazo de correção indicado pelo relator."
+  ],
+  "hoje": "Se a representação da parte é irregular, o juiz dá prazo para corrigir. Se a falha não for corrigida em fase de recurso, o relator não analisa o recurso de quem deveria ter regularizado.",
+  "segundo_o_autor": "Segundo a justificação, o Superior Tribunal de Justiça exige que a procuração tenha data anterior ao recurso, o que o autor diz não estar previsto no Código de Processo Civil de 2015. Ele afirma que o texto deixa claro que a data não invalida a correção feita no prazo. O autor argumenta que a procuração é documento particular, cuja data é definida pelas partes e difícil de verificar.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T15:04:16Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

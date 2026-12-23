@@ -1,0 +1,47 @@
+{
+ "id": 2372071,
+ "titulo": "Define como a União compensa estados e o Distrito Federal pela queda na arrecadação do ICMS",
+ "tldr": [
+  "A União paga R$ 27.014.900.000,00 a estados e DF, sobretudo abatendo parcelas de dívidas com o Tesouro, e transfere dinheiro a estados e municípios pela queda nos fundos de participação em 2023.",
+  "Estados, Distrito Federal, municípios e a União.",
+  "Virou a Lei Complementar 201 em 24/10/2023, com vetos parciais. O Congresso manteve os vetos, segundo ofício recebido em 21/12/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T00:16:27Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2372071",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2295128",
+ "inteiro_teor": "cortado",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/leis/lcp/Lcp201.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "f1431be25efe1ce5",
+ "hash_tramitacao": "54f53207c109c622",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O ICMS é o imposto estadual sobre mercadorias e serviços como energia e combustíveis. Uma lei de 2022 reduziu esse imposto e previu compensação da União aos estados; segundo o Poder Executivo, a forma de pagar foi parar na Justiça.",
+  "na_pratica": [
+   "Estados com dívidas com o Tesouro Nacional recebem a compensação como desconto mensal nas parcelas; os que não têm dívida recebem transferência direta.",
+   "Estados que receberam a mais por liminares do STF devem somar a diferença à dívida, refinanciá-la ou aplicá-la em obra de interesse da União por convênio.",
+   "Estados devem comprovar todo mês ao Tesouro o repasse da parte devida aos municípios, sob pena de suspensão dos abatimentos.",
+   "Os pagamentos previstos não contam nos limites de gastos da regra fiscal federal criada em 2023."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a forma de compensar as perdas de ICMS gerou 15 ações no Supremo Tribunal Federal, e liminares deixaram estados abater valores de suas dívidas. União, estados e DF firmaram acordo em 31 de março de 2023, homologado pelo STF, e o projeto cumpre esse acordo. O autor cita que o total compensado por liminares era de R$ 13.581.499.576,12 em 31 de março de 2023.",
+  "depende_de": "Ato do Ministro da Fazenda pode detalhar a aplicação; as transferências de 2023 podem ser pagas com dinheiro extra urgente no orçamento (crédito extraordinário).",
+  "gerado_em": "2026-12-15T00:16:27Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

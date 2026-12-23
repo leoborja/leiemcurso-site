@@ -1,0 +1,46 @@
+{
+ "id": 2329810,
+ "titulo": "Permite escolher o tipo de cobrança do imposto de renda da previdência privada até o primeiro saque",
+ "tldr": [
+  "Quem tem previdência complementar pode escolher a forma de tributação até receber o benefício ou fazer o primeiro resgate. Em planos de contribuição definida ou variável, quem já escolheu pode voltar ao regime anterior.",
+  "Participantes, aposentados e beneficiários de planos de previdência complementar, de fundos Fapi e de seguros de vida com cobertura por sobrevivência.",
+  "Virou a Lei 14.803, sancionada em 10/01/2024 e publicada em 11/01/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T00:16:27Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2329810",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2190165",
+ "inteiro_teor": "completo",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/L14803.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "e34870ee7aa84806",
+ "hash_tramitacao": "bff1dc5148dd3e0f",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A previdência complementar é a aposentadoria privada, paga por fundos de pensão ou seguradoras. Uma lei de 2004 criou um regime de imposto de renda para esses planos, que o participante pode escolher no lugar do regime anterior.",
+  "na_pratica": [
+   "Participantes podem optar pelo regime de imposto de renda criado em 2004 até obter o benefício ou pedir o primeiro resgate; a escolha não pode ser desfeita.",
+   "Se o participante não escolheu, aposentados, beneficiários ou seus representantes podem fazer a opção.",
+   "Em planos de contribuição definida ou variável e em seguros de vida com cobertura por sobrevivência, quem escolheu o regime de 2004 pode voltar ao anterior até o primeiro benefício ou resgate.",
+   "Valores já pagos como benefício ou resgate não podem mais ter o regime de tributação mudado."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-15T00:16:27Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

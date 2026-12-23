@@ -1,0 +1,47 @@
+{
+ "id": 2565305,
+ "titulo": "Dispensa empresas sem empregados de se cadastrar no Domicílio Eletrônico Trabalhista",
+ "tldr": [
+  "Empresas sem empregados nem vínculos trabalhistas ou previdenciários deixam de ter de se cadastrar no sistema; devem fazê-lo em até 30 dias após surgir a primeira obrigação trabalhista ou previdenciária.",
+  "Empresas sem empregados, como microempreendedores individuais (MEIs) sem funcionários.",
+  "Aguarda parecer na Comissão de Trabalho da Câmara; prazo de emendas encerrado em 01/09/2026 sem emendas."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T05:13:58Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2565305",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3009231",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Decreto-Lei nº 5.452, de 1943"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "6588aef41df97c2b",
+ "hash_tramitacao": "1bb81c9790a5d5c2",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Domicílio Eletrônico Trabalhista é um canal digital oficial em que a fiscalização do trabalho envia avisos e intimações aos empregadores e recebe documentos e defesas deles.",
+  "na_pratica": [
+   "Empresas sem empregados e sem outros vínculos trabalhistas ou previdenciários ficam dispensadas do cadastro.",
+   "Ao surgir a primeira obrigação trabalhista ou previdenciária, a empresa tem até 30 dias para se cadastrar."
+  ],
+  "hoje": "A CLT cria o sistema para comunicação com o empregador, e os avisos enviados por ele valem como entregues pessoalmente; a CLT não trata de dispensa do cadastro.",
+  "segundo_o_autor": "Segundo a justificação, o decreto que regulamentou o sistema obrigou todos os sujeitos à fiscalização a se cadastrar, com ou sem empregado, incluindo MEIs. O autor afirma que isso cria burocracia sem utilidade para pequenos negócios. Ele compara com o eSocial, que exclui o MEI sem empregado.",
+  "depende_de": "Entra em vigor na publicação; o cadastro posterior segue a forma definida em regulamento.",
+  "gerado_em": "2026-12-22T05:13:58Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

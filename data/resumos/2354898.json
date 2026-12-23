@@ -1,0 +1,47 @@
+{
+ "id": 2354898,
+ "titulo": "Define que não há Imposto de Renda sobre herança e doação, salvo ganho de quem recebe",
+ "tldr": [
+  "O Código Tributário passaria a dizer que herança, legado e doação não geram Imposto de Renda, exceto sobre o aumento de patrimônio de quem recebe, conforme lei específica.",
+  "Herdeiros, quem faz ou recebe doações e quem deixa bens em testamento.",
+  "O autor retirou o projeto, e a retirada foi aceita em 26/05/2023. A publicação saiu no Diário da Câmara em 30/05/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T16:33:16Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2354898",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2255120",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 5.172, de 1966"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "e974f52e47b0f790",
+ "hash_tramitacao": "4031933f0e7e8364",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Imposto de Renda é federal e cobrado sobre renda e aumento de patrimônio. O Código Tributário Nacional define quando ele pode ser cobrado. Legado é o bem deixado a alguém em testamento.",
+  "na_pratica": [
+   "Quem doa ou deixa herança não paga Imposto de Renda sobre a transferência dos bens.",
+   "Herdeiros e quem recebe doação ou legado podem ser tributados sobre o ganho de patrimônio, se uma lei assim definir."
+  ],
+  "hoje": "O Código Tributário diz que o Imposto de Renda incide sobre renda e qualquer aumento de patrimônio, sem tratar em separado de herança, legado ou doação.",
+  "segundo_o_autor": "Segundo a justificação, o Supremo decidiu que quem doa um imóvel não tem ganho e não deve pagar Imposto de Renda pela valorização do bem. O autor afirma que leis atuais cobram o imposto de quem doa e do espólio, em conflito com outra regra. Segundo ele, o texto deixa claro que só quem recebe pode ser tributado.",
+  "depende_de": "Entraria em vigor na data da publicação; a cobrança sobre quem recebe depende de lei específica.",
+  "gerado_em": "2026-12-22T16:33:16Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "id": 2566641,
+ "titulo": "Define que o número de deputados por estado seja recalculado a cada Censo do IBGE",
+ "tldr": [
+  "A divisão das 513 cadeiras da Câmara entre estados e Distrito Federal passa a seguir automaticamente o Censo do IBGE, com cálculo feito pelo Tribunal Superior Eleitoral para a eleição seguinte.",
+  "Os estados, o Distrito Federal, seus eleitores e o Tribunal Superior Eleitoral.",
+  "Apresentado em 01/10/2025, aguarda despacho do Presidente da Câmara; será votado pelo Plenário."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T02:13:16Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2566641",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3011516",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "3e4ec44232c6253f",
+ "hash_tramitacao": "44de098fce25cdb5",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Constituição manda que uma lei complementar fixe quantos deputados federais cada estado elege, em proporção à população, com mínimo de oito e máximo de setenta por unidade.",
+  "na_pratica": [
+   "Cada estado e o Distrito Federal passam a ter deputados em proporção à população, entre oito e setenta, com total fixo de 513.",
+   "O Tribunal Superior Eleitoral deve calcular e divulgar a nova divisão com base no Censo, por método de quocientes proporcionais.",
+   "A divisão atualizada vale automaticamente na eleição seguinte ao Censo."
+  ],
+  "hoje": "A Constituição diz que a divisão por estado será fixada por lei complementar, proporcional à população, com ajustes no ano anterior às eleições e limites de oito a setenta deputados.",
+  "segundo_o_autor": "Segundo a justificação, sem atualização periódica as mudanças na população distorcem a igualdade do voto. O texto usa os dados do IBGE para ajustar as vagas. O autor afirma que estados que crescem passam a ter representação ajustada, mantidos os limites da Constituição.",
+  "depende_de": "Entra em vigor na publicação; a nova divisão depende do Censo do IBGE e do cálculo do Tribunal Superior Eleitoral.",
+  "gerado_em": "2026-12-15T02:13:16Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

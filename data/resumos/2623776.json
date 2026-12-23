@@ -1,0 +1,49 @@
+{
+ "id": 2623776,
+ "titulo": "Aumenta o crédito de imposto para empresas que compram material reciclável de catadores",
+ "tldr": [
+  "O crédito de IBS e CBS das empresas que compram resíduos de catadores e cooperativas deixa de ser um percentual fixo e passa a seguir as alíquotas desses tributos, com transição no IBS até 2033.",
+  "Empresas que compram resíduos para reciclagem, catadores, cooperativas e associações de catadores.",
+  "Apresentado em 12/05/2026, aguarda despacho do presidente da Câmara; será votado no Plenário."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T01:56:22Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2623776",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3127467",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei Complementar nº 214, de 2025"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "0463502ee3fe89c9",
+ "hash_tramitacao": "2ac159d7526a5096",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "IBS e CBS são os novos tributos sobre consumo criados pela reforma tributária. Empresas que compram resíduos de catadores e cooperativas podem descontar um crédito presumido, um valor que abate o tributo devido, porque esses vendedores não pagam IBS e CBS.",
+  "na_pratica": [
+   "Para a CBS, o crédito da empresa passa a ser calculado pela alíquota padrão da CBS fixada pela União na data da compra.",
+   "Para o IBS, o crédito passa a ser a soma das alíquotas do estado e do município onde a empresa compradora está.",
+   "No IBS, essa soma tem desconto de 90% em 2029, 80% em 2030, 70% em 2031, 60% em 2032 e nenhum desconto a partir de 2033.",
+   "O crédito continua valendo só para abater o IBS e a CBS que a própria empresa deve."
+  ],
+  "hoje": "O crédito de CBS é de 7% do valor da compra; o de IBS sobe de 1,3% em 2029 até 13% a partir de 2033.",
+  "segundo_o_autor": "Segundo a justificação, o crédito atual fica abaixo da carga normal dos tributos, o que torna menos vantajoso comprar de catadores do que de fornecedores formais. O autor afirma que ligar o crédito às alíquotas reais aproxima as duas situações. Ele diz que isso fortalece a cadeia da reciclagem e a inclusão de catadores.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-15T01:56:22Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

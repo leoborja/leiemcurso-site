@@ -1,0 +1,45 @@
+{
+ "id": 2359876,
+ "titulo": "Obriga sistemas que aceitam certificado digital a reconhecer quem representa empresas, órgãos e incapazes",
+ "tldr": [
+  "Sistemas que usam certificado digital no padrão oficial do país terão de reconhecer certificados que mostram que a pessoa representa uma empresa, um órgão público ou alguém incapaz, como uma criança.",
+  "Órgãos públicos, empresas, bancos e outros que usam certificação digital, além de representantes legais de empresas e de incapazes.",
+  "Aprovado pelo Senado, está em revisão na Câmara. Na Comissão de Constituição e Justiça, foi retirado de pauta a pedido do relator em 16/12/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "justificacao_senado",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T23:56:47Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2359876",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2268033",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "ac9d278a05060976",
+ "hash_tramitacao": "223e1c90be023883",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O certificado digital é uma identidade eletrônica usada para assinar documentos e acessar sistemas. O padrão oficial, chamado ICP-Brasil, foi criado por medida provisória de 2001 e tem regras definidas por um comitê gestor.",
+  "na_pratica": [
+   "Sistemas que exigem ou aceitam o certificado ICP-Brasil passam a ter de reconhecer certificados que indicam representação de órgão público ou de empresa.",
+   "Esses sistemas também devem reconhecer certificados de quem assiste ou representa pessoas incapazes.",
+   "Só valem os certificados emitidos nos padrões fixados pelo Comitê Gestor da ICP-Brasil."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, hoje o certificado digital só identifica a pessoa física, e os sistemas não reconhecem quando ela representa uma empresa ou um órgão público. O autor afirma que, por isso, os poderes de representação precisam ser provados com documento em papel. Segundo ele, o texto corrige essa lacuna e torna a identificação mais eficiente entre particulares e com o governo.",
+  "depende_de": "Entra em vigor 1 ano depois de publicada, e os certificados devem seguir os padrões do Comitê Gestor da ICP-Brasil.",
+  "gerado_em": "2026-12-22T23:56:47Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

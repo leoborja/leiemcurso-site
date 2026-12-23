@@ -1,0 +1,51 @@
+{
+ "id": 2460079,
+ "titulo": "Muda regras do imposto sobre terra rural e isenta imóveis invadidos",
+ "tldr": [
+  "Imóveis rurais invadidos que não possam ser usados deixam de pagar o ITR. O valor da terra passa a seguir tabela da Receita e norma técnica, e prefeituras que cobram o imposto devem usar o dinheiro em melhorias no campo.",
+  "Donos e possuidores de imóveis rurais, municípios e Distrito Federal com convênio para cobrar o ITR, e a Receita Federal.",
+  "Aguarda parecer na Comissão de Meio Ambiente e Desenvolvimento Sustentável, que designou novo relator em 19/05/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T14:11:47Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2460079",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2481476",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.393, de 1996",
+  "Constituição Federal",
+  "Lei nº 6.938, de 1981"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "cbb48c1ece163b54",
+ "hash_tramitacao": "aa2d76c524d6e17f",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O ITR é o imposto federal anual sobre terras fora da zona urbana. O dono declara o valor da terra nua (sem construções e plantações). Municípios podem, por convênio, fiscalizar e cobrar o imposto.",
+  "na_pratica": [
+   "Donos de terras invadidas, total ou parcialmente, a ponto de impedir o uso econômico, deixam de pagar o ITR.",
+   "Paga o imposto só quem tem a posse ou propriedade e também pode explorar economicamente o imóvel.",
+   "Municípios conveniados devem publicar em seu site o laudo técnico, feito por engenheiro ou agrônomo, usado para fixar o valor das terras.",
+   "O município conveniado que, após denúncia à Receita, descumprir os critérios legais para fixar o valor da terra perde o convênio e não pode fazer outro por 5 anos."
+  ],
+  "hoje": "O valor da terra declarado deve refletir o preço de mercado em 1º de janeiro. O imposto é devido por proprietário ou possuidor, sem exceção para terras invadidas.",
+  "segundo_o_autor": "Segundo a justificação, prefeituras informam preços de terra distorcidos, o que gera cobranças indevidas a produtores rurais, e a lei não trata de imóveis invadidos. O texto troca \"preço de mercado\" por uma norma técnica e define o que é valor da terra nua. A autora argumenta que o produtor é multado quando erra, mas o município que supervaloriza a terra ganha mais arrecadação sem punição.",
+  "depende_de": "Entra em vigor na publicação; as multas por informação divergente do Cadastro Ambiental Rural serão fixadas em regulamento.",
+  "gerado_em": "2026-12-22T14:11:47Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

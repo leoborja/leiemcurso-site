@@ -1,0 +1,49 @@
+{
+ "id": 2625703,
+ "titulo": "Define regras e proíbe uso comercial de previsões de doenças feitas por inteligência artificial",
+ "tldr": [
+  "Previsões de doenças futuras geradas por algoritmos passam a ter a proteção dos dados de saúde e só podem ser usadas em assistência médica, pesquisa e políticas públicas.",
+  "Pacientes, seguradoras, bancos, empregadores, empresas de tecnologia em saúde e o Poder Executivo.",
+  "Apresentado em 19/05/2026, aguarda despacho do presidente da Câmara dos Deputados para ser enviado às comissões."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T01:56:22Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2625703",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3132170",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.709, de 2018"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "a52dd3a5ae55e3e0",
+ "hash_tramitacao": "dfe47cb0d1020b9e",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A LGPD é a lei que regula como empresas e governo coletam e usam dados pessoais. Dados de saúde são considerados sensíveis e têm proteção maior.",
+  "na_pratica": [
+   "Empresas e órgãos só podem produzir previsões de doenças sobre uma pessoa com o consentimento específico dela.",
+   "A pessoa ganha direito de ver essas previsões, contestá-las e retirar o consentimento a qualquer momento.",
+   "Seguradoras, bancos e empregadores ficam proibidos de usar essas previsões para definir preços, crédito, contratação ou demissão.",
+   "O Poder Executivo pode criar ambientes seguros, com acesso restrito e auditoria, para processar dados de saúde."
+  ],
+  "hoje": "A LGPD classifica dados de saúde como dados sensíveis, mas não tem definição própria para previsões de doenças feitas por algoritmos.",
+  "segundo_o_autor": "Segundo a justificação, sistemas de inteligência artificial já estimam doenças com até vinte anos de antecedência, e isso pode ser usado para discriminar. O autor cita seguradoras negando planos, bancos cobrando juros maiores e empregadores barrando contratações. Ele afirma que a LGPD não trata dessas previsões e que os ambientes seguros de dados se inspiram no Espaço Europeu de Dados de Saúde.",
+  "depende_de": "Entra em vigor 90 dias após a publicação; os ambientes seguros de dados dependem de regulamento do Poder Executivo.",
+  "gerado_em": "2026-12-15T01:56:22Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

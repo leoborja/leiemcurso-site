@@ -1,0 +1,48 @@
+{
+ "id": 2458872,
+ "titulo": "Revoga a transferência ao Tesouro de dinheiro esquecido em bancos e prevê devolução por Pix",
+ "tldr": [
+  "Saldos não reclamados deixam de ir para o Tesouro Nacional e ficam à disposição dos donos sem prazo. O Banco Central deve permitir a devolução por Pix e mostrar esses valores no Open Finance.",
+  "Pessoas com dinheiro esquecido em contas, bancos e o Banco Central.",
+  "Aguarda designação de relator na Comissão de Finanças e Tributação da Câmara. Outro projeto foi juntado a ele em 03/11/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:56:56Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2458872",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2478609",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 14.973, de 2024"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "fbf0631285c77934",
+ "hash_tramitacao": "2878a03b9d48cc9d",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Open Finance é o sistema que permite compartilhar dados bancários do cliente entre instituições, com autorização dele.",
+  "na_pratica": [
+   "Bancos passam a manter o saldo não reclamado à disposição do dono por tempo indeterminado.",
+   "O Banco Central tem 180 dias para criar regras que permitam aos bancos devolver esses valores por Pix.",
+   "No mesmo prazo, o Banco Central deve fazer as informações sobre esses saldos aparecerem automaticamente no Open Finance."
+  ],
+  "hoje": "Segundo o próprio projeto, uma lei de 2024 prevê que os bancos se apropriem dos saldos não reclamados em contas e os transfiram ao Tesouro Nacional.",
+  "segundo_o_autor": "Segundo a justificação, a transferência ao Tesouro de valores não reclamados é uma forma de confisco indireto. A autora afirma que acabar com ela garante ao cidadão acesso a seu dinheiro. Ela argumenta que o Pix torna a devolução rápida e que o Open Finance permite acompanhar esses valores.",
+  "depende_de": "Entra em vigor na publicação; a devolução por Pix e o Open Finance dependem de regras do Banco Central em 180 dias.",
+  "gerado_em": "2026-12-22T04:56:56Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "id": 1202102857,
+ "titulo": "Cria fundo estadual que garante empréstimos para pequenos negócios negativados quitarem dívidas",
+ "tldr": [
+  "Minas Gerais passa a ter um fundo que dá garantia de até 100% do valor de empréstimos bancários usados por pequenos negócios com nome sujo para pagar dívidas.",
+  "Microempreendedores individuais, micro e pequenas empresas, cooperativas pequenas, pequenos produtores rurais, extrativistas, pescadores artesanais e artesãos.",
+  "Recebeu pareceres favoráveis das Comissões de Constituição e Justiça e de Desenvolvimento Econômico; aguarda relator na Comissão de Fiscalização Financeira e Orçamentária. Em 07/05/2024 outro projeto foi anexado a ele."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T05:05:01Z",
+ "revisado": false,
+ "url_fonte": "https://www.almg.gov.br/projetos-de-lei/PL/2857/2021",
+ "url_inteiro_teor": "https://www.almg.gov.br/atividade-parlamentar/projetos-de-lei/texto/?tipo=PL&num=2857&ano=2021",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "9374c2da0b587bde",
+ "hash_tramitacao": "e6f955efaf426e40",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Um fundo de aval funciona como fiador: se quem pegou o empréstimo não paga, o fundo cobre o banco. Este seria ligado à Secretaria de Estado da Fazenda, gerido pelo BDMG, banco de desenvolvimento do estado, e abastecido com dinheiro do orçamento, doações e taxas.",
+  "na_pratica": [
+   "Bancos autorizados pelo Banco Central só podem usar o fundo depois de assinar convênio ou contrato com o Governo do Estado.",
+   "A garantia vale por no máximo 48 meses, mesmo que o empréstimo dure mais.",
+   "Um conselho criado por decreto do Governador, com representantes do BDMG e de outros órgãos, autoriza cada garantia e acompanha o fundo.",
+   "O fundo pode somar sua garantia à de outros fundos de aval na mesma operação."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a pandemia de Covid-19 atingiu os pequenos negócios e a maioria deles não consegue acesso às linhas de crédito oficiais por estar inadimplente ou sem garantias. O fundo daria aos bancos uma garantia para emprestar a quem mostra chance de recuperação. O autor afirma que a proposta saiu de debate no Fórum Permanente Mineiro da Microempresa e Empresa de Pequeno Porte, aprovado por unanimidade no conselho do fórum.",
+  "depende_de": "O Governador deve regulamentar as condições das garantias por decreto em 60 dias após a publicação; o dinheiro vem do orçamento estadual, doações, parcerias, taxas e rendimentos.",
+  "gerado_em": "2026-12-22T05:05:01Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

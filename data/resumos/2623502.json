@@ -1,0 +1,50 @@
+{
+ "id": 2623502,
+ "titulo": "Muda o ECA Digital para limitar a quem a lei se aplica e reforçar o papel dos pais no controle",
+ "tldr": [
+  "A lei de proteção de crianças na internet passa a valer principalmente para serviços voltados a elas ou com elas como público relevante; os pais ficam responsáveis pelo controle parental, e as obrigações das empresas viram lista fechada.",
+  "Empresas de aplicativos, sites e serviços digitais, pais e responsáveis, crianças e adolescentes, e órgãos reguladores como a ANPD.",
+  "Tramita junto (apensado) com o PL 1825/2026 na Comissão de Comunicação da Câmara, desde 03/07/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T06:31:16Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2623502",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3126984",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 15.211, de 2025",
+  "Lei nº 12.965, de 2014"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "6f40dd48d2c810b7",
+ "hash_tramitacao": "0bdee5977dbec320",
+ "tentativa": 4,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O ECA Digital é a lei de 2025 que protege crianças e adolescentes em ambientes digitais. Hoje vale para todo produto ou serviço digital voltado a eles ou que eles provavelmente acessem, e cobra das empresas medidas para evitar acesso a conteúdo inadequado.",
+  "na_pratica": [
+   "Serviços digitais de uso geral, não voltados a crianças, passam a responder só por conteúdos ilegais definidos em lei.",
+   "Pais e responsáveis passam a ser os únicos responsáveis pelo uso das ferramentas de controle parental; a falha deles não pode ser cobrada da empresa.",
+   "Empresas que mostram a classificação indicativa e oferecem controle parental deixam de responder pelo acesso de menores a conteúdo lícito, salvo falha técnica comprovada no controle.",
+   "Reguladores ficam proibidos de exigir monitoramento prévio e generalizado, filtragem automática e estrutural como condição de operação ou vigilância estrutural de usuários."
+  ],
+  "hoje": "A lei vale para serviços voltados a crianças ou de acesso provável por elas, e as empresas devem adotar medidas técnicas que ajudem as famílias a impedir acesso e uso inadequado.",
+  "segundo_o_autor": "Segundo a justificação, a lei usa termos abertos como \"acesso provável\" e \"conteúdo inadequado\", o que, somado a multas altas, leva plataformas a remover conteúdo lícito por precaução. A autora afirma que o projeto delimita as obrigações das empresas e reforça o papel da família, sem suprimir deveres. Ela cita multas de até 10% do faturamento e diz que exigências técnicas iguais para todos favorecem grandes plataformas e pesam sobre empresas novas e projetos de código aberto.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T06:31:16Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

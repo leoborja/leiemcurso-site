@@ -1,0 +1,43 @@
+{
+ "id": 2488682,
+ "titulo": "Inclui o blockchain entre os meios aceitos para comprovar a autoria de documentos eletrônicos",
+ "tldr": [
+  "A lei passa a citar expressamente o blockchain, um registro digital compartilhado que não pode ser alterado, entre os meios aceitos para comprovar a autoria e a integridade de documentos eletrônicos.",
+  "Pessoas e empresas que assinam documentos ou fazem transações digitais, além de quem usa a tecnologia blockchain.",
+  "Aprovado com mudanças na Comissão de Ciência, Tecnologia e Inovação em 13/05/2026. Desde 20/05/2026 aguarda a escolha de relator na Comissão de Constituição e Justiça."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T07:40:31Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2488682",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2871287",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "edbe91f9d23eb65e",
+ "hash_tramitacao": "4107bfbf3c5d5e98",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A ICP-Brasil é o sistema oficial de certificados digitais, criado por medida provisória de 2001, que dá validade jurídica às assinaturas digitais. A mesma norma permite usar outros meios para comprovar a autoria de documentos eletrônicos.",
+  "na_pratica": [
+   "Documentos e transações registrados em blockchain passam a constar na lei como meio aceito para comprovar a autoria e a integridade de documentos eletrônicos.",
+   "A lei passa a definir blockchain como um registro digital compartilhado e imutável, em que cada transação forma um bloco ligado aos blocos anteriores e posteriores."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a falta de menção clara ao blockchain na lei cria insegurança jurídica e atrapalha o uso da tecnologia. O autor afirma que citar o blockchain de forma expressa faz as transações assinadas por esse método serem reconhecidas como assinatura eletrônica avançada. Ele dá como exemplos transações com imóveis, criptomoedas e obras de arte.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T07:40:31Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

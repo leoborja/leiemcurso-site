@@ -1,0 +1,49 @@
+{
+ "id": 2503066,
+ "titulo": "Cobra do antigo dono as multas por infrações cometidas antes da venda do veículo",
+ "tldr": [
+  "Multas por infrações anteriores à transferência, mas aplicadas depois, seriam cobradas no CPF do dono anterior e não impediriam o novo dono de licenciar o veículo.",
+  "Compradores e vendedores de veículos usados e os Detrans dos estados.",
+  "Aprovado na Comissão de Viação e Transportes em 11/03/2026. Na Comissão de Constituição e Justiça, o relator deu parecer com texto alternativo em 16/06/2026; está pronto para votação."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T07:02:46Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2503066",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2896119",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.503, de 1997"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "dfdea3b89f4ed236",
+ "hash_tramitacao": "09dab8868f96996f",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Para transferir um veículo, o Detran emite novo documento de registro, o que exige provar que impostos, taxas e multas ligados ao veículo estão pagos.",
+  "na_pratica": [
+   "O antigo dono passa a pagar, no próprio CPF, multas de infrações cometidas antes da venda que forem aplicadas depois da transferência.",
+   "O novo dono pode emitir documento e licenciamento mesmo que essas multas não tenham sido pagas.",
+   "Os Detrans devem entregar, na transferência, relatório das multas pendentes e criar consulta eletrônica pública antes da venda.",
+   "O novo dono tem 30 dias para pedir revisão de multas do antigo dono, e o Detran perde o direito de cobrar multas não notificadas em 90 dias após a transferência."
+  ],
+  "hoje": "Hoje a transferência exige quitar todas as multas do veículo, seja quem for o responsável pela infração. Só veículos de leilão, apreensão ou doação ao poder público ficam dispensados.",
+  "segundo_o_autor": "Segundo a justificação, compradores de carros usados são surpreendidos com multas aplicadas após a compra por infrações do antigo dono. O autor afirma que cobrar no CPF de quem era dono na data da infração resolve isso. Ele argumenta que a cobrança continua possível, pois o devedor pode ir à dívida ativa e a cadastros como SPC e Serasa.",
+  "depende_de": "Entra em vigor 180 dias após a publicação.",
+  "gerado_em": "2026-12-22T07:02:46Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

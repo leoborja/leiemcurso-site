@@ -1,0 +1,44 @@
+{
+ "id": 2373113,
+ "titulo": "Redistribui as vagas de deputado federal entre os estados com base no Censo 2022",
+ "tldr": [
+  "A partir de 2027, o número de deputados de cada estado e do Distrito Federal segue uma nova tabela baseada no Censo 2022, com atualização no ano anterior a cada eleição.",
+  "Todos os estados e o Distrito Federal, os eleitores e os candidatos a deputado federal.",
+  "Está pronta para votação na Comissão de Constituição e Justiça e de Cidadania da Câmara. Em 04/12/2024 a votação foi adiada; o último andamento é de 27/03/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T07:30:04Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2373113",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2298054",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "b9c9d42076dfb1e4",
+ "hash_tramitacao": "aea3c19bdc798fac",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Câmara dos Deputados tem bancadas de tamanhos diferentes por estado. Segundo a justificação, a Constituição prevê de 8 a 70 deputados por estado e só uma lei complementar pode fixar esses números.",
+  "na_pratica": [
+   "Na legislatura que começa em 2027, São Paulo fica com 70 deputados, Minas Gerais com 54, Rio de Janeiro com 42 e Bahia com 37.",
+   "Acre, Amapá, Distrito Federal, Mato Grosso do Sul, Rondônia, Roraima, Sergipe, Tocantins, Alagoas, Piauí e Rio Grande do Norte ficam com 8 deputados cada.",
+   "A divisão das vagas passa a ser revista no ano anterior a cada eleição, com dados de população do IBGE."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o número de deputados por estado reflete uma estimativa de 1993 e nunca foi atualizado. O autor lembra que o Supremo derrubou uma redistribuição feita pelo Tribunal Superior Eleitoral em 2013 por exigir lei complementar. Segundo ele, o projeto mantém o total de 513 deputados e divide as vagas pela população de cada estado no Censo 2022.",
+  "depende_de": "Entra em vigor na data da publicação; a atualização periódica depende dos dados fornecidos pelo IBGE.",
+  "gerado_em": "2026-12-22T07:30:04Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

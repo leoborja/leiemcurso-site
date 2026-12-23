@@ -1,0 +1,49 @@
+{
+ "id": 2646235,
+ "titulo": "Obriga centros de dados a ter fonte de água própria e proíbe uso de reservatórios de abastecimento humano",
+ "tldr": [
+  "Centros de processamento de dados (data centers) passam a ter de usar soluções próprias de água e não podem usar água de reservatórios que abastecem a população, salvo autorização por lei de todos os municípios afetados.",
+  "Empresas que operam centros de processamento de dados e os municípios abastecidos pelos reservatórios.",
+  "Tramita junto com o PL 5247/2026 e está na Comissão de Ciência, Tecnologia e Inovação da Câmara; último andamento em 30/11/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:30:03Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2646235",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3179097",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.433, de 1997"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "426d07e5c3e16449",
+ "hash_tramitacao": "d62b4046473ed2ac",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Centros de processamento de dados, ou data centers, são instalações com muitos computadores que usam água para resfriamento. A lei de recursos hídricos diz que, em escassez, o uso prioritário da água é o consumo humano e de animais.",
+  "na_pratica": [
+   "Centros de processamento de dados passam a ter de implantar soluções próprias de água, de livre escolha, respeitando a legislação.",
+   "Os que já funcionam quando a lei for publicada têm até três anos para se adaptar.",
+   "Fica proibido usar água de reservatório que abastece a população, salvo lei municipal aprovada por todos os municípios afetados, com revisão em no máximo dez anos.",
+   "Quem usar água desses reservatórios sem autorização comete infração da lei de recursos hídricos e fica sujeito às penalidades previstas nela."
+  ],
+  "hoje": "A lei de recursos hídricos já considera infração usar água sem outorga, que é a autorização de uso, ou em desacordo com ela, mas não traz regra específica para centros de dados.",
+  "segundo_o_autor": "Segundo a justificação, os data centers usam grande volume de água no resfriamento e representam risco de falta de água para a população vizinha. O autor propõe obrigar soluções próprias e proibir o uso de reservatórios de consumo humano, salvo autorização dos municípios abastecidos. Ele afirma que o prazo de três anos permite a adaptação técnica.",
+  "depende_de": "Entra em vigor na publicação; os centros de dados já em funcionamento têm até três anos para se adaptar.",
+  "gerado_em": "2026-12-23T00:30:03Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "id": 2649800,
+ "titulo": "Cria o voto distrital misto para deputados e para vereadores de cidades com mais de 200 mil eleitores",
+ "tldr": [
+  "Parte das vagas passa a ser decidida em distritos, onde vencem os mais votados, e o restante segue distribuído conforme os votos das legendas. O eleitor continua com um só voto.",
+  "Eleitores e candidatos nas eleições de deputados federais, estaduais e distritais e de vereadores em municípios com mais de 200 mil eleitores; Justiça Eleitoral.",
+  "Apresentado na Câmara em 03/11/2026; aguarda autorização de despacho para ser enviado às comissões."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T01:46:17Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2649800",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3188169",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 4.737, de 1965",
+  "Lei nº 9.504, de 1997"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "2ef51b29de578655",
+ "hash_tramitacao": "e1bf0d76564b0e23",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Hoje deputados e vereadores são eleitos pelo sistema proporcional: as vagas são divididas entre as legendas conforme seus votos e preenchidas pelos candidatos mais votados de cada uma.",
+  "na_pratica": [
+   "A metade das cadeiras de cada estado ou cidade é dividida entre distritos, de 1 a 5 conforme o tamanho da bancada; em cada distrito vencem os mais votados, até o número de vagas do distrito.",
+   "O total de cadeiras de cada legenda é calculado pela soma de seus votos; se ganhar mais distritos que isso, recebe vagas extras.",
+   "A Justiça Eleitoral deve publicar os limites dos distritos um ano antes da eleição, com população parecida: diferença de até 5%, ou até 10% em poucos distritos.",
+   "Cada legenda segue obrigada a reservar entre 30% e 70% das candidaturas para cada sexo; com dois ou mais candidatos no distrito, devem ser de sexos diferentes."
+  ],
+  "hoje": "Cada legenda registra candidatos até 100% das vagas mais 1, e as vagas são divididas pelo quociente eleitoral: votos válidos divididos pelo número de vagas.",
+  "segundo_o_autor": "Segundo a justificação, o sistema atual personaliza as campanhas, enfraquece as legendas e dificulta o vínculo do eleitor com seu representante. O autor afirma que o eleito no distrito passa a ser identificado como representante direto da região, enquanto a parte proporcional preserva minorias. Ele cita Alemanha, Japão e Nova Zelândia como exemplos de sistemas mistos.",
+  "depende_de": "Entra em vigor na publicação, mas só se aplica às eleições que ocorrerem um ano depois dela.",
+  "gerado_em": "2026-12-15T01:46:17Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

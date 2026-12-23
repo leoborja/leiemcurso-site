@@ -1,0 +1,49 @@
+{
+ "id": 2437291,
+ "titulo": "Obriga empresas a divulgar na imprensa e nas redes vazamentos de dados pessoais",
+ "tldr": [
+  "Quem trata dados pessoais deve avisar a autoridade de proteção de dados em três dias úteis sobre incidentes de risco e divulgá-los em veículos de grande circulação e em suas redes.",
+  "Empresas e órgãos que tratam dados pessoais, pessoas cujos dados vazaram e a Autoridade Nacional de Proteção de Dados.",
+  "Tramita junto com outro projeto sobre o tema; está na Comissão de Constituição e Justiça da Câmara, que designou relator em 22/09/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T07:45:05Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2437291",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2431224",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.709, de 2018"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "69c330a3031615f0",
+ "hash_tramitacao": "4f9008ea71db328e",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A LGPD regula o uso de dados pessoais por empresas e governos. A Autoridade Nacional de Proteção de Dados (ANPD) é o órgão federal que fiscaliza a lei e aplica punições.",
+  "na_pratica": [
+   "A comunicação é obrigatória quando o incidente pode afetar significativamente os titulares e envolve dados sensíveis, financeiros, de senhas, sigilosos, em larga escala ou de crianças, adolescentes ou idosos.",
+   "O aviso à ANPD deve trazer, no mínimo, os dados afetados, o número de pessoas atingidas, os riscos e as medidas tomadas.",
+   "Quem trata dados deve guardar por pelo menos cinco anos um registro de cada incidente.",
+   "Quem descumprir fica sujeito a advertência, multa, bloqueio e eliminação dos dados, em processo da ANPD."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, muitas pessoas não sabem quando seus dados vazam e não conseguem se proteger. O autor afirma que uma resolução da ANPD de 2024 já trata do tema e que pôr essas regras em lei aprovada pelo Congresso dá mais segurança jurídica. Ele diz ter usado estudo da Consultoria Legislativa da Câmara sobre megavazamentos.",
+  "depende_de": "Entra em vigor na publicação; os critérios de risco são definidos pela ANPD e as punições seguem regulamentação específica.",
+  "gerado_em": "2026-12-22T07:45:05Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

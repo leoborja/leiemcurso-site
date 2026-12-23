@@ -1,0 +1,48 @@
+{
+ "id": 533518,
+ "titulo": "Permite dobrar no imposto de renda o desconto da contribuição ao INSS paga pelo patrão do doméstico que estuda",
+ "tldr": [
+  "O patrão poderia abater em dobro do imposto de renda a contribuição ao INSS que ele paga sobre o salário do doméstico com carteira assinada que frequentou escola usando parte do horário de trabalho.",
+  "Empregadores domésticos que declaram imposto de renda e empregados domésticos com carteira assinada que estudam.",
+  "Aprovado no Senado, está na Comissão de Finanças e Tributação da Câmara aguardando relator; o último relator devolveu o projeto sem parecer em 20/03/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:09:11Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=533518",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=956605",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.250, de 1995",
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "4edeac8aec2674e2",
+ "hash_tramitacao": "0157b21966ab5cfe",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O empregador doméstico paga ao INSS uma contribuição sobre o salário do empregado. A lei do imposto de renda permitiu que esse valor fosse abatido do imposto devido pelo patrão na declaração anual.",
+  "na_pratica": [
+   "Empregadores domésticos poderiam abater em dobro a contribuição patronal ao INSS se o empregado com carteira assinada estudou durante o ano.",
+   "A regra vale quando o empregado frequentou escola pública ou privada usando parte do horário de trabalho."
+  ],
+  "hoje": "A lei em vigor só permitiu esse abatimento até a declaração de 2019, referente a 2018, limitado a um empregado, ao modelo completo da declaração e à contribuição calculada sobre um salário mínimo.",
+  "segundo_o_autor": "",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-23T00:09:11Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

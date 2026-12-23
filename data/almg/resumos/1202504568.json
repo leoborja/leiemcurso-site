@@ -1,0 +1,45 @@
+{
+ "id": 1202504568,
+ "titulo": "Cria plataforma estadual que reúne notas fiscais eletrônicas do consumidor e integra os dados aos Procons",
+ "tldr": [
+  "O consumidor poderá ver todas as suas notas fiscais eletrônicas num só lugar, e lojas em Minas terão de aceitá-las como prova de compra e garantia, sem exigir comprovante em papel.",
+  "Consumidores, lojas e prestadores de serviço estabelecidos em Minas Gerais e os Procons do Estado.",
+  "Comissões de Justiça e de Defesa do Consumidor aprovaram parecer favorável na forma de um substitutivo (texto alternativo); em 18/03/2026 chegou à Comissão de Desenvolvimento Econômico."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T03:36:57Z",
+ "revisado": false,
+ "url_fonte": "https://www.almg.gov.br/projetos-de-lei/PL/4568/2025",
+ "url_inteiro_teor": "https://www.almg.gov.br/atividade-parlamentar/projetos-de-lei/texto/?tipo=PL&num=4568&ano=2025",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "c9fd332f2dba7c4d",
+ "hash_tramitacao": "6b0d3ca859113165",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Os Procons são órgãos de defesa do consumidor que recebem reclamações e fiscalizam lojas. As notas fiscais eletrônicas são registros digitais das compras que as empresas já emitem.",
+  "na_pratica": [
+   "Consumidores ganham acesso gratuito a todas as suas notas fiscais eletrônicas em ambiente digital único.",
+   "Os Procons de Minas passam a receber dados de compras em tempo real para fiscalizar práticas abusivas.",
+   "Consumidores podem receber alertas automáticos sobre recall, garantias e cobranças indevidas.",
+   "O Poder Executivo fica autorizado a firmar convênios com Procons, Ministério Público, Defensoria e OAB-MG."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, mesmo com notas fiscais digitais, o consumidor ainda tem dificuldade para comprovar compras, acionar garantias e participar de recalls. A autora afirma que a plataforma dá ao cidadão acesso às notas ligadas ao CPF e aos Procons dados para fiscalizar de forma preventiva. Ela espera menos custos, processos e filas de atendimento.",
+  "depende_de": "O Poder Executivo deve regulamentar a lei em 180 dias, podendo definir etapas e cronograma; os dados seguem a Lei Geral de Proteção de Dados.",
+  "gerado_em": "2026-12-15T03:36:57Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

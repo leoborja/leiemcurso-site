@@ -1,0 +1,44 @@
+{
+ "id": 1202301536,
+ "titulo": "Cria desconto no IPVA para quem paga pedágio duas vezes no mesmo dia na mesma praça estadual",
+ "tldr": [
+  "O motorista que voltar à mesma praça de pedágio estadual entre 5h e 22h do mesmo dia pode descontar o valor da segunda cobrança no IPVA, desde que tenha cadastro prévio.",
+  "Donos de veículos particulares ou de aluguel que usam rodovias estaduais com pedágio em Minas Gerais, e o Estado.",
+  "Anexado em 17/10/2023 a um projeto de 2019 sobre o mesmo tema, com o qual tramita junto na Assembleia."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T05:23:38Z",
+ "revisado": false,
+ "url_fonte": "https://www.almg.gov.br/projetos-de-lei/PL/1536/2023",
+ "url_inteiro_teor": "https://www.almg.gov.br/atividade-parlamentar/projetos-de-lei/texto/?tipo=PL&num=1536&ano=2023",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "15a2238f913e188d",
+ "hash_tramitacao": "7bfa38b57d62a7e0",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O IPVA é o imposto estadual pago todo ano pelos donos de veículos. O pedágio em estradas estaduais concedidas é cobrado por empresas com contrato com o Estado.",
+  "na_pratica": [
+   "O veículo cadastrado que passar pela mesma praça de pedágio estadual depois das 5h e voltar até as 22h do mesmo dia tem desconto no IPVA igual ao valor da segunda cobrança.",
+   "O próprio motorista deve cadastrar o veículo e enviar o comprovante legível do pedágio num site da Fazenda Estadual.",
+   "A regra vale também para os contratos de concessão que já estão em vigor."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o Supremo Tribunal Federal entende que lei estadual não pode dar descontos de pedágio que afetem os contratos das concessionárias. O autor propõe que o desconto saia do IPVA, que segundo ele financia a manutenção das estradas. Ele afirma que pedágios caros entre cidades próximas do Sul de Minas, como Pouso Alegre e Itajubá, prejudicam quem mora numa cidade e trabalha em outra.",
+  "depende_de": "Entra em vigor na publicação, mas depende de um site da Fazenda Estadual para cadastro e envio dos comprovantes.",
+  "gerado_em": "2026-12-22T05:23:38Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

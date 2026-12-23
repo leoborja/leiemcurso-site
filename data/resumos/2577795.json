@@ -1,0 +1,51 @@
+{
+ "id": 2577795,
+ "titulo": "Proíbe preço diferente por perfil do consumidor na internet e limita uso de robôs de compra",
+ "tldr": [
+  "Lojas e plataformas não podem cobrar preços diferentes pelo mesmo produto com base em dados como histórico de navegação, renda presumida ou localização, e ficam proibidos robôs que compram em massa.",
+  "Consumidores e empresas, inclusive estrangeiras, que vendem produtos ou serviços no Brasil em ambientes digitais.",
+  "Tramita junto com o PL 4089/2024, que está na Comissão de Defesa do Consumidor da Câmara, onde ganhou relator em 07/07/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T06:21:21Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2577795",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3032011",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 8.078",
+  "Lei nº 12.965",
+  "Lei nº 13.709, de 2018"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "2ed11e8e73ebac28",
+ "hash_tramitacao": "f0338d62bbc62452",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Precificação algorítmica é quando um programa define o preço com base em dados do usuário, como navegação, aparelho ou localização. Bots são programas que fazem ações automáticas em sites, como comprar ou avaliar produtos.",
+  "na_pratica": [
+   "Empresas ficam proibidas de cobrar preço diferente pelo mesmo produto com base em perfil, comportamento ou dados pessoais; diferenças por frete, impostos ou volume são permitidas.",
+   "O fornecedor deve provar, se pedido, a base objetiva de qualquer variação de preço.",
+   "Plataformas devem bloquear robôs de compra em massa, limitar compras por usuário e guardar registros por no mínimo 180 dias.",
+   "Empresas que usam algoritmos para preços ou publicidade devem enviar relatório anual à Secretaria Nacional do Consumidor e à autoridade de proteção de dados."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a definição de preços por algoritmos e o uso de robôs de compra geram cobranças diferentes conforme o perfil e falta artificial de produtos, como em ingressos. O autor afirma que a lei brasileira não proíbe expressamente essas práticas e que o texto cria regras claras e fiscalização. Ele cita como inspiração normas da União Europeia sobre inteligência artificial e mercados digitais.",
+  "depende_de": "Entra em vigor 180 dias após a publicação; o Poder Executivo deve regulamentar em até 180 dias regras de auditoria e relatórios.",
+  "gerado_em": "2026-12-22T06:21:21Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

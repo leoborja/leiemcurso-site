@@ -1,0 +1,50 @@
+{
+ "id": 2638260,
+ "titulo": "Limita a alta dos encargos cobrados na conta de luz à inflação e proíbe novos subsídios sem fonte no orçamento",
+ "tldr": [
+  "A soma dos encargos embutidos na conta de luz não pode crescer acima da inflação pelo IPCA, salvo por lei específica. Subsídios novos, ampliados ou prorrogados precisam de lei que indique fonte no orçamento, e a fatura detalha os encargos.",
+  "Consumidores de energia elétrica, distribuidoras, a Aneel e o Poder Executivo federal.",
+  "Tramita junto com outro projeto na Comissão de Minas e Energia da Câmara; último andamento em 09/12/2026, quando outro projeto foi apensado a ele."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T03:41:12Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2638260",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3159233",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 10.438, de 2002",
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "270658ef972bc63c",
+ "hash_tramitacao": "a5953ac9d5f9efaf",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Encargos setoriais são valores cobrados na conta de luz para financiar políticas, subsídios e fundos do setor elétrico. Um dos principais é a Conta de Desenvolvimento Energético, que paga, entre outros, descontos a consumidores de baixa renda.",
+  "na_pratica": [
+   "A Aneel deve publicar até 31 de outubro de cada ano a previsão dos encargos do ano seguinte, com consulta pública de pelo menos trinta dias.",
+   "O Poder Executivo só pode superar o limite por decreto, por até doze meses, em risco à segurança energética reconhecido pelo conselho de política energética.",
+   "Os encargos não podem passar de vinte e cinco por cento da fatura média dos consumidores residenciais e pequenos; o excesso é pago pelo orçamento da União.",
+   "Distribuidoras devem discriminar na fatura quanto o consumidor paga por energia, rede, tributos e encargos."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, políticas e subsídios foram transferidos para a conta de luz por meio de encargos pouco visíveis e sem o controle exigido para gastos públicos. A autora afirma que limitar a alta à inflação e exigir fonte no orçamento para novos subsídios leva esse debate ao Congresso. Ela defende também detalhar os encargos na fatura e revisar os existentes a cada cinco anos.",
+  "depende_de": "Vale a partir do ciclo tarifário seguinte à publicação, com até cento e oitenta dias de adaptação; a migração de subsídios depende de plano do Poder Executivo.",
+  "gerado_em": "2026-12-22T03:41:12Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

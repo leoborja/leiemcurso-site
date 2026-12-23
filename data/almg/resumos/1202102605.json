@@ -1,0 +1,45 @@
+{
+ "id": 1202102605,
+ "titulo": "Cria o Plano Mineiro de Mobilidade Sustentável, com isenção de impostos e metas de frota elétrica",
+ "tldr": [
+  "Quem compra veículos elétricos ou outros sem motor a combustão (híbridos não contam) fica livre de IPVA e ICMS. O Estado terá de trocar aos poucos sua frota por elétricos, e fabricar veículos só a combustão fica proibido a partir de 2046.",
+  "Compradores e vendedores de veículos elétricos e sustentáveis, fabricantes de veículos, o governo estadual, as polícias, o Detran e o transporte intermunicipal.",
+  "Aguarda parecer de 1º turno na Comissão de Meio Ambiente. Já houve pareceres favoráveis, com textos substitutivos, das comissões de Justiça e de Transporte, esta em 18/06/2024. Outro projeto foi anexado em 04/11/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T03:49:13Z",
+ "revisado": false,
+ "url_fonte": "https://www.almg.gov.br/projetos-de-lei/PL/2605/2021",
+ "url_inteiro_teor": "https://www.almg.gov.br/atividade-parlamentar/projetos-de-lei/texto/?tipo=PL&num=2605&ano=2021",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "82c23c0589e42054",
+ "hash_tramitacao": "aa0b99edeb85b5bc",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O plano cria incentivos e metas para trocar, em Minas Gerais, veículos a gasolina, diesel ou etanol por veículos elétricos, a hidrogênio e outros sem motor a combustão. O dinheiro vem do orçamento do Estado.",
+  "na_pratica": [
+   "Quem compra veículo sem motor a combustão (híbridos não contam) ou equipamento como carregador fica isento de IPVA e ICMS. O benefício acaba se vender o veículo ou mudar de estado.",
+   "Quem sair do plano antes de 31/12/2045 devolve os benefícios. Titulares de projetos beneficiados que descumprirem a lei pagam multa de 100% do imposto isentado e podem perder o benefício.",
+   "Até 2035, pelo menos 15% dos carros das polícias e do Detran e 10% dos ônibus intermunicipais devem ser elétricos; até 2045, 90% da frota.",
+   "Fábricas ficam proibidas de produzir veículos movidos só a motor a combustão a partir de 1º/01/2046."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, os gases soltos por veículos a combustão aumentam o aquecimento global e a poluição. O autor afirma que incentivar carros elétricos e híbridos, com menos impostos e apoio à tecnologia, traria dinheiro e empregos para Minas. Ele cita como exemplo os incentivos dados por vários estados dos Estados Unidos.",
+  "depende_de": "Depende de regras do Poder Executivo, que também define o calendário da troca da frota. Os gastos saem do orçamento do Estado, com reforço se for preciso.",
+  "gerado_em": "2026-12-22T03:49:13Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

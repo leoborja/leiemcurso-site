@@ -1,0 +1,45 @@
+{
+ "id": 2636065,
+ "titulo": "Obriga quem usa inteligência artificial em processos judiciais a declarar o uso e guardar registros",
+ "tldr": [
+  "Advogados, juízes, promotores e peritos que usarem IA em peças de processos terão de declarar o uso e o fornecedor e guardar os comandos e os resultados por 5 anos, com punições em caso de erro grave ou má-fé.",
+  "Juízes, promotores, advogados, defensores, peritos, servidores da Justiça e empresas que fornecem sistemas de IA para uso jurídico.",
+  "Aguarda a escolha de relator na Comissão de Ciência, Tecnologia e Inovação da Câmara desde 04/09/2026. Depois vai à Comissão de Constituição e Justiça."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:50:46Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2636065",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3154799",
+ "inteiro_teor": "cortado",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "275c07bf152755d7",
+ "hash_tramitacao": "a9294f4abefd2c09",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Ferramentas de inteligência artificial geram textos e análises e passaram a ser usadas na redação de petições, laudos e decisões. O texto vale para todo uso dessas ferramentas em processos e na consultoria jurídica no país.",
+  "na_pratica": [
+   "Quem usar IA numa peça, prova, laudo ou decisão deve declarar no processo o tipo de uso, o fornecedor, a versão do sistema e se usou dados pessoais sensíveis.",
+   "Usuários e fornecedores devem guardar por pelo menos 5 anos os comandos dados à IA, os resultados e os registros técnicos, para permitir perícia.",
+   "Fornecedores de IA para uso jurídico devem manter documentação técnica do sistema e um canal de contato para pedidos da Justiça.",
+   "Inserir comandos ocultos em petições para enganar a IA passa a ser tratado como fraude processual, e indícios de crime vão às autoridades."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, uma resolução do Conselho Nacional de Justiça de 2025 regula a IA só dentro do Judiciário, sem alcançar advogados, peritos privados, promotores e fornecedores. O autor cita que, entre 2024 e 2026, pelo menos cinco tribunais puniram advogados por petições com decisões inexistentes geradas por IA. Ele afirma que a declaração e a guarda de registros permitem contestar atos feitos com sistemas falhos. Segundo ele, proibir que o erro da IA sirva de desculpa dá previsibilidade às punições.",
+  "depende_de": "Entra em vigor na data da publicação e deve ser aplicado em harmonia com a futura lei federal sobre inteligência artificial.",
+  "gerado_em": "2026-12-23T00:50:46Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

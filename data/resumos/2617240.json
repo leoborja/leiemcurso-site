@@ -1,0 +1,50 @@
+{
+ "id": 2617240,
+ "titulo": "Cria política nacional contra o feminicídio com sistema de risco e crime de omissão de agente público",
+ "tldr": [
+  "Cria um sistema nacional que classifica o risco de feminicídio, com tornozeleira para agressores em risco alto, auxílio às vítimas, programa para agressores e punição ao agente público que deixar de agir.",
+  "Mulheres em situação de violência, filhos e dependentes de vítimas, agressores, polícias, Justiça, SUS, assistência social e agentes públicos.",
+  "Aguarda parecer na Comissão de Segurança Pública e Combate ao Crime Organizado da Câmara, que designou novo relator em 28/10/2026. Depois passa por outras três comissões e vai ao Plenário."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:56:56Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2617240",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3115372",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Decreto-Lei nº 2.848, de 1940",
+  "Lei nº 11.340, de 2006"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "5465e959cc3d392e",
+ "hash_tramitacao": "2c6efae5833880af",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Feminicídio é o assassinato de mulher por ela ser mulher, incluindo a morte por violência doméstica ou familiar. O Código Penal trata o crime, e a Lei Maria da Penha prevê medidas protetivas dadas pelo juiz.",
+  "na_pratica": [
+   "Polícias, Justiça, SUS e assistência social devem integrar dados num sistema que classifica o risco em baixo, médio, alto e iminente.",
+   "Em risco alto ou iminente, o agressor deve ter monitoramento eletrônico e a vítima, alerta e acompanhamento policial prioritário, após revisão por agente público.",
+   "O agente público que, sabendo de risco alto ou iminente, deixar de agir sem justificativa passa a cometer crime.",
+   "A União deve reservar no orçamento um valor mínimo ligado à receita federal para a política, sem poder bloqueá-lo."
+  ],
+  "hoje": "Pela Lei Maria da Penha, o juiz concede medidas protetivas a pedido do Ministério Público ou da vítima, e elas valem enquanto houver risco à mulher ou aos dependentes.",
+  "segundo_o_autor": "Segundo a justificação, o Brasil já tem leis contra a violência de gênero, mas faltam sistemas de prevenção, troca de dados e resposta rápida. O autor diz que o sistema de risco se inspira no modelo espanhol, com revisão humana obrigatória. Ele cita que na Espanha 247 mulheres foram mortas após avaliação formal de risco sem medidas cabíveis, para defender punir a omissão.",
+  "depende_de": "O Poder Executivo deve regulamentar a lei em noventa dias; o dinheiro viria de uma reserva mínima obrigatória no orçamento federal.",
+  "gerado_em": "2026-12-22T04:56:56Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

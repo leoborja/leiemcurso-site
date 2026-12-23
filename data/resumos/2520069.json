@@ -1,0 +1,46 @@
+{
+ "id": 2520069,
+ "titulo": "Aumenta a faixa de isenção do Imposto de Renda mensal a partir de maio de 2025",
+ "tldr": [
+  "A primeira faixa da tabela mensal do Imposto de Renda, sem cobrança, passa a ir até R$ 2.428,80. Os valores a deduzir das demais faixas são ajustados.",
+  "Pessoas que pagam Imposto de Renda sobre salários e outros rendimentos mensais.",
+  "Virou a Lei 15.191, de 11/08/2025. A Câmara aprovou um texto alternativo em 25/06/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-14T23:40:26Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2520069",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2925435",
+ "inteiro_teor": "completo",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/L15191.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "ed0a4b79ddfbeacb",
+ "hash_tramitacao": "f8d94c441c205bd8",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Imposto de Renda da Pessoa Física é cobrado mensalmente sobre a renda, com alíquotas que sobem por faixas, de 0% a 27,5%.",
+  "na_pratica": [
+   "Quem tem base de cálculo de até R$ 2.428,80 por mês não paga imposto, desde maio de 2025.",
+   "A lei traz a tabela completa, com os valores a deduzir de cada faixa.",
+   "A lei revoga a medida provisória de abril de 2025 que tratava do mesmo tema."
+  ],
+  "hoje": "Segundo a justificação, antes de maio de 2025 a faixa sem imposto ia até R$ 2.259,20.",
+  "segundo_o_autor": "Segundo a justificação, o projeto repete a medida provisória que ampliou a faixa isenta para R$ 2.428,80. O objetivo é reduzir o imposto das rendas menores, isentando quem ganha até R$ 3.036,00 por mês. O autor cita estimativa da Receita de perda de arrecadação de R$ 3,29 bilhões em 2025 e diz que os impactos de 2026 e 2027 já constam do PL 1.087/2025.",
+  "depende_de": "Entra em vigor na publicação, com a nova tabela valendo a partir de maio de 2025.",
+  "gerado_em": "2026-12-14T23:40:26Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

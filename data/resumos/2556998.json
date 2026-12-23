@@ -1,0 +1,50 @@
+{
+ "id": 2556998,
+ "titulo": "Obriga chatbots de inteligência artificial a ter protocolos de crise para casos de risco de suicídio",
+ "tldr": [
+  "Chatbots que atuam como terapeutas ou companheiros virtuais passam a avisar que não são humanos, detectar risco de suicídio e automutilação e acionar um modo de crise com encaminhamento a serviço de apoio por telefone.",
+  "Plataformas que oferecem inteligência artificial de conversa no Brasil, seus usuários e o Ministério da Saúde.",
+  "Tramita apensado ao PL 4348/2025 na Comissão de Comunicação. O último andamento, uma designação de relatoria, é de 07/05/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:10:57Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2556998",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2992652",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.819, de 2019",
+  "Lei nº 13.709, de 2018"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "9c134855e7e835cc",
+ "hash_tramitacao": "6b00c4e6478fb927",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Política Nacional de Prevenção da Automutilação e do Suicídio é executada pela União com estados, municípios e sociedade civil. Ela obriga a notificar casos de suicídio, tentativa de suicídio e automutilação.",
+  "na_pratica": [
+   "Plataformas com chatbots passam a ter de notificar às autoridades de saúde casos de violência autoprovocada e treinar suas equipes para isso.",
+   "Em modo de crise, o chatbot deve suspender respostas comuns, mostrar um plano de segurança e registrar o caso e o encaminhamento feito.",
+   "Os sistemas devem pedir um contato de confiança; em risco iminente com recusa de ajuda, podem acionar a emergência e esse contato.",
+   "A autoridade pode suspender temporariamente as funções de conversa no país em caso de risco grave e imediato à saúde pública."
+  ],
+  "hoje": "Hoje devem notificar casos de violência autoprovocada os estabelecimentos de saúde, as escolas (ao conselho tutelar) e os conselhos de defesa da pessoa com deficiência.",
+  "segundo_o_autor": "Segundo a justificação, faltam regras para chatbots usados como companheiros virtuais e substitutos de terapeutas. O autor cita que entre 2011 e 2022 o país registrou 147.698 mortes por suicídio. Segundo ele, aviso de não humano, triagem de risco, modo de crise com encaminhamento ao 188/CVV e proibição de conteúdo que incentive autoagressão protegem quem está em crise. Ele compara com lei de 2025 do Estado de Nova York.",
+  "depende_de": "Depende de diretrizes, especificações técnicas e critérios de certificação do Ministério da Saúde e de regulamento sobre guarda de dados; vale na publicação.",
+  "gerado_em": "2026-12-22T04:10:57Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

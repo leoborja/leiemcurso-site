@@ -1,0 +1,50 @@
+{
+ "id": 2644661,
+ "titulo": "Cria programa para renegociar dívidas do crédito rural de produtores de grãos em até 25 anos",
+ "tldr": [
+  "Produtores podem renegociar dívidas do crédito rural em até 25 anos, com até 5 de carência. Bancos podem quitar o que o produtor deve às cerealistas e transformar isso em empréstimo rural.",
+  "Produtores rurais, empresas cerealistas, bancos que operam crédito rural, o Conselho Monetário Nacional, o Banco Central e a União.",
+  "Aguarda a escolha de relator na Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural da Câmara desde 26/11/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:30:05Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2644661",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3175169",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.427, de 1992",
+  "Lei nº 12.087, de 2009"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "bc24523e37e773cf",
+ "hash_tramitacao": "d6d57c5f5c038c24",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O crédito rural são empréstimos para plantar, investir e vender a safra. Cerealistas são empresas que compram, armazenam e revendem grãos. A União pode cobrir parte dos juros desses empréstimos com dinheiro do orçamento.",
+  "na_pratica": [
+   "Produtores podem renegociar dívidas de custeio, investimento e venda em até 25 anos, com até 5 anos pagando só os juros.",
+   "Um banco pode pagar à cerealista a dívida do produtor, que passa a dever só ao banco, com baixa do registro dessa dívida nos cadastros de inadimplentes.",
+   "Após renegociar, o produtor volta a poder contratar crédito rural, mas o banco mantém sua análise de risco.",
+   "Ficam autorizadas linhas especiais de crédito para custeio, capital de giro das cerealistas e armazenagem de grãos."
+  ],
+  "hoje": "Hoje a lei permite que a União pague parte dos juros do crédito rural seguindo regras do Ministério da Fazenda, e fundos com dinheiro da União garantem até R$ 10.000.000,00 por produtor em empréstimos de investimento.",
+  "segundo_o_autor": "Segundo a justificação, a cadeia de grãos vive uma crise financeira que afeta produtores, cerealistas e o crédito privado. O autor afirma que renegociar prazos, rever garantias e dividir riscos entre produtor, bancos e fundos recupera a capacidade de financiar o setor. Segundo ele, isso mantém a produção e a venda das safras.",
+  "depende_de": "Depende de regulamentação em até 120 dias, de regras do Conselho Monetário Nacional e de dinheiro previsto no orçamento da União para juros e fundos.",
+  "gerado_em": "2026-12-23T00:30:05Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

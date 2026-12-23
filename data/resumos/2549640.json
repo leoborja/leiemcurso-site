@@ -1,0 +1,43 @@
+{
+ "id": 2549640,
+ "titulo": "Obriga o juiz a bloquear um bem específico do devedor, de valor equivalente à dívida",
+ "tldr": [
+  "Em cobranças na Justiça, o juiz deve localizar bens do devedor pelo CPF ou CNPJ e bloquear um bem com valor equivalente à dívida, desde que ele baste para garantir o pagamento.",
+  "Devedores e credores em ações de cobrança na Justiça e juízes que conduzem esses processos.",
+  "Aguarda a escolha de relator na Comissão de Constituição e Justiça da Câmara desde 22/09/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T07:45:05Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2549640",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2979987",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "61acae1e3b63a593",
+ "hash_tramitacao": "c9fc62caf4688448",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Na execução, fase do processo em que a Justiça cobra uma dívida, o juiz pode bloquear bens do devedor para garantir o pagamento ao credor.",
+  "na_pratica": [
+   "O juiz deve, a partir do CPF ou CNPJ do devedor, bloquear um bem específico cujo valor corresponda à dívida discutida.",
+   "O bem escolhido precisa ser suficiente para garantir o pagamento da dívida."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, as cobranças judiciais costumam bloquear todo o patrimônio do devedor, o que trava empresas e imóveis. O autor afirma que o sistema nacional de bloqueio de bens já permite mirar um único bem, e que a lei deve acompanhar isso. Ele cita que em 2024 foram decretadas 314.365 ordens de indisponibilidade de bens no Brasil.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-22T07:45:05Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

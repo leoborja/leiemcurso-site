@@ -1,0 +1,50 @@
+{
+ "id": 2653944,
+ "titulo": "Cria imposto anual sobre patrimônios acima de R$ 15 milhões",
+ "tldr": [
+  "Pessoas com bens acima de R$ 15.000.000,00, descontadas as dívidas, passam a pagar por ano um imposto de 0,7% a 3%, conforme a faixa. O dinheiro vai para o Fundo de Combate e Erradicação da Pobreza.",
+  "Pessoas físicas no Brasil, moradores do exterior com bens no país e espólios com patrimônio acima de R$ 15 milhões.",
+  "Apresentado na Câmara em 13/11/2026, aguarda despacho do presidente da Câmara para seguir às comissões."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T01:36:57Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2653944",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3195956",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Constituição Federal",
+  "Lei Complementar nº 111, de 2001"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "5912ed80f1fe69be",
+ "hash_tramitacao": "db47159da1a2624f",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Constituição permite à União criar um imposto sobre grandes fortunas por lei complementar, mas ele nunca foi criado. O Fundo de Combate e Erradicação da Pobreza financia ações de nutrição, moradia, saúde, educação e reforço de renda.",
+  "na_pratica": [
+   "Quem tiver patrimônio acima de R$ 15.000.000,00 em 31 de dezembro paga alíquota de 0,7% a 3%, crescente por faixa, até o último dia útil de maio.",
+   "Casais pagam cada um sobre seus bens e metade dos bens comuns; bens de filhos menores entram na conta dos pais.",
+   "O contribuinte pode descontar do novo imposto o ITR, o IPVA e o IPTU pagos sobre os mesmos bens.",
+   "Venda de imóvel de quem mora no exterior passa a exigir certidão de que esse imposto está em dia."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o imposto está previsto na Constituição desde 1988 e o STF reconheceu em 2025 a falta da lei. O autor cita que, em 2024, os 10% mais ricos concentravam 70,1% da riqueza no Brasil. Ele afirma que cobrar pelo tamanho do patrimônio distribui o esforço de pagar impostos de forma mais equilibrada e complementa leis recentes sobre renda e investimentos.",
+  "depende_de": "Vale a partir do ano seguinte à publicação, respeitados os prazos constitucionais; o Poder Executivo deve regulamentar em 180 dias.",
+  "gerado_em": "2026-12-15T01:36:56Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

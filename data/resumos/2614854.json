@@ -1,0 +1,48 @@
+{
+ "id": 2614854,
+ "titulo": "Obriga o registro do CPF do paciente em cada atendimento ambulatorial do SUS",
+ "tldr": [
+  "Consultas e procedimentos ambulatoriais do SUS só poderão ser processados e pagos se o registro trouxer o CPF do paciente atendido.",
+  "Unidades de saúde públicas e privadas que atendem pelo SUS, gestores de saúde e usuários do SUS.",
+  "Tramita junto com o PL 4885/2025 na Comissão de Ciência, Tecnologia e Inovação da Câmara, onde foi recebido em 10/06/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T07:02:46Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2614854",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3111024",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.080, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "9f84ab606dab2982",
+ "hash_tramitacao": "795672e058d0db78",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A produção ambulatorial é o registro das consultas, exames e procedimentos sem internação feitos pelo SUS, usado para pagar as unidades e planejar os serviços.",
+  "na_pratica": [
+   "Unidades de saúde públicas e privadas conveniadas ao SUS devem registrar o CPF do paciente em cada procedimento ambulatorial.",
+   "Sem o CPF, o procedimento não é processado nem pago com dinheiro do SUS, salvo exceções definidas pelo Ministério da Saúde.",
+   "O Ministério da Saúde define os padrões de registro, os dados complementares e o apoio técnico aos estados e municípios."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, registros feitos de forma agrupada, sem ligar o procedimento ao paciente, reduzem a precisão dos dados e o controle dos gastos. O autor afirma que identificar cada paciente melhora o rastreamento, o cálculo de custos e a transparência do gasto. Ele escolhe o CPF por já ser identificador único do cidadão nos serviços públicos.",
+  "depende_de": "Entra em vigor 180 dias após a publicação e depende de regulamentação do Ministério da Saúde.",
+  "gerado_em": "2026-12-22T07:02:46Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

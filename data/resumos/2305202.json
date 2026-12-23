@@ -1,0 +1,51 @@
+{
+ "id": 2305202,
+ "titulo": "Cria programa que dá crédito de previdência a quem pede nota fiscal em empresas do Simples Nacional",
+ "tldr": [
+  "Quem pede nota com CPF em empresas do Simples recebe parte do imposto pago como crédito para uma previdência complementar. Empresas que aderirem pagam tabela própria, com alíquota zero até R$ 540.000,00 de receita.",
+  "Consumidores pessoas físicas, micro e pequenas empresas do Simples Nacional e microempreendedores individuais.",
+  "Aprovado na Comissão de Desenvolvimento Econômico em 13/09/2023. Na Comissão de Indústria, Comércio e Serviços foi retirado de pauta por acordo em 13/10/2026 e está pronto para votação."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:52:27Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2305202",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2098293",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei Complementar nº 123, de 2006",
+  "Lei Complementar nº 109, de 2001",
+  "Lei nº 14.116, de 2020"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "a84fbdaa45734750",
+ "hash_tramitacao": "84a420fb428a4e81",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Simples Nacional é um regime que junta vários impostos de micro e pequenas empresas numa única guia mensal, administrado por um comitê com União, estados e municípios.",
+  "na_pratica": [
+   "Consumidores que pedirem nota com CPF recebem de 7,5% até 40% do imposto do Simples pago na compra, pago com dinheiro do orçamento da União.",
+   "Esse crédito vai para uma previdência complementar em nome do consumidor, que a União fica autorizada a criar por meio do Sebrae.",
+   "Empresas que aderirem ao programa não pagam imposto até R$ 540.000,00 de receita em 12 meses, com alíquotas crescentes até R$ 4.800.000,00.",
+   "O microempreendedor individual que aderir passa a ter limite de R$ 240.000,00 de receita por ano e pode ter até 2 empregados."
+  ],
+  "hoje": "Hoje o microempreendedor individual pode faturar até R$ 81.000,00 por ano; no primeiro ano, o limite é R$ 6.750,00 por mês de atividade. O texto troca esse valor por R$ 20.000,00.",
+  "segundo_o_autor": "Segundo a justificação, o país perde arrecadação com sonegação e fraude, e muitos pequenos negócios seguem na informalidade. O texto premia o consumidor que exige nota com uma poupança para a aposentadoria e reduz o imposto das empresas que aderem. O autor compara a ideia com programas estaduais como a Nota Fiscal Paulista. Ele cita que o país deixou de arrecadar \"R$ 345 bilhões de impostos em 2018\".",
+  "depende_de": "O Poder Executivo deve definir o cronograma, os percentuais e os prazos do crédito; os créditos vêm do orçamento da União.",
+  "gerado_em": "2026-12-23T00:52:27Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

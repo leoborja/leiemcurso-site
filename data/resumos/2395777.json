@@ -1,0 +1,45 @@
+{
+ "id": 2395777,
+ "titulo": "Cria ações especiais para financiar pesquisa mineral com desconto no Imposto de Renda de quem compra",
+ "tldr": [
+  "Mineradoras com autorização de pesquisa poderão vender ações próprias para pagar a pesquisa, e quem comprar na oferta pública poderá abater o valor da base de cálculo do Imposto de Renda.",
+  "Mineradoras com autorização de pesquisa, investidores pessoas físicas e empresas, a Receita Federal, a CVM e a Agência Nacional de Mineração.",
+  "Aguarda parecer na Comissão de Minas e Energia da Câmara, que designou novo relator em 16/04/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T05:08:34Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2395777",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2344438",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "be46331025d55768",
+ "hash_tramitacao": "5e38ccdc25b54c51",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A pesquisa mineral é a etapa de estudos de campo e laboratório para descobrir se uma área tem minério aproveitável. Ela depende de autorização da Agência Nacional de Mineração e é paga pela empresa interessada.",
+  "na_pratica": [
+   "Mineradoras que apuram imposto pelo lucro real, organizadas como empresa só para a pesquisa, podem emitir ações APEM, com voto restrito, registradas na CVM e na Agência Nacional de Mineração.",
+   "Pessoas e empresas que compram as ações na oferta podem abater o valor da base de cálculo do IR à medida que a mineradora comprove os gastos com pesquisa; quem compra depois não tem o benefício.",
+   "Se houver falsidade ou erro grosseiro na comprovação, a mineradora paga multa de 30% do valor captado, e o comprador recalcula o imposto sem o desconto.",
+   "A empresa emissora não pode abater esses gastos no próprio imposto e fica obrigada ao lucro real por vinte anos, publicando relatórios dos custos."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a pesquisa mineral é cara, arriscada e quase sempre não termina em descoberta comercial, então a empresa nunca chega a aproveitar os prejuízos no imposto. O texto transfere esse desconto para os acionistas e facilita a captação de dinheiro no mercado de ações. O autor diz se inspirar em mecanismo usado no Canadá e cita minerais como lítio e terras raras para a transição energética.",
+  "depende_de": "Entra em vigor no primeiro dia do ano seguinte à publicação; a comprovação dos gastos depende de regulamento do Ministério da Fazenda e da Agência Nacional de Mineração.",
+  "gerado_em": "2026-12-22T05:08:34Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

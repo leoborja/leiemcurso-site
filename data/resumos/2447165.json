@@ -1,0 +1,48 @@
+{
+ "id": 2447165,
+ "titulo": "Exige consentimento expresso para usar dados pessoais no treinamento de inteligência artificial",
+ "tldr": [
+  "Empresas só poderão usar dados pessoais para treinar inteligência artificial com autorização expressa e separada da pessoa, renovada a cada atualização significativa; dados de menores de 16 anos ficam proibidos.",
+  "Empresas e órgãos que treinam sistemas de inteligência artificial e todas as pessoas cujos dados pessoais são usados.",
+  "Aguarda parecer em comissão da Câmara, com relatora designada em 13/11/2024. Há pedidos para juntá-lo a outros projetos sobre inteligência artificial. Último andamento em 29/10/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:56:56Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2447165",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2450495",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.709, de 2018"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "76be0e844b89c18d",
+ "hash_tramitacao": "e8006256ac5a36e3",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Lei Geral de Proteção de Dados (LGPD) define quando empresas e governos podem usar dados pessoais; o consentimento da pessoa é uma das bases permitidas, ao lado de outras, como o interesse legítimo da empresa.",
+  "na_pratica": [
+   "Quem treina inteligência artificial com dados pessoais deve pedir autorização prévia, específica e separada das demais finalidades.",
+   "A autorização deve ser renovada a cada atualização significativa do sistema, e a pessoa pode retirá-la de forma fácil.",
+   "Fica proibido usar dados de menores de 16 anos para treinar ou aperfeiçoar inteligência artificial."
+  ],
+  "hoje": "Hoje a LGPD permite usar dados pessoais com consentimento, mas também sem ele em vários casos, como interesse legítimo da empresa ou dados tornados públicos pela própria pessoa.",
+  "segundo_o_autor": "Segundo a justificação, a inteligência artificial depende de grandes volumes de dados, e sem regras específicas eles podem ser usados sem conhecimento do titular. O autor afirma que exigir consentimento expresso dá controle às pessoas e alinha a lei a práticas internacionais. Ele dá atenção especial à proteção de crianças e adolescentes.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-22T04:56:56Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

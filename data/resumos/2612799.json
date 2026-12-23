@@ -1,0 +1,49 @@
+{
+ "id": 2612799,
+ "titulo": "Fixa prazos máximos para o INPI analisar patentes e estende a patente quando houver atraso",
+ "tldr": [
+  "O INPI teria até 24 meses do pedido de exame para decidir sobre a patente; se atrasar, a validade da patente concedida aumentaria pelo período do atraso.",
+  "O INPI, inventores e empresas que pedem patentes.",
+  "Retirado pelo autor em 26/05/2026, a pedido feito em 31/03/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T16:15:05Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2612799",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3106870",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 9.279, de 1996"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "cdef483a56226d96",
+ "hash_tramitacao": "04928ab56e6e75c9",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O INPI é o órgão federal que analisa e concede patentes, que dão ao inventor exclusividade sobre uma invenção por tempo limitado.",
+  "na_pratica": [
+   "O INPI deve dar a primeira decisão técnica em 18 meses e a decisão final em 24 meses, contados do pedido de exame.",
+   "Quem tiver a patente concedida com atraso ganha automaticamente mais tempo de validade, exceto se o atraso for causado por ele ou por força maior.",
+   "O INPI deve manter painel público na internet com pedidos pendentes e tempos médios de análise.",
+   "O INPI pode cobrar taxa para análise acelerada e dar prioridade gratuita a remédios, vacinas e outras áreas de interesse público."
+  ],
+  "hoje": "A patente de invenção vale 20 anos e a de modelo de utilidade 15 anos, contados do depósito do pedido.",
+  "segundo_o_autor": "Segundo a justificação, a demora do INPI já chegou a mais de 14 anos em algumas áreas, e a lei não fixa prazos. O texto tornaria obrigação legal as metas que o próprio INPI já persegue. O autor cita que o tempo médio caiu de 6,6 anos em 2020 para 4,2 anos.",
+  "depende_de": "Entra em vigor na publicação; fluxos, limite da extensão, taxa e regras de transição dependem de regulamento do Poder Executivo.",
+  "gerado_em": "2026-12-22T16:15:05Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

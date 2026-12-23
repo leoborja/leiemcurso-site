@@ -1,0 +1,45 @@
+{
+ "id": 2360633,
+ "titulo": "Cria cadastro nacional de pacientes que usam remédios controlados",
+ "tldr": [
+  "Quem usa remédio controlado de forma contínua passa a ter um registro nacional com laudo médico, exames e dados do médico. O registro vale por dois anos e precisa ser renovado depois disso.",
+  "Pacientes em uso contínuo de remédios controlados, médicos, farmácias, fabricantes e os conselhos de medicina.",
+  "Recebeu parecer da relatoria pela aprovação na Comissão de Saúde da Câmara e está pronto para votação, mas foi retirado de pauta em 23/04/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T07:21:37Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2360633",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2269277",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "a1e787dde1369f4b",
+ "hash_tramitacao": "58af99fc12bf2847",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Remédios controlados são os que agem no sistema nervoso ou que podem causar dependência, e por isso têm regras de venda mais rígidas. O projeto cria um cadastro federal desses pacientes, ligado ao Cadastro Único e aos conselhos de medicina.",
+  "na_pratica": [
+   "Pacientes devem ter no cadastro documento, endereço, telefone, nome do médico, laudo que comprove a necessidade do remédio e exames.",
+   "Os dados são sigilosos e só podem ser usados para fazer laudo médico e para vender o remédio receitado.",
+   "Quem usar os dados de forma indevida fica sujeito a punições civis e penais previstas em lei.",
+   "Pacientes que registrarem informações falsas têm o cadastro invalidado."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, remédios controlados podem causar dependência e o abuso deles cresceu nas últimas décadas, em especial o de opioides. O autor cita que a Organização Mundial da Saúde estima que mais de 30% das mortes por overdose estão ligadas ao abuso de opioides. Segundo ele, um cadastro único e integrado facilita a vida de pacientes e farmacêuticos e confirma a real necessidade do uso.",
+  "depende_de": "Entra em vigor 90 dias após a publicação; a renovação do cadastro depende de regulamento.",
+  "gerado_em": "2026-12-22T07:21:37Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

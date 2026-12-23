@@ -1,0 +1,49 @@
+{
+ "id": 2629970,
+ "titulo": "Valida automaticamente o cadastro ambiental de imóvel rural se o órgão não analisar em 6 meses",
+ "tldr": [
+  "O Cadastro Ambiental Rural passa a valer como aprovado se o órgão ambiental não se manifestar em 6 meses. Produtores com cadastro ainda não analisado mantêm acesso a crédito rural com juros subsidiados.",
+  "Proprietários e posseiros de imóveis rurais, órgãos ambientais estaduais e federais e bancos que oferecem crédito rural.",
+  "Aguarda parecer do relator na Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural da Câmara. O prazo de emendas terminou em 10/12/2026 sem emendas."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T03:30:13Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2629970",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3141889",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 12.651, de 2012"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "305a8547f7d2bd7c",
+ "hash_tramitacao": "fd9afb54e8d4a2b3",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Cadastro Ambiental Rural (CAR) é um registro eletrônico obrigatório de todos os imóveis rurais, com dados sobre vegetação e áreas protegidas. O Programa de Regularização Ambiental (PRA) permite ao produtor corrigir problemas ambientais assinando um compromisso.",
+  "na_pratica": [
+   "Órgãos ambientais que não analisarem o cadastro em 6 meses terão o registro considerado validado, podendo revê-lo só em caso de fraude ou erro material.",
+   "Produtores que aderirem ao programa de regularização passam a ter sanções suspensas e situação considerada regular de imediato, sem esperar a validação do cadastro.",
+   "Bancos não podem negar crédito rural subsidiado nem cobrar juros, prazos ou limites piores só porque o cadastro ainda não foi validado.",
+   "O texto revoga as regras sobre as áreas usadas para compensar falta de Reserva Legal, como estar no mesmo bioma e ter a mesma extensão."
+  ],
+  "hoje": "A adesão ao programa de regularização exige que o órgão valide antes o cadastro. As sanções só ficam suspensas após assinado o termo de compromisso. Áreas de compensação devem ter a mesma extensão e estar no mesmo bioma.",
+  "segundo_o_autor": "Segundo a justificação, a demora na validação do cadastro deixa produtores sem definição por tempo indeterminado e sujeitos a restrições de crédito ou juros maiores. O autor afirma que a validação automática e a separação entre crédito e validação evitam punir o produtor pela lentidão do Estado. Ele diz que as mudanças não reduzem a proteção ambiental.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T03:30:13Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

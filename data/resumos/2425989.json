@@ -1,0 +1,49 @@
+{
+ "id": 2425989,
+ "titulo": "Muda o Código Penal para endurecer o cálculo de penas e a regra de crime continuado",
+ "tldr": [
+  "O juiz poderá aumentar a pena com base em processos em andamento e participação em facção. Atenuantes não poderão baixar a pena abaixo do mínimo, e o estelionato deixa de depender de pedido da vítima.",
+  "Pessoas processadas e condenadas por crimes, juízes criminais e vítimas de estelionato.",
+  "Na Comissão de Constituição e Justiça há parecer favorável com mudanças, mas o relator saiu da comissão em 10/02/2026. Há pedido de urgência apresentado em 11/11/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T14:11:52Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2425989",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2405868",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Decreto-Lei nº 2.848, de 1940"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "6a15d9f6bec9c19a",
+ "hash_tramitacao": "56d1d8e4da18eaa0",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Código Penal define os crimes e como o juiz calcula a pena: primeiro uma pena-base, depois agravantes e atenuantes (circunstâncias que aumentam ou reduzem) e, por fim, aumentos e reduções.",
+  "na_pratica": [
+   "O juiz pode agravar a pena-base considerando ações penais em curso, condenações posteriores ao crime e o fato de o réu integrar facção criminosa.",
+   "Atenuantes não podem levar a pena abaixo do mínimo legal, nem agravantes acima do máximo.",
+   "Crimes intencionais com violência ou grave ameaça contra vítimas diferentes deixam de ter o tratamento de crime continuado, que permite somar menos pena.",
+   "Idade, desconhecimento da lei e confissão deixam de pesar como circunstâncias preponderantes no cálculo."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, autores de crimes graves recebem penas brandas e benefícios que deveriam ser só de delitos menores, o que leva à soltura de presos perigosos. O autor afirma que as mudanças deixam mais claros os critérios de cálculo. Sobre o estelionato, ele diz que a última mudança na lei aumentou muito esses crimes e defende a investigação obrigatória.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-22T14:11:52Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

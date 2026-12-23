@@ -1,0 +1,48 @@
+{
+ "id": 2412555,
+ "titulo": "Limita o valor do fundo eleitoral a 10% das emendas de bancada e o reajuste à inflação",
+ "tldr": [
+  "O fundo eleitoral não pode passar de 10% do dinheiro das emendas de bancada estadual no orçamento, e seu aumento fica limitado à inflação medida pelo IPCA em 12 meses.",
+  "Partidos políticos e candidatos que recebem dinheiro do fundo eleitoral, o Tribunal Superior Eleitoral e a União.",
+  "Pronto para votação na Comissão de Finanças e Tributação, onde o relator deu parecer pela aprovação em 15/12/2025. Depois vai à Comissão de Constituição e Justiça e ao Plenário."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T14:21:30Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2412555",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2374512",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.504, de 1997",
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "17bc75bac6675433",
+ "hash_tramitacao": "f04dccd149f70b73",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Fundo Especial de Financiamento de Campanha, o fundo eleitoral, é dinheiro da União reservado no orçamento em ano de eleição. O dinheiro é depositado à disposição do Tribunal Superior Eleitoral e repassado aos partidos para as campanhas.",
+  "na_pratica": [
+   "O fundo eleitoral passa a ter valor equivalente ao definido pelo Tribunal Superior Eleitoral, com teto de 10% do dinheiro reservado às emendas obrigatórias das bancadas estaduais.",
+   "Qualquer aumento do fundo fica limitado à inflação do IPCA nos 12 meses antes do envio do projeto de orçamento."
+  ],
+  "hoje": "A lei fixa um valor mínimo para o fundo: ao menos o definido pelo Tribunal Superior Eleitoral e ao menos uma parte do dinheiro das emendas de bancada estadual, sem teto.",
+  "segundo_o_autor": "Segundo a justificação, o financiamento público de campanhas é preferível ao dinheiro de empresas, mas o fundo pode passar de R$ 5 bilhões. O texto mantém o fundo e limita seu valor a 10% das emendas de bancada e o reajuste à inflação. O autor afirma que isso evita distorções sem acabar com o fundo.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-22T14:21:30Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

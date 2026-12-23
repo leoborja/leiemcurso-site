@@ -1,0 +1,48 @@
+{
+ "id": 2609081,
+ "titulo": "Obriga conta de luz a mostrar quanto o consumidor paga para a Conta de Desenvolvimento Energético",
+ "tldr": [
+  "As faturas de energia passam a mostrar, em destaque, o valor em reais destinado à Conta de Desenvolvimento Energético e quanto ele representa em percentual da conta. A cobrança em si não muda.",
+  "Consumidores de energia elétrica e distribuidoras de energia.",
+  "Aguarda parecer do relator na Comissão de Minas e Energia da Câmara; o prazo de emendas terminou em 04/05/2026 sem emendas."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:21:38Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2609081",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3098260",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 10.848, de 2004"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "ba4d00e5f60a9fe9",
+ "hash_tramitacao": "7cdc72dfa6ef0a09",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Conta de Desenvolvimento Energético é um encargo do setor elétrico. Segundo o autor, é paga quase toda pelos consumidores na tarifa de luz e financia subsídios como a Tarifa Social e o Luz para Todos.",
+  "na_pratica": [
+   "Distribuidoras de energia devem informar na fatura o valor em reais cobrado para a Conta de Desenvolvimento Energético, identificado pelo nome.",
+   "A fatura também deve mostrar o percentual que esse valor representa no total da conta.",
+   "O órgão regulador do setor elétrico define o formato visual e a forma de cálculo, para padronizar as faturas."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a conta virou um orçamento paralelo, aprovado sem passar pelo Congresso, que financia subsídios pagos pelo consumidor sem que ele saiba quanto. O autor cita que o orçamento da conta para 2025 foi de aproximadamente R$50 bilhões. Segundo ele, mostrar o valor na fatura permite ao consumidor acompanhar o custo, sem mudar subsídios nem tarifas.",
+  "depende_de": "Entra em vigor na publicação, mas a informação só é exigida 180 dias depois; o formato depende de regulamentação do órgão regulador.",
+  "gerado_em": "2026-12-22T04:21:38Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "id": 2600623,
+ "titulo": "Cria sistema nacional de rastreamento de cargas, barcos e pistas de pouso em áreas de fronteira",
+ "tldr": [
+  "Cargas sensíveis, barcos com motor acima de 50 HP e pistas de pouso privadas perto da fronteira passam a ter rastreamento eletrônico, com punições para empresas que descumprirem.",
+  "Transportadoras, donos de cargas e de embarcações, donos de pistas de pouso privadas em fronteira e órgãos de segurança.",
+  "Aguarda parecer na Comissão de Ciência, Tecnologia e Inovação da Câmara; o prazo de emendas terminou em 23/04/2026 sem emendas."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:41:04Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2600623",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3078134",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "01663a4e2885d27b",
+ "hash_tramitacao": "ec848b60ff1bab1f",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A faixa de fronteira, definida na Constituição, tem até 150 km ao longo das fronteiras terrestres. O sistema seria operado em cooperação por órgãos federais, estaduais e municipais de segurança e fiscalização.",
+  "na_pratica": [
+   "Cargas críticas em zona de fronteira, em regra até 100 km da divisa, devem levar rastreador; operadores têm até 3 anos após a regulamentação.",
+   "Barcos com motor acima de 50 HP em rios de fronteira têm até 2 anos para instalar transponder ligado ao CPF ou CNPJ do dono.",
+   "Pistas de pouso privadas devem ser cadastradas e ter sensores de presença em até 4 anos.",
+   "Empresas que descumprirem podem perder benefícios fiscais, sofrer restrições e até perder veículos, após processo com defesa."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, criminosos usam falhas da logística legal para traficar drogas e armas, e a fiscalização física não dá conta da extensão das fronteiras. O autor afirma que o monitoramento por tecnologia fecha esses pontos cegos sem vigiar a população em geral. Ele diz que usar fundos antidrogas e de ciência também estimula a tecnologia nacional.",
+  "depende_de": "Depende de regulamentação pelo Poder Executivo; a implantação total tem prazo de 5 anos e pode usar o Fundo Nacional Antidrogas e o fundo federal de ciência.",
+  "gerado_em": "2026-12-22T04:41:04Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "id": 2388064,
+ "titulo": "Obriga sistema nacional de rastreio de remédios a garantir segurança dos dados e permite uso de blockchain",
+ "tldr": [
+  "O sistema federal que acompanha os remédios da fábrica até o paciente passa a ter de garantir que os dados fiquem disponíveis, sejam autênticos, possam ser auditados e não possam ser alterados.",
+  "O poder público responsável pelo sistema de controle de remédios e quem produz, distribui, vende ou receita medicamentos.",
+  "Aguarda parecer na Comissão de Saúde da Câmara, que designou relatora em 11/06/2025. Depois, segue para a Comissão de Constituição e Justiça e de Cidadania."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T06:40:10Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2388064",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2328879",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 11.903, de 2009"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "3cbbc5b9f1a35fc8",
+ "hash_tramitacao": "f00fa2969a1c36da",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Sistema Nacional de Controle de Medicamentos foi criado por lei em 2009 para controlar a produção, a distribuição, a venda, a entrega e a receita de remédios.",
+  "na_pratica": [
+   "O sistema de controle de medicamentos passa a ter de proteger os dados, garantindo que fiquem disponíveis, autênticos e íntegros.",
+   "Os registros do sistema também devem poder ser auditados e não podem ser alterados nem apagados.",
+   "O sistema pode usar blockchain ou outra rede de registro distribuído, em que cópias dos dados ficam em vários computadores."
+  ],
+  "hoje": "A lei cria o sistema para controlar a produção, a distribuição, a venda e a receita de remédios, sem regra sobre a segurança dos dados.",
+  "segundo_o_autor": "Segundo a justificação, é preciso rastrear remédios para evitar desvio de estoques e produtos falsificados. O autor afirma que o blockchain deixa os registros imutáveis, sempre disponíveis e fáceis de auditar. Ele cita que uma comissão da Câmara identificou o descarte de R$ 2,2 bilhões em vacinas, testes e injeções no almoxarifado do Ministério da Saúde, e diz que esse rastreio evitaria esse tipo de desperdício.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T06:40:10Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

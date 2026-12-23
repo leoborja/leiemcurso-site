@@ -1,0 +1,51 @@
+{
+ "id": 2654838,
+ "titulo": "Cria imposto de renda com alíquotas de 0% a 25% sobre lucros e dividendos pagos a pessoas físicas",
+ "tldr": [
+  "Lucros e dividendos pagos a pessoas físicas passam a ter imposto retido na fonte por faixas mensais: isenção até R$ 5.000, alíquota crescente até 10% e depois 15%, 20% e 25% acima de R$ 150.000.",
+  "Sócios e acionistas que recebem lucros e dividendos e as empresas que os distribuem.",
+  "Apresentado em 17/11/2026. Os autores pediram a retirada do projeto em 19/11/2026; aguarda despacho do presidente da Câmara."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T01:36:57Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2654838",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3197768",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.249, de 1995",
+  "Lei nº 9.250, de 1995",
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "4b6c04a4bffb4e61",
+ "hash_tramitacao": "85d96700ac7998fd",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Lucros e dividendos são a parte do resultado de uma empresa repassada a sócios e acionistas. O imposto seria retido pela própria empresa pagadora e enviado à Receita Federal.",
+  "na_pratica": [
+   "Pessoas físicas que recebem até R$ 5.000 por mês em lucros não pagam imposto; entre R$ 5.000 e R$ 7.350 a alíquota sobe até 10%.",
+   "Quem recebe de R$ 7.350 a R$ 20.000 paga 10%; até R$ 50.000, 15%; até R$ 150.000, 20%; acima disso, 25%.",
+   "Empresas que distribuem lucros devem reter o imposto, recolhê-lo, dar comprovante ao sócio e informar a Receita.",
+   "Lucros repassados entre empresas no país ficam livres, salvo se usados para chegar a pessoa física e evitar o imposto."
+  ],
+  "hoje": "Hoje lucros e dividendos não têm imposto na fonte nem entram no imposto do beneficiário no país, com as exceções da lei; remessas ao exterior pagam 10%.",
+  "segundo_o_autor": "Segundo a justificação, a isenção de lucros e dividendos, comparada ao imposto sobre salários, fere a regra de que cada um paga conforme sua capacidade. O texto aprimora o PL 5.854/2026 e cria faixas progressivas. O objetivo é proteger pequenos investidores e sócios de empresas menores e cobrar mais das rendas altas.",
+  "depende_de": "Vale a partir de 1º de janeiro do ano seguinte à publicação; a Receita Federal deve regulamentar a retenção e o recolhimento.",
+  "gerado_em": "2026-12-15T01:36:56Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

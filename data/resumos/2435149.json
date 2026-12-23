@@ -1,0 +1,49 @@
+{
+ "id": 2435149,
+ "titulo": "Permite a inscritos no CadÚnico sacar o FGTS para pagar dívida renegociada",
+ "tldr": [
+  "O trabalhador inscrito no CadÚnico pode usar o FGTS para pagar dívida renegociada, se o credor abrir mão de ao menos 85% dos juros por atraso e retirar o nome dele dos cadastros de devedores.",
+  "Trabalhadores inscritos no CadÚnico com dívidas e os credores que renegociarem com eles.",
+  "Tramita junto com outro projeto (PL 2277/2019). Recebido pela Comissão de Trabalho em 25/06/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:23:17Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2435149",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2426600",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.036, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "51cfd418140eea81",
+ "hash_tramitacao": "1f568e3266349cdb",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O FGTS é uma conta em nome do trabalhador com depósitos feitos pelo empregador, que só pode ser sacada em casos previstos em lei. O CadÚnico é o cadastro federal de famílias de baixa renda usado por programas sociais.",
+  "na_pratica": [
+   "Trabalhadores inscritos no CadÚnico passam a poder sacar o FGTS para pagar uma dívida renegociada.",
+   "O trabalhador deve comprovar que o credor abriu mão de pelo menos 85% dos juros cobrados pelo atraso.",
+   "O credor deve se comprometer a retirar restrições de crédito do trabalhador, mesmo que o saque não quite toda a dívida.",
+   "O saldo que restar da dívida só pode ser corrigido pela inflação oficial, por dois anos."
+  ],
+  "hoje": "A lei permite sacar o FGTS em casos como demissão sem justa causa, aposentadoria, morte do trabalhador e compra ou financiamento da casa própria, sem prever pagamento de dívidas.",
+  "segundo_o_autor": "Segundo a justificação, trabalhadores vulneráveis endividados precisam de acesso aos próprios recursos. O autor afirma que o saque, ligado a desconto nos juros e à retirada de restrições de crédito, alivia a dívida e recupera o crédito do trabalhador. Ele compara a proposta ao programa Desenrola Brasil.",
+  "depende_de": "Entra em vigor 180 dias depois de publicada.",
+  "gerado_em": "2026-12-22T15:23:17Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

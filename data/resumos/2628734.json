@@ -1,0 +1,49 @@
+{
+ "id": 2628734,
+ "titulo": "Cria sistema nacional de registro eletrônico de abordagens policiais",
+ "tldr": [
+  "Toda abordagem policial deve ter registro eletrônico com local, agente, motivo e resultado. A pessoa abordada recebe um código para consultar o registro e pode enviar relato, reclamação ou elogio.",
+  "Policiais e órgãos de segurança da União, estados, Distrito Federal e municípios, e pessoas abordadas pela polícia.",
+  "Aguarda parecer na Comissão de Segurança Pública e Combate ao Crime Organizado da Câmara; o prazo de emendas terminou em 13/08/2026 sem emendas."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T05:24:25Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2628734",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3138887",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "ad2d9d5b9cf79e71",
+ "hash_tramitacao": "5d5f5b575d8208e2",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Sistema Único de Segurança Pública (SUSP) integra as polícias e órgãos de segurança da União, estados, Distrito Federal e municípios. A abordagem policial é a parada de uma pessoa ou veículo pela polícia para checagem.",
+  "na_pratica": [
+   "Agentes de segurança devem registrar eletronicamente cada abordagem com data, local, identificação do agente, motivo, resultado e cor ou raça autodeclarada.",
+   "A pessoa abordada recebe um protocolo ou código para consultar o registro em plataforma oficial e enviar relatos, vídeos e reclamações.",
+   "A autoridade deve justificar formalmente a falta de registro; o Poder Executivo pode dispensar o registro imediato em perseguição ou confronto.",
+   "Os dados servem a estatísticas e à prevenção de abusos, devem ser anonimizados quando possível e seguem a lei de proteção de dados."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, não há registro padronizado das abordagens, o que dificulta fiscalizar, produzir dados e identificar abusos. O autor afirma que o sistema dá transparência e protege tanto cidadãos quanto policiais contra acusações falsas. Ele cita a decisão do Supremo Tribunal Federal na ação conhecida como ADPF das Favelas, que pediu mais controle e registro da atividade policial.",
+  "depende_de": "O Poder Executivo deve regulamentar em 60 dias; a implantação é gradual, conforme orçamento, começando por capitais, e a União pode dar apoio financeiro.",
+  "gerado_em": "2026-12-22T05:24:25Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

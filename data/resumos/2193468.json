@@ -1,0 +1,49 @@
+{
+ "id": 2193468,
+ "titulo": "Cria programa para renegociar dívidas do FIES com descontos e parcelamento em até 175 vezes",
+ "tldr": [
+  "Quem tem dívida do FIES vencida até 31/01/2019 poderá pagar entrada de pelo menos 10% e quitar o resto à vista sem encargos ou em até 145 ou 175 parcelas, com descontos de 80% ou 60% nos encargos.",
+  "Estudantes e ex-estudantes com dívidas do FIES, agentes financeiros e o Comitê Gestor do FIES.",
+  "Tramita junto com outro projeto (apensado) na Comissão de Educação da Câmara. Último andamento em 30/10/2023, quando outro projeto foi juntado a este."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:43:14Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2193468",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1717536",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 10.260, de 2001"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "e30ea67e9af58bb6",
+ "hash_tramitacao": "d969c135964648b5",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O FIES é o fundo federal que financia mensalidades de alunos em faculdades privadas. O Comitê Gestor do FIES define suas regras, e bancos atuam como agentes financeiros na cobrança.",
+  "na_pratica": [
+   "O devedor paga entrada de pelo menos 10% da dívida em 5 parcelas e o resto à vista, com 100% de desconto nos encargos, ou parcelado com 80% ou 60%.",
+   "A dívida é recalculada sem juros sobre juros nos contratos até 31/12/2010, e pelo menor preço, se a faculdade cobrou mais do aluno por ter FIES.",
+   "O devedor pode quitar até 50% do saldo com bens ou créditos de impostos, e o nome sai dos cadastros de inadimplentes após a entrada.",
+   "Quem deixar de pagar 3 parcelas seguidas é excluído e a dívida volta ao valor original, descontado o que foi pago."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a inadimplência no FIES é alta, e a autora cita que estava na casa dos R$ 10 bilhões em 2018. Ela afirma que a dívida impede jovens de seguir carreira e dificulta seu acesso a crédito. Segundo ela, cobrar na Justiça recupera pouco, porque muitos devedores têm renda baixa.",
+  "depende_de": "O Comitê Gestor do FIES deve regulamentar o programa; o prazo de adesão previsto no texto acaba em 30 de agosto de 2019.",
+  "gerado_em": "2026-12-22T15:43:14Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

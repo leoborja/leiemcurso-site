@@ -1,0 +1,45 @@
+{
+ "id": 2415881,
+ "titulo": "Cria um cadastro nacional com dados de facções criminosas e de seus membros",
+ "tldr": [
+  "A União passa a manter um banco de dados sigiloso com nome, áreas de atuação, crimes e dados pessoais e biométricos de membros de facções, para apoiar polícia, investigação e Justiça.",
+  "Órgãos de segurança pública, Justiça e Ministério Público, membros de facções criminosas e entidades da sociedade civil que enviem dados.",
+  "Aprovado pelo Plenário da Câmara em 10/12/2024, na forma de um texto substitutivo. Enviado ao Senado em 13/12/2024, onde aguarda análise."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:10:13Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2415881",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2380761",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "12c2b986586200b5",
+ "hash_tramitacao": "f793fee564a426f7",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O texto define facção criminosa como organização criminosa com nome, regras e hierarquia, dedicada ao tráfico ou a crimes violentos para dominar território ou enfrentar o Estado.",
+  "na_pratica": [
+   "O cadastro deve ter, no mínimo, nome da facção, crimes atribuídos, áreas de atuação e dados cadastrais e biométricos dos membros.",
+   "Órgãos dos três Poderes, Ministério Público e institutos de identificação podem repassar dados por acordos de cooperação com a União.",
+   "Quem usar os dados para outro fim responde nas esferas civil, penal e administrativa.",
+   "Entidades da sociedade civil podem enviar estudos, se informarem a metodologia e o órgão gestor aprovar."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, as facções estão em todos os estados e disputam território com reflexos para a população; o autor cita que o Brasil possui cerca de 53 facções. Ele afirma que o combate ao tráfico das últimas décadas não deu os efeitos desejados. Segundo ele, um banco de dados integrado e atualizado permite ação mais precisa das forças de segurança e a participação de entidades da sociedade civil.",
+  "depende_de": "A criação, gestão e acesso dependem de regulamento do Poder Executivo federal; os custos saem do Fundo Nacional de Segurança Pública.",
+  "gerado_em": "2026-12-23T00:10:13Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

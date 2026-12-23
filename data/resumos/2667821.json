@@ -1,0 +1,51 @@
+{
+ "id": 2667821,
+ "titulo": "Cria aviso eletrônico de óbito a bancos e operadoras para bloquear contas e cobranças de quem morreu",
+ "tldr": [
+  "A informação de óbito dos cartórios passa ao Banco Central e à Anatel, que a repassam a bancos e operadoras. Isso permite bloquear novos usos de cartões e contratações em nome do falecido sem a família levar a certidão.",
+  "Familiares e herdeiros de pessoas falecidas, bancos, instituições de pagamento, operadoras de telecomunicações, o Banco Central e a Anatel.",
+  "Apresentado na Câmara dos Deputados em 21/12/2026; ainda não foi distribuído às comissões."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:50:20Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667821",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3220190",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 4.595, de 1964",
+  "Lei nº 8.212, de 1991",
+  "Lei nº 12.865, de 2013"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "4dcb8005d5d43217",
+ "hash_tramitacao": "1e7d9fc73a9a7ccd",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Os cartórios de registro civil já enviam ao INSS, em até 1 dia útil, a lista de óbitos registrados, por meio do Sistema Nacional de Informações de Registro Civil, o Sirc.",
+  "na_pratica": [
+   "O Banco Central e a Anatel recebem os dados mínimos de cada óbito e os repassam a bancos, instituições de pagamento e operadoras.",
+   "Familiares e herdeiros não precisam apresentar a certidão física de óbito quando a informação oficial já estiver disponível.",
+   "O uso dessas informações para propaganda ou fins comerciais fica proibido.",
+   "Quem descumprir as regras fica sujeito às punições da lei de seu setor; saldos e bens do falecido seguem para inventário normal."
+  ],
+  "hoje": "A lei atual manda os cartórios enviarem a lista de óbitos apenas ao INSS.",
+  "segundo_o_autor": "Segundo a justificação, a família ainda precisa avisar cada instituição separadamente após uma morte. O autor cita que o próprio Banco Central informa não haver norma uniforme sobre o que fazer quando o titular de conta morre. Ele afirma que o texto usa a estrutura do Sirc, sem criar cadastro novo, e separa a proteção contra fraude da partilha dos bens.",
+  "depende_de": "Entra em vigor cento e oitenta dias após publicada; o comitê gestor do Sirc, o Banco Central e a Anatel devem editar as normas de execução.",
+  "gerado_em": "2026-12-22T04:50:20Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,51 @@
+{
+ "id": 2627784,
+ "titulo": "Limita juros do consignado em bancos públicos federais e cria programa para renegociar contratos antigos",
+ "tldr": [
+  "Bancos públicos federais terão teto de juros no consignado ligado à Selic. Todo banco terá de mostrar ao cliente comparação com as menores taxas. Contratos antigos poderão migrar para banco público com recálculo.",
+  "Aposentados e pensionistas do INSS, servidores, empregados com carteira assinada que têm consignado, e bancos públicos e privados.",
+  "Tramita junto (apensado) com outro projeto desde 07/07/2026, na Comissão de Defesa do Consumidor da Câmara, que já tem relator."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T06:21:21Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2627784",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3136969",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 10.820, de 2003",
+  "Lei nº 13.506, de 2017",
+  "Lei nº 13.303, de 2016"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "7359a6e45f6e566e",
+ "hash_tramitacao": "4fb029424a8ca363",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Crédito consignado é o empréstimo com parcelas descontadas direto do salário ou da aposentadoria. O Custo Efetivo Total é o custo completo do empréstimo, com juros e todas as tarifas.",
+  "na_pratica": [
+   "Bancos públicos federais não podem cobrar mais que 135% da Selic de aposentados do INSS e servidores, nem mais que 165% de trabalhadores CLT.",
+   "Todo banco deve entregar, antes do contrato, extrato que compara sua taxa com a média das três menores do mercado e mostra a diferença em reais.",
+   "Quem tem consignado poderá migrar a dívida para banco público federal, com recálculo pelo teto, em programa de vinte e quatro meses.",
+   "O Banco Central fiscaliza e o banco que descumprir fica sujeito a sanções administrativas."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o consignado tem quase nenhum calote por ser descontado na folha, mas cobra juros de duas a três vezes a taxa básica. O autor cita taxas que chegam a 3,27% ao mês. Ele afirma que o teto nos bancos públicos, o extrato comparativo e a portabilidade pressionam os bancos privados a baixar juros.",
+  "depende_de": "O extrato vale noventa dias após a publicação e a plataforma e o programa, cento e oitenta dias; o custo da renegociação fica com um fundo que o Poder Executivo é autorizado a criar.",
+  "gerado_em": "2026-12-22T06:21:21Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

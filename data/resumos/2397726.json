@@ -1,0 +1,51 @@
+{
+ "id": 2397726,
+ "titulo": "Cria programa para renegociar dívidas atrasadas de pequenos agricultores, com desconto de até 90%",
+ "tldr": [
+  "Pequenos agricultores com dívidas atrasadas contratadas até 31/12/2022 poderão renegociá-las por aplicativo, com desconto de até 90% e novo prazo de até 120 meses.",
+  "Pequenos agricultores e agricultores familiares inadimplentes, bancos credores, Ministério da Fazenda e Banco Central.",
+  "Aprovado na Comissão de Agricultura em 08/05/2024. Aguarda relatoria na Comissão de Finanças e Tributação desde 10/05/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:23:14Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2397726",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2347261",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 14.257, de 2021",
+  "Lei nº 12.087, de 2009",
+  "Lei nº 9.430, de 1996"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "d84cfc19088b1caf",
+ "hash_tramitacao": "d3e0866a7d54d923",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O texto cria o Desenrola Rural, programa federal de renegociação de dívidas de pequenos agricultores operado pelo Ministério da Fazenda, com bancos participantes e garantia opcional de um fundo federal de garantia de empréstimos.",
+  "na_pratica": [
+   "O Ministério da Fazenda deve criar em até 180 dias uma central eletrônica que reúne as dívidas atrasadas dos agricultores.",
+   "Bancos participantes devem dar desconto de até 90% conforme renda e patrimônio do devedor.",
+   "Os novos empréstimos têm de 6 a 12 meses sem pagar, prazo de 48 a 120 meses e juros de até TLP mais 0,5% ao ano.",
+   "Bancos que renegociarem podem obter um crédito tributário de 2024 a 2028, que pode ser pago em dinheiro pela Receita."
+  ],
+  "hoje": "A lei do fundo federal de garantia de empréstimos previa garantia a inadimplentes do Desenrola Brasil, com vigência já encerrada, e não menciona o Desenrola Rural.",
+  "segundo_o_autor": "Segundo a justificação, secas no Nordeste quebram safras e levam pequenos agricultores a não pagar empréstimos, muitas vezes garantidos pelo próprio patrimônio. A autora propõe reunir essas dívidas numa plataforma e renegociá-las em condições mais favoráveis. Ela afirma que o benefício tributário aos bancos é a contrapartida pelos descontos.",
+  "depende_de": "Depende de regulamentação do Poder Executivo, do Conselho Monetário Nacional e do Banco Central; aportes ao fundo de garantia precisam estar previstos no orçamento.",
+  "gerado_em": "2026-12-22T15:23:13Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

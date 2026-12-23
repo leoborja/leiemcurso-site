@@ -1,0 +1,44 @@
+{
+ "id": 2598436,
+ "titulo": "Muda o cálculo do Ideb para limitar o peso da aprovação escolar no índice",
+ "tldr": [
+  "No Ideb, índice que mede a qualidade da educação básica, o fluxo escolar passa a valer no máximo 25% do total, e a taxa de aprovação considerada fica limitada a 95%.",
+  "Redes de ensino avaliadas pelo Ideb e o Ministério da Educação.",
+  "Aguarda parecer na Comissão de Educação da Câmara; o prazo para emendas terminou em 29/04/2026 sem emendas."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:41:04Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2598436",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3070421",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "a42e30fbce625e96",
+ "hash_tramitacao": "277bc8ea06a6b886",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Ideb é o Índice de Desenvolvimento da Educação Básica, indicador nacional de qualidade do ensino. Ele combina o desempenho dos alunos em provas com o fluxo escolar, que mede aprovação e reprovação.",
+  "na_pratica": [
+   "O fluxo escolar passa a representar no máximo 25% do valor do Ideb de cada rede.",
+   "Uma rede com aprovação acima de 95% terá a taxa contada como 95% no cálculo.",
+   "O Ministério da Educação deve definir os procedimentos técnicos para aplicar esses limites."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o peso dado às taxas de aprovação estimula aprovação automática e melhora o índice sem melhora real no aprendizado. O autor afirma que limitar o fluxo e a aprovação dá papel central ao desempenho nas provas. Ele diz que a proposta não impede as escolas de aprovar alunos, só muda o cálculo.",
+  "depende_de": "Depende de regulamentação pelo Ministério da Educação; vale a partir do ano letivo seguinte à aprovação.",
+  "gerado_em": "2026-12-22T04:41:04Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

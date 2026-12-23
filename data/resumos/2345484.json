@@ -1,0 +1,47 @@
+{
+ "id": 2345484,
+ "titulo": "Adia o exame toxicológico periódico de motoristas e muda regras do Código de Trânsito",
+ "tldr": [
+  "A punição por não fazer o exame toxicológico passa a valer a partir de 1º de julho de 2023. A lei também muda a composição do Contran, divide a fiscalização entre estados e municípios e trata de seguro de cargas.",
+  "Motoristas das categorias C, D e E, órgãos de trânsito, o Contran, transportadoras e servidores da carreira de infraestrutura.",
+  "Virou a Lei 14.599/2023 em 19/06/2023, com vetos. O Congresso derrubou parte dos vetos, e esses trechos foram publicados em 16/10/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:29:25Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2345484",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2479814",
+ "inteiro_teor": "cortado",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/L14599.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "d9593ca7e68d6e19",
+ "hash_tramitacao": "d4b3d222e9c9df19",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Contran é o conselho federal que faz as normas de trânsito. O exame toxicológico periódico é exigido de motoristas das categorias C, D e E, de caminhões e ônibus.",
+  "na_pratica": [
+   "Motoristas das categorias C, D e E só podem ser punidos por falta do exame a partir de 1º de julho de 2023, com escalonamento de até 180 dias.",
+   "O Contran passa a ser formado por ministros das áreas listadas na lei, como saúde, transportes e segurança pública.",
+   "Municípios passam a ter fiscalização exclusiva de infrações como estacionamento; estados, de outras listadas.",
+   "O Ministério do Trabalho deve, em 180 dias, regulamentar o exame toxicológico de motoristas contratados."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a exposição de motivos, a pandemia e a alta dos combustíveis fizeram muitos motoristas, sobretudo autônomos, deixarem de fazer o exame toxicológico, com risco de multa e suspensão da carteira. O Poder Executivo afirma que adiar a exigência evita essa punição. Também defende organizar o Contran por áreas, e não por nomes de ministérios, que mudam a cada governo.",
+  "depende_de": "Vale desde a publicação; as regras do exame valem a partir de 1º de julho de 2023, e o Contran define o escalonamento.",
+  "gerado_em": "2026-12-22T04:29:25Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

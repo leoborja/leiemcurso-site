@@ -1,0 +1,48 @@
+{
+ "id": 2425865,
+ "titulo": "Cria um banco de dados nacional sobre doenças raras para consulta de médicos",
+ "tldr": [
+  "O SUS passa a manter um cadastro com sintomas, diagnóstico, tratamento e histórico de pacientes de doenças raras, aberto à consulta de todos os médicos.",
+  "SUS, médicos e pacientes com doenças raras.",
+  "Tramita junto com o PL 705/2019 na Comissão de Saúde da Câmara; relatora redesignada em 23/04/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:50:12Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2425865",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2405492",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.709, de 2018"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "2159fc4f907e2e6d",
+ "hash_tramitacao": "cb10234ccce61299",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O texto define doença rara como a que afeta até sessenta e cinco pessoas a cada cem mil.",
+  "na_pratica": [
+   "O SUS deve manter o banco, com histórico das doenças, sintomas, forma de diagnóstico, doenças parecidas, tratamento e histórico dos pacientes.",
+   "Todos os médicos podem consultar; a atualização é colaborativa, mediante pedido de acesso ao gestor.",
+   "Os dados só podem ser usados conforme a Lei Geral de Proteção de Dados, que trata dados de saúde como sensíveis."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, pacientes de doenças raras demoram a receber o diagnóstico correto por falta de informação e de especialistas. O autor afirma que o banco ajuda médicos a fechar o diagnóstico, como bancos semelhantes no exterior. Ele cita, do Instituto Muitos Somos Raros, que a cada 10 pacientes 4 recebem o diagnóstico incorreto ao menos uma vez.",
+  "depende_de": "Entra em vigor na publicação; o texto não indica a fonte dos recursos.",
+  "gerado_em": "2026-12-22T04:50:12Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

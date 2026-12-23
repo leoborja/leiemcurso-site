@@ -1,0 +1,45 @@
+{
+ "id": 2549707,
+ "titulo": "Limita juros do rotativo do cartão e do cheque especial a 1,5 vez a taxa Selic",
+ "tldr": [
+  "Os juros dessas duas linhas de crédito não podem passar de 1,5 vez a Selic, a taxa básica da economia. O banco que cobrar a mais devolve em dobro e paga multa.",
+  "Pessoas físicas, microempreendedores individuais e microempresas que usam rotativo ou cheque especial, e bancos autorizados pelo Banco Central.",
+  "Tramita junto (apensado) a outro projeto e está sujeito a votação no Plenário da Câmara, com prioridade; último andamento em 13/11/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:38:53Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2549707",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2980144",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "f2f9145d3ee5ccea",
+ "hash_tramitacao": "08f309ff8d1eaddf",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O rotativo é o crédito usado quando não se paga a fatura inteira do cartão; o cheque especial é o limite extra da conta corrente. A Selic é a taxa básica de juros definida pelo Banco Central.",
+  "na_pratica": [
+   "Bancos não podem cobrar juros acima de 1,5 vez a Selic anualizada nessas modalidades nem somar juros em prazo menor que um mês.",
+   "O Conselho Monetário Nacional pode baixar esse teto ou mudar a forma de cálculo, mantendo ligação a um índice oficial.",
+   "Antes de contratar, o cliente deve ver o custo total da operação e uma simulação do valor final.",
+   "Quem cobrar acima devolve em dobro e paga multa de 2% a 20% da operação, aplicada pelo Banco Central."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, muitas famílias estão endividadas e o rotativo e o cheque especial têm os juros mais altos. O autor afirma que ligar o teto à Selic permite ajuste automático conforme a economia, sem prejudicar os bancos. Ele compara com limites legais adotados na França, em Portugal e no Japão, e cita taxas médias acima de 400% ao ano no rotativo.",
+  "depende_de": "Vale na data da publicação; os bancos têm 30 dias para ajustar sistemas e contratos.",
+  "gerado_em": "2026-12-22T04:38:53Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

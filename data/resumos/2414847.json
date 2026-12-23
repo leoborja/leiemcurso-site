@@ -1,0 +1,51 @@
+{
+ "id": 2414847,
+ "titulo": "Cria regras para municípios contestarem o censo e exige plano fiscal de quem perder população",
+ "tldr": [
+  "Prefeituras podem pedir novas visitas do IBGE a imóveis não recenseados e pagar um censo local. Municípios com queda de população no censo devem fazer plano de ajuste fiscal de dez anos.",
+  "Prefeituras, prefeitos, câmaras de vereadores, o IBGE e concessionárias de energia, água, saneamento e telefonia.",
+  "Aprovado com mudanças na Comissão de Ciência, Tecnologia e Inovação em 13/08/2024. Pronto para votação na Comissão de Administração e Serviço Público, com parecer favorável de 03/11/2026; depois vai ao Plenário."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:56:56Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2414847",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2378555",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.709, de 2018",
+  "Lei nº 5.534",
+  "Lei nº 5.172"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "14a76c7f67128643",
+ "hash_tramitacao": "207716778d3446c7",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O censo do IBGE conta a população de cada cidade, e esse número entra no cálculo do Fundo de Participação dos Municípios, dinheiro federal repartido entre as prefeituras.",
+  "na_pratica": [
+   "O IBGE deve avisar prefeituras com queda de população quais imóveis não visitou; elas têm 30 dias para pedir nova visita, com acompanhamento.",
+   "Concessionárias de energia e água informam quais imóveis da lista têm consumo regular; todas, incluindo telefonia e saneamento, compartilham cadastros quando o IBGE pedir.",
+   "Prefeituras podem pedir um censo local a qualquer tempo, pago por elas, e criar comitês municipais não remunerados para acompanhar o censo.",
+   "Prefeitos que não fizerem o plano fiscal de dez anos ou não apresentarem justificativa à câmara municipal cometem crime de responsabilidade."
+  ],
+  "hoje": "A lei de proteção de dados pessoais lista casos em que não se aplica, como uso jornalístico, acadêmico e de segurança pública; o censo não está entre eles.",
+  "segundo_o_autor": "Segundo a justificação, o último censo apontou queda de população em vários municípios, o que reduziu repasses do fundo das prefeituras. O autor afirma que recenseadores muitas vezes não conseguem entrar nas casas, o que tende a subestimar a população. Segundo ele, o texto dá às prefeituras meios de pedir recontagem e um censo local pago por elas.",
+  "depende_de": "Entra em vigor na publicação; o censo local depende de dinheiro da própria prefeitura.",
+  "gerado_em": "2026-12-22T04:56:56Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "id": 2421229,
+ "titulo": "Obriga bancos a usar verificação em dois fatores, localização e perfil de gastos em transferências",
+ "tldr": [
+  "Bancos e instituições de pagamento passam a ter de usar dupla verificação ou biometria, checar localização ou IP do aparelho e monitorar o perfil de gastos. Se falharem, respondem pelo prejuízo mesmo sem culpa.",
+  "Bancos, instituições de pagamento e clientes que fazem transferências entre contas.",
+  "Tramita junto com o PL 2632/2022 na Comissão de Defesa do Consumidor. Recebeu outro projeto apensado em 22/12/2025; último andamento em 02/01/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T14:20:17Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2421229",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2395529",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.078, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "a70731ad917253e9",
+ "hash_tramitacao": "9af4a448c15b943f",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Código de Defesa do Consumidor reúne as regras de proteção de quem compra ou usa produtos e serviços como destinatário final.",
+  "na_pratica": [
+   "Bancos e instituições de pagamento passam a ter de verificar a autenticidade de cada transferência entre contas correntes, de poupança ou de pagamento.",
+   "A verificação deve incluir, no mínimo, autenticação em dois fatores ou biometria, localização ou IP do aparelho e monitoramento do perfil de gastos do titular.",
+   "A instituição que não adotar essas medidas ou tiver falha comprovada responde pelo prejuízo do cliente, sem precisar provar culpa."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, consumidores sofrem fraudes por invasão de celulares e computadores, com transferências fora do perfil da conta ou feitas de lugares onde nunca estiveram. O autor afirma que muitas vezes os bancos nem consultam o cliente sobre essas operações. Segundo ele, exigir procedimentos mínimos de segurança permite verificar se a transferência é autêntica.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T14:20:17Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

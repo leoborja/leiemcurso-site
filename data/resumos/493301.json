@@ -1,0 +1,45 @@
+{
+ "id": 493301,
+ "titulo": "Permite internar paciente grave do SUS em hospital privado quando faltar vaga na rede pública",
+ "tldr": [
+  "Médico do SUS pode autorizar internação em hospital privado se o paciente estiver grave e não houver vaga pública. Hospitais privados devem reservar 5% dos leitos para isso, pagos pelo governo pela tabela do SUS.",
+  "Pacientes graves do SUS, médicos da rede pública, hospitais privados e o Poder Executivo.",
+  "Está na Comissão de Saúde da Câmara, à espera de novo relator desde 02/12/2025, quando a relatora deixou a comissão. Último andamento em 13/03/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T01:03:25Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=493301",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=844147",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "901760b2c2ba16a1",
+ "hash_tramitacao": "27ded34385bb85fe",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O SUS é o sistema público de saúde. A tabela do SUS define quanto o governo paga por cada procedimento feito para seus pacientes.",
+  "na_pratica": [
+   "Médicos da rede pública passam a poder autorizar a internação e respondem pela avaliação de gravidade.",
+   "Hospitais privados devem manter 5% dos leitos, inclusive de UTI, para esses pacientes; alas particulares de hospitais do SUS contam como rede privada.",
+   "Sem vaga, o hospital procurado deve achar e reservar leito em outra unidade e responde junto pelo atendimento.",
+   "O Poder Executivo paga as despesas pelos valores da tabela do SUS."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a Constituição garante saúde a todos, mas a população sofre com falta de atendimento. O autor afirma que o projeto ajuda quem não pode pagar medicina privada. Ele diz que os hospitais privados não teriam prejuízo, pois o SUS pagaria e os leitos ficariam ocupados.",
+  "depende_de": "O Poder Executivo deve regulamentar a lei em até 180 dias após a publicação; as despesas ficam com o Poder Executivo, pela tabela do SUS.",
+  "gerado_em": "2026-12-23T01:03:25Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

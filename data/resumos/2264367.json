@@ -1,0 +1,45 @@
+{
+ "id": 2264367,
+ "titulo": "Define regras para obter e usar provas digitais em investigações e processos e cria crimes informáticos",
+ "tldr": [
+  "Cria regras para que dados eletrônicos sejam aceitos como prova, obriga provedores a guardar dados de usuários por 1 ano e define crimes ligados a dados e sistemas informáticos.",
+  "Provedores de internet e de aplicativos, polícia, Ministério Público, Justiça e partes de processos, além da União, estados e municípios.",
+  "Com urgência aprovada no Plenário em 09/12/2024, está pronto para votação. Em 06/05/2025 a Comissão de Segurança Pública aprovou audiência pública sobre o tema."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:16:04Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2264367",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1936366",
+ "inteiro_teor": "cortado",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "f05163e0ae7d9437",
+ "hash_tramitacao": "1623ddc76a75e2c6",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Prova digital é toda informação guardada ou transmitida em meio eletrônico, como mensagens, arquivos e registros, usada para demonstrar fatos em investigações e processos na Justiça.",
+  "na_pratica": [
+   "Uma prova digital só é aceita se vier com os metadados (dados sobre origem, data e hora) e a descrição de como foi guardada e tratada.",
+   "Provedores de conexão e aplicativos devem guardar por 1 ano os dados que identifiquem os usuários; o juiz pode mandar preservar dados por até 1 ano, renovável.",
+   "Pedidos judiciais de acesso a dados guardados por terceiros devem indicar usuários, aparelhos e períodos e não podem ser genéricos.",
+   "Quem coletar ou interceptar dados sem autorização, ou criar e espalhar programas maliciosos para isso, fica sujeito a reclusão de dois a quatro anos e multa."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a vida social migrou para o meio digital e as leis existentes, como o Marco Civil da Internet e a Lei Geral de Proteção de Dados, não definem como tratar provas digitais. O autor afirma que a prova eletrônica funciona de outro jeito que documentos e testemunhas e que uma lei única traria mais segurança jurídica. Ele cita que, em 2018, a Internet era utilizada em 79,1% dos domicílios brasileiros.",
+  "depende_de": "Entra em vigor 60 dias após a publicação.",
+  "gerado_em": "2026-12-23T00:16:03Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

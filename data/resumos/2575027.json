@@ -1,0 +1,50 @@
+{
+ "id": 2575027,
+ "titulo": "Dispensa caminhões vazios de passar por postos de pesagem nas rodovias",
+ "tldr": [
+  "Veículos pesados que comprovarem estar sem carga deixam de ser obrigados a entrar nos postos de pesagem. O Contran define como comprovar, inclusive por balanças que pesam o veículo em movimento.",
+  "Motoristas e empresas de transporte de carga, órgãos de fiscalização de trânsito e o Conselho Nacional de Trânsito.",
+  "Aguarda parecer na Comissão de Viação e Transportes da Câmara; prazo de emendas encerrado em 22/04/2026 sem emendas. Há pedido de 14/04/2026 para juntá-lo ao PL 8085/2014."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:50:12Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2575027",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3027512",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.503, de 2023",
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "31a39cecee582bbc",
+ "hash_tramitacao": "5c5ac1c9baaa156f",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Os postos de pesagem nas rodovias verificam se caminhões e ônibus estão acima do peso permitido. O Código de Trânsito pune o excesso de peso com multa e retenção do veículo.",
+  "na_pratica": [
+   "Caminhões, ônibus e outros veículos pesados que comprovem circular vazios ficam dispensados de entrar nos postos de pesagem.",
+   "O Contran deve definir como provar que o veículo está vazio, podendo usar sensores que pesam o veículo sem que ele pare.",
+   "Rodar com eixos levantados pode ser aceito como um dos critérios para mostrar que o veículo está sem carga.",
+   "O projeto revoga um parágrafo do artigo sobre excesso de peso no Código de Trânsito, sem dizer qual é a regra retirada."
+  ],
+  "hoje": "O Código de Trânsito trata o excesso de peso como infração média, com multa que aumenta conforme o peso excedente e retenção do veículo.",
+  "segundo_o_autor": "Segundo a justificação, uma resolução do Contran obriga todos os veículos pesados a entrar na pesagem, mesmo vazios, o que gera filas, atrasos, gasto de combustível e risco de acidentes. O autor propõe dispensar os vazios e usar a pesagem em movimento. Ele cita que postos fixos custam até R$ 25 milhões, contra cerca de R$ 10 milhões por pórtico de pesagem em movimento.",
+  "depende_de": "Entra em vigor na publicação, mas a dispensa depende de o Contran regulamentar os meios de comprovar que o veículo está vazio.",
+  "gerado_em": "2026-12-22T04:50:12Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

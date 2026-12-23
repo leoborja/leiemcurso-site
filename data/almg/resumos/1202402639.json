@@ -1,0 +1,45 @@
+{
+ "id": 1202402639,
+ "titulo": "Cria banco de dados sobre a situação dos equipamentos dos hospitais públicos de Minas Gerais",
+ "tldr": [
+  "Os hospitais da rede pública estadual passam a ter de registrar e atualizar em um banco de dados a situação dos seus equipamentos e o que precisam comprar. A Secretaria de Saúde administra o banco.",
+  "Hospitais da rede pública de Minas Gerais e a Secretaria de Estado de Saúde.",
+  "Três comissões aprovaram parecer favorável, na forma de um substitutivo; a última foi a de Fiscalização Financeira e Orçamentária, em 28/10/2026. Está pronto para votação em 1º turno no Plenário."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T23:40:35Z",
+ "revisado": false,
+ "url_fonte": "https://www.almg.gov.br/projetos-de-lei/PL/2639/2024",
+ "url_inteiro_teor": "https://www.almg.gov.br/atividade-parlamentar/projetos-de-lei/texto/?tipo=PL&num=2639&ano=2024",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "49ded5bd3c7728ef",
+ "hash_tramitacao": "db6f9416fed42a3b",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Secretaria de Estado de Saúde é o órgão que administra a saúde pública em Minas e, pelo texto, gere o banco de dados.",
+  "na_pratica": [
+   "Hospitais públicos devem lançar no banco a lista de equipamentos, com data de compra, estado de conservação e necessidade de conserto ou troca.",
+   "Hospitais também devem informar quais equipamentos novos precisam, com justificativa técnica, e os projetos que dependem de equipamentos.",
+   "Os dados ficam disponíveis para a Secretaria e o Ministério da Saúde, e a Secretaria deve treinar os gestores dos hospitais para usar o banco.",
+   "O texto recomenda que a Secretaria use os dados para definir prioridades de compra e informar os deputados sobre o que cada hospital precisa."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o banco dará uma visão clara e atualizada do que os hospitais precisam e do estado dos seus equipamentos. O autor afirma que os dados servem para decidir manutenção, troca e compra de equipamentos. Segundo ele, a ferramenta também orientaria a destinação das emendas parlamentares e tornaria o uso do dinheiro da saúde mais transparente.",
+  "depende_de": "Entra em vigor na data de publicação; o texto não indica a fonte dos recursos para criar e manter o banco.",
+  "gerado_em": "2026-12-22T23:40:35Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "id": 2424079,
+ "titulo": "Mantém imposto zero para empresas de eventos e turismo no Perse, com teto de R$ 15 bilhões",
+ "tldr": [
+  "Empresas listadas, como hotéis, bares e produção de shows, seguem com alíquota zero de tributos federais, com restrição para lucro real ou arbitrado em 2025 e 2026, e teto de custo de R$ 15 bilhões.",
+  "Empresas do setor de eventos e turismo listadas na lei e a Receita Federal.",
+  "Virou a Lei 14.859 em 22/05/2024, publicada em 23/05/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T00:16:27Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2424079",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2401666",
+ "inteiro_teor": "completo",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/L14859.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "f4a9fb4292f55eff",
+ "hash_tramitacao": "c012f7f16c9c8155",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Perse é um programa federal criado em 2021 para o setor de eventos, afetado pela pandemia. Seu principal benefício é zerar tributos federais sobre o resultado dessas empresas por 60 meses.",
+  "na_pratica": [
+   "Empresas precisam se habilitar na Receita em 60 dias após a regulamentação; sem resposta em 30 dias, ficam habilitadas.",
+   "Só têm direito empresas cuja atividade principal, em 18/03/2022, estava na lista da lei.",
+   "O benefício acaba no mês seguinte àquele em que o Executivo demonstrar, em audiência pública no Congresso, que o custo chegou a R$ 15 bilhões.",
+   "Empresas que usaram o benefício indevidamente podem se autorregularizar em até 90 dias após a regulamentação."
+  ],
+  "hoje": "Antes da lei, uma medida provisória de 2023 encerrava o benefício: as contribuições voltariam a ser cobradas em 1º de abril de 2024 e o imposto de renda em 2025.",
+  "segundo_o_autor": "Segundo a justificação, a medida provisória de 2023 encerrava o Perse de forma abrupta. O projeto propunha uma volta gradual dos tributos, com cobrança plena só em 2027. O autor afirma que focar em menos atividades torna o gasto mais eficiente. O projeto original previa doze setores e volta gradual da cobrança até 2027.",
+  "depende_de": "Entra em vigor na publicação; a habilitação depende de regulamentação, e a Receita Federal pode disciplinar a lei.",
+  "gerado_em": "2026-12-15T00:16:27Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

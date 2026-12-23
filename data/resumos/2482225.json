@@ -1,0 +1,47 @@
+{
+ "id": 2482225,
+ "titulo": "Proíbe pagar pessoas para que autorizem o uso de seus dados pessoais sensíveis",
+ "tldr": [
+  "Empresas e órgãos ficam proibidos de pagar ou prometer dinheiro ou bens para conseguir a autorização de alguém para usar dados como biometria e saúde.",
+  "Empresas e órgãos que coletam dados pessoais sensíveis e as pessoas donas desses dados.",
+  "Tramita junto com outro projeto (apensado) na Comissão de Constituição e Justiça da Câmara, que designou relatora para o projeto principal em 03/04/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T07:30:04Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482225",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2849790",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.709, de 2018"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "6c2c77a1fd49dda0",
+ "hash_tramitacao": "5e94bc94c04d3a85",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Lei Geral de Proteção de Dados (LGPD) diz quando informações pessoais podem ser usadas; uma das formas é a autorização (consentimento) da própria pessoa. Dados sensíveis incluem biometria, saúde e origem racial.",
+  "na_pratica": [
+   "Quem coleta dados sensíveis fica proibido de pagar ou prometer pagamento, em dinheiro ou bens, para obter a autorização do titular.",
+   "Pessoas continuam podendo autorizar o uso de seus dados sensíveis, mas sem receber nada em troca."
+  ],
+  "hoje": "A LGPD exige que a autorização seja dada por escrito ou de forma comprovável, para fins definidos, e pode ser retirada a qualquer momento. Não traz regra sobre pagamento em troca dela.",
+  "segundo_o_autor": "Segundo a justificação, a pessoa pode ceder seus dados, mas eles não deveriam ser comercializados. O autor afirma que pagar pela autorização amplia os riscos, ainda mais em grande escala. Ele cita reportagem sobre a compra de imagens da íris e diz que Portugal e Espanha proibiram a empresa envolvida.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T07:30:04Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

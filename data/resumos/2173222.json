@@ -1,0 +1,52 @@
+{
+ "id": 2173222,
+ "titulo": "Obriga a publicação na internet das filas de cirurgias eletivas do SUS",
+ "tldr": [
+  "Governos e hospitais conveniados que fazem cirurgias pelo SUS devem publicar na internet as listas de espera por especialidade, atualizadas toda semana.",
+  "União, estados, Distrito Federal, municípios, hospitais privados conveniados ao SUS e pacientes que aguardam cirurgias eletivas.",
+  "O Plenário da Câmara aprovou um texto substitutivo em 21/02/2024, com nova ementa, e o enviou de volta ao Senado em 23/02/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "justificacao_senado",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T23:56:27Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2173222",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1654890",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.080, de 1990",
+  "Lei nº 8.429, de 1992",
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "af2d5bb631719ade",
+ "hash_tramitacao": "1e83fcd7f85dece5",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Cirurgias eletivas são as marcadas com antecedência, sem urgência. No SUS, são feitas por hospitais públicos e por hospitais privados conveniados, pagos com dinheiro público.",
+  "na_pratica": [
+   "Governos e hospitais conveniados devem publicar em seus sites as listas de espera por cirurgia, separadas por especialidade e atualizadas toda semana.",
+   "A lista mostra o número do Cartão Nacional de Saúde, a data do agendamento e a posição do paciente, sem nome nem imagem.",
+   "A ordem pode mudar por critério médico justificado e registrado.",
+   "A versão do Senado tornava improbidade deixar de publicar ou fraudar a lista; a nova ementa da Câmara não cita isso, e a regra pode ter caído."
+  ],
+  "hoje": "A lei de improbidade já pune negar publicidade a atos oficiais, mas não trata das listas de cirurgia. A lei do SUS não obriga a publicar essas filas.",
+  "segundo_o_autor": "Segundo a justificação, as listas de espera por cirurgias pagas pelo SUS precisam de transparência. O autor afirma que um registro público e atualizado na internet permite que pacientes e órgãos de controle fiscalizem e evita fraudes. Ele acrescenta que tratar a fraude como improbidade sujeita os responsáveis às penas dessa lei.",
+  "depende_de": "O texto aprovado pelo Senado entra em vigor na data de publicação; a versão final depende da análise do Senado.",
+  "gerado_em": "2026-12-22T23:56:27Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

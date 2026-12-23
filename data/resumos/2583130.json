@@ -1,0 +1,48 @@
+{
+ "id": 2583130,
+ "titulo": "Obriga cartórios a enviar dados de óbitos às Secretarias de Saúde e cria sistema digital de troca",
+ "tldr": [
+  "Cartórios terão de mandar às secretarias de saúde todas as informações das certidões de óbito até o fim do mês seguinte, e o CPF passa a ser obrigatório na Declaração de Óbito.",
+  "Cartórios de registro civil, Ministério da Saúde, secretarias estaduais e municipais de saúde e o Conselho Nacional de Justiça.",
+  "Aprovado com texto alternativo na Comissão de Saúde em 28/10/2026. Aguarda a escolha de relator na Comissão de Constituição e Justiça e de Cidadania desde 05/11/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:46:17Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2583130",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3042867",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 11.976, de 2009"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "3873796b9afc918d",
+ "hash_tramitacao": "4079380aa16c89a4",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Declaração de Óbito é o documento do SUS que atesta a morte de uma pessoa; com ela, o cartório faz a certidão de óbito. Os dados alimentam o Sistema de Informações sobre Mortalidade, usado pela saúde pública.",
+  "na_pratica": [
+   "Cartórios devem enviar às secretarias municipais e estaduais de saúde os óbitos registrados, até o último dia útil do mês seguinte.",
+   "O número do CPF da pessoa falecida passa a ser de preenchimento obrigatório na Declaração de Óbito.",
+   "O Poder Executivo, com o Conselho Nacional de Justiça, deve criar um sistema digital para cartórios e órgãos de saúde compartilharem esses dados."
+  ],
+  "hoje": "A Declaração de Óbito é feita em várias vias, e uma delas vai obrigatoriamente ao cartório e outra à secretaria de saúde do local da morte.",
+  "segundo_o_autor": "Segundo a justificação, os dados de mortalidade chegam às secretarias de saúde com atraso, o que prejudica o planejamento. O autor afirma que o envio pelos cartórios e um sistema digital tornam a informação mais rápida e padronizada. Ele cita a pandemia de Covid-19 como exemplo da necessidade de dados rápidos.",
+  "depende_de": "Entra em vigor na publicação; o Poder Executivo deve regulamentar em até 90 dias, e o texto não indica a fonte dos recursos para o sistema.",
+  "gerado_em": "2026-12-23T00:46:17Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

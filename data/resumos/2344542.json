@@ -1,0 +1,46 @@
+{
+ "id": 2344542,
+ "titulo": "Define o fator de conversão do salário de servidores no exterior e aplica a eles o teto do serviço público",
+ "tldr": [
+  "Quando a tabela não traz índice para a cidade do servidor no exterior, usa-se o índice geral do país, o da capital ou 96,72. Pagamentos em moeda estrangeira que não são indenização passam a respeitar o teto.",
+  "Servidores públicos civis e militares federais em serviço no exterior.",
+  "Virou a Lei 14.566 em 04/05/2023. A Câmara aprovou a medida provisória com mudanças em 28/03/2023, e o texto foi à sanção."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T00:23:45Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2344542",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2479807",
+ "inteiro_teor": "completo",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/L14566.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "9cc3f42883a6cd87",
+ "hash_tramitacao": "ceb98a492ae74376",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Servidores e militares federais que trabalham no exterior recebem salário calculado por um índice, o fator de conversão, que varia conforme a cidade e o país onde estão. Os índices ficam numa tabela anexa a uma lei de 1972.",
+  "na_pratica": [
+   "Servidores em cidade sem índice próprio na tabela recebem pelo índice geral do país; sem ele, pelo da capital; sem os dois, pelo fator 96,72.",
+   "Pagamentos em moeda estrangeira que não são indenização passam a ter de respeitar o teto salarial do serviço público.",
+   "O cálculo do teto para esses pagamentos usa a comparação do poder de compra entre o real e a moeda usada pelo governo no exterior.",
+   "A lei também altera a tabela de índices por país e cidade."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "",
+  "depende_de": "Entra em vigor na publicação; o cálculo do teto para pagamentos no exterior depende de decreto do Poder Executivo.",
+  "gerado_em": "2026-12-15T00:23:45Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

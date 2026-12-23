@@ -1,0 +1,49 @@
+{
+ "id": 2443916,
+ "titulo": "Permite ao delegado mandar registrar restrição em veículo usado em crime durante investigação",
+ "tldr": [
+  "O delegado pode determinar que um veículo ligado a crime receba uma restrição no cadastro nacional de veículos; o órgão de trânsito tem 24 horas para registrar e o juiz decide se mantém.",
+  "Delegados de polícia, órgãos de trânsito dos estados e do Distrito Federal, juízes e donos de veículos investigados.",
+  "Aprovado com mudanças na Comissão de Viação e Transportes em 13/11/2024; aguarda parecer na Comissão de Segurança Pública, onde o prazo de emendas terminou em 04/12/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:04:16Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2443916",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2443698",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 12.830, de 2013"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "4fb8fadefa352371",
+ "hash_tramitacao": "e2e63e32257c2665",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Renavam é o cadastro nacional de veículos, mantido pelos órgãos de trânsito. Uma restrição nesse cadastro sinaliza problema com o veículo.",
+  "na_pratica": [
+   "Delegados passam a poder determinar, na investigação, restrição no Renavam de veículo usado como objeto, instrumento ou produto de crime.",
+   "O órgão de trânsito tem 24 horas para registrar a restrição após receber ofício com boletim de ocorrência; o juiz deve ser avisado em 24 horas e decidir em igual prazo.",
+   "Juiz, polícia ou órgão de trânsito pode retirar a restrição se houver erro, inocência do dono ou ausência de crime.",
+   "A Secretaria Nacional de Trânsito deve criar um protocolo único para incluir, mudar e retirar essas restrições."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, hoje só furto e roubo permitem registrar restrição nos Detrans. O autor descreve golpes com veículos, como fraudes em seguros, leilões simulados e carros com documentos adulterados. Segundo ele, o bloqueio impede venda ou transferência durante a investigação e ajuda a vítima a recuperar o prejuízo.",
+  "depende_de": "Entra em vigor na publicação; a Secretaria Nacional de Trânsito precisa criar o protocolo para os registros.",
+  "gerado_em": "2026-12-22T15:04:16Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

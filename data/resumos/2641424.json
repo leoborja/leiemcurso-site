@@ -1,0 +1,50 @@
+{
+ "id": 2641424,
+ "titulo": "Garante voto a policiais e militares em serviço no dia da eleição e reduz prazo de envio das listas",
+ "tldr": [
+  "Comandos passam a enviar à Justiça Eleitoral a lista de agentes escalados até 30 dias antes da eleição. A Justiça Eleitoral deve organizar o voto deles, e quem patrulha ganha até 2 horas pagas para votar.",
+  "Militares das Forças Armadas, policiais, bombeiros, guardas municipais, seus comandantes e a Justiça Eleitoral.",
+  "Recebido pela Comissão de Segurança Pública e Combate ao Crime Organizado da Câmara em 18/11/2026, aguarda relator. Tramita com prioridade e vai ao Plenário."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:36:35Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2641424",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3165350",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 4.737, de 1965",
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "e160c7a10482d0d6",
+ "hash_tramitacao": "d6c240aac3b69d81",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O voto em trânsito permite votar fora da seção eleitoral de origem. O Código Eleitoral já permite que militares, policiais e guardas municipais em serviço no dia da eleição votem assim, a partir de listas enviadas pelos comandos.",
+  "na_pratica": [
+   "Chefias e comandos devem enviar a lista dos escalados até 30 dias antes da eleição, com local e tipo de serviço e seções de origem e destino.",
+   "Agentes que fazem a segurança de locais de votação, urnas ou autoridades eleitorais votam na própria seção onde trabalham.",
+   "Agentes em patrulhamento têm dispensa de até 2 horas, sem desconto no salário, e prioridade na fila da seção mais próxima.",
+   "O comandante que não enviar a lista ou negar a dispensa paga multa de 10 a 100 salários mínimos, destinada ao Fundo Partidário."
+  ],
+  "hoje": "Hoje a lista dos agentes escalados deve ser enviada à Justiça Eleitoral em até 45 dias da eleição. A lei não trata de dispensa do serviço para votar.",
+  "segundo_o_autor": "Segundo a justificação, policiais e militares escalados no dia da eleição deixam de votar porque a lei tem três falhas: prazo de 45 dias incompatível com as escalas, falta de obrigação da Justiça Eleitoral e falta de dispensa do serviço. O texto corrige cada uma, segundo os autores, sem criar direito novo. Eles citam que, em 2018, um tribunal regional eleitoral precisou negociar com os comandos locais para viabilizar o voto.",
+  "depende_de": "Entra em vigor na publicação; o Tribunal Superior Eleitoral deve editar as instruções para aplicar as regras.",
+  "gerado_em": "2026-12-23T00:36:35Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "id": 2390310,
+ "titulo": "Redistribui o número de deputados federais por estado com base no Censo de 2022",
+ "tldr": [
+  "Estados como Pará, Santa Catarina e Amazonas ganhariam cadeiras na Câmara, e outros, como Rio de Janeiro, Bahia e Piauí, perderiam. O total por estado seguiria uma tabela anexa ao texto.",
+  "Os 26 estados e o Distrito Federal, eleitores e partidos nas eleições para deputado federal.",
+  "Tramita em conjunto com o PLP 156/2012, sujeito a votação no Plenário da Câmara, com prioridade. Último andamento em 09/10/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:43:14Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2390310",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2333522",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "c777801596920542",
+ "hash_tramitacao": "1f27aa9f94c0b84e",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Constituição manda que uma lei complementar fixe o número de deputados federais de cada estado e do Distrito Federal, proporcional à população, com ajustes no ano anterior às eleições, entre o mínimo de 8 e o máximo de 70.",
+  "na_pratica": [
+   "Pará passa de 17 para 21 deputados, Santa Catarina de 16 para 20 e Amazonas de 8 para 10.",
+   "Rio de Janeiro passa de 46 para 42, Bahia de 39 para 37, Paraíba de 12 para 10 e Piauí de 10 para 8.",
+   "Ceará, Goiás, Mato Grosso e Minas Gerais ganham 1 deputado cada; Alagoas e Pernambuco perdem 1, e Rio Grande do Sul perde 2.",
+   "A divisão passa a se basear nos dados do Censo de 2022 do IBGE."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o número de deputados por estado não muda desde a lei feita para as eleições de 1996, apesar de a população ter crescido de forma desigual. O texto atualiza as bancadas com o Censo de 2022. O autor cita que o Piauí tem um deputado para cada 326.920 habitantes e lembra que o STF mandou o Congresso aprovar a atualização até 30 de junho de 2025.",
+  "depende_de": "Entra em vigor na data da promulgação.",
+  "gerado_em": "2026-12-22T15:43:14Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

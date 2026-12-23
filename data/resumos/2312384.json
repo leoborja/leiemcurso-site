@@ -1,0 +1,47 @@
+{
+ "id": 2312384,
+ "titulo": "Impede que dinheiro de empréstimo consignado na conta salário seja penhorado",
+ "tldr": [
+  "O valor de empréstimo consignado depositado na conta salário passa a ser protegido de penhora em processos judiciais, como já ocorre com a poupança até 40 salários mínimos, salvo para pagar pensão alimentícia.",
+  "Pessoas que tomam empréstimo consignado e seus credores em processos de cobrança na Justiça.",
+  "Aguarda novo relator na Comissão de Constituição e Justiça da Câmara desde 07/04/2026. Havia parecer do relator pela aprovação com texto novo, de 15/09/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T01:02:12Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2312384",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2124554",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.105, de 2015"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "9f379a1dea10e4fd",
+ "hash_tramitacao": "57c6edbef909ba22",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Penhora é quando a Justiça bloqueia bens ou dinheiro de um devedor para pagar uma dívida. O Código de Processo Civil lista o que não pode ser penhorado. Empréstimo consignado é aquele com parcelas descontadas direto do salário ou benefício.",
+  "na_pratica": [
+   "O dinheiro de empréstimo consignado depositado na conta salário não pode ser penhorado, salvo para pagar pensão alimentícia.",
+   "A proteção da poupança até 40 salários mínimos continua valendo."
+  ],
+  "hoje": "A lei protege de penhora salários e aposentadorias e a poupança até 40 salários mínimos, mas essa proteção não vale para pagar pensão alimentícia nem para ganhos acima de 50 salários mínimos por mês.",
+  "segundo_o_autor": "Segundo a justificação, as parcelas do consignado são descontadas direto do salário, o que daria a esse dinheiro natureza salarial. O autor afirma que o empréstimo tem como garantia a própria remuneração do trabalhador. Por isso, segundo ele, é razoável dar ao valor a mesma proteção contra penhora que o salário tem.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-23T01:02:12Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "id": 2642499,
+ "titulo": "Limita a 0,95% ao mês os juros do empréstimo consignado com desconto em folha",
+ "tldr": [
+  "Os juros do consignado regido pela lei do desconto em folha não poderão passar de 0,95% ao mês em contratos novos. Cláusula com taxa maior será nula, valendo o teto.",
+  "Trabalhadores com carteira assinada e beneficiários que tomam consignado, além de bancos e financeiras.",
+  "Aguarda parecer do relator na Comissão de Defesa do Consumidor da Câmara. O prazo de emendas terminou em 04/12/2026 sem emendas."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:22:35Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2642499",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3169976",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 10.820, de 2003"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "583d5ab9e95c16ae",
+ "hash_tramitacao": "f0e2f0ebebd97d08",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O crédito consignado é o empréstimo pago com desconto direto no salário. A lei permite que empregados com carteira assinada autorizem esse desconto em favor de bancos e financeiras.",
+  "na_pratica": [
+   "Bancos e financeiras não podem cobrar mais de 0,95% ao mês de juros no consignado.",
+   "O teto vale só para contratos assinados depois que a lei entrar em vigor.",
+   "Se o contrato tiver taxa acima do teto, a cláusula é anulada e passa a valer automaticamente a taxa máxima."
+  ],
+  "hoje": "A lei do consignado trata do desconto em folha, de limites do desconto nas verbas da demissão e do uso do FGTS como garantia, sem fixar teto de juros.",
+  "segundo_o_autor": "Segundo a justificação, o consignado tem risco baixo para os bancos porque as parcelas saem direto do salário, mas os juros cobrados são altos. O autor cita dados do Banco Central com juros de 5,9% ao mês para trabalhadores privados. Segundo ele, o teto em lei e a nulidade das cláusulas acima dele reduzem o endividamento das famílias.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-23T00:22:35Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

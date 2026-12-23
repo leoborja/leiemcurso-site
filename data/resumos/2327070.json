@@ -1,0 +1,48 @@
+{
+ "id": 2327070,
+ "titulo": "Cria imposto de exportação sobre soja, milho, arroz e carnes quando houver risco ao abastecimento interno",
+ "tldr": [
+  "Soja, milho e arroz em grão passam a pagar imposto de exportação quando os estoques públicos ficarem abaixo de 10% do consumo previsto. Carnes in natura pagam quando houver ameaça ao abastecimento.",
+  "Exportadores de soja, milho, arroz e carnes bovina, suína e de frango, e o órgão federal de agricultura.",
+  "Aprovado em três comissões da Câmara, a última em 25/06/2024. Aguarda relator na Comissão de Finanças e Tributação desde 20/03/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T01:26:27Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2327070",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2184757",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Decreto-Lei nº 1.578, de 1977"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "172a593fea0c9abd",
+ "hash_tramitacao": "5f338177a7381412",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O imposto de exportação é um tributo federal cobrado quando um produto sai do país. Cabe ao Poder Executivo definir quais produtos pagam esse imposto.",
+  "na_pratica": [
+   "Exportadores de soja, milho e arroz em grão pagam imposto quando os estoques públicos estiverem abaixo de 10% do consumo nacional previsto.",
+   "Exportadores de carne bovina, suína e de frango in natura pagam o imposto quando houver ameaça ao abastecimento interno.",
+   "O órgão federal de agricultura deve publicar na internet dados atualizados sobre estoques públicos e abastecimento desses produtos."
+  ],
+  "hoje": "A lei apenas diz que o Poder Executivo define quais produtos pagam imposto de exportação, sem listar alimentos.",
+  "segundo_o_autor": "Segundo a justificação, o Brasil exporta volumes de alimentos que comprometem o abastecimento interno e elevam os preços. O imposto em situações de risco protegeria a oferta interna, com caráter regulatório e não de arrecadação. Os autores citam que, em 2021, o país exportou 20.4 milhões de toneladas de milho e teve de importar 3.2 milhões.",
+  "depende_de": "Um regulamento deve definir como começa e termina a cobrança; entra em vigor na publicação.",
+  "gerado_em": "2026-12-23T01:26:27Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

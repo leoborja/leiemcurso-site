@@ -1,0 +1,49 @@
+{
+ "id": 2620004,
+ "titulo": "Permite que redes sociais entreguem dados a polícia e Ministério Público sem ordem judicial em emergências",
+ "tldr": [
+  "Em risco iminente de homicídio, crime hediondo ou violência contra a mulher, empresas de internet poderão repassar dados e mensagens em até 24 horas sem ordem judicial; o juiz é avisado em até 48 horas.",
+  "Empresas de aplicativos e redes sociais, delegados de polícia, Ministério Público e usuários de internet.",
+  "Tramita junto com outro projeto sobre o tema na Comissão de Segurança Pública da Câmara; último andamento em 22/06/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T06:42:03Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2620004",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3120634",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 12.965, de 2014"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "18b2ea3b271dc677",
+ "hash_tramitacao": "63b5e4640ef61ebd",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Marco Civil da Internet é a lei que fixa direitos e deveres no uso da internet no Brasil, inclusive as regras de guarda e entrega dos dados de usuários pelas empresas.",
+  "na_pratica": [
+   "Delegados e o Ministério Público podem pedir direto à empresa dados, registros e mensagens privadas, que devem ser entregues em até 24 horas.",
+   "O pedido deve descrever a emergência, listar os dados exatos e explicar por que são necessários para agir.",
+   "A autoridade que recebe os dados deve informar o juiz em até 48 horas para que ele verifique a legalidade.",
+   "A empresa que agir de boa-fé não responde pela quebra de sigilo; o agente que abusar responde e as provas são anuladas."
+  ],
+  "hoje": "Hoje as empresas só são obrigadas a entregar registros de acesso, sozinhos ou ligados a dados pessoais, e o conteúdo de mensagens privadas com ordem judicial.",
+  "segundo_o_autor": "Segundo a justificação, a polícia tem dificuldade de obter dados das plataformas a tempo em casos urgentes. O autor afirma que as empresas têm receio de responder por vazamento se colaborarem sem ordem judicial, e que a exceção de emergência dá segurança a elas. Ele compara com regra dos Estados Unidos que permite pedidos emergenciais direto às empresas.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T06:42:03Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

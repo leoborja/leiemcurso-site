@@ -1,0 +1,47 @@
+{
+ "id": 2193149,
+ "titulo": "Dá prazo mínimo para empresa com dívida se regularizar antes de ser excluída do Simples",
+ "tldr": [
+  "A empresa notificada de exclusão do Simples Nacional por dívidas com o INSS ou com o fisco passa a ter pelo menos noventa dias para pagar, parcelar ou compensar o débito.",
+  "Microempresas e empresas de pequeno porte no Simples Nacional com dívidas tributárias não suspensas.",
+  "Aguarda relator na Comissão de Finanças e Tributação da Câmara. Em 26/09/2023 recebeu o PLP 183/2023 para tramitar junto."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:44:31Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2193149",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1714994",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei Complementar nº 123, de 2006"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "6c4a05c639980d1b",
+ "hash_tramitacao": "1aa87ca20e3b1fba",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Simples Nacional é um regime que junta vários impostos em uma guia única para micro e pequenas empresas. Quem tem dívida com o INSS ou com o fisco sem estar suspensa pode ser excluído dele.",
+  "na_pratica": [
+   "O aviso de exclusão do Simples por dívida deve dar prazo de no mínimo noventa dias para a empresa se regularizar.",
+   "Nesse prazo a empresa pode pagar, pedir parcelamento ou pedir compensação do débito para evitar a exclusão."
+  ],
+  "hoje": "A lei atual não fixa esse prazo mínimo; a notificação de exclusão é enviada por sistema eletrônico, e a empresa tem até 45 dias para consultá-la.",
+  "segundo_o_autor": "Segundo a justificação, hoje o fisco dá trinta dias para a regularização, prazo insuficiente porque muitos empresários usam os mesmos escritórios de contabilidade. O autor cita que entre 10 e 12 de setembro de 2018 foram excluídas 716.948 empresas. Ele afirma que o texto não reduz o tributo devido nem gera perda de arrecadação.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T15:44:31Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

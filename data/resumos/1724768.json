@@ -1,0 +1,48 @@
+{
+ "id": 1724768,
+ "titulo": "Define aplicativos de mensagens como serviço de valor adicionado e limita restrições a eles",
+ "tldr": [
+  "Aplicativos de mensagens gratuitas que funcionam em várias plataformas passam a ser serviço de valor adicionado. As regras da Anatel não podem limitar o tráfego deles nem permitir cobrar mais de quem os usa.",
+  "Usuários de internet e celular, empresas de aplicativos de mensagens, operadoras de telecomunicações e a Anatel.",
+  "Aguarda parecer na Comissão de Constituição e Justiça e de Cidadania da Câmara; o parecer da relatoria foi devolvido ao relator em 05/07/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:59:19Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=1724768",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1386174",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.472, de 1997"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "61a2797929038f80",
+ "hash_tramitacao": "3d4451c3a8a789bf",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Lei Geral de Telecomunicações separa os serviços de telecomunicações, como telefonia e banda larga, dos serviços de valor adicionado, que funcionam sobre essas redes sem se confundir com elas. A Anatel regula o uso das redes.",
+  "na_pratica": [
+   "Aplicativos de mensagens que usam o número do telefone para identificar o usuário passam a ser serviço de valor adicionado, não de telecomunicações.",
+   "Os aplicativos têm direito de usar as redes das operadoras nas mesmas condições dos demais serviços de valor adicionado.",
+   "As regras da Anatel para uso das redes não podem restringir o tráfego desses aplicativos nem permitir preço diferenciado para quem os usa."
+  ],
+  "hoje": "A lei garante o uso das redes para serviços de valor adicionado e deixa à Anatel regular as condições desse uso, sem tratar de aplicativos de mensagens.",
+  "segundo_o_autor": "Segundo a justificação, aplicativos como WhatsApp e Telegram viraram alternativa às ligações das operadoras, que estariam questionando sua legalidade na Justiça. O autor afirma que a mudança garante ao usuário o uso livre e sem custo desses serviços. Ele diz que os aplicativos protegem o usuário contra preços altos e baixa qualidade das operadoras.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T15:59:19Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

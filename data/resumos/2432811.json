@@ -1,0 +1,50 @@
+{
+ "id": 2432811,
+ "titulo": "Permite reduzir preços de remédios e cria revisão periódica dos preços máximos",
+ "tldr": [
+  "O órgão que regula preços de remédios poderá baixar preços, deverá revisá-los em ciclos de até 5 anos e poderá usar preços de outros países para remédios novos.",
+  "Fabricantes de medicamentos, consumidores e o órgão federal que regula preços de remédios.",
+  "Aguarda despacho do Presidente da Câmara desde 10/05/2024; em 15/05/2024 a Comissão de Saúde aprovou pedido de audiência pública sobre o tema."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:23:14Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2432811",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2421536",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 10.742, de 2003",
+  "Lei nº 6.360, de 1976"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "59ae0a2a274d8552",
+ "hash_tramitacao": "cf91959fc09ebb92",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A CMED, Câmara de Regulação do Mercado de Medicamentos, é um órgão do governo federal que define o preço máximo dos remédios no Brasil e os critérios de reajuste, com composição definida pelo Poder Executivo.",
+  "na_pratica": [
+   "A CMED passa a poder autorizar ajuste para cima ou para baixo no preço dos remédios.",
+   "A CMED deve revisar preços em ciclos de até 5 anos e fazer revisão extra quando uma patente expirar.",
+   "O preço de genéricos acompanha os ajustes do remédio de referência, inclusive para registros já existentes.",
+   "Se o preço provisório de um remédio novo ficar acima do preço revisto, a empresa paga a diferença ao Fundo de Direitos Difusos."
+  ],
+  "hoje": "Os preços de remédios são reajustados uma vez por ano, com base na inflação medida pelo IPCA, num fator de produtividade e num fator de ajuste de preços relativos.",
+  "segundo_o_autor": "Segundo a justificação, a lei atual só prevê reajustes pela inflação e não permite reduzir preços quando custos caem ou patentes expiram. A autora afirma que ajustes negativos e revisões periódicas repassam essas reduções ao consumidor. Ela diz que remédios lançados primeiro no Brasil ficam sem referência externa de preço, e a devolução da diferença desestimula preços altos nesses casos.",
+  "depende_de": "Entra em vigor na publicação; a cooperação com órgãos de defesa do consumidor e da concorrência depende de convênios da CMED.",
+  "gerado_em": "2026-12-22T15:23:13Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

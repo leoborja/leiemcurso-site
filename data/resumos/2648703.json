@@ -1,0 +1,51 @@
+{
+ "id": 2648703,
+ "titulo": "Dá a bancos e financeiras direito a convênio com a Receita para consultar dados cadastrais",
+ "tldr": [
+  "Bancos, fintechs, seguradoras e outras empresas obrigadas a prevenir lavagem de dinheiro podem fazer convênio com a Receita para consultar em tempo real dados de CPF e CNPJ não sigilosos.",
+  "Instituições financeiras, de pagamento, de investimento, seguradoras, previdência complementar, suas associações e a Receita Federal.",
+  "Aguarda designação de relator na Comissão de Finanças e Tributação da Câmara, onde chegou em 03/12/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-08T18:26:07Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2648703",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3185603",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 8.383, de 1991",
+  "Lei nº 13.709, de 2018",
+  "Lei nº 5.172, de 1966"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "ec0034132628a404",
+ "hash_tramitacao": "aa82282cc1fe7877",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Receita Federal mantém os cadastros de CPF e CNPJ. Gerentes de bancos que ajudem a abrir conta em nome falso ou de pessoa inexistente respondem como coautores de crime de falsidade.",
+  "na_pratica": [
+   "Empresas listadas passam a ter direito ao convênio, com consulta por CPF ou CNPJ, em lote e arquivo diário de mudanças cadastrais.",
+   "Os dados incluem nome, nascimento, nome da mãe, situação cadastral, óbito, endereço e sócios, mas não a situação econômica de ninguém.",
+   "É proibido vender ou repassar os dados, salvo exceções previstas; quem descumprir pode ter o acesso suspenso por até doze meses ou o convênio rescindido.",
+   "A Receita só pode exigir requisitos do texto ou de norma publicada antes do pedido, e os custos do sistema podem ser cobrados das empresas."
+  ],
+  "hoje": "A lei só permite que bancos e assemelhados peçam à Receita a confirmação do número de CPF ou CNPJ.",
+  "segundo_o_autor": "Segundo a justificação, a lei obriga instituições a conhecer seus clientes, mas não garante acesso à base oficial de dados. Hoje o acesso depende de normas internas da Receita, com decisão sem prazo e sem critérios publicados. O autor afirma que cadastros de pessoas falsas ou falecidas abrem caminho para contas de laranjas.",
+  "depende_de": "Entra em vigor na publicação; o acesso depende de convênio com a Receita, e os custos do sistema podem ser pagos pelas empresas.",
+  "gerado_em": "2026-12-08T18:26:07Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

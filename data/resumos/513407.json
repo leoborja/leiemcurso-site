@@ -1,0 +1,50 @@
+{
+ "id": 513407,
+ "titulo": "Permite a municípios parcelar dívidas com a Previdência em até 360 parcelas, descontadas do repasse federal",
+ "tldr": [
+  "Municípios poderão juntar e parcelar em até 360 meses as dívidas com a Previdência vencidas até 31/12/2010. A parcela é um desconto de 3% a 7% do repasse federal, conforme o tamanho da cidade.",
+  "Municípios e suas autarquias e fundações com dívidas de contribuição à Previdência, e a Receita Federal.",
+  "Está pronto para votação na comissão de Previdência e Assistência Social da Câmara, com novo parecer favorável apresentado em 24/04/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T01:04:11Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=513407",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=903444",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 11.196, de 2005",
+  "Lei nº 8.212, de 1991"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "7ecf3a95fab2a212",
+ "hash_tramitacao": "be991723b727bfd5",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Municípios pagam contribuição à Previdência sobre os salários dos servidores e repassam a parte descontada dos trabalhadores. O Fundo de Participação dos Municípios é o dinheiro de impostos federais que a União repassa às prefeituras.",
+  "na_pratica": [
+   "As dívidas, inclusive as já parceladas, são somadas e corrigidas pelos mesmos índices da poupança.",
+   "A parcela mensal é um desconto do repasse federal: 3% para cidades de até 10 mil habitantes, chegando a 7% acima de 100 mil.",
+   "Os municípios têm 180 dias após a publicação para pedir o parcelamento e recebem a certidão de regularidade em até 2 dias úteis.",
+   "O pagamento começa após 6 meses de carência para cidades de até 50 mil habitantes e após 4 meses para as maiores."
+  ],
+  "hoje": "A lei permite parcelar só as dívidas vencidas até 31/01/2009: de 120 a 240 parcelas na contribuição sobre salários pagos e 60 na parte descontada dos trabalhadores, com perdão das multas e de metade dos juros.",
+  "segundo_o_autor": "Segundo a justificação, o parcelamento de até 240 parcelas criado em 2009 não resolveu a situação dos municípios, que, segundo o autor, estão à beira da falência. Ele propõe ampliar para até 360 parcelas, corrigidas pelo mesmo índice da poupança.",
+  "depende_de": "Entra em vigor na publicação. Os municípios têm 180 dias para pedir o parcelamento.",
+  "gerado_em": "2026-12-23T01:04:11Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

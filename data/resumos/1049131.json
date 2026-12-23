@@ -1,0 +1,44 @@
+{
+ "id": 1049131,
+ "titulo": "Limita o número de salas de um mesmo cinema que podem exibir ao mesmo tempo um filme estrangeiro",
+ "tldr": [
+  "Cada complexo de cinema passa a ter um máximo de salas com o mesmo filme não brasileiro, conforme tabela: 1 sala em complexos com até 5 salas e 15% das salas nos com mais de 20.",
+  "Empresas que operam salas e complexos de cinema comerciais e o público que frequenta cinemas.",
+  "Aguarda parecer na Comissão de Defesa do Consumidor da Câmara, onde o relator apresentou parecer em 25/04/2024. Último andamento em 17/02/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T01:25:00Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=1049131",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1310917",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "9382e7491607d035",
+ "hash_tramitacao": "89d88f3c49a06560",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Complexos de cinema reúnem várias salas da mesma empresa exibidora. O setor é regulado por um órgão do Poder Executivo, que a justificação identifica como a Ancine.",
+  "na_pratica": [
+   "Empresas donas, locatárias ou arrendatárias de cinemas passam a seguir um limite de salas com o mesmo filme estrangeiro de longa-metragem.",
+   "O limite cresce com o tamanho do complexo: 2 salas em complexos de 9 a 13 salas e 3 salas nos de 18 a 20.",
+   "O órgão regulador do cinema define como comprovar e fiscalizar o limite e as punições, ouvindo as entidades dos exibidores."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, grandes lançamentos estrangeiros ocupam muitas salas ao mesmo tempo e reduzem a variedade de filmes. A lei tornaria obrigatório um limite que hoje existe só em acordo provisório entre a Ancine e exibidoras. O autor cita que \"Jogos Vorazes\" foi exibido em 1.689 salas no dia do lançamento.",
+  "depende_de": "Depende de ato do órgão do Poder Executivo que regula o cinema para definir fiscalização e punições; entra em vigor na publicação.",
+  "gerado_em": "2026-12-23T01:25:00Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

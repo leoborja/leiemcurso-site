@@ -1,0 +1,47 @@
+{
+ "id": 2306513,
+ "titulo": "Permite usar dinheiro de multas de trânsito para custear a habilitação de pessoas de baixa renda",
+ "tldr": [
+  "O dinheiro das multas pode pagar taxas e despesas da habilitação de quem está no CadÚnico. A lei também permite transferir veículo pela internet e exige exame toxicológico na primeira habilitação de moto e carro.",
+  "Candidatos à carteira de motorista inscritos no CadÚnico, quem compra e vende veículos, novos motoristas de moto e carro, departamentos de trânsito e clínicas médicas.",
+  "Virou a Lei 15.153 em 26/06/2025, com vetos. O Congresso derrubou parte dos vetos e esses trechos foram promulgados em dezembro de 2025. O último andamento é de 11/12/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-14T23:31:11Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2306513",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2102634",
+ "inteiro_teor": "completo",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/L15153.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "96ff09ebbebcd4a2",
+ "hash_tramitacao": "0594ba4734f304a1",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Pelo Código de Trânsito Brasileiro, o dinheiro arrecadado com multas de trânsito só pode ser gasto em finalidades listadas na lei, como sinalização, fiscalização, policiamento e educação de trânsito.",
+  "na_pratica": [
+   "Órgãos de trânsito podem usar dinheiro de multas para pagar taxas, curso e emissão da carteira de candidatos inscritos no CadÚnico, o cadastro federal de famílias de baixa renda.",
+   "Comprador e vendedor podem transferir a propriedade de um veículo pela internet, com assinatura eletrônica. O contrato assinado no órgão federal de trânsito vale em todo o país.",
+   "Quem vai tirar a primeira carteira de moto ou de carro (categorias A e B) passa a ter de apresentar exame toxicológico com resultado negativo.",
+   "Clínicas que fazem o exame médico para a carteira podem abrir, em espaço separado, um posto de coleta para o exame toxicológico."
+  ],
+  "hoje": "Antes, o dinheiro das multas não podia ser usado para pagar a habilitação de motoristas. A lei incluiu essa finalidade na lista de usos permitidos.",
+  "segundo_o_autor": "Segundo a justificação, tirar a carteira de motorista é, na prática, um privilégio de quem pode pagar as taxas dos departamentos de trânsito. O autor cita que, em alguns estados, o custo chega perto de R$ 2.500,00. Ele afirma que quem não tem a carteira fica sem acesso a trabalhos de entrega e transporte de passageiros. Segundo ele, usar dinheiro de multas resolve isso sem aumentar impostos. O projeto original tratava só do custeio da carteira para pessoas de baixa renda.",
+  "depende_de": "A transferência eletrônica depende de normas do Contran, o conselho nacional de trânsito. O custeio da habilitação pode ser pago com dinheiro de multas, e a lei não fixa quanto.",
+  "gerado_em": "2026-12-14T23:31:11Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

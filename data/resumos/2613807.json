@@ -1,0 +1,50 @@
+{
+ "id": 2613807,
+ "titulo": "Obriga bancos a bloquear contas usadas para circular dinheiro de golpes e aumenta pena para quem cede conta",
+ "tldr": [
+  "Bancos e instituições de pagamento passam a limitar ou bloquear, inclusive o Pix, contas usadas com consentimento do titular para passar dinheiro de golpes. Ceder conta para esse fim vira forma de estelionato.",
+  "Titulares de contas bancárias e de pagamento, bancos, instituições de pagamento e o Banco Central.",
+  "Aprovado na Comissão de Segurança Pública em 26/05/2026. Está pronto para votação na Comissão de Finanças e Tributação, onde o relator deu parecer favorável em 30/06/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T06:21:21Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2613807",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3109244",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 4.595",
+  "Decreto-Lei nº 2.848"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "b72dceeaba083ffe",
+ "hash_tramitacao": "09ec2758f964fb3e",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A \"conta de passagem\" é uma conta real que o titular empresta, sabendo do uso, para circular dinheiro de golpes e fraudes. O Banco Central autoriza e fiscaliza bancos e instituições de pagamento.",
+  "na_pratica": [
+   "Com 2 alertas de suspeita de fraude na base do Pix, o banco limita transferências instantâneas. Se vierem de instituições diferentes, suspende boleto e TED e proíbe chaves Pix.",
+   "Com 3 alertas vindos de instituições diferentes, o titular fica 5 anos sem acesso a serviços de pagamento.",
+   "Contas de salário, aposentadoria, benefícios sociais e a poupança social digital ficam fora desses bloqueios.",
+   "Quem abre ou cede conta a terceiros para receber dinheiro de crime responde por estelionato e pode ser proibido, por um período, de usar serviços bancários."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o dinheiro de golpes passa em minutos por contas \"laranja\" e vira dinheiro vivo ou criptomoeda, o que dificulta a recuperação. O autor afirma que as normas atuais mandam fechar contas com cadastro irregular, mas não punem quem empresta a conta. Segundo ele, o projeto cria punições em etapas, com base nos alertas de fraude já registrados no Banco Central.",
+  "depende_de": "As regras de bloqueio valem 30 dias depois da publicação, e o resto vale na data da publicação. O Conselho Monetário Nacional e o Banco Central podem criar normas complementares.",
+  "gerado_em": "2026-12-22T06:21:21Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "id": 2599618,
+ "titulo": "Proíbe lojas e prestadores de serviço de guardar dados de cartão do consumidor sem autorização prévia",
+ "tldr": [
+  "A empresa só pode guardar dados de pagamento com autorização do cliente, válida por até 12 meses. Reajustes em cobranças recorrentes exigem novo consentimento, e o cliente pode cancelar a autorização quando quiser.",
+  "Consumidores que pagam com cartão ou outro meio eletrônico e empresas que vendem bens e serviços.",
+  "Aguarda parecer na Comissão de Defesa do Consumidor da Câmara, que designou novo relator em 23/04/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:41:04Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2599618",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3072540",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "f1329e814b33694d",
+ "hash_tramitacao": "0e0cbf82800579e4",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Dados de pagamento são informações usadas para pagar uma compra, como números de cartões de crédito e de débito. O texto trata de quando a empresa pode guardar esses dados para usar depois.",
+  "na_pratica": [
+   "Empresas devem avisar com clareza e destaque que podem guardar os dados e só fazê-lo com autorização escrita ou eletrônica, válida por até 12 meses.",
+   "Empresas não podem usar os dados guardados para nova cobrança sem consentimento específico do cliente nem repassá-los a terceiros sem autorização.",
+   "Consumidores podem revogar a autorização a qualquer momento; a empresa deve então apagar todos os dados de pagamento guardados.",
+   "Quem descumprir fica sujeito às sanções administrativas aplicadas a fornecedores, além de responder na Justiça civil e penal."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, consumidores têm dados de cartão guardados por empresas sem saber e só descobrem após cobranças automáticas ou renovações involuntárias. O autor afirma que a autorização com prazo, o direito de cancelar e a proibição de repasse devolvem ao consumidor o controle sobre esses dados. Ele diz ainda que a proposta não cria entraves excessivos às empresas.",
+  "depende_de": "Entra em vigor na data da publicação, sem depender de regulamentação.",
+  "gerado_em": "2026-12-22T04:41:04Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

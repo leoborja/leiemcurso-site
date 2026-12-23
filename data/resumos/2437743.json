@@ -1,0 +1,51 @@
+{
+ "id": 2437743,
+ "titulo": "Define para onde vão indenizações e multas de ações coletivas e de acordos penais",
+ "tldr": [
+  "Indenizações e multas de ações coletivas passam a ir às vítimas identificáveis ou a fundos municipais, estaduais ou nacionais, conforme o caso e o alcance do dano. Destino fora das regras gera responsabilidade pessoal.",
+  "Vítimas de danos coletivos, fundos e conselhos municipais, estaduais e nacionais, juízes, Ministério Público e réus condenados.",
+  "Aprovado na Comissão de Finanças e Tributação em 06/05/2026. Aguarda relator na Comissão de Constituição e Justiça desde 12/05/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:00:30Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2437743",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2432151",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 7.347, de 1985",
+  "Decreto-Lei nº 2.848, de 1940",
+  "Lei nº 9.099, de 1995"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "d0d5a4f883b9df1f",
+ "hash_tramitacao": "08e256dfb95712cd",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A ação civil pública é um processo para reparar danos à coletividade, como ao meio ambiente ou aos consumidores. O dinheiro das condenações vai a fundos geridos por conselhos com Ministério Público e representantes da comunidade.",
+  "na_pratica": [
+   "Quando as vítimas podem ser identificadas, indenizações, multas e multas diárias de ações coletivas vão para elas ou seus sucessores.",
+   "Danos locais, ou falta de vítimas habilitadas 1 ano após a decisão final, levam o dinheiro a fundos municipais ligados a conselhos do mesmo tema.",
+   "Fundos estaduais ou nacionais recebem quando o dano é regional ou nacional ou quando não há fundo municipal do mesmo tema.",
+   "No acordo penal, o pagamento vai a fundos ou conselhos municipais do local do crime; nos juizados criminais, a fundos de preferência municipais."
+  ],
+  "hoje": "A indenização em dinheiro vai a um fundo gerido por um Conselho Federal ou por Conselhos Estaduais, para reconstituir os bens lesados, sem garantia de uso no local do dano.",
+  "segundo_o_autor": "Segundo a justificação, a lei de 1985 não diz com clareza para onde vai a indenização e não garante que o valor seja aplicado onde ocorreu o dano. Isso gerou decisões judiciais diferentes, ora pagando às vítimas, ora aos fundos, ora dividindo. O autor cita julgamento do Supremo sobre valores enviados a órgãos públicos ou fundações ligadas aos próprios réus.",
+  "depende_de": "Entra em vigor 90 dias depois de publicada.",
+  "gerado_em": "2026-12-22T04:00:30Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

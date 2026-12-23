@@ -1,0 +1,49 @@
+{
+ "id": 2386166,
+ "titulo": "Proíbe tirar despesas do cálculo da meta fiscal e compensar metas entre orçamentos do governo federal",
+ "tldr": [
+  "A lei anual de diretrizes do orçamento não poderá excluir gastos do cálculo do resultado das contas, salvo acordos com precatórios. O resultado das estatais não poderá compensar o do restante do governo.",
+  "O governo federal, o Congresso ao votar as leis de orçamento e as empresas estatais federais.",
+  "Aguarda designação de relator na Comissão de Finanças e Tributação da Câmara desde 27/09/2023. Depois será votado no Plenário."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:44:31Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2386166",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2324835",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei Complementar nº 101, de 2000",
+  "Lei Complementar nº 200, de 2023",
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "4af365f32e19a7cc",
+ "hash_tramitacao": "ba2350a35b49f5a8",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Todo ano o governo federal fixa uma meta para o resultado primário, a diferença entre o que arrecada e o que gasta sem contar juros. A regra fiscal de 2023 considera a meta cumprida se o resultado ficar acima de um piso de tolerância.",
+  "na_pratica": [
+   "A lei de diretrizes orçamentárias fica proibida de tirar do cálculo da meta despesas já executadas, exceto operações com precatórios, dívidas do governo reconhecidas pela Justiça.",
+   "O governo deixa de poder usar o resultado das estatais federais para cobrir falta na meta do orçamento fiscal e da seguridade social."
+  ],
+  "hoje": "A meta é dada como cumprida se o resultado apurado pelo Banco Central ficar acima do piso de tolerância, sem regra que proíba compensar metas entre o orçamento do governo e o das estatais.",
+  "segundo_o_autor": "Segundo a justificação, tirar despesas do cálculo da meta é um artifício que mascara as contas e ajudou a tirar a credibilidade da meta fiscal. O autor afirma que o Congresso aprovou essa proibição na regra fiscal de 2023, mas ela foi vetada, e agora o texto inclui a exceção dos precatórios pedida no veto. Ele cita proposta do Poder Executivo que tirava estatais, como a Petrobras, da meta.",
+  "depende_de": "",
+  "gerado_em": "2026-12-22T15:44:31Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

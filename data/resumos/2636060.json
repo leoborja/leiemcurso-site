@@ -1,0 +1,50 @@
+{
+ "id": 2636060,
+ "titulo": "Proíbe incluir dívidas prescritas em cadastros de crédito e no cálculo de score, salvo acordo com o consumidor",
+ "tldr": [
+  "Dívidas que não podem mais ser cobradas na Justiça não podem ir a cadastros como os de inadimplentes nem afetar o score; registros irregulares devem sair em 5 dias úteis e geram indenização.",
+  "Consumidores com dívidas antigas, credores, bancos, birôs de crédito, plataformas de negociação e órgãos que consultam registros de crédito.",
+  "Aguarda parecer do relator na Comissão de Defesa do Consumidor da Câmara; o prazo de emendas terminou em 02/12/2026 sem emendas."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:30:09Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2636060",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3154794",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 10.406, de 2002",
+  "Lei nº 13.709, de 2018",
+  "Lei nº 12.414, de 2011"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "1ced4500296c938d",
+ "hash_tramitacao": "e02c0b4d83941eaf",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Prescrição é o fim do prazo legal para o credor cobrar uma dívida na Justiça. Cadastros de proteção ao crédito são bancos de dados de empresas que reúnem informações sobre dívidas e pagamentos.",
+  "na_pratica": [
+   "Credores só podem registrar dívida prescrita com consentimento expresso do consumidor e com o aviso 'DÍVIDA PRESCRITA – NÃO PASSÍVEL DE COBRANÇA JUDICIAL'.",
+   "Os cadastros devem retirar o registro em até 5 dias úteis após o consumidor provar a prescrição, sem custo para ele.",
+   "Registro irregular dá direito a indenização por dano moral sem precisar provar prejuízo; cobranças ameaçadoras ou vexatórias de dívidas prescritas ficam proibidas."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a lei não esclarece se dívida prescrita pode continuar em plataformas de negociação, e tribunais decidem de formas opostas. O autor cita que o tema teve 1.771 decisões e 11 acórdãos no STJ até maio de 2024. Segundo ele, uma regra clara acaba a disputa e evita que o consumidor precise ir à Justiça para tirar o registro.",
+  "depende_de": "Entra em vigor na publicação; critérios de indenização e provas aceitas dependem de regulamento precedido de consulta pública de no mínimo trinta dias.",
+  "gerado_em": "2026-12-23T00:30:09Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

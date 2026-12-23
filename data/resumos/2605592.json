@@ -1,0 +1,48 @@
+{
+ "id": 2605592,
+ "titulo": "Muda a correção do FGTS para seguir a inflação oficial medida pelo IPCA",
+ "tldr": [
+  "O saldo do FGTS passa a ser corrigido pela variação integral do IPCA, índice oficial de inflação do IBGE, mais juros de 3% ao ano, no lugar do índice da poupança.",
+  "Trabalhadores com conta no FGTS e o próprio fundo.",
+  "Aguarda designação de relator na Comissão de Trabalho da Câmara. Em 10/11/2026 o PL 3784/2026 foi apensado a ele."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:38:53Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2605592",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3090137",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.036, de 1990",
+  "Lei nº 8.177, de 1991"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "e7851f6beff51159",
+ "hash_tramitacao": "d501a797458a4462",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O FGTS é uma conta em nome do trabalhador com carteira assinada, onde o empregador deposita todo mês 8% do salário. A Caixa credita a correção e os juros mensalmente.",
+  "na_pratica": [
+   "Trabalhadores passam a ter o saldo do FGTS corrigido pela inflação medida pelo IPCA, somada a juros de 3% ao ano.",
+   "Deixa de valer a regra que liga a correção do FGTS à taxa básica da poupança."
+  ],
+  "hoje": "O saldo do FGTS é corrigido pelos mesmos parâmetros da poupança, com juros de 3% ao ano, conforme a lei do fundo e uma lei de 1991.",
+  "segundo_o_autor": "Segundo a justificação, a correção ligada à poupança não acompanha a inflação. O autor afirma que a decisão do STF de 2024 garante só uma compensação até o IPCA, que depende do conselho do fundo e é calculada no fim do ano. Para ele, fixar o IPCA em lei dá previsibilidade e mantém os juros e a distribuição de lucros por fora.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T04:38:53Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "id": 2291319,
+ "titulo": "Permite que o relator decida sozinho se aceita denúncia criminal julgada direto nos tribunais",
+ "tldr": [
+  "Em processos criminais que começam nos tribunais, o relator passa a decidir sozinho se aceita a acusação, sem levar ao colegiado. Aceitar não cabe recurso; rejeitar cabe recurso ao tribunal.",
+  "Pessoas acusadas com direito a julgamento direto em tribunais, Ministério Público, autores de queixa, e tribunais superiores, de Justiça e regionais federais.",
+  "Aguarda parecer na Comissão de Constituição e Justiça da Câmara; em 13/05/2025 foi desapensado do PL 1723/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T01:18:25Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2291319",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2045576",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.038, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "7ec348a21541a216",
+ "hash_tramitacao": "5dc524b3b4efc118",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Algumas autoridades respondem a processos criminais direto nos tribunais, e não na primeira instância. Uma lei de 1990 define esse rito, em que o próprio tribunal decide se aceita a acusação antes de abrir o processo.",
+  "na_pratica": [
+   "O relator passa a decidir sozinho, com fundamentação, se aceita ou rejeita a denúncia ou queixa.",
+   "O acusado não pode recorrer da decisão que aceita a acusação; a acusação pode recorrer ao tribunal se ela for rejeitada.",
+   "Depois de aceita a acusação, o processo segue o rito comum do Código de Processo Penal, com etapas delegáveis a juízes locais.",
+   "As regras passam a valer também para os tribunais de Justiça dos estados e os tribunais regionais federais."
+  ],
+  "hoje": "Hoje o acusado tem 15 dias para responder, e o relator leva o caso ao tribunal, que decide em sessão com 15 minutos de fala para acusação e defesa.",
+  "segundo_o_autor": "Segundo a justificação, o objetivo é acelerar os processos criminais que começam nos tribunais. O autor afirma que, nessa fase, a dúvida favorece a continuidade do processo, o que justifica não permitir recurso contra a aceitação da denúncia. Ele diz ainda que revoga uma lei de 1993 porque o conteúdo dela passa a constar da lei alterada.",
+  "depende_de": "Entra em vigor 30 dias após a publicação.",
+  "gerado_em": "2026-12-23T01:18:25Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

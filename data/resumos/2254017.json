@@ -1,0 +1,45 @@
+{
+ "id": 2254017,
+ "titulo": "Obriga compartilhamento de dados hospitalares entre estabelecimentos de saúde e o poder público",
+ "tldr": [
+  "Estabelecimentos de saúde públicos e privados passam a ter dados como internações, leitos e diagnósticos extraídos automaticamente por um sistema do Ministério da Saúde e compartilhados com estados e municípios.",
+  "Estabelecimentos de saúde públicos e privados e secretarias estaduais e municipais de saúde.",
+  "Tramita em conjunto com outro projeto no Plenário da Câmara, em regime de urgência, com último andamento em 04/12/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T01:26:25Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2254017",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1898918",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "21c3aaf581a131b1",
+ "hash_tramitacao": "6ec95e3fb270f85f",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "",
+  "na_pratica": [
+   "Estabelecimentos de saúde públicos e privados passam a ter de permitir a extração automática de dados como prontuários, número de leitos e internações.",
+   "O Ministério da Saúde fica responsável por criar o sistema ou ferramenta que resgata esses dados.",
+   "Secretarias estaduais e municipais passam a receber as informações que lhes correspondem.",
+   "O repasse de valores do SUS pode passar a considerar a produtividade do estabelecimento, conforme os dados compartilhados."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, falta regulamentação para a obtenção de informações sobre o funcionamento do SUS, o que dificulta a gestão de pagamentos e o enfrentamento de crises como a pandemia. O autor afirma que compartilhar dados entre redes pública e privada facilita a tomada de decisão e mantém a privacidade do paciente.",
+  "depende_de": "O Ministério da Saúde pode editar normas complementares para a execução da lei, que entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-08T01:26:25Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

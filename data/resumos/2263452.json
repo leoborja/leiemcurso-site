@@ -1,0 +1,49 @@
+{
+ "id": 2263452,
+ "titulo": "Cria lista pública de pecuaristas com irregularidades ambientais ligadas a desmatamento",
+ "tldr": [
+  "Pecuaristas com cadastro ambiental pendente ou cancelado, área embargada por desmatamento, multa definitiva ou condenação por crime contra a flora teriam nome e CPF ou CNPJ divulgados em lista pública.",
+  "Pessoas e empresas da pecuária, compradores de gado e órgãos ambientais federais, estaduais e municipais.",
+  "Aguarda parecer na Comissão de Meio Ambiente; o prazo para emendas terminou em 10/09/2025 sem emendas. Antes, a Comissão de Agricultura aprovou parecer em 23/04/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T01:15:54Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2263452",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1932767",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 12.651, de 2012"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "b9c3ad29a8b676dd",
+ "hash_tramitacao": "3578d9b317073f03",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Cadastro Ambiental Rural é um registro público eletrônico, obrigatório para todos os imóveis rurais, com dados ambientais das propriedades. O órgão ambiental deve embargar a área quando encontra desmatamento ilegal.",
+  "na_pratica": [
+   "Pecuaristas entram na lista se tiverem Cadastro Ambiental Rural pendente ou cancelado, área embargada por desmatamento, multa definitiva por dano à vegetação ou condenação definitiva por crime contra a flora.",
+   "A lista é aberta ao público e mostra nome, CPF ou CNPJ, motivo, ano da fiscalização e data da decisão definitiva.",
+   "O nome fica 2 anos na lista ou até a irregularidade ser corrigida e o dano reparado; em caso de nova infração, fica mais 2 anos.",
+   "Quem estiver na lista pode consultar seus dados a qualquer momento e pedir correção imediata de informação errada."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, incêndios no Pantanal e desmatamento na Amazônia expõem o país a críticas no exterior, e investigações apontam fazendas de gado como origem de focos. O autor afirma que a lista permite a frigoríficos e compradores evitar fornecedores com infrações, inclusive os que vendem gado por meio de produtores regulares. Ele compara com a lista de empregadores flagrados com trabalho escravo.",
+  "depende_de": "Entra em vigor na data de publicação; o cadastro pode ser feito em cooperação com estados, Distrito Federal e municípios.",
+  "gerado_em": "2026-12-23T01:15:54Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

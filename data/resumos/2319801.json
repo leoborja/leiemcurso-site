@@ -1,0 +1,47 @@
+{
+ "id": 2319801,
+ "titulo": "Isenta da bandeira tarifária a conta de quem gera a própria energia solar ou eólica",
+ "tldr": [
+  "Consumidores que produzem energia solar ou eólica em casa ou na empresa deixam de pagar o acréscimo das bandeiras tarifárias sobre a energia consumida da rede.",
+  "Consumidores com micro ou minigeração de energia solar ou eólica e as distribuidoras de energia.",
+  "Aguarda votação na Comissão de Defesa do Consumidor da Câmara, com parecer favorável na forma de substitutivo; o prazo de emendas terminou em 02/12/2026 sem emendas."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:30:05Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2319801",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2158105",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 14.300, de 2022"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "74c64e004f399098",
+ "hash_tramitacao": "1fbeffdab092298f",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Bandeiras tarifárias são acréscimos na conta de luz definidos pela Aneel conforme o custo de gerar energia. Micro e minigeração é a energia produzida pelo próprio consumidor e ligada à rede.",
+  "na_pratica": [
+   "Consumidores-geradores com fonte solar ou eólica deixam de ter acréscimo de bandeira sobre a energia consumida e faturada.",
+   "Distribuidoras devem aplicar a exclusão no cálculo mensal que compara energia consumida e energia injetada na rede."
+  ],
+  "hoje": "Hoje as bandeiras incidem sobre a energia consumida e faturada, mas não sobre a energia excedente que o consumidor injetou na rede e foi compensada.",
+  "segundo_o_autor": "Segundo a justificação, as bandeiras sobem na seca, quando é preciso usar termelétricas mais caras. O autor afirma que geração solar e eólica não depende de chuva e é paga pelo próprio consumidor. Por isso, segundo ele, cobrar bandeira desses consumidores não faz sentido.",
+  "depende_de": "O texto entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-23T00:30:05Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

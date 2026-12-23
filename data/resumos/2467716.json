@@ -1,0 +1,51 @@
+{
+ "id": 2467716,
+ "titulo": "Cria regras para emissão de stablecoins, criptomoedas atreladas a uma moeda ou a outro ativo",
+ "tldr": [
+  "Emissoras de stablecoins passam a ter de manter reserva integral do valor emitido, divulgar relatórios mensais e passar por auditoria trimestral. Emitir stablecoin em moeda estrangeira passa a exigir autorização do Banco Central.",
+  "Empresas que emitem stablecoins e pessoas que usam essas moedas digitais.",
+  "Aprovado na Comissão de Ciência, Tecnologia e Inovação em 17/12/2025. Na CDE, aguarda parecer; em 17/06/2026 a comissão aprovou pedido de audiência pública."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T06:51:04Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2467716",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2818029",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Decreto-Lei nº 2.848, de 1940",
+  "Lei nº 14.478, de 2022",
+  "Lei nº 7.492, de 1986"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "d2dfe300a88af46d",
+ "hash_tramitacao": "65288d1e764fa517",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Stablecoin é um ativo virtual, tipo de criptomoeda, feito para manter valor estável ligado a uma moeda, como o dólar, ou a outros ativos. Ativos virtuais já são tratados em lei de 2022, que exige autorização federal para as empresas do setor.",
+  "na_pratica": [
+   "Emissoras passam a ter de guardar reservas separadas que cubram todo o valor emitido, sem usar derivativos como lastro, sob pena do crime de fraude com ativos virtuais (4 a 8 anos de reclusão).",
+   "Emissoras devem publicar todo mês o valor, a composição e o local das reservas e os rendimentos obtidos com elas, com checagem trimestral por auditor registrado na CVM.",
+   "Quem emitir stablecoin em moeda estrangeira sem autorização do Banco Central responde como no crime de câmbio ilegal para evasão de divisas (2 a 6 anos).",
+   "Emissoras devem monitorar operações suspeitas de lavagem de dinheiro, avisar o Coaf e guardar registros por pelo menos cinco anos."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a falta de regra específica no Brasil gera insegurança jurídica e desconfiança de investidores e prejudica as relações de consumo. O autor afirma que um marco legal dá mais confiança ao mercado e ajuda a prevenir lavagem de dinheiro. Ele cita como referência regras já adotadas na Europa e nos Estados Unidos.",
+  "depende_de": "Entra em vigor na publicação; as autoridades que regulam stablecoins podem editar normas complementares.",
+  "gerado_em": "2026-12-22T06:51:03Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

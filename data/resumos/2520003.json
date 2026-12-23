@@ -1,0 +1,49 @@
+{
+ "id": 2520003,
+ "titulo": "Cria regras para o desenvolvimento e o uso de inteligência artificial no Brasil",
+ "tldr": [
+  "Sistemas de inteligência artificial passam a seguir regras de transparência, com aviso em conteúdo artificial realista, auditoria dos de alto risco, novos crimes e fiscalização pela Autoridade Nacional de Proteção de Dados.",
+  "Empresas e órgãos públicos que desenvolvem ou usam inteligência artificial no Brasil, plataformas digitais e pessoas afetadas por esses sistemas.",
+  "Aprovado com mudanças na Comissão de Comunicação em 18/03/2026. Na Comissão de Ciência, Tecnologia e Inovação, o relator devolveu sem parecer em 16/11/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:38:53Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2520003",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2924713",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 13.709, de 2018"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "5042097d67eb9e3e",
+ "hash_tramitacao": "ab123067b337709c",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Autoridade Nacional de Proteção de Dados (ANPD) é o órgão federal que fiscaliza a Lei Geral de Proteção de Dados. O projeto dá a ela também o papel de reguladora da inteligência artificial.",
+  "na_pratica": [
+   "Conteúdos realistas gerados por IA, como deepfakes, devem trazer aviso claro e permanente de que são artificiais, além de marcas técnicas que permitam rastreá-los.",
+   "Sistemas de alto risco, como os usados em crédito, emprego, educação e Justiça, passam por avaliação de impacto e auditorias periódicas, com resumo público.",
+   "Pessoas afetadas ganham direito a explicação sobre decisões automatizadas, revisão humana nas de alto risco e consentimento para uso de seus dados.",
+   "O texto cria crimes como usar IA para se passar por outra pessoa ou para manipular eleições e processos judiciais."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a inteligência artificial traz riscos como desinformação, deepfakes, manipulação e discriminação feita por algoritmos. O autor afirma que o projeto adota regras conforme o nível de risco, centradas em direitos e transparência, sem deixar de incentivar a inovação. Ele compara a proposta com a lei de inteligência artificial da União Europeia.",
+  "depende_de": "Vigora 365 dias após publicada; a ANPD tem 180 dias para regular os sistemas de alto risco, e as empresas têm 12 meses depois disso para se adaptar.",
+  "gerado_em": "2026-12-22T04:38:53Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

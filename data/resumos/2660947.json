@@ -1,0 +1,45 @@
+{
+ "id": 2660947,
+ "titulo": "Define quem pode usar aviões da FAB e obriga a divulgar passageiros e custo de cada voo",
+ "tldr": [
+  "Só autoridades listadas poderiam pedir voos, e apenas por serviço, segurança ou emergência médica. Voos para casa, lazer ou campanha ficam proibidos ou têm de ser pagos.",
+  "Vice-presidente, presidentes do Senado, da Câmara e do STF, ministros, comandantes militares, outras autoridades e o Comando da Aeronáutica.",
+  "Apresentado em 01/12/2026, aguarda despacho do presidente da Câmara para ser enviado às comissões."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T01:25:38Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660947",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3207943",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "c71dc3286c1b21c1",
+ "hash_tramitacao": "edef703c41d471a9",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Os aviões do Comando da Aeronáutica (FAB) transportam autoridades. Segundo o autor, hoje o tema é regulado só por decreto do Poder Executivo, que permite ao ministro da Defesa estender o uso a outras autoridades.",
+  "na_pratica": [
+   "Autoridades fora da lista só voam com autorização do ministro da Defesa, por risco concreto atestado, com validade de até 90 dias.",
+   "Quem voar para casa por segurança deve pagar o valor de uma passagem comercial em classe econômica por trecho.",
+   "A Aeronáutica deve publicar, em até 5 dias úteis, nome dos passageiros, motivo, trajeto e custo de cada voo; por segurança, em até 30 dias.",
+   "Quem usar o avião de forma irregular devolve o custo integral do voo, e quem autorizou responde junto."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o decreto atual deixa o ministro da Defesa liberar voos a outras autoridades sem critério nem transparência. O autor cita reportagem segundo a qual 355 viagens foram registradas apenas como \"à disposição do Ministério da Defesa\". Ele afirma que o texto mantém voos por segurança, mas com avaliação de risco, prazo e pagamento quando o destino for a residência.",
+  "depende_de": "Entra em vigor na publicação; autorizações dadas a autoridades fora da lista perdem efeito em 30 dias, salvo se renovadas pelas novas regras.",
+  "gerado_em": "2026-12-15T01:25:38Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

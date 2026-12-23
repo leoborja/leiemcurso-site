@@ -1,0 +1,50 @@
+{
+ "id": 2374533,
+ "titulo": "Muda as regras para quitar dívidas com a União entregando imóveis no lugar de dinheiro",
+ "tldr": [
+  "O ICMBio passa a avaliar imóveis rurais em áreas de preservação, fixa um teto anual de R$ 10.000.000.000,00 para essas quitações e permite usar imóvel de outra pessoa, com a concordância dela.",
+  "Devedores de tributos federais inscritos em dívida ativa, donos de imóveis, Incra, ICMBio e bancos públicos.",
+  "Tramita junto com o PL 2156/2019 e será votado no Plenário da Câmara. O último andamento foi a publicação, em 09/08/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:49:54Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374533",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2303023",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.259, de 2016",
+  "Lei nº 13.313, de 2016"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "d7b6ae5b71fbbe22",
+ "hash_tramitacao": "6d647de0cf2fdd9f",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Dívida ativa da União é o cadastro de tributos federais não pagos e já cobrados oficialmente. A lei permite quitar essa dívida entregando imóveis, se a União aceitar, desde que eles cubram a dívida inteira.",
+  "na_pratica": [
+   "Bancos públicos fazem o laudo de avaliação de imóveis urbanos; o Incra avalia imóveis rurais para reforma agrária; o ICMBio, os rurais em áreas de preservação.",
+   "A União só pode aceitar, por ano, até R$ 10.000.000.000,00 em imóveis, valor reservado no orçamento do ano seguinte.",
+   "Para imóveis já desapropriados pelo Incra ou ICMBio, basta conferir se o valor cabe nesse limite anual.",
+   "Devedores podem oferecer imóvel em nome de outra pessoa, se ela aceitar a penhora até a transferência para a União."
+  ],
+  "hoje": "A lei permite quitar a dívida com imóveis livres de ônus, avaliados conforme ato do Ministério da Fazenda, e o imóvel deve cobrir a dívida inteira, com diferença paga em dinheiro.",
+  "segundo_o_autor": "Segundo a justificação, essa forma de pagamento existe desde 2016, mas quase não funciona porque uma portaria de 2018 da Procuradoria da Fazenda criou regras restritivas. O autor afirma que há imóveis rurais desapropriados para áreas de proteção ambiental nunca indenizados. Segundo ele, incluir o ICMBio, reservar um valor anual no orçamento e aceitar imóveis de terceiros fazem o sistema funcionar.",
+  "depende_de": "Entra em vigor na publicação; o limite anual deve ser incluído no orçamento da União do ano seguinte.",
+  "gerado_em": "2026-12-22T15:49:54Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

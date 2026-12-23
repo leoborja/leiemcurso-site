@@ -1,0 +1,49 @@
+{
+ "id": 2423655,
+ "titulo": "Define como serão julgadas as disputas administrativas sobre os novos impostos IBS e CBS",
+ "tldr": [
+  "Disputas sobre o IBS vão para um Conselho Tributário do IBS e as da CBS para a Receita Federal e o CARF, com processos só eletrônicos, regras iguais e uma câmara para unificar interpretações.",
+  "Contribuintes do IBS e da CBS, a Receita Federal, o CARF, o Comitê Gestor do IBS e as administrações tributárias de estados e municípios.",
+  "Aguarda novo relator na Comissão de Finanças e Tributação da Câmara desde 05/09/2024, quando o relator anterior deixou a comissão sem dar parecer."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:14:59Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2423655",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2400727",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "21e3e557d690447d",
+ "hash_tramitacao": "4b870ef47ed4f073",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A reforma tributária criou o IBS, imposto de estados e municípios administrado por um Comitê Gestor, e a CBS, contribuição federal. A Constituição manda os dois seguirem as mesmas regras e dá ao Comitê Gestor a função de julgar as disputas administrativas do IBS.",
+  "na_pratica": [
+   "O Conselho Tributário do IBS julga as contestações de contribuintes sobre o IBS; as da CBS ficam com as delegacias de julgamento da Receita e o CARF.",
+   "Os processos dos dois tributos passam a tramitar só por sistema eletrônico, com prazos contados em dias úteis.",
+   "Uma Câmara Técnica de Uniformização, com 12 membros, decide quando houver interpretações diferentes entre IBS e CBS.",
+   "Documento aceito como prova em um dos tributos vale como prova a favor do contribuinte no outro."
+  ],
+  "hoje": "A Constituição já diz que estados e municípios decidem as disputas do IBS por meio do Comitê Gestor, nos termos de lei complementar.",
+  "segundo_o_autor": "Segundo a justificação, a reforma tributária criou dois tributos sobre o consumo que devem seguir as mesmas regras e ter as mesmas interpretações. O texto define quais órgãos julgam cada tributo e cria uma câmara para uniformizar entendimentos. O autor afirma que o processo só eletrônico agiliza os casos e facilita o acompanhamento pelos contribuintes.",
+  "depende_de": "Passa a produzir efeitos no primeiro dia do quarto mês após a publicação; os regimentos internos dos órgãos julgadores detalham o funcionamento.",
+  "gerado_em": "2026-12-22T15:14:59Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

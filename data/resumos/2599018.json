@@ -1,0 +1,45 @@
+{
+ "id": 2599018,
+ "titulo": "Cria sistema nacional que cruza dados para emitir alertas sobre crianças em risco extremo",
+ "tldr": [
+  "Dados de saúde, escolas, assistência social, Conselhos Tutelares, Justiça e polícia passam a ser integrados para gerar alertas automáticos. O Conselho Tutelar deve responder a cada alerta em até 48 horas.",
+  "Crianças e adolescentes em situação de risco, Conselhos Tutelares, redes de saúde, ensino e assistência social, Ministério Público, Judiciário, estados e municípios.",
+  "Tramita junto com o PL 3908/2025 na Comissão de Educação da Câmara, onde foi recebida em 16/03/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T06:27:09Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2599018",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3071663",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "c9b31876940620cb",
+ "hash_tramitacao": "f50ca7dd02d5adfd",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Os Conselhos Tutelares são órgãos municipais que recebem denúncias e aplicam medidas para proteger crianças e adolescentes. O sistema proposto seria coordenado pelo Ministério dos Direitos Humanos e da Cidadania, com cooperação de estados e municípios.",
+  "na_pratica": [
+   "O sistema emite alertas em casos como faltas escolares repetidas, internações recorrentes, denúncias anteriores ou falta de vacinação que indique abandono.",
+   "Conselhos Tutelares passam a ter de responder a cada alerta automático em no máximo 48 horas.",
+   "Os órgãos participantes devem alimentar o sistema, produzir relatórios e informar as medidas de proteção adotadas.",
+   "Só agentes públicos autorizados acessam os dados, sob pena de responsabilização civil, administrativa e penal."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, casos graves de violência contra crianças se repetem porque escolas, saúde, assistência social e Conselhos Tutelares não trocam informações. O autor afirma que o cruzamento automático faria faltas e internações gerarem sinais imediatos, antes que a violência aconteça. Ele cita que 45% das crianças vítimas de violência grave possuíam faltas escolares repetidas sem notificação efetiva.",
+  "depende_de": "O Poder Executivo deve regulamentar em 180 dias; a União financia a estrutura por um programa federal, com repasses por convênios e transferências a estados e municípios.",
+  "gerado_em": "2026-12-22T06:27:09Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

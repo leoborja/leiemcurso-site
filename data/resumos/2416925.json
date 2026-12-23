@@ -1,0 +1,49 @@
+{
+ "id": 2416925,
+ "titulo": "Muda o cálculo dos royalties do petróleo para usar preços de venda reais de mercado",
+ "tldr": [
+  "Royalties e participação especial passariam a ser calculados com base nos preços efetivamente praticados em vendas normais, ou em regras de preço de transferência quando a venda for entre empresas do mesmo grupo.",
+  "Petroleiras com concessões, União, estados e municípios que recebem royalties, e a Agência Nacional do Petróleo.",
+  "Pronto para votação na Comissão de Minas e Energia, mas foi retirado de pauta em 25/02/2026. Há pedido para declará-lo prejudicado pela aprovação do projeto de conversão da MP 1.304/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T07:08:13Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2416925",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2384212",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.478, de 1997",
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "aab9b1102ec7261a",
+ "hash_tramitacao": "5c30bcdf5c2e0c7f",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Royalties são pagamentos mensais que as petroleiras fazem ao poder público pela produção de petróleo e gás, em geral dez por cento da produção. A participação especial é outro pagamento, cobrado sobre a receita da produção. O valor é repartido entre União, estados e municípios.",
+  "na_pratica": [
+   "A receita da produção de cada campo passa a ser o valor de toda a produção fiscalizada, sem exclusões, pelos preços de venda em condições normais de mercado.",
+   "Nas vendas entre empresas ligadas, vale o preço calculado pelas regras federais de preço de transferência.",
+   "O decreto presidencial que fixa o cálculo dos royalties deve seguir esses mesmos critérios."
+  ],
+  "hoje": "A lei diz que um decreto define o cálculo dos royalties com base nos preços de mercado, nas especificações do produto e na localização do campo, sem detalhar como medir esses preços.",
+  "segundo_o_autor": "Segundo a justificação, a lei não define \"preço de mercado\" nem \"receita bruta da produção\", e a ANP usa uma fórmula baseada na cotação do petróleo Brent. O autor afirma que esse método gera valores abaixo dos preços de venda das petroleiras. Ele propõe usar a média dos preços de venda praticados e, sem comprovantes, as regras de preço de transferência.",
+  "depende_de": "Entra em vigor na publicação; os critérios de cálculo dos royalties continuam definidos por decreto do Presidente da República.",
+  "gerado_em": "2026-12-22T07:08:12Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

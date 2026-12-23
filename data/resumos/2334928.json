@@ -1,0 +1,47 @@
+{
+ "id": 2334928,
+ "titulo": "Permite a penhora de sites e domínios de internet para pagar dívidas na Justiça",
+ "tldr": [
+  "O Código de Processo Civil passa a listar sites, domínios de internet e outros bens ligados ao comércio eletrônico entre os bens que a Justiça pode tomar para pagar dívidas. Eles ficam no penúltimo lugar da ordem de preferência.",
+  "Pessoas e empresas com dívidas cobradas na Justiça, em especial as que vendem pela internet, e seus credores.",
+  "Aprovado na Comissão de Constituição e Justiça em 26/09/2023. Um recurso pede que o Plenário da Câmara vote o texto, e o prazo para recursos terminou em 24/10/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:22:47Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2334928",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2206036",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.105"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "ef7aa7a3fa64ee2d",
+ "hash_tramitacao": "116ca29811c50b80",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Penhora é quando a Justiça bloqueia bens de um devedor para pagar uma dívida. O Código de Processo Civil define uma ordem de preferência: primeiro dinheiro, depois títulos, veículos, imóveis e outros bens.",
+  "na_pratica": [
+   "Credores passam a poder pedir à Justiça a penhora de sites, domínios e outros bens ligados ao comércio eletrônico.",
+   "Esses bens ficam logo antes de \"outros direitos\", último item da ordem de preferência da penhora."
+  ],
+  "hoje": "A lista de bens penhoráveis começa por dinheiro e termina em \"outros direitos\", sem citar sites nem domínios. O dinheiro tem prioridade, e o juiz pode mudar a ordem dos demais bens.",
+  "segundo_o_autor": "Segundo a justificação, os tribunais já aceitam penhorar sites, e a lei deve deixar isso claro. O autor compara esses bens aos direitos sobre uma marca, que já podem ser penhorados. Ele afirma que, mesmo sem quitar a dívida, a penhora do site pode levar o devedor a pagar ou negociar.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-23T00:22:47Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

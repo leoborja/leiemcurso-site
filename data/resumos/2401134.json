@@ -1,0 +1,48 @@
+{
+ "id": 2401134,
+ "titulo": "Reduz a base de cálculo do imposto de renda de clínicas médicas com sócios de diferentes especialidades",
+ "tldr": [
+  "Clínicas médicas com sócios de áreas diferentes da medicina, que sigam as normas da Anvisa, deixam de ter o lucro presumido em 32% da receita para o Imposto de Renda, mesmo organizadas como sociedade simples.",
+  "Clínicas médicas com sócios de diferentes especialidades, inclusive sociedades simples, e a Receita Federal.",
+  "Tramita junto com o PL 2168/2023, que chegou à Comissão de Finanças e Tributação da Câmara em 08/05/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T07:11:17Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2401134",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2354795",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.249, de 1995"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "765e92347e14f6c4",
+ "hash_tramitacao": "4e3b835672787252",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Empresas no lucro presumido pagam Imposto de Renda sobre um percentual fixo da receita, considerado como lucro. Esse percentual é de 8% em regra e de 32% para serviços em geral.",
+  "na_pratica": [
+   "Clínicas médicas com sócios de especialidades diferentes passam a ter o lucro presumido calculado como em hospitais, fora da faixa de 32%.",
+   "A regra vale também para clínicas organizadas como sociedade simples, desde que sigam as normas da Anvisa.",
+   "Laboratórios e serviços de diagnóstico por imagem também passam a ter o benefício quando organizados como sociedade simples."
+  ],
+  "hoje": "Só serviços hospitalares, de diagnóstico e de análises clínicas organizados como sociedade empresária e que seguem a Anvisa escapam do percentual de 32%; os demais serviços em geral pagam sobre 32%.",
+  "segundo_o_autor": "Segundo a justificação, a Câmara Superior de Recursos Fiscais decidiu por unanimidade que clínicas médicas regulares não se sujeitam aos 32%. O autor afirma que o que caracteriza a clínica como empresa é reunir médicos de áreas diferentes em atendimento conjunto. Segundo ele, por ser interpretação da própria administração, não há perda de arrecadação, e a mudança evita autuações indevidas.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T07:11:17Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

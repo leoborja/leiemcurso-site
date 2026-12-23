@@ -1,0 +1,48 @@
+{
+ "id": 1515753,
+ "titulo": "Muda o cálculo do benefício do INSS para quem contribui por dois trabalhos ao mesmo tempo",
+ "tldr": [
+  "A soma das contribuições de atividades simultâneas continua como regra. Na aposentadoria especial, as atividades que não cumprem os requisitos passam a entrar no cálculo só de forma proporcional.",
+  "Segurados do INSS que contribuem por mais de uma atividade ao mesmo tempo, como quem tem dois empregos.",
+  "Aguarda parecer na Comissão de Previdência, Assistência Social, Infância, Adolescência e Família da Câmara; prazo de emendas encerrado em 20/05/2026 sem emendas. Tramita com outro projeto."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:56:57Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=1515753",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1352678",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.213, de 1991"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "50f93726a0e3e4df",
+ "hash_tramitacao": "6fa5c3e506978ea0",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O salário de benefício é o valor-base usado pelo INSS para calcular aposentadorias e outros benefícios, a partir da média das contribuições do trabalhador.",
+  "na_pratica": [
+   "Segurados com atividades simultâneas continuam com as contribuições de todas elas somadas no cálculo do benefício.",
+   "Na aposentadoria especial, as atividades que cumprem os requisitos contam inteiras, e as demais entram pela proporção entre os meses pagos e o tempo exigido para se aposentar nelas.",
+   "Quem contribuiu só por uma das atividades por causa do teto do INSS, ou teve contribuição reduzida pelo teto, continua fora dessa regra."
+  ],
+  "hoje": "A lei já manda somar as contribuições das atividades simultâneas para o cálculo, sem tratar separadamente da aposentadoria especial; essa regra não vale para quem contribuiu em uma só atividade por causa do teto.",
+  "segundo_o_autor": "Segundo a justificação, a regra então em vigor só incorporava a segunda atividade por inteiro se ela tivesse durado todo o tempo de carência; caso contrário, entrava só uma parte. O autor cita que uma segurada com segundo emprego por 10 anos teria somado só 1/3 da média desse vínculo. Ele afirma que a regra deixou de fazer sentido quando o cálculo passou a usar a média de quase todo o período contribuído, e que ela atinge professores, médicos, enfermeiros e dentistas.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-23T00:56:57Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

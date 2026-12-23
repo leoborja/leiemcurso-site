@@ -1,0 +1,50 @@
+{
+ "id": 2238559,
+ "titulo": "Define regras para a tabela de pagamentos do SUS e torna crime atrasar repasse a prestadores de saúde",
+ "tldr": [
+  "A tabela que fixa quanto o SUS paga por procedimentos passa a ter valores mínimos e máximos e correção anual pelo IPCA. Gestores terão até o 5º dia útil para pagar prestadores após o repasse federal.",
+  "Hospitais e prestadores públicos e privados que atendem pelo SUS, gestores de saúde, prefeitos, governadores e o Ministério da Saúde.",
+  "Aguarda novo relator na Comissão de Constituição e Justiça da Câmara desde 10/02/2026. Tem prioridade e será votada no Plenário."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T01:11:20Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2238559",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1864112",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 8.080, de 1990",
+  "Lei nº 1.079, de 1950"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "e4328d8ee18a10d5",
+ "hash_tramitacao": "fc01432fe24b517a",
+ "tentativa": 4,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Tabela de Procedimentos do SUS lista quanto o governo federal paga por consultas, exames e cirurgias de média e alta complexidade feitas por hospitais e clínicas, inclusive privados, que atendem pelo SUS.",
+  "na_pratica": [
+   "O Ministério da Saúde deve atualizar a tabela todo ano pelo IPCA e revisá-la com entidades de prestadores e profissionais.",
+   "Estados e municípios podem complementar os valores com recursos próprios, sem usar dinheiro federal nem discriminar pacientes de outras cidades.",
+   "Se o pagamento a prestadores não sair até o 5º dia útil após o repasse federal, o Ministério da Saúde suspende incentivos ao estado ou município.",
+   "Governadores e prefeitos que não pagarem nesse prazo cometem crime de responsabilidade, salvo situação excepcional justificada."
+  ],
+  "hoje": "A lei do SUS prevê, como princípio, a divulgação de informações sobre os serviços de saúde, mas não detalha transparência de filas.",
+  "segundo_o_autor": "Segundo a justificação, os valores federais da tabela estão abaixo do mercado e sem atualização, o que afasta profissionais do SUS. O autor cita estudos que apontam defasagem que pode chegar a mais de 90% em relação à inflação. O texto propõe correção anual, regras de complemento por estados e municípios e prazo para pagar prestadores.",
+  "depende_de": "Entra em vigor cento e oitenta dias após publicada; bônus e procedimentos prioritários dependem de regulamento, e um grupo de trabalho deve adaptar a tabela.",
+  "gerado_em": "2026-12-23T01:11:20Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

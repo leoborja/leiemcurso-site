@@ -1,0 +1,44 @@
+{
+ "id": 2327215,
+ "titulo": "Cria plataforma digital com informações sobre acesso a remédios de alto custo da rede pública",
+ "tldr": [
+  "Cria a Plataforma CURA, que deve divulgar direitos, mostrar o estoque das farmácias públicas para achar o remédio mais perto e cadastrar quem precisa desses medicamentos.",
+  "Pessoas que dependem de medicamentos de alto custo da rede pública e o Poder Executivo, que vai regulamentar a plataforma.",
+  "Aprovado nas comissões da Câmara, com redação final de 16/09/2025. Enviado ao Senado em 15/10/2025, onde aguarda análise."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:09:33Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2327215",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2185106",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "a393ccc3b757ba32",
+ "hash_tramitacao": "a040fada4cb5bcb4",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Medicamentos de alto custo são remédios caros distribuídos de graça pela rede pública de saúde a quem tem direito a eles.",
+  "na_pratica": [
+   "A plataforma deve divulgar os direitos de quem precisa de remédios de alto custo.",
+   "O cidadão poderá consultar o estoque das farmácias públicas e achar o local mais próximo com o remédio.",
+   "Quem usa esses remédios poderá se cadastrar, e os dados servirão para planejar ações de saúde."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, uma plataforma na internet facilitaria a vida de quem depende de remédios fornecidos pelo governo. O autor afirma que ela poderia cruzar dados com a Farmácia Popular, reduzir burocracia e ajudar no abastecimento. Ele cita pesquisa em que 33,2% dos entrevistados conseguiram ao menos um remédio no SUS.",
+  "depende_de": "Depende de regulamentação pelo Poder Executivo; os gastos saem do orçamento já existente, reforçado se for preciso.",
+  "gerado_em": "2026-12-23T00:09:33Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

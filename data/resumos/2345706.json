@@ -1,0 +1,43 @@
+{
+ "id": 2345706,
+ "titulo": "Permite incluir pais, avós e bisavós como dependentes no Imposto de Renda mesmo se tiverem renda",
+ "tldr": [
+  "Quem declara Imposto de Renda pode incluir pais, avós ou bisavós como dependentes independentemente de quanto eles ganham.",
+  "Pessoas que declaram Imposto de Renda e seus pais, avós ou bisavós.",
+  "Aguarda a escolha de relator na Comissão de Finanças e Tributação da Câmara, onde chegou em 15/03/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T16:05:17Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2345706",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2230958",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "6aab279453a06fe1",
+ "hash_tramitacao": "b8b35ed6c062ea2a",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "No Imposto de Renda, incluir um dependente permite descontar despesas com essa pessoa da renda sobre a qual o imposto é calculado.",
+  "na_pratica": [
+   "Os contribuintes podem declarar pais, avós ou bisavós como dependentes mesmo que eles recebam aposentadoria ou outra renda.",
+   "Deixa de valer o limite de renda que hoje impede incluir esses parentes como dependentes."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, hoje os pais e avós só podem ser dependentes se ganharem até o limite de isenção, o que também dificulta incluí-los no plano de saúde dos filhos. A autora afirma que essa exigência não vale para cônjuges e filhos, cuja renda é somada na declaração. Ela defende a mesma regra para os ascendentes.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-22T16:05:17Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

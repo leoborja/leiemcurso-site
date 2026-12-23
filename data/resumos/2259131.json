@@ -1,0 +1,49 @@
+{
+ "id": 2259131,
+ "titulo": "Permite descontar do Imposto de Renda, sem o limite de 12%, contribuições extras a fundos de pensão",
+ "tldr": [
+  "As contribuições extras pagas a fundos de pensão para cobrir rombos e outras despesas deixam de entrar no limite de desconto do Imposto de Renda, que hoje é de 12% da renda tributável.",
+  "Participantes e aposentados de planos de previdência complementar que pagam contribuições extraordinárias.",
+  "Aguarda parecer na Comissão de Finanças e Tributação da Câmara; o prazo de emendas terminou em 18/12/2023 sem emendas. O PL 4690/2023 foi juntado a ele."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:37:10Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2259131",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1918327",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.532, de 1997",
+  "Lei nº 9.250, de 1995",
+  "Lei Complementar nº 109, de 2001"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "e4f381d1ca23099f",
+ "hash_tramitacao": "b42962f990e252ce",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Fundos de pensão são planos de aposentadoria complementar pagos por trabalhadores e empresas. Além da contribuição normal, a lei prevê contribuições extraordinárias, cobradas para cobrir déficits do plano e outros custos.",
+  "na_pratica": [
+   "Quem paga contribuição extraordinária a fundo de pensão pode descontá-la do Imposto de Renda mesmo que passe de 12% dos rendimentos tributáveis.",
+   "A regra se soma à que já livra desse limite as contribuições de servidores públicos, até a alíquota paga pelo ente público patrocinador."
+  ],
+  "hoje": "O desconto de contribuições a previdência privada no Imposto de Renda é limitado a 12% dos rendimentos tributáveis. Só a contribuição de servidores, até a alíquota do ente público, fica fora desse limite.",
+  "segundo_o_autor": "Segundo a justificação, com o aumento da expectativa de vida e a queda dos juros, muitos planos passaram a cobrar contribuições extras, que estouram o limite de 12%. O autor afirma que isso gera bitributação, porque o benefício é tributado integralmente quando pago. Ele diz que o projeto não gera perda de arrecadação, já que o imposto é cobrado depois, e compara com a regra já aplicada a servidores públicos.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T15:37:10Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

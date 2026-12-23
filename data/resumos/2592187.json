@@ -1,0 +1,45 @@
+{
+ "id": 2592187,
+ "titulo": "Obriga bancos a cancelar chave Pix de celular que mudou de dono e cria regras contra golpes",
+ "tldr": [
+  "Operadoras avisam os bancos quando a linha muda de dono, e o banco cancela a chave Pix ligada ao número. Números cancelados só podem ir para outra pessoa após 18 meses.",
+  "Usuários de celular e Pix, operadoras de telefonia, bancos e instituições de pagamento.",
+  "Está na Comissão de Comunicação da Câmara, aguardando novo relator: a relatora devolveu o projeto sem parecer em 13/08/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T05:24:25Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2592187",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3059122",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "4528750aa587eda2",
+ "hash_tramitacao": "a77e924f4a58324d",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Pix é o sistema de pagamento instantâneo do Banco Central, e o número de celular pode servir de chave para receber dinheiro. A Anatel regula as operadoras de telefonia.",
+  "na_pratica": [
+   "Bancos devem cancelar em até 1 dia útil a chave Pix de número cuja troca de dono foi comunicada.",
+   "O novo dono só cadastra o número como chave Pix após 7 dias corridos e verificação de identidade reforçada.",
+   "Na troca de dono, o número fica bloqueado por 48 horas para códigos de acesso de serviços digitais sensíveis, como apps de banco.",
+   "Empresas que descumprirem sofrem as penalidades do Código de Defesa do Consumidor e da Anatel e do Banco Central."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o celular virou a principal identidade digital, e números trocados de dono continuam ligados a chaves Pix e códigos de acesso. O autor afirma que operadoras não avisam bancos, o que facilita golpes. Ele cita dado do Banco Central de 4,7 milhões de fraudes envolvendo Pix em 2024.",
+  "depende_de": "Anatel e Banco Central regulamentam em até 180 dias; a lei vale 180 dias após publicada.",
+  "gerado_em": "2026-12-22T05:24:25Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "id": 2601263,
+ "titulo": "Exige registro prévio no TSE de pesquisas eleitorais divulgadas por qualquer meio, inclusive redes sociais",
+ "tldr": [
+  "Pesquisas de voto ou de avaliação de autoridades só poderão ser divulgadas após registro no TSE com metodologia, financiadores e responsável técnico. Plataformas digitais terão de cumprir ordens de retirada.",
+  "Institutos de pesquisa, inclusive estrangeiros, quem divulga pesquisas, redes sociais e plataformas digitais e o Tribunal Superior Eleitoral.",
+  "Tramita junto com outro projeto (apensado), com prioridade, na Comissão de Constituição e Justiça e de Cidadania da Câmara desde 18/03/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T06:05:36Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2601263",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3079478",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.504, de 1997",
+  "Lei nº 12.965, de 2014"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "7c7f5a6ebcbba069",
+ "hash_tramitacao": "b3dfe76d5706e6a9",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Lei das Eleições já obriga quem faz pesquisa eleitoral para divulgação a registrar dados na Justiça Eleitoral antes; o Tribunal Superior Eleitoral (TSE) organiza as eleições.",
+  "na_pratica": [
+   "Quem divulga pesquisa deve registrá-la antes no TSE com questionário, amostra, método, pesos, financiadores e responsável técnico.",
+   "Pesquisas sem amostra probabilística devem avisar suas limitações e não podem usar o termo margem de erro.",
+   "Quem descumprir pode receber advertência, multa, ordem de retirada e bloqueio temporário do conteúdo nas plataformas.",
+   "Plataformas digitais devem cumprir ordens do TSE no prazo fixado, de 24 a 48 horas em casos de risco imediato à eleição."
+  ],
+  "hoje": "Pesquisas eleitorais devem ser registradas na Justiça Eleitoral até cinco dias antes da divulgação, com contratante, custos, metodologia e questionário; divulgar sem registro dá multa de cinquenta mil a cem mil UFIR.",
+  "segundo_o_autor": "Segundo a justificação, casos recentes de levantamentos divulgados sem dados de amostra e sem responsável técnico criam risco de desinformação, sobretudo nas redes sociais. O autor afirma que o texto uniformiza regras para pesquisas digitais e cria meios de responsabilização sem restringir a liberdade de expressão. Ele diz que a proposta protege a pesquisa acadêmica com regime próprio.",
+  "depende_de": "O TSE tem 90 dias para regulamentar e criar o sistema de registro; institutos e plataformas têm 180 dias para se adaptar, com sanções aplicadas de forma gradual por 12 meses.",
+  "gerado_em": "2026-12-22T06:05:36Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

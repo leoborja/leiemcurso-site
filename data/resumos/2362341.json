@@ -1,0 +1,49 @@
+{
+ "id": 2362341,
+ "titulo": "Obriga o rastreamento digital de todas as operações de compra e venda de ouro no país",
+ "tldr": [
+  "O poder público deve criar um registro digital, que não pode ser alterado, com a origem e todas as vendas do ouro. Ele vira a única prova válida de regularidade, e o comprador deixa de ter boa-fé presumida.",
+  "Garimpeiros, mineradoras, compradores de ouro autorizados pelo Banco Central e órgãos que fiscalizam a mineração.",
+  "Tramita junto (apensado) a outro projeto e foi recebido pela Comissão de Finanças e Tributação da Câmara em 25/03/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T05:47:14Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2362341",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2273049",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 12.844, de 2013"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "5a4517c95f71880f",
+ "hash_tramitacao": "57b5ed27e0857423",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A venda de ouro de garimpo é controlada por lei federal: a regularidade da primeira compra se prova com nota fiscal e declaração de origem do vendedor, e o ouro só pode ser comprado por instituições autorizadas pelo Banco Central.",
+  "na_pratica": [
+   "O poder público deve criar um sistema digital com origem e transações de todo ouro produzido e vendido no país, com registros que não podem ser alterados.",
+   "A partir de 1º de janeiro de 2025, o registro nesse sistema passa a ser a única prova válida de regularidade de qualquer operação com ouro.",
+   "A nota fiscal deixa de bastar para provar a posse e o transporte regular do ouro após a primeira compra.",
+   "Sai da lei, já na publicação, o trecho que presumia a boa-fé de quem compra ouro com base nos documentos da compra."
+  ],
+  "hoje": "A posse e o transporte de ouro depois da primeira compra são provados com nota fiscal. A regularidade da primeira compra se prova com nota fiscal ou recibo e declaração de origem do vendedor.",
+  "segundo_o_autor": "Segundo a justificação, a extração ilegal de ouro afeta o meio ambiente e os povos indígenas, como na invasão de terras yanomamis. O autor afirma que um registro digital do tipo blockchain permite seguir o ouro da extração à venda final, sem adulteração. Ele diz que a presunção de boa-fé do comprador tem acobertado ouro ilegal e cita Indonésia e Suíça como países que adotaram esse rastreamento.",
+  "depende_de": "Depende de regulamento do Poder Executivo para definir o sistema; o texto fixa 1º de janeiro de 2025 como data em que ele se torna obrigatório.",
+  "gerado_em": "2026-12-22T05:47:14Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

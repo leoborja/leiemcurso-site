@@ -1,0 +1,47 @@
+{
+ "id": 2318217,
+ "titulo": "Cria o Sistema Nacional de Educação e regras de cooperação entre União, estados e municípios",
+ "tldr": [
+  "União, estados e municípios passam a planejar e pactuar juntos políticas de educação, com comissões de negociação, padrões mínimos de qualidade, avaliação coordenada e uma base nacional de dados.",
+  "União, estados, Distrito Federal, municípios, redes de ensino, profissionais da educação e estudantes.",
+  "Virou a Lei Complementar 220, de 31/10/2025, com vetos parciais. A Câmara aprovou o texto em 03/09/2025 e o devolveu ao Senado."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-14T23:35:52Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2318217",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2149911",
+ "inteiro_teor": "cortado",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/leis/lcp/Lcp220.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "b94c7234d59e74a4",
+ "hash_tramitacao": "4baace19468f6012",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Sistema Nacional de Educação organiza a colaboração entre os sistemas de ensino da União, dos estados e dos municípios. O Ministério da Educação coordena a comissão em que os três níveis de governo fazem acordos.",
+  "na_pratica": [
+   "A União deve criar a Comissão Intergestores Tripartite da Educação, onde governos pactuam políticas, e dar ajuda técnica e financeira com base no Custo Aluno Qualidade.",
+   "O Custo Aluno Qualidade passa a ser a referência de investimento por aluno da educação básica, a ser elevada aos poucos.",
+   "O Ministério da Educação organiza uma base nacional de dados educacionais, protegendo dados pessoais de alunos e professores.",
+   "Estados e municípios têm até 2 anos para adaptar suas leis e normas à lei complementar."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a divisão de tarefas na educação entre os governos e a pouca articulação entre eles mantêm desigualdades. O autor lembra que o Plano Nacional de Educação de 2014 mandava criar essa lei em dois anos, prazo vencido. Ele disse evitar novos conselhos e comissões; a lei publicada cria comissões de pactuação.",
+  "depende_de": "As comissões de pactuação devem ser criadas em até 90 dias; os governos têm até 2 anos para se adequar; a pactuação na educação indígena e quilombola depende de ato federal.",
+  "gerado_em": "2026-12-14T23:35:52Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

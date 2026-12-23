@@ -1,0 +1,49 @@
+{
+ "id": 2667102,
+ "titulo": "Manda cancelar ou revisar bloqueios judiciais de contas parados há mais de um ano sem andamento",
+ "tldr": [
+  "Bloqueios de dinheiro abaixo de 3 salários mínimos sem ação do credor por 1 ano passam a ser cancelados pelo juiz por conta própria. Nos bloqueios maiores, o credor é chamado a dizer em 30 dias se quer mantê-los.",
+  "Pessoas e empresas com dinheiro bloqueado em processos de cobrança, credores, juízes e bancos.",
+  "Apresentado na Câmara em 17/12/2026; aguarda envio às comissões."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T05:01:37Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667102",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3218819",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.105, de 2015"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "79cb7d9132e88a54",
+ "hash_tramitacao": "7a31976e5223bfa2",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Na cobrança judicial de dívidas, o juiz pode mandar os bancos bloquearem por sistema eletrônico o dinheiro do devedor, até o valor cobrado, para depois transferi-lo ao processo.",
+  "na_pratica": [
+   "Juízes devem cancelar sozinhos bloqueios abaixo de 3 salários mínimos não transferidos ao processo, se o credor ficar 1 ano sem agir.",
+   "O banco tem 24 horas para liberar o dinheiro, e a cobrança pode seguir por outros meios.",
+   "Nos demais bloqueios parados há mais de 1 ano, o credor tem 30 dias para se manifestar; se não o fizer, o bloqueio cai; se responder, o juiz decide.",
+   "Cobranças de dívidas de impostos ficam fora do cancelamento automático."
+  ],
+  "hoje": "O bloqueio só é cancelado pelo juiz se for maior que a dívida, se a dívida for paga ou se o devedor provar em 5 dias que o valor é protegido por lei ou excessivo.",
+  "segundo_o_autor": "Segundo a justificação, há bloqueios eletrônicos que deixam dinheiro retido por anos sem que a cobrança avance, e a solução hoje depende de mutirões de cada vara. O autor afirma que a regra padroniza o procedimento para todo o Judiciário, com base no abandono do processo pelo credor. Ele cita que o Conselho Nacional de Justiça estima em cerca de 2,6 milhões as ordens de bloqueio a reavaliar.",
+  "depende_de": "Entra em vigor 90 dias após a publicação.",
+  "gerado_em": "2026-12-22T05:01:37Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

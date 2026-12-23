@@ -1,0 +1,47 @@
+{
+ "id": 2433997,
+ "titulo": "Exige que o devedor seja citado antes do bloqueio de dinheiro em conta na cobrança de dívida pública",
+ "tldr": [
+  "Na cobrança judicial de dívidas com o poder público, o bloqueio eletrônico de dinheiro em conta ou aplicação passa a exigir que o devedor tenha sido oficialmente avisado do processo antes.",
+  "Pessoas e empresas cobradas judicialmente por União, estados, Distrito Federal, municípios e autarquias.",
+  "Aguarda designação de relatoria na Comissão de Finanças e Tributação desde 21/05/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:23:17Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2433997",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2424060",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 6.830"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "0b2ec66e33f78567",
+ "hash_tramitacao": "a9910239437e79c6",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A execução fiscal é o processo judicial em que União, estados, Distrito Federal, municípios e autarquias cobram dívidas inscritas em dívida ativa. O Bacenjud é o sistema eletrônico do Banco Central usado pelo juiz para bloquear dinheiro em bancos.",
+  "na_pratica": [
+   "A penhora de dinheiro em conta ou aplicação pelo sistema eletrônico do Banco Central passa a depender da citação prévia do devedor na execução fiscal.",
+   "O texto menciona os casos de urgência e de devedor não encontrado para citação, sem deixar claro se são exceções à regra."
+  ],
+  "hoje": "A lei de execução fiscal coloca o dinheiro em primeiro lugar na ordem de bens a penhorar, sem tratar de citação prévia para o bloqueio.",
+  "segundo_o_autor": "Segundo a justificação, a lei de execução fiscal prevê que o devedor seja citado para pagar em 5 dias, mas o Código de Processo Civil passou a permitir bloqueio sem aviso prévio. O autor afirma que isso gerou decisões judiciais conflitantes e insegurança. Segundo ele, deixar na lei a exigência de citação antes do bloqueio resolve a divergência.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T15:23:17Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

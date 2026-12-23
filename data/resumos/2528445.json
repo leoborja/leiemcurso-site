@@ -1,0 +1,49 @@
+{
+ "id": 2528445,
+ "titulo": "Cria imposto extra sobre ganhos de renda fixa acima da média de juros reais de países ricos",
+ "tldr": [
+  "Rendimentos de renda fixa que superem em mais de três pontos a média de juros reais da OCDE e dos EUA pagariam um adicional de IOF de 50% sobre o excedente. O dinheiro iria para pagar dívida pública.",
+  "Pessoas e empresas com aplicações de renda fixa, como títulos públicos, CDB, LCI e LCA, além da Receita Federal e do Ministério da Fazenda.",
+  "Aguarda despacho do presidente da Câmara desde 25/06/2025, data em que foi apresentado."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T02:23:16Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2528445",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2942006",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "225c333542b5bf9c",
+ "hash_tramitacao": "5e94843e19c6b066",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O IOF é um imposto federal sobre operações financeiras. A OCDE é uma organização que reúne países em sua maioria ricos. Juro real é o rendimento descontada a inflação.",
+  "na_pratica": [
+   "Aplicações de renda fixa com vencimento inferior a dez anos pagam 50% sobre o rendimento real que passar três pontos acima da média internacional.",
+   "O Ministério da Fazenda deve publicar até 31 de janeiro de cada ano a média de juros reais da OCDE e dos EUA usada no cálculo.",
+   "Ficam isentas a poupança até o limite vigente, previdência PGBL e VGBL com resgate acima de dez anos e aplicações de entidades filantrópicas.",
+   "O dinheiro arrecadado só pode ser usado para abater dívida da União, estados e municípios, com relatório trimestral do Tesouro Nacional."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, os juros reais no Brasil estão entre os mais altos do mundo sem base nos fundamentos da economia. O autor cita uma Selic de 15% ao ano com inflação em torno de 5,5%. Ele afirma que o texto não interfere no Banco Central nem fixa teto para a Selic, mas devolve à sociedade parte dos ganhos dos investidores para abater dívida.",
+  "depende_de": "Vale para aplicações feitas a partir do nonagésimo dia após a publicação; o Poder Executivo deve regulamentar em até trinta dias.",
+  "gerado_em": "2026-12-15T02:23:16Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

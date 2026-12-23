@@ -1,0 +1,50 @@
+{
+ "id": 2322089,
+ "titulo": "Cria crédito financeiro para empresas de tecnologia da Zona Franca de Manaus que investirem em pesquisa",
+ "tldr": [
+  "Fabricantes de bens de informática e telecomunicações da Zona Franca que investirem ao menos 5% do faturamento em pesquisa ganham crédito para abater do imposto de renda e da CSLL; o texto também muda a cobrança do Imposto de Importação sobre insumos.",
+  "Empresas de tecnologia da informação e comunicação da Zona Franca de Manaus, a Superintendência da Zona Franca de Manaus e a Receita Federal.",
+  "Aguarda parecer na Comissão de Ciência, Tecnologia e Inovação, com relator designado em 11/02/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T01:03:25Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2322089",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2165620",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 9.430, de 1996",
+  "Lei nº 8.387, de 1991"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "c3bef87a9b7cd32b",
+ "hash_tramitacao": "f372a5fb19e9d84f",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Zona Franca de Manaus é uma área com incentivos fiscais para atrair indústrias. A Superintendência da Zona Franca de Manaus, órgão federal, administra esses incentivos e acompanha as empresas.",
+  "na_pratica": [
+   "Empresas que investirem por ano ao menos 5% do faturamento interno com esses bens em pesquisa na Amazônia Ocidental ou no Amapá ganham crédito igual ao valor gasto, até esse limite.",
+   "Do crédito, 20% é abatido da CSLL e 80% do imposto de renda das empresas, e o valor não entra no cálculo de PIS/Cofins.",
+   "A empresa declara o investimento à Superintendência, que certifica e envia à Receita; há 5 anos para usar o crédito.",
+   "Insumos estrangeiros desses produtos vendidos para outras regiões deixam de ter a cobrança calculada pelo coeficiente de redução hoje previsto."
+  ],
+  "hoje": "Esses bens têm incentivos da Zona Franca, e o Imposto de Importação sobre insumos estrangeiros é cobrado com um coeficiente de redução quando o produto vai para outras regiões.",
+  "segundo_o_autor": "Segundo a justificação, cortes no IPI e no Imposto de Importação reduziram a vantagem da Zona Franca frente ao resto do país. O autor afirma que o crédito, nos moldes de uma lei de 2019, recompõe parte dessa vantagem e ajuda a manter as empresas na região. Ele cita a preservação de cerca de 100 mil empregos diretos.",
+  "depende_de": "O Ministério da Economia deve regulamentar como gerar e usar o crédito; o texto entra em vigor na publicação.",
+  "gerado_em": "2026-12-23T01:03:25Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "id": 2515300,
+ "titulo": "Garante conta de luz gratuita até 80 kWh por mês para famílias de baixa renda",
+ "tldr": [
+  "Famílias da Tarifa Social deixam de pagar os primeiros 80 kWh de consumo por mês. Famílias do CadÚnico com renda por pessoa entre meio e um salário mínimo ficam isentas de um encargo da conta de luz até 120 kWh.",
+  "Famílias de baixa renda no CadÚnico, famílias indígenas e quilombolas, consumidores de energia em geral e hidrelétricas que devem à União pelo uso do rio.",
+  "A medida provisória virou a Lei 15.235 em 08/10/2025. A Câmara aprovou o texto em 17/09/2025, por 423 votos a 36."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-14T23:31:11Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2515300",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2931807",
+ "inteiro_teor": "completo",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/L15235.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "20df0c7d303e2bf2",
+ "hash_tramitacao": "45ad51d1372519f5",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Tarifa Social de Energia Elétrica dá desconto na conta de luz a famílias de baixa renda. Os descontos são pagos pela Conta de Desenvolvimento Energético (CDE), fundo do setor elétrico abastecido por encargos cobrados na conta de luz.",
+  "na_pratica": [
+   "Famílias da Tarifa Social têm desconto de 100% até 80 kWh por mês. O consumo acima disso não tem desconto.",
+   "A partir de 1º de janeiro de 2026, famílias do CadÚnico com renda por pessoa entre meio e um salário mínimo não pagam a cota da CDE até 120 kWh por mês, em um só imóvel.",
+   "A partir de 2026, todos os consumidores do sistema elétrico interligado dividem o custo da energia das usinas Angra 1 e Angra 2, exceto os de baixa renda.",
+   "Hidrelétricas podem renegociar o que devem à União pelo uso do rio. O dinheiro reduz tarifas em 2025 e 2026 nas áreas da Sudam e da Sudene, para o mercado regulado."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a exposição de motivos, famílias de baixa renda gastam uma parte grande do orçamento com energia, e os custos do setor elétrico estão mal divididos entre os consumidores. O Poder Executivo afirma que a gratuidade até 80 kWh e a isenção da CDE até 120 kWh reduzem esse peso. Ele também propunha que consumidores do mercado livre de energia passassem a dividir custos, como os de Angra. A medida original abria ainda o mercado livre de energia a consumidores residenciais, o que não ficou na lei.",
+  "depende_de": "A divisão do custo de Angra depende de regras da Aneel, a agência de energia elétrica. A Aneel tem 60 dias para calcular o valor da renegociação das hidrelétricas.",
+  "gerado_em": "2026-12-14T23:31:11Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

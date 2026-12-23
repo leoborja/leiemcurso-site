@@ -1,0 +1,47 @@
+{
+ "id": 1202301313,
+ "titulo": "Institui a política estadual de endereçamento rural digital para localizar imóveis rurais",
+ "tldr": [
+  "Minas passa a ter diretrizes para criar o endereço rural digital, um código dado à entrada de cada imóvel rural para localizá-lo e traçar rotas por aplicativos. Ele complementa o endereço oficial, sem substituí-lo.",
+  "Moradores e trabalhadores do meio rural, proprietários e posseiros de imóveis rurais, municípios mineiros e o Estado.",
+  "Virou a Lei 25.855, sancionada pelo Governador em 08/05/2026. Foi aprovada na forma de substitutivos nos dois turnos e em redação final em 15/04/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T00:23:24Z",
+ "revisado": false,
+ "url_fonte": "https://www.almg.gov.br/projetos-de-lei/PL/1313/2023",
+ "url_inteiro_teor": "https://www.almg.gov.br/atividade-parlamentar/projetos-de-lei/texto/?tipo=PL&num=1313&ano=2023",
+ "inteiro_teor": "completo",
+ "texto_final": "https://www.almg.gov.br/legislacao-mineira/texto/LEI/25855/2026/",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "4b1556788a0f7d6b",
+ "hash_tramitacao": "c153efdfbf553dbf",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O endereço rural digital é uma identificação codificada do ponto de entrada de um imóvel rural, usada em ferramentas digitais para localizá-lo. A política é estadual e prevê articulação com a União e os municípios.",
+  "na_pratica": [
+   "O Estado pode padronizar bases de dados e oferecer aos municípios ferramentas digitais de geolocalização.",
+   "Os municípios podem receber apoio do Estado para identificar estradas rurais e a localização dos imóveis rurais.",
+   "O endereço rural digital pode ser ligado a cadastros estaduais e, quando possível, usado como endereço fiscal.",
+   "O código não substitui a numeração oficial das ruas nem o endereço postal."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, cerca de 14% dos mineiros vivem na zona rural e o zoneamento rural é precário, o que traz prejuízo a municípios e ao Estado. O autor afirma que o endereço digital facilita o acesso a serviços públicos e o planejamento da produção, das estradas e dos povoados. Ele cita como inspiração um modelo do Estado de São Paulo.",
+  "depende_de": "Entra em vigor na publicação; as medidas listadas são possibilidades, e o texto não indica a fonte dos recursos.",
+  "gerado_em": "2026-12-15T00:23:24Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

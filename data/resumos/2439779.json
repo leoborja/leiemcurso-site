@@ -1,0 +1,47 @@
+{
+ "id": 2439779,
+ "titulo": "Reserva 30% das vagas em concursos federais a pessoas pretas, pardas, indígenas e quilombolas",
+ "tldr": [
+  "Concursos e seleções temporárias do governo federal, de autarquias e de estatais da União passam a reservar 30% das vagas a esses grupos, com checagem da autodeclaração e punição para fraude.",
+  "Candidatos pretos, pardos, indígenas e quilombolas e órgãos, autarquias, fundações e estatais federais que fazem concursos.",
+  "Virou a Lei 15.142, sancionada com vetos parciais em 03/06/2025. A Câmara aprovou o texto em 19/11/2024, por 241 votos a 94."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-14T23:50:51Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2439779",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2435466",
+ "inteiro_teor": "completo",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/L15142.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "3ad7127491a8a63f",
+ "hash_tramitacao": "8fe0619020264afb",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Cotas em concurso público são uma ação afirmativa: parte das vagas fica separada para grupos definidos em lei. A regra vale para cargos e empregos da administração federal e das estatais controladas pela União.",
+  "na_pratica": [
+   "A reserva de 30% vale sempre que o concurso ou a seleção oferecer 2 vagas ou mais, e também para as vagas que surgirem durante a validade do certame.",
+   "Quem se declara preto ou pardo passa por uma confirmação com especialistas; se não for confirmado, segue na ampla concorrência se tiver nota.",
+   "Quem fraudar a autodeclaração é eliminado ou, se já nomeado, perde o cargo, e o caso vai ao Ministério Público e à Advocacia-Geral da União.",
+   "O Poder Executivo federal deve revisar o programa em 10 anos; concursos com edital anterior à lei seguem a regra antiga."
+  ],
+  "hoje": "Antes, valia a Lei 12.990, de 2014, que segundo a justificação reservava 20% das vagas de concursos federais a negros e tinha validade de dez anos.",
+  "segundo_o_autor": "Segundo a justificação, a lei de cotas de 2014 perderia a validade em 2024, e a presença de negros no serviço público federal ainda está abaixo da proporção deles na população. O autor cita que cerca de 43% dos que ingressam no Poder Executivo federal são pretos ou pardos. Segundo ele, renovar a reserva por mais dez anos mantém a política até que essa proporção seja alcançada. O projeto original reservava 20% das vagas só a negros.",
+  "depende_de": "Vale desde a publicação; as vagas e a confirmação para indígenas e quilombolas e outros pontos dependem de regulamento do Poder Executivo.",
+  "gerado_em": "2026-12-14T23:50:51Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

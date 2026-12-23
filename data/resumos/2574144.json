@@ -1,0 +1,48 @@
+{
+ "id": 2574144,
+ "titulo": "Isenta de Imposto de Renda a venda com desconto de precatórios pelo próprio credor ou herdeiros",
+ "tldr": [
+  "Quem vende com desconto um precatório ou RPV de que é o titular original, ou seus herdeiros, não paga Imposto de Renda. A venda também não muda a natureza do crédito.",
+  "Pessoas com dinheiro a receber do governo por decisão judicial, seus herdeiros e quem compra esses créditos.",
+  "Aguarda designação de relator na Comissão de Finanças e Tributação da Câmara, que a recebeu em 17/11/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T14:31:05Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2574144",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3026219",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 7.713, de 1988"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "8a47824e26715799",
+ "hash_tramitacao": "7fa418938071b203",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Precatórios e requisições de pequeno valor (RPV) são ordens de pagamento de dívidas do governo reconhecidas pela Justiça. O credor pode vender esse direito a terceiros, em geral por menos do que vale, para receber antes.",
+  "na_pratica": [
+   "O titular original, seu espólio ou herdeiros não pagam Imposto de Renda ao vender o crédito por valor menor que o valor atualizado.",
+   "A venda do precatório ou RPV não altera sua natureza; um crédito de natureza alimentar (como salários e aposentadorias) continua sendo desse tipo.",
+   "Na venda sem desconto, honorários de advogado, custas e emolumentos pagos até a venda entram no custo, reduzindo o lucro tributável."
+  ],
+  "hoje": "A lei inclui cessões de direitos no cálculo de ganho de capital, tributado sobre a diferença entre o valor da venda e o custo de aquisição, sem regra específica para precatórios.",
+  "segundo_o_autor": "Segundo a justificação, o credor vende o precatório com desconto por precisar de dinheiro diante da demora do governo em pagar, sem ganhar nada. O autor afirma que a Receita Federal tem cobrado imposto nessas vendas, contra decisões do STF e do STJ. Segundo ele, o texto põe essas decisões na lei e reduz disputas judiciais.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T14:31:05Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

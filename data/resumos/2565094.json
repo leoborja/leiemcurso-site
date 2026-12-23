@@ -1,0 +1,48 @@
+{
+ "id": 2565094,
+ "titulo": "Obriga nota fiscal de combustível e gás de cozinha a mostrar como o preço é formado",
+ "tldr": [
+  "A nota de combustíveis e gás de cozinha passa a separar, em valor e percentual, o custo do produtor, do biocombustível, os tributos e a margem bruta (custos e lucro) de distribuidoras e postos.",
+  "Consumidores, postos, revendas de gás, distribuidoras, produtores e importadores de combustíveis.",
+  "Tramita em regime de urgência desde 15/04/2026 e aguarda relator na Comissão de Constituição e Justiça. Em 31/08/2026 houve pedido para mudar as comissões que analisam o texto."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:52:27Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2565094",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3008616",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 12.741, de 2012"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "95fbcff17664cfa1",
+ "hash_tramitacao": "2a752df47c3083f4",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A lei de 2012 sobre transparência tributária obriga as notas fiscais a informar o valor aproximado dos tributos embutidos no preço. O texto amplia essa regra para combustíveis e gás de cozinha.",
+  "na_pratica": [
+   "Postos e revendas de gás passam a informar na nota os componentes do preço em local visível.",
+   "Produtores, importadores e distribuidores devem repassar essas informações nas suas notas de venda.",
+   "A nota deve separar tributos federais, ICMS estadual e a margem bruta (custos e lucro) da distribuição e revenda."
+  ],
+  "hoje": "A nota fiscal de qualquer venda ao consumidor só precisa mostrar o valor aproximado do total de tributos federais, estaduais e municipais, que pode ficar em painel na loja.",
+  "segundo_o_autor": "Segundo a justificação, o consumidor paga o preço da bomba sem saber quanto é imposto, lucro da revenda ou custo do produto. O autor afirma que detalhar tudo na nota deixa o consumidor fiscalizar a cadeia. Ele cita boletim do Ineep segundo o qual a parcela da distribuição e revenda no preço da gasolina passou de 16,1% em abril de 2024 para 20,0% em julho de 2025.",
+  "depende_de": "Entra em vigor 180 dias após a publicação, prazo para as empresas ajustarem sistemas e o Poder Executivo regulamentar.",
+  "gerado_em": "2026-12-23T00:52:27Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

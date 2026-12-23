@@ -1,0 +1,46 @@
+{
+ "id": 2326582,
+ "titulo": "Estende ao farelo e ao óleo de milho o tratamento de PIS/Cofins dado à soja",
+ "tldr": [
+  "A venda de farelo de milho deixa de pagar PIS/Cofins, como a soja. Empresas no regime não cumulativo que vendem óleo e farelo de milho podem abater um crédito presumido de 27% das alíquotas sobre a receita.",
+  "Empresas que produzem e vendem farelo e óleo de milho, inclusive como sobras da produção de etanol, e fabricantes de ração.",
+  "Virou a Lei 14.943, sancionada em 31/07/2024. A Câmara aprovou o texto em 16/04/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T00:08:29Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2326582",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2183072",
+ "inteiro_teor": "completo",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/L14943.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "d4f2e452355738af",
+ "hash_tramitacao": "1c891929e0551236",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "PIS/Pasep e Cofins são contribuições federais cobradas sobre o faturamento das empresas. Uma lei de 2013 já dá à cadeia da soja suspensão dessas cobranças e créditos que reduzem o valor a pagar.",
+  "na_pratica": [
+   "Empresas deixam de pagar PIS/Cofins sobre a venda de farelo de milho e de outros resíduos citados na lei.",
+   "Empresas no regime não cumulativo que vendem óleo de milho, no país ou no exterior, podem descontar um crédito presumido de 27% das alíquotas, calculado sobre a receita.",
+   "Quem compra farelo de milho para fazer ração também pode calcular crédito sobre o valor da compra."
+  ],
+  "hoje": "Segundo a justificação, a suspensão de PIS/Cofins e o crédito presumido valiam para o farelo de soja, mas não para o farelo e o óleo de milho.",
+  "segundo_o_autor": "Segundo a justificação, soja e milho geram empregos e produtos parecidos, mas só a soja tinha o benefício. O autor afirma que estender a regra ao milho trata as duas cadeias de forma igual e estimula o etanol de milho, que gera farelo e óleo. O projeto original também incluía o milho em grão.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-15T00:08:29Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

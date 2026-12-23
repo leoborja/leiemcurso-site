@@ -1,0 +1,49 @@
+{
+ "id": 2260451,
+ "titulo": "Cria banco de dados nacional na internet com informações de todas as obras públicas do país",
+ "tldr": [
+  "O governo federal terá de manter um site aberto com dados de obras federais, estaduais e municipais, como local, prazos, empresa contratada, valores e licitação, além de um canal de denúncia anônima.",
+  "Governo federal, estados, Distrito Federal e municípios que contratam obras, empresas contratadas e cidadãos.",
+  "Aguarda a escolha de relator na Comissão de Administração e Serviço Público da Câmara. Em 13/03/2025 recebeu mais um projeto para tramitar junto."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T01:25:00Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2260451",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1922726",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 12.527, de 2011"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "73a95233a7b3a1e6",
+ "hash_tramitacao": "0ae618ff53b669ef",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Lei de Acesso à Informação define como órgãos públicos devem dar acesso a dados ao cidadão, com serviços de atendimento e audiências ou consultas públicas.",
+  "na_pratica": [
+   "O Poder Executivo federal deve criar um site público reunindo obras de todos os níveis de governo, com filtro por estado, município e tipo de obra.",
+   "Cada obra deve trazer local, datas, fase, empresa e CNPJ, valor inicial e acréscimos, documentos da licitação e quanto cada governo financia.",
+   "A autoridade que abrir licitação de obra deve cadastrá-la no site, que gera um número de série nacional.",
+   "O site deve ter canal para denúncias anônimas aos órgãos de controle."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o controle da administração pública depende do acesso da sociedade à informação. O autor afirma que um portal único com dados de licitação, contrato e obra de todos os governos amplia esse direito. Ele cita ainda o canal de denúncias como parte da proposta.",
+  "depende_de": "Vale na publicação, mas o Poder Executivo deve regulamentar em 180 dias; o texto não indica a fonte dos recursos para o site.",
+  "gerado_em": "2026-12-23T01:25:00Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

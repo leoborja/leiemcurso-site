@@ -1,0 +1,43 @@
+{
+ "id": 505068,
+ "titulo": "Muda o cálculo das vagas das legendas para descontar votos de um candidato acima do quociente eleitoral",
+ "tldr": [
+  "Nas eleições proporcionais, os votos de um candidato que passarem do quociente eleitoral deixam de contar para definir quantas vagas a sua legenda ganha.",
+  "Legendas e candidatos a vereador e deputado, e eleitores dessas eleições.",
+  "Está na Comissão de Constituição e Justiça e de Cidadania da Câmara, sem relator desde 10/02/2026, quando o relator deixou a comissão."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T01:09:18Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=505068",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=880386",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "eead2b201c6c3626",
+ "hash_tramitacao": "d0242d355d21d1b8",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Nas eleições para deputado e vereador, as vagas são divididas entre as legendas. O quociente eleitoral é o número de votos por vaga; o cálculo seguinte define quantas vagas cada legenda obtém.",
+  "na_pratica": [
+   "As legendas deixam de somar, no cálculo de vagas, os votos de um mesmo candidato que ultrapassarem o quociente eleitoral.",
+   "Candidatos com votação muito alta deixam de ajudar a eleger colegas da mesma legenda com os votos excedentes."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a regra atual permite que um candidato muito votado 'leve nas costas' colegas com pouca votação. O autor afirma que isso distorce a vontade do eleitor, que vota só no seu candidato. Ele diz que o projeto foi reapresentado após ser arquivado na legislatura anterior.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-23T01:09:18Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

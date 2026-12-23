@@ -1,0 +1,49 @@
+{
+ "id": 2631789,
+ "titulo": "Cria devolução de tributos federais ao consumidor em compras no varejo nacional de até R$ 250",
+ "tldr": [
+  "O consumidor identificado pelo CPF recebe de volta, por desconto na hora ou crédito, os tributos federais sobre consumo pagos em compras nacionais de pequeno valor, com nota fiscal.",
+  "Consumidores pessoas físicas, lojas, comércio eletrônico, marketplaces e demais vendedores estabelecidos no Brasil, e a Receita Federal.",
+  "Aguarda parecer na Comissão de Indústria, Comércio e Serviços da Câmara. O prazo de emendas terminou em 10/12/2026 sem emendas."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:23:03Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2631789",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3145231",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei Complementar nº 101, de 2000"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "266f0bea466a6e24",
+ "hash_tramitacao": "a814fd187f61ea5f",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Cashback é a devolução de parte do valor pago. Aqui, devolve-se ao consumidor o peso dos tributos federais embutidos no preço de compras pequenas feitas no Brasil.",
+  "na_pratica": [
+   "Vale para compras de até R$ 250 ou o equivalente a US$ 50, o que for maior, incluindo frete e taxas, feitas em loja física ou online.",
+   "A loja que der o desconto na hora recebe crédito para abater de tributos federais administrados pela Receita Federal.",
+   "Fica proibido dividir pedidos para caber no limite; o valor devolvido não conta como renda do consumidor.",
+   "A devolução não inclui tributos estaduais e municipais, imposto de renda nem o Imposto Seletivo."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, uma medida provisória de 2026 permitiu zerar o Imposto de Importação de remessas internacionais de até US$ 50, o que favorece a compra no exterior. O texto dá tratamento equivalente à compra no varejo nacional. O autor afirma que a exigência de CPF e nota fiscal reduz o risco de fraude.",
+  "depende_de": "Entra em vigor 90 dias após a publicação; depende de regulamento do Poder Executivo, e os efeitos financeiros dependem de estimativa de impacto e demais condições da LRF.",
+  "gerado_em": "2026-12-23T00:23:03Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

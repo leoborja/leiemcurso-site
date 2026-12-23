@@ -1,0 +1,45 @@
+{
+ "id": 2545889,
+ "titulo": "Define regras para calcular o preço do seguro de carro a partir do valor do veículo na Tabela Fipe",
+ "tldr": [
+  "O preço básico do seguro de carro passa a ser um percentual do valor do veículo na Tabela Fipe, com ajustes limitados por fatores como uso e histórico. A seguradora terá de mostrar ao cliente como chegou ao valor.",
+  "Seguradoras de automóveis, sites comparadores de seguros e donos de veículos que contratam seguro.",
+  "Aguarda parecer na Comissão de Defesa do Consumidor da Câmara, que designou novo relator em 10/03/2026. Há pedido para juntá-lo ao PL 1567/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T06:39:22Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2545889",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2975160",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "943930d9550e516c",
+ "hash_tramitacao": "6f85c6db8ce27da4",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Tabela Fipe é uma tabela pública de preços médios de veículos. O seguro é regulado pelo Conselho Nacional de Seguros Privados, que fixa regras, e fiscalizado pela Superintendência de Seguros Privados (Susep).",
+  "na_pratica": [
+   "O Conselho Nacional de Seguros Privados fixa a cada ano o percentual sobre o valor Fipe e os limites de ajuste do preço.",
+   "Seguradoras devem entregar ao cliente o cálculo detalhado: valor Fipe usado, percentuais, franquia e impostos.",
+   "Em perda total, a indenização usa a Tabela Fipe do mês do sinistro, salvo contrato com valor fixo.",
+   "Seguradoras têm 180 dias para adaptar produtos novos e 360 dias para contratos em vigor; quem descumprir pode ter multa ou venda suspensa."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o preço do seguro oscila muito e falta previsibilidade ao consumidor. O autor afirma que ligar o preço ao valor Fipe permite ver quanto se paga em relação ao carro e comparar seguradoras. Segundo ele, os fatores padronizados mantêm o cálculo técnico de risco e evitam arbitrariedades.",
+  "depende_de": "Entra em vigor 180 dias após publicada; o Poder Executivo deve regulamentar em 120 dias.",
+  "gerado_em": "2026-12-22T06:39:22Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

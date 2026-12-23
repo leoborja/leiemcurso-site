@@ -1,0 +1,51 @@
+{
+ "id": 2432400,
+ "titulo": "Cria programa de quitação de dívidas de IPI para atacadistas do setor de beleza com perdão de multas e juros",
+ "tldr": [
+  "Atacadistas de cosméticos tratados como indústria podem quitar dívidas de IPI vencidas até 31/12/2023 em até doze parcelas, sem multas e juros. O texto também fixa alíquotas únicas de IPI para perfumes e cosméticos e eleva PIS e Cofins.",
+  "Empresas atacadistas do setor de beleza equiparadas a indústria, fabricantes de perfumes e cosméticos e a Receita Federal.",
+  "Aprovado na Comissão de Indústria, Comércio e Serviços em 09/06/2026, após aprovação na de Desenvolvimento Econômico. Aguarda relator na Comissão de Finanças e Tributação desde 10/06/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T07:02:46Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2432400",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2419730",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.105, de 2015",
+  "Lei nº 9.964, de 2000",
+  "Lei nº 10.684, de 2003"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "632953849b634976",
+ "hash_tramitacao": "ae133a981ff5001c",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O IPI é o imposto federal sobre produtos industrializados. Um decreto de 2015 passou a tratar como indústria certos atacadistas de cosméticos, que assim passaram a pagar IPI, o que gerou cobranças e disputas na Justiça.",
+  "na_pratica": [
+   "Atacadistas equiparados a indústria podem pedir adesão até o último dia útil do terceiro mês após a publicação e pagar a dívida em até doze parcelas, com 100% de desconto em multas, juros e encargos.",
+   "Quem adere confessa a dívida e desiste de ações sobre ela; deixar de pagar duas parcelas seguidas ou três alternadas leva à exclusão do programa.",
+   "Perfumes passam a ter IPI de 12% e outros cosméticos e itens de higiene, de 8%, salvo se o governo igualar as alíquotas em sessenta dias.",
+   "PIS e Cofins sobre o setor sobem 0,2 e 0,8 ponto percentual até 31 de dezembro de 2026."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a relação entre as empresas do setor de beleza e o fisco é cheia de disputas sobre o IPI, o que gera insegurança. O autor afirma que o programa encerra brigas que vêm sendo decididas a favor das empresas e que igualar alíquotas evita que produtos como 'deo-colônias' paguem menos imposto que loções. Ele diz que a alta temporária de PIS e Cofins compensa a perda de arrecadação.",
+  "depende_de": "As novas alíquotas de IPI e o aumento de PIS e Cofins valem a partir do quarto mês após a publicação; o restante, na data da publicação.",
+  "gerado_em": "2026-12-22T07:02:46Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

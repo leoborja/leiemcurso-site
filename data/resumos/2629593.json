@@ -1,0 +1,50 @@
+{
+ "id": 2629593,
+ "titulo": "Fixa prazos para planos de saúde autorizarem atendimentos e cria crime por descumprir ordem judicial",
+ "tldr": [
+  "Planos de saúde passam a ter prazos máximos para responder pedidos, como 48 horas para tratamento de câncer, e devem justificar negativas por escrito. Descumprir ordem judicial de saúde vira crime.",
+  "Operadoras de planos de saúde, seus controladores e responsáveis, e os beneficiários dos planos.",
+  "Pronto para votação na Comissão de Defesa do Consumidor, onde a relatoria deu parecer pela aprovação com texto alternativo em 15/12/2026. Depois passa pelas comissões de Saúde e de Constituição e Justiça e vai ao Plenário."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:38:53Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2629593",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3140727",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 9.656, de 1998",
+  "Decreto-Lei nº 2.848, de 1940"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "8d267bb6137a6ba1",
+ "hash_tramitacao": "718f25b08b9cec2a",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Os planos de saúde são contratos privados pagos pelo consumidor, oferecidos por operadoras fiscalizadas pela Agência Nacional de Saúde Suplementar (ANS), que exigem autorização prévia para muitos procedimentos.",
+  "na_pratica": [
+   "Operadoras devem autorizar urgência e emergência na hora e responder em 48 horas a 15 dias a outros pedidos, conforme o tipo.",
+   "A negativa deve ser escrita, com motivo claro e indicação do contrato; negativa genérica conta como falta de resposta.",
+   "Se o prazo for descumprido sem justificativa, o beneficiário pode fazer o procedimento às custas da operadora; fora da rede, quando comprovada a indisponibilidade nela.",
+   "Quem descumprir sem justa causa ordem judicial de saúde pega de 1 a 4 anos de reclusão e multa, com aumento em caso de lesão grave ou morte."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, beneficiários enfrentam atrasos, negativas e barreiras, sobretudo em câncer e cirurgias. O autor cita levantamento segundo o qual em mais de 80% dos casos de cirurgia após dois meses e meio houve reinternação ou complicação. Segundo ele, prazos, transparência e punições dão previsibilidade. Ele se inspira na Lei Anticorrupção para prever multa de 0,1% a 1% do faturamento da operadora.",
+  "depende_de": "Entra em vigor 90 dias após a publicação; a ANS pode fixar prazos menores que os da lei.",
+  "gerado_em": "2026-12-22T04:38:53Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

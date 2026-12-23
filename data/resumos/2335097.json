@@ -1,0 +1,48 @@
+{
+ "id": 2335097,
+ "titulo": "Obriga a oferta de aplicativo gratuito com a posição dos ônibus e o tempo de espera em tempo real",
+ "tldr": [
+  "Usuários de transporte público passam a ter aplicativo gratuito com localização dos veículos, rotas, pontos e tempo de espera. O governo federal, com o Serpro, oferece o aplicativo às cidades.",
+  "Usuários de transporte público, municípios, Distrito Federal, órgãos de transporte e o Serpro.",
+  "Aprovado na Comissão de Desenvolvimento Urbano em 11/11/2026; aguarda parecer na Comissão de Viação e Transportes, junto com outro projeto apensado. Prazo de emendas encerrado em 10/12/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:23:03Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2335097",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2206983",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 12.587, de 2012"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "ed1d3494a9a4d255",
+ "hash_tramitacao": "e621f5fe9d0a271e",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Política Nacional de Mobilidade Urbana é a lei federal que dá as diretrizes para o transporte nas cidades, como ônibus, trens e metrô. O Serpro é a empresa federal de processamento de dados.",
+  "na_pratica": [
+   "O Poder Executivo federal, com o Serpro, deve oferecer gratuitamente o aplicativo a todos os municípios e ao Distrito Federal.",
+   "Órgãos de transporte podem usar aplicativo próprio ou de terceiros, desde que gratuito e sem aumentar a tarifa.",
+   "As cidades obrigadas devem compartilhar os dados do transporte, que ficam públicos para quem quiser criar outros aplicativos."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, passageiros esperam muito tempo em pontos sem estrutura por não saber quando o veículo chega. A informação em tempo real permite chegar ao ponto pouco antes do ônibus, o que segundo o autor reduz a exposição a crimes. Ele afirma que os dados também ajudam o poder público a fiscalizar horários e itinerários das empresas.",
+  "depende_de": "Entra em vigor um ano após a publicação; decreto do Poder Executivo definirá o cronograma das cidades obrigadas.",
+  "gerado_em": "2026-12-23T00:23:03Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

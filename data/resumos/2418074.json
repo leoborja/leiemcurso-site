@@ -1,0 +1,51 @@
+{
+ "id": 2418074,
+ "titulo": "Cria programa de pagamento de dívidas com a União com descontos em multas e juros, incluindo regras para MEIs",
+ "tldr": [
+  "Quem tem dívidas com a União pode pagá-las à vista ou em até 180 parcelas, com descontos em multas, juros e encargos. MEIs que pagarem à vista podem ter até 30% de desconto no valor principal.",
+  "Pessoas e empresas com dívidas federais, em especial os microempreendedores individuais (MEIs), além da Receita Federal e das procuradorias da União.",
+  "Aprovado com mudanças na Comissão de Indústria, Comércio e Serviços em 03/12/2024. Desde 12/12/2024 aguarda a escolha de relator na Comissão de Finanças e Tributação da Câmara."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:04:16Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2418074",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2387604",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei Complementar nº 123, de 2006",
+  "Lei nº 13.105, de 2015",
+  "Lei nº 6.404, de 1976"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "ac0abcd81f0d0d9b",
+ "hash_tramitacao": "1d5a33575a8a76e9",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O MEI, microempreendedor individual, é quem fatura até R$ 81.000,00 por ano e paga seus impostos em um valor fixo por mês, dentro do Simples Nacional. O Simples Nacional é um regime que junta vários impostos em uma única guia.",
+  "na_pratica": [
+   "Quem pagar à vista tem 100% de desconto em multas, juros e encargos. O MEI que pagar à vista pode ter também até 30% de desconto no valor principal da dívida.",
+   "Quem parcelar tem descontos que diminuem conforme o prazo, que vai de 30 até 180 parcelas mensais. O MEI tem uma opção de até 12 parcelas com 100% de desconto em multas e juros.",
+   "O MEI que foi tirado do regime ou teve o CNPJ cancelado ou declarado inapto em 2023 pode pedir a volta ao aderir ao programa.",
+   "Quem deixar 3 parcelas sem pagar perde o parcelamento, e a dívida volta ao valor original com os acréscimos."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, há muitas disputas entre a União e os contribuintes sobre cobranças, sem prazo para terminar, e isso gera custos para os dois lados. O autor afirma que muitos MEIs deixaram de pagar por causa da desaceleração da economia e acabaram excluídos do regime ou tiveram o CNPJ cancelado, medidas que, para ele, impedem sua recuperação. Ele diz que o programa reduz essas disputas ao permitir pagamento com descontos.",
+  "depende_de": "Os órgãos responsáveis devem regulamentar em até 60 dias. A adesão deve ser pedida até 31/03/2024 e vale para dívidas com fatos até 31/12/2023.",
+  "gerado_em": "2026-12-22T15:04:16Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

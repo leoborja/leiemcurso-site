@@ -1,0 +1,48 @@
+{
+ "id": 2380549,
+ "titulo": "Obriga o SUS a garantir leito de UTI em até 24 horas, inclusive requisitando leitos de hospitais privados",
+ "tldr": [
+  "Se não houver vaga na rede do SUS, o poder público deve requisitar leito de UTI em hospital privado para atender o paciente em até 24 horas após o pedido do médico.",
+  "Pacientes do SUS que precisam de UTI, centrais de regulação do poder público e hospitais privados sem contrato com o SUS.",
+  "Tramita junto com o PL 1316/2020 na Comissão de Saúde da Câmara; recebeu o PL 5018/2025 apensado em 06/11/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T14:38:57Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2380549",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2314438",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.080, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "fac427fd9a06cb5a",
+ "hash_tramitacao": "ab7fb85bff52d99a",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Lei Orgânica da Saúde, de 1990, organiza o SUS e as tarefas da União, dos estados e dos municípios. A central de regulação é o serviço público que distribui as vagas entre os hospitais da rede.",
+  "na_pratica": [
+   "A autoridade de saúde deve liberar leito de UTI ao paciente do SUS em até 24 horas após o pedido do médico que o atende.",
+   "Se a central de regulação não achar vaga na rede própria ou conveniada, deve requisitar leito de hospital privado sem contrato com o SUS.",
+   "O ente público (União, estado, DF ou município) cuja central encaminhou o paciente paga o hospital com base na tabela do SUS, sem passar do dobro dela."
+  ],
+  "hoje": "A lei já permite requisitar bens e serviços privados, com indenização, apenas em necessidades coletivas urgentes por perigo iminente, calamidade pública ou epidemia.",
+  "segundo_o_autor": "Segundo a justificação, a Constituição e a lei do SUS já admitem requisitar bens privados mediante indenização. A autora afirma que o texto deixa claro que a falta de UTI na rede pública justifica requisitar leitos privados, para que o paciente seja atendido em no máximo 24 horas. Ela argumenta que pagar no mínimo a tabela do SUS, até o dobro, não traz ônus excessivo aos hospitais.",
+  "depende_de": "Depende de regulamento que defina a forma da requisição; entra em vigor na publicação e não indica a fonte dos recursos.",
+  "gerado_em": "2026-12-22T14:38:57Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

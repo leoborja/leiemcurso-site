@@ -1,0 +1,49 @@
+{
+ "id": 2641844,
+ "titulo": "Limita os motivos que a Anvisa pode usar para barrar a importação de remédio para uso próprio",
+ "tldr": [
+  "A Anvisa só poderá restringir em geral a importação pessoal de remédios com motivação técnica de risco concreto ou de violação específica da lei sanitária, e não apenas por falta de registro no Brasil ou origem estrangeira.",
+  "Pessoas que importam remédios com receita para uso próprio e a Anvisa.",
+  "Tramita junto com outro projeto (apensado) na Comissão de Saúde da Câmara, onde foi recebido em 30/11/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:09:31Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2641844",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3168128",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.782, de 1999"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "5e1547b87f2d069e",
+ "hash_tramitacao": "5dbfcdafe9d5f0b8",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Anvisa é a agência federal que controla medicamentos e autoriza sua importação. O projeto trata de quem traz remédio do exterior só para o próprio tratamento, com receita, sem revender.",
+  "na_pratica": [
+   "A Anvisa fica proibida de barrar em geral essas importações só pela falta de registro no Brasil, pela origem estrangeira ou por risco presumido.",
+   "Remédio autorizado em país do Mercosul é tido como minimamente conforme, até prova técnica contrária, se for de uso próprio, com receita, quantidade compatível, compra lícita e norma harmonizada no bloco.",
+   "Em risco iminente, a Anvisa pode agir na hora, mas deve apresentar a prova técnica em até 60 dias; restrições devem vir com nota técnica pública.",
+   "As novas regras não valem para importação comercial ou de pesquisa; a liberação sem registro no Brasil também não vale para remédios controlados."
+  ],
+  "hoje": "A Anvisa pode proibir a importação de produtos em caso de violação da lei ou de risco iminente à saúde, e deve dar aval à importação de medicamentos.",
+  "segundo_o_autor": "Segundo a justificação, o objetivo é impedir restrições gerais baseadas só em risco presumido, origem estrangeira ou falta de registro. O autor afirma que o texto mantém o poder da Anvisa, mas exige prova técnica e a medida menos restritiva. Ele argumenta que a venda irregular por terceiros deve ser punida diretamente, sem prejudicar o paciente com receita.",
+  "depende_de": "Entra em vigor 90 dias após a publicação.",
+  "gerado_em": "2026-12-22T04:09:31Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

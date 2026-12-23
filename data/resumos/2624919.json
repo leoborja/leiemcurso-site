@@ -1,0 +1,49 @@
+{
+ "id": 2624919,
+ "titulo": "Limita o uso de reconhecimento facial na checagem de idade na internet e prioriza o gov.br",
+ "tldr": [
+  "Biometria facial e foto de documento só podem ser usadas para checar idade se não houver opção menos invasiva, com software aberto e sem guardar dados. A checagem deve preferir o gov.br.",
+  "Lojas de aplicativos, sistemas operacionais e demais serviços que checam a idade de usuários, e os usuários da internet.",
+  "Aguarda designação de relator na Comissão de Comunicação da Câmara, onde chegou em 25/06/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T06:42:03Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2624919",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3130439",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 15.211, de 2025"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "a64ec4aaa4768634",
+ "hash_tramitacao": "c960019bcd2833e2",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A lei conhecida como ECA Digital protege crianças e adolescentes na internet e obriga lojas de aplicativos e sistemas operacionais a verificar a idade dos usuários. Os dados coletados nessa checagem só podem ser usados para esse fim.",
+  "na_pratica": [
+   "Lojas de aplicativos e sistemas operacionais só podem usar biometria facial ou foto de documento para checar idade se não houver alternativa menos invasiva.",
+   "Quem usar essas tecnologias deve adotar software de código aberto e fica proibido de guardar, compartilhar ou reutilizar as imagens e dados biométricos.",
+   "A verificação de idade deve priorizar a integração com o gov.br ou sistema público ligado ao CPF, sem coleta de imagens por empresas privadas.",
+   "Os provedores recebem só a confirmação da faixa de idade e ficam proibidos de guardar o CPF ou ligar uma verificação a outra do mesmo usuário."
+  ],
+  "hoje": "A lei exige medidas proporcionais, auditáveis e seguras para checar a idade e veda usar esses dados para outro fim, mas não limita a biometria nem prevê o uso do gov.br.",
+  "segundo_o_autor": "Segundo a justificação, a regulamentação do ECA Digital já proíbe guardar imagens e formar bancos de dados, mas não há como fiscalizar isso. O autor afirma que softwares fechados impedem o poder público e a sociedade de saber como os dados são tratados. Ele defende o gov.br como opção que reduz o envio de dados sensíveis a várias empresas privadas.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T06:42:03Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

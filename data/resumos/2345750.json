@@ -1,0 +1,44 @@
+{
+ "id": 2345750,
+ "titulo": "Define que a energia que o consumidor gera e joga na rede vale o mesmo que a energia que ele compra",
+ "tldr": [
+  "A energia de painéis solares ou outras fontes que o consumidor envia à rede seria descontada da conta pelo mesmo valor da tarifa que ele paga à distribuidora.",
+  "Consumidores que geram a própria energia em pequenas ou médias instalações e as distribuidoras de energia.",
+  "Arquivado em 30/11/2023, como prejudicado, depois que o Plenário aprovou em 29/11/2023 um texto substitutivo ao PL 11.247/2018. Tramitava junto com o PL 1156/2019."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T16:33:40Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2345750",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2231147",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "3e0eb9428ac56aee",
+ "hash_tramitacao": "60007417f1614dd9",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Na micro e minigeração distribuída, o consumidor produz energia em casa ou na empresa, em geral com painéis solares, e envia à rede da distribuidora o que sobra para abater o que consome depois.",
+  "na_pratica": [
+   "Consumidores com geração própria têm a energia enviada à rede valorizada pela mesma tarifa que pagam pelo consumo.",
+   "Contam como microgeração as instalações de até 75 quilowatts e como minigeração as de mais de 75 até 5.000 quilowatts, com fonte renovável ou cogeração qualificada.",
+   "Esses consumidores passam a ser cobrados apenas por tarifa de consumo de energia."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a Aneel prepara mudanças para que a energia enviada pelo consumidor valha menos que a comprada da distribuidora. O autor afirma que isso obrigaria a instalar mais painéis para abater o mesmo consumo e desestimularia a geração própria. Ele argumenta que a energia solar não polui e gera mais empregos que as fontes tradicionais.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-22T16:33:40Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

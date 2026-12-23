@@ -1,0 +1,49 @@
+{
+ "id": 2616963,
+ "titulo": "Inclui automaticamente na tarifa social de energia aposentados e pensionistas do INSS que ganham até 1 mínimo",
+ "tldr": [
+  "Aposentados e pensionistas do INSS com benefício de até um salário mínimo passam a receber o desconto na conta de luz sem precisar estar no CadÚnico, por cruzamento de dados.",
+  "Aposentados e pensionistas do INSS com até um salário mínimo, o INSS, as distribuidoras de energia e a agência reguladora do setor elétrico.",
+  "Aguarda parecer da relatoria na Comissão de Minas e Energia da Câmara; o prazo de emendas terminou em 01/09/2026 sem emendas."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T05:13:58Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2616963",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3114779",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 12.212, de 2010"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "9185ff2ac83fde93",
+ "hash_tramitacao": "a12e9f20ffaaf6e0",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Tarifa Social de Energia Elétrica é um desconto na conta de luz para famílias de baixa renda, aplicado pelas distribuidoras. Para indígenas e quilombolas, a lei diz que o desconto é pago pela Conta de Desenvolvimento Energético, fundo do setor elétrico.",
+  "na_pratica": [
+   "Aposentados e pensionistas com benefício de até um salário mínimo, titulares da conta ou da família que a paga, entram no desconto sem inscrição no CadÚnico.",
+   "O consumo da residência precisa respeitar os limites previstos na regulamentação.",
+   "O Poder Executivo deve integrar os sistemas do INSS às bases das distribuidoras, respeitando a proteção de dados.",
+   "A agência reguladora do setor elétrico define os procedimentos, inclusive a atualização periódica do cadastro."
+  ],
+  "hoje": "O desconto vale para famílias no CadÚnico com renda por pessoa de até meio salário mínimo ou com morador que recebe o BPC; cobre 100% do consumo até 80 kWh por mês.",
+  "segundo_o_autor": "Segundo a justificação, muitos aposentados de baixa renda ficam sem o desconto por não terem feito ou atualizado a inscrição no CadÚnico, embora o INSS já conheça sua renda. O autor afirma que usar os dados do INSS troca uma barreira burocrática por um critério objetivo. Ele cita que aproximadamente 21,9 milhões de benefícios do INSS estão na faixa do piso previdenciário.",
+  "depende_de": "O Poder Executivo deve regulamentar em 90 dias; o texto não indica a fonte dos recursos para os novos descontos.",
+  "gerado_em": "2026-12-22T05:13:58Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

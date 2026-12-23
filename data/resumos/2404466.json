@@ -1,0 +1,49 @@
+{
+ "id": 2404466,
+ "titulo": "Substitui a urna eletrônica pelo voto em cédula de papel a partir das eleições de 2026",
+ "tldr": [
+  "Acaba o sistema eletrônico de votação e de contagem de votos. As eleições passam a usar cédulas de papel impressas pela Justiça Eleitoral, com tecnologia contra clonagem e rastreio do papel até a urna.",
+  "Eleitores, candidatos e a Justiça Eleitoral, em todas as eleições gerais e municipais.",
+  "Aguarda a escolha de relator na Comissão de Constituição e Justiça e de Cidadania da Câmara, que recebeu o texto em 04/12/2023. Tramita com prioridade e depois vai ao Plenário."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:37:10Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2404466",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2360850",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.504, de 1997",
+  "Lei nº 4.737, de 1965"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "4c7f5ab6aa273ab4",
+ "hash_tramitacao": "3b7db9de9653b60f",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A lei das eleições define como se vota no país. Hoje a votação e a soma dos votos são feitas pela urna eletrônica, e a cédula de papel só pode ser usada em caráter excepcional, com autorização do Tribunal Superior Eleitoral.",
+  "na_pratica": [
+   "A Justiça Eleitoral passa a ter de imprimir cédulas oficiais em papel opaco, com tecnologia contra clonagem e rastreio do papel da impressão até o depósito na urna.",
+   "Eleitores passam a votar em cédula de papel nas eleições a partir de 2026, seguindo as regras de votação manual da lei e do Código Eleitoral.",
+   "Deixam de valer as regras sobre a urna eletrônica, como o voto pelo número do candidato e a assinatura digital do arquivo de votos."
+  ],
+  "hoje": "A votação e a contagem são eletrônicas; o Tribunal Superior Eleitoral só pode autorizar cédulas em caso excepcional. As cédulas atuais são de papel opaco e tinta preta, sem exigência de recursos contra clonagem.",
+  "segundo_o_autor": "Segundo a justificação, o Brasil usou a cédula de papel por décadas, com sigilo do voto e possibilidade de recontagem, e há dúvidas de eleitores sobre a segurança do sistema eletrônico. O autor afirma que a volta do papel, com recursos contra fraude, traz credibilidade e paz eleitoral. Ele cita os Estados Unidos e a Argentina como países que votam em papel, e diz que na Argentina o resultado saiu menos de quatro horas após o fim da votação.",
+  "depende_de": "Entra em vigor na data de publicação, com as novas regras valendo a partir das eleições de 2026; o texto não indica a fonte dos recursos para imprimir as cédulas.",
+  "gerado_em": "2026-12-22T15:37:10Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

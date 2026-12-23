@@ -1,0 +1,47 @@
+{
+ "id": 2599928,
+ "titulo": "Fixa piso dos professores em R$ 5.130,63 e muda o cálculo do reajuste anual",
+ "tldr": [
+  "O piso nacional dos professores da rede pública passa a ser reajustado pela inflação mais metade do crescimento real da receita do Fundeb. A lei também dá à União até 31/12/2028 para identificar terrenos de marinha e à beira de rios.",
+  "Professores e profissionais de suporte pedagógico da educação básica pública, inclusive temporários, e estados e municípios.",
+  "Virou a Lei 15.437 em 18/06/2026, publicada em 19/06/2026. A Câmara aprovou o texto em 20/05/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-14T22:41:58Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2599928",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3075288",
+ "inteiro_teor": "completo",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/L15437.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "14ee203e23dc06af",
+ "hash_tramitacao": "c145c6e2fcf2dc91",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O piso salarial do magistério é o mínimo que estados e municípios devem pagar a professores da rede pública. É bancado, entre outras fontes, pelo Fundeb, fundo formado por impostos de estados e municípios com complemento da União.",
+  "na_pratica": [
+   "O Ministro da Educação deve publicar o novo valor do piso até o último dia útil de janeiro, com efeito desde janeiro.",
+   "O reajuste é a inflação pelo INPC do ano anterior mais 50% da média de crescimento real da receita do Fundeb nos 5 anos anteriores.",
+   "O reajuste não pode ficar abaixo do INPC nem acima do crescimento nominal da receita do Fundeb nos 2 anos anteriores.",
+   "O Ministério da Educação deve publicar todo ano, em dados abertos, a memória de cálculo do reajuste."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a exposição de motivos, a lei do piso citava trechos da Constituição que mudaram em 2020, o que levou alguns estados e municípios a questionar sua aplicação. A atualização das referências encerraria a dúvida, e a nova fórmula garantiria ao menos a reposição da inflação. Pela fórmula antiga, o reajuste de 2026 seria de 0,37%, abaixo do INPC de 2025, de 3,90%. O texto original não tratava dos terrenos de marinha.",
+  "depende_de": "Entra em vigor na publicação; o valor anual depende de ato do Ministro da Educação editado até o fim de janeiro.",
+  "gerado_em": "2026-12-14T22:41:58Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

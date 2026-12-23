@@ -1,0 +1,49 @@
+{
+ "id": 2667337,
+ "titulo": "Obriga integrar dados de monitoramento ambiental da Amazônia Legal no sistema nacional de informações",
+ "tldr": [
+  "Os dados de monitoramento da Amazônia produzidos pelos órgãos ambientais passam a ser reunidos no sistema nacional de informações ambientais e analisados com inteligência artificial e satélites.",
+  "Órgãos ambientais federais, estaduais e municipais que monitoram a Amazônia Legal.",
+  "Apresentado na Câmara dos Deputados em 17/12/2026; ainda não foi enviado às comissões."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T05:01:37Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667337",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3219225",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 6.938, de 1981",
+  "Lei Complementar nº 124, de 2007"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "54c37a20dfaa10bc",
+ "hash_tramitacao": "9d603c9259270418",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Política Nacional do Meio Ambiente tem instrumentos como licenciamento e o sistema nacional de informações sobre o meio ambiente. O Sisnama é o conjunto de órgãos ambientais da União, estados e municípios.",
+  "na_pratica": [
+   "Órgãos ambientais devem compartilhar dados em formatos compatíveis, com fonte, data e localização identificadas.",
+   "A análise conjunta deve usar inteligência artificial e sensoriamento remoto para detectar desmatamento, incêndios e degradação.",
+   "Os alertas gerados devem informar suas fontes e limitações técnicas."
+  ],
+  "hoje": "A lei já prevê o sistema nacional de informações sobre o meio ambiente como instrumento da política ambiental, sem regras específicas para a Amazônia.",
+  "segundo_o_autor": "Segundo a justificação, proteger a Amazônia depende de dados de qualidade disponíveis para quem decide. O autor cita dado do INPE de desmatamento estimado em 3.335 quilômetros quadrados entre agosto de 2025 e julho de 2026. Ele afirma que exigências mínimas de integração reduzem retrabalho e permitem usar em conjunto as bases existentes.",
+  "depende_de": "Entra em vigor 180 dias após publicada; a integração dos dados segue regulamento.",
+  "gerado_em": "2026-12-22T05:01:37Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

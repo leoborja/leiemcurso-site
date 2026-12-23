@@ -1,0 +1,44 @@
+{
+ "id": 1202503533,
+ "titulo": "Muda a divisão do ICMS da educação entre municípios mineiros para considerar o número de matrículas",
+ "tldr": [
+  "A parte do ICMS repassada aos municípios pelo critério educação passa a levar em conta também o número de matrículas de cada rede municipal, além dos resultados de aprendizagem e da equidade.",
+  "Os municípios de Minas Gerais e suas redes municipais de ensino.",
+  "Aguarda parecer de 1º turno na Comissão de Constituição e Justiça, que recebeu relatoria em 11/04/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:27:08Z",
+ "revisado": false,
+ "url_fonte": "https://www.almg.gov.br/projetos-de-lei/PL/3533/2025",
+ "url_inteiro_teor": "https://www.almg.gov.br/atividade-parlamentar/projetos-de-lei/texto/?tipo=PL&num=3533&ano=2025",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "a661e0e4ed4f910c",
+ "hash_tramitacao": "3e2110650d5e4bd5",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Parte do ICMS, imposto estadual, pertence aos municípios. Uma lei estadual de 2009 define como esse dinheiro é dividido, e uma das regras usa o Índice de Educação de cada município.",
+  "na_pratica": [
+   "Os valores do critério educação passam a ser divididos com base em melhoria da aprendizagem e equidade, ponderados pelo número de matrículas na rede municipal.",
+   "O nível socioeconômico dos alunos também é considerado na conta.",
+   "Os anexos da lei de 2009, que trazem as fórmulas de cálculo, devem ser ajustados à nova regra."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, uma lei estadual de 2023 mudou a divisão do ICMS da educação e deixou de considerar o número de alunos. O autor afirma que municípios com muita demanda passaram a receber menos por aluno que outros. Ele cita perda de R$325 milhões, até setembro de 2024, para os dez municípios mais populosos, e menciona ação desses municípios no Supremo Tribunal Federal.",
+  "depende_de": "Entra em vigor na publicação; os anexos de cálculo da lei de 2009 precisam ser adequados à nova regra.",
+  "gerado_em": "2026-12-22T04:27:08Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

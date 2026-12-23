@@ -1,0 +1,48 @@
+{
+ "id": 2449152,
+ "titulo": "Define que ex-sócio só responde por dívida trabalhista se a cobrança chegar a ele em até dois anos da saída",
+ "tldr": [
+  "O prazo de dois anos passa a ser contado até o redirecionamento da cobrança ao ex-sócio. A ordem de cobrança fica: empresa, sócios atuais e, por último, ex-sócios.",
+  "Ex-sócios de empresas, sócios atuais, empresas com dívidas trabalhistas e trabalhadores que cobram na Justiça do Trabalho.",
+  "Aprovado nas comissões da Câmara sem passar pelo Plenário, foi enviado ao Senado em 18/03/2026, onde aguarda análise."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:02:24Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2449152",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2454772",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.467"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "6ceb06e40d23eac4",
+ "hash_tramitacao": "dc374412f89fb29b",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Na CLT, o sócio que sai de uma empresa pode ter de pagar dívidas trabalhistas do período em que era sócio, quando a empresa não paga.",
+  "na_pratica": [
+   "O ex-sócio só pode ser cobrado se a execução for redirecionada a ele até dois anos depois de registrada sua saída.",
+   "A cobrança deve ir primeiro à empresa, depois aos sócios atuais e só então ao ex-sócio.",
+   "Se ficar provada fraude na saída do sócio, ele responde junto com os demais, sem essa ordem."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, juízes contam o prazo de dois anos de formas diferentes: até a ação contra a empresa ou até a cobrança contra o ex-sócio. A autora afirma que a primeira leitura permite responsabilizar ex-sócios para sempre e que o texto fixa a segunda. Ela cita casos de ex-sócios cobrados 10 anos após a saída e compara com a proposta de novo Código Civil.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-23T00:02:23Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

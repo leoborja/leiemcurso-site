@@ -1,0 +1,50 @@
+{
+ "id": 2263594,
+ "titulo": "Transforma o BPC em pensão para dependentes e cuidador após a morte do beneficiário",
+ "tldr": [
+  "Quando o beneficiário do BPC morre, o valor deixa de acabar e vira uma pensão assistencial do mesmo valor, dividida em partes iguais entre dependentes e o cuidador não remunerado.",
+  "Dependentes de idosos e pessoas com deficiência que recebem o BPC e seus cuidadores ou atendentes não remunerados.",
+  "A Comissão de Previdência e Família aprovou texto alternativo em 27/11/2024. Tramita junto com outros 7 projetos e aguarda relator na Comissão de Finanças e Tributação."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T01:32:04Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2263594",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1933361",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.742, de 1993",
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "f3c4165f75a374fd",
+ "hash_tramitacao": "78abd7cae93f94c1",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O BPC é um salário mínimo mensal pago pela assistência social a idosos com 65 anos ou mais e a pessoas com deficiência de família com renda por pessoa de até 1/4 do salário mínimo.",
+  "na_pratica": [
+   "Com a morte do beneficiário, o BPC passa a ser pago como pensão assistencial aos dependentes e ao cuidador informal ou atendente pessoal não remunerado.",
+   "A pensão tem o mesmo valor do BPC e é dividida em partes iguais.",
+   "Quem é dependente segue as regras da pensão por morte do INSS.",
+   "Os pensionistas devem cumprir as mesmas regras de renda baixa e proibição de acumular benefícios que valem para o BPC."
+  ],
+  "hoje": "A lei garante o BPC só ao idoso ou à pessoa com deficiência de baixa renda e proíbe acumulá-lo com outro benefício da seguridade social; ela não prevê conversão em pensão.",
+  "segundo_o_autor": "Segundo a justificação, a morte do beneficiário encerra o BPC e pode deixar filhos e cuidadores sem renda. O autor afirma que a pensão garante a subsistência de quem também comprovar renda baixa, usando as regras de dependentes da pensão do INSS. Ele argumenta que pais e cuidadores muitas vezes largam o trabalho para cuidar da pessoa com deficiência.",
+  "depende_de": "Entra em vigor na publicação; o texto não indica a fonte dos recursos para as novas pensões.",
+  "gerado_em": "2026-12-23T01:32:04Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "id": 2452208,
+ "titulo": "Permite que a audiência de conciliação nos Juizados Especiais não aconteça se as duas partes recusarem acordo",
+ "tldr": [
+  "A audiência de conciliação deixa de ser feita quando autor e réu declaram por escrito que não querem acordo. O autor avisa no pedido inicial; o réu, até 10 dias antes da audiência.",
+  "Pessoas e empresas que processam ou são processadas nos Juizados Especiais.",
+  "Tramita junto com o PL 2712/2024 na Comissão de Constituição e Justiça da Câmara. Em 08/07/2026 o PL 2528/2026 foi anexado a ele."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T06:21:21Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2452208",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2463412",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.099, de 1995"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "fe4aa5c40834eca5",
+ "hash_tramitacao": "7f2a3acc26d1044b",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Os Juizados Especiais são órgãos da Justiça criados pela União e pelos estados para conciliar e julgar causas de menor complexidade. Pela lei, quando as partes comparecem, começa logo uma sessão de conciliação.",
+  "na_pratica": [
+   "Autor e réu que declararem expressamente não ter interesse em acordo ficam dispensados da audiência de conciliação.",
+   "O autor deve dizer no pedido inicial que não quer acordo.",
+   "O réu deve informar o desinteresse por petição apresentada com 10 dias de antecedência da data da audiência."
+  ],
+  "hoje": "A lei manda abrir a sessão de conciliação logo que as duas partes comparecem, sem prever a dispensa dessa etapa.",
+  "segundo_o_autor": "Segundo a justificação, muitas partes não querem conciliar, por já terem tentado acordo fora da Justiça ou por acharem que só um juiz resolve o caso. O autor afirma que a audiência obrigatória atrasa o processo, gera custos e ocupa o sistema. Ele diz que a conciliação continua como opção e que a audiência só deixa de ocorrer se as duas partes pedirem.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T06:21:21Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "id": 2600627,
+ "titulo": "Cria sistema nacional de alerta sobre pessoas com registros repetidos de comportamento de risco",
+ "tldr": [
+  "Bancos de dados públicos passam a ser cruzados para gerar alertas internos sobre padrões repetidos de condutas de risco. O alerta não gera prisão nem antecedente, mas pode levar a acompanhamento policial.",
+  "Órgãos de segurança pública da União, estados e municípios e pessoas com registros repetidos em bases públicas.",
+  "Aguarda parecer na Comissão de Segurança Pública e Combate ao Crime Organizado da Câmara; o prazo de emendas terminou em 25/03/2026 sem emendas."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T05:47:14Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2600627",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3078138",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "c60a048a76c716f1",
+ "hash_tramitacao": "3e753ab947005bd8",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O sistema proposto, chamado Sinacar, ligaria-se ao Sistema Único de Segurança Pública, que reúne as polícias e outros órgãos de segurança do país para atuar de forma coordenada.",
+  "na_pratica": [
+   "Órgãos públicos passam a cruzar registros já existentes para gerar alertas sobre condutas repetidas, mesmo que não sejam crime.",
+   "Um alerta pode levar a acompanhamento policial, troca de informações entre órgãos ou pedido ao juiz, mas não a prisão automática.",
+   "Fica proibido usar o sistema para fins políticos, perseguição ou decisões só automáticas, e quem o usar mal responde nas esferas civil, penal e administrativa.",
+   "A adesão ao sistema pode ser considerada critério de prioridade no acesso a recursos federais de segurança."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, autores de crimes violentos costumam ter ocorrências anteriores espalhadas em bases diferentes, sem que o Estado veja o padrão. O autor afirma que o sistema integra dados já existentes para agir antes do crime, sem vigilância em massa. Segundo ele, a prioridade a recursos federais estimula os estados a aderir.",
+  "depende_de": "Depende de regulamentação pelo Poder Executivo, que deve definir critérios de alerta, auditoria e descarte de dados; entra em vigor na publicação.",
+  "gerado_em": "2026-12-22T05:47:14Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

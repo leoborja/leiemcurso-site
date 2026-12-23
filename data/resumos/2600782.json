@@ -1,0 +1,45 @@
+{
+ "id": 2600782,
+ "titulo": "Garante passagem livre e devolução em dobro quando a tag de pedágio falha",
+ "tldr": [
+  "Se a tag de pedágio de cliente em dia não for lida, a concessionária deve liberar o veículo sem cobrar no local. Se cobrar, deve devolver o dobro em até 48 horas ou dar crédito em dobro.",
+  "Motoristas com tag de pedágio ativa e concessionárias de rodovias.",
+  "Aguarda votação na Comissão de Viação e Transportes da Câmara, com parecer do relator pela aprovação. Foi retirada de pauta, a pedido aprovado, em 09/12/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T03:41:12Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2600782",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3078404",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "19243ab7f04ade9a",
+ "hash_tramitacao": "c7c47de87c2aaab0",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A tag é um adesivo eletrônico que permite pagar o pedágio sem parar, com débito feito por uma empresa administradora do meio de pagamento. As rodovias concedidas são administradas por empresas privadas, fiscalizadas por uma agência reguladora.",
+  "na_pratica": [
+   "Concessionárias passam a ter de liberar o veículo após conferir a placa, sem cobrança no local, quando a tag de cliente regular falhar.",
+   "A regra não vale se faltar saldo, crédito ou autorização para cobrar a tarifa.",
+   "Concessionárias que cobrarem por falha própria devem devolver o dobro em até 48 horas ou dar crédito em dobro para passagens futuras.",
+   "A concessionária que descumprir fica sujeita às punições do contrato de concessão e da agência reguladora."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, falhas de leitura da tag obrigam motoristas em dia a pagar de novo, sobretudo onde não há rota alternativa sem pedágio, e depois buscar a devolução. O autor afirma que o texto trata só da falha da concessionária e não protege quem fura o pedágio ou não tem saldo.",
+  "depende_de": "Entra em vigor 180 dias após a publicação; a agência reguladora das rodovias federais deve regulamentar verificação, falhas e devoluções.",
+  "gerado_em": "2026-12-22T03:41:12Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

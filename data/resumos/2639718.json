@@ -1,0 +1,45 @@
+{
+ "id": 2639718,
+ "titulo": "Obriga hospitais a exibir QR Code para o paciente conferir o registro do médico no conselho",
+ "tldr": [
+  "Hospitais públicos e privados passam a ter de afixar QR Codes em recepções, consultórios e emergências que levem a uma consulta do registro do médico, com nome, foto e situação.",
+  "Hospitais públicos e privados, médicos em atividade neles, pacientes e acompanhantes.",
+  "Aguarda a escolha de relator na Comissão de Saúde da Câmara, que recebeu o texto em 03/11/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:46:17Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2639718",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3162805",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "e3002360524bac2c",
+ "hash_tramitacao": "009b8f48b5932b0b",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Para exercer a medicina, o médico precisa estar inscrito no Conselho Regional de Medicina do seu estado. O Conselho Federal de Medicina mantém uma base pública com os dados desses registros.",
+  "na_pratica": [
+   "Hospitais devem afixar QR Codes com identificação padronizada e instrução simples em recepções, enfermarias, consultórios e pronto-socorro.",
+   "Ao digitar o número de inscrição do médico, o paciente deve ver nome completo, foto e se o registro está suspenso, cassado ou com impedimento.",
+   "O hospital deve manter o sistema funcionando, trocar códigos danificados na hora e garantir internet nos locais.",
+   "O hospital que descumprir recebe advertência, depois multa e pode ter o alvará suspenso ou cassado; a reincidência em 12 meses dobra a pena."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, pessoas sem habilitação ou usando identidade de médicos registrados expõem pacientes a riscos. O autor cita uma operação da Polícia Civil de São Paulo que investigou pessoas com identidade falsa que atenderam por cerca de dois anos em hospital privado. Segundo ele, o QR Code dá ao paciente um meio simples e gratuito de checagem, com pouco custo para hospitais que já têm internet.",
+  "depende_de": "Entra em vigor na publicação; o valor da multa será fixado em regulamento, e o dinheiro arrecadado vai para o Fundo Nacional de Saúde.",
+  "gerado_em": "2026-12-23T00:46:17Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

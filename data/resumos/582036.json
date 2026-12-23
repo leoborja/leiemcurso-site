@@ -1,0 +1,47 @@
+{
+ "id": 582036,
+ "titulo": "Atualiza custas da Justiça Federal e do STJ e cria fundos para modernizar esses tribunais",
+ "tldr": [
+  "As taxas cobradas para processar ações na Justiça Federal ganham novas tabelas com correção anual pela inflação. O dinheiro vai para fundos de modernização dos tribunais e não pode pagar salários.",
+  "Quem processa ou é processado na Justiça Federal e no STJ, os tribunais federais, o Ministério Público da União e a Defensoria Pública da União.",
+  "Virou a Lei 15.498 em 04/09/2026, com veto parcial. A Câmara aprovou o texto do Senado em 12/08/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-14T22:41:58Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=582036",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1103080",
+ "inteiro_teor": "completo",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/L15498.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "22aa877882321584",
+ "hash_tramitacao": "32a9010968e02b36",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Custas judiciais são taxas que quem entra com uma ação paga ao tribunal. Na Justiça Federal, o Conselho da Justiça Federal regulamenta essa cobrança e passa a administrar o novo fundo que recebe esse dinheiro.",
+  "na_pratica": [
+   "As tabelas de custas da Justiça Federal passam a ser corrigidas todo ano pela inflação medida pelo IPCA.",
+   "O Conselho da Justiça Federal administra o Fejufe e divide o dinheiro entre os tribunais regionais por volume de processos, desempenho, tamanho do território e regiões de difícil acesso.",
+   "Das custas, 9% vão ao fundo do Ministério Público da União, 6% ao do Conselho Nacional de Justiça e 5% ao da Defensoria Pública da União.",
+   "Quem tem renda na faixa de maior desconto do imposto de renda tem presumido o direito à justiça gratuita; acima dela, precisa provar que não pode pagar."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, com o fim da UFIR em 2000 os valores das custas ficaram congelados e passaram a não cobrir nem o custo de recolhê-los. O texto original propunha uma nova lei completa sobre custas, mantendo o pagamento de metade na entrada da ação e metade no recurso, para desestimular recursos só para atrasar. A lei publicada altera a lei de 1996 em vez de revogá-la e cria os fundos, o que o projeto original não previa.",
+  "depende_de": "As novas tabelas e a regra de custas do STJ valem a partir de 1º de janeiro do ano seguinte à publicação, com no mínimo 90 dias; o Conselho da Justiça Federal regulamenta o fundo.",
+  "gerado_em": "2026-12-14T22:41:58Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

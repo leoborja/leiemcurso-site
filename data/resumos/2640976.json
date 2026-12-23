@@ -1,0 +1,49 @@
+{
+ "id": 2640976,
+ "titulo": "Define que estado cobra imposto sobre doações feitas por quem mora no exterior",
+ "tldr": [
+  "Quando o doador mora fora do Brasil, o imposto estadual sobre doações passa a ser cobrado pelo estado onde mora quem recebe. Se quem recebe também não mora no país, não há cobrança.",
+  "Pessoas que recebem doações de quem mora no exterior, além dos estados e do Distrito Federal, que cobram o imposto.",
+  "Apresentado em 17/07/2026, aguarda despacho do Presidente da Câmara dos Deputados e ainda não foi enviado às comissões."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T01:46:17Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2640976",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3164743",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "91d367b2882fc43f",
+ "hash_tramitacao": "2f2e014b77598377",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O ITCMD é o imposto cobrado pelos estados e pelo Distrito Federal sobre heranças e doações de quaisquer bens ou direitos.",
+  "na_pratica": [
+   "Quem recebe doação de alguém que mora fora do país passa a pagar o imposto ao estado ou ao Distrito Federal onde mora.",
+   "Se quem recebe não mora no Brasil, não há imposto.",
+   "A regra vale para aplicações no exterior, cotas de empresas estrangeiras, criptomoedas guardadas fora do país e trusts.",
+   "Dois estados não podem cobrar o imposto sobre a mesma doação, e os estados devem ajustar suas leis."
+  ],
+  "hoje": "A Constituição diz que, se o doador mora no exterior, a definição de qual estado cobra o imposto deve ser feita por lei complementar.",
+  "segundo_o_autor": "Segundo a justificação, o Supremo Tribunal Federal decidiu que os estados não podem cobrar o imposto nesses casos sem uma lei complementar nacional. O autor afirma que a falta de regra comum gera disputas na Justiça e tratamento desigual entre contribuintes de estados diferentes. Ele diz que o texto também alcança bens novos, como criptoativos e estruturas de patrimônio no exterior.",
+  "depende_de": "Entra em vigor na publicação; os estados precisam adaptar suas leis e o texto respeita a decisão do Supremo sobre o tema.",
+  "gerado_em": "2026-12-15T01:46:17Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

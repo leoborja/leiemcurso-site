@@ -1,0 +1,45 @@
+{
+ "id": 2497231,
+ "titulo": "Regulamenta a advocacia dativa e cria fundo para pagar advogados que atendem pessoas sem recursos",
+ "tldr": [
+  "Juízes nomeiam advogados dativos por rodízio organizado pela OAB, só depois de consultar a Defensoria. Eles recebem pela tabela da OAB em até 60 dias, com dinheiro de um fundo próprio.",
+  "Advogados dativos, pessoas sem dinheiro para pagar advogado, Defensorias, tribunais, OAB, estados e municípios.",
+  "Aguarda parecer na Comissão de Finanças e Tributação da Câmara. Em 17/06/2025 foi pedido que tramite junto com outro projeto sobre advocacia dativa."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T06:31:09Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2497231",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2885673",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "9f6c066ad55fe1a2",
+ "hash_tramitacao": "1a85599045678378",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O advogado dativo é um advogado particular nomeado pelo juiz para defender de graça quem não pode pagar, quando a Defensoria Pública não consegue atender. O pagamento sai de dinheiro público.",
+  "na_pratica": [
+   "Juízes devem consultar a Defensoria antes de nomear e escolher o advogado por uma lista de rodízio da OAB em cada estado.",
+   "Advogados dativos recebem pela tabela da OAB aprovada pelo Judiciário, em até 60 dias após cada fase do processo, com correção se houver atraso.",
+   "O Fundo de Assistência Judiciária recebe parte das custas judiciais e dos cartórios, verbas da União, estados e municípios e honorários pagos pelos perdedores.",
+   "Um conselho com Defensoria, tribunal, OAB, Ministério Público e sociedade civil administra o fundo e publica relatórios a cada três meses."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a Defensoria Pública não tem estrutura para atender toda a população pobre. O autor cita estudo segundo o qual 75% dos municípios brasileiros não contam com defensores públicos. Ele afirma que regras nacionais de nomeação, pagamento e fiscalização acabam com diferenças entre estados e com atrasos nos honorários. Também lembra que o STF já reconheceu a advocacia dativa como complemento à Defensoria.",
+  "depende_de": "Entra em vigor na publicação. Estados e municípios têm 180 dias para regulamentar. O fundo usa custas judiciais e verbas dos orçamentos públicos.",
+  "gerado_em": "2026-12-22T06:31:09Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

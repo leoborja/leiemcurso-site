@@ -1,0 +1,50 @@
+{
+ "id": 2351142,
+ "titulo": "Muda as regras de renegociação de dívidas do Fies, com descontos de até 99% para quitar o saldo",
+ "tldr": [
+  "Estudantes com parcelas do Fies atrasadas em 31/01/2023 podem quitar a dívida com desconto e em até 8 parcelas trimestrais. Quem tiver o acordo cancelado espera 1 ano, e não 2, para fazer outro.",
+  "Estudantes com dívidas atrasadas no Fies, agentes financeiros e empresas contratadas para cobrar essas dívidas.",
+  "Tramita junto com o PL 828/2023. Foi recebido pela Comissão de Finanças e Tributação em 30/08/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:49:54Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2351142",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2242434",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 10.260, de 2001",
+  "Lei nº 14.375, de 2022"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "68280f849cc76519",
+ "hash_tramitacao": "f525ad53325a4dca",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Fies é o fundo federal que empresta dinheiro a estudantes para pagar cursos superiores. Entre suas receitas estão verbas do orçamento do Ministério da Educação, e a dívida é cobrada por bancos e empresas contratadas.",
+  "na_pratica": [
+   "Estudantes com dívida atrasada há mais de 360 dias em 31/01/2023 e inscritos no CadÚnico ou que receberam o Auxílio Emergencial 2021 podem ter desconto de até 99% ao quitar tudo.",
+   "Os demais com atraso de mais de 360 dias podem ter desconto de até 77% do total da dívida.",
+   "O saldo pode ser pago em até 8 parcelas trimestrais corrigidas pela Selic, com entrada de até 1 salário-mínimo.",
+   "Agentes financeiros devem, e empresas contratadas podem, cobrar na Justiça financiamentos feitos até o segundo semestre de 2022."
+  ],
+  "hoje": "Hoje a cobrança na Justiça alcança financiamentos feitos até o segundo semestre de 2017, e quem tem o acordo cancelado fica 2 anos sem poder renegociar.",
+  "segundo_o_autor": "Segundo a justificação, poucos brasileiros concluem o ensino superior e a evasão cresceu. O autor cita que a taxa de evasão chegou a 37,2% em 2020. Ele afirma que a crise econômica e a pandemia reduziram as matrículas em faculdades privadas e que facilitar a quitação das dívidas do Fies ajuda os estudantes.",
+  "depende_de": "Entra em vigor na publicação; o valor da entrada do parcelamento depende de regulamento do comitê gestor do Fies.",
+  "gerado_em": "2026-12-22T15:49:54Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

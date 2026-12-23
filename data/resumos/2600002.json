@@ -1,0 +1,50 @@
+{
+ "id": 2600002,
+ "titulo": "Cria prontuário social único e garante continuidade do atendimento social quando a família muda de cidade",
+ "tldr": [
+  "O histórico de atendimento de famílias na assistência social passa a ficar num registro nacional ligado ao CPF e a acompanhá-las se mudarem de cidade ou estado.",
+  "Pessoas e famílias atendidas pela assistência social, União, estados, municípios e entidades da rede socioassistencial.",
+  "Aprovado com texto alternativo na Comissão de Previdência, Assistência Social, Infância, Adolescência e Família em 09/12/2026. Chegou à Comissão de Finanças e Tributação em 14/12/2026 e aguarda relator."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T14:16:08Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2600002",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3075807",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 8.742, de 1993",
+  "Lei nº 13.709, de 2018"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "6750ca72bcf1fcd7",
+ "hash_tramitacao": "510006a61b11b7f1",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Sistema Único de Assistência Social (SUAS) organiza os serviços e benefícios de assistência social do país, uma política não contributiva prestada por União, estados e municípios com entidades da sociedade.",
+  "na_pratica": [
+   "Unidades públicas e entidades inscritas nos conselhos de assistência social podem registrar atendimentos num prontuário nacional padronizado, identificado pelo CPF.",
+   "Ninguém pode ter atendimento negado por falta de CPF ou registro; nesses casos usa-se um identificador provisório.",
+   "Os órgãos não podem exigir do usuário documento que já esteja em bases públicas integradas, salvo impossibilidade técnica justificada.",
+   "Quando a família se muda, o ente federativo de destino (estado, DF ou município) deve assumir o acompanhamento com base no histórico recebido."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, quando uma família muda de cidade o acompanhamento costuma ser interrompido, com repetição de entrevistas e perda do histórico. O autor afirma que um prontuário nacional e regras de transferência com prazos e responsáveis evitam esse recomeço. Ele cita como exemplo países nórdicos, onde mudar de lugar não reinicia processos.",
+  "depende_de": "O Poder Executivo deve regulamentar em 180 dias; a implantação será progressiva, por cronograma em regulamento, com apoio técnico e financeiro da União.",
+  "gerado_em": "2026-12-15T14:16:08Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

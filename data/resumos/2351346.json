@@ -1,0 +1,47 @@
+{
+ "id": 2351346,
+ "titulo": "Permite cobrar na Justiça de forma direta contratos eletrônicos com assinatura digital, sem testemunhas",
+ "tldr": [
+  "Contratos assinados eletronicamente com certificado digital oficial passam a valer como título que permite cobrança direta na Justiça, sem exigir assinatura de testemunhas.",
+  "Empresas e pessoas que fecham contratos pela internet com assinatura digital, credores e devedores.",
+  "Tramita junto com o PL 2359/2020 na Comissão de Indústria, Comércio e Serviços da Câmara, onde teve relator designado em 21/03/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T07:39:55Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2351346",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2243423",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.105, de 2015"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "9539f8150b3a0753",
+ "hash_tramitacao": "5a7859e116cb9c1f",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Títulos executivos extrajudiciais são documentos, como cheque e nota promissória, que permitem ao credor pedir na Justiça o pagamento direto da dívida, sem antes ter de provar que ela existe num processo.",
+  "na_pratica": [
+   "Contratos fechados pela internet com assinatura certificada por chave pública entram na lista de documentos que permitem cobrança direta.",
+   "Credores desses contratos ficam dispensados de colher assinaturas de testemunhas para cobrar a dívida na Justiça."
+  ],
+  "hoje": "A lei já aceita qualquer assinatura eletrônica prevista em lei nesses títulos e dispensa testemunhas quando a integridade é conferida por provedor de assinatura. Documento particular comum exige 2 testemunhas.",
+  "segundo_o_autor": "Segundo a justificação, o comércio de bens e serviços pela internet cresceu e os contratos eletrônicos precisam ter força para cobrança direta. O autor cita decisão do Superior Tribunal de Justiça que dispensou testemunhas em contrato com assinatura digital. Ele afirma que a certificação por uma entidade credenciada garante quem assinou e que o documento não foi alterado.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T07:39:55Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

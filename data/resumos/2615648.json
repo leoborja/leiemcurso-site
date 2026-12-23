@@ -1,0 +1,50 @@
+{
+ "id": 2615648,
+ "titulo": "Exige aviso prévio antes de multa no pedágio sem cancela e cancela multas aplicadas sem esse aviso",
+ "tldr": [
+  "Multa por não pagar pedágio eletrônico sem cancela (free flow) só pode ser aplicada após aviso ao motorista, com prazo mínimo de 30 dias para pagar. Multas sem aviso são canceladas, com devolução do valor e retirada dos pontos.",
+  "Motoristas que passam por pedágios sem cancela, concessionárias de rodovias e órgãos de trânsito federal e estaduais.",
+  "Tramita junto (apensado) ao PL 1678/2026 na Comissão de Viação e Transportes da Câmara; último andamento em 11/06/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T07:02:46Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2615648",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3112532",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 9.503, de 1997",
+  "Lei nº 8.987, de 1995"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "5651cbcee0226946",
+ "hash_tramitacao": "a6be8dff1303ea3f",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "No pedágio de livre passagem (free flow), não há cancela: pórticos identificam o veículo e o motorista paga depois. Quem não paga pode ser multado por evasão de pedágio, conforme o Código de Trânsito.",
+  "na_pratica": [
+   "Operadoras de pedágio passam a ter de avisar o dono do veículo por carta e por SMS, e-mail ou aplicativo oficial antes de qualquer multa; sem prova do aviso, a multa é nula.",
+   "Operadoras devem manter atendimento presencial 24 horas por dia, 7 dias por semana, com pagamento em dinheiro, boleto, PIX e lotéricas, sem exigir cadastro em aplicativo.",
+   "Multas já pagas sem aviso prévio devem ser devolvidas em 90 dias, com correção pelo IPCA e juros, e os pontos na carteira são anulados sem pedido do motorista.",
+   "Novas multas ficam suspensas até a operadora cumprir as regras, mas o motorista continua obrigado a pagar a tarifa."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, motoristas são multados sem nunca serem avisados do débito, e o pagamento exige cadastro em aplicativo ou site da concessionária. O texto, segundo ele, garante aviso prévio, meios de pagamento sem internet e atendimento presencial. O autor cita que no Rio Grande do Sul foram registradas mais de 608 mil autuações em um único ano.",
+  "depende_de": "Entra em vigor na publicação; as operadoras têm 90 dias para adaptar sistemas, sem prejuízo da aplicação imediata das proibições.",
+  "gerado_em": "2026-12-22T07:02:46Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "id": 2407583,
+ "titulo": "Permite ao consumidor pagar por produto sem preço exposto o mesmo valor de um similar próximo",
+ "tldr": [
+  "Se a loja não mostrar o preço junto a um produto exposto, o consumidor pode comprá-lo pelo mesmo preço de um produto parecido que esteja perto.",
+  "Consumidores e lojas que vendem produtos expostos ao público.",
+  "Aguarda parecer na Comissão de Defesa do Consumidor da Câmara; o prazo de emendas terminou em 07/05/2024 sem emendas."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:21:40Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2407583",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2366080",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "7a1499b8d0a83a7e",
+ "hash_tramitacao": "8b6c8109034e4269",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Uma lei federal de 2004 define como as lojas devem informar o preço dos produtos à venda, seja em etiqueta no próprio produto, seja junto aos itens expostos.",
+  "na_pratica": [
+   "O consumidor ganha o direito de levar um produto sem preço visível pagando o valor de um produto similar exposto ao lado.",
+   "Lojas que deixarem produtos expostos sem informação de preço ficam sujeitas a vendê-los por esse valor."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a lei de preços não diz o que acontece quando falta o preço junto ao produto. O autor afirma que lojas escondem o preço dos itens mais baratos para levar o cliente a comprar os mais caros, já que muitos não procuram leitor ou atendente. A regra garante o preço do similar ao lado quando for mais favorável.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-22T15:21:40Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

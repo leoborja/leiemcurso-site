@@ -1,0 +1,48 @@
+{
+ "id": 2418663,
+ "titulo": "Obriga o TSE a publicar na internet os códigos-fonte das urnas eletrônicas após cada eleição",
+ "tldr": [
+  "Depois da divulgação dos resultados, o Tribunal Superior Eleitoral passa a ter de publicar no seu site, sem pedido, a última versão dos códigos dos programas e os registros de sistema usados nas urnas.",
+  "O Tribunal Superior Eleitoral e qualquer cidadão interessado em fiscalizar as eleições.",
+  "Tramita apensado a outro projeto sobre o tema e aguarda análise na Comissão de Constituição e Justiça e de Cidadania; último andamento em 29/02/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:29:55Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2418663",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2389559",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.504, de 1997"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "6fc6806995663800",
+ "hash_tramitacao": "3bf5b11c331911ec",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O código-fonte é o texto do programa de computador que faz a urna eletrônica funcionar. Os programas das urnas são do Tribunal Superior Eleitoral, que organiza as eleições.",
+  "na_pratica": [
+   "O Tribunal Superior Eleitoral deve publicar, logo após o resultado, a última versão dos códigos-fonte de algoritmos e sistemas das urnas.",
+   "Os registros de funcionamento dos sistemas (logs) também devem ser publicados.",
+   "Qualquer cidadão pode acessar esses dados no site oficial do tribunal, sem precisar fazer pedido."
+  ],
+  "hoje": "Hoje os programas-fonte são apresentados até vinte dias antes da eleição a representantes de partidos e coligações, nas dependências do Tribunal Superior Eleitoral, e depois lacrados.",
+  "segundo_o_autor": "Segundo a justificação, a Constituição garante acesso a informações públicas e a lei eleitoral ainda não divulga os códigos das urnas ao público. O autor afirma que a publicação permite transparência total e fiscalização pública. Ele cita como referência a Lei da Transparência e a Lei de Acesso à Informação.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T15:29:55Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

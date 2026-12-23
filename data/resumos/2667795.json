@@ -1,0 +1,49 @@
+{
+ "id": 2667795,
+ "titulo": "Cria política no SUS para usar informações genéticas na escolha e no ajuste de tratamentos e remédios",
+ "tldr": [
+  "O SUS passa a ter regras para usar testes genéticos que indicam como cada pessoa reage a remédios, com exigência de evidência científica e proteção dos dados genéticos.",
+  "Pacientes do SUS, profissionais de saúde, o Ministério da Saúde e instituições de pesquisa.",
+  "Apresentado na Câmara em 21/12/2026; ainda não foi enviado às comissões."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T05:01:37Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667795",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3220158",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 8.080, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "b6ff378db1acdd12",
+ "hash_tramitacao": "075c3eaac2d78de5",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Farmacogenômica é o uso de dados genéticos para prever como uma pessoa responde a um remédio, ajudando a escolher o medicamento ou a dose. A medicina de precisão junta esses dados a informações clínicas do paciente.",
+  "na_pratica": [
+   "Cada teste genético só pode ser usado no SUS após avaliação de validade, utilidade, segurança e custo, por método definido pelo Ministério da Saúde.",
+   "Médicos não podem usar resultado genético sem evidência suficiente como única base para negar um tratamento, mudá-lo ou definir dose.",
+   "Dados genéticos usados no atendimento devem seguir a lei de proteção de dados pessoais e as normas de segurança do SUS.",
+   "O Ministério da Saúde pode definir em protocolos os remédios e doenças em que a informação genética deve ser considerada."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, variações genéticas influenciam a resposta a medicamentos, e conhecê-las permite ajustar doses e reduzir reações adversas. O autor afirma que o projeto organiza critérios de avaliação, formação profissional, proteção de dados e projetos-piloto, sem criar caminho paralelo à comissão que já decide a incorporação de tecnologias no SUS. Ele espera menos tratamentos de baixa efetividade e menos desperdício de recursos públicos.",
+  "depende_de": "Entra em vigor 180 dias após a publicação, depende de regulamentação pelo Poder Executivo e deve respeitar a disponibilidade de recursos.",
+  "gerado_em": "2026-12-22T05:01:37Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

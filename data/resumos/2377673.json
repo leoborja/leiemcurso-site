@@ -1,0 +1,51 @@
+{
+ "id": 2377673,
+ "titulo": "Cria desconto de impostos para indústrias que compram recicláveis de cooperativas de catadores",
+ "tldr": [
+  "Indústrias que compram resíduos de cooperativas de catadores ganham desconto em PIS/Pasep, Cofins e IPI até 2028. Sucata importada perde benefícios e paga Imposto de Importação mínimo de 18%.",
+  "Indústrias que usam materiais recicláveis, cooperativas de catadores e importadores de resíduos de plástico, papel, vidro e metais.",
+  "Tramita junto com outro projeto (apensado) e foi recebido pela Comissão de Finanças e Tributação em 24/08/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:52:25Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2377673",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2309821",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 11.196, de 2005",
+  "Lei nº 10.865, de 2004",
+  "Lei nº 10.637, de 2002"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "73ea043516aefdc7",
+ "hash_tramitacao": "1efff7ca491c7991",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "PIS/Pasep, Cofins e IPI são tributos federais pagos por empresas. Hoje, empresas no lucro real podem abater do PIS/Pasep e da Cofins o que gastam com sucata de plástico, papel, vidro e metais.",
+  "na_pratica": [
+   "Indústrias que compram resíduos direto de cooperativas de catadores ganham, até 31/12/2028, crédito calculado pela alíquota do tributo sobre até 80% do valor da compra, para abater de PIS/Pasep, Cofins e IPI.",
+   "O crédito não vale para resíduo importado nem para produto que sai da fábrica sem IPI.",
+   "Empresas deixam de poder abater de PIS/Pasep e Cofins a compra de resíduos importados.",
+   "A importação de sucata de plástico, papel, vidro e metais passa a pagar Imposto de Importação de no mínimo 18%, sem possibilidade de redução."
+  ],
+  "hoje": "A lei permite que empresas no lucro real abatam de PIS/Pasep e Cofins a compra dessas sucatas de empresas do país, e a venda delas a essas empresas é isenta das duas contribuições.",
+  "segundo_o_autor": "Segundo a justificação, o governo elevou para 18% o Imposto de Importação de resíduos de papel, plástico e vidro, mas isso seria insuficiente. O autor afirma que, desde o fim de incentivos de uma lei de 2010, faltam estímulos para comprar de cooperativas de catadores. Segundo ele, o projeto desestimula a importação e incentiva a compra dessas cooperativas.",
+  "depende_de": "Entra em vigor 90 dias após a publicação; o Poder Executivo define os materiais, os percentuais do crédito e o número mínimo de cooperados.",
+  "gerado_em": "2026-12-22T15:52:25Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

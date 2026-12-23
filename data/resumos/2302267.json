@@ -1,0 +1,48 @@
+{
+ "id": 2302267,
+ "titulo": "Cobra imposto de renda de pessoas físicas sobre lucros de empresas que controlam em paraísos fiscais",
+ "tldr": [
+  "O lucro de empresa no exterior controlada por pessoa física residente no Brasil passa a ser tributado na data do balanço, mesmo sem chegar ao país, quando ela fica em paraíso fiscal ou regime fiscal privilegiado.",
+  "Pessoas físicas residentes no Brasil que controlam, sozinhas ou com parentes e sócios, empresas em países de tributação favorecida.",
+  "Está na Comissão de Constituição e Justiça da Câmara aguardando novo relator; o anterior deixou a comissão em 06/06/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T01:40:28Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2302267",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2087368",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.430, de 1996"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "8517dd6cd811b668",
+ "hash_tramitacao": "a5f26972989b416d",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Offshores são empresas abertas no exterior. A lei federal define como regime fiscal privilegiado o local que não cobra imposto sobre a renda ou cobra alíquota máxima abaixo de 17%, ou que esconde quem são os donos.",
+  "na_pratica": [
+   "Quem controla empresa em paraíso fiscal paga antecipação do imposto de renda sobre o lucro dela até o último dia útil do mês seguinte ao balanço e o inclui na declaração anual.",
+   "Ao receber de fato os dividendos, o ganho com a variação do câmbio é tributado como ganho de capital.",
+   "Conta como controle ter mais da metade do capital ou poder de eleger a maioria dos administradores, somando cônjuge, parentes até o terceiro grau e sócios."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a regra estava no texto original da reforma do Imposto de Renda e foi retirada durante a tramitação. O texto recupera a cobrança sobre lucros de offshores em paraísos fiscais, mesmo sem o dinheiro vir ao Brasil. O autor cita que, segundo o Banco Central, mais de 60 mil brasileiros tinham US$ 192,6 bilhões em ativos no exterior até 2019, e sugere usar a arrecadação no Bolsa Família.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-23T01:40:28Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

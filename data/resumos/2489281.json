@@ -1,0 +1,48 @@
+{
+ "id": 2489281,
+ "titulo": "Obriga faturas de cartão a mostrar nome fantasia e CNPJ da loja em cada compra",
+ "tldr": [
+  "Faturas e extratos de cartões de crédito, débito e meios parecidos terão de trazer, em cada compra, o nome fantasia e o CNPJ da loja. Dificultar a checagem das compras pelo consumidor passa a ser proibido.",
+  "Bancos e emissores de cartão, lojas que recebem pagamentos e consumidores que usam cartão.",
+  "Aguarda parecer na Comissão de Defesa do Consumidor da Câmara. Em 06/11/2025 o PL 4662/2025 passou a tramitar junto com ele."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T14:38:57Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2489281",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2872334",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.078, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "3694ddef991e5efd",
+ "hash_tramitacao": "a3e4a418cb36874c",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O CNPJ é o número de registro de uma empresa na Receita Federal; o nome fantasia é o nome comercial pelo qual a loja é conhecida.",
+  "na_pratica": [
+   "Emissores de cartão devem mostrar, ao lado de cada compra na fatura ou no extrato, o nome fantasia e o CNPJ da loja.",
+   "Lojas que recebem o pagamento devem enviar esses dados ao banco ou à empresa de pagamento que intermedeia a venda.",
+   "Fornecedores de crédito ficam proibidos de impedir ou dificultar o acesso do consumidor às informações para conferir as compras no cartão."
+  ],
+  "hoje": "O Código de Defesa do Consumidor já proíbe cobrar valor contestado no cartão antes de resolver a disputa e dificultar o bloqueio ou o estorno em caso de fraude.",
+  "segundo_o_autor": "Segundo a justificação, consumidores muitas vezes não reconhecem a loja ligada a uma cobrança na fatura, o que gera erros e abre espaço para golpes. O autor afirma que o nome e o CNPJ em cada compra permitem conferir e contestar logo a transação. Ele diz que a medida também reduz pedidos de estorno e custos para os lojistas.",
+  "depende_de": "Entra em vigor trinta dias depois de publicada.",
+  "gerado_em": "2026-12-22T14:38:57Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

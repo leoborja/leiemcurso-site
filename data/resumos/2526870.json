@@ -1,0 +1,47 @@
+{
+ "id": 2526870,
+ "titulo": "Obriga bancos a usar dupla confirmação em empréstimos consignados de aposentados e pensionistas do INSS",
+ "tldr": [
+  "Bancos passam a ter de confirmar a vontade do beneficiário por mecanismo extra, como dupla autenticação, biometria ou revalidação em meio físico, antes de fechar empréstimo com desconto no benefício.",
+  "Aposentados, pensionistas e quem recebe o benefício assistencial pelo INSS, e os bancos que oferecem consignado.",
+  "Declarado prejudicado em 22/12/2025 pela aprovação de outro projeto, o PL 1.546/2024, em 03/09/2025; sem recurso, foi arquivado em 12/02/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T16:15:05Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2526870",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2938200",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 10.820, de 2003"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "c0a31aa15a99d2e6",
+ "hash_tramitacao": "b0437a84f99cdc66",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O empréstimo consignado tem as parcelas descontadas direto do benefício. Aposentados e pensionistas do INSS e quem recebe o benefício de prestação continuada podem autorizar esse desconto, seguindo normas do INSS.",
+  "na_pratica": [
+   "Bancos que concedem consignado a beneficiários do INSS passam a ter de usar um sistema de contratação com uma segunda checagem da concordância do cliente.",
+   "A checagem pode ser dupla autenticação, confirmação biométrica, revalidação em meio físico ou outro meio que prove de forma inequívoca o aceite do beneficiário."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, investigações da Polícia Federal e da Controladoria-Geral da União revelaram fraudes contra aposentados e pensionistas, com descontos e empréstimos sem autorização. A autora afirma que muitos desses contratos foram feitos por canais remotos sem confirmação clara da vontade do cliente. Segundo ela, exigir uma confirmação extra reduz as fraudes.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T16:15:05Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

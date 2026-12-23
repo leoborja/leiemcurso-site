@@ -1,0 +1,50 @@
+{
+ "id": 2585461,
+ "titulo": "Permite ao aposentado do INSS escolher a regra de cálculo que dá o maior benefício",
+ "tldr": [
+  "Quem se aposentou após 1999 pode pedir ao INSS, uma vez e sem ir à Justiça, que o benefício seja recalculado incluindo contribuições anteriores a julho de 1994, se isso for mais vantajoso.",
+  "Segurados do INSS com benefício iniciado depois da Lei 9.876, de 1999, e o próprio INSS.",
+  "Tramita junto com o PL 3817/2025 na Comissão de Previdência, Assistência Social, Infância, Adolescência e Família, que designou relatora em 06/07/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T06:21:21Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2585461",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3048136",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.876, de 1999",
+  "Lei nº 8.213, de 1991"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "df9137983dcd6170",
+ "hash_tramitacao": "e7d444c3847f7a83",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O valor da aposentadoria do INSS sai da média dos salários sobre os quais o trabalhador contribuiu. A discussão é quais anos de contribuição entram nessa conta, tema conhecido como revisão da vida toda.",
+  "na_pratica": [
+   "O segurado pode escolher entre contar só as contribuições desde julho de 1994 ou todas as contribuições da vida, inclusive as anteriores.",
+   "O INSS deve fazer as duas contas e mostrá-las ao segurado para orientar a escolha.",
+   "O pedido deve ser feito em até 12 meses após a publicação da lei, e o novo valor vale a partir do mês seguinte ao pedido.",
+   "Cabe ao segurado apresentar comprovantes das contribuições que o INSS ainda não tiver."
+  ],
+  "hoje": "Para quem já contribuía antes de 1999, a lei manda calcular o benefício pela média dos maiores salários de contribuição, contando só o período a partir de julho de 1994.",
+  "segundo_o_autor": "Segundo a justificação, excluir contribuições anteriores a julho de 1994 reduziu o benefício de quem teve os maiores salários no início da carreira. O autor afirma que o STF reconheceu e depois reverteu o direito à revisão da vida toda, e que cabe ao Congresso resolver. Permitir a escolha no próprio INSS, com as contas feitas pelo órgão, evitaria ações judiciais, segundo ele.",
+  "depende_de": "Entra em vigor na data da publicação; o prazo para pedir a revisão é de 12 meses a partir daí.",
+  "gerado_em": "2026-12-22T06:21:21Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

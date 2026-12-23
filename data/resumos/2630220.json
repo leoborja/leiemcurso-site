@@ -1,0 +1,49 @@
+{
+ "id": 2630220,
+ "titulo": "Cria marco legal para empresas financeiras digitais com regras contra fraude e lavagem de dinheiro",
+ "tldr": [
+  "Fintechs passam a ter regras por porte e risco, rastreamento automático para as de categorias de risco definidas pelo Banco Central, registro de operações por 10 anos, proibição de contas anônimas e multa de até 20% do faturamento.",
+  "Fintechs, startups financeiras, seus clientes, o Banco Central e órgãos como COAF, Receita Federal, Polícia Federal, CADE e Autoridade Nacional de Proteção de Dados.",
+  "Aguarda parecer na Comissão de Desenvolvimento Econômico da Câmara, onde o prazo de emendas terminou em 05/11/2026 com 3 emendas."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:42:50Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2630220",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3142527",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 4.595, de 1964"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "bb8eff5ab2b5524d",
+ "hash_tramitacao": "8e692635f7052df3",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Fintechs são empresas que oferecem serviços financeiros, como pagamento, crédito e investimento, sobretudo por plataformas digitais. O Banco Central supervisiona o sistema financeiro.",
+  "na_pratica": [
+   "Fintechs nas categorias de risco definidas pelo Banco Central devem usar sistemas automáticos para detectar operações fracionadas, contas de passagem e movimentos incompatíveis com o perfil.",
+   "Fintechs devem guardar registros auditáveis de operações relevantes por no mínimo 10 anos e ficam proibidas de manter contas anônimas.",
+   "Um sistema coordenado pelo Banco Central reúne COAF, Receita, Polícia Federal, CADE e a autoridade de dados para monitorar fraudes e lavagem.",
+   "Infrações como omitir operação suspeita levam de advertência a multa de até 20% do faturamento bruto anual ou cassação."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, as fintechs cresceram mais rápido que as leis, e organizações criminosas usam contas digitais e operações fragmentadas para lavar dinheiro. O autor afirma que o texto cria rastreamento e supervisão baseados em risco sem travar a inovação. Ele compara com práticas da União Europeia, Reino Unido, Singapura e Emirados Árabes Unidos.",
+  "depende_de": "Entra em vigor 1 ano após a publicação; o Poder Executivo deve regulamentar em 180 dias, e o Banco Central define padrões de segurança.",
+  "gerado_em": "2026-12-23T00:42:50Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

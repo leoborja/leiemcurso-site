@@ -1,0 +1,51 @@
+{
+ "id": 2510766,
+ "titulo": "Cria programa que liga o Bolsa Família a vagas de emprego e permite suspender quem recusar vaga",
+ "tldr": [
+  "Empresas que contratarem pessoas do Cadastro Único ficam 12 meses sem pagar a contribuição patronal ao INSS. Famílias no Bolsa Família podem ser suspensas se alguém apto recusar vaga sem justificativa.",
+  "Famílias do Cadastro Único e do Bolsa Família com membros de 18 a 59 anos, empresas que contratarem essas pessoas e governos.",
+  "Pronto para votação na Comissão de Trabalho, com parecer pela aprovação com texto alternativo; prazo de emendas terminou em 24/11/2026 sem emendas."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:19:21Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2510766",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2910578",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.742, de 1993",
+  "Lei nº 14.601, de 2023",
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "0e833882307c2a8d",
+ "hash_tramitacao": "df734f2b0a7cb10f",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Cadastro Único reúne dados de famílias de baixa renda e dá acesso a programas como o Bolsa Família. O Sine é o sistema público que intermedia vagas de emprego.",
+  "na_pratica": [
+   "Famílias passam a informar escolaridade, formação e experiência profissional no Cadastro Único, e esses dados são cruzados com as vagas do Sine.",
+   "Desempregados sem educação básica completa devem cursar EJA com 80% de frequência, se houver vaga no município, para manter o Bolsa Família.",
+   "Quem aceitar emprego pelo Sine mantém o benefício por pelo menos 3 meses após a contratação.",
+   "Empresas que contratarem pela CLT pessoas do Cadastro Único ficam 12 meses sem pagar a contribuição ao INSS sobre o salário delas."
+  ],
+  "hoje": "O Bolsa Família é uma transferência de renda com condições, regulamentada pelo Poder Executivo federal.",
+  "segundo_o_autor": "Segundo a justificação, famílias têm medo de perder benefícios se trabalharem, o que estimula a informalidade. O autor afirma que cruzar o Cadastro Único com o Sine leva essas pessoas a vagas compatíveis com seu perfil. O autor cita estimativa de gasto de R$ 14.000.000.000,00 por mês com pessoas que poderiam trabalhar.",
+  "depende_de": "O Poder Executivo deve regulamentar as novas condições do Bolsa Família em 180 dias; o texto não indica como compensar a contribuição ao INSS dispensada.",
+  "gerado_em": "2026-12-22T04:19:21Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

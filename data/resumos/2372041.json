@@ -1,0 +1,49 @@
+{
+ "id": 2372041,
+ "titulo": "Permite que quem recebe auxílio-doença peça a aposentadoria sem perder o benefício antes da decisão",
+ "tldr": [
+  "O segurado do INSS afastado por doença pode pedir a aposentadoria e o fim do auxílio ao mesmo tempo. O auxílio só para se a aposentadoria for concedida, e o período afastado conta como tempo de serviço.",
+  "Segurados do INSS que recebem auxílio por incapacidade temporária e já cumprem os requisitos para se aposentar.",
+  "Tramita junto com o PL 3135/2015 e foi recebido pela comissão de previdência e família da Câmara (CPASF) em 03/08/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:53:53Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2372041",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2295042",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.213, de 1991"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "32f53aab2c4f57d1",
+ "hash_tramitacao": "7441c027e7801eb9",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O auxílio por incapacidade temporária, antigo auxílio-doença, é pago pelo INSS a quem fica temporariamente sem poder trabalhar. A aposentadoria programada é a concedida por idade ou por tempo de contribuição.",
+  "na_pratica": [
+   "O segurado afastado pode pedir o fim do auxílio, mesmo sem ter se recuperado, para requerer a aposentadoria.",
+   "Se a aposentadoria for negada, o pedido de fim do auxílio perde o efeito e o pagamento continua.",
+   "Se a aposentadoria for concedida desde a data do pedido, o INSS desconta os valores de auxílio já pagos nesse período.",
+   "O tempo recebendo auxílio ou aposentadoria por invalidez nessa situação passa a contar como tempo de serviço."
+  ],
+  "hoje": "A lei conta como tempo de serviço apenas o período intercalado em que a pessoa recebeu auxílio-doença ou aposentadoria por invalidez, isto é, entre períodos de trabalho.",
+  "segundo_o_autor": "Segundo a justificação, quem recebe auxílio e já tem direito à aposentadoria precisa cessar o benefício e voltar a contribuir para contar o período afastado. O autor afirma que o texto permite pedir a aposentadoria sem interromper a renda, mantendo o auxílio se o pedido for negado. Ele diz que a mudança reduz a burocracia para o segurado e para a Previdência.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T15:53:53Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

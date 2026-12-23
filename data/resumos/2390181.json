@@ -1,0 +1,50 @@
+{
+ "id": 2390181,
+ "titulo": "Exige impressão do voto pela urna eletrônica e contagem dos votos em papel na própria seção",
+ "tldr": [
+  "A urna eletrônica passa a imprimir cada voto, que vai para uma urna lacrada. Ao fim da votação, os votos em papel são contados em voz alta na seção, diante de fiscais, e a apuração só eletrônica fica proibida.",
+  "Eleitores, mesários, partidos, Ministério Público Eleitoral, cidadãos voluntários e a Justiça Eleitoral.",
+  "Tramita apensado a outro projeto sobre o tema e aguarda análise na Comissão de Constituição e Justiça e de Cidadania; último andamento em 29/02/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:29:55Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2390181",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2333149",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.504, de 1997",
+  "Lei nº 4.737, de 1965"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "04c8ba51f9b0f21a",
+ "hash_tramitacao": "73998441a8799a05",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Hoje a votação e a contagem dos votos no Brasil são feitas por urnas eletrônicas, organizadas pela Justiça Eleitoral.",
+  "na_pratica": [
+   "Eleitores conferem o voto impresso, que é depositado automaticamente em urna lacrada ao lado da urna eletrônica.",
+   "A mesa da seção deve ler cada voto impresso em voz alta, mostrá-lo aos fiscais e registrá-lo no boletim de urna.",
+   "Os votos contados ficam guardados em urna lacrada por um ano para eventual recontagem, feita na própria seção.",
+   "O Tesouro Nacional paga as despesas; a polícia e a Justiça comum podem investigar a regularidade da coleta de votos."
+  ],
+  "hoje": "Hoje a votação e a totalização dos votos são feitas por sistema eletrônico, e a urna registra cada voto em arquivo digital assinado, sem impressão.",
+  "segundo_o_autor": "Segundo a justificação, a contagem dos votos deve ser aberta e pública para que o cidadão tenha certeza de que seu voto foi computado. O autor afirma que a contagem de votos impressos na seção cria um procedimento claro de recontagem. Segundo ele, isso aumenta a confiança no processo eleitoral.",
+  "depende_de": "Entra em vigor na publicação; as despesas serão pagas pelo Tesouro Nacional.",
+  "gerado_em": "2026-12-22T15:29:55Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

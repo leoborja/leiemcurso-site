@@ -1,0 +1,51 @@
+{
+ "id": 2618077,
+ "titulo": "Muda regras do empréstimo consignado do INSS e acaba com a parte reservada a cartões",
+ "tldr": [
+  "O limite de 45% do benefício passa a valer só para empréstimos e financiamentos, sem parcela para cartão consignado (35% no BPC). Bancos que descontarem indevidamente devolvem em 30 dias e pagam o dobro.",
+  "Aposentados, pensionistas e quem recebe o BPC, bancos que oferecem consignado, o INSS e servidores públicos.",
+  "Aguarda escolha de relator na Comissão de Administração e Serviço Público da Câmara, onde chegou em 08/06/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T07:14:15Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2618077",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3117350",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 8.213, de 1991",
+  "Lei nº 12.846, de 2013",
+  "Lei nº 8.429, de 1992"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "e741c95b61cfa273",
+ "hash_tramitacao": "5de5365852399d61",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O crédito consignado é o empréstimo pago com desconto direto no benefício do INSS. O INSS faz os descontos e repassa o dinheiro aos bancos. O BPC é o benefício assistencial pago a idosos e pessoas com deficiência de baixa renda.",
+  "na_pratica": [
+   "Bancos que fizerem desconto indevido devem devolver o valor em até 30 dias e pagar o dobro, salvo engano justificável, e respondem pelos danos.",
+   "O INSS fiscaliza os descontos e responde de forma subsidiária pelos danos quando ficar comprovada falha na fiscalização; pode multar e suspender novos descontos por até 90 dias.",
+   "Servidor que receber vantagem ou facilitar descontos indevidos em benefícios comete improbidade administrativa.",
+   "Contratos de consignado firmados antes da lei continuam valendo nas condições originais até serem quitados."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o projeto nasceu da CPI mista que investigou fraudes no INSS. O autor afirma que as margens para cartão consignado viraram forma de rolar dívidas sem fim e comprometem benefícios de valor baixo. A proposta mantém o limite total de 45%, mas só para empréstimos, e reforça a fiscalização. O autor cita que hoje até 10% da margem de 45% é reservada a modalidades de cartão consignado.",
+  "depende_de": "Entra em vigor na publicação; regulamento deve definir como o INSS autoriza e verifica os descontos.",
+  "gerado_em": "2026-12-22T07:14:15Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

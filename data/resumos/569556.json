@@ -1,0 +1,49 @@
+{
+ "id": 569556,
+ "titulo": "Permite usar crédito de PIS e Cofins da agroindústria para pagar outros tributos federais",
+ "tldr": [
+  "Empresas que acumulam crédito presumido de PIS e Cofins ao comprar produtos agropecuários poderão usar o saldo de cada trimestre para quitar outros tributos administrados pela Receita Federal.",
+  "Empresas e cooperativas que produzem alimentos de origem animal ou vegetal e compram de produtores rurais, incluindo exportadoras.",
+  "Tramita junto com outro projeto (apensado) na Comissão de Finanças e Tributação da Câmara; último andamento em 04/07/2023, com novo projeto apensado."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:49:54Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=569556",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1070364",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 11.116, de 2005",
+  "Lei nº 10.925, de 2004",
+  "Lei nº 11.033, de 2004"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "9274f16d29426d66",
+ "hash_tramitacao": "43761ddbe16a9817",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "PIS e Cofins são contribuições federais sobre a receita das empresas. Agroindústrias que compram de produtores rurais pessoa física ganham por lei um crédito presumido, um desconto calculado sobre essas compras.",
+  "na_pratica": [
+   "Agroindústrias com saldo de crédito presumido de PIS e Cofins acumulado no fim do trimestre podem usá-lo para pagar outros tributos federais, vencidos ou a vencer.",
+   "A regra passa a valer a partir do primeiro dia do quarto mês após a publicação."
+  ],
+  "hoje": "A lei permite às agroindústrias descontar o crédito presumido do PIS e da Cofins devidos em cada período; a Receita Federal entende que ele só pode ser usado nessas contribuições.",
+  "segundo_o_autor": "Segundo a justificação, a Receita Federal limitou o uso desse crédito ao pagamento das próprias contribuições, por meio de um ato interpretativo de 2005. O autor afirma que empresas sem débitos suficientes, como as exportadoras, acumulam créditos sem uso. Segundo ele, a mudança incentiva as exportações agroindustriais.",
+  "depende_de": "Vigora na publicação, com efeitos a partir do primeiro dia do quarto mês seguinte.",
+  "gerado_em": "2026-12-22T15:49:54Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "id": 2612791,
+ "titulo": "Define regras para verificar a idade de usuários na internet e limita o uso de dados biométricos",
+ "tldr": [
+  "Serviços digitais que checam a idade dos usuários ficam, em regra, proibidos de usar dados como rosto, digital ou íris. Também passam a ter de publicar taxas de erro por gênero e raça e a passar por auditoria anual.",
+  "Redes sociais, plataformas, lojas virtuais, empresas de verificação de idade e usuários de serviços digitais no Brasil.",
+  "Tramita junto com outro projeto sobre o tema na Comissão de Defesa do Consumidor da Câmara, que designou relatora em 02/06/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T07:14:15Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2612791",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3106860",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 13.709, de 2018"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "8c4f695cb1ab8c4b",
+ "hash_tramitacao": "80852b76c6ccd99a",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A verificação de idade é o procedimento que confirma se o usuário tem a idade mínima para acessar um conteúdo ou serviço. A Autoridade Nacional de Proteção de Dados, a ANPD, é o órgão federal que fiscaliza o uso de dados pessoais.",
+  "na_pratica": [
+   "Empresas só podem usar biometria na verificação se a lei exigir, não houver meio menos invasivo e houver estudo de impacto.",
+   "Empresas não podem exigir biometria como única forma de verificação e devem dar alternativas acessíveis.",
+   "Provedores de verificação devem passar por auditoria independente todo ano e guardar só registros técnicos, como resultado e horário.",
+   "A ANPD fiscaliza, fixa limites mínimos de acerto e aplica sanções; o texto também altera a LGPD, o Marco Civil, o ECA e o Código do Consumidor."
+  ],
+  "hoje": "A LGPD permite usar dados sensíveis, como a biometria, com consentimento específico do titular ou sem ele em casos como obrigação legal e prevenção a fraudes.",
+  "segundo_o_autor": "Segundo a justificação, o ECA Digital obriga as plataformas a verificar a idade, mas não diz quais requisitos técnicos os mecanismos devem cumprir. O autor afirma que regras mínimas e auditorias evitam erros que bloqueiam adultos ou deixam passar menores. Ele cita estudo que apontou diferença de até 34,4% na precisão do reconhecimento facial entre mulheres negras e homens brancos.",
+  "depende_de": "Os prazos são escalonados: 90 dias para ajustes iniciais, 180 para alternativas acessíveis e 365 para certificação das grandes empresas.",
+  "gerado_em": "2026-12-22T07:14:15Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

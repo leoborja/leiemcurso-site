@@ -1,0 +1,50 @@
+{
+ "id": 2482122,
+ "titulo": "Permite ao caminhoneiro pedir vistoria ou pesagem para ter isenção de pedágio por eixo suspenso",
+ "tldr": [
+  "Se o sistema do pedágio indicar manifesto de carga em aberto, o motorista pode pedir inspeção visual ou pesagem; se ela não começar em vinte minutos, o veículo é tratado como vazio.",
+  "Motoristas de caminhão, transportadoras, concessionárias de rodovias e autoridades de trânsito.",
+  "Aguarda parecer na Comissão de Viação e Transportes. O relator anterior deixou a comissão e nova relatora foi designada em 13/05/2026. O PL 1230/2025 tramita junto."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:00:30Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482122",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2849684",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.103, de 2015",
+  "Lei nº 9.503"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "64eba7178c2135fe",
+ "hash_tramitacao": "215f6d92c8b6a2e2",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Caminhões vazios não pagam pedágio pelos eixos que mantêm erguidos. O Manifesto Eletrônico de Documentos Fiscais (MDFe) é o documento digital que registra a carga em transporte.",
+  "na_pratica": [
+   "Autoridades podem verificar se o caminhão está vazio por inspeção visual, pesagem ou consulta ao manifesto eletrônico de carga.",
+   "Motoristas checados pelo manifesto podem exigir inspeção visual ou pesagem no lugar.",
+   "O veículo conta como vazio se não houver mercadoria ou se o peso total for até dez por cento acima do peso do veículo vazio.",
+   "Se a checagem pedida não começar em vinte minutos, o veículo é considerado vazio e fica isento nos eixos suspensos."
+  ],
+  "hoje": "Caminhões vazios já são isentos de pedágio nos eixos suspensos. Até haver regras técnicas, quem passa com eixo suspenso é considerado vazio, e a autoridade de trânsito pode fiscalizar.",
+  "segundo_o_autor": "Segundo a justificação, hoje a checagem é automática pelo manifesto eletrônico, e se ele estiver em aberto o pedágio é cobrado por todos os eixos. Atrasos na baixa do documento por contratantes ou secretarias de fazenda obrigam o caminhoneiro a pagar ou esperar. O autor propõe a checagem alternativa só quando o motorista se sentir prejudicado, sem substituir a leitura automática.",
+  "depende_de": "Entra em vigor noventa dias depois da publicação.",
+  "gerado_em": "2026-12-22T04:00:30Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

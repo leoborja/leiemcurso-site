@@ -1,0 +1,51 @@
+{
+ "id": 2405758,
+ "titulo": "Torna subterrâneas as novas linhas de transmissão de energia e cria fontes de dinheiro para enterrar as atuais",
+ "tldr": [
+  "Leilões passam a exigir linhas de energia subterrâneas, salvo impedimento técnico, e renovações de contrato devem prever enterrar linhas aéreas, com uso de fundos do setor.",
+  "Concessionárias de transmissão de energia e telecomunicações, Aneel, Anatel e municípios com mais de 200.000 habitantes.",
+  "Aguarda parecer na Comissão de Desenvolvimento Urbano da Câmara, que designou novo relator em 24/11/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:29:16Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2405758",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2362637",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.427, de 1996",
+  "Lei nº 9.998, de 2000",
+  "Lei nº 10.438, de 2002"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "1bd747fbf34e3819",
+ "hash_tramitacao": "a0867d93b4a16904",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Linhas de transmissão levam energia e sinais por longas distâncias. A Conta de Desenvolvimento Energético (CDE) é um fundo do setor elétrico; o Fust é um fundo para ampliar o acesso às telecomunicações, gerido por conselho próprio.",
+  "na_pratica": [
+   "A Aneel deve leiloar só linhas subterrâneas, salvo impedimento técnico comprovado por laudo de engenharia.",
+   "Renovações de concessão devem prever a conversão de linhas aéreas, com prioridade para áreas urbanas de municípios acima de 200.000 habitantes e áreas de preservação onde as linhas aéreas ameacem a fauna.",
+   "A CDE pode financiar a conversão até o limite de 10% do saldo do fundo, e o Fust pode pagar cabos subterrâneos de telecomunicações.",
+   "O governo pode buscar dinheiro estrangeiro antes da licitação e usar parcerias público-privadas nas obras."
+  ],
+  "hoje": "A lei da CDE não lista a conversão de linhas aéreas entre os usos do fundo, que incluem universalizar a energia e baratear a conta de famílias de baixa renda.",
+  "segundo_o_autor": "Segundo a justificação, linhas aéreas são mais baratas, mas sofrem com raios, temporais, furto de cabos e sabotagem. O autor afirma que o principal obstáculo aos cabos subterrâneos é o custo, e que os fundos e parcerias resolvem isso. Ele argumenta que cabos enterrados reduzem acidentes, poda de árvores e poluição visual.",
+  "depende_de": "Entra em vigor na publicação; a exceção por impedimento técnico depende de regulamento, e os cronogramas de conversão, de aprovação da Aneel.",
+  "gerado_em": "2026-12-22T04:29:16Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

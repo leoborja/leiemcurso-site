@@ -1,0 +1,50 @@
+{
+ "id": 2441098,
+ "titulo": "Proíbe bancos de descontar calotes de clientes do lucro usado para calcular o imposto de renda",
+ "tldr": [
+  "Instituições financeiras deixam de poder abater como despesa as perdas com empréstimos não pagos ao calcular o lucro sobre o qual pagam imposto de renda. O texto também revoga duas leis sobre créditos fiscais ligados a essas perdas.",
+  "Bancos e demais instituições financeiras que pagam imposto de renda pelo lucro real.",
+  "Aguarda parecer do relator na Comissão de Finanças e Tributação da Câmara. O prazo para emendas terminou em 09/07/2025, sem emendas."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T14:57:46Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2441098",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2438151",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.430, de 1996",
+  "Lei nº 12.838, de 2013",
+  "Lei nº 14.467, de 2022"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "11f741a624bdabf8",
+ "hash_tramitacao": "4a6d68c8b9eaa4a4",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O lucro real é o lucro contábil da empresa, com ajustes previstos em lei, usado como base do imposto de renda. Algumas despesas podem ser abatidas dele, o que reduz o imposto devido.",
+  "na_pratica": [
+   "Instituições financeiras não poderão abater do lucro real o valor de empréstimos e outros créditos que não receberam.",
+   "As demais empresas continuam podendo fazer esse abatimento nas condições atuais da lei.",
+   "São revogadas a Lei 12.838, de 2013, e a Lei 14.467, de 2022, que tratam de créditos fiscais de bancos ligados a perdas com créditos."
+  ],
+  "hoje": "Qualquer empresa no lucro real pode abater créditos não recebidos, desde que cumpra condições de valor, tempo de atraso e, em alguns casos, cobrança na Justiça.",
+  "segundo_o_autor": "Segundo a justificação, os bancos têm lucros altos e pagam poucos impostos. O abatimento das perdas com calotes diminui a arrecadação, e limitar essa regra só às instituições financeiras preservaria o imposto pago por elas. O autor afirma que a arrecadação maior permitiria ao governo melhorar serviços públicos e combater a pobreza.",
+  "depende_de": "Entra em vigor na publicação, mas só produz efeitos a partir de 1º de janeiro do ano seguinte.",
+  "gerado_em": "2026-12-22T14:57:46Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

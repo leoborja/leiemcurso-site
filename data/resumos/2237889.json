@@ -1,0 +1,50 @@
+{
+ "id": 2237889,
+ "titulo": "Cria cadastros de pessoas sem identificação atendidas em hospitais e abrigos",
+ "tldr": [
+  "O cadastro nacional de desaparecidos ganha um banco público com fotos de pessoas sem documento atendidas em hospitais e abrigos, e outro sigiloso com dados de corpos não identificados.",
+  "Hospitais, clínicas e abrigos públicos e privados, pessoas sem identificação civil, famílias de desaparecidos e órgãos de segurança pública.",
+  "Aprovada nas comissões de Previdência e Assistência Social (16/08/2023) e de Segurança Pública (24/10/2023). Aguarda relator na Comissão de Constituição e Justiça desde 25/10/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:43:14Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2237889",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1860125",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.812, de 2019",
+  "Lei nº 8.069, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "0a7ea910b46ca161",
+ "hash_tramitacao": "0fa5efb75193a8b7",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Política Nacional de Busca de Pessoas Desaparecidas, de 2019, criou um cadastro nacional mantido pelos órgãos de segurança pública, em cooperação com os estados.",
+  "na_pratica": [
+   "Estabelecimentos de saúde e serviços de acolhimento, como albergues e centros para população de rua, devem notificar a autoridade sobre a entrada de pessoa sem identificação.",
+   "A notificação deve trazer nome ou apelido, dados físicos, foto e impressões digitais, mesmo que incompletos.",
+   "A divulgação pública dos dados depende de autorização da pessoa, salvo se ela não puder se manifestar; dados de menores não ficam públicos.",
+   "Em caso de dúvida sobre identidade de cadáver, quem emite o atestado de óbito registra os dados e coleta material para exame genético."
+  ],
+  "hoje": "Hospitais, clínicas e albergues já devem informar a entrada de pessoas sem identificação. O cadastro tem três bancos, todos sobre pessoas desaparecidas.",
+  "segundo_o_autor": "Segundo a justificação, o cadastro só reúne dados de pessoas desaparecidas, e não de pessoas encontradas sem identificação. O autor afirma que um banco público com fotos ajuda famílias a localizar parentes internados ou em abrigos. Ele cita como exemplo a página mantida pela Secretaria de Saúde de São Paulo com fotos de pacientes não identificados.",
+  "depende_de": "Entra em vigor cento e oitenta dias após a publicação; o Poder Público deve criar mecanismos para cruzar automaticamente os bancos.",
+  "gerado_em": "2026-12-22T15:43:14Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

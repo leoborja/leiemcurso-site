@@ -1,0 +1,47 @@
+{
+ "id": 2358217,
+ "titulo": "Cria sistema de compras expressas para o governo comprar produtos e serviços padronizados",
+ "tldr": [
+  "Órgãos públicos passam a poder comprar bens e serviços comuns e padronizados em uma plataforma de comércio eletrônico, o Sistema de Compras Expressas, com pagamento em até 30 dias.",
+  "Órgãos públicos de todas as esferas, empresas públicas e de economia mista, entidades sem fins lucrativos e os fornecedores cadastrados.",
+  "Virou a Lei 15.266 em 21/11/2025. Na Câmara, a redação final foi aprovada na Comissão de Constituição e Justiça em 15/07/2025, e o texto passou pelo Senado."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-14T23:31:11Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2358217",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2263351",
+ "inteiro_teor": "completo",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/L15266.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "fd8296a834fd5b0d",
+ "hash_tramitacao": "3e1d098faf53bc04",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Lei de Licitações define como o poder público escolhe quem vai vender produtos e serviços para o governo. Ela prevê sistemas eletrônicos ligados ao Portal Nacional de Contratações Públicas.",
+  "na_pratica": [
+   "A administração pública pode contratar pelo Sistema de Compras Expressas produtos e serviços padronizados oferecidos por fornecedores cadastrados.",
+   "O pagamento ao fornecedor deve ser feito em até 30 dias depois da entrega do produto ou serviço.",
+   "Os órgãos públicos devem usar o cadastro único de fornecedores do Portal Nacional de Contratações Públicas.",
+   "As compras podem ser feitas em sistema fornecido por entidade pública ou privada, desde que ligado ao portal nacional."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, as licitações são lentas e caras. O autor cita estudo da CGU segundo o qual a fase interna de um pregão leva em média 37 dias, e estima que a contratação toda leve 74 dias. Ele propõe uma plataforma em que fornecedores se cadastram e o governo compra na hora produtos padronizados, como remédios, e afirma que isso reduziria custos. O projeto original chamava o sistema de Sistema de Compra Instantânea (Cix).",
+  "depende_de": "Vale desde a publicação. Cadastro de fornecedores, preços, prazos e punições dependem de regulamento do Poder Executivo federal.",
+  "gerado_em": "2026-12-14T23:31:11Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

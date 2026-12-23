@@ -1,0 +1,50 @@
+{
+ "id": 2471177,
+ "titulo": "Define regras para confirmar em cartório títulos de terras rurais na faixa de fronteira",
+ "tldr": [
+  "Cria passo a passo em cartório para confirmar registros de terras vendidas ou cedidas pelos estados na faixa de fronteira, e dá 15 anos da lei de 2015 para pedir a confirmação.",
+  "Donos de imóveis rurais na faixa de fronteira com títulos dados pelos estados, cartórios de imóveis, Incra e Secretaria do Patrimônio da União.",
+  "A Câmara aprovou o texto do Senado em 09/12/2025 e o enviou à sanção em 16/12/2025. O site o classifica como vetado; último andamento em 09/01/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T23:56:17Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2471177",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2825379",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 8.629, de 1993",
+  "Lei nº 6.015, de 1973"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "1fae8e4d43678789",
+ "hash_tramitacao": "c2de829f21e3334c",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A faixa de fronteira tem regras próprias para compra e venda de terras. Estados deram títulos de terras ali que precisam de confirmação, chamada ratificação, para valer.",
+  "na_pratica": [
+   "Vale para registros feitos até 23/10/2015, exceto os questionados pela União até 23/06/2021 ou alvo de ação de desapropriação para reforma agrária aberta até 23/10/2015.",
+   "O interessado deve apresentar certidões negativas da Justiça Federal, do Incra e da Secretaria do Patrimônio da União.",
+   "O cartório confirma registros de até quinze módulos fiscais com georreferenciamento certificado pelo Incra e cadastro rural em dia.",
+   "Processos antigos sobre o tema abertos com base em leis revogadas são arquivados."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a lei de 2015 passou a tarefa aos cartórios, mas nenhuma norma regulamentou o procedimento, e cada estado criou suas regras. O autor afirma que, sem confirmação, terras grandes podem ser registradas em nome da União. Segundo ele, o texto dá segurança jurídica aos produtores e prorroga o prazo para 2030.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-22T23:56:17Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

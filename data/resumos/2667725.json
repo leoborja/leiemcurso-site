@@ -1,0 +1,49 @@
+{
+ "id": 2667725,
+ "titulo": "Obriga registrar a hora exata do nascimento, em horas e minutos, e proíbe horário aproximado",
+ "tldr": [
+  "Certidão, registro em cartório e Declaração de Nascido Vivo devem trazer hora e minuto exatos do nascimento. Se não for possível saber, constará \"horário de nascimento indeterminado\".",
+  "Recém-nascidos e suas famílias, hospitais e maternidades públicos e privados, profissionais que acompanham partos e cartórios.",
+  "Apresentada em 21/12/2026; aguarda envio às comissões da Câmara dos Deputados."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T05:01:37Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667725",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3220044",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 6.015, de 1973",
+  "Lei nº 12.662, de 2012"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "02f1c3f28f8cb4da",
+ "hash_tramitacao": "edf381cb47e437f9",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Declaração de Nascido Vivo é o documento com os dados do nascimento, numerado pelo Ministério da Saúde. Ela não substitui o registro civil, feito em cartório, que gera a certidão de nascimento.",
+  "na_pratica": [
+   "Hospitais, maternidades e profissionais do parto devem medir e anotar a hora do nascimento no momento, com relógio sincronizado com o horário oficial.",
+   "A certidão de nascimento passa a ter de trazer a hora e os minutos exatos registrados no cartório.",
+   "Quando não for possível saber a hora, o documento deve dizer \"horário de nascimento indeterminado\", e isso não impede o registro nem a certidão."
+  ],
+  "hoje": "Hoje a lei manda registrar a hora certa quando é possível determiná-la e aceita a hora aproximada quando não é.",
+  "segundo_o_autor": "Segundo a justificação, a permissão de horário aproximado vem de uma época com menos recursos para medir o tempo, e hoje relógios digitais permitem precisão. O autor afirma que a hora exata serve à segurança dos registros, à assistência à saúde e às estatísticas. Ele diz que a medida tem baixo impacto operacional e uniformiza os três documentos.",
+  "depende_de": "Entra em vigor 180 dias após a publicação.",
+  "gerado_em": "2026-12-22T05:01:37Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

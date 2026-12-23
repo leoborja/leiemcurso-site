@@ -1,0 +1,49 @@
+{
+ "id": 2423668,
+ "titulo": "Muda os percentuais de pena para progressão de regime e proíbe liberdade condicional em mais casos",
+ "tldr": [
+  "Redefine quanto da pena o preso cumpre antes de ir para regime mais brando, de 20% a 80%. Proíbe liberdade condicional a reincidentes violentos, à maioria dos condenados por crime hediondo, facções, milícias e crimes com fuzil.",
+  "Presos condenados, juízes de execução penal e diretores de presídios.",
+  "Tramita junto com o PL 43/2021, em regime de urgência desde 09/12/2024, no Plenário da Câmara. Último andamento em 18/06/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:15:42Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2423668",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2400743",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 7.210, de 1984"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "d9a0d912cbce31f9",
+ "hash_tramitacao": "296135eccb6f78ec",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A progressão de regime é a passagem do preso para um regime mais brando, como do fechado para o semiaberto, após cumprir parte da pena. Quem decide é o juiz da execução penal.",
+  "na_pratica": [
+   "Presos passam a ter de cumprir de 20% a 80% da pena antes de mudar de regime, conforme o crime e a reincidência.",
+   "Condenados por crime com fuzil, metralhadora ou submetralhadora passam a cumprir 80% da pena e perdem direito à liberdade condicional.",
+   "A liberdade condicional passa a exigir boa conduta atestada pelo diretor do presídio e exame criminológico.",
+   "Quem perder o bom comportamento só o recupera um ano depois da falta."
+  ],
+  "hoje": "Hoje a lei exige, por exemplo, 70% da pena para primário em crime hediondo e 85% para reincidente em hediondo com morte; o texto fixa 50% e 80%.",
+  "segundo_o_autor": "Segundo a justificação, as regras do pacote anticrime de 2019 não reduziram a reincidência. O autor cita relatório do Departamento Penitenciário Nacional segundo o qual a volta à prisão é maior entre quem saiu por progressão de regime. Ele afirma que presos voltam à sociedade antes de ressocializados e que regras mais rígidas corrigem isso.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-23T00:15:42Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "id": 2648384,
+ "titulo": "Muda a eleição de deputados e vereadores para um sistema misto com metade das vagas para os mais votados",
+ "tldr": [
+  "Metade das cadeiras iria para os mais votados; a outra metade seria dividida pelos votos de cada legenda (candidatos e legenda), descontados os dos já eleitos, e preenchida por listas ordenadas.",
+  "Eleitores, candidatos e legendas nas eleições para deputado federal, estadual, distrital e vereador, e a Justiça Eleitoral.",
+  "Retirado pelo autor em 28/10/2026, após pedido apresentado em 20/10/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T01:39:39Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2648384",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3184985",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.504, de 1997",
+  "Lei nº 4.737, de 1965"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "7e36bdb65558d75b",
+ "hash_tramitacao": "b9e590a66021ad25",
+ "tentativa": 4,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Deputados e vereadores são eleitos pelo sistema proporcional: as vagas são divididas conforme o total de votos de cada legenda, e cada uma pode lançar candidatos até o número de vagas mais 1.",
+  "na_pratica": [
+   "Cada legenda passa a registrar uma lista ordenada de candidatos, com pelo menos uma candidatura de sexo distinto a cada três posições.",
+   "Metade das cadeiras de cada estado ou município fica com os candidatos mais votados, e em caso de empate vence o mais velho.",
+   "A outra metade é dividida pelos votos de cada legenda (candidatos e legenda), descontados os dos já eleitos, e preenchida pela ordem da lista.",
+   "Suplente que se desfiliar perde a suplência, que passa ao próximo da lista."
+  ],
+  "hoje": "Cada legenda preenche no mínimo 30% e no máximo 70% das candidaturas com cada sexo, sem regra sobre a ordem dos nomes.",
+  "segundo_o_autor": "Segundo a justificação, o sistema atual permite que um candidato muito votado altere de forma desproporcional a bancada de sua legenda. O autor afirma que o modelo misto garante a eleição dos mais votados e fortalece as legendas, ao descontar os votos de quem já se elegeu. Segundo ele, intercalar candidaturas por sexo na lista transforma a cota de 30% em chance real de eleição.",
+  "depende_de": "Entra em vigor na publicação, mas não se aplica às eleições realizadas até um ano após o início da vigência.",
+  "gerado_em": "2026-12-23T01:39:39Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "id": 2325425,
+ "titulo": "Muda as regras de pagamento de peritos médicos e assistentes sociais da Justiça",
+ "tldr": [
+  "O juiz passaria a ser obrigado a adiantar parte dos honorários do perito e não poderia deixar de pagar perícia incompleta. Servidores da Justiça não poderiam substituir peritos.",
+  "Peritos médicos e assistentes sociais que trabalham para a Justiça, partes em processos e tribunais.",
+  "Aguarda parecer na Comissão de Administração e Serviço Público. O prazo de emendas terminou em 17/10/2023 sem emendas."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:44:31Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2325425",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2178771",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.105, de 2015",
+  "Decreto-Lei nº 5.452, de 1943"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "91297c6ca23dc692",
+ "hash_tramitacao": "e45d03886ccdc487",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Em muitos processos o juiz nomeia um perito, profissional que faz um laudo técnico, como um exame médico. O perito recebe honorários pagos pelas partes ou, quando há justiça gratuita, por tabelas da Justiça.",
+  "na_pratica": [
+   "Quando as partes pagam o processo, o juiz deve mandar pagar até metade dos honorários no início da perícia, e o resto após o laudo.",
+   "Na justiça gratuita, os honorários devem ser depositados antes do início, e o juiz pode fixá-los em até 5 vezes o valor da tabela.",
+   "Perícia incompleta não pode ficar sem pagamento nem abaixo de R$ 380,00 por hora técnica, com correção anual pelo IPCA-E.",
+   "Deixa de valer a regra da CLT que manda a parte que perde pagar a perícia."
+  ],
+  "hoje": "Hoje o juiz pode, mas não é obrigado, a adiantar até metade dos honorários, e pode reduzir o pagamento se a perícia for inconclusiva ou deficiente.",
+  "segundo_o_autor": "Segundo a justificação, peritos médicos e sociais enfrentam há anos falta de pagamento, o que ameaça o acesso à Justiça. O autor afirma que oficiais de justiça muitas vezes fazem o papel de perito social, em desvio de função. Ele diz que a regra atual de reduzir o valor leva, na prática, ao não pagamento.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-22T15:44:31Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "id": 2345468,
+ "titulo": "Muda regras de tributação de negócios entre empresas do mesmo grupo no Brasil e no exterior",
+ "tldr": [
+  "Empresas que negociam com partes ligadas no exterior devem calcular o imposto de renda e a CSLL como se o negócio fosse feito a preço de mercado, entre empresas independentes.",
+  "Empresas com sede no Brasil que fazem negócios com empresas do mesmo grupo ou ligadas a elas no exterior, e a Receita Federal.",
+  "Virou a Lei 14.596, sancionada em 14/06/2023. A Câmara aprovou o texto em 30/03/2023, por 369 a 10, e o Senado, em 10/05/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T00:23:45Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2345468",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2479813",
+ "inteiro_teor": "cortado",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/L14596.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "fd97efc2c5b85d14",
+ "hash_tramitacao": "da1aa960f7dbf957",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Preço de transferência é o valor cobrado em negócios entre empresas ligadas, como matriz e filial em países diferentes. Esse preço afeta quanto lucro fica no Brasil e quanto se paga de imposto de renda de empresas (IRPJ) e da CSLL, contribuição sobre o lucro.",
+  "na_pratica": [
+   "Empresas no Brasil devem ajustar a base do IRPJ e da CSLL para que negócios com partes ligadas no exterior sigam as condições de empresas independentes.",
+   "A lei considera ligadas, entre outras, controladora e controlada, matriz e filial, e empresas em que o mesmo sócio tem 20% ou mais do capital.",
+   "A Receita Federal pode criar regras específicas para certas situações, e quem não entrega a documentação exigida sofre penalidades.",
+   "As regras antigas sobre o tema ficam revogadas a partir de 1º de janeiro de 2024."
+  ],
+  "hoje": "Antes, as regras de preços de transferência estavam na Lei 9.430, de 1996, e em outras leis que a nova lei revoga.",
+  "segundo_o_autor": "Segundo a exposição de motivos, o sistema brasileiro, criado nos anos 90, se afasta do padrão da OCDE, organização internacional de cooperação econômica, e tem lacunas que permitem reduzir a base de impostos no país. As novas regras alinham o Brasil a esse padrão. O Poder Executivo afirma que a mudança facilita a integração ao comércio internacional, a atração de investimentos e a entrada do Brasil na OCDE.",
+  "depende_de": "Vale a partir de 1º de janeiro de 2024; a empresa pode optar por aplicá-la desde 1º de janeiro de 2023, na forma definida pela Receita Federal.",
+  "gerado_em": "2026-12-15T00:23:45Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

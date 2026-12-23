@@ -1,0 +1,48 @@
+{
+ "id": 2190758,
+ "titulo": "Aumenta impostos sobre bebidas com açúcar adicionado conforme a quantidade de açúcar",
+ "tldr": [
+  "Refrigerantes e bebidas açucaradas passam a pagar PIS/Cofins um terço ou dois terços maior e IPI de no mínimo 10% ou 18%, conforme tenham até ou mais de 15 gramas de açúcar por 240 ml.",
+  "Fabricantes, importadores e vendedores de refrigerantes, chás, refrescos, energéticos e bebidas semelhantes.",
+  "Tramita junto com o PL 8541/2017 na Comissão de Saúde da Câmara. Em 14/03/2023, o PL 68/2023 foi juntado a ele."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T16:06:15Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2190758",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1707043",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.097, de 2015"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "f658e9ba0cdabb40",
+ "hash_tramitacao": "43939cc2b68ca6e1",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "PIS/Cofins são contribuições federais sobre o faturamento das empresas, e o IPI é o imposto federal sobre produtos industrializados. Uma lei de 2015 define como esses tributos incidem sobre água, refrigerantes, chás e energéticos.",
+  "na_pratica": [
+   "Fabricantes e importadores de bebidas com até 15 gramas de açúcar adicionado por 240 ml pagam um terço a mais de PIS/Cofins.",
+   "Quem produz ou importa bebidas com mais de 15 gramas de açúcar por 240 ml paga dois terços a mais de PIS/Cofins.",
+   "O IPI dessas bebidas passa a ter piso de 10% ou 18%, conforme a quantidade de açúcar adicionado."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o consumo de bebidas com muito açúcar é um dos fatores da obesidade, e a Organização Mundial da Saúde recomenda tributar essas bebidas. O autor propõe imposto maior conforme o açúcar adicionado, para reduzir o consumo. Ele cita o Chile, que desde 2014 tributa mais bebidas com mais de 15 gramas de açúcar por 240 mililitros.",
+  "depende_de": "Entra em vigor na publicação, mas os aumentos só valem a partir de noventa dias depois dela.",
+  "gerado_em": "2026-12-22T16:06:15Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

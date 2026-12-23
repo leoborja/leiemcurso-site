@@ -1,0 +1,44 @@
+{
+ "id": 2490200,
+ "titulo": "Cria multa para o credor que atrasar o termo de quitação de bens financiados com alienação fiduciária",
+ "tldr": [
+  "Quem financiou um bem, como um carro, deve receber o termo de quitação em até 30 dias após pagar a dívida. Se atrasar, o credor paga multa de 0,5% ao mês sobre o valor do contrato.",
+  "Bancos e financeiras que financiam bens em alienação fiduciária e as pessoas que quitam esses financiamentos.",
+  "Aguarda a escolha de relator na Comissão de Constituição e Justiça e de Cidadania da Câmara desde 14/05/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T07:01:01Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2490200",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2873526",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "27e073266ec596ad",
+ "hash_tramitacao": "b1f7fba88fc8d195",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Na alienação fiduciária, o bem financiado fica no nome do credor como garantia até a dívida ser paga. Depois da quitação, o credor precisa liberar o bem para que o registro dessa garantia seja cancelado.",
+  "na_pratica": [
+   "O credor deve entregar o termo de quitação ao devedor em até 30 dias após o pagamento da dívida.",
+   "O credor que atrasar paga multa de 0,5% ao mês, ou fração, sobre o valor do contrato, em favor de quem não recebeu o termo.",
+   "Com o termo de quitação, o cartório deve cancelar o registro da garantia sobre o bem."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, não há punição para o atraso na baixa da garantia de bens como veículos, o que prejudica quem já pagou. O autor cita decisão do Superior Tribunal de Justiça segundo a qual esse atraso não gera dano moral automático. Ele afirma que a regra se inspira na multa que já existe para financiamentos de imóveis.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-22T07:01:01Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

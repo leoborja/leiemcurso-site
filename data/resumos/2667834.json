@@ -1,0 +1,50 @@
+{
+ "id": 2667834,
+ "titulo": "Cria procedimento para devolver dinheiro enviado por engano pelo Pix",
+ "tldr": [
+  "Quem fizer Pix por erro poderá pedir a devolução ao próprio banco em até 180 dias. O banco avisa quem recebeu, que deve devolver se não tiver motivo para ficar com o valor e pode responder na Justiça se agir de má-fé.",
+  "Usuários do Pix que pagam ou recebem valores por engano e os bancos e instituições de pagamento que participam do Pix.",
+  "Apresentado na Câmara dos Deputados em 21/12/2026; ainda não foi enviado às comissões."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:50:20Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667834",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3220209",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 12.865, de 2013",
+  "Lei nº 13.709, de 2018"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "583a6e3acca89ec7",
+ "hash_tramitacao": "2f3364cdef144a82",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Pix é o sistema de pagamentos instantâneos regulado e fiscalizado pelo Banco Central, a quem a lei atual dá poder para disciplinar e punir as instituições de pagamento.",
+  "na_pratica": [
+   "Quem errou chave, destinatário ou valor de um Pix pode pedir a devolução ao seu banco, por canal eletrônico, em até 180 dias, e recebe protocolo.",
+   "O banco confere a transação e avisa o banco de quem recebeu, que comunica o cliente; a devolução volta para a conta de origem.",
+   "Quem recebeu e, avisado, retém o valor sem motivo pode responder civil e penalmente.",
+   "O procedimento não vale para golpes, fraudes ou falhas dos bancos; instituições que descumprirem as regras sofrem sanções administrativas."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o Código Civil já obriga a devolver pagamento indevido, mas nem sempre há procedimento próprio e adequado ao Pix. O autor afirma que o texto cria um caminho formal e rastreável, sem retirada automática do dinheiro só pela palavra de quem pagou. Ele diz que não cria crime novo, pois o Código Penal já pune quem se apropria de coisa recebida por erro.",
+  "depende_de": "Entra em vigor 180 dias depois de publicada; prazos e detalhes da devolução dependem de regulamentação do Banco Central.",
+  "gerado_em": "2026-12-22T04:50:20Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

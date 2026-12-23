@@ -1,0 +1,51 @@
+{
+ "id": 2345555,
+ "titulo": "Transfere o Coaf do Banco Central para o Ministério da Fazenda e muda a composição do Conselho Monetário",
+ "tldr": [
+  "O Coaf, órgão que analisa movimentações financeiras suspeitas, passava a ser ligado ao Ministério da Fazenda, que nomearia seus dirigentes. Também definia regras para o uso de dados pessoais pelo órgão. Perdeu a validade.",
+  "O Coaf e seus servidores, o Banco Central, o Ministério da Fazenda, o Ministério do Planejamento e o Conselho Monetário Nacional.",
+  "Perdeu a validade em 01/06/2023 sem ser votada pelo Congresso. Em 04/08/2023 foi comunicado o fim do prazo para o Congresso regular seus efeitos."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T01:40:28Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2345555",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2479819",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.974, de 2020",
+  "Lei nº 9.613, de 1998",
+  "Lei nº 9.069, de 1995"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "bd7babd98f7d51a2",
+ "hash_tramitacao": "eada73b53f546aae",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Coaf é a unidade de inteligência financeira do país: recebe e analisa avisos de operações suspeitas ligadas a lavagem de dinheiro. O Conselho Monetário Nacional define regras para o sistema financeiro e é formado por ministros e pelo presidente do Banco Central.",
+  "na_pratica": [
+   "O Ministro da Fazenda passava a escolher o presidente e o plenário do Coaf e a aprovar seu regimento interno.",
+   "O Coaf só podia usar dados pessoais no necessário às suas funções, com sigilo no compartilhamento e proteção extra a dados sensíveis.",
+   "Multas aplicadas pelo Coaf voltavam a ser cobradas como dívida da União, e a Advocacia-Geral da União passava a defender o órgão.",
+   "O Banco Central dava apoio técnico ao Coaf até 31 de dezembro de 2023, durante a transição."
+  ],
+  "hoje": "Pela lei em vigor, o Coaf tem autonomia técnica e é ligado administrativamente ao Banco Central, e suas multas viram dívida do Banco Central.",
+  "segundo_o_autor": "Segundo a exposição de motivos, o Coaf sempre esteve no Ministério da Fazenda, exceto nos quatro anos anteriores, e a volta mantém sua autonomia técnica. O Poder Executivo compara com a unidade dos Estados Unidos, ligada ao Departamento do Tesouro. Afirma ainda que era preciso ajustar o Conselho Monetário à nova estrutura de ministérios antes das reuniões de 2023.",
+  "depende_de": "Entrava em vigor na publicação; o uso de sistemas do Banco Central pelo Coaf valia até data fixada em decreto.",
+  "gerado_em": "2026-12-23T01:40:28Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,51 @@
+{
+ "id": 2178204,
+ "titulo": "Permite trocar livros de cartórios de registro por arquivos eletrônicos e muda regras de imóveis",
+ "tldr": [
+  "Os cartórios de registro passam a ter de adotar o registro eletrônico em até 5 anos. O texto também cria o registro sigiloso de documentos e manda destruir papéis já digitalizados.",
+  "Cartórios de registro público, compradores e vendedores de imóveis, loteadores e quem registra documentos.",
+  "A Comissão de Finanças e Tributação aprovou parecer em 28/05/2025. Desde 28/05/2025 aguarda a escolha de relator na Comissão de Constituição e Justiça e de Cidadania."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T01:15:54Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2178204",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1668062",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 6.015, de 1973",
+  "Lei nº 13.105, de 2015",
+  "Lei nº 10.406, de 2006"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "6a71c312f9fdf277",
+ "hash_tramitacao": "5a9a68be86e45e70",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Os registros públicos são os cartórios que registram imóveis, empresas, títulos e documentos e dão certidões sobre eles. A lei que trata desses serviços é de 1973.",
+  "na_pratica": [
+   "Os cartórios de registro passam a ter até 5 anos para adotar o sistema eletrônico, seguindo um cronograma nacional.",
+   "Documentos eletrônicos apresentados aos cartórios ou emitidos por eles devem seguir o padrão de certificação digital da ICP-Brasil.",
+   "Quem registrar um documento só para guardá-lo e provar a data pode pedir sigilo; a certidão sai só para as partes ou por ordem judicial.",
+   "Os documentos guardados no cartório devem ser destruídos depois de digitalizados."
+  ],
+  "hoje": "Hoje qualquer pessoa pode pedir certidão de um registro sem dizer o motivo, e as certidões são fornecidas eletronicamente.",
+  "segundo_o_autor": "Segundo a justificação, as leis de registro usam termos ultrapassados e não deixam claro o que cabe a cada tipo de cartório, o que gera insegurança. O autor propõe concentrar os atos sobre imóveis no registro de imóveis e usar meio eletrônico. Ele compara com a compra de carro, que segundo ele é simples e rápida por causa do registro nacional de veículos.",
+  "depende_de": "Entra em vigor 120 dias após publicada; o registro eletrônico depende de regulamentação nacional com cronograma.",
+  "gerado_em": "2026-12-23T01:15:54Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

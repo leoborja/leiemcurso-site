@@ -1,0 +1,50 @@
+{
+ "id": 2652992,
+ "titulo": "Cria crédito tributário na CBS para estoque de bebidas de varejistas existente em 1º de janeiro de 2027",
+ "tldr": [
+  "Varejistas que não podiam descontar PIS e Cofins na revenda de água, refrigerantes, cervejas sem álcool e similares passam a poder abater da CBS um valor ligado ao estoque desses produtos na virada para o novo tributo.",
+  "Comerciantes varejistas no regime regular da CBS que revendem bebidas como água, refrigerantes e energéticos.",
+  "Apresentado em 11/11/2026, aguarda despacho do presidente da Câmara dos Deputados; será votado no Plenário."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T01:36:57Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2652992",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3194076",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.097, de 2015",
+  "Lei Complementar nº 214, de 2025"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "b5966106b29a3f1a",
+ "hash_tramitacao": "19c11ed1e2fc0cbd",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A CBS é a contribuição federal sobre bens e serviços criada pela reforma tributária para substituir o PIS e a Cofins. Hoje, a revenda varejista de água, refrigerantes, chás, cerveja sem álcool e energéticos tem PIS e Cofins zerados.",
+  "na_pratica": [
+   "Varejistas podem registrar um crédito de CBS sobre produtos novos para revenda em estoque em 1º de janeiro de 2027, se pagaram PIS e Cofins na compra.",
+   "O crédito deve ser apurado até o fim de junho de 2027 ou, se a lei sair depois, até o fim do mês seguinte à publicação.",
+   "O valor é usado em doze parcelas mensais, só para abater a própria CBS, sem devolução em dinheiro nem uso em outros tributos.",
+   "Fica proibido somar esse crédito com outros créditos de PIS, Cofins ou CBS sobre os mesmos produtos."
+  ],
+  "hoje": "A revenda varejista dessas bebidas tem PIS e Cofins reduzidos a zero, e o varejista não pode descontar créditos dessas contribuições sobre os produtos revendidos.",
+  "segundo_o_autor": "Segundo a justificação, o estoque de 1º de janeiro de 2027 pode ter produtos comprados sem direito a crédito de PIS e Cofins, e esse custo ficaria embutido na passagem para a CBS. A lei da reforma já prevê crédito de estoque para outros casos, mas não para essa situação. O autor afirma que o texto cria uma regra de transição restrita, com cálculo igual ao já previsto e sem aproveitamento em dobro.",
+  "depende_de": "Entra em vigor na publicação e vale para o estoque de 1º de janeiro de 2027, mesmo se publicada depois dessa data.",
+  "gerado_em": "2026-12-15T01:36:56Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

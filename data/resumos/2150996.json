@@ -1,0 +1,47 @@
+{
+ "id": 2150996,
+ "titulo": "Aumenta o imposto sobre refrigerantes e outras bebidas com açúcar adicionado",
+ "tldr": [
+  "O IPI sobre bebidas não alcoólicas com açúcar adicionado passa a ser de 5%, e os valores mínimos do imposto para elas ficam 25% maiores.",
+  "Fabricantes, importadores e consumidores de bebidas não alcoólicas com açúcar adicionado.",
+  "Aguarda parecer na Comissão de Saúde da Câmara; o prazo para emendas terminou sem emendas em 10/05/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:59:19Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2150996",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1596244",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.097, de 2015"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "5865a7271112d403",
+ "hash_tramitacao": "3c1120266bf4919f",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O IPI é um imposto federal cobrado sobre produtos industrializados quando saem da fábrica ou entram no país. Uma lei de 2015 fixa as taxas e valores mínimos para bebidas frias.",
+  "na_pratica": [
+   "Fábricas e importadores de bebidas com açúcar adicionado passam a pagar IPI de 5% na saída ou na importação.",
+   "Os valores mínimos de IPI dessas bebidas ficam 25% acima dos cobrados das demais bebidas."
+  ],
+  "hoje": "O IPI sobre essas bebidas é de 4%, com redução de 25% na venda a varejistas ou consumidor final.",
+  "segundo_o_autor": "Segundo a justificação, o consumo de bebidas açucaradas está ligado ao aumento da obesidade. O autor cita que 20,8% dos brasileiros são obesos, segundo pesquisa de 2013. O objetivo é estimular a troca por produtos mais saudáveis; ele cita a Hungria, onde um imposto parecido reduziu o consumo.",
+  "depende_de": "Vale a partir do primeiro dia do quarto mês após a publicação.",
+  "gerado_em": "2026-12-22T15:59:19Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

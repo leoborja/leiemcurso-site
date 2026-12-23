@@ -1,0 +1,49 @@
+{
+ "id": 2640559,
+ "titulo": "Define regras para integrar bloqueio e rastreio de celulares roubados entre polícia, operadoras e bancos",
+ "tldr": [
+  "A vítima que registrar ocorrência pode pedir, por plataforma integrada, o bloqueio imediato da linha e do aparelho e o aviso a bancos e aplicativos participantes.",
+  "Vítimas de roubo, furto ou perda de celular, operadoras de telefonia, bancos, aplicativos e órgãos de segurança pública.",
+  "Tramita junto com outro projeto na Comissão de Ciência, Tecnologia e Inovação da Câmara; outra proposta foi juntada a ele em 23/11/2026. Vai ao Plenário."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:29:16Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2640559",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3164313",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.675, de 2018"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "d5b2956b04d8c33b",
+ "hash_tramitacao": "dd863261d95e4081",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Cadastro Nacional de Estações Móveis Impedidas, regulado pela Anatel, lista celulares bloqueados. O Programa Celular Seguro Brasil é do Ministério da Justiça e Segurança Pública.",
+  "na_pratica": [
+   "Vítimas que registrarem ocorrência podem pedir o bloqueio imediato da linha e do IMEI, número que identifica o aparelho.",
+   "Operadoras devem manter canais para receber pedidos de bloqueio e incluir os dados no cadastro de aparelhos impedidos.",
+   "Bancos e aplicativos que aderirem devem suspender acessos de forma automática após alerta de roubo.",
+   "Fica proibido usar os dados para fins comerciais, vigiar cidadãos ou acessar o conteúdo do aparelho sem autorização."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o celular concentra dados, documentos e acesso a bancos, e seu roubo virou porta para fraudes. O autor afirma que a falta de integração entre os sistemas atrasa a resposta às vítimas. Segundo ele, o modelo de cooperação com adesão voluntária resolve isso sem impor regras rígidas às empresas.",
+  "depende_de": "Entra em vigor 180 dias após publicada; depende de regulamentação e da disponibilidade de orçamento dos órgãos envolvidos.",
+  "gerado_em": "2026-12-22T04:29:16Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

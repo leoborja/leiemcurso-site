@@ -1,0 +1,46 @@
+{
+ "id": 2123795,
+ "titulo": "Reduz para 1 ano o tempo mínimo de existência para entidades prestarem assistência técnica rural",
+ "tldr": [
+  "Entidades com mais de 1 ano de existência podem se credenciar no programa federal de assistência técnica rural. As que têm menos de 5 anos terão limite de famílias atendidas por ano.",
+  "Entidades privadas de assistência técnica rural e agricultores familiares atendidos pelo programa.",
+  "Virou a Lei 14.615, de 07/07/2023. A Câmara enviou o texto ao Senado em 21/08/2019."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T00:23:45Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2123795",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1525756",
+ "inteiro_teor": "completo",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/L14615.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "b07baca70a593489",
+ "hash_tramitacao": "ecc3f82e8c46927f",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Pronater é o programa federal que paga entidades para dar orientação técnica a agricultores familiares e assentados da reforma agrária. As entidades precisam se credenciar.",
+  "na_pratica": [
+   "Entidades criadas há mais de 1 ano podem se credenciar para atuar no Pronater.",
+   "Entidades com mais de 1 e menos de 5 anos terão um número máximo de famílias atendidas por ano, que cresce aos poucos.",
+   "Entidades públicas ficam livres tanto do tempo mínimo de existência quanto do limite de famílias."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a lei exigia cinco anos de existência para o credenciamento, o que desestimulava novas entidades, que têm dificuldade de sobreviver sem contratos com o governo. O autor propõe reduzir o prazo para um ano, com aumento gradual de famílias atendidas. Ele dá como exemplo mil famílias no primeiro ano, duas mil no segundo, e assim por diante.",
+  "depende_de": "O limite de famílias para entidades com menos de 5 anos depende de regulamento; o resto vale desde a publicação.",
+  "gerado_em": "2026-12-15T00:23:45Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

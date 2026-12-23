@@ -1,0 +1,47 @@
+{
+ "id": 2430586,
+ "titulo": "Obriga provedores de internet a guardar também a porta lógica junto com o endereço IP dos usuários",
+ "tldr": [
+  "Os registros que provedores de conexão e de aplicativos guardam para investigações passariam a incluir a porta lógica, além do endereço IP.",
+  "Provedores de acesso à internet, empresas de aplicativos e sites, e autoridades que investigam crimes.",
+  "Foi retirado pelo autor em 21/05/2024, quando estava na Comissão de Comunicação."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T16:27:58Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2430586",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2415726",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 12.965, de 2014"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "a1c39d9e4a47a4b4",
+ "hash_tramitacao": "8c253ffba033a4d5",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Marco Civil da Internet define direitos e deveres no uso da rede. O endereço IP é o código que identifica um aparelho conectado; a porta lógica é um dado técnico que ajuda a distinguir aparelhos que dividem o mesmo IP.",
+  "na_pratica": [
+   "Provedores de conexão passam a ter de guardar a porta lógica usada pelo aparelho, junto com IP, data, hora e duração da conexão.",
+   "Provedores de aplicativos passam a ter de guardar a porta lógica junto com o IP e a data e hora de uso do serviço."
+  ],
+  "hoje": "Os registros que a lei define incluem data, hora, duração e endereço IP da conexão ou do uso do aplicativo, sem a porta lógica.",
+  "segundo_o_autor": "Segundo a justificação, em alguns tipos de conexão vários aparelhos dividem o mesmo IP, o que dificulta identificar quem cometeu um crime. O autor afirma que guardar a porta lógica permite essa identificação. Ele diz que a sugestão veio da Polícia Federal durante uma CPI sobre crimes cibernéticos.",
+  "depende_de": "Entra em vigor 90 dias depois de publicada.",
+  "gerado_em": "2026-12-22T16:27:58Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

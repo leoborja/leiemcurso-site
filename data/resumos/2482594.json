@@ -1,0 +1,48 @@
+{
+ "id": 2482594,
+ "titulo": "Proíbe operadoras de ativar chip pré-pago com DDD diferente do local da compra",
+ "tldr": [
+  "A linha pré-paga terá o DDD da cidade onde o chip foi comprado; no chip virtual, o DDD da residência. As operadoras também terão de verificar os documentos do cliente.",
+  "Operadoras de telefonia celular e quem compra ou ativa linhas pré-pagas.",
+  "Aprovado com texto alternativo na Comissão de Comunicação em 27/08/2025. Desde 04/09/2025 aguarda relator na Comissão de Constituição e Justiça."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T14:49:15Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482594",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2850325",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 10.703, de 2003"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "358398deffcc3603",
+ "hash_tramitacao": "b43f3113d23af5bc",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O DDD é o código de dois dígitos que indica a região de um número de telefone. Hoje a lei do celular pré-pago trata do cadastro dos usuários dessas linhas.",
+  "na_pratica": [
+   "Operadoras ficam proibidas de habilitar linha pré-paga com DDD diferente do local onde o chip físico foi comprado.",
+   "Em linhas de chip virtual (eSIM), o DDD deve ser o mesmo do domicílio do usuário.",
+   "Operadoras passam a ter de verificar e validar a autenticidade dos documentos do cliente e o local da compra ou da residência antes de ativar a linha."
+  ],
+  "hoje": "A lei obriga as lojas que vendem celulares pré-pagos a enviar os dados do comprador à operadora em 24 horas, sob multa de até R$ 500,00, mas não trata do DDD.",
+  "segundo_o_autor": "Segundo a justificação, golpes por telefone são frequentes e chips pré-pagos são ativados com dados falsos. O autor afirma que poder escolher o DDD facilita golpes, porque as pessoas atendem mais ligações de números locais. Ele cita pesquisa segundo a qual 71% dos brasileiros já foram vítimas de golpes virtuais e diz que a escolha do DDD também distorce a arrecadação de ICMS entre estados.",
+  "depende_de": "Entra em vigor 90 dias após a publicação.",
+  "gerado_em": "2026-12-22T14:49:15Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "id": 2508500,
+ "titulo": "Cria política de entrega gratuita pelo SUS de rastreadores para pessoas com Alzheimer e demências",
+ "tldr": [
+  "O SUS passa a fornecer de graça, com receita médica e laudo, aparelhos de rastreamento por localização (GPS, Bluetooth ou similar) para pessoas com Alzheimer e doenças que causam desorientação.",
+  "Pessoas com Alzheimer, demências e condições que causam desorientação, suas famílias e cuidadores, o SUS e o Ministério da Saúde.",
+  "A Comissão de Previdência, Assistência Social, Infância, Adolescência e Família aprovou o parecer em 25/03/2026. Desde 27/03/2026 está na comissão de saúde, sem relator."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T05:37:15Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2508500",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2905871",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "df5069af510f8433",
+ "hash_tramitacao": "32e74112182c60ec",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Alzheimer e outras demências afetam a memória e a orientação, e a pessoa pode sair de casa e não saber voltar. O texto prevê que o SUS entregue o aparelho, e os beneficiários formais são familiares ou cuidadores.",
+  "na_pratica": [
+   "O SUS passa a fornecer de graça o rastreador, mediante receita médica e laudo clínico.",
+   "Famílias de baixa renda inscritas no CadÚnico, cadastro federal de programas sociais, têm prioridade.",
+   "O aparelho deve ter localização ativa, ligação com aplicativo e alerta de queda ou de saída de uma área segura definida.",
+   "O Ministério da Saúde deve definir critérios de compra e manter estatísticas dos casos, respeitando a lei de proteção de dados."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, pessoas com demência muitas vezes saem de casa e não conseguem voltar, correndo risco de morte. O autor cita que mais de 17% dos desaparecimentos de idosos estão ligados a demências. Ele afirma que dar rastreadores de graça permite à família localizar a pessoa rapidamente e que hoje esses aparelhos só existem no mercado privado. Também espera reduzir gastos públicos com buscas.",
+  "depende_de": "O Ministério da Saúde deve regulamentar em até 120 dias; o gasto sai do orçamento da União, com possível reforço de emendas, convênios e parcerias.",
+  "gerado_em": "2026-12-22T05:37:15Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "id": 2577182,
+ "titulo": "Cria sistema nacional para bloquear e rastrear celulares roubados e aumenta pena de receptação",
+ "tldr": [
+  "Operadoras teriam seis horas para bloquear linha e aparelho roubado, celulares viriam com bloqueio remoto ativado e bancos travariam transações. A pena de quem compra ou revende celular roubado aumenta.",
+  "Donos de celular, operadoras de telefonia, fabricantes, bancos e quem compra ou revende aparelhos roubados.",
+  "Aguarda parecer na Comissão de Ciência, Tecnologia e Inovação, com outros projetos apensados; prazo de emendas encerrado em 11/12/2026 sem emendas. Depois passa por outras comissões e vai ao Plenário."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T03:30:13Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2577182",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3031230",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.709, de 2018",
+  "Decreto-Lei nº 2.848, de 1940"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "256a0d9550f7a9d5",
+ "hash_tramitacao": "6737873797b802b7",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Todo celular tem um código de identificação, o IMEI, que permite bloquear o aparelho nas redes. O sistema criado seria coordenado pelo Ministério da Justiça com a Anatel, o Banco Central, bancos, operadoras e fabricantes.",
+  "na_pratica": [
+   "Operadoras devem bloquear linha e IMEI em até seis horas após alerta da vítima ou boletim de ocorrência.",
+   "Fabricantes devem oferecer bloqueio e apagamento remoto gratuitos, ativos mesmo após restauração de fábrica.",
+   "Bancos devem travar temporariamente transações e aplicativos ligados à linha roubada até o titular comprovar acesso.",
+   "Operadoras, plataformas e fabricantes que descumprirem pagam multa de R$ 50.000,00 a R$ 5.000.000,00; receptação de celular tem pena aumentada de metade até o dobro."
+  ],
+  "hoje": "Hoje, quem compra ou esconde produto de crime tem pena de 2 a 6 anos de prisão e multa, ou de três a oito anos se for no comércio.",
+  "segundo_o_autor": "Segundo a justificação, os roubos de celular viraram ameaça à vida, e a vítima precisa acionar vários órgãos sem o aparelho enquanto o criminoso usa as contas. O autor afirma que um botão único de emergência e bloqueios automáticos agilizam a proteção. Ele cita que o Brasil registrou 917.748 casos de roubo e furto de celulares em 2024.",
+  "depende_de": "Entra em vigor 180 dias após a publicação; o Poder Executivo regulamenta em 180 dias e a Anatel define os padrões técnicos do bloqueio.",
+  "gerado_em": "2026-12-22T03:30:13Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

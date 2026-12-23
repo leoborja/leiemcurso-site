@@ -1,0 +1,47 @@
+{
+ "id": 2474824,
+ "titulo": "Aumenta para 70% da avaliação o lance mínimo em leilão judicial sem preço fixado pelo juiz",
+ "tldr": [
+  "Quando o juiz não fixar preço mínimo, lances abaixo de 70% do valor avaliado do bem passam a ser recusados em leilões judiciais.",
+  "Devedores que têm bens leiloados na Justiça, credores e compradores em leilões judiciais.",
+  "Tramita junto com outro projeto (apensado) e foi recebido pela Comissão de Constituição e Justiça da Câmara em 14/03/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T14:57:46Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2474824",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2831774",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.105, de 2015"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "7045196213576f04",
+ "hash_tramitacao": "b6e1d4a6812b2c9f",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O leilão judicial é a venda de bens de um devedor, por ordem da Justiça, para pagar uma dívida cobrada em processo.",
+  "na_pratica": [
+   "Leilões judiciais sem preço mínimo definido pelo juiz não aceitam lances abaixo de 70% do valor da avaliação.",
+   "Quando o juiz fixa um preço mínimo no edital, continua valendo esse valor."
+  ],
+  "hoje": "O lance é recusado se ficar abaixo do mínimo fixado pelo juiz ou, sem esse mínimo, abaixo de 50% do valor da avaliação.",
+  "segundo_o_autor": "Segundo a justificação, bens de devedores são vendidos em leilões por valores muito abaixo do mercado. O autor dá o exemplo de alguém com dívida de R$ 80.000,00 que perdeu dois imóveis avaliados em R$ 150.000,00 e ainda ficou devendo. Ele afirma que elevar o mínimo para 70% reduz esse prejuízo.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T14:57:46Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

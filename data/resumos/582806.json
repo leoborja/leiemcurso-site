@@ -1,0 +1,48 @@
+{
+ "id": 582806,
+ "titulo": "Cria um cartão único de identificação do usuário do SUS para uso em todo o país",
+ "tldr": [
+  "O Ministério da Saúde passa a coordenar um cartão único do usuário do SUS, válido em todo o território nacional. Quem não estiver com o cartão não pode ter o atendimento recusado.",
+  "Usuários do SUS, o Ministério da Saúde e as unidades de saúde da rede pública.",
+  "A Câmara aprovou um texto substitutivo em 08/12/2026, que trata também de prontuário eletrônico. O projeto voltou ao Senado em 15/12/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T23:56:27Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=582806",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1104986",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.080, de 1990",
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "bb1ecfb45bda8100",
+ "hash_tramitacao": "bfd8fd22d4238e9b",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O SUS é o sistema público de saúde, organizado pela Lei nº 8.080, de 1990. A lei já prevê um sistema nacional de informações em saúde, organizado pelo Ministério da Saúde com estados e municípios.",
+  "na_pratica": [
+   "O gestor federal do SUS deve criar, conforme regulamento, um cartão único de identificação do usuário, válido em todo o país.",
+   "Unidades do SUS ficam proibidas de recusar atendimento a quem não estiver com o cartão, mesmo fora de casos de urgência ou emergência."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "",
+  "depende_de": "A criação do cartão depende de regulamento; o texto original prevê que a lei entra em vigor 1 ano após a publicação.",
+  "gerado_em": "2026-12-22T23:56:27Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

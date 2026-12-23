@@ -1,0 +1,51 @@
+{
+ "id": 2485222,
+ "titulo": "Muda imposto de exportação de alimentos, reajusta Bolsa Família e cria auxílio a agricultores familiares",
+ "tldr": [
+  "O imposto sobre exportação de alimentos passa a ser ajustado todo mês para conter preços internos. O valor de referência do Bolsa Família sobe para R$ 800 com reajuste anual, e é criado benefício emergencial para agricultores familiares.",
+  "Exportadores de alimentos, famílias do Bolsa Família, agricultores familiares e o Ministério da Fazenda.",
+  "Parecer aprovado na Comissão de Agricultura em 15/10/2025; desde 21/10/2025 aguarda relator na Comissão de Previdência, Assistência Social, Infância, Adolescência e Família."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T14:38:57Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2485222",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2860171",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Decreto-Lei nº 1.578, de 1977",
+  "Lei nº 14.601, de 2023",
+  "Lei nº 14.628, de 2023"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "861f4e16f3b1ef6f",
+ "hash_tramitacao": "d1a5006320615539",
+ "tentativa": 4,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O imposto de exportação é cobrado na saída de produtos do país, e o Poder Executivo pode mudar sua alíquota. O Bolsa Família é o programa federal de transferência de renda para famílias pobres inscritas no Cadastro Único.",
+  "na_pratica": [
+   "O Poder Executivo deve ajustar mensalmente o imposto de exportação de alimentos para que seus preços variem até 2,5% acima ou abaixo da inflação geral.",
+   "O Ministério da Fazenda deve apresentar relatório em 90 dias após o fim do ano se essa meta não for cumprida.",
+   "Famílias do Bolsa Família passam a ter benefícios completados até R$ 800, valor reajustado todo ano pelo INPC mais o crescimento do PIB.",
+   "Os gastos extras criados pelo projeto (reajuste do Bolsa Família, PAA e novo benefício) e com estoques públicos de alimentos ficam fora do limite de despesas do arcabouço fiscal."
+  ],
+  "hoje": "O Bolsa Família completa os benefícios de cada família até R$ 600, valor que pode ser corrigido a cada 24 meses, no máximo. O dinheiro do imposto de exportação vai para reserva no Banco Central.",
+  "segundo_o_autor": "Segundo a justificação, os preços dos alimentos sobem com eventos climáticos, especulação e prioridade dada às exportações, o que aumenta a fome. O autor afirma que um imposto de exportação ajustável equilibra mercado interno e externo, e que reajustar o Bolsa Família recompõe a renda dos mais pobres. Ele cita países como China, Índia e Rússia, que segundo ele adotaram impostos sobre exportação para estabilizar preços.",
+  "depende_de": "Entra em vigor na publicação; parte das regras depende de regulamento.",
+  "gerado_em": "2026-12-22T14:38:57Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

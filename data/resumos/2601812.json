@@ -1,0 +1,44 @@
+{
+ "id": 2601812,
+ "titulo": "Cria sistema nacional com selo obrigatório para rastrear bebidas alcoólicas importadas",
+ "tldr": [
+  "Bebidas alcoólicas importadas passam a ter selo físico e digital com código QR que permite checar origem e autenticidade. Vender sem selo vira infração.",
+  "Importadores e comerciantes de bebidas alcoólicas importadas e consumidores.",
+  "Aguarda parecer na Comissão de Defesa do Consumidor da Câmara, que designou novo relator em 02/06/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T07:14:15Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2601812",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3080619",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "9f0ba91757d54eb8",
+ "hash_tramitacao": "5024e76d820239f4",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O texto cria um sistema federal, coordenado pelo Poder Executivo, para acompanhar bebidas com mais de 0,5% de álcool produzidas no exterior. Associações sem fins lucrativos homologadas emitiriam os selos.",
+  "na_pratica": [
+   "Cada garrafa importada deve ter selo único com código QR, holograma e tinta visível sob luz ultravioleta.",
+   "Consumidores podem conferir a autenticidade e denunciar produtos suspeitos por um aplicativo de celular.",
+   "Quem vender sem selo, falsificar ou reutilizar selos fica sujeito a advertência, multa, apreensão, suspensão da atividade ou cassação da licença."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o país registra casos de bebidas adulteradas com metanol, que pode causar cegueira e morte. O autor afirma que acompanhar toda a cadeia de venda facilita a fiscalização e protege o consumidor. Ele diz que o custo do selo é pequeno diante do preço das bebidas importadas.",
+  "depende_de": "Entra em vigor 180 dias após publicada; o Poder Executivo regulamenta os selos, e os gastos saem do orçamento próprio, suplementado se preciso.",
+  "gerado_em": "2026-12-22T07:14:15Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

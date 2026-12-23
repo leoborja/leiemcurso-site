@@ -1,0 +1,48 @@
+{
+ "id": 2488007,
+ "titulo": "Permite a entidades rurais contestar a dispensa de compras da agricultura familiar para a merenda",
+ "tldr": [
+  "Quando o gestor local dispensar a compra mínima de alimentos da agricultura familiar para a merenda, terá de avisar as entidades de trabalhadores rurais do município, que poderão contestar a decisão.",
+  "Entidades de representação de trabalhadores rurais, agricultores familiares, órgãos que executam o programa de merenda e o FNDE.",
+  "Vindo do Senado, foi aprovado na Câmara pelas comissões de Agricultura, em 17/09/2025, e de Educação, em 25/11/2026. Aguarda relator na Comissão de Constituição e Justiça desde 26/11/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "justificacao_senado",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T23:57:35Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2488007",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2869815",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 11.947, de 2009"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "69fb8cb63e4d259c",
+ "hash_tramitacao": "1ba1113c03c9546c",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Programa Nacional de Alimentação Escolar repassa dinheiro federal, pelo FNDE, a estados e municípios para comprar a merenda. Pela lei, ao menos 45% desse dinheiro deve comprar alimentos direto da agricultura familiar.",
+  "na_pratica": [
+   "Órgãos locais que executam a merenda devem avisar as entidades de trabalhadores rurais do município quando deixarem de cumprir a compra mínima da agricultura familiar.",
+   "As entidades podem contestar a dispensa no prazo fixado pelo FNDE e pedir que os gestores revejam a decisão."
+  ],
+  "hoje": "A compra mínima da agricultura familiar pode ser dispensada quando não há nota fiscal, falta oferta regular ou as condições de higiene são inadequadas. Não há aviso nem contestação pelas entidades rurais.",
+  "segundo_o_autor": "Segundo a justificação, a compra obrigatória da agricultura familiar abriu mercado aos pequenos agricultores, mas os gestores podem dispensá-la alegando falta de oferta regular. O autor afirma que é preciso mais rigor nesse julgamento. Segundo ele, a contestação pelas entidades permite rever a decisão quando os dados delas forem aceitos.",
+  "depende_de": "O prazo de contestação será definido pelo FNDE e o procedimento depende de regulamento; a lei entra em vigor na publicação.",
+  "gerado_em": "2026-12-22T23:57:35Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "id": 2608753,
+ "titulo": "Cria banco nacional de dados sobre homicídios, feminicídios, latrocínios e outras mortes intencionais",
+ "tldr": [
+  "Estados e municípios passam a registrar num banco nacional cada morte violenta intencional, do registro à condenação. Quem não enviar os dados pode ter repasses do fundo federal ligados ao Sinesp condicionados.",
+  "Estados, Distrito Federal e municípios que fornecem dados de segurança pública, polícias e pesquisadores que usam dados estatísticos.",
+  "Aprovado na Comissão de Segurança Pública em 10/11/2026. Aguarda parecer na Comissão de Finanças e Tributação; o prazo de emendas terminou em 08/12/2026 sem emendas."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:23:03Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2608753",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3097097",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "99ac53d6b4c54c72",
+ "hash_tramitacao": "0a4ebc70087ad975",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Sinesp é o sistema nacional que reúne informações de segurança pública dos governos. O Fundo Nacional de Segurança Pública repassa dinheiro federal a estados e municípios para essa área.",
+  "na_pratica": [
+   "Estados e municípios podem enviar os dados por banco próprio ligado ao sistema central ou lançá-los direto no banco nacional.",
+   "Os registros devem ser atualizados, de preferência em tempo real, nas fases de ocorrência, inquérito, indiciamento e condenação.",
+   "O governo que não enviar ou não atualizar os dados pode ter repasses do fundo federal ligados ao Sinesp condicionados à regularização.",
+   "A população terá acesso a estatísticas agregadas e sem identificação das pessoas; dados que possam atrapalhar investigações ficam em sigilo."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o país não tem uma base unificada que acompanhe as mortes violentas do registro ao fim do processo, e as informações das polícias estão fragmentadas. A autora cita que apenas 36% dos homicídios ocorridos em 2023 foram esclarecidos até o final de 2024. Ela afirma que condicionar repasses do fundo ligados ao Sinesp ao envio dos dados cria incentivo aos estados, como já ocorre em outra regra da lei do sistema de segurança pública.",
+  "depende_de": "Entra em vigor 180 dias após a publicação; o condicionamento dos repasses segue regulamento a ser editado.",
+  "gerado_em": "2026-12-23T00:23:03Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "id": 2490346,
+ "titulo": "Restringe o transporte de resíduos entre estados e cria regras de monitoramento para incineradores",
+ "tldr": [
+  "Resíduos que podem ser destruídos só podem ir de um estado a outro para destruição, não para armazenamento. Incineradores devem monitorar dioxinas, e os de resíduos perigosos, fazer testes de queima públicos.",
+  "Empresas que geram, transportam ou incineram resíduos e moradores de áreas próximas a incineradores.",
+  "Aguarda parecer da relatoria na Comissão de Meio Ambiente e Desenvolvimento Sustentável da Câmara; o prazo de emendas terminou em 10/06/2025 com 3 emendas."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T06:40:10Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2490346",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2873868",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 12.305, de 2010"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "0cc8d3e58d4d9379",
+ "hash_tramitacao": "9f93d715e2817f4a",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Política Nacional de Resíduos Sólidos define regras para o lixo e resíduos, inclusive perigosos. Quem gera resíduos responde pelo plano de gerenciamento aprovado pelo órgão ambiental.",
+  "na_pratica": [
+   "Empresas só podem levar resíduos destrutíveis a outro estado para eliminar a toxicidade; fica proibido levá-los para armazenar em aterros ou lixões.",
+   "A destruição de resíduos deve usar de preferência processos sem queima, sobretudo sem combustível fóssil.",
+   "Incineradores devem medir dioxinas e furanos de forma contínua; nas áreas com incineradores, deve haver monitoramento anual de pessoas, animais e alimentos.",
+   "Incineradores que não cumprirem as regras ficam proibidos de operar."
+  ],
+  "hoje": "Quem gera resíduos responde pelo plano de gerenciamento e continua responsável por danos mesmo ao contratar terceiros para transporte e destinação.",
+  "segundo_o_autor": "Segundo a justificação, a lei não exige controle sobre o envio de resíduos a outros estados nem sobre as condições de tratamento no destino. O autor cita tentativas de levar resíduos de São Paulo à Bahia e a Goiás. Ele afirma que a incineração gera dioxinas e furanos que contaminam alimentos.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T06:40:10Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "id": 2600470,
+ "titulo": "Define prazos máximos de espera para atendimento de saúde de crianças e adolescentes",
+ "tldr": [
+  "Crianças e adolescentes passam a ter prazos máximos: 6 horas em urgência, 24 horas no ambulatório, 15 dias para exames e 30 dias para cirurgias eletivas. As filas devem ser divulgadas.",
+  "Crianças e adolescentes, suas famílias, o SUS e o Ministério da Saúde.",
+  "Pronta para votação no Plenário da Câmara, com urgência aprovada em 15/04/2026. Saiu da pauta sem votação várias vezes, a última em 02/07/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:16:58Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2600470",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3077869",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.080, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "573f340632b52254",
+ "hash_tramitacao": "d6f02db024e5f513",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O SUS tem um sistema de dados públicos, mantido pelo Ministério da Saúde, com o tempo médio de espera para consultas, exames e procedimentos especializados.",
+  "na_pratica": [
+   "Crianças e adolescentes passam a ter direito a atendimento em até 6 horas em urgência e emergência e 24 horas no ambulatório.",
+   "O prazo é de 48 horas para cirurgias e procedimentos emergenciais, 15 dias para exames e 30 dias para cirurgias eletivas.",
+   "O Ministério da Saúde pode fixar prazos menores por especialidade, nunca maiores.",
+   "O sistema de dados do SUS deve divulgar dados das filas infantis e informar às famílias o tempo estimado."
+  ],
+  "hoje": "A lei do SUS já prevê um sistema público com o tempo médio de espera para consultas, exames e procedimentos, mas sem prazo máximo nem dados separados para crianças.",
+  "segundo_o_autor": "Segundo a justificação, a Constituição dá prioridade absoluta à saúde de crianças e adolescentes, o que não combina com filas longas. A autora afirma que a demora no diagnóstico pode trazer consequências irreversíveis ao desenvolvimento. Segundo ela, a falta de prazos objetivos gera desigualdade e insegurança para as famílias.",
+  "depende_de": "Entra em vigor na data de publicação; o texto não indica a fonte dos recursos.",
+  "gerado_em": "2026-12-23T00:16:58Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

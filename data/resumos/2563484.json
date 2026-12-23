@@ -1,0 +1,47 @@
+{
+ "id": 2563484,
+ "titulo": "Proíbe novo desconto sobre dívida de clube de futebol já renegociada com desconto",
+ "tldr": [
+  "O credor que já aceitou reduzir a dívida de um clube não pode sofrer novo desconto se o crédito entrar depois em recuperação judicial do clube.",
+  "Credores trabalhistas e civis de clubes de futebol e das Sociedades Anônimas do Futebol.",
+  "Aguarda parecer na Comissão de Indústria, Comércio e Serviços da Câmara. O prazo de emendas terminou em 03/06/2026 sem nenhuma apresentada."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T07:14:15Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2563484",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3005784",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 14.193, de 2021"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "e3e8922550b7fad2",
+ "hash_tramitacao": "fd5f638e2dd0dd95",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Sociedade Anônima do Futebol (SAF) é a forma de empresa criada em 2021 para clubes de futebol. A lei prevê formas de o clube pagar dívidas antigas, como a reunião das cobranças num só processo ou a recuperação judicial.",
+  "na_pratica": [
+   "Credores de dívidas trabalhistas e civis continuam podendo aceitar, por escolha própria, um desconto no valor a receber.",
+   "Se esse crédito for incluído depois em recuperação judicial do clube, mesmo com atraso, fica proibido aplicar novo desconto sobre ele."
+  ],
+  "hoje": "A lei permite que credores trabalhistas e civis aceitem desconto na dívida, sem dizer o que acontece se o crédito for depois para a recuperação judicial.",
+  "segundo_o_autor": "Segundo a justificação, credores que já deram desconto no acordo com o clube podem ter o crédito reduzido de novo se o clube pedir recuperação judicial. O autor afirma que proibir o segundo desconto evita punir duas vezes quem colaborou. Ele diz que a garantia incentiva credores a negociar e dá previsibilidade.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T07:14:15Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

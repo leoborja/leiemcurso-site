@@ -1,0 +1,49 @@
+{
+ "id": 2491642,
+ "titulo": "Cria cadastro público nacional de condenados por maus-tratos a animais e proíbe repassar animais a eles",
+ "tldr": [
+  "Nome e CPF de condenados por maus-tratos a animais ficam abertos para consulta. Doar ou vender animal a quem está na lista vira crime com a mesma pena de maus-tratos.",
+  "Condenados por maus-tratos a animais, quem doa ou vende animais, como criadores e entidades de adoção, e os governos federal e estaduais.",
+  "Tramita junto com o PL 4778/2024 na comissão CMADS da Câmara, onde foi recebido em 23/04/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T07:21:37Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2491642",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2876329",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.605, de 1998"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "c07a0e09d440ed0c",
+ "hash_tramitacao": "5542da8ea3ca1aa1",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Maus-tratos a animais é crime previsto na Lei de Crimes Ambientais. Quando a vítima é cão ou gato, a lei já prevê, além de prisão e multa, a proibição de ter a guarda de animais.",
+  "na_pratica": [
+   "Qualquer pessoa pode consultar nome e CPF de condenados por maus-tratos a animais no cadastro nacional.",
+   "Quem vai doar ou vender um animal fica responsável por consultar o cadastro antes.",
+   "Quem transferir animal a pessoa cadastrada responde com as mesmas penas do crime de maus-tratos.",
+   "O nome pode sair do cadastro após cumprida a pena e reparados os danos, ou por decisão da autoridade."
+  ],
+  "hoje": "Maus-tratos a animais têm pena de 3 meses a 1 ano de detenção e multa; para cão ou gato, de 2 a 5 anos de reclusão, multa e proibição da guarda.",
+  "segundo_o_autor": "Segundo a justificação, a lei já proíbe condenados por maus-tratos a cães e gatos de ter a guarda de animais, mas não há lista pública para quem doa conferir. O autor afirma que o cadastro permite a órgãos, entidades de adoção e criadores fazer essa checagem. Ele se inspira no cadastro de empregadores flagrados com trabalho escravo e no de condenados por estupro.",
+  "depende_de": "Entra em vigor 120 dias após a publicação; acordo entre a União e os estados define quem atualiza e valida os dados.",
+  "gerado_em": "2026-12-22T07:21:37Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

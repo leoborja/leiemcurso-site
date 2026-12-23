@@ -1,0 +1,46 @@
+{
+ "id": 2634392,
+ "titulo": "Inclui no programa de redução de filas do INSS pedidos parados há mais de 30 dias",
+ "tldr": [
+  "O programa que acelera a análise de benefícios do INSS passa a cobrir processos e serviços com mais de 30 dias de espera ou com prazo judicial vencido.",
+  "Quem aguarda análise de benefício previdenciário ou assistencial no INSS, o INSS e a Perícia Médica Federal.",
+  "Virou a Lei 15.497/2026, publicada no Diário Oficial em 08/09/2026, após aprovação na Câmara em 03/09/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-14T22:36:29Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2634392",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3157737",
+ "inteiro_teor": "completo",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/L15497.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "88d5160d3eac7b9b",
+ "hash_tramitacao": "3ef20a66ea6d6884",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Programa de Gerenciamento de Benefícios é um esforço federal do INSS e da Perícia Médica para analisar pedidos iniciais e revisar benefícios previdenciários e assistenciais, como o BPC.",
+  "na_pratica": [
+   "O programa passa a analisar processos e serviços do INSS cujo prazo de análise tenha passado de 30 dias.",
+   "Também entram no programa pedidos com prazo fixado pela Justiça já vencido.",
+   "O programa segue cuidando de pedidos iniciais de benefícios e de reavaliações e revisões de benefícios já concedidos."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a exposição de motivos, muitos benefícios analisados substituem a renda do segurado, como o auxílio por incapacidade e o BPC, e exigem resposta rápida. O Poder Executivo afirma que ampliar o programa para pedidos com 31 a 45 dias de espera, e não só acima de 45, permite agir antes de as filas crescerem. Segundo ele, isso reduz filas, processos na Justiça e custos com atraso.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-14T22:36:29Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

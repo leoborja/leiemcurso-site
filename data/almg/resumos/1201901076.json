@@ -1,0 +1,46 @@
+{
+ "id": 1201901076,
+ "titulo": "Cria banco de dados de pessoas acusadas de crimes contra policiais, juízes e promotores em Minas",
+ "tldr": [
+  "O Estado passa a manter cadastro com nome, foto, endereço e sinais de quem foi indiciado, acusado ou condenado por crimes contra agentes de segurança, juízes e promotores na função ou por causa dela.",
+  "Pessoas indiciadas, acusadas ou condenadas por esses crimes; policiais, agentes penitenciários, guardas municipais, juízes e promotores.",
+  "Virou a Lei 24.991, sancionada pelo Governador em 20/09/2024. Foi aprovada na forma de substitutivo, com emendas, texto que substituiu o original."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T01:04:40Z",
+ "revisado": false,
+ "url_fonte": "https://www.almg.gov.br/projetos-de-lei/PL/1076/2019",
+ "url_inteiro_teor": "https://www.almg.gov.br/atividade-parlamentar/projetos-de-lei/texto/?tipo=PL&num=1076&ano=2019",
+ "inteiro_teor": "completo",
+ "texto_final": "https://www.almg.gov.br/legislacao-mineira/texto/LEI/24991/2024/",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "a9547b36524f8439",
+ "hash_tramitacao": "8362eff5b05bf135",
+ "tentativa": 4,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A lei, chamada Lei Sargento Roger Dias, cria um banco de dados estadual, atualizado pela Polícia Civil, sobre pessoas indiciadas, acusadas ou condenadas por crimes contra quem trabalha na segurança pública e na Justiça.",
+  "na_pratica": [
+   "Entram no cadastro crimes contra a vida, lesões corporais, ameaça e crimes contra o patrimônio com violência ou grave ameaça, só se cometidos contra a vítima na função ou por causa dela.",
+   "O cadastro reúne nome, filiação, nascimento, documento, foto, endereço, apelido, tatuagens ou cicatrizes e número no sistema prisional.",
+   "A Polícia Civil atualiza os dados e os compartilha com a Secretaria de Justiça e Segurança Pública, a Polícia Militar, as varas de execução penal e o Ministério Público dessas varas."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, agentes de segurança vêm sendo mortos só por serem identificados como tais ou por estarem trabalhando. O autor afirma que esses ataques atingem o próprio Estado de Direito e devem ser combatidos com leis mais severas. O projeto original criava um cadastro de homicidas de agentes de segurança pública.",
+  "depende_de": "Entra em vigor sessenta dias após a publicação; o acesso aos dados segue as regras de uma lei estadual de 2001.",
+  "gerado_em": "2026-12-15T01:04:40Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

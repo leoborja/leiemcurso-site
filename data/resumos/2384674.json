@@ -1,0 +1,47 @@
+{
+ "id": 2384674,
+ "titulo": "Amplia a coleta de DNA de presos e de acusados de crimes com violência e crimes sexuais",
+ "tldr": [
+  "Condenados a regime fechado têm o DNA coletado ao entrar na prisão. Acusados de crimes com grave violência contra a pessoa, crimes sexuais ou de organização criminosa armada também passam a fornecer material genético.",
+  "Condenados à prisão em regime fechado, pessoas denunciadas ou presas em flagrante por certos crimes, peritos e órgãos de perícia criminal.",
+  "Virou a Lei 15.295 em 19/12/2025, publicada no Diário Oficial em 22/12/2025. O projeto veio do Senado e foi aprovado pelo Plenário da Câmara em 25/11/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-14T23:40:26Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2384674",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2321557",
+ "inteiro_teor": "completo",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/L15295.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "cece6bd15ea2a986",
+ "hash_tramitacao": "6035dfc2bbe09212",
+ "tentativa": 4,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O perfil genético é a identificação de uma pessoa pelo DNA, guardado em um banco usado pela polícia para esclarecer crimes. A coleta é regulada pela Lei de Execução Penal e pela lei de identificação criminal.",
+  "na_pratica": [
+   "Condenados à reclusão em regime inicial fechado devem fornecer DNA, por técnica indolor, ao entrar no presídio.",
+   "Quem for denunciado ou preso em flagrante por crime com grave violência contra a pessoa, crime sexual, pornografia infantil ou organização criminosa armada tem o DNA coletado.",
+   "A amostra só pode ser usada para identificação; fica proibido usá-la para descobrir características físicas da pessoa.",
+   "Em crimes hediondos, os vestígios de DNA da cena do crime devem ser processados, se possível, em até 30 dias."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, uma mudança anterior na lei tirou a menção aos crimes hediondos e deixou condenados por crimes como extorsão mediante sequestro e tortura fora da coleta. O autor também critica o descarte imediato da amostra, que impediria uma contraprova, e a exigência de perito para coletar. O projeto original listava crimes específicos e permitia a pesquisa por parentes no banco de DNA.",
+  "depende_de": "Entra em vigor 30 dias depois da publicação; a guarda de material para nova perícia segue regulamento.",
+  "gerado_em": "2026-12-14T23:40:26Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

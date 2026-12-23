@@ -1,0 +1,48 @@
+{
+ "id": 2515513,
+ "titulo": "Fixa em 45 dias o prazo para quitar parcelas atrasadas e não perder o imóvel financiado",
+ "tldr": [
+  "O mutuário intimado pelo cartório passa a ter um prazo único de 45 dias para pagar o atrasado e manter o contrato; depois disso, o banco pode registrar o imóvel em seu nome.",
+  "Quem compra ou constrói casa para morar com financiamento garantido pelo próprio imóvel, e os bancos credores.",
+  "Está na Comissão de Desenvolvimento Urbano da Câmara, com parecer da relatoria pela aprovação. Em 11/12/2026 voltou ao relator para reexame."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T03:30:13Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2515513",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2916361",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.514, de 1997"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "238ca563369886d1",
+ "hash_tramitacao": "7449f06de90495b2",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Na alienação fiduciária, o imóvel financiado fica em nome do banco até a dívida ser paga. Se o comprador atrasa, o banco pode tomar o imóvel e levá-lo a leilão, seguindo regras de uma lei federal de 1997.",
+  "na_pratica": [
+   "O devedor intimado pelo cartório de imóveis tem 45 dias para pagar parcelas vencidas e encargos, e o contrato continua valendo.",
+   "Passados os 45 dias sem pagamento, o banco pode pedir ao cartório o registro do imóvel em seu nome.",
+   "Depois desse registro, o devedor perde o direito de salvar o contrato e fica só com a preferência para recomprar o imóvel."
+  ],
+  "hoje": "O devedor tem 15 dias para pagar após a intimação; o registro do imóvel em nome do banco só ocorre 30 dias depois, e até lá ainda é possível pagar e manter o contrato.",
+  "segundo_o_autor": "Segundo a justificação, a lei já dá na prática 45 dias ao devedor, somando o prazo de 15 dias e um prazo extra de 30, mas a redação confunde. O autor afirma que um prazo único simplifica a regra. Ele cita que normas de cartórios de alguns estados exigem o pagamento em 45 dias e outras ignoram isso.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T03:30:13Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

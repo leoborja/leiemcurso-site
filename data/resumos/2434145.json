@@ -1,0 +1,43 @@
+{
+ "id": 2434145,
+ "titulo": "Muda a base de cálculo do imposto de importação para seguir regra do acordo internacional GATT",
+ "tldr": [
+  "O imposto cobrado em percentual passa a incidir sobre o valor do bem apurado pelas regras do GATT, acordo internacional sobre tarifas e comércio. O texto não detalha quais custos saem do cálculo.",
+  "Pessoas e empresas que importam mercadorias para o Brasil.",
+  "Tramita junto com o PL 5443/2023 em comissão da Câmara. Em 25/02/2026, o projeto principal voltou ao relator."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T06:59:36Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2434145",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2424367",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "845a3adfefd383e1",
+ "hash_tramitacao": "3e3b00536f6b3675",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O imposto de importação é um tributo federal cobrado sobre mercadorias estrangeiras que entram no Brasil. Quando ele é um percentual sobre o preço, é preciso definir qual valor serve de base para o cálculo.",
+  "na_pratica": [
+   "Os importadores passam a pagar o imposto sobre o valor dos bens apurado segundo as normas do Acordo Geral sobre Tarifas Aduaneiras e Comércio, o GATT.",
+   "O texto troca a definição da base de cálculo na lei do imposto de importação, mas não lista quais custos entram ou saem dela."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, hoje o imposto incide sobre o valor aduaneiro, que soma a mercadoria, o frete e o seguro internacionais e a movimentação no porto. O autor afirma que o imposto deveria incidir só sobre a mercadoria, já que o fato que gera a cobrança é a entrada dela no país. Segundo ele, a mudança corrige a desproporção na cobrança sobre compras internacionais.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-22T06:59:36Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

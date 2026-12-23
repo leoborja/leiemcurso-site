@@ -1,0 +1,44 @@
+{
+ "id": 2607535,
+ "titulo": "Cria indicador oficial de beneficiários de programas sociais que não trabalham nem procuram emprego",
+ "tldr": [
+  "O governo federal passaria a calcular e divulgar quantas pessoas recebem benefícios como o Bolsa Família e estão fora da força de trabalho, junto com a pesquisa de emprego do IBGE.",
+  "Poder Executivo federal, órgãos de estatística e beneficiários de programas federais de transferência de renda.",
+  "Apresentado em 09/03/2026, está na Mesa da Câmara e ainda não foi enviado às comissões."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T02:04:22Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2607535",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3094196",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "67900def5c82fc33",
+ "hash_tramitacao": "fbdb81529f7dde30",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Estar fora da força de trabalho significa não ter emprego e não procurar trabalho, ou procurar sem estar disponível. O Cadastro Único é a base federal que reúne famílias atendidas por programas sociais.",
+  "na_pratica": [
+   "O Poder Executivo federal deve produzir o indicador cruzando beneficiários do Cadastro Único com pessoas fora da força de trabalho.",
+   "O indicador deve sair com a mesma frequência e abrangência da PNAD Contínua, pesquisa de emprego do IBGE.",
+   "O governo deve usar os resultados no planejamento e avaliação de políticas de emprego e assistência social."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, não existe dado oficial sobre beneficiários de transferência de renda que não trabalham nem procuram emprego, o que gera interpretações erradas. O indicador daria esse número e sua evolução. O autor menciona estudos segundo os quais o desemprego, hoje em 6%, seria maior sem a expansão dos benefícios.",
+  "depende_de": "Entra em vigor na publicação; a metodologia deve ser definida por órgão do Poder Executivo federal.",
+  "gerado_em": "2026-12-15T02:04:22Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

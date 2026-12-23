@@ -1,0 +1,46 @@
+{
+ "id": 253500,
+ "titulo": "Cria regras gerais para contratos de seguro privado e substitui as normas do Código Civil sobre o tema",
+ "tldr": [
+  "A lei passa a reger todos os contratos de seguro: define deveres de seguradora e segurado, prazos para recusar proposta, regras sobre aumento do risco, pagamento do prêmio e indenização, e revoga os artigos do Código Civil sobre seguros.",
+  "Seguradoras, resseguradoras, segurados, beneficiários e corretores e intermediários de seguros em todo o país.",
+  "Virou a Lei 15.040, sancionada em 09/12/2024 e publicada em 10/12/2024. Entra em vigor 1 ano após a publicação."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-14T23:59:50Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=253500",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1279376",
+ "inteiro_teor": "cortado",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/L15040.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "2004ede813ecaa0a",
+ "hash_tramitacao": "e577533034fecaf5",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O contrato de seguro é o acordo em que a seguradora, em troca de um pagamento chamado prêmio, garante o segurado contra riscos definidos, como acidentes, roubo ou morte. Só empresas autorizadas por lei podem vender seguros.",
+  "na_pratica": [
+   "Seguradoras têm até 25 dias para recusar uma proposta; depois disso, ela é considerada aceita.",
+   "Segurados devem avisar a seguradora quando o risco aumentar muito; se o prêmio subir mais de 10%, podem desistir do contrato em 15 dias.",
+   "Seguradoras só podem negar indenização por aumento do risco se provarem que ele causou o sinistro, e cláusulas que permitam cancelar o contrato sozinhas ficam proibidas.",
+   "Ações sobre seguro correm no domicílio do segurado ou beneficiário, e contratos de seguro de vida podem ser cobrados direto na Justiça."
+  ],
+  "hoje": "Antes, os contratos de seguro eram regidos por artigos do Código Civil e de um decreto-lei de 1966, que a nova lei revoga.",
+  "segundo_o_autor": "",
+  "depende_de": "A lei entra em vigor depois de decorrido 1 ano de sua publicação oficial.",
+  "gerado_em": "2026-12-14T23:59:50Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "id": 492267,
+ "titulo": "Permite que aluguel residencial seja descontado direto do salário de servidores e empregados com carteira",
+ "tldr": [
+  "Servidores e trabalhadores da CLT podem autorizar o desconto do aluguel e das despesas do imóvel na folha de pagamento, até 25% do salário líquido. O desconto passa a valer como garantia do contrato de locação.",
+  "Servidores públicos, empregados regidos pela CLT que alugam imóvel residencial, seus empregadores e os donos de imóveis.",
+  "Aprovado pelo Plenário da Câmara em 12/08/2026, com texto substitutivo, e enviado ao Senado em 31/08/2026, onde aguarda análise."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:03:27Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=492267",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=841208",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Decreto-Lei nº 5.452, de 1943",
+  "Lei nº 8.245, de 1991"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "3ff1118b9bfbf7d3",
+ "hash_tramitacao": "898c45062fe398cb",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Quem aluga um imóvel costuma ter de dar uma garantia ao dono para o caso de não pagar. A lei do inquilinato lista as garantias aceitas, e o contrato só pode usar uma delas.",
+  "na_pratica": [
+   "O trabalhador que autorizar o desconto não pode cancelá-lo sozinho: ele só para com a rescisão do contrato de aluguel assinada pelo dono do imóvel.",
+   "O empregador passa a ter de descontar o valor e repassá-lo ao dono do imóvel até o quinto dia útil após pagar o salário.",
+   "Se o contrato prever, o desconto pode atingir até 40% das verbas da demissão, e o total de descontos voluntários fica limitado a 50% do salário líquido.",
+   "Se o empregador descontar e não repassar, o dono do imóvel não pode negativar o trabalhador, e o empregador responde pela dívida perante ele."
+  ],
+  "hoje": "Hoje o dono do imóvel pode exigir como garantia caução, fiança, seguro-fiança ou cessão de cotas de fundo de investimento, e o desconto em folha não está nessa lista.",
+  "segundo_o_autor": "Segundo a justificação, a falta de pagamento do aluguel e a demora das ações de despejo deixam imóveis fechados e aluguéis mais altos. O autor afirma que o desconto em folha dá ao dono a certeza de receber e dispensa o fiador. Ele compara com o empréstimo consignado, que, segundo ele, abriu um novo mercado, e cita que o fiador está presente em 90% dos contratos formais de aluguel.",
+  "depende_de": "Entra em vigor na publicação, mas o Poder Executivo deve regulamentar a lei.",
+  "gerado_em": "2026-12-23T00:03:27Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

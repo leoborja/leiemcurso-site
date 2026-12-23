@@ -1,0 +1,49 @@
+{
+ "id": 2484466,
+ "titulo": "Permite pagar pessoas pelo uso de dados sensíveis, como a íris, e torna sensível o jeito de digitar",
+ "tldr": [
+  "Empresas podem pagar para usar dados sensíveis com consentimento específico, aprovação prévia da autoridade de proteção de dados e apagamento após o uso. O padrão de digitação passa a ser dado sensível.",
+  "Pessoas que cedem dados pessoais, empresas que coletam dados biométricos e a Autoridade Nacional de Proteção de Dados (ANPD).",
+  "Tramita junto com o PL 36/2025 na Comissão de Constituição e Justiça e de Cidadania da Câmara, que designou relatora para o projeto principal em 03/04/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T07:30:04Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2484466",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2857305",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.709, de 2018"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "9981170c07c7dc04",
+ "hash_tramitacao": "bc31f18b58fcee7e",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Lei Geral de Proteção de Dados (LGPD) regula como empresas e governo usam dados pessoais. Dados sensíveis, como saúde e biometria, têm regras mais rígidas. A ANPD fiscaliza a lei.",
+  "na_pratica": [
+   "Empresas que pagarem pela coleta de dados sensíveis precisam de aprovação prévia da ANPD e de um relatório sobre riscos e medidas de proteção.",
+   "Fica vedada a coleta paga de biometria de populações vulneráveis, de assistidos por programas sociais e de menores de 13 anos, salvo autorização dos dois pais ou responsáveis.",
+   "Velocidade, ritmo, pausas e pressão ao digitar passam a contar como dado pessoal sensível.",
+   "A pessoa pode pedir que um ser humano revise decisões tomadas só por sistema automático que afetem seus interesses."
+  ],
+  "hoje": "A LGPD já trata como sensíveis dados sobre origem racial, religião, opinião política, saúde, vida sexual, genéticos e biométricos, mas não o padrão de digitação.",
+  "segundo_o_autor": "Segundo a justificação, vídeos mostram filas de pessoas escaneando a íris em troca de pagamento em criptomoeda, e especialistas questionam o destino desses dados. O autor cita valores entre R$ 700 e R$ 900 por pessoa. Ele afirma que a lei deve permitir a remuneração com regras de transparência, exclusão dos dados e controle prévio da ANPD.",
+  "depende_de": "Entra em vigor na publicação; a coleta paga de dados sensíveis depende de aprovação prévia da ANPD para cada empresa.",
+  "gerado_em": "2026-12-22T07:30:04Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

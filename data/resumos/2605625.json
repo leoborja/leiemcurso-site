@@ -1,0 +1,45 @@
+{
+ "id": 2605625,
+ "titulo": "Cria programa para reduzir filas de cirurgias eletivas no SUS com contratação temporária e hospitais privados",
+ "tldr": [
+  "O SUS poderá contratar médicos temporários e usar hospitais privados e filantrópicos para cirurgias não urgentes. O programa é acionado sozinho quando a espera passa de 180 dias.",
+  "Pacientes na fila de cirurgias eletivas do SUS, médicos e equipes contratados, hospitais privados e filantrópicos, Ministério da Saúde, estados e municípios.",
+  "Aguarda parecer na Comissão de Saúde da Câmara. O prazo para emendas terminou em 22/04/2026 sem emendas."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:50:12Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2605625",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3090181",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "293157b50868876d",
+ "hash_tramitacao": "c100701945f22775",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Cirurgias eletivas são as que não são de emergência, como as de hérnia ou vesícula, feitas pelo SUS a partir de filas controladas pelo sistema de regulação. O Ministério da Saúde, estados e municípios administram essas filas.",
+  "na_pratica": [
+   "O programa é acionado quando a espera passa de 180 dias ou a fila supera em 20% a média dos últimos 12 meses; o ente tem 30 dias para apresentar plano de ação.",
+   "O dinheiro pode vir do Ministério da Saúde, de convênios e de emendas parlamentares individuais ou de bancada; sobra de emendas, zerada a fila, vai para equipamentos e reforma de centros cirúrgicos.",
+   "Estado ou município atendido deve apresentar em até 180 dias um plano para fortalecer a rede própria; se descumprir as metas, perde novos repasses no ano seguinte.",
+   "O Ministério da Saúde deve manter painel público com fila, tempo de espera e valores pagos; o pagamento a terceiros exige biometria ou confirmação por sistema oficial."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, milhões de pessoas esperam meses ou anos por cirurgias não emergenciais, e a demora agrava doenças e aumenta custos futuros. O autor afirma que contratar médicos de forma pontual e usar a estrutura privada e filantrópica reduz a espera sem ampliar de forma permanente a máquina pública. Ele diz que a medida se inspira em experiências de estados e municípios e que o acionamento automático dá agilidade à gestão.",
+  "depende_de": "O Ministério da Saúde pode regulamentar por portarias; o uso de verba própria exige reserva específica no orçamento anual. A lei vale na publicação.",
+  "gerado_em": "2026-12-22T04:50:12Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

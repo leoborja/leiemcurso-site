@@ -1,0 +1,50 @@
+{
+ "id": 2636064,
+ "titulo": "Obriga registro público de cada desconto em aposentadorias e pensões e exige autorização comprovada",
+ "tldr": [
+  "Cada pagamento de benefício previdenciário passa a ter registro eletrônico público com valor, descontos, quem os fez e a base legal. Descontos voluntários exigem autorização comprovada do beneficiário.",
+  "Aposentados e pensionistas, o INSS, os regimes de previdência de servidores, entidades que fazem descontos e agentes públicos envolvidos.",
+  "Chegou à Comissão de Administração e Serviço Público da Câmara em 24/11/2026 e aguarda a escolha de relator."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:36:35Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2636064",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3154798",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 13.709",
+  "Lei nº 8.429, de 1992"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "495e14b1c9c59c09",
+ "hash_tramitacao": "b6464ffc741b8490",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Aposentadorias e pensões são pagas pelo INSS e pelos regimes próprios de servidores. Sobre elas podem incidir descontos obrigatórios, como imposto, e voluntários, como mensalidades de associações e empréstimos.",
+  "na_pratica": [
+   "Órgãos que pagam benefícios devem publicar em plataforma eletrônica cada pagamento, os descontos e o responsável, sem expor dados de saúde.",
+   "Descontos que não vêm de lei ou ordem judicial só valem com autorização prévia, por assinatura eletrônica ou outro meio que comprove a vontade do beneficiário.",
+   "O texto cria procedimento rápido para devolver valores descontados sem autorização, com correção.",
+   "Ficam previstas auditorias periódicas, canal protegido para denúncias e punições maiores para quem fizer descontos indevidos."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, faltava rastrear cada autorização de desconto, o que permitiu fraudes por anos sem detecção no INSS. O autor cita que descontos não autorizados somaram cerca de R$ 6,3 bilhões. Ele afirma que registros que não podem ser alterados, auditorias e proteção a denunciantes impedem a repetição do esquema e complementam a lei de 2026 que proibiu descontos de associações.",
+  "depende_de": "O Poder Executivo deve regulamentar em 120 dias, e antes disso deve haver estudo de custos e fontes de financiamento da plataforma; os prazos de integração são graduais.",
+  "gerado_em": "2026-12-23T00:36:35Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

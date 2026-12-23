@@ -1,0 +1,49 @@
+{
+ "id": 2291392,
+ "titulo": "Permite mais candidatos a deputado e vereador em estados pequenos e municípios de até 100 mil eleitores",
+ "tldr": [
+  "Cada legenda poderá lançar candidatos até 150% das vagas em estados com até 18 deputados federais e em municípios de até 100.000 eleitores. Nos demais casos segue o limite de 100% das vagas mais 1.",
+  "Legendas que disputam eleições e candidatos a deputado federal, estadual, distrital e vereador.",
+  "Aprovado no Senado, aguarda designação de relator na Comissão de Constituição e Justiça da Câmara desde 19/03/2025. Há parecer anterior com substitutivo e projetos apensados."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:08:54Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2291392",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2045819",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.504, de 1997",
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "b68a3134f383df1d",
+ "hash_tramitacao": "dbecb5c4d9ba42b1",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Nas eleições para deputados e vereadores, a lei limita quantos candidatos cada legenda pode registrar, em proporção ao número de vagas em disputa.",
+  "na_pratica": [
+   "Em estados com até 18 vagas na Câmara dos Deputados, cada legenda pode registrar candidatos a deputado federal e estadual ou distrital até 150% das vagas.",
+   "Em municípios de até 100.000 eleitores, cada legenda pode registrar candidatos a vereador até 150% das vagas.",
+   "Nos demais estados e municípios, o limite segue em 100% das vagas mais 1."
+  ],
+  "hoje": "Cada legenda pode registrar candidatos a deputado e vereador até 100% das vagas mais 1, sem exceções.",
+  "segundo_o_autor": "",
+  "depende_de": "Entra em vigor na publicação, mas não vale para eleição que ocorra até um ano depois, como manda a Constituição.",
+  "gerado_em": "2026-12-23T00:08:54Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

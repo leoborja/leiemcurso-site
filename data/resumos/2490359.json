@@ -1,0 +1,45 @@
+{
+ "id": 2490359,
+ "titulo": "Obriga bancos a oferecer verificação em duas ou mais etapas opcional nas transações por Pix",
+ "tldr": [
+  "Instituições que operam o Pix passam a oferecer ao cliente a opção de exigir duas ou mais formas de identificação para concluir uma transferência, com regras definidas pelo próprio cliente.",
+  "Clientes do Pix e instituições participantes, como bancos. O Tesouro Nacional fica de fora.",
+  "Pronto para votação na Comissão de Defesa do Consumidor, onde o relator deu parecer pela rejeição em 25/03/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T05:47:14Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2490359",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2873884",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "2202914935d487c4",
+ "hash_tramitacao": "c81ac6770a0bac31",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Pix é o sistema de pagamentos instantâneos regulado pelo Banco Central. A autenticação multifator exige mais de uma prova de identidade, como senha, celular ou biometria.",
+  "na_pratica": [
+   "Bancos e instituições do Pix devem permitir que o cliente ative ou desative a qualquer momento a exigência de dois ou mais fatores de identificação.",
+   "O cliente pode escolher a partir de que valor, em quais horários e para quais destinatários a verificação extra vale.",
+   "As instituições devem fazer campanhas para explicar a ferramenta aos clientes.",
+   "O Banco Central pode fixar normas e punições para quem descumprir."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o uso do Pix cresceu junto com fraudes, golpes e ataques cibernéticos. O autor afirma que exigir dois fatores de identificação dá uma camada extra de proteção, já usada no sistema financeiro. Segundo ele, a opção é voluntária e não deve tirar a rapidez do Pix.",
+  "depende_de": "As instituições terão prazo para se adaptar no cronograma do Banco Central, que pode editar normas complementares. A lei entra em vigor na publicação.",
+  "gerado_em": "2026-12-22T05:47:14Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

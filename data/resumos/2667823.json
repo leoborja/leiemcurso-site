@@ -1,0 +1,50 @@
+{
+ "id": 2667823,
+ "titulo": "Permite que autônomos paguem o INSS aos poucos, com desconto automático em cada valor recebido",
+ "tldr": [
+  "O contribuinte individual poderá autorizar que um percentual ou valor fixo de cada pagamento recebido vá automaticamente para o INSS. No mês, o total é comparado com a contribuição devida, e a diferença é cobrada ou tratada como excedente.",
+  "Trabalhadores autônomos que contribuem ao INSS como contribuinte individual e bancos, instituições de pagamento e plataformas digitais que quiserem oferecer o serviço.",
+  "Apresentado na Câmara dos Deputados em 21/12/2026; aguarda distribuição às comissões."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:50:20Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667823",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3220192",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 8.212, de 1991",
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "b4b8a83fbbd5c7ff",
+ "hash_tramitacao": "686240d2a359b152",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Contribuinte individual é quem trabalha por conta própria, como autônomos, e paga sozinho a contribuição ao INSS. Os valores vão para a Seguridade Social, que paga aposentadorias e outros benefícios.",
+  "na_pratica": [
+   "O autônomo pode autorizar que parte de cada valor recebido seja separada para o INSS, por percentual ou valor fixo, e cancelar a qualquer momento de graça.",
+   "Bancos, instituições de pagamento e plataformas podem oferecer a função, mas não são obrigados.",
+   "É proibido presumir a adesão ou tratar o silêncio do trabalhador como autorização.",
+   "Se o valor juntado no mês não alcançar a contribuição, o trabalhador completa a diferença; as alíquotas e regras de benefício não mudam."
+  ],
+  "hoje": "O contribuinte individual deve pagar sua contribuição por conta própria até o dia quinze do mês seguinte ao trabalhado.",
+  "segundo_o_autor": "Segundo a justificação, muitos trabalhadores autônomos recebem a renda em vários pagamentos ao longo do mês, e não em um só. O autor afirma que a mudança é apenas operacional: permite adiantar e dividir a contribuição sem criar alíquota, categoria ou benefício novos. Ele diz que a ferramenta não reconhece nem afasta vínculo de emprego.",
+  "depende_de": "Entra em vigor cento e oitenta dias após a publicação e depende de regulamentação do Poder Executivo.",
+  "gerado_em": "2026-12-22T04:50:20Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

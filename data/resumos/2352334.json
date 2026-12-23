@@ -1,0 +1,48 @@
+{
+ "id": 2352334,
+ "titulo": "Aumenta a indenização paga a quem compra imóvel na planta quando a entrega atrasa",
+ "tldr": [
+  "Quando o atraso passa do prazo de tolerância e o comprador mantém o contrato, a incorporadora ou construtora paga multa de 10% e juros de 2% ao mês sobre o valor do contrato corrigido, até entregar o imóvel.",
+  "Compradores de imóveis na planta, incorporadoras e construtoras.",
+  "Tramita junto com outro projeto na Comissão de Defesa do Consumidor da Câmara, que designou novo relator em 17/04/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:59:23Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2352334",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2246782",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 4.591, de 1964"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "150bb9f1eef9315b",
+ "hash_tramitacao": "d373efe7484a7aa6",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Na compra de imóvel na planta, a lei permite à incorporadora atrasar a entrega em até 180 dias sem punição, se isso estiver claro no contrato.",
+  "na_pratica": [
+   "Incorporadoras ou construtoras que atrasarem além da tolerância pagam ao comprador multa de 10% sobre o valor do contrato.",
+   "Além disso, pagam juros de 2% por mês de atraso, calculados por dia até a entrega.",
+   "O valor do contrato é corrigido pelo índice que corrige a dívida do comprador ou, se ele pagou à vista, pelo INPC."
+  ],
+  "hoje": "Passados 180 dias de tolerância, quem mantém o contrato recebe, na entrega, 1% por mês de atraso sobre o valor que efetivamente pagou.",
+  "segundo_o_autor": "Segundo a justificação, a indenização de 1% ao mês prevista hoje é branda demais para a empresa que atrasa. O autor afirma que a multa de 10% e os juros de 2% ao mês desestimulam os atrasos. Ele lembra que o comprador ainda pode desfazer o contrato ou ir à Justiça.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T04:59:23Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

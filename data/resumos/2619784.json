@@ -1,0 +1,50 @@
+{
+ "id": 2619784,
+ "titulo": "Torna obrigatório o formulário de avaliação de risco em casos de violência doméstica contra a mulher",
+ "tldr": [
+  "A polícia passa a ter de aplicar o formulário que mede o risco da vítima e enviá-lo ao juiz junto com o pedido de medida protetiva. A falta do formulário não impede o juiz de decidir na hora.",
+  "Mulheres vítimas de violência doméstica, polícias, Ministério Público e Poder Judiciário.",
+  "Aguarda parecer na Comissão de Segurança Pública e Combate ao Crime Organizado da Câmara. O prazo de emendas terminou em 13/08/2026 sem emendas."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T05:24:25Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2619784",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3120331",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 14.149, de 2021",
+  "Lei nº 11.340, de 2006"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "0e32d05503811921",
+ "hash_tramitacao": "8a47844c2d460d48",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Formulário Nacional de Avaliação de Risco é um questionário aplicado à mulher vítima de violência doméstica para identificar o risco de nova violência. O modelo é aprovado pelo Conselho Nacional de Justiça e pelo Conselho Nacional do Ministério Público.",
+  "na_pratica": [
+   "A autoridade policial passa a ser obrigada a aplicar o formulário, de preferência no registro do boletim de ocorrência ou assim que possível.",
+   "Se a polícia não aplicar, o Ministério Público ou o Judiciário aplica no primeiro atendimento à vítima.",
+   "A polícia deve anexar o formulário ao pedido de medida protetiva enviado ao juiz, junto com o boletim de ocorrência.",
+   "A ausência do formulário não impede o juiz de analisar na hora o pedido de medida protetiva."
+  ],
+  "hoje": "O formulário deve ser aplicado preferencialmente pela Polícia Civil no registro da ocorrência. A polícia anexa ao pedido de medida protetiva só o boletim e os documentos da vítima.",
+  "segundo_o_autor": "Segundo a justificação, a palavra \"preferencialmente\" faz o formulário ser preenchido de forma irregular, e o juiz fica sem essa informação ao decidir sobre medidas protetivas. O autor afirma que o texto torna a aplicação obrigatória, com flexibilidade para casos como vítima hospitalizada. Ele troca \"Polícia Civil\" por \"autoridade policial\" para incluir, por exemplo, a Polícia Militar e delegacias eletrônicas.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T05:24:25Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "id": 2302432,
+ "titulo": "Cria programa que suspende tributos federais para investimentos em fábricas de fertilizantes",
+ "tldr": [
+  "Empresas com projeto aprovado para construir, ampliar ou modernizar fábricas de fertilizantes deixam de pagar tributos federais na compra de máquinas, materiais e serviços para a obra.",
+  "Empresas produtoras de fertilizantes e seus insumos, exceto optantes do Simples Nacional e empresas no lucro presumido ou arbitrado.",
+  "Aprovado na Comissão de Desenvolvimento Econômico em 13/12/2023, aguarda parecer na Comissão de Finanças e Tributação. Em 28/10/2024 houve pedido para juntá-lo a outro projeto."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T01:27:57Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2302432",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2088438",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 10.637, de 2002",
+  "Lei nº 10.833, de 2003"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "1785344db90b3fe7",
+ "hash_tramitacao": "6dddbf83d3d27878",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Fertilizantes são adubos usados na agricultura. O texto cria o Profert, programa de incentivo fiscal federal cujos projetos são aprovados pelos Ministérios de Minas e Energia e da Agricultura.",
+  "na_pratica": [
+   "Empresas do programa ficam sem pagar PIS, Cofins, IPI e Imposto de Importação na compra de máquinas e materiais para o projeto; após o uso, o tributo é zerado.",
+   "Empresa que não usar o bem no projeto tem de pagar os tributos suspensos, com juros e multa.",
+   "Só recebe o benefício a empresa em dia com os tributos da Receita Federal.",
+   "A Receita Federal deve analisar pedidos de devolução de tributos de fábricas de fertilizantes em até 60 dias."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a carga tributária desestimula investimentos e a indústria nacional de fertilizantes não acompanha o porte do agronegócio. O autor cita que as importações representam mais de 80% do total de fertilizantes usados no país. Ele compara com regimes especiais já existentes para petróleo, infraestrutura, defesa e energia nuclear.",
+  "depende_de": "O Poder Executivo deve regulamentar o programa em até 60 dias da publicação; o texto não indica como compensar a perda de arrecadação.",
+  "gerado_em": "2026-12-23T01:27:57Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "id": 2440519,
+ "titulo": "Fixa prazos e multas para tribunais e bancos no pagamento de precatórios",
+ "tldr": [
+  "Após o depósito do dinheiro, o tribunal tem 5 dias para liberar o precatório, e o banco 2 dias úteis para transferir. Atrasos geram multa e juros, e quem pagar à pessoa errada responde pelo valor.",
+  "Credores de precatórios, tribunais, juízes, bancos e quem compra créditos de precatório.",
+  "Aguarda parecer do relator na Comissão de Finanças e Tributação da Câmara; o prazo de emendas terminou em 26/03/2025 sem emendas."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T07:30:04Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2440519",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2436735",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "64e4d4885b89b9bb",
+ "hash_tramitacao": "5db97910a4f58f5c",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Precatório é a ordem de pagamento de uma dívida do poder público reconhecida pela Justiça. O governo deposita o dinheiro e o tribunal libera o valor ao credor por meio de um banco.",
+  "na_pratica": [
+   "O tribunal deve liberar o valor em conta individual em 5 dias após o depósito, prazo contado em dobro se o crédito tiver sido vendido.",
+   "Se o tribunal atrasar, paga multa de 2% e juros de 1% ao mês, tirados do próprio orçamento.",
+   "O banco que atrasar mais de 2 dias úteis após a ordem do juiz paga multa de 10% e juros iguais à maior taxa do cheque especial.",
+   "Quem pagar à pessoa errada tem 15 dias para recuperar o valor e depois deve pagar o credor correto."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, depois que o governo deposita o valor há demora na liberação pela Justiça e mais ainda pelos bancos, que às vezes pagam a pessoa errada ou erram descontos. O autor afirma que prazo fixo e multa resolvem o problema. Ele argumenta que, se a Justiça multa devedores, também pode ser multada quando atrasa.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-22T07:30:04Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

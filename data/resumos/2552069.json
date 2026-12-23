@@ -1,0 +1,48 @@
+{
+ "id": 2552069,
+ "titulo": "Eleva para R$ 120.000,00 o limite anual de faturamento do MEI, com correção anual pela inflação",
+ "tldr": [
+  "O teto de receita para ser MEI sobe para R$ 120.000,00 e passa a ser corrigido todo ano pelo IPCA. Quem passar do teto paga imposto só sobre o excedente, até um limite a definir, sem sair do regime.",
+  "Microempreendedores individuais e quem quer se registrar como MEI; a Receita Federal, que divulga o limite atualizado.",
+  "Tramita junto com o PLP 108/2021, com urgência aprovada no Plenário da Câmara em 17/03/2026. Relator do projeto principal designado em 17/12/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:10:13Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2552069",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2984534",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei Complementar nº 123, de 2006"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "4a46924806d6d041",
+ "hash_tramitacao": "b94c89ac0cd7851f",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O MEI é um registro para pequenos negócios dentro do Simples Nacional, regime que reúne vários impostos numa guia única. O MEI paga um valor fixo por mês, qualquer que seja o faturamento do mês.",
+  "na_pratica": [
+   "Quem faturou até R$ 120.000,00 no ano anterior pode se enquadrar como MEI.",
+   "A Receita Federal deve divulgar o limite corrigido pelo IPCA até o último dia útil de janeiro de cada ano.",
+   "O MEI que passar do teto paga tributos só sobre a parte que excedeu, até um limite extra fixado em regulamento, e continua no regime."
+  ],
+  "hoje": "O limite para ser MEI é de R$ 81.000,00 de receita no ano anterior, sem correção automática prevista.",
+  "segundo_o_autor": "Segundo a justificação, o limite de R$ 81.000,00 está defasado desde a última revisão, em 2018, e a exclusão do MEI por um pequeno excesso de faturamento desestimula a formalização. O autor afirma que o novo valor recompõe a inflação e que cobrar imposto só sobre o excedente dá uma transição menos onerosa. Ele diz que a medida não cria renúncia fiscal.",
+  "depende_de": "O Poder Executivo deve regulamentar em 90 dias, inclusive o limite extra; vale a partir de 1º de janeiro do ano seguinte à publicação.",
+  "gerado_em": "2026-12-23T00:10:13Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "id": 2147239,
+ "titulo": "Muda regras da recuperação judicial para proteger quem faz negócio com empresa em crise",
+ "tldr": [
+  "A decisão que concede a recuperação judicial passa a encerrar as cobranças individuais das dívidas incluídas no plano. Dívidas feitas depois do início do processo passam a ser pagas antes das incluídas na recuperação, se a empresa falir.",
+  "Empresas em recuperação judicial, seus credores, fornecedores e quem empresta dinheiro a elas.",
+  "Veio do Senado e está em comissão da Câmara, onde o relator deu parecer favorável com texto alternativo em 18/08/2026. Foi retirado de pauta em 13/10/2026. Tramita junto com outros projetos."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:03:27Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2147239",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1584730",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 11.101, de 2005",
+  "Lei nº 13.105, de 2015",
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "8420be5b07b6b929",
+ "hash_tramitacao": "ba2b243990697382",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A recuperação judicial é um processo em que uma empresa em crise renegocia as dívidas com os credores sob supervisão da Justiça, seguindo um plano aprovado, para evitar a falência.",
+  "na_pratica": [
+   "As cobranças judiciais individuais de dívidas que estão no plano de recuperação passam a ser extintas quando o juiz concede a recuperação.",
+   "Fornecedores e quem emprestar dinheiro à empresa depois que o juiz aceita o pedido passam a receber antes das dívidas incluídas na recuperação, se ela falir, seguindo a ordem de pagamento da lei.",
+   "A lei passa a citar o Código de Processo Civil de 2015 ao tratar a decisão que concede a recuperação como título para cobrança na Justiça."
+  ],
+  "hoje": "A lei cita o Código de Processo Civil de 1973 ao tratar da decisão que concede a recuperação e manda avisar as Fazendas Públicas dessa decisão.",
+  "segundo_o_autor": "",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-23T00:03:27Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

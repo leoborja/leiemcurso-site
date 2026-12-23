@@ -1,0 +1,50 @@
+{
+ "id": 2432379,
+ "titulo": "Cria auxílio emergencial mensal para trabalhadores atingidos pela calamidade no Rio Grande do Sul",
+ "tldr": [
+  "Trabalhadores de baixa renda sem emprego formal em municípios gaúchos afetados recebem R$ 1.000,00 por mês enquanto durar a calamidade, e o INSS pode adiantar valores a quem espera benefícios.",
+  "Trabalhadores informais, MEIs e autônomos de baixa renda de municípios afetados no RS, quem pediu BPC ou auxílio-doença e empresas.",
+  "Está parada na Câmara à espera de despacho do Presidente da Casa, sem distribuição às comissões, desde 08/05/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T02:36:45Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2432379",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2419655",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.213, de 1991",
+  "Lei nº 8.212, de 1991"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "10abcef591fa4802",
+ "hash_tramitacao": "c033fd1887178a49",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O auxílio-doença é pago pelo INSS ao segurado incapaz de trabalhar por mais de 15 dias seguidos. O BPC é um benefício assistencial pago pelo INSS a idosos e a pessoas com deficiência.",
+  "na_pratica": [
+   "Adultos sem emprego formal, com renda familiar por pessoa de até meio salário-mínimo ou total de até 3 salários-mínimos, recebem R$ 1.000,00 por mês, limitado a 2 por família.",
+   "Quem recebe Bolsa Família pode acumular o auxílio; mães ou pais que sustentam a família sozinhos recebem 2 cotas.",
+   "O INSS pode adiantar valores por 3 meses a quem pediu BPC e um salário-mínimo a quem pediu auxílio-doença e apresentar atestado.",
+   "Empresas podem descontar das contribuições ao INSS o salário pago nos primeiros dias de afastamento de empregado doente por causa da calamidade."
+  ],
+  "hoje": "Hoje a empresa paga o salário integral do empregado nos primeiros quinze dias de afastamento por doença, sem descontar esse valor das contribuições.",
+  "segundo_o_autor": "Segundo a justificação, chuvas, enchentes e deslizamentos no Rio Grande do Sul atingiram milhares de famílias e interromperam a agricultura, o comércio e os serviços. A autora afirma que o auxílio compensa a perda de renda e permite comprar comida, água e remédios. Ela também diz que a renda ajuda a evitar que famílias fiquem muito tempo em abrigos ou separadas.",
+  "depende_de": "O Poder Executivo deve regulamentar o auxílio; entra em vigor na publicação. O texto não indica a fonte dos recursos.",
+  "gerado_em": "2026-12-15T02:36:45Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

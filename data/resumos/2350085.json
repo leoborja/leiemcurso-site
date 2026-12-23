@@ -1,0 +1,47 @@
+{
+ "id": 2350085,
+ "titulo": "Proíbe que a revisão de decisões judiciais definitivas tenha efeito sobre o passado",
+ "tldr": [
+  "Quando uma decisão judicial já definitiva for revista, a nova decisão só passa a valer dali em diante, sem alcançar fatos anteriores.",
+  "Partes de processos judiciais com decisão definitiva, como contribuintes em disputas sobre impostos.",
+  "Aguarda novo relator na Comissão de Constituição e Justiça e de Cidadania da Câmara, após o relator deixar a comissão em 20/03/2025. O prazo de emendas terminou em 01/04/2025 sem emendas."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T07:30:04Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2350085",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2239553",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.105, de 2015"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "5d676e69e56493b8",
+ "hash_tramitacao": "cba411a429ff0c89",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Uma decisão transitada em julgado é aquela da qual não cabe mais recurso. O Código de Processo Civil regula quando ela pode ser revista, como em relações que se repetem ao longo do tempo, como o pagamento de tributos.",
+  "na_pratica": [
+   "Juízes que revisarem decisão definitiva ficam proibidos de aplicar a nova decisão a fatos passados.",
+   "A parte que pedir revisão por mudança nos fatos ou na lei só obtém efeito a partir da nova decisão."
+  ],
+  "hoje": "Nenhum juiz pode decidir de novo uma questão já decidida, salvo em relações contínuas em que mudaram os fatos ou a lei, ou em casos previstos em lei. A lei não diz se a revisão alcança o passado.",
+  "segundo_o_autor": "Segundo a justificação, o Supremo Tribunal Federal formou maioria para permitir que contribuintes isentos por decisão definitiva voltem a pagar tributo. O autor afirma que isso traz insegurança jurídica e que impedir a revisão de alcançar o passado protege a coisa julgada. Ele cita o caso da Contribuição Social sobre o Lucro Líquido de empresas isentas por decisão de 1992.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T07:30:04Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "id": 2421657,
+ "titulo": "Define limite de 20 ppm de glúten para o rótulo dizer se o alimento contém ou não glúten",
+ "tldr": [
+  "Alimentos com até 20 ppm (partes por milhão) de glúten devem levar \"não contém glúten\". Acima disso, ou com risco de contaminação cruzada, levam \"contém glúten\".",
+  "Indústrias de alimentos industrializados e consumidores, em especial pessoas com doença celíaca ou sensibilidade ao glúten.",
+  "Tramita junto com o PL 907/2022 na Comissão de Saúde da Câmara, onde foi designado relator em 09/04/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T07:21:37Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2421657",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2396524",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 10.674, de 2003"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "15d5090c8495b223",
+ "hash_tramitacao": "2e9a13ed41b70f6b",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O glúten é uma proteína de cereais como o trigo. Uma lei de 2003 obriga todo alimento industrializado a informar no rótulo se contém ou não glúten.",
+  "na_pratica": [
+   "Alimentos com até 20 ppm de glúten na formulação final devem levar a inscrição \"não contém glúten\".",
+   "Fabricantes devem rotular como \"contém glúten\" o alimento com mais de 20 ppm ou com risco de contaminação cruzada, quando o glúten passa de um produto a outro na produção."
+  ],
+  "hoje": "A lei exige as inscrições \"contém glúten\" ou \"não contém glúten\" nos rótulos, com destaque e leitura fácil, mas não fixa uma quantidade que separe um caso do outro.",
+  "segundo_o_autor": "Segundo a justificação, falta no Brasil um limite numérico para o rótulo sem glúten. O autor propõe adotar 20 ppm, o mesmo padrão do Codex Alimentarius, referência internacional de normas de alimentos, e da agência de alimentos dos Estados Unidos. Ele cita que a doença celíaca afeta \"mais de 2 milhões de brasileiros\" e afirma que a regra daria mais confiança nos rótulos.",
+  "depende_de": "Entra em vigor 180 dias depois de publicada.",
+  "gerado_em": "2026-12-22T07:21:37Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

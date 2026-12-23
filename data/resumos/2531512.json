@@ -1,0 +1,45 @@
+{
+ "id": 2531512,
+ "titulo": "Dá prioridade a provedores regionais de internet em financiamentos e programas públicos de conectividade",
+ "tldr": [
+  "Provedores pequenos e médios passam a ter prioridade em crédito de bancos públicos, no fundo federal de telecomunicações e em editais. Cria um programa com corte de impostos sobre equipamentos.",
+  "Provedores de internet que atuam em até dois estados e faturam menos de R$ 30 milhões por ano, além de bancos públicos, Anatel e Ministério das Comunicações.",
+  "Aprovado nas comissões de Integração e Desenvolvimento Regional (03/12/2025) e de Comunicação (08/04/2026). Na Comissão de Finanças desde 10/04/2026, teve parecer do relator pela incompatibilidade financeira em 27/10/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T05:05:10Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2531512",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2948252",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "fe22f516cb9808f8",
+ "hash_tramitacao": "7647ac32c5812e9d",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O FUST é um fundo federal de universalização das telecomunicações. O texto chama de provedor regional a empresa de internet que atua em até dois estados e fatura menos de R$ 30 milhões por ano.",
+  "na_pratica": [
+   "Provedores regionais passam a ter prioridade em crédito de bancos públicos, no FUST e em editais para redes em áreas rurais e remotas.",
+   "Micro e pequenos provedores em zonas de baixa cobertura ficam livres de IPI e PIS/Cofins na compra de equipamentos de rede.",
+   "BNDES, Banco da Amazônia e Banco do Brasil devem ter linhas com juros subsidiados e carência maior para esses provedores.",
+   "Cria o selo Provedor Parceiro da Inclusão Digital, que dá preferência em políticas públicas e facilita a homologação na Anatel."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, os provedores regionais levam internet a áreas remotas, sobretudo no Norte, mas enfrentam burocracia para acessar o FUST, falta de isenção fiscal e editais incompatíveis com seu porte. O autor afirma que o texto usa estruturas já existentes, como FUST, BNDES e Anatel. Ele cita que, segundo a Anatel, os pequenos provedores respondem por mais de 50% da cobertura em cidades de até 30 mil habitantes, e compara com um programa dos EUA.",
+  "depende_de": "Regulamentação em 120 dias; o texto corta impostos e cria juros subsidiados, mas não indica a fonte dos recursos.",
+  "gerado_em": "2026-12-22T05:05:10Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "id": 2382677,
+ "titulo": "Cria nova taxa de juros para empréstimos do BNDES no lugar da atual Taxa de Longo Prazo",
+ "tldr": [
+  "A nova taxa, baseada na meta de inflação mais um prêmio de risco, passa a corrigir dinheiro do FAT, do PIS-Pasep e da Marinha Mercante emprestado por bancos federais, com juros menores para indústria e infraestrutura.",
+  "BNDES e bancos públicos federais, o FAT, o Fundo PIS-Pasep, o Fundo da Marinha Mercante, o Tesouro Nacional e empresas que tomam esses empréstimos.",
+  "Está pronto para votação na Comissão de Finanças e Tributação da Câmara, com parecer favorável do relator. Em 02/12/2026 foi pedido que outro projeto seja juntado a ele."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:00:14Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2382677",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2318095",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.483, de 2017",
+  "Lei nº 8.019, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "f66db83e2f0a1e43",
+ "hash_tramitacao": "329b3643940219b0",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O FAT, fundo que paga seguro-desemprego e abono, é abastecido pelas contribuições ao PIS e ao Pasep. Parte desse dinheiro é emprestada pelo BNDES e por bancos federais a empresas, e a taxa de juros define quanto volta aos fundos.",
+  "na_pratica": [
+   "Empréstimos feitos com dinheiro do FAT, PIS-Pasep e Marinha Mercante a partir da lei passam a usar a nova taxa, revista a cada trimestre.",
+   "A taxa é menor para investimentos na indústria, em serviços de alta tecnologia e em infraestrutura produtiva e social.",
+   "O BNDES repassa ao FAT e ao PIS-Pasep a taxa limitada a 6% ao ano; o Poder Executivo pode mudar o limite com aval dos conselhos dos fundos.",
+   "A União pode renegociar os empréstimos do Tesouro ao BNDES para aplicar a nova taxa."
+  ],
+  "hoje": "A lei em vigor usa a Taxa de Longo Prazo (TLP) para remunerar o FAT e o Fundo da Marinha Mercante e os empréstimos do Tesouro ao BNDES; o projeto revoga essas regras.",
+  "segundo_o_autor": "Segundo a justificação, a atual Taxa de Longo Prazo é alta, oscila com a economia e tirou do BNDES a capacidade de proteger o investimento produtivo. O autor afirma que a nova taxa permite ao banco financiar a indústria a longo prazo. Ele cita que a indústria de transformação caiu para 12,3% do PIB em 2020.",
+  "depende_de": "A forma de cálculo da taxa será definida pelo Poder Executivo; a lei entra em vigor na publicação.",
+  "gerado_em": "2026-12-22T04:00:14Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

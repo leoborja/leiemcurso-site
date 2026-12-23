@@ -1,0 +1,51 @@
+{
+ "id": 2533405,
+ "titulo": "Cria regras nacionais para venda de ingressos, proíbe robôs de compra e muda a comprovação da meia-entrada",
+ "tldr": [
+  "Proíbe a compra por robôs e a revenda mais cara desses ingressos, exige o CPF do comprador no ingresso e a informação clara de taxas. Cria um sistema do MEC para a carteira de estudante da meia-entrada.",
+  "Consumidores, estudantes, sites e bilheterias de ingressos, promotores de eventos, revendedores e entidades estudantis.",
+  "Aguarda parecer na Comissão de Cultura da Câmara, com relatora designada em 23/10/2025. Em 08/06/2026, outro projeto foi anexado a ele."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T07:14:15Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2533405",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2951478",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 8.078, de 1990",
+  "Lei nº 12.933, de 2013",
+  "Lei nº 12.965, de 2014"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "2b97064b2fea201d",
+ "hash_tramitacao": "d1bec1d68ab42742",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A meia-entrada garante a estudantes metade do preço em shows, cinemas e eventos esportivos. Hoje, a carteira de estudante é emitida por entidades estudantis como UNE, Ubes e ANPG.",
+  "na_pratica": [
+   "Sites de ingressos e promotores devem usar barreiras contra robôs, como limite de ingressos por CPF e cadastro prévio.",
+   "Cada ingresso fica ligado ao CPF do comprador, e a entrada exige documento com foto.",
+   "O MEC passa a gerir um sistema nacional de identificação estudantil e pode credenciar entidades para emitir a carteira.",
+   "Sites e promotores têm 180 dias para se adaptar, sob pena de sanções administrativas."
+  ],
+  "hoje": "A carteira de estudante para meia-entrada é emitida pela UNE, Ubes, ANPG, entidades filiadas e diretórios estudantis, em modelo nacional padronizado, e vale até 31 de março do ano seguinte.",
+  "segundo_o_autor": "Segundo a justificação, robôs compram milhares de ingressos em segundos para revendê-los mais caros, e taxas extras encarecem o preço sem reembolso em cancelamentos. A lei proibiria essas práticas e exigiria preços detalhados. O autor afirma que carteiras emitidas sem critério banalizaram a meia-entrada.",
+  "depende_de": "Entra em vigor 180 dias depois de publicada; o texto também dá ao MEC um prazo de 120 dias.",
+  "gerado_em": "2026-12-22T07:14:15Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

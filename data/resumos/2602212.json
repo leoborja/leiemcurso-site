@@ -1,0 +1,50 @@
+{
+ "id": 2602212,
+ "titulo": "Cria sistema nacional para acompanhar e avaliar a implantação da reforma tributária",
+ "tldr": [
+  "Cria um sistema com comitê técnico, portal público e base de dados para medir os efeitos dos novos tributos IBS e CBS, com relatórios semestrais obrigatórios de União, estados e municípios.",
+  "União, estados, Distrito Federal, municípios, Receita Federal, Tesouro Nacional e Tribunais de Contas.",
+  "Aguarda designação de relator na Comissão de Administração e Serviço Público da Câmara desde 13/03/2026. Depois vai às comissões de Finanças e Tributação e de Constituição e Justiça."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T06:27:09Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2602212",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3081165",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei Complementar nº 101, de 2000",
+  "Lei nº 8.443, de 1992"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "066609d5ecd5b85a",
+ "hash_tramitacao": "4aa728fd11ed2cf4",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O IBS e a CBS são tributos criados pela reforma tributária (EC 132/2023). O projeto cria um sistema para medir arrecadação, repasses e efeitos desses tributos.",
+  "na_pratica": [
+   "União, estados, municípios, Receita Federal e Tesouro devem enviar a cada semestre relatórios padronizados sobre arrecadação, repasses e efeitos por faixa de renda.",
+   "Um comitê técnico com Receita, Tesouro, Tribunal de Contas da União, estados, prefeitos e especialistas define os métodos e modelos de relatório.",
+   "Os Tribunais de Contas devem consolidar os dados e publicar relatórios semestrais.",
+   "É criado um fundo federal para capacitação e monitoramento da reforma, e os dados vão a um portal público de transparência."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a reforma tributária é complexa e tem efeitos fiscais e distributivos para todos os níveis de governo. O autor afirma que, sem acompanhamento contínuo e padronizado, aumentam os riscos de custos imprevistos e disputas entre governos. Segundo ele, o sistema reforça os Tribunais de Contas, integra dados e capacita técnicos locais.",
+  "depende_de": "Entra em vigor 90 dias após a publicação; o Poder Executivo deve regulamentá-la em 60 dias. A parte do texto sobre a fonte das despesas foi cortada nas fontes recebidas.",
+  "gerado_em": "2026-12-22T06:27:09Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "id": 2629344,
+ "titulo": "Limita juros de dívidas atrasadas e obriga bancos a oferecer renegociação ao consumidor",
+ "tldr": [
+  "Juros após o atraso ficam limitados e a dívida não pode passar do dobro do valor tomado, ou de duas vezes e meia no cartão. O consumidor pode parcelar em até o dobro de parcelas.",
+  "Consumidores com dívidas em atraso, bancos, financeiras, administradoras de cartão e fundos que compram dívidas.",
+  "A relatoria da Comissão de Defesa do Consumidor deu parecer pela aprovação com texto alternativo em 11/11/2026; recebeu 7 emendas e voltou à relatoria em 26/11/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T03:51:10Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2629344",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3140029",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.078, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "983178165aeb0eca",
+ "hash_tramitacao": "4a0408bfc58a7c70",
+ "tentativa": 4,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "",
+  "na_pratica": [
+   "Após o atraso, os juros não podem passar do menor entre três tetos, entre eles 1% ao mês de juros de mora.",
+   "Ao passar do limite (dobro do valor tomado, ou duas vezes e meia no cartão), a dívida para de ter novos juros e encargos, e os pagamentos abatem primeiro o principal.",
+   "Bancos devem propor renegociação; um contrato de 12 parcelas pode virar 24, e um de 60, 120.",
+   "Antes de vender a dívida por menos de 20% do valor cobrado, o banco deve oferecer ao devedor quitar nas mesmas condições."
+  ],
+  "hoje": "O Código de Defesa do Consumidor já anula cláusulas abusivas ou que dão vantagem exagerada ao fornecedor.",
+  "segundo_o_autor": "Segundo a justificação, dívidas comuns viram impagáveis por causa de juros e encargos após o atraso. O autor afirma que o projeto não extingue dívidas, apenas impõe limites e permite reorganizar o pagamento. Ele cita a venda de dívidas a fundos de cobrança por valores menores do que os cobrados do consumidor.",
+  "depende_de": "Entra em vigor 180 dias após publicada; o Banco Central deve regulamentar em 180 dias.",
+  "gerado_em": "2026-12-22T03:51:09Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

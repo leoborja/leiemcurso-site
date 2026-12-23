@@ -1,0 +1,45 @@
+{
+ "id": 2614068,
+ "titulo": "Proíbe multa e pontos na carteira por falta de pagamento em pedágio sem cancela",
+ "tldr": [
+  "Quem não paga pedágio eletrônico sem cancela (free flow) deixa de ser multado e de perder pontos; a dívida vira cobrança comum da concessionária. Multas já aplicadas são canceladas.",
+  "Motoristas que usam rodovias concedidas com pedágio sem cancela, concessionárias, órgãos de trânsito e a ANTT.",
+  "Tramita junto (apensado) ao PL 3262/2024 na Comissão de Viação e Transportes da Câmara; último andamento em 11/06/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T07:02:46Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2614068",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3109689",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "7b6fa9a090cfc62e",
+ "hash_tramitacao": "c1aa8c9630182b65",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "No sistema free flow, pórticos eletrônicos identificam o veículo sem cancela e a tarifa é paga depois. A tarifa vai para a concessionária que administra a rodovia.",
+  "na_pratica": [
+   "Motoristas têm 60 dias após a passagem para pagar a tarifa sem penalidade; depois disso, a concessionária pode cobrar a dívida com juros e correção.",
+   "Órgãos de trânsito devem cancelar as multas por falta de pagamento no free flow e retirar restrições em 30 dias.",
+   "Concessionárias devem avisar o motorista em até 15 dias e pôr placas pelo menos 2 quilômetros antes do pórtico, com prazo e meios de pagamento.",
+   "Quem achar erro na leitura do veículo pode pedir revisão em 60 dias; a concessionária decide em 15 dias e cabe recurso à ANTT."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, em muitos casos motoristas só descobrem a cobrança ao receber a multa, e cada concessionária tem plataforma e prazos próprios. O autor separa a dívida da tarifa, que continua cobrável, da punição de trânsito. Ele argumenta que, sem cancela, o não pagamento nem sempre é intencional, diferente do pedágio tradicional.",
+  "depende_de": "Entra em vigor na publicação; a ANTT deve regulamentar a sinalização em 60 dias.",
+  "gerado_em": "2026-12-22T07:02:46Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

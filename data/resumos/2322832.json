@@ -1,0 +1,50 @@
+{
+ "id": 2322832,
+ "titulo": "Torna opcional o cadastro para receber citações eletrônicas até existir uma plataforma única da Justiça",
+ "tldr": [
+  "Partes e advogados escolhem se recebem intimações por portal eletrônico. Empresas e governos só têm cadastro obrigatório com a plataforma única do Judiciário pronta, e o aviso por e-mail fica obrigatório para quem pedir.",
+  "Advogados, partes de processos, empresas públicas e privadas, União, estados, municípios e tribunais. Microempresas e empresas de pequeno porte ficam de fora da obrigação.",
+  "Tramita junto com o PL 2076/2021 na Comissão de Constituição e Justiça da Câmara, que teve relator designado em 28/05/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:55:56Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2322832",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2168614",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.105, de 2015",
+  "Lei nº 11.419, de 2016"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "37f84e6c207405d3",
+ "hash_tramitacao": "26075789d86dad5d",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Citação é o aviso oficial de que alguém está sendo processado. Intimação é o aviso sobre os atos do processo. Quando são feitas pela internet, começa a contar o prazo para a pessoa responder na Justiça.",
+  "na_pratica": [
+   "Partes, advogados, peritos e outros participantes de processos podem escolher se cadastram para receber intimações e citações por meio eletrônico.",
+   "Os tribunais passam a ter de mandar e-mail avisando da intimação a quem pedir esse serviço, senão a intimação não vale.",
+   "Empresas e governos só ficam obrigados ao cadastro depois que a plataforma unificada de comunicações do Judiciário for implantada.",
+   "A intimação feita em portal só vale se também sair no Diário de Justiça em até 48 horas."
+  ],
+  "hoje": "Empresas e governos já são obrigados a manter cadastro para receber citações, que são feitas de preferência pela internet. O aviso por e-mail das intimações em portal é opcional e serve só para informar.",
+  "segundo_o_autor": "Segundo a justificação, cada tribunal tem seu próprio sistema de comunicação eletrônica, e advogados e empresas precisam consultar dezenas de portais todo dia para não perder prazos. O autor cita que há 91 tribunais com sistemas próprios ainda não interligados. Ele propõe que o cadastro seja opcional até a unificação das plataformas, com aviso por e-mail garantido.",
+  "depende_de": "Entra em vigor na publicação. A obrigação de cadastro para empresas e governos só vale depois que a plataforma unificada do Judiciário for implantada.",
+  "gerado_em": "2026-12-23T00:55:56Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

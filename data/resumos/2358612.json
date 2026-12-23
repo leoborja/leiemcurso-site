@@ -1,0 +1,48 @@
+{
+ "id": 2358612,
+ "titulo": "Permite que o juiz mande buscar dinheiro do devedor em contas bancárias de forma repetida por 60 dias ou mais",
+ "tldr": [
+  "O juiz pode autorizar a busca automática e repetida de dinheiro nas contas de quem deve em um processo por pelo menos 60 dias seguidos. Se houver sinais de que o devedor esconde bens, a busca pode durar sem prazo final.",
+  "Devedores e credores em processos de cobrança na Justiça, juízes e bancos.",
+  "Tramita junto com o PL 2197/2015 e foi recebido pela Comissão de Finanças e Tributação da Câmara em 14/06/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:57:34Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2358612",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2264488",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.105, de 2015"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "5c314efa678c0aed",
+ "hash_tramitacao": "260e4db3dfd958b1",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Na cobrança judicial de dívidas, o juiz pode mandar os bancos bloquearem dinheiro do devedor por um sistema eletrônico. O bloqueio vira penhora, e o valor é usado para pagar o credor.",
+  "na_pratica": [
+   "Juízes podem, por conta própria ou a pedido do credor, autorizar a busca repetida de dinheiro do devedor por no mínimo 60 dias seguidos.",
+   "O juiz pode renovar essa busca repetida quantas vezes achar preciso.",
+   "Quando houver sinais de que o devedor esconde bens ou dinheiro, a busca repetida pode ser autorizada sem prazo para acabar."
+  ],
+  "hoje": "A lei prevê que o juiz, a pedido do credor e sem avisar antes o devedor, mande os bancos bloquearem dinheiro até o valor da dívida, mas não fala em busca repetida por um período.",
+  "segundo_o_autor": "Segundo a justificação, o sistema eletrônico de bloqueio mantido pelo Conselho Nacional de Justiça já tem uma função de repetição programada das ordens, apelidada de \"teimosinha\", usada em alguns tribunais. O autor afirma que as pessoas movimentam as contas todo dia, e uma ordem que não acha dinheiro numa data pode achar em outra. Segundo ele, prever em lei um prazo maior de busca contínua aumenta as chances de o credor receber.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T15:57:34Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

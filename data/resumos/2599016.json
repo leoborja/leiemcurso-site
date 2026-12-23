@@ -1,0 +1,49 @@
+{
+ "id": 2599016,
+ "titulo": "Cria sistema nacional público com dados sobre obras paralisadas feitas com dinheiro federal",
+ "tldr": [
+  "Órgãos federais e estatais passam a informar todo mês, em plataforma aberta, a situação de cada obra parada: quanto foi pago, quanto falta, o motivo da paralisação e quem são os responsáveis.",
+  "Órgãos e entidades da administração federal e empresas estatais que gerenciam obras com recursos federais, e gestores dessas obras.",
+  "Tramita junto (apensado) com outro projeto sobre o tema, na Comissão de Administração e Serviço Público da Câmara; último andamento em 19/05/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T14:12:10Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2599016",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3071661",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 12.527, de 2011"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "939b8c9b48516af6",
+ "hash_tramitacao": "35d5d1e23b37e7a9",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Obras públicas pagas total ou parcialmente pela União às vezes param antes de terminar. O texto cria um cadastro único dessas obras, gerido pelo Ministério da Gestão e da Inovação em Serviços Públicos.",
+  "na_pratica": [
+   "Órgãos federais e estatais devem registrar e atualizar mensalmente cada obra paralisada ou inacabada no sistema.",
+   "Cada registro deve trazer localização, percentual executado, valor pago e estimado para concluir, motivo da paralisação e pendências judiciais ou ambientais.",
+   "Os dados devem ficar em formato aberto, que permita uso por computador, seguindo a Lei de Acesso à Informação.",
+   "O gestor que não alimentar o sistema ou der dados falsos pode responder nas esferas administrativa e civil e por improbidade."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, há milhares de obras federais paradas e não existe um cadastro único e atualizado sobre elas. O autor afirma que uma plataforma pública com atualização mensal ajuda órgãos de controle a priorizar a retomada e permite que cidadãos e imprensa fiscalizem cada obra. Ele diz que exigir a declaração do motivo da paralisação aumenta a prestação de contas dos gestores.",
+  "depende_de": "O Poder Executivo deve regulamentar a lei em 180 dias; ela entra em vigor 120 dias após a publicação.",
+  "gerado_em": "2026-12-22T14:12:10Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

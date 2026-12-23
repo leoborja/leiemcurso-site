@@ -1,0 +1,48 @@
+{
+ "id": 2450502,
+ "titulo": "Exclui juros Selic recebidos em devolução de tributos e depósitos judiciais da cobrança de PIS e Cofins",
+ "tldr": [
+  "Juros recebidos por empresas na devolução de tributos pagos a mais, na devolução de depósitos judiciais ou em pagamentos atrasados de contratos deixam de contar como receita financeira para o cálculo do PIS/PASEP e da Cofins.",
+  "Empresas que pagam PIS/PASEP e Cofins e recebem esses juros.",
+  "Aguarda a escolha de relator na Comissão de Finanças e Tributação da Câmara desde 21/08/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:14:59Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2450502",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2458291",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.718, de 1998"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "75c0f058d21ebc5a",
+ "hash_tramitacao": "276f752e4c4474ab",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "PIS/PASEP e Cofins são contribuições federais cobradas das empresas sobre o que elas recebem. A Selic é a taxa usada para corrigir valores devolvidos pelo governo, como tributos pagos a mais.",
+  "na_pratica": [
+   "Empresas que recebem de volta tributos pagos a mais deixam de pagar PIS/PASEP e Cofins sobre os juros dessa devolução.",
+   "Empresas que recebem de volta depósitos feitos em processos judiciais também ficam livres dessas contribuições sobre os juros.",
+   "Juros recebidos por atraso no pagamento de contratos deixam de entrar no cálculo do PIS/PASEP e da Cofins, nos dois regimes de cobrança."
+  ],
+  "hoje": "A lei manda tratar correções por câmbio ou por índices legais ou contratuais como receitas ou despesas financeiras para o imposto de renda, a CSLL, o PIS/PASEP e a Cofins.",
+  "segundo_o_autor": "Segundo a justificação, o Superior Tribunal de Justiça decidiu que esses juros entram no cálculo do PIS/PASEP e da Cofins. O autor afirma que o Supremo Tribunal Federal entendeu, sobre outros tributos, que esses valores só recompõem o patrimônio. Segundo ele, o projeto segue a linha do Supremo e tira os juros do cálculo.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T15:14:59Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

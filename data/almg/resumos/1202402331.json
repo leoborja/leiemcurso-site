@@ -1,0 +1,46 @@
+{
+ "id": 1202402331,
+ "titulo": "Revisa os salários dos servidores da Assembleia Legislativa de Minas em 2023 e 2024",
+ "tldr": [
+  "O valor-base usado para calcular os salários dos servidores da Assembleia passa a R$923,73 desde 1º de abril de 2023 e a R$960,03 desde 1º de abril de 2024.",
+  "Servidores da Assembleia Legislativa de Minas Gerais, aposentados e pensionistas com direito à paridade.",
+  "Virou a Lei 24.753, sancionada em 17/05/2024 pelo Vice-Governador no exercício do cargo de Governador."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T01:13:33Z",
+ "revisado": false,
+ "url_fonte": "https://www.almg.gov.br/projetos-de-lei/PL/2331/2024",
+ "url_inteiro_teor": "https://www.almg.gov.br/atividade-parlamentar/projetos-de-lei/texto/?tipo=PL&num=2331&ano=2024",
+ "inteiro_teor": "completo",
+ "texto_final": "https://www.almg.gov.br/legislacao-mineira/texto/LEI/24753/2024/",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "da09a8de145d4a21",
+ "hash_tramitacao": "942925292ba8dfae",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A revisão geral repõe a inflação nos salários dos servidores públicos. Na Assembleia, os salários são calculados a partir de um índice básico em reais, e o gasto sai do orçamento da própria Assembleia.",
+  "na_pratica": [
+   "Os servidores da Assembleia têm o índice básico de salário fixado em R$923,73 a partir de 1º de abril de 2023.",
+   "O índice sobe para R$960,03 a partir de 1º de abril de 2024.",
+   "Aposentados e pensionistas com paridade, que acompanham o salário da ativa, também recebem a revisão."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a revisão preserva o valor dos salários diante da inflação medida pelo IPCA. O autor afirma que a Assembleia está abaixo do limite de gasto com pessoal da Lei de Responsabilidade Fiscal. Ele cita gasto de 1,3501% da receita corrente líquida, contra limite de 1,9%.",
+  "depende_de": "Os gastos saem do orçamento da Assembleia Legislativa; a lei vale desde a publicação.",
+  "gerado_em": "2026-12-15T01:13:33Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

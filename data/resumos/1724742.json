@@ -1,0 +1,49 @@
+{
+ "id": 1724742,
+ "titulo": "Amplia aos poucos o número de grandes consumidores que podem escolher de quem comprar energia",
+ "tldr": [
+  "Consumidores do Grupo A com carga a partir de 3.000 kW, novos ou antigos, podem escolher o fornecedor de energia. Um ano após a aprovação da lei, o limite cai para 2.000 kW e, dois anos após, para 1.000 kW.",
+  "Grandes consumidores de energia atendidos em alta tensão, como indústrias, e empresas fornecedoras de energia.",
+  "Veio do Senado; a Comissão de Minas e Energia da Câmara aprovou parecer em 17/09/2025. Está na Comissão de Constituição e Justiça e de Cidadania, que recebeu 4 emendas até 11/12/2025. Tramita com outros projetos."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:02:38Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=1724742",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1386125",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.074, de 1995",
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "da205c9c5a8885db",
+ "hash_tramitacao": "72e3ea900fd672a4",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "No mercado livre de energia, o consumidor negocia a compra de eletricidade direto com o fornecedor que escolher, em vez de pagar a tarifa da distribuidora local. A lei define quem pode entrar nele.",
+  "na_pratica": [
+   "Consumidores do Grupo A, de alta tensão, com carga a partir de 3.000 kW, inclusive os antigos, passam a poder escolher o fornecedor.",
+   "Um ano após a aprovação da lei, o direito vale a partir de 2.000 kW; dois anos após, a partir de 1.000 kW.",
+   "Empresas do mesmo grupo econômico podem somar cargas menores para atingir esses limites."
+  ],
+  "hoje": "Só os novos consumidores com carga igual ou maior que 3.000 kW, atendidos em qualquer tensão, podem escolher o fornecedor de energia.",
+  "segundo_o_autor": "",
+  "depende_de": "Entra em vigor na publicação; as reduções para 2.000 kW e 1.000 kW valem um e dois anos após a aprovação da lei.",
+  "gerado_em": "2026-12-23T00:02:38Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "id": 2198848,
+ "titulo": "Muda as faixas de consumo e os descontos da tarifa social de energia elétrica",
+ "tldr": [
+  "Famílias de baixa renda teriam desconto de 70% até 50 kWh/mês, 50% entre 51 e 150 kWh/mês, 20% entre 151 e 250 kWh/mês e nenhum acima disso.",
+  "Consumidores de baixa renda atendidos pela Tarifa Social de Energia Elétrica e as distribuidoras de energia.",
+  "Aprovado no Senado, está pronto para pauta na Comissão de Finanças e Tributação da Câmara, que recebeu parecer da relatora em 26/03/2025. Tem outros projetos apensados."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:08:54Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2198848",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1735539",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 12.212, de 2010",
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "5856dbed872eafd8",
+ "hash_tramitacao": "b1e3e001338cdbfe",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Tarifa Social de Energia Elétrica dá desconto na conta de luz a consumidores residenciais de baixa renda, aplicado pelas distribuidoras sobre a tarifa residencial.",
+  "na_pratica": [
+   "Consumidores de baixa renda passam a ter desconto de 70% na parte do consumo de até 50 kWh/mês.",
+   "A parte do consumo entre 51 e 150 kWh/mês recebe 50% de desconto, e entre 151 e 250 kWh/mês, 20%.",
+   "O consumo acima de 250 kWh/mês fica sem desconto."
+  ],
+  "hoje": "A parte do consumo de até 80 kWh/mês tem desconto de 100%, e o que passar de 80 kWh/mês não tem desconto.",
+  "segundo_o_autor": "",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-23T00:08:54Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "id": 2351688,
+ "titulo": "Obriga nota fiscal eletrônica com identificação das partes na venda de ouro como mercadoria",
+ "tldr": [
+  "Operações com ouro que não é ativo financeiro passam a exigir nota fiscal eletrônica com assinatura digital, autorizada pelo fisco estadual antes da operação e com identificação de comprador e vendedor.",
+  "Quem compra e vende ouro como mercadoria e as secretarias de fazenda dos estados.",
+  "Aprovado na Comissão de Minas e Energia em 26/11/2025; recebido na CFT, aguarda relator. Tramita com prioridade e depende do Plenário."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T14:31:05Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2351688",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2244813",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei Complementar nº 87, de 1996"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "c85ddc7eaabdd271",
+ "hash_tramitacao": "b744e778239d6a10",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O ouro pode ser ativo financeiro, quando vai para o mercado financeiro, ou mercadoria. Como mercadoria, paga ICMS, imposto estadual, e a cobrança cabe ao estado de onde o ouro foi extraído.",
+  "na_pratica": [
+   "Quem vender ouro como mercadoria deve emitir nota fiscal eletrônica com assinatura digital.",
+   "A nota precisa ser autorizada pelo fisco do estado do vendedor antes de a operação acontecer.",
+   "A nota deve identificar todas as partes envolvidas na operação."
+  ],
+  "hoje": "A lei do ICMS define que a operação com ouro não financeiro ocorre no estado de onde foi extraído, mas não exige tipo específico de nota fiscal.",
+  "segundo_o_autor": "Segundo a justificação, empresas de fachada emitem notas falsas na venda de ouro, o que gera sonegação e facilita o comércio de ouro de extração ilegal. O autor afirma que, como cada estado tem regras próprias, a União deve fixar um mínimo para a emissão das notas. Ele diz que a União é prejudicada por receber parte da compensação paga pela exploração mineral.",
+  "depende_de": "Entra em vigor 90 dias depois de publicada.",
+  "gerado_em": "2026-12-22T14:31:05Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

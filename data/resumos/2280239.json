@@ -1,0 +1,49 @@
+{
+ "id": 2280239,
+ "titulo": "Define regras nacionais para o imposto estadual sobre heranças e doações",
+ "tldr": [
+  "Cria uma lei complementar sobre o ITCMD que diz qual estado cobra o imposto em cada caso, inclusive com bens ou pessoas no exterior, além de regras de cálculo, contribuintes e fiscalização.",
+  "Herdeiros, doadores e quem recebe doações, além dos estados, do Distrito Federal, cartórios, juntas comerciais e entidades de previdência privada.",
+  "Tramita junto com o PLP 37/2021, em regime de prioridade, sujeito a votação no Plenário da Câmara. Último andamento em 17/07/2024, com a juntada de outro projeto."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T01:31:19Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2280239",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2003453",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "340a62c6ee1c6061",
+ "hash_tramitacao": "eb613817b7d658a6",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O ITCMD é o imposto que os estados e o Distrito Federal cobram quando alguém recebe bens por herança ou doação. A Constituição exige lei complementar para definir quem cobra quando o doador mora no exterior ou o falecido tinha bens, morava ou teve inventário fora do país.",
+  "na_pratica": [
+   "Imóveis no Brasil pagam o imposto ao estado onde o imóvel fica, mesmo que o falecido ou o doador more no exterior.",
+   "Para bens móveis na herança, cobra o estado do inventário ou do último domicílio do falecido; na doação, o estado onde mora o doador.",
+   "Juízes e cartórios só podem concluir partilhas, inventários e escrituras com prova de que o imposto foi pago ou de que há isenção.",
+   "Os estados podem criar normas e outros meios para apurar o valor de mercado dos bens transmitidos."
+  ],
+  "hoje": "A Constituição já diz que o imposto sobre imóveis cabe ao estado onde ficam e, sobre bens móveis, ao estado do falecido ou do doador, mas deixa para lei complementar os casos ligados ao exterior.",
+  "segundo_o_autor": "Segundo a justificação, há divergência sobre se os estados podem cobrar o imposto sem lei complementar quando há bens ou pessoas no exterior. O autor cita casos em que dois estados cobraram o imposto sobre o mesmo bem, como São Paulo e Rio de Janeiro. Segundo ele, a lei nacional define qual estado cobra em cada situação e evita esses conflitos.",
+  "depende_de": "Entra em vigor na data da publicação; os estados podem editar normas próprias para aplicá-la.",
+  "gerado_em": "2026-12-23T01:31:19Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

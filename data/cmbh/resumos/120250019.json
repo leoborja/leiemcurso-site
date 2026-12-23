@@ -1,0 +1,47 @@
+{
+ "id": 120250019,
+ "titulo": "Define regras para o transporte de passageiros em motocicleta por aplicativo em Belo Horizonte",
+ "tldr": [
+  "O serviço passa a ter exigências para motociclistas, motos e empresas de aplicativo, como idade mínima, curso de pilotagem, seguro e monitoramento de velocidade.",
+  "Motociclistas que levam passageiros por aplicativo, empresas que operam essas plataformas e passageiros do serviço.",
+  "Virou a Lei 11986/2026, publicada em 26/03/2026, com veto parcial do Prefeito. O Plenário manteve o veto em 04/05/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-11T15:24:06Z",
+ "revisado": false,
+ "url_fonte": "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-proposicoes/projeto-de-lei/19/2025",
+ "url_inteiro_teor": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoVinculado?idDocumento=2c907f7694a5b4900194cbde290d080d",
+ "inteiro_teor": "cortado",
+ "texto_final": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoVinculado?idDocumento=2c907f769c51422e019cbfb8b5fc787c",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "dbe9887fc6d593dd",
+ "hash_tramitacao": "08abf26dc19c5c80",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O serviço é uma viagem individual paga, feita em motocicleta e intermediada por uma empresa de aplicativo. A lei o diferencia do mototáxi, que depende de licença e regulação da Prefeitura.",
+  "na_pratica": [
+   "Motociclistas devem ter 21 anos completos, habilitação na categoria há pelo menos 2 anos, certidão negativa de antecedentes criminais e curso de pilotagem segura.",
+   "Empresas de aplicativo devem acompanhar velocidade e localização em tempo real e alertar o motociclista que passar do limite da via.",
+   "Empresas de aplicativo devem pagar o seguro contra acidentes pessoais do motociclista e do usuário e oferecer pontos de apoio com banheiro e área de descanso.",
+   "Plataformas devem enviar ao poder público, a cada três meses, dados dos motociclistas ativos, das viagens e dos acidentes."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o transporte por moto via aplicativo já é uma realidade e atende regiões periféricas com acesso limitado ao transporte coletivo. O autor afirma que regras próprias dão segurança jurídica ao setor, permitem a fiscalização e ampliam emprego e renda. Ele sustenta que não há evidência estatística de que o serviço aumente os acidentes e cita que, na capital cearense, a frota de motos cresceu 46% entre 2014 e 2023, enquanto as mortes em acidentes com motocicletas caíram 41,8%.",
+  "depende_de": "O texto aprovado pela Câmara prevê vigência 90 dias depois da publicação. O custo do seguro contra acidentes pessoais fica com as empresas de aplicativo.",
+  "gerado_em": "2026-12-11T15:24:06Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

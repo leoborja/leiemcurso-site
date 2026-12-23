@@ -1,0 +1,48 @@
+{
+ "id": 2602531,
+ "titulo": "Permite usar o FGTS para comprar casa mesmo tendo imóvel a mais de 50 km de onde se mora ou trabalha",
+ "tldr": [
+  "Ter outro imóvel residencial deixa de impedir o uso do FGTS na compra da casa própria, se esse imóvel ficar a mais de 50 km por estrada da cidade onde a pessoa mora ou trabalha, mesmo em cidade vizinha ou na mesma região metropolitana.",
+  "Trabalhadores com saldo no FGTS que já têm imóvel residencial e querem comprar outro para morar.",
+  "Tramita junto com outro projeto (apensado), em regime de urgência, sujeito a votação no Plenário da Câmara. Último andamento em 19/03/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T06:05:36Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2602531",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3081789",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.036, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "7b5dc25a56490d3b",
+ "hash_tramitacao": "c85ff624921907f0",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O FGTS é uma conta em nome do trabalhador formada por depósitos mensais do empregador. A lei só permite sacar o dinheiro em situações previstas, como demissão sem justa causa, aposentadoria e compra da casa própria.",
+  "na_pratica": [
+   "Trabalhadores que já têm imóvel residencial a mais de 50 km, contados pela malha viária, da cidade onde moram ou trabalham podem usar o FGTS para comprar outra moradia.",
+   "A regra vale mesmo que os dois imóveis fiquem em cidades vizinhas ou na mesma região metropolitana.",
+   "Os detalhes da aplicação da regra ficam para regulamentação."
+  ],
+  "hoje": "A lei permite usar o FGTS para comprar moradia própria se o trabalhador tiver pelo menos 3 anos de trabalho no regime do FGTS e a compra puder ser financiada pelas regras do Sistema Financeiro da Habitação.",
+  "segundo_o_autor": "Segundo a justificação, regras do Conselho Curador do FGTS aplicadas pela Caixa barram o saque de quem já tem imóvel na mesma cidade, em cidade vizinha ou na mesma região metropolitana, sem olhar a distância real. O autor afirma que, em algumas regiões metropolitanas, imóveis a dezenas de quilômetros contam como mesma localidade. Segundo ele, usar a distância de 50 km como critério objetivo resolve isso e mantém os demais requisitos de saque.",
+  "depende_de": "Entra em vigor na data de publicação, mas o texto remete os detalhes à regulamentação.",
+  "gerado_em": "2026-12-22T06:05:36Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

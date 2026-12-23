@@ -1,0 +1,49 @@
+{
+ "id": 2639341,
+ "titulo": "Cria no Fies um financiamento pago com parte da renda futura do estudante",
+ "tldr": [
+  "O estudante pode pagar o financiamento entregando, por tempo limitado, uma fatia do que ganhar depois de sair do curso, em vez de prestações fixas.",
+  "Estudantes que usam o Fies, o Ministério da Educação e o comitê gestor do Fies.",
+  "Aguarda a escolha de relator na Comissão de Educação da Câmara desde 03/09/2026. Depois passa pelas comissões de Finanças e de Constituição e Justiça."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:50:46Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2639341",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3162111",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 10.260, de 2001"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "496c663ef443d533",
+ "hash_tramitacao": "ac7211959ab00e31",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Fies é um fundo federal ligado ao Ministério da Educação que financia cursos superiores pagos. Recebe dinheiro do orçamento do MEC e é gerido por um comitê gestor.",
+  "na_pratica": [
+   "O beneficiário cede um percentual da renda que receber após concluir ou largar o curso, pelo prazo do contrato.",
+   "A cobrança só vale acima de um piso de renda, e o desconto mensal não pode passar de 20% da renda.",
+   "A dívida termina ao fim do prazo máximo ou ao atingir o teto total de pagamento, mesmo sem cobrir todo o valor financiado.",
+   "No primeiro ano, a modalidade funciona só como piloto, com cursos, regiões e número de contratos definidos pelo comitê gestor."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, as prestações fixas do Fies não se ligam à situação econômica de quem se forma. O texto faz o pagamento acompanhar a renda obtida depois da formação, com limites de tempo e de valor. O autor cita como inspiração a ideia do economista Milton Friedman de tratar a educação como investimento em capital humano.",
+  "depende_de": "Depende de regulamento que fixe, curso a curso, percentual, piso, teto e prazo; o primeiro ano é piloto definido pelo comitê gestor do Fies.",
+  "gerado_em": "2026-12-23T00:50:46Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

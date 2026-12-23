@@ -1,0 +1,50 @@
+{
+ "id": 2345030,
+ "titulo": "Cria programa de incentivo fiscal para ampliar a oferta e a venda de gás natural produzido no Brasil",
+ "tldr": [
+  "Empresas com novo empreendimento que comprem gás nacional em contrato longo ganham crédito para abater impostos federais. Caminhões, ônibus, tratores e escavadeiras a gás importados ficam sem Imposto de Importação, IPI, PIS e Cofins por 5 anos.",
+  "Empresas consumidoras e produtoras de gás natural, donos de gasodutos e instalações de gás, importadores e fabricantes de caminhões, ônibus e tratores a gás e a ANP.",
+  "Aguarda parecer na Comissão de Viação e Transportes da Câmara, que designou novo relator em 24/11/2026. Outro projeto, o PL 5485/2023, tramita junto com ele."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:39:08Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2345030",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2227615",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 9.478, de 1997",
+  "Lei nº 14.134"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "0fa1ef5ecabc68fa",
+ "hash_tramitacao": "50f6fd18db75d74c",
+ "tentativa": 4,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O gás natural sai de campos de petróleo e gás, muitos no mar. Parte dele é reinjetada no reservatório em vez de ser vendida. A ANP, agência federal do setor, regula o uso de gasodutos e aprova os planos de exploração dos campos.",
+  "na_pratica": [
+   "Empresas com novo empreendimento que comprem gás nacional em contrato longo ganham crédito para abater Imposto de Renda, PIS e Cofins por até 10 anos.",
+   "Caminhões, ônibus, tratores e escavadeiras a gás importados têm zerados Imposto de Importação, IPI, PIS e Cofins por 5 anos; peças e insumos para fabricar veículos a gás, por 10 anos.",
+   "Os planos de exploração de campos passam a ter de prever a venda do gás, salvo quando a ANP aceitar razões técnicas e econômicas ou a reinjeção render mais à União.",
+   "Terceiros podem alugar gasodutos e unidades de tratamento de gás, com preço livre entre as partes e preferência para o dono que tenha produção ou carga própria."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, parte do gás produzido no país é reinjetada nos poços por falta de infraestrutura ou de mercado, e não gera receita nem empregos. O texto cria incentivos focados nesse gás, que, segundo o autor, não reduzem a arrecadação atual. Ele afirma que a medida tende a aumentar a receita com novos investimentos e que o gás substitui fontes mais poluentes.",
+  "depende_de": "O Poder Executivo deve regulamentar a forma de entrar no programa, e várias regras dependem de regulação da ANP; a lei vale a partir da publicação.",
+  "gerado_em": "2026-12-23T00:39:08Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

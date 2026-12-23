@@ -1,0 +1,49 @@
+{
+ "id": 2401992,
+ "titulo": "Cria regras para agências de classificação de risco e aplica o Código do Consumidor a corretoras",
+ "tldr": [
+  "Agências que dão notas de risco passam a ser fiscalizadas pela CVM e respondem por prejuízos causados por erro ou má-fé. Investidores pessoas físicas passam a ter o CDC na relação com assessores e corretoras.",
+  "Agências de classificação de risco, assessores de investimentos, corretoras e investidores pessoas físicas.",
+  "Tramita junto com outro projeto (apensado) e está na Comissão de Constituição e Justiça e de Cidadania da Câmara desde 17/11/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:36:20Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2401992",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2356344",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 6.385"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "88c6187d901ba7d5",
+ "hash_tramitacao": "f1f14c511584e632",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Agências de classificação de risco (ou rating) dão notas sobre a chance de uma empresa ou de um investimento, como debêntures, não pagar o que deve. A Comissão de Valores Mobiliários (CVM) é o órgão federal que regula e fiscaliza o mercado de ações e títulos.",
+  "na_pratica": [
+   "Agências de risco passam a precisar de registro na CVM e ficam sob sua fiscalização.",
+   "A CVM pode exigir das agências que publiquem seu método, informem se o avaliado as paga, limitem o tempo de contrato e não avaliem quando houver conflito de interesse.",
+   "Agências respondem na Justiça por notas que, por culpa ou de propósito, causem prejuízo a empresas ou investidores.",
+   "Investidores pessoas físicas passam a ter a relação com assessores e corretoras regida pelo Código de Defesa do Consumidor."
+  ],
+  "hoje": "A lei do mercado de valores mobiliários lista as atividades fiscalizadas, como bolsas, auditoria de empresas abertas e consultores, sem incluir as agências de classificação de risco.",
+  "segundo_o_autor": "Segundo a justificação, não há lei no Brasil sobre as agências de rating, que ficam fora da fiscalização do Estado. O autor afirma que essas agências tiveram parte da culpa na crise financeira de 2008 e que a União Europeia e outros países já criaram regras. Sobre corretoras, ele cita denúncias contra assessores e diz que aplicar o Código do Consumidor facilita o acesso do pequeno investidor à Justiça.",
+  "depende_de": "Entra em vigor na data da publicação; parte das exigências depende de normas da CVM.",
+  "gerado_em": "2026-12-22T15:36:20Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

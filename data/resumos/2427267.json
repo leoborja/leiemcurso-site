@@ -1,0 +1,48 @@
+{
+ "id": 2427267,
+ "titulo": "Obriga bancos de dados públicos a identificar quem consulta e a impedir a coleta em massa de dados pessoais",
+ "tldr": [
+  "Órgãos que abrem consultas a dados pessoais devem impedir coleta em massa e exigir do usuário identificação, motivo da consulta e compromisso de não guardar nem repassar os dados.",
+  "Órgãos públicos que mantêm bancos de dados pessoais, quem consulta esses dados e as pessoas cujos dados estão neles.",
+  "Tramita junto (apensado) ao PL 4960/2019, com análise por comissão especial. Último andamento em 19/04/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:23:14Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2427267",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2408364",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.709, de 2018"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "f03eb7fd057e44b8",
+ "hash_tramitacao": "9b04dc32b56d585d",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Lei Geral de Proteção de Dados (LGPD) define regras para o uso de dados pessoais por empresas e governos. Ela manda o poder público manter dados em formato que permita compartilhá-los e dar acesso ao público.",
+  "na_pratica": [
+   "Órgãos que abrem consulta a dados pessoais passam a ter de bloquear a coleta em massa, como a feita por robôs.",
+   "Quem consulta deve se identificar e informar para que quer os dados.",
+   "O usuário deve se comprometer a não usar os dados para montar cadastros, não guardá-los, não usá-los mais de uma vez e não repassá-los."
+  ],
+  "hoje": "A LGPD manda o poder público manter os dados em formato que permita compartilhá-los e dar acesso ao público, sem exigir identificação de quem consulta.",
+  "segundo_o_autor": "Segundo a justificação, golpistas usam dados tirados de sites de órgãos públicos, como no assédio a aposentados com ofertas de crédito consignado. O texto mantém as consultas abertas, mas exige identificação e bloqueia a coleta em massa. O autor espera menos golpes feitos com informações obtidas na internet.",
+  "depende_de": "Entra em vigor cento e oitenta dias depois de publicada.",
+  "gerado_em": "2026-12-22T15:23:13Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

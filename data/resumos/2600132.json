@@ -1,0 +1,50 @@
+{
+ "id": 2600132,
+ "titulo": "Permite incluir no rótulo de alimentos a data \"consumir preferencialmente antes de\"",
+ "tldr": [
+  "Alimentos autorizados pela Anvisa poderão informar a data até a qual mantêm o melhor sabor e aspecto, separada do prazo de validade, e poderão ser doados dentro desse período.",
+  "Fabricantes de alimentos embalados, consumidores, bancos de alimentos e instituições que recebem doações.",
+  "Tramita junto com outro projeto (apensado) na Comissão de Saúde da Câmara, onde foi recebido em 18/03/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T06:16:41Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2600132",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3076013",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.078, de 1990",
+  "Lei nº 15.224, de 2025"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "bc5647516ee77179",
+ "hash_tramitacao": "d818f2f6bcbfeadd",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Anvisa é a agência federal que regula e fiscaliza alimentos e outros produtos ligados à saúde, incluindo as regras de rotulagem.",
+  "na_pratica": [
+   "Fabricantes podem usar a expressão \"consumir preferencialmente antes de\", com aviso de que depois da data o produto pode mudar de sabor ou aspecto, sem risco se bem conservado e com embalagem íntegra.",
+   "A Anvisa define quais categorias de alimentos podem usar a expressão; ficam fora os muito perecíveis e os destinados a dietas especiais ou grupos vulneráveis.",
+   "Uso enganoso da expressão passa a ser infração sanitária, e o fabricante continua responsável pelo produto perante o consumidor.",
+   "Bancos de alimentos e instituições podem receber doações de produtos dentro do período de consumo preferencial."
+  ],
+  "hoje": "O Código de Defesa do Consumidor considera impróprio para consumo todo produto com prazo de validade vencido, e a doação de alimentos embalados só é permitida dentro da validade.",
+  "segundo_o_autor": "Segundo a justificação, consumidores tratam o prazo de validade como limite absoluto e descartam alimentos ainda seguros. O autor afirma que separar a data de melhor qualidade da data de segurança reduz o desperdício sem diminuir a proteção. Ele compara com o modelo \"best before\" usado no Reino Unido, Canadá, Estados Unidos e União Europeia.",
+  "depende_de": "Entra em vigor cento e oitenta dias depois de publicada e depende de a Anvisa definir os critérios técnicos e a lista de alimentos autorizados.",
+  "gerado_em": "2026-12-22T06:16:41Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

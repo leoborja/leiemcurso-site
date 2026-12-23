@@ -1,0 +1,50 @@
+{
+ "id": 2415611,
+ "titulo": "Exige 180 dias de atraso para o credor tomar imóvel financiado e leilão autorizado pela Justiça",
+ "tldr": [
+  "O credor só fica com o imóvel após 180 dias de atraso. Quem já pagou mais de 70% do valor não pode perder o imóvel para leilão, e o leilão passa a depender de autorização de um juiz.",
+  "Pessoas que compraram imóvel financiado com o próprio imóvel como garantia, bancos e outros credores.",
+  "Tramita junto com o PL 4933/2019 (apensado) desde 06/02/2024, sujeito a votação no Plenário da Câmara."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:37:10Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2415611",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2380191",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.514, de 1997",
+  "Lei nº 13.105, de 2015"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "c042f7dfecaa37c2",
+ "hash_tramitacao": "8a34b665f17293a9",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Na alienação fiduciária, o imóvel financiado fica em nome do credor (em geral, o banco) até a dívida ser quitada. Se o comprador não paga, o credor pode ficar com o imóvel e levá-lo a leilão sem passar pela Justiça.",
+  "na_pratica": [
+   "O credor só pode ficar com o imóvel depois de 180 dias de atraso do comprador.",
+   "Quem já pagou mais de 70% do valor do imóvel em parcelas não pode perdê-lo para o credor nem para leilão; o credor pode inscrever a dívida em dívida ativa.",
+   "O credor que ficar com o imóvel tem 30 dias para pedir a um juiz autorização para o leilão e, se autorizado, 15 dias para fazê-lo.",
+   "O juiz só pode decidir esse pedido depois de ouvir o credor e o comprador."
+  ],
+  "hoje": "O contrato pode fixar um prazo de carência antes da cobrança no cartório; sem prazo no contrato, ele é de 15 dias. Depois que o credor fica com o imóvel, tem 60 dias para fazer o leilão, sem pedir ao juiz.",
+  "segundo_o_autor": "Segundo a justificação, pela regra atual o atraso de uma parcela já permite iniciar a retomada do imóvel, sem fiscalização da Justiça. O texto amplia o prazo de atraso, protege quem já pagou boa parte e põe o leilão sob supervisão judicial. O autor liga a proposta ao direito à moradia previsto na Constituição e afirma que ela não interfere nos mercados.",
+  "depende_de": "",
+  "gerado_em": "2026-12-22T15:37:10Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

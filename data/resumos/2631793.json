@@ -1,0 +1,50 @@
+{
+ "id": 2631793,
+ "titulo": "Cria devolução de tributos ao consumidor em compras de até R$ 250 no comércio nacional",
+ "tldr": [
+  "Quem comprar no varejo brasileiro até R$ 250,00 ou o equivalente a US$ 50,00, com nota e CPF, recebe de volta o IBS e a CBS da compra, enquanto compras internacionais desse valor tiverem imposto reduzido.",
+  "Consumidores pessoas físicas, lojas físicas e virtuais, plataformas digitais, Receita Federal e Comitê Gestor do IBS.",
+  "Apresentado em 11/06/2026, aguarda despacho do Presidente da Câmara. Precisa ser votado no Plenário."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T01:56:22Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2631793",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3145241",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei Complementar nº 214, de 2025",
+  "Lei Complementar nº 101, de 2000"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "ef890d9914cde3cf",
+ "hash_tramitacao": "1636435d92dd92c9",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O IBS e a CBS são os novos tributos sobre consumo da reforma tributária. A lei já prevê um cashback, devolução de parte do tributo a famílias de baixa renda, gerido pela Receita Federal e pelo Comitê Gestor do IBS.",
+  "na_pratica": [
+   "Consumidores identificados por CPF recebem de volta o IBS e a CBS de compras nacionais de pequeno valor, de preferência como desconto no caixa.",
+   "Se o desconto não for possível na hora, o valor é creditado por Pix, conta bancária, carteira digital ou outro meio ligado ao CPF.",
+   "Lojas e plataformas não podem ficar com o valor devolvido nem dividir pedidos para caber no limite.",
+   "A devolução não vale para o Imposto Seletivo nem para produtos ilegais, falsificados ou contrabandeados."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, uma medida provisória de 2026 permitiu reduzir a zero o imposto de importação em remessas de até US$ 50,00, enquanto a compra equivalente no Brasil segue tributada. O autor afirma que devolver o tributo ao consumidor corrige essa diferença sem favorecer fornecedores. Ele argumenta que a exigência de nota e CPF estimula a formalização.",
+  "depende_de": "Entra em vigor 90 dias após publicada; os efeitos financeiros dependem das regras da Lei de Responsabilidade Fiscal sobre renúncia de receita e de regulamentação da Receita e do Comitê Gestor.",
+  "gerado_em": "2026-12-15T01:56:22Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

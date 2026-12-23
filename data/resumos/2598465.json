@@ -1,0 +1,50 @@
+{
+ "id": 2598465,
+ "titulo": "Cria política nacional contra roubo e furto de celulares e torna crime adulterar o código IMEI do aparelho",
+ "tldr": [
+  "O governo federal passa a oferecer um serviço digital para avisar roubos e bloquear aparelhos e linhas, e cria um cadastro nacional de celulares com restrição. Adulterar o IMEI vira crime.",
+  "Donos de celulares, operadoras, fabricantes, lojas, sites de venda, bancos, a Anatel e órgãos de segurança pública.",
+  "Tramita junto com o PL 5431/2025 na Comissão de Ciência, Tecnologia e Inovação da Câmara. Último andamento em 12/11/2026, com apensação de outros projetos."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:38:53Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2598465",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3070514",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 8.078, de 1990",
+  "Decreto-Lei nº 2.848"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "d0b5bd3d635f9d27",
+ "hash_tramitacao": "3454a5f3f323df1d",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O IMEI é o número de identificação de cada celular, usado para bloquear o aparelho. A Anatel, agência federal que regula as telecomunicações, e os órgãos de segurança pública ficam responsáveis pelas regras operacionais da política.",
+  "na_pratica": [
+   "O governo federal deve manter serviço digital para avisar roubo, furto ou perda e permitir, por opção do usuário, bloquear o IMEI, a linha e outros serviços.",
+   "Qualquer pessoa pode consultar se um aparelho tem restrição por roubo, furto ou extravio, por meio de um cadastro nacional mantido pelo Ministério da Justiça.",
+   "Quem adultera, clona ou reprograma o IMEI sem autorização, ou vende programas para isso, fica sujeito a reclusão de 3 a 8 anos e multa.",
+   "Fabricantes, lojas, sites de venda e bancos ganham obrigações próprias, cumpridas conforme o porte e o modelo de negócio, nos termos do regulamento."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o roubo de celular é frequente, muitas vezes violento, e alimenta fraudes bancárias e um mercado ilegal. O autor afirma que integrar governo, bancos, operadoras e fabricantes torna o aparelho roubado inútil e difícil de revender. Ele cita leis de bloqueio remoto nos Estados Unidos e na Europa e um cadastro de IMEIs bloqueados na Índia.",
+  "depende_de": "Entra em vigor 180 dias após a publicação; parte das obrigações das empresas depende de regulamento.",
+  "gerado_em": "2026-12-22T04:38:53Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

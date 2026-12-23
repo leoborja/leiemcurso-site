@@ -1,0 +1,47 @@
+{
+ "id": 2383286,
+ "titulo": "Cria pacto nacional para retomar obras paradas ou inacabadas de escolas e de saúde",
+ "tldr": [
+  "Estados e municípios podem renegociar com o FNDE valores e prazos de obras escolares paradas ou inacabadas e receber dinheiro extra. A lei também prevê descontos para quem tem dívidas atrasadas do Fies.",
+  "Estados, Distrito Federal, municípios, o FNDE, obras de saúde financiadas pelo SUS e estudantes com dívidas atrasadas do Fies.",
+  "Virou a Lei 14.719 em 01/11/2023, após aprovação na Câmara em 05/09/2023 e no Senado. O último andamento é de 20/12/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T00:16:27Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2383286",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2319364",
+ "inteiro_teor": "cortado",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/L14719.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "c1e22e6ca51a692b",
+ "hash_tramitacao": "cb824f042360ef95",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O FNDE é o fundo federal que repassa dinheiro a estados e municípios para a educação básica. Pelo Plano de Ações Articuladas, ele financia a construção e reforma de escolas e creches, que são tocadas pelos governos locais.",
+  "na_pratica": [
+   "Estados e municípios com obras escolares paradas ou inacabadas podem pedir ao FNDE a retomada, com novo acordo de valores e prazos.",
+   "O novo prazo para terminar a obra é de no máximo 24 meses, com uma única prorrogação por igual período.",
+   "Para renegociar, o governo local deve apresentar laudo técnico da obra, orçamento atualizado e novo cronograma.",
+   "Quem tem dívida do Fies atrasada há mais de 360 dias em 30 de junho de 2023 pode ter até 99% de desconto se está no CadÚnico ou recebeu o Auxílio Emergencial 2021; nos demais casos, até 77%."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a exposição de motivos, havia milhares de obras escolares paradas ou inacabadas no país, financiadas pelo Plano de Ações Articuladas. O Poder Executivo cita que eram 3.594 obras nessa situação. Ele afirma que tentativas anteriores de renegociar sem corrigir os valores tiveram baixa adesão e que a correção pela inflação da construção permite retomar as obras.",
+  "depende_de": "Vale desde a publicação; um ato do Poder Executivo define a prioridade das obras, conforme o orçamento disponível, e as despesas saem do orçamento do FNDE.",
+  "gerado_em": "2026-12-15T00:16:27Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

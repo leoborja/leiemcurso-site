@@ -1,0 +1,45 @@
+{
+ "id": 2375745,
+ "titulo": "Obriga aplicativos de mapas GPS a avisar o usuário ao se aproximar de áreas com alta criminalidade",
+ "tldr": [
+  "Quem fornece mapas para GPS passa a ter de emitir alerta visual e sonoro perto de áreas com muitos crimes, usando dados do Poder Público. Quem descumprir paga multa.",
+  "Empresas que fornecem mapas para GPS, seus usuários e os órgãos públicos que produzem estatísticas de criminalidade.",
+  "Tramita junto com o Projeto de Lei 6446/2019, em regime de urgência, sujeito à análise do Plenário da Câmara. Último andamento em 17/08/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:49:54Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2375745",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2306472",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "9eef0347adf823aa",
+ "hash_tramitacao": "90bda543e613c7a6",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Mapas para GPS são os aplicativos e aparelhos que mostram rotas a motoristas e pedestres. O texto liga esses mapas a bancos de dados de crimes mantidos pelo Poder Público.",
+  "na_pratica": [
+   "Fornecedores de mapas para GPS passam a ter de avisar com som e imagem quando o usuário se aproxima de áreas com alto índice de criminalidade.",
+   "O Poder Público deve manter bancos de dados atualizados em tempo real, com base em estatísticas de crimes, e liberar a consulta sem cobrança.",
+   "Quem descumprir paga multa de R$ 100.000,00, cobrada em dobro se repetir a falha.",
+   "O fornecedor não é punido se a falha vier de dados não fornecidos ou não atualizados pelo Poder Público."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, usuários de GPS correm risco de entrar em áreas dominadas por organizações criminosas seguindo rotas sugeridas, e há casos de mortes. O autor afirma que o alerta permite evitar essas regiões e decidir melhor as rotas. Ele cita exemplos no exterior em que a localização é usada para avisar sobre zonas de perigo.",
+  "depende_de": "A consulta aos dados e a atualização dos bancos dependem de regulamento; a lei entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-22T15:49:54Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

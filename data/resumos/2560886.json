@@ -1,0 +1,49 @@
+{
+ "id": 2560886,
+ "titulo": "Obriga transportadora que repassa frete a avisar chegada da carga e garante estadia ao caminhoneiro",
+ "tldr": [
+  "Quando o frete é repassado a outro transportador, o aviso de chegada da carga passa a ser da transportadora contratada diretamente. O caminhoneiro subcontratado recebe a estadia mesmo se esse aviso falhar.",
+  "Caminhoneiros autônomos, empresas de transporte de cargas, quem contrata frete e a Agência Nacional de Transportes Terrestres.",
+  "Está na Comissão de Viação e Transportes da Câmara, com parecer favorável da relatoria em forma de texto alternativo. Foi retirado de pauta em 09/12/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T03:41:12Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2560886",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3000207",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 11.442, de 2007"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "fee7e1b131f9fae7",
+ "hash_tramitacao": "2d35ebd554cc29f5",
+ "tentativa": 4,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Transportadores autônomos de cargas são caminhoneiros que fazem frete por conta própria e precisam de registro na Agência Nacional de Transportes Terrestres (ANTT). Muitas vezes recebem o frete repassado por uma transportadora.",
+  "na_pratica": [
+   "A empresa de transporte contratada diretamente pelo cliente passa a ser a responsável por avisar a chegada da carga quando repassa o frete a outro transportador.",
+   "Caminhoneiros e empresas subcontratados mantêm o direito à estadia quando a carga ou descarga passa de 5 horas, mesmo que o aviso de chegada não tenha sido feito.",
+   "Fica proibido impedir a contratação ou o carregamento de transportadores com registro regular, inclusive por bloqueios, suspensões ou uso de dados de crédito.",
+   "Quem descumprir a proibição fica sujeito a punições da ANTT e a pagar indenização por perdas e danos."
+  ],
+  "hoje": "Hoje a lei manda o transportador avisar a chegada da carga, sem tratar do frete repassado, e proíbe usar cadastros de crédito para barrar a contratação de transportadores regulares.",
+  "segundo_o_autor": "Segundo a justificação, tribunais têm exigido que o caminhoneiro subcontratado avise a chegada da carga, sob pena de perder a estadia, o que ele não consegue fazer por não ter contato com os destinatários. O texto põe essa obrigação na transportadora que repassou o frete. O autor também diz que caminhoneiros que vão à Justiça sofrem bloqueios de acesso a cargas. Ele cita que o Brasil tem mais de 700 mil transportadores autônomos registrados.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T03:41:12Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

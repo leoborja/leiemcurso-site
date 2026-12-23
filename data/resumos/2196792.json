@@ -1,0 +1,49 @@
+{
+ "id": 2196792,
+ "titulo": "Permite mudar o prazo de validade de medicamentos com base em evidência científica",
+ "tldr": [
+  "A Anvisa ou o fabricante poderão alterar a validade de um remédio se houver prova científica de que ele segue seguro e funcionando por mais tempo. O fabricante terá de apresentar estudos que justifiquem a validade no registro.",
+  "Fabricantes de medicamentos, a Anvisa e quem compra e usa remédios.",
+  "Aprovado nas comissões da Câmara, com redação final aprovada em 26/03/2025. Enviado ao Senado em 09/05/2025, onde aguarda análise."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:08:54Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2196792",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1728261",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 6.360, de 1976"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "68c6f99dcf7e0c0b",
+ "hash_tramitacao": "c5578c15b7de4629",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Todo medicamento precisa de registro na Anvisa, agência federal de vigilância sanitária, antes de ser vendido. O registro é renovado em prazo definido pela agência, de até 10 anos.",
+  "na_pratica": [
+   "Na renovação do registro, a Anvisa ou o fabricante podem indicar novo prazo de validade, desde que baseado em evidência científica de segurança e eficácia.",
+   "A Anvisa pode determinar a mudança da validade por conta própria; o fabricante é avisado e pode se manifestar no processo.",
+   "Se a validade mudar, o fabricante deve informar o novo prazo nas embalagens.",
+   "Para registrar um remédio, o fabricante passa a ter de apresentar estudos que fundamentem o prazo de validade."
+  ],
+  "hoje": "A lei exige registro do medicamento no Ministério da Saúde e renovação periódica, mas não prevê revisão da validade do produto pela Anvisa.",
+  "segundo_o_autor": "Segundo a justificação, estudos indicam que muitos remédios seguem funcionando além da validade da embalagem e que a indústria tende a fixar prazos curtos. O autor afirma que jogar fora remédio que ainda funciona gera gasto para cidadãos e para o SUS e polui o ambiente. Ele cita que um programa americano levou, em 2016, a uma economia de dois bilhões de dólares.",
+  "depende_de": "Entra em vigor cento e oitenta dias após a publicação; a mudança de validade pela Anvisa segue regulamento.",
+  "gerado_em": "2026-12-23T00:08:54Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

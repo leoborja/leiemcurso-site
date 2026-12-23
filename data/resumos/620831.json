@@ -1,0 +1,47 @@
+{
+ "id": 620831,
+ "titulo": "Cria gratificação para defensores públicos federais que acumulam mais de um ofício",
+ "tldr": [
+  "Defensores da União designados para substituir colegas por mais de 3 dias úteis recebem 1/3 do subsídio a cada 30 dias de acúmulo, pago proporcionalmente.",
+  "Membros da Defensoria Pública da União.",
+  "Virou a Lei 14.726 em 17/11/2023, com vetos parciais. O Congresso derrubou parte dos vetos em 09/05/2024, e os trechos foram promulgados."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T00:16:27Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=620831",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1268305",
+ "inteiro_teor": "completo",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/L14726.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "0930bc5a61e5e24e",
+ "hash_tramitacao": "b2b6ada5ff5cc3db",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Defensoria Pública da União presta assistência jurídica gratuita a quem não pode pagar advogado, perante a Justiça Federal, Militar, Eleitoral e do Trabalho. Cada defensor responde por um ofício, que é sua unidade de atuação.",
+  "na_pratica": [
+   "Defensores designados para cobrir ofício vago ou colega ausente por mais de 3 dias úteis recebem a gratificação.",
+   "Não há gratificação em substituição em processos específicos, atuação conjunta, férias coletivas ou plantão.",
+   "O acúmulo também conta quando o defensor atua de forma extra para levar a Defensoria a locais onde ela não está presente.",
+   "A designação deve recair sobre um defensor específico, de preferência da mesma categoria e cidade do substituído."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, defensores assumem o trabalho de colegas afastados por férias ou licenças sem receber nada a mais. A gratificação compensaria esse serviço extra. O autor cita impacto estimado em R$ 3.384.674,68 por ano. O projeto original também criava gratificação por exercício de função administrativa, que não consta da lei.",
+  "depende_de": "O Conselho Superior da Defensoria deve regulamentar em 60 dias; o pagamento só vale após isso, com recursos do orçamento da própria Defensoria.",
+  "gerado_em": "2026-12-15T00:16:27Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

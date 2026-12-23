@@ -1,0 +1,50 @@
+{
+ "id": 2600167,
+ "titulo": "Permite abater do Imposto de Renda o atendimento veterinário gratuito a animais vítimas de maus-tratos",
+ "tldr": [
+  "Veterinários e clínicas que atenderem de graça animais em urgência ou emergência causada por maus-tratos, crueldade ou abuso poderão descontar o valor desses serviços do Imposto de Renda.",
+  "Médicos veterinários, clínicas e hospitais veterinários, e animais vítimas de maus-tratos.",
+  "Aguarda parecer na Comissão de Meio Ambiente e Desenvolvimento Sustentável da Câmara; o prazo de emendas terminou em 02/06/2026 sem emendas."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T07:23:25Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2600167",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3077275",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.249, de 1995",
+  "Lei nº 9.250, de 1995"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "2e39e2d202f46c0b",
+ "hash_tramitacao": "65bfba7b2a4c06e1",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Imposto de Renda é cobrado sobre o lucro das empresas e sobre a renda das pessoas, e a lei lista quais gastos podem ser descontados antes do cálculo. O texto acrescenta um novo desconto ligado ao atendimento de animais vítimas de violência.",
+  "na_pratica": [
+   "Empresas veterinárias que apuram imposto pelo lucro real podem descontar o valor do atendimento gratuito a animais em urgência ou emergência por maus-tratos.",
+   "Veterinários que atendem como pessoa física podem incluir esse valor nas deduções da declaração anual do Imposto de Renda.",
+   "Quem usar o desconto deve guardar data e hora do atendimento, laudo do animal, comprovante dos valores e boletim de ocorrência ou relatório de entidade de proteção animal.",
+   "O valor descontado deve ser igual ao que o profissional ou a clínica cobra normalmente pelo mesmo procedimento."
+  ],
+  "hoje": "Hoje empresas no lucro real não podem descontar doações, salvo exceções listadas em lei, e pessoas físicas descontam gastos como consultas médicas, hospitais e escola, sem previsão para atendimento veterinário gratuito.",
+  "segundo_o_autor": "Segundo a justificação, a maioria dos estados e municípios não tem hospital veterinário público para atender de graça animais em urgência, e as denúncias de maus-tratos crescem. O autor afirma que o desconto no imposto estimula os profissionais a fazer esse atendimento. Ele diz que o custo para os cofres públicos é pequeno e cita que apenas 0,36% das empresas do setor apuram o imposto pelo lucro real.",
+  "depende_de": "O Poder Executivo deve regulamentar e fixar limites de desconto por animal; a lei vale a partir de 1º de janeiro do ano seguinte ao da publicação.",
+  "gerado_em": "2026-12-22T07:23:25Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

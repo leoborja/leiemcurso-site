@@ -1,0 +1,49 @@
+{
+ "id": 2640024,
+ "titulo": "Cria prazos máximos de espera no SUS e voucher para atendimento na rede privada quando forem descumpridos",
+ "tldr": [
+  "Se o SUS não atender no prazo fixado pelo Ministério da Saúde, o paciente recebe voucher para a rede privada; sem voucher, pode pagar e pedir reembolso. Exames particulares podem ser usados no SUS.",
+  "Usuários do SUS, gestores federais, estaduais e municipais de saúde e clínicas e hospitais privados.",
+  "Aguarda designação de relator na Comissão de Saúde da Câmara desde 03/11/2026. Depois segue para Finanças e Tributação e Constituição e Justiça."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:49:31Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2640024",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3163227",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "63e53ec9439a2e60",
+ "hash_tramitacao": "91d37f93cdeaf236",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Consultas, exames e cirurgias não urgentes no SUS são marcados por um sistema de regulação que organiza a fila. Pela Constituição, instituições privadas podem atender pelo SUS de forma complementar, por contrato ou convênio.",
+  "na_pratica": [
+   "O Ministério da Saúde deve fixar prazos máximos de espera, por gravidade do caso; estados e municípios podem fixar prazos menores.",
+   "O paciente ganha direito a saber o protocolo, a posição na fila e o prazo do seu caso, e os gestores devem publicar dados das filas na internet.",
+   "Vencido o prazo, o gestor deve dar voucher em até 7 dias para atendimento privado gratuito; se não der, o paciente pode pagar e pedir reembolso.",
+   "O SUS fica proibido de exigir repetição de exame da rede privada que cumpra os requisitos do regulamento, salvo dúvida, validade vencida ou necessidade clínica."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, milhões de pessoas enfrentam filas longas no SUS e o cidadão não deve arcar sozinho com a demora. O autor afirma que prazos, transparência da fila, voucher e reembolso formam uma sequência de garantias. Ele diz que o texto reúne ideias de outros dois projetos, incluindo o voucher aprovado na Comissão de Saúde.",
+  "depende_de": "Entra em vigor na publicação; o Poder Executivo tem cento e oitenta dias para regulamentar, e o voucher é pago pelo ente responsável pelo serviço.",
+  "gerado_em": "2026-12-23T00:49:31Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

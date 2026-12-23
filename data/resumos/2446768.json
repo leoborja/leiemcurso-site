@@ -1,0 +1,46 @@
+{
+ "id": 2446768,
+ "titulo": "Autoriza a União a pôr até R$ 500 milhões em fundo que garante empréstimos da agricultura familiar",
+ "tldr": [
+  "A União pode aplicar até R$ 500 milhões no FGO, fundo que cobre calotes, só para empréstimos do Pronaf. Bancos podem ter até 100% de cada operação garantida, sem pagar taxa pela garantia.",
+  "Agricultores familiares que tomam crédito do Pronaf, bancos que operam crédito rural e os Ministérios da Fazenda e do Desenvolvimento Agrário.",
+  "Virou a Lei 15.034/2024 em 27/11/2024, com veto parcial. O Congresso comunicou a análise do veto em 30/06/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-14T23:46:52Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2446768",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2449358",
+ "inteiro_teor": "completo",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/L15034.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "88a1a4341050f204",
+ "hash_tramitacao": "df48a9d4d2bed308",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Pronaf é o programa federal de crédito para a agricultura familiar. O FGO é um fundo com dinheiro da União que paga ao banco parte do empréstimo quando o tomador não quita a dívida.",
+  "na_pratica": [
+   "A União pode comprar até R$ 500.000.000,00 em cotas do FGO, numa parte separada do fundo só para operações do Pronaf.",
+   "Bancos que fazem crédito rural do Pronaf podem pedir garantia do FGO de até 100% de cada operação, sem cobrança de comissão.",
+   "O valor não usado até 31 de dezembro de 2027 volta para a União, e a partir de 2028 a devolução da sobra é anual.",
+   "Sobras do fundo de garantia do Desenrola podem ser transferidas para essa garantia do Pronaf."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "",
+  "depende_de": "O aporte depende de dinheiro disponível no orçamento e de ato conjunto dos ministros do Desenvolvimento Agrário e da Fazenda com limites e critérios.",
+  "gerado_em": "2026-12-14T23:46:52Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

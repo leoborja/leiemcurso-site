@@ -1,0 +1,48 @@
+{
+ "id": 2515679,
+ "titulo": "Permite que o comprador use seus créditos de IBS e CBS para pagar os tributos devidos pelo vendedor na compra",
+ "tldr": [
+  "A empresa compradora poderá usar créditos acumulados de IBS e CBS para quitar, no todo ou em parte, o imposto que o fornecedor deve naquela venda. Hoje a lei proíbe transferir esses créditos.",
+  "Empresas que compram e vendem bens e serviços sujeitas ao IBS e à CBS, e os órgãos que arrecadam esses tributos.",
+  "Aguarda a escolha de relator na Comissão de Finanças e Tributação da Câmara desde 08/10/2025. Depois vai à Comissão de Constituição e Justiça e ao Plenário."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T07:28:09Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2515679",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2916722",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei Complementar nº 214, de 2025"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "4f2c21c729cc96cb",
+ "hash_tramitacao": "235517b64ea88e01",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O IBS e a CBS são os tributos sobre consumo criados pela reforma tributária. A empresa que paga esses tributos nas compras acumula créditos, que pode descontar do que deve nas próprias vendas.",
+  "na_pratica": [
+   "Compradores passam a poder pagar o IBS e a CBS destacados na nota fiscal da compra usando os próprios créditos, no lugar do fornecedor.",
+   "O fornecedor precisa concordar por meio eletrônico, e a nota fiscal deve registrar o uso do crédito.",
+   "O crédito só pode cobrir o IBS e a CBS daquela operação; o fornecedor recolhe a diferença que faltar, se houver."
+  ],
+  "hoje": "A lei proíbe transferir créditos de IBS e CBS a outra pessoa ou empresa. A única exceção é a fusão, cisão ou incorporação, quando os créditos passam à empresa sucessora.",
+  "segundo_o_autor": "Segundo a justificação, a lei atual só permite passar créditos adiante quando há sucessão de empresas. O autor afirma que usar o crédito para pagar o tributo do fornecedor melhora o caixa das empresas e ajuda a aproveitar créditos acumulados sem esperar restituição. Ele dá o exemplo de um mercado que paga com crédito o tributo da indústria e recebe esse valor de volta como crédito na compra, o que, segundo ele, mantém a arrecadação.",
+  "depende_de": "Regulamento deve definir procedimentos, obrigações e limites para o uso dos créditos; a lei entra em vigor na publicação.",
+  "gerado_em": "2026-12-22T07:28:09Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

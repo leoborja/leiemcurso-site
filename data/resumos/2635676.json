@@ -1,0 +1,50 @@
+{
+ "id": 2635676,
+ "titulo": "Define que a isenção de IPVA para veículos com 20 anos ou mais conta só o ano de fabricação",
+ "tldr": [
+  "Para ter direito à isenção constitucional de IPVA de veículos com 20 anos ou mais, valerá apenas o ano de fabricação que consta no Renavam, sem exigir o dia e o mês exatos.",
+  "Donos de carros de passeio, caminhonetes e veículos mistos antigos, e os estados e o Distrito Federal, que cobram o IPVA.",
+  "Apresentado em 30/06/2026, aguarda despacho do presidente da Câmara para ser enviado às comissões. Vai a votação no Plenário."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T01:56:22Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2635676",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3154277",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 5.172, de 1966",
+  "Constituição Federal",
+  "Lei nº 9.503, de 1997"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "be2753d71dec6155",
+ "hash_tramitacao": "11620b08e8c56bf1",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O IPVA é o imposto estadual sobre a propriedade de veículos. A Constituição proíbe sua cobrança sobre veículos de passageiros, caminhonetes e mistos com 20 anos ou mais de fabricação. O Renavam é o registro nacional de veículos mantido pelo órgão federal de trânsito.",
+  "na_pratica": [
+   "Donos de veículos passam a cumprir os 20 anos em 1º de janeiro do vigésimo ano contado do ano de fabricação, e o próprio ano de fabricação entra na conta.",
+   "Os estados não podem exigir do dono outra prova além do Renavam para conceder a isenção.",
+   "O estado só pode recusar o Renavam se provar dolo, fraude ou simulação, e cabe a ele demonstrar isso."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a emenda constitucional que criou a isenção não disse como contar os 20 anos nem qual documento basta, o que gerou disputas na Justiça sobre exigir a data exata de fabricação. O texto fixa o ano do Renavam como critério único. O autor cita decisão do Tribunal de Justiça de São Paulo no mesmo sentido e lembra que o Renavam não registra dia e mês de fabricação.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-15T01:56:22Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

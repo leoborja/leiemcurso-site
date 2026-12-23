@@ -1,0 +1,51 @@
+{
+ "id": 2500273,
+ "titulo": "Permite deduzir do Imposto de Renda gastos médicos pagos para tratar crianças, idosos e outras pessoas",
+ "tldr": [
+  "O contribuinte poderá abater do Imposto de Renda despesas médicas que pagar para tratar terceiros, como crianças e adolescentes, idosos, pessoas com deficiência e doentes graves fora da lista de isenção.",
+  "Contribuintes do Imposto de Renda pessoa física e pessoas tratadas com ajuda deles.",
+  "Aguarda a escolha de relator na Comissão de Finanças e Tributação da Câmara desde 29/05/2025. Depois segue para a Comissão de Constituição e Justiça."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T06:49:44Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2500273",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2891755",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.250, de 1995",
+  "Lei nº 7.713",
+  "Lei Complementar nº 101, de 2000"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "14efd847de1bae83",
+ "hash_tramitacao": "b148349591289c38",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Na declaração do Imposto de Renda, a pessoa pode descontar da renda tributada gastos com médicos, dentistas, psicólogos, hospitais, exames e próteses, o que reduz o imposto a pagar.",
+  "na_pratica": [
+   "Contribuintes passam a poder deduzir gastos com tratamento de crianças, adolescentes, idosos e pessoas com deficiência, mesmo que não sejam seus dependentes.",
+   "Também entram tratamentos de vítimas de lesão sem cobertura de auxílio-doença ou aposentadoria por invalidez do INSS.",
+   "Vale ainda para quem tem doença grave que não está na lista de doenças que dão isenção de Imposto de Renda.",
+   "O Poder Executivo deve incluir a estimativa de perda de arrecadação no projeto de orçamento anual."
+  ],
+  "hoje": "A dedução de despesas médicas vale só para o tratamento do próprio contribuinte e de seus dependentes.",
+  "segundo_o_autor": "Segundo a justificação, o SUS recebe pouco dinheiro e isso gera filas, falta de médicos e remédios. O autor afirma que permitir a dedução estimula pessoas a pagar tratamento de quem não tem plano de saúde, aliviando o Estado. Ele cita que o gasto público com saúde foi de 4% do PIB, abaixo dos 6% recomendados pela Organização Pan-Americana da Saúde.",
+  "depende_de": "Só produz efeito no ano seguinte à inclusão da perda de arrecadação no orçamento, exigida pela Lei de Responsabilidade Fiscal.",
+  "gerado_em": "2026-12-22T06:49:43Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "id": 2403442,
+ "titulo": "Muda regras do seguro habitacional antigo da casa própria e dos acordos judiciais feitos pela Caixa",
+ "tldr": [
+  "A Caixa passa a depositar indenizações quando a seguradora do processo estiver falida e a ter de oferecer acordos em ações sobre esse seguro. Terrenos de imóveis demolidos podem ir para programas de moradia.",
+  "Mutuários de imóveis financiados pelo antigo Sistema Financeiro da Habitação, seguradoras, a Caixa Econômica Federal e o fundo público que garante esse seguro.",
+  "A Câmara aprovou uma nova versão do texto em Plenário em 16/07/2025 e a enviou ao Senado em 15/08/2025, onde aguarda análise."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:09:11Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2403442",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2358701",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 12.409, de 2011",
+  "Lei nº 13.105, de 2015"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "ab54654a4ee6ddf2",
+ "hash_tramitacao": "f0575dbbdc3fe7b8",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O seguro habitacional do Sistema Financeiro da Habitação cobria morte, invalidez do mutuário e danos ao imóvel. Suas obrigações foram assumidas pelo FCVS, fundo público administrado pela Caixa Econômica Federal.",
+  "na_pratica": [
+   "A Caixa deve depositar em juízo o valor da condenação quando a seguradora processada estiver em liquidação ou falência.",
+   "A Caixa passa a ter de oferecer acordos em casos como imóvel interditado ou quando o acordo custa menos que manter o processo.",
+   "Para casas, o acordo vale 65% do valor estimado da condenação; para apartamentos, o valor venal de imóvel parecido na região, mais honorários.",
+   "O terreno de imóvel demolido pode ser doado para o Minha Casa Minha Vida, vendido ou passado à União, sem cobrança de tributos."
+  ],
+  "hoje": "Hoje a lei autoriza o FCVS a assumir os direitos e obrigações desse seguro e a cobrir dívida em caso de morte ou invalidez e danos ao imóvel, conforme regras do conselho que administra o fundo.",
+  "segundo_o_autor": "Segundo a justificação, as ações sobre esse seguro continuam sendo movidas contra seguradoras, embora o fundo público seja o responsável. O autor cita que os processos passaram de 11 mil para mais de 86 mil. Segundo ele, pôr as regras em lei permite resolver os casos por acordo.",
+  "depende_de": "Entra em vigor na publicação; o destino dos terrenos segue diretrizes definidas pela União.",
+  "gerado_em": "2026-12-23T00:09:11Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

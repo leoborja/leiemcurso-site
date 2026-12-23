@@ -1,0 +1,49 @@
+{
+ "id": 2538003,
+ "titulo": "Restringe a multa de 3% por erros no livro fiscal do lucro das empresas",
+ "tldr": [
+  "A multa por erro ou omissão no livro de apuração do lucro só vale para informações relevantes e mensuráveis, após intimação para corrigir. Erros formais ou de interpretação razoável ficam livres de multa ou têm multa reduzida.",
+  "Empresas tributadas pelo lucro real, que entregam a escrituração contábil fiscal à Receita Federal.",
+  "Tramita junto com outro projeto (apensado) e foi recebido na Comissão de Finanças e Tributação da Câmara em 10/10/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T07:28:09Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2538003",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2960040",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Decreto-Lei nº 1.598, de 1977"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "ac05ae2d39f8e545",
+ "hash_tramitacao": "307ec74bc8879df7",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Empresas que pagam imposto pelo lucro real devem entregar à Receita o LALUR, livro que calcula o lucro tributável, dentro da escrituração contábil fiscal. O CARF é o órgão federal que julga recursos contra autuações da Receita.",
+  "na_pratica": [
+   "A multa de 3%, mínima de R$ 100, só se aplica se o erro afetar o cálculo do lucro ou da contribuição sobre o lucro e o valor puder ser medido.",
+   "Antes de multar, a Receita deve intimar a empresa para corrigir o livro.",
+   "Erros só formais, sem prejuízo à fiscalização ou de divergência razoável de interpretação deixam de gerar multa ou a reduzem.",
+   "Fica proibido multar pelo mesmo fato que já gerou cobrança de imposto pela Receita."
+  ],
+  "hoje": "Hoje a multa é de 3% do valor errado ou omitido, no mínimo R$ 100, e só deixa de valer se a empresa corrigir antes da fiscalização; corrigida no prazo de intimação, cai pela metade.",
+  "segundo_o_autor": "Segundo a justificação, a multa de 3% vem sendo aplicada automaticamente a qualquer erro, mesmo formal ou sem efeito financeiro. O autor afirma que o CARF já afasta a multa nesses casos e exige intimação prévia, e que o projeto põe esses entendimentos na lei. Segundo ele, isso reduz autuações indevidas e disputas desnecessárias e estimula a correção voluntária.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T07:28:09Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

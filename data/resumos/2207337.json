@@ -1,0 +1,47 @@
+{
+ "id": 2207337,
+ "titulo": "Muda o teto da multa por vazamento de dados pessoais para valer no total, e não por infração",
+ "tldr": [
+  "A multa da lei de proteção de dados, de até 2% do faturamento, fica limitada a R$ 50.000.000,00 no total, sem a regra que aplica esse teto a cada infração.",
+  "Empresas e grupos privados que tratam dados pessoais e a autoridade nacional de proteção de dados.",
+  "Rejeitado na Comissão de Desenvolvimento Econômico em 25/10/2023. Em 08/11/2023 a decisão passou ao Plenário; aguarda relator na comissão de finanças."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:43:14Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2207337",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1762621",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.709, de 2018"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "78ea23a4f29cc056",
+ "hash_tramitacao": "4dd0a65057619aa7",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Lei Geral de Proteção de Dados regula o uso de dados pessoais por empresas e governos. Uma autoridade nacional aplica punições como advertência, multa e bloqueio dos dados.",
+  "na_pratica": [
+   "Empresas privadas punidas por infração à lei de dados pagam multa de até 2% do faturamento no Brasil, sem impostos.",
+   "O valor máximo da multa passa a ser R$ 50.000.000,00 no total, e não mais por cada infração."
+  ],
+  "hoje": "A multa simples é de até 2% do faturamento da empresa no Brasil, limitada a R$ 50.000.000,00 por infração.",
+  "segundo_o_autor": "Segundo a justificação, a lei não deixa claro o que conta como uma infração, e cada dado tratado de forma irregular poderia gerar uma multa. O autor dá o exemplo de 100 pessoas afetadas, que levaria a um teto de 5 bilhões de reais. Ele afirma que essa incerteza poderia levar empresas à falência e desestimular negócios com dados.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T15:43:14Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

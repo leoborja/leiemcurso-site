@@ -1,0 +1,50 @@
+{
+ "id": 2605944,
+ "titulo": "Cria programa que dá desconto no Imposto de Renda a empresas que incentivam doação de sangue",
+ "tldr": [
+  "Empresas que aderirem e liberarem funcionários com salário no dia da doação podem abater do imposto os custos do programa, até 1% do Imposto de Renda devido, e ganham selo e vantagem em desempate de licitações.",
+  "Empresas tributadas pelo lucro real que aderirem, seus funcionários, hemocentros e órgãos que fazem licitações.",
+  "Pronto para votação na Comissão de Saúde da Câmara, onde o relator apresentou parecer pela aprovação em 07/07/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T06:21:21Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2605944",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3090690",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 14.133, de 2021",
+  "Lei nº 9.249, de 1995"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "acd5fca6f3b95a20",
+ "hash_tramitacao": "99ca9384b483ab21",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Hemocentros são os serviços públicos que coletam e guardam sangue doado. O programa é voluntário, com adesão por termo entre a empresa e os hemocentros locais ou o Ministério da Saúde.",
+  "na_pratica": [
+   "Empresas participantes devem fazer ao menos uma campanha interna por ano, incentivar a doação anual e manter registro dos doadores conforme a lei de proteção de dados.",
+   "Funcionários dessas empresas têm dispensa paga no dia da doação, sem perda de direitos.",
+   "A empresa pode abater do imposto gastos com campanhas, transporte de doadores e dias de folga, até 1% do Imposto de Renda devido.",
+   "Quem fraudar paga multa de duas vezes a vantagem indevida; a Receita fiscaliza o benefício."
+  ],
+  "hoje": "Em empate nas licitações, a lei usa como critérios disputa final, desempenho anterior, ações de equidade entre homens e mulheres e programa de integridade; doação de sangue não conta.",
+  "segundo_o_autor": "Segundo a justificação, os hemocentros enfrentam dificuldade constante para manter estoques. O autor afirma que benefícios fiscais e reconhecimento público tornam o programa atrativo para empresas. Ele diz que o prazo de cinco anos segue a lei de diretrizes do orçamento, que proíbe benefício tributário por mais tempo.",
+  "depende_de": "Depende de regulamento do Poder Executivo; entra em vigor no primeiro dia do ano seguinte à publicação e vale por 5 anos.",
+  "gerado_em": "2026-12-22T06:21:21Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

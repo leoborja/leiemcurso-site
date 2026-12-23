@@ -1,0 +1,49 @@
+{
+ "id": 2600084,
+ "titulo": "Permite pagar FGTS e INSS sobre a segunda parcela do 13º salário até 20 de janeiro",
+ "tldr": [
+  "Empresas podem recolher o FGTS e a contribuição ao INSS da segunda parcela do 13º até o dia 20 de janeiro do ano seguinte, exceto, no INSS, em caso de demissão.",
+  "Empregadores que pagam 13º salário, além do FGTS e da Previdência Social.",
+  "Aguarda designação de relator na Comissão de Finanças e Tributação da Câmara, onde chegou em 05/03/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T06:48:27Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2600084",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3075932",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.036, de 1990",
+  "Lei nº 8.212, de 1991"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "72d2b381bd2bd501",
+ "hash_tramitacao": "07f05c6b910db1c3",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O FGTS é um depósito mensal de 8% do salário feito pelo empregador em conta do trabalhador. A empresa também recolhe as contribuições ao INSS sobre os salários, incluindo o 13º.",
+  "na_pratica": [
+   "Empregadores podem depositar o FGTS da segunda parcela do 13º até o dia 20 de janeiro seguinte ao pagamento.",
+   "Empresas podem recolher a contribuição ao INSS da última parcela do 13º até o dia 20 de janeiro seguinte.",
+   "Se o contrato de trabalho for encerrado, a contribuição ao INSS sobre o 13º não ganha o prazo de janeiro."
+  ],
+  "hoje": "O FGTS deve ser depositado até o dia 20 do mês seguinte ao pagamento, e a contribuição ao INSS até o dia 20 do mês seguinte ao da competência.",
+  "segundo_o_autor": "Segundo a justificação, o fim do ano concentra o pagamento do 13º e seus encargos, pressionando o caixa das empresas. O autor afirma que passar o recolhimento para 20 de janeiro dá folga financeira sem tirar direito do trabalhador. Ele diz que as receitas de janeiro, reforçadas pelas vendas de fim de ano, ajudam a pagar os encargos.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T06:48:27Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

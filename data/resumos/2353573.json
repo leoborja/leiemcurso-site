@@ -1,0 +1,48 @@
+{
+ "id": 2353573,
+ "titulo": "Define que o imposto sobre herança e doação de imóvel rural seja calculado pelo valor declarado no ITR",
+ "tldr": [
+  "Na herança ou doação de imóvel rural, o imposto estadual seria calculado sobre o valor usado no último ano do ITR, o imposto federal sobre a terra rural.",
+  "Herdeiros e quem recebe imóveis rurais por doação, além dos estados e do Distrito Federal, que cobram o imposto.",
+  "Foi retirado pelo autor, com pedido aceito pela Mesa da Câmara em 20/04/2023. Publicação registrada em 26/04/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T16:35:03Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2353573",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2250027",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 5.172, de 1966"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "bf6cf41c98d373d5",
+ "hash_tramitacao": "467c156b3a427285",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O ITCMD é o imposto cobrado pelos estados e pelo Distrito Federal quando alguém recebe bens por herança ou doação. O ITR é o imposto federal pago anualmente pelos donos de imóveis rurais, com base em um valor declarado da terra.",
+  "na_pratica": [
+   "Estados e Distrito Federal passam a ter de usar, como base do imposto sobre herança e doação de imóvel rural, o valor do último ano do ITR.",
+   "Herdeiros e quem recebe terra rural em doação passam a pagar o imposto estadual calculado sobre esse valor, em todo o país.",
+   "A regra entra no Código Tributário Nacional, que traz normas gerais de impostos para União, estados e municípios."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, não existe regra geral sobre o valor usado para calcular o imposto sobre herança e doação, o que gera insegurança para contribuintes e para o poder público. O autor cita que ao menos Minas Gerais, Mato Grosso, Mato Grosso do Sul e Goiás usam valor maior que o do ITR. Ele afirma que adotar o valor do ITR evita que estados tenham de devolver no futuro valores cobrados a mais.",
+  "depende_de": "Entra em vigor na data de publicação, sem outra condição.",
+  "gerado_em": "2026-12-22T16:35:03Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

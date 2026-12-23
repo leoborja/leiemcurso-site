@@ -1,0 +1,50 @@
+{
+ "id": 2651066,
+ "titulo": "Define regras para quem vendeu veículo deixar de responder por multas após a entrega comprovada",
+ "tldr": [
+  "Quem vende um veículo e comprova a data da entrega ao comprador pode registrar essa data no Detran. Com o registro, deixa de responder por multas de fatos posteriores, e quem pagar encargos do comprador pode cobrar dele.",
+  "Quem vende ou compra veículo usado, condutores, Detrans dos estados e do Distrito Federal e o Conselho Nacional de Trânsito.",
+  "Apresentado em 04/11/2026, aguarda a chancela e a publicação do despacho que define sua tramitação."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T01:46:17Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2651066",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3190251",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 9.503, de 1997",
+  "Lei nº 10.406, de 2002"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "932f66526fb71e10",
+ "hash_tramitacao": "79415aa4a991f466",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Quando um carro é vendido, o registro no órgão de trânsito pode continuar no nome de quem vendeu até o comprador fazer a transferência. A 'tradição' é a entrega efetiva do veículo ao comprador.",
+  "na_pratica": [
+   "Vendedor ou comprador pode pedir ao Detran que registre a data em que o veículo foi entregue, com provas como declaração conjunta, contrato, documento da revenda ou decisão judicial.",
+   "Se o pedido for feito por só uma das partes, a outra é avisada, de preferência por meio eletrônico, e tem trinta dias para contestar.",
+   "O vendedor com a entrega registrada deixa de responder junto com o comprador por multas de fatos posteriores, mas segue respondendo por infrações que ele mesmo cometeu.",
+   "A multa ligada à conduta do motorista não passa automaticamente para o comprador só porque a entrega foi comprovada."
+  ],
+  "hoje": "Se o comprador não transfere o veículo no prazo, o vendedor tem 60 dias para enviar ao órgão de trânsito o comprovante de venda assinado e datado; se não enviar, responde junto pelas multas até a comunicação.",
+  "segundo_o_autor": "Segundo a justificação, o registro desatualizado faz cobranças e multas recaírem sobre quem já não tem nem usa o veículo. O autor propõe um procedimento no próprio Detran para provar a data da entrega, sem precisar ir à Justiça. Ele afirma que o texto não muda quem deve o IPVA ao Estado e só define quem arca com o custo entre vendedor e comprador.",
+  "depende_de": "Entra em vigor cento e oitenta dias após publicada; o Conselho Nacional de Trânsito deve regulamentar o procedimento, e os Detrans devem adaptar seus sistemas.",
+  "gerado_em": "2026-12-15T01:46:17Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

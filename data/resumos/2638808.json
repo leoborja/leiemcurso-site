@@ -1,0 +1,50 @@
+{
+ "id": 2638808,
+ "titulo": "Corrige todo ano pela inflação os limites de dívida do microcrédito para pequenos empreendedores",
+ "tldr": [
+  "Os valores máximos de dívida que um tomador pode ter para acessar o microcrédito do programa federal passam a ser atualizados todo ano pelo IGP-M, sem precisar de nova norma.",
+  "Pequenos empreendedores que usam o microcrédito do programa federal e instituições financeiras que operam essas linhas.",
+  "Aprovado no Senado, foi distribuído na Câmara em 16/12/2026 às comissões de Finanças e Tributação e de Constituição e Justiça."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "justificacao_senado",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T23:56:47Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2638808",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3160614",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.636, de 2018"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "e649fb2d99ca01b3",
+ "hash_tramitacao": "dcfc8800b8903a86",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Programa Nacional de Microcrédito Produtivo Orientado, do Ministério do Trabalho, financia pequenos empreendedores com acompanhamento. O dinheiro vem do FAT, de depósitos bancários e do orçamento, e o Conselho Monetário Nacional fixa as condições.",
+  "na_pratica": [
+   "Os limites de saldo devedor fixados pelo Conselho Monetário Nacional passam a subir todo ano pelo IGP-M, índice de inflação.",
+   "A primeira correção, na entrada em vigor, considera toda a inflação acumulada desde a norma do Conselho em vigor.",
+   "A regra vale para limites por operação, por soma de contratos e em uma ou várias instituições.",
+   "Não há correção no ano em que o índice ficar negativo."
+  ],
+  "hoje": "Hoje a lei não prevê atualização automática: as condições de financiamento são definidas pelo Conselho Monetário Nacional e outros conselhos.",
+  "segundo_o_autor": "Segundo a justificação, os limites do programa nunca foram corrigidos desde 2020. O autor cita que o teto é de R$ 21.000,00 em uma mesma instituição e de R$ 80.000,00 no sistema financeiro. Segundo ele, a defasagem reduz o crédito para capital de giro, e a correção anual preserva o poder de compra.",
+  "depende_de": "Entra em vigor na data da publicação, com a primeira correção feita nessa data.",
+  "gerado_em": "2026-12-22T23:56:47Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

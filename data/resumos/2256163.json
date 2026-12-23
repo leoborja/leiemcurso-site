@@ -1,0 +1,44 @@
+{
+ "id": 2256163,
+ "titulo": "Cria um sistema nacional on-line com o registro das vacinas aplicadas em cada pessoa",
+ "tldr": [
+  "O poder público deve criar um sistema on-line com as doses aplicadas e os dados de cada pessoa. Agentes comunitários de saúde passam a ter de informar casos de criança sem vacina.",
+  "Toda a população vacinada, agentes comunitários de saúde, SUS, hospitais e clínicas de vacinação privados, estados e Conselhos Tutelares.",
+  "Aguarda parecer na Comissão de Saúde da Câmara. O prazo para emendas terminou em 19/04/2023 sem nenhuma emenda."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T16:08:49Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2256163",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1907454",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "565dd06b4f5e413f",
+ "hash_tramitacao": "053e50cda82d1e33",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O cartão de vacinação registra as vacinas que cada pessoa tomou. O Ministério da Saúde define quais vacinas são obrigatórias, segundo lei citada pela autora.",
+  "na_pratica": [
+   "O sistema deve registrar as doses aplicadas e, no mínimo, nome, número do cartão de vacinação, nome da mãe e data de nascimento.",
+   "O SUS, hospitais particulares e clínicas de vacinação passam a alimentar o sistema, mantido pelo Poder Executivo.",
+   "Agentes comunitários de saúde devem avisar as autoridades de saúde e o Conselho Tutelar sobre crianças sem vacina, informando nome, idade, sexo e endereço se possível."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, muitas pessoas perdem a carteirinha de vacinação, o que dificulta saber sua situação. A autora afirma que a cobertura vacinal caiu por desconfiança nas vacinas e cita estudo segundo o qual as coberturas declinaram cerca de 10 a 20 pontos percentuais desde 2016. Segundo ela, um sistema on-line comprova a imunização e ajuda no atendimento médico e em acidentes.",
+  "depende_de": "Depende de regulamentação pelo poder público e de convênio com os estados; o texto não indica a fonte dos recursos para o sistema.",
+  "gerado_em": "2026-12-22T16:08:49Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

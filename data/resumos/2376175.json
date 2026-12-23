@@ -1,0 +1,51 @@
+{
+ "id": 2376175,
+ "titulo": "Reduz por etapas e depois extingue o limite para empresas abaterem prejuízos antigos no imposto",
+ "tldr": [
+  "O limite de 30% do lucro para abater prejuízos passados no Imposto de Renda e na CSLL muda ao longo de três anos e cai no quarto. Empresas extintas abatem tudo no encerramento.",
+  "Empresas que pagam Imposto de Renda e CSLL sobre o lucro real e têm prejuízos acumulados.",
+  "Tramita junto (apensado) com o PL 3719/2020 na Comissão de Finanças e Tributação da Câmara, que recebeu o texto em 16/08/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:53:53Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2376175",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2307345",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.981, de 1995",
+  "Lei nº 9.065, de 1995",
+  "Lei nº 5.172, de 1966"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "4905d8e1185a2d4c",
+ "hash_tramitacao": "dd928527120027eb",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Empresas pagam Imposto de Renda e Contribuição Social sobre o Lucro Líquido (CSLL) sobre o lucro. Prejuízos de anos anteriores podem ser descontados do lucro de anos seguintes, dentro de um limite.",
+  "na_pratica": [
+   "Empresas passam a ter limite de 15% no primeiro ano após a lei, 10% no segundo e 5% no terceiro para o abatimento de prejuízos, segundo o texto.",
+   "A partir do quarto ano após a lei, o limite para abater prejuízos fiscais deixa de existir.",
+   "As mesmas regras valem para a base negativa da CSLL.",
+   "Empresas extintas podem abater todo o prejuízo acumulado no encerramento, sem limite."
+  ],
+  "hoje": "Hoje o lucro de cada ano só pode ser reduzido em no máximo trinta por cento com prejuízos de anos anteriores; o restante fica para os anos seguintes.",
+  "segundo_o_autor": "Segundo a justificação, a chamada trava de 30% faz o governo cobrar imposto sobre valores que, economicamente, não são lucro. O autor afirma que, no fechamento da empresa, cobra-se sobre prejuízo definitivo. Segundo ele, acabar com a trava aos poucos evita perda brusca de arrecadação e libera dinheiro para as empresas reinvestirem.",
+  "depende_de": "Entra em vigor na data de publicação, com as reduções contadas por ano-calendário a partir da aprovação.",
+  "gerado_em": "2026-12-22T15:53:53Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

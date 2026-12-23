@@ -1,0 +1,50 @@
+{
+ "id": 2494224,
+ "titulo": "Define regras para aluguel por temporada feito por aplicativos, como hospedagem em apartamentos",
+ "tldr": [
+  "Aluguel por temporada via aplicativo passa a contar como meio de hospedagem, fica proibido em condomínios só residenciais sem autorização da convenção e passa a pagar imposto municipal sobre serviços.",
+  "Plataformas de aluguel por temporada, proprietários que alugam imóveis, hóspedes, condomínios e municípios.",
+  "A Comissão de Desenvolvimento Urbano aprovou parecer pela rejeição em 26/11/2025. Está na Comissão de Turismo sem relator; pedido de urgência apresentado em 12/05/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:00:30Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2494224",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2879663",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 11.771, de 2008",
+  "Lei Complementar nº 116, de 2003"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "cea9ee6b4dd9ef06",
+ "hash_tramitacao": "631bd56eb471abe8",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Aluguel por temporada é a locação de curta duração de um imóvel, hoje intermediada também por plataformas digitais que ligam donos de imóveis a hóspedes.",
+  "na_pratica": [
+   "Plataformas de aluguel por temporada passam a ser responsáveis pelo cadastro e pelas informações exigidas pela Lei Geral do Turismo.",
+   "Condomínios exclusivamente residenciais ficam fechados a esse tipo de aluguel, salvo autorização expressa na convenção.",
+   "O proprietário responde por danos causados ao condomínio e aos moradores pelos hóspedes, mesmo sem culpa.",
+   "O serviço entra na lista do ISS, imposto municipal, e passa a ter retenção de imposto de renda sobre pagamentos."
+  ],
+  "hoje": "A Lei Geral do Turismo define meios de hospedagem como estabelecimentos de alojamento temporário com cobrança de diária, sem citar locação feita por aplicativos.",
+  "segundo_o_autor": "Segundo a justificação, o aluguel por aplicativo cresce enquanto a oferta de hotéis não aumenta, e faltam regras claras. O autor afirma que bairros residenciais passam a trocar moradores fixos por temporários, com barulho, insegurança e alta de preços. Ele aponta ainda tratamento tributário diferente do dos hotéis. Cita que, em São Paulo, cerca de 14% dos proprietários detêm mais de um imóvel e operam quase um terço das hospedagens.",
+  "depende_de": "Entra em vigor no primeiro dia do quarto mês depois da publicação.",
+  "gerado_em": "2026-12-22T04:00:30Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

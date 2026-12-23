@@ -1,0 +1,48 @@
+{
+ "id": 2540527,
+ "titulo": "Corrige todo ano pela inflação o limite de faturamento para empresas optarem pelo lucro presumido",
+ "tldr": [
+  "Os limites de receita bruta anual e mensal que permitem à empresa usar o lucro presumido passam a ser corrigidos pelo IPCA em 1º de janeiro de cada ano.",
+  "Empresas que pagam ou querem pagar imposto de renda pelo lucro presumido e a Receita Federal.",
+  "Aguarda designação de relator na Comissão de Finanças e Tributação da Câmara desde 03/09/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T14:49:15Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2540527",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2967172",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.718, de 1988"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "2a1b3609ec4e4432",
+ "hash_tramitacao": "4805437778d07ece",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O lucro presumido é uma forma simplificada de calcular o imposto de renda das empresas: o imposto incide sobre um percentual fixo do faturamento, e não sobre o lucro apurado na contabilidade. Só pode optar quem fatura até um limite fixado em lei.",
+  "na_pratica": [
+   "Os tetos de faturamento anual e mensal do lucro presumido passam a subir todo 1º de janeiro pela inflação medida pelo IPCA.",
+   "O valor corrigido é arredondado para cima até o número inteiro seguinte.",
+   "O Poder Executivo deve divulgar os novos limites até dois dias úteis após a divulgação do IPCA de dezembro."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, os limites de faturamento do lucro presumido não são atualizados desde 2013, e empresas têm de sair do regime sem ganho real de receita. O autor afirma que a correção anual pela inflação preserva o regime simplificado. Ele cita que, corrigidos pelo IPCA, os limites já teriam ultrapassado R$ 150 milhões.",
+  "depende_de": "Entra em vigor na data da publicação; a correção é feita todo 1º de janeiro.",
+  "gerado_em": "2026-12-22T14:49:15Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

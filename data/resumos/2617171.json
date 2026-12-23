@@ -1,0 +1,50 @@
+{
+ "id": 2617171,
+ "titulo": "Troca a prisão em regime fechado por prisão domiciliar para quem deve pensão alimentícia",
+ "tldr": [
+  "Quem não paga pensão passa a cumprir prisão em casa, por 1 a 3 meses, podendo sair para trabalhar. A cadeia vira exceção, só em caso de má-fé ou ocultação de bens.",
+  "Pessoas que devem pensão alimentícia, quem recebe a pensão e juízes de varas de família.",
+  "Aguarda escolha de relator na Comissão de Constituição e Justiça e de Cidadania da Câmara, onde chegou em 08/06/2026. Depois vai ao Plenário."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T07:14:15Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2617171",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3115229",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.105, de 2015",
+  "Lei nº 5.478, de 1968"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "279505159670afef",
+ "hash_tramitacao": "a5f836a99ae0cd7e",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Pensão alimentícia é o valor que a Justiça manda alguém pagar para o sustento de outra pessoa, como um filho. Quem não paga pode ser preso, pois é uma das poucas dívidas que admitem prisão no Brasil.",
+  "na_pratica": [
+   "O devedor de pensão que não pagar nem justificar fica em prisão domiciliar por 1 a 3 meses, com possível tornozeleira eletrônica.",
+   "O preso em casa pode sair para trabalhar, e o juiz manda descontar a pensão direto do salário.",
+   "Antes da prisão, o juiz deve tentar bloquear contas, penhorar bens e incluir o nome em cadastro de inadimplentes.",
+   "A prisão em regime fechado só cabe em decisão fundamentada, se o devedor esconder bens ou agir de má-fé."
+  ],
+  "hoje": "Quem não paga pensão é preso em regime fechado por 1 a 3 meses, separado dos presos comuns. Outra lei permite ao juiz decretar prisão de até 60 dias.",
+  "segundo_o_autor": "Segundo a justificação, prender o devedor em regime fechado faz ele perder o emprego, que é a fonte do pagamento, e custa caro ao Estado. A prisão domiciliar mantém a pressão e permite descontar a pensão na fonte. O autor cita como inspiração a regra adotada durante a pandemia de Covid-19.",
+  "depende_de": "Entra em vigor na publicação e revoga a regra da Lei de Alimentos sobre prisão de até 60 dias.",
+  "gerado_em": "2026-12-22T07:14:15Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

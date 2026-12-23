@@ -1,0 +1,50 @@
+{
+ "id": 2642358,
+ "titulo": "Cria programa para reformar aeroportos regionais com doações descontadas do Imposto de Renda",
+ "tldr": [
+  "Pessoas físicas podem doar a projetos de aeroportos regionais aprovados pelo Ministério de Portos e Aeroportos e descontar o valor do Imposto de Renda, dentro do limite de 6% do imposto devido.",
+  "Contribuintes do Imposto de Renda pessoa física, o Ministério de Portos e Aeroportos e aeródromos públicos regionais.",
+  "Aguarda parecer do relator na Comissão de Viação e Transportes da Câmara; o prazo de emendas terminou em 11/12/2026 sem emendas."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:25:10Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2642358",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3169640",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.532, de 1997",
+  "Lei nº 9.250, de 1995"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "0732f6f9ef010c30",
+ "hash_tramitacao": "cc17be3082bfb1d5",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Aeródromos regionais são pistas e aeroportos públicos de cidades do interior. O programa seria administrado pelo Ministério de Portos e Aeroportos e bancado por doações de pessoas físicas.",
+  "na_pratica": [
+   "Contribuintes podem descontar do Imposto de Renda doações a projetos de modernização, ampliação e manutenção de aeródromos públicos regionais.",
+   "O desconto entra no mesmo teto de 6% do imposto devido já usado para doações à cultura, ao audiovisual e a fundos da criança e do idoso.",
+   "Quem doar direto na declaração anual fica limitado a 3% do imposto devido.",
+   "O dinheiro arrecadado deve ficar em conta específica de banco público federal ligada a cada projeto."
+  ],
+  "hoje": "Hoje o teto de 6% do imposto devido vale para doações a fundos da criança e do idoso, a projetos culturais e ao audiovisual; aeroportos não estão na lista.",
+  "segundo_o_autor": "Segundo a justificação, a liberdade de tarifas e rotas baixou o preço das passagens, mas reduziu o alcance dos voos em várias regiões. O autor afirma que incluir o programa no teto de 6% já existente evita impacto fiscal imprevisto. Ele argumenta que aeroportos regionais ampliam o acesso a saúde, educação e turismo no interior.",
+  "depende_de": "Entra em vigor na publicação, mas só produz efeitos a partir do primeiro dia do ano orçamentário seguinte.",
+  "gerado_em": "2026-12-23T00:25:10Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

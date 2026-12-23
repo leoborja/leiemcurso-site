@@ -1,0 +1,44 @@
+{
+ "id": 2571394,
+ "titulo": "Isenta das bandeiras tarifárias amarela e vermelha os estados que geram toda a energia que consomem",
+ "tldr": [
+  "Consumidores de estados que produzem energia elétrica igual ou acima do próprio consumo deixam de pagar o acréscimo das bandeiras amarela e vermelha na conta de luz.",
+  "Consumidores de energia elétrica dos estados que geram ao menos o que consomem.",
+  "Tramita junto com outro projeto na Comissão de Defesa do Consumidor da Câmara, que designou novo relator em 28/04/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:41:04Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2571394",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3021332",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "979ebe3f42d666ec",
+ "hash_tramitacao": "12e1470bcdd34927",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "As bandeiras tarifárias são acréscimos cobrados na conta de luz conforme o custo de gerar energia no país; as cores amarela e vermelha indicam cobrança extra.",
+  "na_pratica": [
+   "Estados que geram energia elétrica em quantidade igual ou superior ao consumo de seus moradores e empresas ficam isentos das bandeiras amarela e vermelha.",
+   "A Agência Nacional de Energia Elétrica verifica a cada ano quais estados se enquadram, com dados do Operador Nacional do Sistema Elétrico.",
+   "O custo da isenção não pode ser repassado aos consumidores de outros estados."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, as bandeiras são cobradas igualmente em todo o país, sem considerar a capacidade de geração de cada estado. O autor afirma que consumidores de estados autossuficientes pagam a mais sem contribuir para o uso de termelétricas ou energia mais cara. Ele diz que a isenção reconhece estados que investem em fontes renováveis.",
+  "depende_de": "Entra em vigor na data da publicação; a aferição anual cabe à Agência Nacional de Energia Elétrica.",
+  "gerado_em": "2026-12-22T04:41:04Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "id": 2598150,
+ "titulo": "Cria desconto automático na conta de luz quando a falta de energia passa de 12 horas",
+ "tldr": [
+  "Distribuidoras de energia passam a ter de descontar da conta, sem pedido do consumidor, de 10% a 60% da fatura média em quedas longas, e dar isenção total da fatura do período acima de 72 horas.",
+  "Consumidores de energia elétrica e todas as distribuidoras de energia do país.",
+  "Aguarda parecer na Comissão de Minas e Energia da Câmara; em 25/11/2026 recebeu outro projeto para tramitar junto, o PL 4634/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:19:21Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2598150",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3069904",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.078, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "67b0003414e3c026",
+ "hash_tramitacao": "7b9a39c46bc83e52",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A distribuição de energia é feita por empresas que recebem do governo o direito de explorar o serviço. A Aneel, agência federal do setor, fixa os prazos máximos para religar a luz depois de uma queda.",
+  "na_pratica": [
+   "Após o prazo da Aneel, o consumidor recebe desconto de 10% da fatura média acima de 12 horas sem luz, 30% acima de 24 horas e 60% acima de 48 horas.",
+   "A média usada é a das 3 últimas contas, e o desconto entra na fatura seguinte ou como crédito, sem exigir pedido ou prova.",
+   "Quedas repetidas que somem mais de 24 horas em 30 dias também dão direito à compensação.",
+   "O Código de Defesa do Consumidor passa a tratar a queda excessiva ou repetida como falha grave, com presunção de dano moral em casos mais sérios."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, muitas quedas de energia não geram compensação, e o consumidor precisa reclamar ou ir à Justiça para receber pouco. O autor afirma que o desconto automático e crescente com o tempo elimina a burocracia e estimula as distribuidoras a investir em manutenção. Ele espera também menos processos na Justiça.",
+  "depende_de": "Entra em vigor 90 dias após a publicação; a Aneel regulamenta os procedimentos, sem poder reduzir os percentuais mínimos.",
+  "gerado_em": "2026-12-22T04:19:21Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

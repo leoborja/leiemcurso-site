@@ -1,0 +1,47 @@
+{
+ "id": 1548579,
+ "titulo": "Cria o mercado regulado de carbono no Brasil, com limites de emissão e cotas negociáveis",
+ "tldr": [
+  "O sistema tem um teto total de emissões de gases de efeito estufa, e operadores regulados devem comprovar cotas ou certificados equivalentes às suas emissões. A lei também regula créditos de carbono e exclui a produção agropecuária primária.",
+  "Operadores de instalações e fontes que emitem gases de efeito estufa, quem gera créditos de carbono, povos indígenas e comunidades tradicionais.",
+  "Virou a Lei 15.042, de 11/12/2024. A Câmara aprovou a versão do Senado em 19/11/2024, por 336 votos a 38. Parte da lei foi declarada inconstitucional."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-14T23:55:47Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=1548579",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1355144",
+ "inteiro_teor": "cortado",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/L15042.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "1b4cc8a60b42d6bc",
+ "hash_tramitacao": "03dac893294a341f",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Gases de efeito estufa, como o gás carbônico e o metano, retêm calor na atmosfera. No sistema criado, há um limite total de emissões e o órgão gestor distribui cotas aos operadores regulados, que podem negociá-las.",
+  "na_pratica": [
+   "Operadores regulados devem apresentar plano de monitoramento, relatar emissões e ter cotas ou certificados iguais às suas emissões líquidas.",
+   "Cada cota (CBE) dá direito a emitir 1 tonelada de gás carbônico equivalente e é distribuída pelo órgão gestor, de graça ou paga.",
+   "A produção agropecuária primária não é regulada e não tem obrigações no sistema.",
+   "Créditos de carbono podem ser negociados no mercado financeiro, sob regras da Comissão de Valores Mobiliários."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, é preciso uma produção com menor impacto ambiental, diante de secas, chuvas fortes e aquecimento. O autor propõe usar os impostos para isso, reduzindo IPI, PIS/Pasep e Cofins de produtos feitos com menos emissão de carbono. O projeto original previa essa redução de tributos, e não o mercado de carbono criado pela lei.",
+  "depende_de": "Entra em vigor na publicação, mas várias regras dependem de regulamento do Poder Executivo e de atos do órgão gestor e do comitê do sistema.",
+  "gerado_em": "2026-12-14T23:55:47Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "id": 2424011,
+ "titulo": "Cria cadastro digital de presos em saída temporária para consulta das polícias estaduais",
+ "tldr": [
+  "Os estados passam a manter um sistema com dados de cada preso em saída temporária, a monitorá-lo, sempre que possível, de preferência por tornozeleira, e a avisar as polícias se ele descumprir regras.",
+  "Presos em saída temporária, secretarias estaduais de administração penitenciária, Polícias Civil e Militar e vítimas de violência doméstica.",
+  "Aprovado na Comissão de Segurança Pública em 08/10/2024, aguarda parecer na Comissão de Constituição e Justiça da Câmara. Último andamento em 27/03/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T07:30:04Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2424011",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2401488",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 7.210, de 1984"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "6cf951836d97c22f",
+ "hash_tramitacao": "87cb4905e828bb94",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A saída temporária, a chamada saidinha, é a permissão dada pelo juiz para que o preso deixe a prisão por alguns dias e volte na data marcada, seguindo condições fixadas na autorização.",
+  "na_pratica": [
+   "As secretarias de administração penitenciária devem lançar no sistema, até 48 horas antes da saída, nome, foto, CPF, crimes, datas de saída e retorno e se haverá tornozeleira.",
+   "Policiais civis e militares devem consultar o sistema ao abordar pessoas e ao atender ocorrências em hospitais.",
+   "Vítimas de violência doméstica devem ser avisadas pela Polícia Civil da saída do agressor e, se ele não voltar, imediatamente.",
+   "Quem não retornar na data é marcado como evadido, e os dados de fugas vão ao Instituto de Segurança Pública para estatística."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, parte dos presos beneficiados não volta à prisão na data marcada. O autor cita que cerca de 3 mil detentos não retornaram após a saída de dezembro de 2023. Ele afirma que falta integração entre os órgãos de segurança, o que dificulta a recaptura, e que um sistema comum de informações ajudaria a fiscalização.",
+  "depende_de": "Precisa de regulamentação conjunta das secretarias estaduais e do Instituto de Segurança Pública em 90 dias; entra em vigor na publicação.",
+  "gerado_em": "2026-12-22T07:30:04Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "id": 2606937,
+ "titulo": "Define regras para empresas monitorarem eletronicamente computadores, contas e sistemas usados por empregados",
+ "tldr": [
+  "Empresas só poderão monitorar empregados para fins documentados, informados no contrato ou em política interna, e ficam proibidas de acessar conteúdo pessoal sem ordem judicial, risco concreto ou consentimento.",
+  "Empregadores e empregados, inclusive em teletrabalho, além da Autoridade Nacional de Proteção de Dados e órgãos de fiscalização do trabalho.",
+  "Aguarda parecer do relator na Comissão de Trabalho da Câmara; o prazo de emendas terminou em 01/09/2026 sem emendas."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T05:13:58Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2606937",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3092586",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 13.709, de 2018",
+  "Decreto-Lei nº 5.452, de 1943"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "b659113299b2b096",
+ "hash_tramitacao": "c352d4e417c06b9c",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Lei Geral de Proteção de Dados (LGPD) diz quando empresas e governos podem coletar e usar dados pessoais. A Autoridade Nacional de Proteção de Dados (ANPD) é o órgão federal que fiscaliza essa lei.",
+  "na_pratica": [
+   "Empresas devem descrever no contrato ou em política interna as ferramentas, os dados coletados, as finalidades e o tempo de guarda.",
+   "Empresas devem avisar os empregados 30 dias antes de usar nova ferramenta de monitoramento; em risco comprovado e temporário à segurança, o aviso vem quando o risco passar.",
+   "Empregadores ficam proibidos de ver mensagens privadas, redes sociais e arquivos pessoais, salvo ordem judicial, risco concreto ou consentimento.",
+   "Empregado que negar consentimento para dados não essenciais não pode ser punido, ter desconto ou ser demitido sem justa causa por isso."
+  ],
+  "hoje": "A LGPD já permite usar dados pessoais com consentimento, para cumprir contrato ou obrigação legal ou por interesse legítimo, e exige que o consentimento tenha finalidade definida.",
+  "segundo_o_autor": "Segundo a justificação, o uso massivo de ferramentas digitais no trabalho criou lacunas entre a supervisão pelas empresas e a privacidade do trabalhador. O autor afirma que regras claras sobre finalidade, transparência, limites de acesso e auditoria aplicam a LGPD ao trabalho. Segundo ele, isso dá segurança às empresas e reduz conflitos e processos.",
+  "depende_de": "Entra em vigor 120 dias após a publicação; o Poder Executivo regulamenta em 120 dias, e as empresas fazem a primeira auditoria independente em até 12 meses.",
+  "gerado_em": "2026-12-22T05:13:58Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

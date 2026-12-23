@@ -1,0 +1,49 @@
+{
+ "id": 2570130,
+ "titulo": "Obriga bancos a consultar o Registrato e, se o cliente ativar a verificação, esperar sua confirmação",
+ "tldr": [
+  "Quem ativar a verificação em duas etapas no Registrato, sistema do Banco Central, terá de confirmar aberturas de conta, empréstimos e mudanças de dados cadastrais feitas em seu nome.",
+  "Clientes de bancos e as instituições financeiras e demais instituições autorizadas pelo Banco Central.",
+  "Aguarda parecer na Comissão de Defesa do Consumidor da Câmara; o prazo para emendas terminou em 11/12/2025 sem emendas."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T14:21:30Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2570130",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3018014",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.506, de 2017"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "6cc119441a8c99e3",
+ "hash_tramitacao": "4478faff3e3d2684",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Registrato é um sistema eletrônico mantido pelo Banco Central do Brasil em que o cidadão consulta suas informações financeiras e bancárias pela internet.",
+  "na_pratica": [
+   "Bancos e instituições autorizadas pelo Banco Central passam a ter de consultar o Registrato antes de abrir contas, conceder crédito ou mudar endereço, telefone, e-mail ou dados de renda do cliente.",
+   "O cliente que ativar a verificação em duas etapas precisa confirmar a operação no sistema; sem resposta em 72 horas, ela pode seguir.",
+   "As instituições devem informar os clientes sobre o Registrato em todos os canais e ajudar na configuração, se o cliente pedir.",
+   "Os dados do sistema só podem ser compartilhados nos casos previstos em lei ou com ordem judicial; quem descumprir sofre as punições da lei do Banco Central."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, fraudes como abertura de contas falsas, empréstimos não autorizados e mudança indevida de dados cadastrais têm crescido. A confirmação pelo próprio cliente em uma segunda etapa criaria uma barreira extra contra essas operações. O autor afirma que a adesão opcional preserva a escolha do consumidor e aproveita a estrutura já existente do Registrato.",
+  "depende_de": "O Banco Central tem 180 dias para regulamentar; depois disso, as instituições têm 12 meses para se adaptar.",
+  "gerado_em": "2026-12-22T14:21:30Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

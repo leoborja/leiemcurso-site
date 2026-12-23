@@ -1,0 +1,48 @@
+{
+ "id": 2578875,
+ "titulo": "Cria cadastro nacional de devedores em ações cíveis e uma certidão de débitos emitida pelo CNJ",
+ "tldr": [
+  "Quem deixar de pagar dívidas fixadas pela Justiça cível ou em acordos com o Ministério Público entra no cadastro e não obtém a certidão. Inscritos ficam sem financiamentos com dinheiro público.",
+  "Pessoas e empresas com dívidas judiciais cíveis não pagas, participantes de licitações, bancos que usam recursos públicos e o CNJ.",
+  "Recebido em 03/12/2025 pela Comissão de Finanças e Tributação da Câmara, onde aguarda a escolha de relator."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T14:31:05Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2578875",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3034080",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 14.133"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "7aa620cf3654cdc9",
+ "hash_tramitacao": "db4eb29f3d0885b1",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Conselho Nacional de Justiça, o CNJ, é o órgão que controla e organiza o Judiciário. Pelo texto, ele administraria o novo cadastro de devedores e emitiria a certidão.",
+  "na_pratica": [
+   "A certidão é gratuita, emitida pela internet, vale por 180 dias e cobre todas as filiais de uma empresa.",
+   "Empresas em licitações passam a ter de provar que não têm dívidas na Justiça do Trabalho, Cível e Federal, com a nova certidão.",
+   "Devedores inscritos não podem obter financiamentos, subsídios ou incentivos de bancos que operem com dinheiro público até quitar a dívida."
+  ],
+  "hoje": "Na lei de licitações, empresas comprovam regularidade com a Seguridade Social, o FGTS e a Justiça do Trabalho, mas não com a Justiça cível.",
+  "segundo_o_autor": "Segundo a justificação, falta um controle nacional e unificado das dívidas reconhecidas pela Justiça. O autor afirma que a nova certidão, nos moldes da certidão de débitos trabalhistas, impede que devedores participem de licitações ou obtenham financiamento subsidiado. Ele cita como exemplo uma decisão da Justiça do Rio de Janeiro sobre uma refinaria para mostrar o efeito dessas dívidas na economia.",
+  "depende_de": "Entra em vigor 180 dias após a publicação; o CNJ deve regulamentar em 180 dias a emissão, a consulta e a integração dos dados.",
+  "gerado_em": "2026-12-22T14:31:05Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

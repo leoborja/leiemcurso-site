@@ -1,0 +1,48 @@
+{
+ "id": 2356595,
+ "titulo": "Impede o arquivamento de ação trabalhista por escolha errada do tipo de processo",
+ "tldr": [
+  "Ações que exigem citação por edital saem do rito rápido. A ação no tipo de processo errado não é arquivada se puder ser ajustada ao tipo certo.",
+  "Trabalhadores e empregadores com ações na Justiça do Trabalho e os juízes trabalhistas.",
+  "Tramita junto com outro projeto na Comissão de Trabalho da Câmara desde 30/05/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:59:19Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2356595",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2259337",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Decreto-Lei nº 5.452, de 1943"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "83f2ec43bd18d989",
+ "hash_tramitacao": "52f70c96655e062d",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O procedimento sumaríssimo é um rito mais rápido da Justiça do Trabalho para causas de até quarenta salários mínimos. Nele, o pedido deve ter valor definido e o endereço do empregador deve ser indicado corretamente.",
+  "na_pratica": [
+   "Ações em que o réu precisa ser chamado por edital, por não ter endereço conhecido, deixam de seguir o rito rápido, mesmo que valham até quarenta salários mínimos.",
+   "O juiz deixa de arquivar a ação apresentada no rito errado, pelo tipo ou pelo valor da causa, quando ela puder ser ajustada ao rito correto.",
+   "Ações contra o poder público seguem fora do rito rápido."
+  ],
+  "hoje": "No rito rápido não cabe citação por edital; se o trabalhador não indicar valor do pedido ou endereço correto do réu, a ação é arquivada e ele paga custas.",
+  "segundo_o_autor": "Segundo a justificação, a lei que criou o rito rápido, de 2000, tem falhas que os tribunais vêm resolvendo caso a caso. O autor afirma que o trabalhador com menos recursos pode ser surpreendido com o arquivamento da ação. Segundo ele, o texto só põe na lei a garantia contra o arquivamento indevido, sem mudar o rito, como o Tribunal Superior do Trabalho já decide.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T15:59:19Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

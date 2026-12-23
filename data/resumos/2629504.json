@@ -1,0 +1,49 @@
+{
+ "id": 2629504,
+ "titulo": "Cria programa do SUS para procurar pacientes que faltaram a consultas, exames ou procedimentos",
+ "tldr": [
+  "O SUS poderá identificar quem faltou a atendimentos agendados e contatar essas pessoas por telefone, meios digitais ou visita para remarcar e manter o tratamento.",
+  "Usuários do SUS que faltaram a atendimentos, com prioridade a pacientes com câncer, idosos, gestantes de alto risco e doentes crônicos.",
+  "Aguarda parecer na Comissão de Saúde da Câmara; o prazo de emendas terminou em 28/10/2026 sem emendas."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:56:56Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2629504",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3140449",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.709, de 2018"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "52e57172d19e5372",
+ "hash_tramitacao": "38682a5a7ff7598c",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Busca ativa é quando o serviço de saúde vai atrás do paciente, em vez de esperar que ele volte. Aqui o alvo são as faltas em consultas, exames e procedimentos já marcados no SUS.",
+  "na_pratica": [
+   "Unidades do SUS podem identificar pacientes que não compareceram e contatá-los para remarcar.",
+   "O programa pode ligar os sistemas de regulação e prontuário eletrônico e medir os índices de faltas.",
+   "As ações devem priorizar pacientes com câncer, pessoas com deficiência ou doenças raras, idosos e gestantes de alto risco.",
+   "Os dados usados devem seguir a lei de proteção de dados e o sigilo das informações de saúde."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, muitas vagas se perdem porque pacientes faltam por falha de comunicação, transporte ou troca de telefone. O autor afirma que procurar esses pacientes reduz faltas, filas e atrasos no diagnóstico. Ele cita estudos da OMS e de países como Reino Unido e Canadá e diz que a proposta não cria despesa obrigatória.",
+  "depende_de": "Entra em vigor na publicação; as ações dependem de haver dinheiro disponível no orçamento dos órgãos responsáveis.",
+  "gerado_em": "2026-12-22T04:56:56Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

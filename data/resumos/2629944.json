@@ -1,0 +1,50 @@
+{
+ "id": 2629944,
+ "titulo": "Limita a cobrança mensal de coparticipação em planos de saúde a 10% da mensalidade",
+ "tldr": [
+  "A soma mensal da coparticipação ou franquia não pode passar de 10% da mensalidade, e cada procedimento fica limitado a 50% do seu valor. Internações ficam sem coparticipação.",
+  "Clientes de planos de saúde individuais, familiares e coletivos e as operadoras.",
+  "Aguarda parecer na Comissão de Defesa do Consumidor da Câmara; o prazo de emendas terminou em 01/09/2026 sem emendas."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T05:13:58Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2629944",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3141828",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.656, de 1998",
+  "Lei nº 8.078, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "ed3858f03ef3579a",
+ "hash_tramitacao": "9cfebda0ed6be3e6",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Coparticipação e franquia são valores que o cliente do plano de saúde paga a cada consulta ou exame, além da mensalidade. A ANS fiscaliza os planos.",
+  "na_pratica": [
+   "Operadoras não podem cobrar por mês mais de 10% da mensalidade em coparticipação, qualquer que seja o número de consultas ou exames.",
+   "O valor excedente pode ser cobrado em meses seguintes, sempre respeitando o teto de 10% ao mês.",
+   "Fica proibida coparticipação em internações e percentuais diferentes por doença ou procedimento.",
+   "Quem cobrar a mais devolve em dobro o valor pago em excesso, como prevê o Código do Consumidor."
+  ],
+  "hoje": "A lei exige que o contrato informe com clareza a franquia, os limites e o percentual de coparticipação, sem fixar teto nas fontes.",
+  "segundo_o_autor": "Segundo a justificação, há cobranças de coparticipação que superam várias vezes a mensalidade, sobretudo em tratamentos contínuos. Os autores afirmam que o teto mantém a coparticipação, mas impede que ela vire recusa indireta de cobertura. Eles citam caso de criança com autismo em que as cobranças passaram de cinco vezes a mensalidade.",
+  "depende_de": "Entra em vigor 60 dias após a publicação e vale para contratos já existentes; a ANS pode editar regras complementares.",
+  "gerado_em": "2026-12-22T05:13:58Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

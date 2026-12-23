@@ -1,0 +1,47 @@
+{
+ "id": 2433327,
+ "titulo": "Permite adiar a dívida com a União de estados e municípios em calamidade climática e zerar os juros",
+ "tldr": [
+  "Em calamidade por evento climático extremo reconhecida pelo Congresso, a União pode suspender parcelas da dívida dos governos atingidos e zerar os juros por até 36 meses. O valor não pago deve ir para ações de reconstrução.",
+  "Estados e municípios com dívidas com a União atingidos por calamidade climática reconhecida pelo Congresso, e o Ministério da Fazenda.",
+  "Virou a Lei Complementar 206/2024, sancionada em 16/05/2024. A Câmara aprovou o texto em 14/05/2024, e ele seguiu para o Senado."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T00:16:27Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2433327",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2423057",
+ "inteiro_teor": "completo",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/leis/lcp/Lcp206.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "4dab76f8b187fe44",
+ "hash_tramitacao": "7b14e803e54b70b9",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Estados e municípios têm contratos de dívida com a União, que refinanciou essas dívidas, e pagam parcelas com juros. A Lei de Responsabilidade Fiscal limita os empréstimos e os gastos desses governos.",
+  "na_pratica": [
+   "Os governos atingidos precisam assinar um aditivo ao contrato em até 180 dias após o fim da calamidade e suspender ações na Justiça contra a União sobre a dívida.",
+   "O governo local deve enviar ao Ministério da Fazenda, em até 60 dias do reconhecimento da calamidade, um plano de uso do dinheiro não pago, que passa por um fundo próprio.",
+   "Durante a calamidade, o governo atingido não pode criar gastos correntes nem dar isenções sem relação com a tragédia, salvo com aval do Ministério da Fazenda em até 30 dias.",
+   "Ao fim do período, as parcelas suspensas voltam ao saldo da dívida, corrigidas pelo IPCA, e são pagas no prazo que resta do contrato."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a exposição de motivos, desastres climáticos de grandes proporções paralisam a economia local e obrigam os governos atingidos a gastar muito com reconstrução. A suspensão da dívida por até 36 meses, com juros zero, permite que o dinheiro não pago vá para essas ações. O documento cita a tragédia climática no Rio Grande do Sul em abril e maio de 2024 como motivo da urgência.",
+  "depende_de": "Depende de a calamidade ser reconhecida pelo Congresso por proposta do Poder Executivo, de aditivo ao contrato e de regulamentação do Poder Executivo; vale desde a publicação.",
+  "gerado_em": "2026-12-15T00:16:27Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

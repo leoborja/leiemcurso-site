@@ -1,0 +1,47 @@
+{
+ "id": 1201900735,
+ "titulo": "Proíbe tomadas e pontos de energia em celas e áreas de presos nos presídios de Minas Gerais",
+ "tldr": [
+  "Presídios públicos ou de parceria público-privada não podem ter tomadas em celas, corredores sem vigilância e áreas de visita. Nas unidades padronizadas pelo Depen, as existentes devem ser retiradas, isoladas ou desligadas.",
+  "Presos, a administração dos presídios estaduais, o Departamento Penitenciário de Minas Gerais e empresas de presídios em parceria público-privada.",
+  "Virou a Lei nº 24.496, sancionada pelo Governador em 11/10/2023. Foi aprovada em dois turnos no Plenário na forma de um texto substitutivo."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T01:13:33Z",
+ "revisado": false,
+ "url_fonte": "https://www.almg.gov.br/projetos-de-lei/PL/735/2019",
+ "url_inteiro_teor": "https://www.almg.gov.br/atividade-parlamentar/projetos-de-lei/texto/?tipo=PL&num=735&ano=2019",
+ "inteiro_teor": "completo",
+ "texto_final": "https://www.almg.gov.br/legislacao-mineira/texto/LEI/24496/2023/",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "7a4647a51746468b",
+ "hash_tramitacao": "d51aae4ef99f48c8",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "",
+  "na_pratica": [
+   "Presídios ficam proibidos de instalar tomadas em celas, em corredores acessíveis aos presos sem vigilância constante e em pátios de visita.",
+   "Fora das celas, a autoridade responsável pode liberar pontos de energia temporários com justificativa escrita; a fiação da iluminação deve ter barreira física.",
+   "A proibição não vale em áreas de trabalho, estudo, saúde, religião e assistência jurídica, nem em colônias agrícolas, casas de albergado e Apacs.",
+   "Nas unidades padronizadas pelo Departamento Penitenciário, as tomadas nas áreas proibidas devem ser retiradas, isoladas ou desligadas em trezentos e sessenta dias."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, presos usam celulares para coordenar crimes dentro e fora dos presídios. O autor afirma que retirar tomadas acessíveis aos presos reduz o número de celulares, já que elas servem para recarregá-los. Ele espera com isso diminuir a violência sofrida pela população. O projeto original fazia a mudança dentro da lei de execução penal do Estado.",
+  "depende_de": "Vale desde a publicação; nas unidades padronizadas pelo Depen, a adequação tem trezentos e sessenta dias, prorrogável uma vez se exigir empresa especializada.",
+  "gerado_em": "2026-12-15T01:13:33Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

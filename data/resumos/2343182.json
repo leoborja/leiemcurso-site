@@ -1,0 +1,48 @@
+{
+ "id": 2343182,
+ "titulo": "Muda o cálculo que define quanto do ICMS cada município recebe",
+ "tldr": [
+  "Compras destinadas a produtores rurais deixam de ser descontadas no cálculo da cota do ICMS de cada município. Saldo negativo de empresa por formação de estoque não reduz o índice no ano e é abatido nos anos seguintes.",
+  "Municípios, sobretudo os com produção rural, estados que fazem o rateio do ICMS e produtores rurais.",
+  "Pronto para votação no Plenário da Câmara, depois de aprovado nas comissões de Finanças e Tributação, em 30/08/2023, e de Constituição e Justiça, em 27/03/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:25:10Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2343182",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2224707",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei Complementar nº 63, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "c7acba311eec2eeb",
+ "hash_tramitacao": "7e0b606b5aa16e6b",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Os estados repassam aos municípios 25% do ICMS, imposto sobre circulação de mercadorias. Pelo menos 65% dessa parte é dividida pelo valor adicionado: as vendas no município menos as compras.",
+  "na_pratica": [
+   "Estados deixam de descontar, no valor adicionado do município, as mercadorias que entram para produtores rurais.",
+   "Quando uma empresa compra mais do que vende por formar estoque, esse saldo negativo não entra no índice do município naquele ano.",
+   "O saldo negativo dessa empresa passa a ser descontado nos anos seguintes em que o resultado dela for positivo."
+  ],
+  "hoje": "O valor adicionado de cada município é o valor das mercadorias que saem mais os serviços prestados, menos o valor das mercadorias que entram, em cada ano.",
+  "segundo_o_autor": "Segundo a justificação, a Secretaria da Fazenda do Rio Grande do Sul passou a descontar a entrada de animais entregues a criadores parceiros, reduzindo o repasse a pequenos municípios. O autor afirma que considerar só a venda final da produção rural resolve isso. Ele também diz que estoques de empresas novas geram saldo negativo e quedas bruscas de arrecadação por 2 a 3 anos.",
+  "depende_de": "Entra em vigor na publicação, com efeitos a partir do ano do orçamento seguinte ao da publicação.",
+  "gerado_em": "2026-12-23T00:25:10Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "id": 2482518,
+ "titulo": "Limita o cancelamento de planos de saúde individuais pela operadora e cria multa e fundo de apoio",
+ "tldr": [
+  "A operadora só poderá cancelar plano individual ou familiar por fraude comprovada ou atraso de mais de 90 dias em 12 meses, após negociar e avisar. Cancelar fora disso gera multa e obrigação de restabelecer o plano.",
+  "Operadoras de planos de saúde e quem tem plano individual ou familiar.",
+  "Tramita junto com o PL 4138/2024. Em 15/08/2025, a Comissão de Saúde designou relator para o PL 1408/2023, ao qual o conjunto está apensado."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T14:49:15Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482518",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2850149",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.656, de 1998",
+  "Lei nº 8.078, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "ee90f29963da5cd0",
+ "hash_tramitacao": "164d472b9efac77b",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Os planos de saúde são vendidos por empresas privadas, as operadoras, pagas pelas mensalidades dos clientes. A Agência Nacional de Saúde Suplementar (ANS) regula e fiscaliza o setor.",
+  "na_pratica": [
+   "Antes de cancelar por atraso, a operadora deve comprovar que tentou negociar e avisar o cliente até o 70º dia de atraso, com prazo para pagar.",
+   "A operadora que cancelar fora das hipóteses da lei paga multa de até 10% do faturamento bruto do ano anterior e deve reativar o plano nas mesmas condições.",
+   "Planos individuais e familiares passam a ser renovados automaticamente, salvo se o cliente disser que não quer.",
+   "Cria-se um fundo gerido pela ANS para manter o atendimento enquanto durar processo sobre o cancelamento."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, planos individuais e familiares são cancelados com frequência pelas operadoras, o que interrompe o atendimento. O autor afirma que, mesmo com as regras da ANS, há brechas que permitem esses cancelamentos. Para ele, a renovação automática e regras mais claras equilibram a relação entre clientes e operadoras. Já o fundo, segundo ele, evita que o cliente fique sem atendimento durante disputas.",
+  "depende_de": "Entra em vigor na publicação; o texto cria o fundo de assistência sem indicar a fonte dos recursos.",
+  "gerado_em": "2026-12-22T14:49:15Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "id": 2489680,
+ "titulo": "Obriga a urna eletrônica a imprimir o voto e cria auditoria por sorteio de 5% das urnas",
+ "tldr": [
+  "A urna passa a imprimir cada voto, que o eleitor vê por um visor antes de cair numa caixa lacrada. Após a votação, 5% das urnas de cada município são sorteadas para contagem manual.",
+  "Eleitores, a Justiça Eleitoral, o Tribunal Superior Eleitoral e fiscais das eleições em todos os municípios.",
+  "Tramita junto com o PL 1375/2023, com prioridade, e aguarda o Plenário da Câmara; último andamento em 13/05/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T07:01:01Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2489680",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2872847",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.504, de 1997"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "425e846ec18d1394",
+ "hash_tramitacao": "3cd7104f63fa4907",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A urna eletrônica é usada nas eleições brasileiras e é gerida pela Justiça Eleitoral, com o Tribunal Superior Eleitoral à frente. A Lei das Eleições define como a votação acontece.",
+  "na_pratica": [
+   "O Tribunal Superior Eleitoral deve adaptar as urnas para imprimir o voto, sem contato manual do eleitor com o papel.",
+   "A Justiça Eleitoral sorteia 5% das urnas de cada município; os votos em papel são lidos em voz alta e comparados com o boletim de urna.",
+   "Nos municípios onde a auditoria achar diferença, a votação eletrônica é anulada e o resultado sai só da contagem manual dos votos em papel.",
+   "As auditorias contam com fiscais e podem ter Ministério Público, OAB e sociedade civil, com ata aberta ao público."
+  ],
+  "hoje": "A lei já teve um artigo sobre impressão do voto, mas ele foi declarado inconstitucional pelo Supremo; o projeto o revoga.",
+  "segundo_o_autor": "Segundo a justificação, o sistema atual é só eletrônico e não permite recontagem manual, o que pode gerar dúvidas sobre falhas ou ataques. O autor afirma que o voto impresso, conferido pelo eleitor e auditado por sorteio, permite verificar o resultado sem quebrar o sigilo. Ele diz que a medida aperfeiçoa o sistema e que as despesas ficam com o orçamento da União.",
+  "depende_de": "A Justiça Eleitoral tem dois anos para se adaptar; as despesas saem do orçamento da União.",
+  "gerado_em": "2026-12-22T07:01:01Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

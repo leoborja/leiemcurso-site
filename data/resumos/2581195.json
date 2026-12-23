@@ -1,0 +1,49 @@
+{
+ "id": 2581195,
+ "titulo": "Permite deduzir do imposto de renda as doações voluntárias de sangue",
+ "tldr": [
+  "Quem doar sangue no SUS ou em entidade conveniada poderia abater até 2% do imposto de renda devido, contando até duas doações por ano.",
+  "Contribuintes do imposto de renda que doam sangue e a Receita Federal.",
+  "Aguarda designação de relator na Comissão de Saúde da Câmara, onde chegou em 03/12/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T14:30:05Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2581195",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3038937",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.250, de 1995",
+  "Lei nº 7.713, de 1988"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "5360a1bb031eb063",
+ "hash_tramitacao": "03d6c2e7289c157f",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O imposto de renda da pessoa física é calculado sobre os rendimentos do ano, e a lei permite abater alguns gastos, como saúde e educação, antes do cálculo.",
+  "na_pratica": [
+   "Doadores de sangue em unidades do SUS ou entidades privadas conveniadas passam a poder abater a doação do imposto de renda.",
+   "O abatimento vale para até duas doações por ano e fica limitado a 2% do imposto devido.",
+   "O valor desse abatimento passa a ser tratado como rendimento isento de imposto de renda."
+  ],
+  "hoje": "A lei permite abater do imposto de renda gastos com médicos, hospitais, exames, educação e dependentes, mas a lista não inclui doação de sangue.",
+  "segundo_o_autor": "Segundo a justificação, o país enfrenta falta de sangue nos estoques, pior no inverno e em feriados. O autor afirma que o abatimento é estímulo e reconhecimento, não pagamento ao doador. Ele diz que os limites mantêm o custo baixo e que mais doações reduzem gastos com cirurgias adiadas.",
+  "depende_de": "A Receita Federal deve regulamentar como comprovar a doação.",
+  "gerado_em": "2026-12-22T14:30:05Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

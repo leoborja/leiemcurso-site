@@ -1,0 +1,49 @@
+{
+ "id": 2609806,
+ "titulo": "Torna automática a validação do Cadastro Ambiental Rural de pequenos imóveis sem desmatamento",
+ "tldr": [
+  "O cadastro ambiental de imóveis de até 4 módulos fiscais, com áreas ocupadas até 22/07/2008, sem sinal de desmatamento até 31/12/2025, sem sobreposição e sem embargo passa a ser validado automaticamente por sistemas eletrônicos.",
+  "Proprietários e posseiros de imóveis rurais pequenos e os órgãos ambientais que analisam o cadastro.",
+  "Aguarda parecer na Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural da Câmara. O prazo de emendas terminou em 08/07/2026 sem emendas."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T06:11:52Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2609806",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3099543",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 12.651, de 2012"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "bc0fe456c02922c7",
+ "hash_tramitacao": "76bf7753f4da2091",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Cadastro Ambiental Rural (CAR) é o registro eletrônico obrigatório dos imóveis rurais previsto no Código Florestal, com informações ambientais declaradas pelo próprio dono e analisadas por órgãos ambientais.",
+  "na_pratica": [
+   "Imóveis de até 4 módulos fiscais, com áreas ocupadas até 22/07/2008, sem sinal de desmatamento até 31/12/2025, sem sobreposição e sem embargo têm o cadastro validado automaticamente.",
+   "A checagem usa bases oficiais, imagens de satélite, georreferenciamento e inteligência artificial.",
+   "Órgãos ambientais devem fazer auditorias e vistorias e podem suspender ou cancelar cadastros com falhas, com direito de defesa.",
+   "O proprietário avisado de inconsistências terá prazo para corrigir, definido em regulamento."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a análise dos cadastros pelos estados é lenta e deixa produtores sem segurança jurídica e com dificuldade de acesso a crédito. O autor cita que em 2024 \"97% dos mais de 7,5 milhões de cadastros não haviam sido analisados\". Ele afirma que a validação automática com critérios objetivos agiliza o processo e cita experiências estaduais.",
+  "depende_de": "Entra em vigor na publicação, mas a validação automática e o prazo para corrigir falhas dependem de regulamento.",
+  "gerado_em": "2026-12-22T06:11:52Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

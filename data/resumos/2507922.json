@@ -1,0 +1,49 @@
+{
+ "id": 2507922,
+ "titulo": "Permite pagar o vale-alimentação do PAT por PIX direto ao trabalhador",
+ "tldr": [
+  "Empresas no programa de alimentação do trabalhador poderão pagar o benefício por PIX, além de cartões, com uso limitado a comércio de alimentos e prova dos gastos em 30 dias.",
+  "Trabalhadores que recebem vale-alimentação ou refeição e empresas inscritas no Programa de Alimentação do Trabalhador (PAT).",
+  "Pronta para votação na Comissão de Trabalho da Câmara, com parecer do relator pela rejeição. Foi retirada de pauta em 01/07/2026 a pedido de uma deputada."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T06:31:16Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2507922",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2904301",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 6.321, de 1976"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "3e29f85bb3e9dc7a",
+ "hash_tramitacao": "81b4b6f745421a83",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O PAT é um programa federal em que empresas oferecem alimentação aos empregados e, em troca, descontam essas despesas do Imposto de Renda. Os programas precisam ser aprovados pelo Ministério do Trabalho.",
+  "na_pratica": [
+   "Trabalhadores podem receber o benefício por PIX em conta ou carteira digital em seu nome, com a transação marcada como \"Vale-Alimentação PAT\".",
+   "O trabalhador deve comprovar gastos em comércio de alimentos com nota fiscal ou extrato; sem prova em 30 dias, o benefício é suspenso.",
+   "Empresas que usarem PIX devem guardar registros por 5 anos e ligar seus sistemas à plataforma do Ministério do Trabalho.",
+   "O saldo não usado passa para o mês seguinte, e é proibido sacar em dinheiro; o desconto no imposto vale também para o PIX."
+  ],
+  "hoje": "A empresa pode descontar do Imposto de Renda o dobro do que gasta no programa, com limites, e o dinheiro só pode pagar refeições e compra de alimentos.",
+  "segundo_o_autor": "Segundo a justificação, as empresas pagam tarifas a intermediários que operam os cartões. O autor cita que essas tarifas \"podem chegar a 4% do valor total repassado\". Segundo ele, o PIX elimina esse custo, ajuda pequenas empresas a oferecer o benefício e deixa o trabalhador usá-lo em qualquer comércio de alimentos, com controle por notas e extratos.",
+  "depende_de": "Entra em vigor 180 dias após a publicação; o Poder Executivo deve regulamentar o funcionamento em 120 dias.",
+  "gerado_em": "2026-12-22T06:31:16Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

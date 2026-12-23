@@ -1,0 +1,47 @@
+{
+ "id": 2270002,
+ "titulo": "Obriga o uso de criptografia no envio eletrônico de petições e outros atos à Justiça",
+ "tldr": [
+  "Quem envia petições, recursos e outros atos à Justiça pela internet passa a ter de usar criptografia, além da assinatura eletrônica e do cadastro prévio no tribunal.",
+  "Advogados e demais pessoas que enviam documentos por meio eletrônico aos tribunais, e os órgãos do Poder Judiciário.",
+  "Aguarda parecer na Comissão de Comunicação da Câmara. O prazo para emendas terminou em 19/04/2023 sem nenhuma emenda."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T16:08:49Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2270002",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1962831",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 11.419, de 2006"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "7c6273e4a06b1bc2",
+ "hash_tramitacao": "24778245490fcbb1",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O processo eletrônico permite enviar petições e recursos à Justiça pela internet. A lei aceita como assinatura eletrônica o certificado digital ou o cadastro do usuário no tribunal.",
+  "na_pratica": [
+   "Quem envia petições, recursos e outros atos processuais por meio eletrônico passa a ter de usar criptografia.",
+   "A exigência se soma às regras atuais de assinatura eletrônica e cadastro prévio no Poder Judiciário."
+  ],
+  "hoje": "Hoje a lei exige assinatura eletrônica e cadastro prévio no Poder Judiciário para enviar petições pela internet, sem mencionar criptografia.",
+  "segundo_o_autor": "Segundo a justificação, o uso da petição eletrônica sem certificação digital não garante a integridade dos dados e permite interceptação e alteração do conteúdo. O autor afirma que a criptografia impede essas fraudes. Ele cita a ação de hackers em várias áreas e diz que outras instituições já usam recursos contra invasões.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T16:08:49Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

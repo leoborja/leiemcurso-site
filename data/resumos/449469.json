@@ -1,0 +1,47 @@
+{
+ "id": 449469,
+ "titulo": "Define o IGP-M como índice para corrigir salários usados no cálculo de benefícios do INSS",
+ "tldr": [
+  "Os valores sobre os quais o trabalhador contribuiu ao INSS passam a ser corrigidos pelo IGP-M, índice de preços da Fundação Getúlio Vargas, no cálculo de aposentadorias e outros benefícios mensais.",
+  "Segurados do INSS que pedem aposentadoria ou outros benefícios mensais, e o próprio INSS.",
+  "Rejeitado na Comissão de Previdência e Assistência Social em 17/05/2023; aguarda relator na Comissão de Finanças e Tributação desde 23/05/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:57:34Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=449469",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=689516",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "9a4049535195e8df",
+ "hash_tramitacao": "60fe413a16e936d5",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Constituição manda corrigir, na forma da lei, os salários de contribuição, que são os valores sobre os quais o trabalhador pagou o INSS e que servem de base para calcular os benefícios.",
+  "na_pratica": [
+   "O INSS passa a ter de usar o IGP-M para atualizar os salários de contribuição no cálculo de benefícios mensais do regime geral.",
+   "A regra vale para qualquer benefício mensal contínuo do regime geral, como aposentadorias, e não só para um tipo específico."
+  ],
+  "hoje": "A Constituição diz que os salários de contribuição serão atualizados na forma da lei, sem fixar o índice.",
+  "segundo_o_autor": "Segundo a justificação, é preciso regulamentar a regra constitucional com um índice que abranja toda a população, sem distinção de renda. O autor afirma que o IGP-M mede preços de bens de consumo e de produção, como alimentação, aluguel e transporte. Ele o compara ao IGP-DI e diz que o IGP-M é mais conhecido.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-22T15:57:34Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

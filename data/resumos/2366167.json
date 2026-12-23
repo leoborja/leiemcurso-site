@@ -1,0 +1,47 @@
+{
+ "id": 2366167,
+ "titulo": "Obriga correção monetária do saldo dos honorários de perito e permite cobrança extra por novas perguntas",
+ "tldr": [
+  "A parte dos honorários do perito paga no fim do trabalho passa a ser corrigida pela inflação. O perito pode cobrar mais quando as partes fazem perguntas adicionais.",
+  "Peritos judiciais e partes de processos civis que pagam perícias.",
+  "Aguarda designação de relator na Comissão de Constituição e Justiça e de Cidadania da Câmara desde 05/07/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:53:53Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2366167",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2280662",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.105, de 2015"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "a1459f45f3879cbd",
+ "hash_tramitacao": "e0fda712cd7a73b9",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Em processos civis, o juiz pode nomear um perito, especialista que faz um laudo técnico. O juiz fixa os honorários dele, e as partes podem enviar perguntas, chamadas quesitos.",
+  "na_pratica": [
+   "O saldo dos honorários pago ao final da perícia passa a ter correção monetária desde a data em que o valor foi fixado até o pagamento.",
+   "O perito pode cobrar novos honorários por quesitos apresentados durante a perícia, conforme a quantidade e a complexidade deles."
+  ],
+  "hoje": "O juiz pode autorizar o pagamento de até cinquenta por cento dos honorários no início, e o restante é pago ao final, após o laudo, sem previsão de correção desse saldo.",
+  "segundo_o_autor": "Segundo a justificação, a perícia pode durar mais que o prazo previsto, e o saldo dos honorários perde valor com a inflação. O autor afirma que a lei corrige valores depositados em juízo, mas não fala do saldo não depositado. Segundo ele, perguntas extras aumentam o trabalho do perito, o que justifica pagamento adicional.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T15:53:53Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

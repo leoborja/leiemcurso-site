@@ -1,0 +1,50 @@
+{
+ "id": 2361457,
+ "titulo": "Cria programas permanentes no INSS para revisar benefícios concedidos ou negados com sinais de erro",
+ "tldr": [
+  "O INSS passa a revisar de forma contínua benefícios pagos com indícios de irregularidade e pedidos negados que podem ter sido recusados por engano, e deve publicar seus dados em formato aberto.",
+  "INSS, segurados e dependentes da Previdência, órgãos de controle e entidades que poderão pedir revisões.",
+  "Aguarda parecer na Comissão de Previdência, Assistência Social, Infância, Adolescência e Família da Câmara; o prazo de emendas terminou em 09/08/2023 sem emendas."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:53:53Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2361457",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2270684",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 13.709, de 2018",
+  "Lei nº 12.527, de 2011"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "7f94c8f166a20118",
+ "hash_tramitacao": "7232b52fc217799e",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O INSS é o órgão federal que concede e paga aposentadorias, pensões e auxílios. Segundo a justificação, um programa temporário de revisão de benefícios irregulares, criado em 2019, não está mais em vigor.",
+  "na_pratica": [
+   "O INSS deve analisar benefícios com sinais de acúmulo indevido, pagamento indevido, suspeita de morte do beneficiário ou valor acima do teto.",
+   "O INSS deve rever pedidos negados que podem ter sido recusados indevidamente; pedidos não analisados no prazo legal contam como casos a revisar.",
+   "Tribunal de Contas da União, Controladoria-Geral da União, Ministério Público e Polícia Federal podem pedir essas revisões.",
+   "O INSS deve publicar na internet, em até sessenta dias, um plano para abrir suas bases de dados ao público, protegidos os dados pessoais."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o programa de revisão criado em 2019 era temporário e não olhava pedidos negados por engano, que levam segurados à Justiça e geram custos extras. O autor propõe programas permanentes, com uso de tecnologia e parcerias com outros órgãos. Ele cita fiscalização do TCU segundo a qual a análise judicial de benefícios custou R$ 3.734,00 em média em 2016, mais de quatro vezes o custo da via administrativa.",
+  "depende_de": "Depende de regulamento e de ato do presidente do INSS com metas e critérios; o plano de dados abertos tem prazo de sessenta dias. Entra em vigor na publicação.",
+  "gerado_em": "2026-12-22T15:53:53Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

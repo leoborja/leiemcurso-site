@@ -1,0 +1,45 @@
+{
+ "id": 2641030,
+ "titulo": "Cria sistema para rastrear o dinheiro do Fundeb desde o repasse até o gasto final nas escolas",
+ "tldr": [
+  "Cada repasse do Fundeb passa a ter um código único que acompanha o dinheiro até o gasto. Uma plataforma pública mostra valor, data, destino, objeto financiado e prestação de contas, e o FNDE publica relatório anual.",
+  "União, estados, Distrito Federal e municípios que recebem o Fundeb, o FNDE, conselhos de controle social do fundo e tribunais de contas.",
+  "Aguarda designação de relator na Comissão de Educação da Câmara, que o recebeu em 16/11/2026. Depois vai às comissões de Finanças e Tributação e de Constituição e Justiça."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:39:08Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2641030",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3164798",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "a963ec624427680e",
+ "hash_tramitacao": "2cb02e9711356fbf",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Fundeb é o fundo que financia a educação básica pública, com dinheiro de estados, Distrito Federal e municípios e complemento da União. O FNDE, órgão federal da educação, é quem manteria o novo sistema de rastreamento.",
+  "na_pratica": [
+   "Cada repasse do Fundeb passa a receber um identificador nacional que, quando tecnicamente possível, o liga à escola, ao contrato, à obra, ao bem comprado e ao pagamento.",
+   "O FNDE deve manter uma plataforma pública com origem, valor, data, destino, estágio de execução e prestação de contas, em linguagem simples e formato aberto.",
+   "Os sistemas de União, estados e municípios devem ser integrados, e os dados servem aos conselhos do Fundeb, tribunais de contas e auditorias.",
+   "O FNDE deve publicar todo ano um relatório nacional sobre a aplicação do dinheiro, com análise por região."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, as informações sobre o uso do Fundeb estão espalhadas em sistemas diferentes, o que dificulta seguir o dinheiro até o fim. O autor afirma que um código único por repasse permite reconstruir todo o caminho do recurso, como já ocorre em setores como o farmacêutico. Ele cita que o fundo deve movimentar cerca de R$ 370 bilhões em 2026 e diz que o texto não muda os critérios de divisão do dinheiro.",
+  "depende_de": "Entra em vigor cento e oitenta dias após a publicação; o Poder Executivo tem o mesmo prazo para regulamentar o identificador e os padrões de integração e segurança.",
+  "gerado_em": "2026-12-23T00:39:08Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

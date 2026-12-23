@@ -1,0 +1,49 @@
+{
+ "id": 2526539,
+ "titulo": "Cria exigências para legendas políticas e entidades de classe levarem ações ao STF contra leis",
+ "tldr": [
+  "Legendas políticas precisam ter ao menos 20 parlamentares para questionar leis no STF. Entidades de classe devem atuar em pelo menos 9 estados e provar ligação direta do tema com suas finalidades.",
+  "Legendas políticas com representação no Congresso, confederações sindicais, entidades de classe nacionais e a OAB.",
+  "Tramita junto com outro projeto (apensado) e foi recebido pela Comissão de Constituição e Justiça da Câmara em 09/10/2025. Em 26/08/2025 foi apresentado pedido de urgência."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T07:28:09Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2526539",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2937558",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.868, de 1999"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "d78a2231697fdf85",
+ "hash_tramitacao": "8bd512bebc9f93b1",
+ "tentativa": 4,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "As ações diretas são processos em que o Supremo Tribunal Federal decide se uma lei está de acordo com a Constituição. A lei define quem pode apresentá-las, como o Presidente da República, governadores e entidades nacionais.",
+  "na_pratica": [
+   "Legendas políticas só podem propor essas ações se tiverem, na data do pedido, bancada de no mínimo 20 deputados federais e senadores somados.",
+   "Entidades de classe precisam ter associados em ao menos 9 estados e representar a categoria inteira, não só parte dela.",
+   "Entidades e confederações devem provar aprovação de seu órgão máximo e informar, com laudos e pareceres, seu interesse econômico privado, se houver.",
+   "OAB, legendas políticas e entidades nacionais passam a poder propor também a ação que pede ao STF confirmar que uma lei é constitucional."
+  ],
+  "hoje": "Basta à legenda ter representação no Congresso para propor ação direta, sem número mínimo. A ação que pede para confirmar uma lei só pode ser proposta pelo Presidente, Mesas da Câmara e do Senado e Procurador-Geral.",
+  "segundo_o_autor": "Segundo a justificação, o STF criou ao longo dos anos critérios para limitar quem pode propor essas ações, mas eles não estão na lei. O autor afirma que o projeto transforma esses critérios em regra escrita e dá mais segurança jurídica. Ele argumenta que legendas com bancadas pequenas não têm representatividade nacional que justifique acesso direto ao STF.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T07:28:09Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

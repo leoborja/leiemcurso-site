@@ -1,0 +1,45 @@
+{
+ "id": 2334803,
+ "titulo": "Define regras para o uso de reconhecimento facial por órgãos públicos e empresas",
+ "tldr": [
+  "Dados de rostos captados por reconhecimento facial não poderão ser repassados a terceiros, salvo ao poder público em casos de segurança e investigação criminal. Quem usar a tecnologia terá de publicar relatório anual.",
+  "Órgãos públicos e empresas que usam reconhecimento facial e as pessoas identificadas por essa tecnologia.",
+  "Aguarda parecer na Comissão de Administração e Serviço Público da Câmara. Um parecer pela aprovação, com texto alternativo, foi apresentado em 06/11/2025; o relator foi designado de novo em 16/03/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T01:04:11Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2334803",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2205672",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "88867eba32198c57",
+ "hash_tramitacao": "750b0cf6d7fa5f81",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Reconhecimento facial é a tecnologia que identifica uma pessoa pela imagem do rosto. Esses dados são biométricos e seu uso já segue a LGPD, a Lei Geral de Proteção de Dados, fiscalizada pela autoridade nacional de proteção de dados.",
+  "na_pratica": [
+   "Quem coleta dados de reconhecimento facial fica proibido de repassá-los a terceiros, exceto ao poder público para segurança pública, defesa nacional e investigação de crimes.",
+   "Termos de consentimento que autorizem o repasse desses dados a terceiros passam a ser nulos.",
+   "Antes de usar o rosto para identificar pessoas, a instituição deve fazer relatório de impacto à privacidade que mostre por que não pode usar outro meio.",
+   "Serviços públicos devem oferecer na hora outra forma de identificação quando o rosto não for reconhecido, e quem usa a tecnologia publica relatório anual na internet com reclamações e processos."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o reconhecimento facial se espalhou em empresas e órgãos públicos e pode levar a erros de identificação, venda e vazamento de dados e fraudes. O autor afirma que a LGPD não impede que o pedido de consentimento inclua a venda dos dados, e o texto proíbe esse repasse e exige meio alternativo de identificação no setor público. Ele cita pesquisa do MIT Media Lab segundo a qual o erro na identificação de mulheres negras pode subir a 35%.",
+  "depende_de": "Entra em vigor 90 dias após a publicação.",
+  "gerado_em": "2026-12-23T01:04:11Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

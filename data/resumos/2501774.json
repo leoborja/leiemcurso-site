@@ -1,0 +1,45 @@
+{
+ "id": 2501774,
+ "titulo": "Proíbe ligações automáticas em massa e mensagens não pedidas a consumidores, com multa por chamada",
+ "tldr": [
+  "Ficam proibidas as ligações feitas por robôs e o envio repetido e não pedido de SMS ou ligações automatizadas com fins publicitários, comerciais ou fraudulentos. Há exceções para alertas públicos, bancos e segurança.",
+  "Empresas de telemarketing e cobrança, operadoras de telefonia, bancos, empresas de segurança e consumidores que recebem essas chamadas.",
+  "Aprovado nas Comissões de Comunicação (24/09/2025) e de Defesa do Consumidor (15/04/2026), com texto substituto. Aguarda relator na Comissão de Constituição e Justiça desde 16/04/2026, com dois projetos apensados."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:59:23Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2501774",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2894114",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "1887c1bdd8ec0a64",
+ "hash_tramitacao": "f4e07c30c4b64bec",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Robocalls são ligações disparadas por computador, sem uma pessoa do outro lado, para vender, cobrar, fazer pesquisa ou confirmar cadastro. A Anatel, agência federal que regula a telefonia, é quem o texto põe para fiscalizar.",
+  "na_pratica": [
+   "Empresas que fizerem robocall ou spam telefônico pagam multa de até R$ 5.000,00 por chamada ou mensagem.",
+   "Empresas reincidentes podem ter o telemarketing suspenso por até 180 dias e, se insistirem, perder a autorização para serviços de telecomunicações.",
+   "Bancos (para confirmar transações) e empresas de segurança (com contrato) podem usar chamadas automáticas, mas o consumidor pode cancelar a permissão sem custo.",
+   "Operadoras e empresas que fazem chamadas automáticas devem usar tecnologia que comprove o número de origem e a identidade de quem liga."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, ligações de números desconhecidos que caem ao atender e SMS falsos invadem a privacidade e expõem as pessoas a golpes. O autor cita que os brasileiros recebem cerca de 10 bilhões de ligações automatizadas por mês. Segundo ele, a proibição com multas e a responsabilização das empresas sem precisar provar culpa enfrenta o problema.",
+  "depende_de": "O Poder Executivo deve regulamentar a lei em 30 dias; a autenticação de chamadas segue regras da Anatel. A lei vale a partir da publicação.",
+  "gerado_em": "2026-12-22T04:59:23Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

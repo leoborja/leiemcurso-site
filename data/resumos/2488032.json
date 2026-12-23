@@ -1,0 +1,49 @@
+{
+ "id": 2488032,
+ "titulo": "Suspende processo penal automaticamente se o réu não for achado e manda prender preventivamente quem fugir",
+ "tldr": [
+  "Se o réu não for localizado, o processo e a contagem do prazo de prescrição param sem precisar de decisão do juiz. A fuga do acusado leva à prisão preventiva imediata.",
+  "Réus em processos criminais, Ministério Público, autores de queixas-crime e juízes criminais.",
+  "Tramita junto com o PL 1135/2025 na Comissão de Constituição e Justiça e de Cidadania da Câmara, onde chegou em 15/05/2025. Depende de votação no Plenário."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T07:01:01Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2488032",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2869852",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Decreto-Lei nº 3.689, de 1941"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "6f1ac005d65c5770",
+ "hash_tramitacao": "0f446e6ff6fdfcd4",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A prescrição é o prazo que o Estado tem para punir um crime; se ele passa, a punição deixa de ser possível. O Código de Processo Penal define como correm os processos criminais.",
+  "na_pratica": [
+   "Réus que não puderem ser citados pessoalmente nem localizados terão processo e prescrição suspensos de forma automática até aparecerem.",
+   "A suspensão automática não vale para crimes em que a lei permite julgar o réu ausente.",
+   "Ministério Público ou o autor da queixa devem provar nos autos os esforços para achar o réu, ou a suspensão é anulada.",
+   "O acusado que fugir após ser citado perde o direito de responder em liberdade e tem prisão preventiva decretada de imediato."
+  ],
+  "hoje": "Pela lei, o processo e a prescrição ficam suspensos quando o réu citado por edital não aparece nem tem advogado, e o juiz pode decretar prisão preventiva se houver motivo concreto.",
+  "segundo_o_autor": "Segundo a justificação, exigir decisão do juiz para suspender o processo gera demora, dúvidas e demandas repetitivas. A suspensão automática, com prova das buscas pelo réu, daria mais previsibilidade. O autor afirma que a fuga mostra falta de colaboração com a Justiça e cita decisão do Superior Tribunal de Justiça que admite medidas mais duras nesse caso.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T07:01:01Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

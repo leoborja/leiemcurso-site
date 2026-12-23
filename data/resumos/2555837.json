@@ -1,0 +1,49 @@
+{
+ "id": 2555837,
+ "titulo": "Cria prontuário eletrônico nacional único, ligado ao CPF, para o SUS e a rede privada",
+ "tldr": [
+  "Cada pessoa passa a ter um registro digital único de saúde, com consultas, exames, internações, vacinas e remédios, acessível em todo o país, no SUS e em planos e clínicas particulares.",
+  "Toda a população, unidades do SUS, planos de saúde, clínicas e hospitais privados, além de profissionais de saúde.",
+  "Tramita junto com outro projeto na Comissão de Ciência, Tecnologia e Inovação da Câmara. Em 08/06/2026, outro projeto foi anexado."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T07:14:15Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2555837",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2990778",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.709"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "da19062701379221",
+ "hash_tramitacao": "6e3650a701dec931",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O prontuário é o registro do histórico de saúde do paciente. O texto o coloca sob coordenação do Ministério da Saúde, com a ANS, que regula os planos de saúde, e paga com dinheiro federal do Fundo Nacional de Saúde.",
+  "na_pratica": [
+   "Unidades do SUS e da rede privada devem trocar dados pelo prontuário, com registro de quem acessa cada informação.",
+   "Pacientes passam a poder ver e compartilhar seus dados, inclusive por aplicativo.",
+   "Fica proibido usar os dados para fins comerciais, discriminatórios ou não autorizados, seguindo a lei de proteção de dados.",
+   "O sistema deve usar blockchain para proteger e rastrear acessos, e inteligência artificial para apoiar diagnósticos e a vigilância de doenças."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a falta de integração entre os serviços faz pacientes repetirem exames. O autor cita estudos da Organização Pan-Americana da Saúde com desperdício entre 20% e 30% dos gastos em saúde. Para ele, o prontuário único daria acesso rápido ao histórico em emergências e ajudaria a detectar surtos cedo.",
+  "depende_de": "Entra em vigor 180 dias após publicada; o Executivo regulamenta em 90 dias; o dinheiro vem do Fundo Nacional de Saúde, podendo incluir emendas e parcerias.",
+  "gerado_em": "2026-12-22T07:14:15Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

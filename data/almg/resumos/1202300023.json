@@ -1,0 +1,45 @@
+{
+ "id": 1202300023,
+ "titulo": "Muda o cálculo do IPVA de 2023 para certos veículos e limita aumentos bruscos de tributos",
+ "tldr": [
+  "Para certos veículos previstos na lei do IPVA, o imposto de 2023 seria calculado pela tabela de 2021, ou pela de 2023 se der menos. Aumentos de 10% ou mais em tributos estaduais teriam de ser escalonados.",
+  "Donos de certos veículos em Minas Gerais, contribuintes de tributos estaduais e a Secretaria de Estado da Fazenda.",
+  "Apresentado em 16/02/2023 e anexado ao PL 3979/2022, com o qual tramita em conjunto; não há andamento posterior."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T06:09:52Z",
+ "revisado": false,
+ "url_fonte": "https://www.almg.gov.br/projetos-de-lei/PL/23/2023",
+ "url_inteiro_teor": "https://www.almg.gov.br/atividade-parlamentar/projetos-de-lei/texto/?tipo=PL&num=23&ano=2023",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "e49edadd499f4195",
+ "hash_tramitacao": "a9b17a01bdae27b2",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O IPVA é o imposto estadual pago todo ano por donos de veículos, calculado sobre o valor do veículo numa tabela da Secretaria de Estado da Fazenda.",
+  "na_pratica": [
+   "Para certos veículos previstos na lei do IPVA, a Secretaria da Fazenda deve usar a tabela de 2021 no IPVA de 2023, salvo se a de 2023 der valor menor.",
+   "Veículos fora da tabela têm o imposto calculado pelo valor da nota de compra ou da importação, também com o menor valor.",
+   "Aumentos de 10% ou mais em qualquer tributo estadual devem ser repassados em pelo menos três etapas.",
+   "Nesses casos, o contribuinte ganha parcelamento em ao menos 3 vezes, pelo menos 1 mês a mais de prazo e desconto à vista."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, em 2023 o Estado aplicou de uma vez o aumento da base de cálculo do IPVA que vinha sendo segurado. O autor cita aumentos de cerca de 50%, com mais peso para donos de carros usados. Ele propõe repetir a regra de uma lei de 2021 que manteve a base de cálculo e criar limites para aumentos bruscos de qualquer tributo.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-22T06:09:52Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

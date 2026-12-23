@@ -1,0 +1,51 @@
+{
+ "id": 2470873,
+ "titulo": "Obriga pais a monitorar o acesso de crianças à internet e cria regras de proteção para plataformas",
+ "tldr": [
+  "Pais passam a ter de supervisionar o uso da internet pelos filhos, provedores de aplicação devem criar canais de denúncia e empresas devem tratar dados como de criança até confirmar a idade do usuário.",
+  "Pais e responsáveis, crianças e adolescentes, aplicativos e redes sociais e empresas que coletam dados pessoais.",
+  "A Comissão de Comunicação aprovou em 06/11/2025 parecer pela rejeição. Tramita com dois projetos apensados e aguarda parecer na Comissão de Previdência, Assistência Social, Infância, Adolescência e Família."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T05:24:25Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2470873",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2824497",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.069, de 1990",
+  "Lei nº 12.965, de 2014",
+  "Lei nº 13.709, de 2018"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "32f2a19e9b8ed188",
+ "hash_tramitacao": "efdc25d9ab4195a6",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O texto mexe em três leis: o Estatuto da Criança e do Adolescente, o Marco Civil da Internet, que fixa direitos e deveres no uso da rede, e a Lei Geral de Proteção de Dados (LGPD), que regula o uso de dados pessoais.",
+  "na_pratica": [
+   "Pais ou responsáveis passam a ter de monitorar todo acesso de criança ou adolescente à internet, pessoalmente ou com programas de controle parental.",
+   "Plataformas com conteúdo de usuários devem perguntar a quem posta se o conteúdo é direcionado a crianças e adolescentes.",
+   "Provedores de aplicação devem criar canais de denúncia contra conteúdos que violem direitos de crianças e rotinas para tratar casos de exploração sexual, assédio e incentivo ao suicídio.",
+   "Empresas que coletam dados devem tratá-los como de criança até confirmar a idade do usuário; os pais exercem os direitos do filho sobre esses dados."
+  ],
+  "hoje": "A LGPD já exige consentimento de ao menos um dos pais para tratar dados de crianças, e o Marco Civil não inclui a proteção de crianças entre seus fundamentos.",
+  "segundo_o_autor": "Segundo a justificação, crianças ficam expostas na internet a riscos que não seriam aceitos no mundo físico, e muitas empresas presumem que tratam com adultos. O autor se inspira em uma lei dos Estados Unidos, a COPPA, que prevê ambientes certificados para crianças. Ele afirma que reconhecimento público e incentivos do Estado estimulam as plataformas a criar esses ambientes.",
+  "depende_de": "As regras para os pais valem na publicação; as das plataformas e dos dados, 180 dias depois. Os ambientes certificados dependem de regulamentação.",
+  "gerado_em": "2026-12-22T05:24:25Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

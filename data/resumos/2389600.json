@@ -1,0 +1,50 @@
+{
+ "id": 2389600,
+ "titulo": "Permite que delegado peça direto ao banco o bloqueio de dinheiro de crime e muda regras do estelionato",
+ "tldr": [
+  "O delegado poderá pedir ao banco o bloqueio provisório de valores desviados, a ser confirmado por juiz. A fraude eletrônica passa a valer para qualquer golpe por meio digital ou telefone.",
+  "Vítimas de golpes, delegados, juízes, bancos e contas de pagamento, Banco Central e acusados de estelionato.",
+  "Tramita junto com o PL 4143/2023 na Comissão de Constituição e Justiça e de Cidadania. Último andamento em 14/04/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T07:21:37Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2389600",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2331584",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 12.830, de 2013",
+  "Decreto-Lei nº 2.848, de 1940"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "b8fb45e743ba0d12",
+ "hash_tramitacao": "f048f1f725d271e1",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Estelionato é o crime de obter vantagem enganando alguém, punido com 1 a 5 anos de prisão. A fraude eletrônica, versão do crime com pena de 4 a 8 anos, cobre golpes por redes sociais, telefone ou e-mail.",
+  "na_pratica": [
+   "Delegados podem requisitar ao banco o bloqueio dos valores de crimes com pena máxima de 4 anos ou mais, após o registro do fato.",
+   "Se o dinheiro foi passado a outras contas, o banco deve estender o bloqueio até o valor transferido e avisar o delegado.",
+   "O delegado tem 10 dias úteis para pedir ao juiz que confirme a medida; senão, os valores são desbloqueados automaticamente.",
+   "Estelionatos com agravantes ou contra maiores de 60 anos, crianças e órgãos públicos passam a ser processados sem precisar da representação da vítima."
+  ],
+  "hoje": "A pena de 4 a 8 anos da fraude eletrônica vale quando o golpe usa informações dadas pela vítima ou por terceiro enganado por redes sociais, telefone ou e-mail.",
+  "segundo_o_autor": "Segundo a justificação, há uma onda de golpes no país, agravada pelo Pix. O autor diz que o bloqueio pelo delegado preserva o dinheiro até a decisão do juiz, como já ocorre com veículos e celulares roubados. Ele cita que o estelionato teve crescimento de 326,3% desde 2018 e afirma que há dificuldade em aplicar a redação atual da fraude eletrônica a golpes feitos com dados obtidos em bancos de dados.",
+  "depende_de": "Entra em vigor na publicação; o Banco Central fica autorizado, mas não obrigado, a criar uma ferramenta própria de rastreio e bloqueio.",
+  "gerado_em": "2026-12-22T07:21:37Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

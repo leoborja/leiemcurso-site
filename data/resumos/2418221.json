@@ -1,0 +1,47 @@
+{
+ "id": 2418221,
+ "titulo": "Exige consentimento do médico e do paciente para uso de dados de receitas, laudos e pedidos médicos",
+ "tldr": [
+  "Ninguém poderá tratar os dados de receitas, laudos e outros documentos emitidos por médicos sem a autorização do médico e do paciente.",
+  "Médicos, pacientes, farmácias e empresas que coletam ou comercializam dados de saúde.",
+  "Aguarda parecer da relatoria na Comissão de Saúde da Câmara. O prazo para emendas terminou em 16/04/2024 sem nenhuma emenda apresentada."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:29:32Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2418221",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2387909",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.709, de 2018"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "5ee2442fec3f7fc8",
+ "hash_tramitacao": "68027d3894567138",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A LGPD, Lei Geral de Proteção de Dados, define como empresas e governos podem usar dados pessoais. Ela considera os dados de saúde \"sensíveis\" e impõe regras mais rígidas para eles.",
+  "na_pratica": [
+   "Ninguém poderá usar dados de receitas, laudos e pedidos médicos sem o consentimento do médico e do paciente.",
+   "A exceção que hoje permite compartilhar dados de saúde em serviços de saúde e assistência farmacêutica passa a ter de respeitar essa nova exigência para os documentos médicos."
+  ],
+  "hoje": "A LGPD proíbe compartilhar dados de saúde para obter vantagem econômica, mas abre exceção para serviços de saúde e de assistência farmacêutica.",
+  "segundo_o_autor": "Segundo a justificação, farmácias coletam dados das receitas e os repassam a empresas que os vendem à indústria farmacêutica, que usa a informação para influenciar os médicos. O autor cita reportagem segundo a qual \"são processadas pelo menos 250 milhões de prescrições\" por ano. Ele afirma que a lei tem \"certa obscuridade\" sobre o consentimento do médico e que esse consentimento pode ser dado na própria receita, sem burocracia.",
+  "depende_de": "Entra em vigor 60 dias depois de publicada.",
+  "gerado_em": "2026-12-22T15:29:32Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

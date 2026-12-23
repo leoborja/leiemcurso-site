@@ -1,0 +1,49 @@
+{
+ "id": 2579035,
+ "titulo": "Obriga postos de combustíveis a mostrar o preço anterior, o percentual de reajuste e a data da última mudança",
+ "tldr": [
+  "Os postos passam a exibir, junto do painel de preços, o preço atual e o anterior, o percentual de aumento ou redução e a data do último reajuste. Também devem guardar o histórico de preços por 12 meses.",
+  "Postos revendedores de combustíveis e consumidores que abastecem neles.",
+  "Tramita junto (apensado) com outro projeto e foi recebido pela Comissão de Minas e Energia da Câmara em 04/02/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T14:11:47Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2579035",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3034521",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.078, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "e06f08d46cf8e0b7",
+ "hash_tramitacao": "c762e03be41099d9",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "",
+  "na_pratica": [
+   "Postos devem exibir as informações em painel físico ou digital ao lado do painel principal, legível a pelo menos dez metros.",
+   "Os dados devem ser atualizados logo após cada mudança de preço, e o histórico fica guardado por no mínimo 12 meses para a fiscalização.",
+   "Quem descumprir recebe advertência na primeira autuação e depois multa de 10 a 500 salários mínimos; em reincidência grave, pode ter a licença suspensa.",
+   "A fiscalização cabe aos Procons, à agência federal do petróleo (ANP) e a órgãos estaduais e municipais."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, os preços dos combustíveis mudam com frequência e o consumidor não sabe quando houve o último reajuste nem de quanto foi. O autor afirma que mostrar o preço anterior e o percentual permite acompanhar se os aumentos acompanham o mercado e os impostos. Ele cita levantamento da ANP segundo o qual a gasolina comum variou mais de 22% em 12 meses em 2024.",
+  "depende_de": "Entra em vigor 90 dias depois de publicada.",
+  "gerado_em": "2026-12-22T14:11:47Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

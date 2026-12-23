@@ -1,0 +1,51 @@
+{
+ "id": 2438466,
+ "titulo": "Cria de forma permanente programa que reduz jornada e salário para evitar demissões",
+ "tldr": [
+  "Empresas em dificuldade podem reduzir jornada e salário em até 30% por acordo com o sindicato, e o empregado recebe do governo uma compensação de 50% da perda salarial, sem prazo para o programa acabar.",
+  "Empresas de todos os setores em dificuldade financeira, seus empregados, sindicatos e o Ministério do Trabalho e Emprego.",
+  "Tramita junto com outro projeto (PL 1244/2020) na Comissão de Indústria, Comércio e Serviços da Câmara, que designou nova relatoria em 21/05/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T07:40:31Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2438466",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2433221",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Decreto-Lei nº 5.452, de 1943",
+  "Lei nº 7.998, de 1990",
+  "Lei nº 8.212, de 1991"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "2841553fe95f712c",
+ "hash_tramitacao": "26e8a620e6240f68",
+ "tentativa": 4,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Programa Seguro-Emprego, que vigorou de 2015 a 2018, permitia reduzir jornada e salário para preservar empregos. O texto o recria, com a compensação ao trabalhador paga pelo FAT, fundo federal ligado ao seguro-desemprego, e adesão feita no Ministério do Trabalho.",
+  "na_pratica": [
+   "Empresas com dificuldade comprovada podem, por acordo coletivo aprovado em assembleia, cortar até 30% da jornada e do salário por até 24 meses, renováveis.",
+   "O empregado recebe 50% do valor perdido, limitado a 65% da parcela máxima do seguro-desemprego, e o salário pago não pode ficar abaixo do mínimo.",
+   "O empregado ganha estabilidade pelo período da redução mais um terço dele.",
+   "Têm prioridade microempresas e empresas de pequeno porte, as que cumprem a cota de pessoas com deficiência e as que mantêm programa de reinserção de egressos do sistema prisional."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o programa foi criado em 2015 e teve validade só até 31 de dezembro de 2018. O autor afirma que ele preservou milhares de empregos e manteve empresas abertas em períodos de crise. Por isso propõe recriá-lo, agora sem data para acabar, e destaca que a exigência de acordo coletivo dá segurança aos trabalhadores.",
+  "depende_de": "A compensação sai do FAT; o Poder Executivo deve regulamentar a adesão e o pagamento e fixar, até fevereiro de cada ano, o teto anual de gastos.",
+  "gerado_em": "2026-12-22T07:40:31Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

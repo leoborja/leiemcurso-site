@@ -1,0 +1,48 @@
+{
+ "id": 2541439,
+ "titulo": "Inclui a multa por descumprimento de ordem judicial na base de cálculo dos honorários do advogado vencedor",
+ "tldr": [
+  "A multa fixada pelo juiz para forçar alguém a cumprir uma decisão (astreinte) passa a contar no valor da condenação usado para calcular os honorários, quando a decisão final a entregar ao credor.",
+  "Advogados, partes que vencem ou perdem processos civis e devedores condenados a pagar multa por descumprir decisão judicial.",
+  "Aguarda a escolha de relator na Comissão de Constituição e Justiça e de Cidadania da Câmara, onde chegou em 04/09/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T14:49:15Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2541439",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2968723",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.105, de 2015"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "708405fc42dc25a9",
+ "hash_tramitacao": "c90eaecd5d46d912",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Honorários de sucumbência são o valor que quem perde um processo paga ao advogado de quem ganhou. A astreinte é uma multa fixada pelo juiz para pressionar alguém a cumprir uma ordem, como entregar algo ou fazer um serviço.",
+  "na_pratica": [
+   "Juízes passam a somar a multa por descumprimento ao valor da condenação na hora de fixar os honorários do advogado vencedor.",
+   "A regra só vale quando uma decisão judicial definitiva manda entregar a multa ao credor.",
+   "A parte que perdeu a causa e foi multada passa a pagar honorários também sobre o valor da multa."
+  ],
+  "hoje": "O Código de Processo Civil manda fixar os honorários entre dez e vinte por cento do valor da condenação, do proveito econômico ou, se não der para medir, do valor atualizado da causa, sem citar a multa.",
+  "segundo_o_autor": "Segundo a justificação, o Superior Tribunal de Justiça tem entendido que a multa por descumprimento não integra a condenação e por isso fica fora do cálculo dos honorários. O autor afirma que, depois de consolidada e entregue ao credor, a multa vira um crédito comum e deve entrar na conta. Ele argumenta que cobrar a multa exige trabalho do advogado e que excluí-la estimula o devedor a atrasar o cumprimento.",
+  "depende_de": "Entra em vigor na data da publicação, sem depender de regulamentação.",
+  "gerado_em": "2026-12-22T14:49:15Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

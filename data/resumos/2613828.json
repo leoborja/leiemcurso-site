@@ -1,0 +1,49 @@
+{
+ "id": 2613828,
+ "titulo": "Cria aplicativo federal para consultar condenações por violência contra a mulher",
+ "tldr": [
+  "O governo federal passa a manter um aplicativo em que se busca uma pessoa por nome e CPF para ver condenações definitivas por crimes contra a mulher e medidas protetivas em vigor.",
+  "Mulheres usuárias do aplicativo, pessoas condenadas por esses crimes, o Ministério da Justiça e órgãos que cedem dados.",
+  "Apresentado na Câmara em 07/04/2026 e ainda sem envio às comissões."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T02:04:22Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2613828",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3109264",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.709"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "e94bcad70420c648",
+ "hash_tramitacao": "ec64bc23bfd8d83c",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Medidas protetivas de urgência são ordens judiciais da Lei Maria da Penha, como afastar o agressor da vítima. O aplicativo seria do Ministério da Justiça e Segurança Pública.",
+  "na_pratica": [
+   "O Ministério da Justiça deve manter aplicativo com busca por nome e CPF de condenações definitivas por feminicídio, estupro, violência doméstica, ameaça e descumprimento de medida protetiva.",
+   "O aplicativo deve mostrar alertas de reincidência, botão de emergência e acesso ao Ligue 180 e ao 190.",
+   "Só podem aparecer condenações sem recurso possível, medidas protetivas vigentes e registros legalmente acessíveis, seguindo a lei de proteção de dados.",
+   "Os dados vêm, por convênios, do CNJ, Ministério Público, polícias, tribunais e cadastros de medidas protetivas."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, mulheres entram em relacionamentos sem saber se o parceiro já praticou violência, embora o Estado já tenha essas informações. O autor afirma que o aplicativo age antes da agressão, sem divulgar investigações em andamento. Ele compara com aplicativos que permitem consultar dados profissionais de médicos e advogados.",
+  "depende_de": "O Poder Executivo deve regulamentar em 90 dias; os gastos saem do orçamento próprio, e a integração de dados depende de convênios.",
+  "gerado_em": "2026-12-15T02:04:22Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

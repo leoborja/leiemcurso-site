@@ -1,0 +1,48 @@
+{
+ "id": 2404687,
+ "titulo": "Aumenta a multa paga ao consumidor por falta de energia e a dobra após 24 horas",
+ "tldr": [
+  "A multa da distribuidora ao consumidor passa a ser proporcional ao tempo sem luz, com piso de 20% da média das contas dos últimos três meses, e dobra se a falta passar de 24 horas.",
+  "Distribuidoras de energia elétrica e consumidores atingidos por interrupções no fornecimento.",
+  "Tramita apensado ao PL 1944/2021 na Comissão de Defesa do Consumidor, onde foi designado novo relator em 15/04/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:23:17Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2404687",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2361116",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.427, de 1996"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "38acd0029677e713",
+ "hash_tramitacao": "fdd5dfb33b3fd3fb",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A ANEEL é a agência federal que regula as distribuidoras de energia. A lei já obriga a distribuidora a pagar multa ao consumidor prejudicado por falta de luz, em crédito na conta ou em dinheiro.",
+  "na_pratica": [
+   "Distribuidoras pagam multa proporcional ao tempo sem energia, nunca menor que 20% da média das contas do consumidor nos três meses anteriores.",
+   "Quando a falta de luz passar de 24 horas, a multa é calculada em dobro.",
+   "Distribuidoras devem criar políticas de cooperação entre si para religar a energia mais rápido em interrupções graves."
+  ],
+  "hoje": "A multa vale quando a distribuidora ultrapassa os limites de qualidade e tem valor mínimo e máximo definidos em regulamento, sem regra de proporção ao tempo.",
+  "segundo_o_autor": "Segundo a justificação, o apagão em São Paulo em novembro de 2023 mostrou a necessidade de punições mais duras. O autor afirma que multas proporcionais ao tempo e dobradas após 24 horas responsabilizam as empresas e estimulam a religação rápida. A cooperação entre distribuidoras, segundo ele, deve respeitar o equilíbrio dos contratos.",
+  "depende_de": "Entra em vigor sessenta dias após a publicação; as políticas de cooperação dependem de regulamento.",
+  "gerado_em": "2026-12-22T15:23:17Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

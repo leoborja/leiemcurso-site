@@ -1,0 +1,49 @@
+{
+ "id": 2424867,
+ "titulo": "Cria cadastro nacional online com dados de presos, condenados, procurados e foragidos",
+ "tldr": [
+  "O Ministério da Justiça teria de criar um site onde qualquer pessoa, com login no Gov.br, consulta foto, documentos, endereço, crimes e situação de presos, procurados e foragidos.",
+  "Presos, condenados, procurados e foragidos, a população, o Ministério da Justiça e os sistemas prisionais dos estados e do Distrito Federal.",
+  "Aprovado nas comissões da Câmara, foi enviado ao Senado em 16/11/2026, onde aguarda análise."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T23:57:35Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2424867",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2403543",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Decreto-Lei nº 2.848, de 1940"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "0b6ed001ab651d32",
+ "hash_tramitacao": "b9aaf3b494baf92a",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Os presídios são administrados principalmente pelos estados e pelo Distrito Federal. O projeto reúne os dados dessas pessoas em um cadastro único, sob responsabilidade do Ministério da Justiça e Segurança Pública.",
+  "na_pratica": [
+   "O Ministério da Justiça deve manter um site de consulta por nome, CPF ou RG, acessado com senha do Gov.br.",
+   "Os órgãos que cuidam dos presídios devem informar foto, nome, apelido, endereço, crimes, condenações, saídas temporárias, fim da pena e onde a pessoa está.",
+   "Estados e Distrito Federal devem fazer acordo com o ministério para enviar os dados.",
+   "Quem divulgar indevidamente os dados consultados pode responder por crime, com base no Código Penal e na lei de proteção de dados, entre outras."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, as vítimas de crimes têm direito de saber onde o agressor está preso e quando vai sair. O autor afirma que o cadastro permite que elas e a população se previnam, sem dar a ninguém o direito de divulgar os dados. Ele diz que a lei de proteção de dados pede uma lei própria para dados de segurança pública e que a polícia ganharia mais uma ferramenta de investigação.",
+  "depende_de": "Entraria em vigor na publicação. Depende de acordos com os estados e de decreto do Poder Executivo sobre segurança dos dados; o texto não indica a fonte dos recursos.",
+  "gerado_em": "2026-12-22T23:57:35Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

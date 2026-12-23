@@ -1,0 +1,45 @@
+{
+ "id": 2390544,
+ "titulo": "Dá prazo de um ano para a Receita Federal avisar sobre erros na declaração do imposto de renda",
+ "tldr": [
+  "A Receita passa a ter de avisar a pessoa física sobre erros na declaração em até um ano após a entrega. Se abrir fiscalização, terá de concluí-la em até dois anos.",
+  "Pessoas físicas que entregam a declaração anual do imposto de renda e a Receita Federal.",
+  "Aguarda a escolha de relator na Comissão de Finanças e Tributação da Câmara desde 04/10/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:43:14Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2390544",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2333936",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "a404af1651a82f67",
+ "hash_tramitacao": "047702787e6370e9",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A declaração de ajuste anual é o documento em que a pessoa informa à Receita Federal seus rendimentos, bens e gastos para calcular o imposto de renda devido ou a restituição.",
+  "na_pratica": [
+   "O recibo de entrega da declaração deve trazer a data-limite para o aviso de erros e a forma como ele será enviado.",
+   "O aviso deve listar cada erro, seu valor, a diferença de imposto ou da restituição e como corrigir a declaração.",
+   "O contribuinte terá pelo menos 180 dias para corrigir os erros apontados, e o aviso não conta como início de fiscalização.",
+   "Se a Receita abrir fiscalização por causa dos erros, ela terá de terminar em até dois anos contados da entrega da declaração."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a declaração tem muitos campos e gera erros, e a análise das declarações retidas na chamada malha fina é demorada. O autor cita que a Receita tem 5 anos para analisá-las, e nesse tempo multas e juros aumentam o valor devido. Segundo ele, um prazo menor permite ao contribuinte se regularizar logo e ajuda a Receita a arrecadar.",
+  "depende_de": "Entra em vigor 180 dias depois de publicada; a Receita Federal deve regulamentar a forma do aviso.",
+  "gerado_em": "2026-12-22T15:43:14Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

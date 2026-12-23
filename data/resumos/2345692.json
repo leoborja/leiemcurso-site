@@ -1,0 +1,48 @@
+{
+ "id": 2345692,
+ "titulo": "Reserva parte do fundo penitenciário para ajudar entidades a se tornarem APACs",
+ "tldr": [
+  "No mínimo 20% de uma parcela dos recursos do fundo penitenciário (segundo o autor, a de construção e reforma de presídios) passa a financiar apoio e capacitação de organizações para cumprir os requisitos de APAC.",
+  "Organizações civis com capacidade para até 100 presos que querem atuar como APAC e o Fundo Penitenciário Nacional.",
+  "Aprovado na Comissão de Segurança Pública e Combate ao Crime Organizado em 01/07/2025, por parecer vencedor. Desde 08/07/2025 aguarda relator na Comissão de Finanças e Tributação."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T14:57:46Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2345692",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2230894",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei Complementar nº 79, de 1994"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "5d28529c295ebf4f",
+ "hash_tramitacao": "93da4b66085ff856",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Funpen é um fundo federal, gerido pelo Ministério da Segurança Pública, que financia o sistema prisional. As APACs, segundo o autor, são entidades civis que administram unidades para cumprimento de pena com foco na ressocialização.",
+  "na_pratica": [
+   "No mínimo 20% de uma parcela dos recursos arrecadados pelo Funpen, definida na lei do fundo, deve ir para auxílio e capacitação de organizações civis.",
+   "Só podem receber esse apoio organizações civis com capacidade para atender até 100 presos.",
+   "O dinheiro deve ajudar as entidades a cumprir os requisitos para receber verbas do fundo como APAC."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, as APACs reduzem a volta ao crime e custam menos que presídios comuns; o autor cita custo médio de 950 reais por preso, contra cerca de 3 mil. Ele afirma que muitas entidades não conseguem cumprir os requisitos para receber verbas do fundo por falta de dinheiro. Reservar 20% dos recursos de construção e reforma de presídios para capacitá-las permitiria criar novas APACs.",
+  "depende_de": "O dinheiro sai do Fundo Penitenciário Nacional; a lei entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T14:57:46Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

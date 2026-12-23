@@ -1,0 +1,49 @@
+{
+ "id": 2192068,
+ "titulo": "Proíbe lojas de guardar dados de cartão do consumidor sem autorização dele",
+ "tldr": [
+  "Empresas só podem guardar dados de cartão e outros meios de pagamento com autorização do cliente, válida por até doze meses, e não podem reutilizá-los ou repassá-los sem consentimento.",
+  "Consumidores e empresas que vendem produtos ou serviços e recebem pagamento por cartão ou outros meios.",
+  "Está na Comissão de Constituição e Justiça da Câmara, sem relator desde 19/03/2025, quando o último relator deixou a comissão."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T01:21:45Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2192068",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1710621",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.078, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "7c1a67efc0dfd9c4",
+ "hash_tramitacao": "82f709a7cec616e9",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Código de Defesa do Consumidor tem regras sobre cadastros e bancos de dados de clientes. O texto inclui nele regras para dados de cartões e outros meios de pagamento.",
+  "na_pratica": [
+   "Fornecedores precisam de autorização por escrito ou eletrônica do cliente, com validade de até doze meses renovável, para guardar dados de pagamento.",
+   "Mesmo com autorização, a empresa não pode usar os dados em nova compra nem repassá-los a terceiros sem consentimento expresso.",
+   "Em cobranças recorrentes, aumento de preço exige aviso imediato e novo consentimento antes de cobrar.",
+   "O cliente pode cancelar a autorização a qualquer momento, e a empresa deve apagar os dados e mantê-los protegidos enquanto os guardar."
+  ],
+  "hoje": "O Código já dá ao consumidor acesso aos dados guardados sobre ele, direito de correção e aviso por escrito quando um cadastro é aberto sem pedido dele.",
+  "segundo_o_autor": "Segundo a justificação, o uso de cartões e o comércio eletrônico deixaram dados de pagamento vulneráveis, com relatos de cartões clonados e de empresas que reutilizam dados ou renovam serviços sem pedido do cliente. O autor afirma que exigir autorização com prazo, proibir repasse e garantir cancelamento protege o consumidor. Ele cita o Marco Civil da Internet, que já dá peso ao consentimento no uso de dados.",
+  "depende_de": "Entra em vigor cento e oitenta dias após a publicação.",
+  "gerado_em": "2026-12-23T01:21:45Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

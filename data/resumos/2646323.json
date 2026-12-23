@@ -1,0 +1,50 @@
+{
+ "id": 2646323,
+ "titulo": "Zera a CBS sobre vendas de até US$ 100 a pessoas físicas feitas por empresas no Brasil",
+ "tldr": [
+  "Lojas instaladas no Brasil deixam de pagar a CBS, novo tributo federal sobre consumo, em vendas de até US$ 100 por nota fiscal a consumidores. O benefício fica suspenso se toda importação de pequeno valor passar a ser tributada.",
+  "Empresas brasileiras que vendem a consumidores pessoas físicas, inclusive as do regime simplificado, e a União, que deixa de arrecadar.",
+  "Apresentado em 10/09/2026, aguarda despacho do Presidente da Câmara dos Deputados; ainda não foi enviado às comissões."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T01:46:17Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2646323",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3179538",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei Complementar nº 214, de 2025",
+  "Lei Complementar nº 101"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "84b84325ff9a9f99",
+ "hash_tramitacao": "cc32022ad87a69d1",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A CBS é a contribuição federal sobre consumo criada pela reforma tributária para substituir PIS e Cofins. É cobrada sobre a venda de bens e serviços e administrada pela União. Compras do exterior de pequeno valor feitas por pessoas físicas têm regime de tributação próprio.",
+  "na_pratica": [
+   "Empresas estabelecidas no Brasil não pagam CBS na venda de mercadoria a pessoa física quando a nota fiscal não passa de US$ 100, pelo câmbio do Banco Central do dia útil anterior.",
+   "O benefício vale por nota fiscal; dividir uma venda em várias notas para caber no limite faz a empresa perder o benefício sobre toda a operação, além de outras sanções.",
+   "Vendas de empresas estrangeiras, mesmo operando no Brasil por filial ou marketplace, e vendas a pessoa física que atua como empresário ficam fora da regra.",
+   "Se a importação de pequeno valor passar a ser tributada em todos os casos, a alíquota zero é suspensa na hora e volta sozinha se a taxa zero for restabelecida."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o produto vendido no Brasil carrega tributo federal que a importação de baixo valor não carrega. Em vez de taxar mais as importações, o texto alivia a CBS das vendas internas de baixo valor até igualar as duas situações. O autor afirma que atrelar o benefício à taxa zero das importações evita que ele vire perda de arrecadação permanente se esse regime ficar mais caro.",
+  "depende_de": "O Poder Executivo deve estimar a perda de arrecadação em 90 dias; o efeito financeiro começa no ano seguinte e depende de compensação indicada no orçamento ou em lei, e só após a CBS substituir PIS e Cofins.",
+  "gerado_em": "2026-12-15T01:46:17Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

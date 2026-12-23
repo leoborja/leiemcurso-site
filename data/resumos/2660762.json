@@ -1,0 +1,50 @@
+{
+ "id": 2660762,
+ "titulo": "Permite que empresas vendam a bancos e fundos créditos de impostos federais a receber da União",
+ "tldr": [
+  "Empresas com créditos de IPI, PIS/Pasep, Cofins e CBS a receber da União poderiam vendê-los a securitizadoras, fundos ou bancos, que passariam a pedir a devolução ou usá-los para abater impostos.",
+  "Empresas com créditos desses tributos, companhias securitizadoras, fundos de investimento em direitos creditórios, instituições financeiras e a Receita Federal.",
+  "Projeto de lei complementar apresentado em 30/11/2026, aguarda despacho do Presidente da Câmara."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T01:25:38Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660762",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3207238",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.430, de 1996",
+  "Lei nº 10.406, de 2002",
+  "Lei Complementar nº 214, de 2025"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "adf9cc7d123ad216",
+ "hash_tramitacao": "637ce33b12d97bd0",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Securitização é a venda de um valor a receber para uma instituição financeira, em troca de dinheiro antecipado. Aqui, o valor a receber são créditos que empresas têm com a União por impostos pagos a mais ou acumulados.",
+  "na_pratica": [
+   "Quem compra o crédito ganha o direito à devolução, ao ressarcimento e ao uso para abater impostos devidos à Receita.",
+   "A venda só vale após registro em sistema de entidade autorizada pelo governo federal, e não vale se informada depois da ordem de pagamento.",
+   "O contrato pode obrigar a empresa vendedora a recomprar o crédito se a Receita negar o pedido."
+  ],
+  "hoje": "Hoje a lei da reforma tributária proíbe transferir créditos da CBS e do IBS a outra pessoa, exceto em fusão, cisão ou incorporação de empresas.",
+  "segundo_o_autor": "Segundo a justificação, a Receita não reconhece a venda de créditos de tributos federais fora de processos judiciais, e a lei da reforma tributária limita essa transferência. O autor cita um estoque de \"dezenas de bilhões de reais\" de PIS e Cofins retidos na transição. Ele afirma que o registro das vendas impede vender o mesmo crédito duas vezes e que a medida pode reduzir o custo de crédito das empresas.",
+  "depende_de": "Produz efeitos 180 dias após a publicação e depende de regras do Conselho Monetário Nacional, da Comissão de Valores Mobiliários e do órgão que autoriza o registro.",
+  "gerado_em": "2026-12-15T01:25:38Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

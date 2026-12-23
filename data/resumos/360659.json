@@ -1,0 +1,49 @@
+{
+ "id": 360659,
+ "titulo": "Permite sacar o FGTS um ano depois do fim do contrato de trabalho, mesmo com novo emprego",
+ "tldr": [
+  "O trabalhador poderá sacar o saldo de uma conta do FGTS um ano após a demissão ou saída, por qualquer motivo. Sem saque, o saldo pode ir para a conta do emprego atual.",
+  "Trabalhadores com conta do FGTS de empregos anteriores e o agente operador do fundo.",
+  "Aguarda parecer na Comissão de Finanças e Tributação da Câmara. O prazo de emendas terminou em 21/03/2024 sem nenhuma apresentada."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:09:33Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=360659",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=485903",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.036, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "17d2d75714802ef2",
+ "hash_tramitacao": "cdfbe7aeff787f53",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O FGTS é um fundo formado por depósitos feitos pelo empregador em contas em nome de cada trabalhador, que só podem ser sacadas nas situações listadas em lei.",
+  "na_pratica": [
+   "Trabalhadores podem sacar a conta de um contrato encerrado 1 ano após o fim dele, por qualquer motivo, mesmo que já tenham novo emprego.",
+   "Para contratos encerrados antes da lei, o prazo de 1 ano conta da entrada em vigor; quem já tiver 3 anos seguidos fora do FGTS saca na hora.",
+   "Se o trabalhador não sacar em 1 ano após ganhar o direito, o agente operador pode passar o saldo para a conta do emprego atual.",
+   "O saldo transferido não altera a multa rescisória devida pelo empregador atual."
+  ],
+  "hoje": "Esse saque é permitido quando o trabalhador fica três anos seguidos fora do regime do FGTS.",
+  "segundo_o_autor": "",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-23T00:09:33Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

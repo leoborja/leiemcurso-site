@@ -1,0 +1,45 @@
+{
+ "id": 2599562,
+ "titulo": "Cria regras de transparência, correção e segurança para cadastros de crédito que negativam consumidores",
+ "tldr": [
+  "Cadastros de crédito passam a dar acesso gratuito aos dados, responder contestações em até cinco dias úteis e excluir registros pagos ou prescritos. Multas mínimas de cinquenta mil reais por ocorrência.",
+  "Consumidores e entidades que administram bancos de dados de proteção ao crédito, públicos ou privados, além de empresas que registram dívidas.",
+  "Tramita junto (apensado) ao PL 3867/2024 na Comissão de Defesa do Consumidor da Câmara, que designou novo relator em 23/04/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:41:04Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2599562",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3072480",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "978b747cc9da0dd0",
+ "hash_tramitacao": "5a46b0df951a6eb9",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Bancos de dados de proteção ao crédito são cadastros que registram dívidas e calculam pontuações de crédito dos consumidores, consultados por empresas antes de vender a prazo ou conceder empréstimo.",
+  "na_pratica": [
+   "Os cadastros devem dar ao consumidor acesso gratuito e imediato aos seus dados, a origem de cada registro e o histórico de alterações dos últimos cinco anos.",
+   "Se o pedido de correção não for respondido em até cinco dias úteis, o registro contestado é excluído automaticamente.",
+   "Fica proibido registrar dívidas de serviço não contratado, valores contestados, fraudes ou débitos trabalhistas, previdenciários, tributários ou médicos.",
+   "A pontuação de crédito não pode usar dados sensíveis nem discriminar por renda, região, raça, gênero, orientação sexual ou estado civil."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, esses cadastros acumulam negativações indevidas, dívidas pagas mantidas, falta de aviso prévio e vazamentos. O autor afirma que acesso integral aos dados, verificação automática e prazos curtos de contestação previnem esses erros. Ele diz que erros nos cadastros podem impedir acesso a crédito, moradia e emprego.",
+  "depende_de": "Entra em vigor na publicação, e as entidades que administram os cadastros têm 90 dias para se adequar.",
+  "gerado_em": "2026-12-22T04:41:04Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

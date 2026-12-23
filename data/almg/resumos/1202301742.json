@@ -1,0 +1,45 @@
+{
+ "id": 1202301742,
+ "titulo": "Obriga prestadores de saúde de Minas Gerais a lançar dados no sistema nacional de notificação de doenças",
+ "tldr": [
+  "Unidades de saúde passam a ter de notificar no sistema casos suspeitos de doenças de notificação obrigatória, ou informar que não houve casos. Quem deixar de registrar leva advertência e depois multa.",
+  "Todos os prestadores de saúde de Minas Gerais e a Secretaria de Estado de Saúde.",
+  "Pronto para votação em 1º turno no Plenário. A Comissão de Saúde aprovou parecer favorável na forma do Substitutivo 2 em 21/10/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T23:39:45Z",
+ "revisado": false,
+ "url_fonte": "https://www.almg.gov.br/projetos-de-lei/PL/1742/2023",
+ "url_inteiro_teor": "https://www.almg.gov.br/atividade-parlamentar/projetos-de-lei/texto/?tipo=PL&num=1742&ano=2023",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "26a728e62925f6c0",
+ "hash_tramitacao": "bfe5618fe52d58c4",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Sinan é o sistema nacional em que unidades de saúde registram casos de doenças e problemas de saúde cuja notificação é obrigatória, como surtos. A Secretaria de Estado de Saúde envia os dados ao Ministério da Saúde.",
+  "na_pratica": [
+   "Unidades de saúde devem preencher uma ficha para cada paciente com suspeita de doença de notificação obrigatória.",
+   "Unidades sem casos suspeitos devem preencher um formulário de notificação negativa.",
+   "A Secretaria de Estado de Saúde deve conferir os lançamentos todo mês.",
+   "A unidade que passar 4 semanas seguidas sem registrar leva advertência e, depois, multa de 100 a 350 Ufemg, a unidade fiscal do Estado."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o Sinan reúne casos de doenças da lista nacional de notificação obrigatória. O autor afirma que o uso constante do sistema ajuda a entender a situação de saúde de cada região e a indicar riscos à população. Para ele, isso apoia o planejamento da saúde e a escolha de prioridades.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T23:39:45Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

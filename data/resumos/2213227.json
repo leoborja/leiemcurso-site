@@ -1,0 +1,47 @@
+{
+ "id": 2213227,
+ "titulo": "Permite usar certificados do Fies para pagar qualquer tributo federal mesmo com dívida previdenciária",
+ "tldr": [
+  "Faculdades que recebem títulos do Fies poderão usá-los para pagar outros tributos federais, multas e juros mesmo que tenham dívidas com a Previdência.",
+  "Instituições de ensino superior que recebem pagamentos do Fies e a Receita Federal.",
+  "Aguarda parecer na Comissão de Educação da Câmara; o prazo de emendas terminou em 18/04/2023 sem emendas. Depois passará pelas comissões de Finanças e Tributação e de Constituição e Justiça."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T16:08:49Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2213227",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1784433",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 10.260, de 2001"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "dcf40bfe1fba14bc",
+ "hash_tramitacao": "ada2718d41422fe2",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Fies é o fundo federal que financia cursos de faculdade para estudantes. Ele paga as instituições de ensino com certificados, títulos públicos usados para quitar contribuições sociais e tributos federais.",
+  "na_pratica": [
+   "Instituições de ensino passam a poder usar os certificados do Fies para pagar qualquer tributo da Receita Federal sem antes ter quitado débitos previdenciários.",
+   "O uso vale para débitos já cobrados ou não, inscritos em dívida ativa ou em discussão na Justiça, incluindo multas e juros."
+  ],
+  "hoje": "Hoje os certificados pagam contribuições previdenciárias e só podem quitar outros tributos da Receita Federal se a instituição não tiver débitos de caráter previdenciário.",
+  "segundo_o_autor": "Segundo a justificação, que retoma um projeto arquivado da legislatura anterior, a unificação das guias de tributos em um único documento de pagamento impediu o uso dos certificados para quitar débitos previdenciários. O autor afirma que retirar a condição restabelece o uso previsto na lei do Fies. Ele cita que são \"mais de duas mil instituições de ensino\" nessa situação e diz que o texto não afeta a arrecadação.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T16:08:49Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

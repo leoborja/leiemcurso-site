@@ -1,0 +1,47 @@
+{
+ "id": 2610975,
+ "titulo": "Muda regras do piso mínimo do frete de caminhão e cria punições para quem contrata abaixo dele",
+ "tldr": [
+  "A ANTT atualiza o piso do frete duas vezes por ano e o reajusta se o combustível variar 5% ou mais. Quem paga abaixo indeniza em até 2 vezes, e o transportador que contrata abaixo do piso repetidas vezes pode ter o registro suspenso.",
+  "Caminhoneiros autônomos, empresas e cooperativas de transporte de cargas, embarcadores e a ANTT.",
+  "Virou a Lei 15.485/2026 em 05/08/2026, com vetos parciais. Foi aprovada na Câmara em 17/06/2026 e no Senado em 14/07/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-14T22:36:29Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2610975",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3102087",
+ "inteiro_teor": "cortado",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/L15485.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "1babaac082382784",
+ "hash_tramitacao": "aaa06da7d84e0de2",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O piso mínimo do frete é o menor valor que pode ser pago pelo transporte rodoviário de cargas. Ele é calculado e fiscalizado pela ANTT, agência federal que regula o transporte terrestre.",
+  "na_pratica": [
+   "A ANTT deve publicar até 20 de janeiro e 20 de julho de cada ano a tabela do piso, com a planilha e as fontes de dados usadas.",
+   "Se o preço dos combustíveis variar 5% ou mais, a ANTT tem até 3 dias úteis para reajustar o piso.",
+   "Quem contratar frete abaixo do piso indeniza o transportador em até 2 vezes o valor do piso, além de outras punições.",
+   "O transportador que contrata abaixo do piso repetidas vezes (mais de 4 autuações em 6 meses) pode ter o registro suspenso por 5 a 30 dias."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a exposição de motivos, motoristas e a ANTT relatam contratações recorrentes de frete abaixo do piso, o que prejudica quem cumpre a regra. O Poder Executivo afirma que punições mais duras, como suspensão do registro, e o controle pelo código da operação de transporte reforçam a fiscalização. Ele cita o risco de paralisações de caminhoneiros e a volatilidade dos preços dos combustíveis.",
+  "depende_de": "Vale desde a publicação; parte das regras depende de regulamento da ANTT, e contratos em andamento têm até 90 dias para se adequar.",
+  "gerado_em": "2026-12-14T22:36:29Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

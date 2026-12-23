@@ -1,0 +1,47 @@
+{
+ "id": 2384692,
+ "titulo": "Troca a isenção de tributos sobre incentivos de governos a empresas por um crédito fiscal com regras próprias",
+ "tldr": [
+  "Empresas que recebem incentivo de governo para abrir ou ampliar negócio deixam de excluir esse valor dos tributos e passam a ter direito a um crédito de 25% sobre a receita do incentivo, após habilitação na Receita Federal.",
+  "Empresas tributadas pelo lucro real que recebem subvenção da União, estados, Distrito Federal ou municípios, e a Receita Federal.",
+  "Virou a Lei 14.789 em 29/12/2023, após aprovação na Câmara em 15/12/2023. Produz efeitos desde 1º/01/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T00:16:27Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2384692",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2479846",
+ "inteiro_teor": "cortado",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/L14789.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "96513469dfb1919c",
+ "hash_tramitacao": "3c602bef64ad88f2",
+ "tentativa": 4,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Subvenção para investimento é o benefício que um governo dá a uma empresa para ela se instalar ou crescer num local. A lei define como isso conta no Imposto de Renda das empresas.",
+  "na_pratica": [
+   "Empresas precisam pedir habilitação à Receita Federal; sem resposta em 30 dias, ficam habilitadas automaticamente.",
+   "O crédito vale 25% das receitas do incentivo ligadas a despesas com bens do empreendimento, e pode abater outros tributos federais ou ser devolvido em dinheiro.",
+   "Para se habilitar, a empresa precisa de ato do governo concedendo o incentivo antes de implantar ou expandir o empreendimento, com condições e contrapartidas expressas.",
+   "Dívidas por exclusões fora das regras antigas podem ser pagas com 80% de desconto em até 12 parcelas, ou com entrada de 5% e saldo em até 60 parcelas (50% de desconto) ou 84 parcelas (35%)."
+  ],
+  "hoje": "Antes, a lei permitia que as empresas tirassem os valores desses incentivos do cálculo do IRPJ, CSLL, PIS e Cofins, regra que a nova lei revoga.",
+  "segundo_o_autor": "Segundo a exposição de motivos, uma mudança de 2017 passou a permitir que benefícios estaduais de ICMS concedidos sem condições reduzissem tributos federais. O texto troca essa exclusão por um crédito fiscal com habilitação prévia e mais controle. O Poder Executivo cita estimativa da Receita de impacto de R$ 80 bilhões ao ano e diz que a mudança segue regras internacionais de tributação.",
+  "depende_de": "Entra em vigor na publicação e produz efeitos a partir de 1º de janeiro de 2024; a Receita Federal pode regulamentar.",
+  "gerado_em": "2026-12-15T00:16:27Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

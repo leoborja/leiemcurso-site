@@ -1,0 +1,47 @@
+{
+ "id": 2433788,
+ "titulo": "Muda a lei de crimes ambientais para tratar a pesca de espécies ameaçadas pelas regras do órgão de pesca",
+ "tldr": [
+  "Espécies ameaçadas de extinção deixam de ficar fora da definição de pesca da lei ambiental. A pesca dessas espécies teria de seguir regras específicas do órgão federal que cuida da pesca.",
+  "Pescadores artesanais e industriais e o órgão federal responsável pela gestão da pesca.",
+  "Aguarda parecer na Comissão de Meio Ambiente e Desenvolvimento Sustentável da Câmara. O prazo de emendas terminou em 10/04/2025 sem nenhuma emenda."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T07:21:37Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2433788",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2423796",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.605, de 1998"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "426c6acf0c481c06",
+ "hash_tramitacao": "bd3bdb9c57d29e1e",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Lei 9.605, de 1998, é a lei de crimes ambientais. Ela define o que é pesca e prevê punições penais e administrativas para quem causa danos ao meio ambiente.",
+  "na_pratica": [
+   "A definição de pesca da lei passa a incluir a captura de espécies ameaçadas de extinção das listas oficiais.",
+   "Quem pesca espécies ameaçadas deve seguir as regras específicas fixadas pelo órgão gestor da pesca para essas espécies."
+  ],
+  "hoje": "Hoje a lei considera pesca retirar ou capturar peixes, crustáceos, moluscos e plantas aquáticas, mas exclui dessa definição as espécies ameaçadas de extinção das listas oficiais.",
+  "segundo_o_autor": "Segundo a justificação, o texto atual gera dúvidas sobre a pesca de espécies das listas oficiais de ameaçadas. O autor afirma que essas espécies vivem nas mesmas áreas das espécies pescadas, e que capturá-las é involuntário e inevitável, sem razão para punir a atividade. Segundo ele, regras do órgão de pesca podem reduzir essas capturas e manter empregos. O autor cita que ao menos 1 milhão de pessoas trabalham diretamente na pesca artesanal.",
+  "depende_de": "Entra em vigor na publicação, mas a pesca de espécies ameaçadas depende de regras do órgão gestor da pesca.",
+  "gerado_em": "2026-12-22T07:21:37Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

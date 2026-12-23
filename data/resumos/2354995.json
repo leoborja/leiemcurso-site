@@ -1,0 +1,49 @@
+{
+ "id": 2354995,
+ "titulo": "Limita o IPTU, o ITBI e o IPVA ao valor de mercado do imóvel ou do veículo",
+ "tldr": [
+  "Prefeituras e estados não poderão cobrar esses impostos sobre valor acima do de mercado nem reajustar a base só por índice de inflação. Tabelas de veículos terão desconto de 10% ou 20%.",
+  "Donos e compradores de imóveis e veículos, prefeituras e governos estaduais.",
+  "Aguarda novo relator na Comissão de Finanças e Tributação desde 21/11/2024, depois que o anterior deixou a comissão. Vai ao Plenário."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:06:13Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2354995",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2255490",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 5.172, de 1966"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "ebead26c2f2d5f26",
+ "hash_tramitacao": "29cc499259e059d3",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "IPTU é o imposto municipal sobre imóveis urbanos; ITBI é o imposto municipal pago na compra de imóveis; IPVA é o imposto estadual sobre veículos. As regras gerais desses tributos ficam no Código Tributário Nacional.",
+  "na_pratica": [
+   "Prefeituras passam a calcular IPTU e ITBI com base no máximo no valor de mercado do imóvel.",
+   "Prefeituras ficam proibidas de aumentar o valor do imóvel usado no cálculo por reajuste genérico de inflação ou construção.",
+   "Se usar valor de registro ou de cadastro, a prefeitura só pode cobrar sobre até 75% desse valor.",
+   "Estados que usarem tabela para o IPVA devem reduzi-la em 20% se baseada em anúncios ou 10% se em vendas registradas."
+  ],
+  "hoje": "O Código Tributário Nacional diz que o IPTU é calculado sobre o valor venal do imóvel, isto é, o valor estimado pela prefeitura.",
+  "segundo_o_autor": "Segundo a justificação, o valor venal nem sempre corresponde ao valor real do bem e depende demais dos critérios das autoridades fiscais. O autor afirma que isso permite cobrar imposto sobre valores acima do real. Segundo ele, usar o preço de mercado obriga o poder público a seguir práticas do mercado e evita aumento artificial do imposto.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T15:06:13Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

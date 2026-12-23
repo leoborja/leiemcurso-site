@@ -1,0 +1,47 @@
+{
+ "id": 2382901,
+ "titulo": "Obriga a urna eletrônica a imprimir o registro de cada voto para auditoria",
+ "tldr": [
+  "A urna imprimiria cada voto, que cairia automaticamente, sem contato do eleitor, em local lacrado para auditoria. O papel não poderia identificar o eleitor.",
+  "Eleitores e a Justiça Eleitoral, responsável pelas urnas eletrônicas.",
+  "Tramita apensado a outro projeto sobre o tema. O último andamento foi em 29/02/2024, quando o conjunto foi devolvido ao relator na Comissão de Constituição e Justiça e de Cidadania."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:30:26Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2382901",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2318702",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.504, de 1997"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "3b49e1db4cdc11e7",
+ "hash_tramitacao": "b0d045c36b227914",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Lei das Eleições regula as eleições no país, que são feitas com urna eletrônica. A regra dessa lei que previa a impressão do voto foi declarada inconstitucional pelo Supremo Tribunal Federal.",
+  "na_pratica": [
+   "A urna eletrônica passa a imprimir o registro de cada voto, depositado automaticamente em local lacrado, sem contato manual do eleitor.",
+   "O registro impresso serve para auditoria e não pode trazer nenhuma identificação do eleitor."
+  ],
+  "hoje": "A regra da Lei das Eleições que tratava da impressão do voto foi declarada inconstitucional pelo Supremo Tribunal Federal e está sem efeito.",
+  "segundo_o_autor": "Segundo a justificação, o boletim de urna mostra só o resultado total e não garante que o voto foi para o candidato escolhido. O voto impresso seria uma medida extra de segurança, sem substituir a votação eletrônica e preservando o sigilo. O autor compara com países como Alemanha, França, Reino Unido e Espanha, que mantêm mecanismos de votação impressa.",
+  "depende_de": "Entra em vigor na publicação; o texto não indica a fonte dos recursos para a impressão.",
+  "gerado_em": "2026-12-22T15:30:26Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

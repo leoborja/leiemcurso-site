@@ -1,0 +1,49 @@
+{
+ "id": 2483205,
+ "titulo": "Exclui os novos tributos da reforma tributária do cálculo do ICMS, do ISS e do IPI",
+ "tldr": [
+  "O IBS e a CBS, tributos criados pela reforma tributária sobre o consumo, deixam de fazer parte do valor sobre o qual se calculam o ICMS, o ISS e o IPI.",
+  "Empresas que pagam ICMS, ISS, IPI, IBS e CBS, além da União, estados, Distrito Federal e municípios.",
+  "Aguarda parecer do relator na Comissão de Finanças e Tributação, que aprovou em 04/11/2026 pedido de audiência pública sobre o projeto. Tramita com prioridade."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:43:49Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2483205",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2852506",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Constituição Federal",
+  "Lei Complementar nº 87, de 1996"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "b5dbed0a07e2b85b",
+ "hash_tramitacao": "6e6ab64a69385adc",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A reforma tributária criou o IBS, imposto sobre bens e serviços dividido entre estados e municípios, e a CBS, contribuição federal. Eles vão substituir aos poucos tributos como ICMS e ISS.",
+  "na_pratica": [
+   "Estados não podem incluir o valor do IBS e da CBS na conta do ICMS de uma venda ou serviço.",
+   "Municípios não podem incluir o IBS e a CBS no cálculo do ISS, e a União não pode incluí-los no cálculo do IPI.",
+   "As mudanças são feitas na lei geral do ICMS e na lei que regulamentou o IBS e a CBS."
+  ],
+  "hoje": "Pela lei do ICMS em vigor, o valor do próprio ICMS, seguros, juros e frete cobrado à parte entram no valor usado para calcular o imposto.",
+  "segundo_o_autor": "Segundo a justificação, a Constituição não diz se o IBS e a CBS entram no cálculo do ICMS, o que gera dúvida. O autor afirma que esses tributos são cobrados à parte do preço, e que a mesma venda não pode ter valores diferentes para cada tributo. Ele compara com a disputa que excluiu o ICMS do cálculo do PIS e da Cofins e cita um custo superior a R$ 200 bilhões.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-23T00:43:49Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

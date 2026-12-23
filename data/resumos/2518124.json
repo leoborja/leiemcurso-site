@@ -1,0 +1,45 @@
+{
+ "id": 2518124,
+ "titulo": "Permite deduzir do Imposto de Renda as parcelas do financiamento da casa do Minha Casa, Minha Vida",
+ "tldr": [
+  "Quem financia a casa pelo programa pode abater do Imposto de Renda juros, amortizações e encargos pagos no ano, até um teto anual que varia conforme a faixa de renda.",
+  "Contribuintes que financiam um único imóvel para morar pelo Programa Minha Casa, Minha Vida, nas quatro faixas de renda.",
+  "Está na Comissão de Desenvolvimento Urbano da Câmara, onde a relatoria deu parecer pela rejeição. Em 11/12/2026 voltou ao relator para reexame."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T03:30:13Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2518124",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2921017",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "e797dfca03b58238",
+ "hash_tramitacao": "c63cc72746e918fd",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Minha Casa, Minha Vida é um programa federal de moradia criado em 2009 que financia a casa própria para famílias divididas em faixas de renda.",
+  "na_pratica": [
+   "Famílias com renda mensal de até R$ 2.640,00 podem deduzir até R$ 10.000,00 por ano; na faixa até R$ 4.400,00, até R$ 8.000,00.",
+   "Na faixa de renda até R$ 8.000,00 o teto é R$ 6.000,00 por ano, e na faixa até R$ 12.000,00, R$ 4.000,00.",
+   "O abatimento vale para um só imóvel, usado como moradia permanente e com financiamento ligado ao programa.",
+   "Os tetos são corrigidos todo ano pela inflação medida pelo INPC."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, faltam moradias no país e as famílias do programa têm dificuldade de pagar as parcelas mesmo com subsídios. O autor afirma que deduzir parte dos pagamentos do imposto alivia o orçamento familiar e estimula pagar em dia. Ele cita que o déficit habitacional brasileiro ultrapassa 5,8 milhões de moradias, segundo a Fundação João Pinheiro.",
+  "depende_de": "O Poder Executivo deve regulamentar em 90 dias como comprovar o direito; a lei vale a partir do ano seguinte ao da publicação.",
+  "gerado_em": "2026-12-22T03:30:13Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

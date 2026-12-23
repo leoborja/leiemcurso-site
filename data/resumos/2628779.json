@@ -1,0 +1,45 @@
+{
+ "id": 2628779,
+ "titulo": "Cria política para rastrear, recolher e redistribuir cadeiras de rodas e outros equipamentos cedidos pelo SUS",
+ "tldr": [
+  "Equipamentos como cadeiras de rodas, muletas e camas hospitalares cedidos pelo SUS passam a ter código de rastreamento e, quando não forem mais usados, devem ser devolvidos, limpos, avaliados e repassados a outra pessoa da fila.",
+  "Pessoas com deficiência ou em reabilitação que recebem equipamentos do SUS, suas famílias, o Ministério da Saúde e estados e municípios que aderirem.",
+  "Aguarda parecer do relator na Comissão de Saúde da Câmara; o prazo de emendas terminou em 11/12/2026 sem emendas."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T03:30:13Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2628779",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3138935",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "1aa169fa2d5de25a",
+ "hash_tramitacao": "f6090e74271a5ebc",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Tecnologia assistiva são equipamentos que dão mais autonomia a pessoas com deficiência ou em reabilitação, como cadeiras de rodas, andadores e cadeiras de banho. O texto trata dos que são cedidos pelo SUS e comprados com dinheiro público.",
+  "na_pratica": [
+   "Cada equipamento cedido pelo SUS recebe um código, como QR Code, ligado a um sistema nacional que registra entrega, devolução e novo uso.",
+   "Quem recebe o equipamento deve avisar em até 60 dias se não precisar mais dele e devolvê-lo em até 90 dias; se descumprir, fica sem nova cessão até regularizar.",
+   "Municípios que aderirem devem manter pontos de devolução e buscar o equipamento em casa em até 30 dias úteis quando a pessoa não puder se deslocar.",
+   "Só equipamentos limpos e aprovados em avaliação técnica podem ser repassados, com prioridade a crianças, adolescentes, idosos de 80 anos ou mais e pessoas em extrema pobreza."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o SUS não tem sistema nacional para acompanhar os equipamentos depois de entregues, e não se sabe quantos se perdem por falta de logística. O autor afirma que o rastreamento, a devolução e a limpeza permitem repassar o que já foi comprado. O autor cita que cerca de 2 milhões de brasileiros precisam de cadeira de rodas, mas apenas 10% conseguem pelo SUS.",
+  "depende_de": "O Poder Executivo deve regulamentar e criar o sistema em 180 dias; os gastos saem do orçamento do Ministério da Saúde, com repasses e doações, e a adesão de estados e municípios é opcional.",
+  "gerado_em": "2026-12-22T03:30:13Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

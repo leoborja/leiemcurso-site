@@ -1,0 +1,48 @@
+{
+ "id": 2482602,
+ "titulo": "Permite atendimento remoto de farmacêutico em farmácias de cidades com até dez mil habitantes",
+ "tldr": [
+  "Em municípios, distritos ou comunidades de até dez mil habitantes, a farmácia poderá cumprir a exigência de farmacêutico com atendimento por vídeo ou outra tecnologia em tempo real, seguindo as regras da telessaúde.",
+  "Farmácias e clientes em municípios, distritos e comunidades com até dez mil habitantes e farmacêuticos.",
+  "Na Comissão de Defesa do Consumidor, o relator apresentou parecer pela rejeição em 09/12/2026, ainda não votado. Depois seguem as comissões de Saúde e de Constituição e Justiça."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T03:41:12Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482602",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2850364",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.021, de 2014",
+  "Lei nº 8.080, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "0e91591521892ec7",
+ "hash_tramitacao": "2f628df9957d0bcc",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A lei das farmácias define as condições para elas funcionarem. Telessaúde é o atendimento de saúde a distância por tecnologias de comunicação, regulado pela lei do SUS.",
+  "na_pratica": [
+   "Farmácias em locais com até dez mil habitantes podem oferecer consulta com farmacêutico a distância, com conexão em tempo real com o cliente.",
+   "Esse atendimento remoto deve seguir as regras da telessaúde, como consentimento do paciente, sigilo dos dados e direito de pedir atendimento presencial."
+  ],
+  "hoje": "Hoje toda farmácia precisa ter farmacêutico presente durante todo o horário de funcionamento.",
+  "segundo_o_autor": "Segundo a justificação, farmácias pequenas do interior não conseguem contratar farmacêuticos, que preferem morar em cidades grandes. O autor afirma que muitas funcionam com responsável técnico ausente e clientes compram remédios sem orientação. Ele diz que a telessaúde já funciona em medicina e psicologia e que a exceção, restrita a locais pequenos, mantém a regra geral.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T03:41:12Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

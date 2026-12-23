@@ -1,0 +1,48 @@
+{
+ "id": 2640434,
+ "titulo": "Garante que o FGTS renda no mínimo a inflação medida pelo IPCA mais os juros legais",
+ "tldr": [
+  "O saldo do FGTS deixa de ser corrigido pela regra da poupança mais 3% ao ano e passa a render, no mínimo, a inflação oficial mais os juros previstos no Código Civil. A distribuição de lucros do fundo fica como ganho extra.",
+  "Trabalhadores com conta no FGTS e o próprio fundo, administrado pela Caixa e por um conselho curador.",
+  "Tramita em conjunto com o PL 842/2026 na Comissão de Trabalho da Câmara desde 10/11/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:46:17Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2640434",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3164123",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.036, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "1838bd65f41f399d",
+ "hash_tramitacao": "568a0396d6573ad3",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O FGTS é uma conta em nome do trabalhador onde o empregador deposita todo mês 8% do salário. O dinheiro é regido por um conselho de trabalhadores, empresas e governo, e a Caixa credita a correção.",
+  "na_pratica": [
+   "Trabalhadores passam a ter o saldo do FGTS corrigido, no mínimo, pela inflação do IPCA, calculada pelo IBGE, somada aos juros legais do Código Civil.",
+   "A parte dos lucros do fundo distribuída aos trabalhadores não conta para atingir esse mínimo e vira ganho adicional.",
+   "Se o cálculo dos juros legais der zero, o trabalhador mantém ao menos a correção pela inflação."
+  ],
+  "hoje": "Os depósitos do FGTS são corrigidos pelos mesmos parâmetros da poupança, mais juros de 3% ao ano.",
+  "segundo_o_autor": "Segundo a justificação, o FGTS é patrimônio do trabalhador, embora financie habitação e saneamento. O autor afirma que corrigir só pela inflação não remunera o uso do dinheiro, depositado por obrigação durante décadas. Segundo ele, usar os juros do Código Civil segue o padrão legal para uso de dinheiro de terceiros, sem impedir o financiamento de obras.",
+  "depende_de": "Vigora na publicação, mas só vale para rendimentos a partir do primeiro dia do ano seguinte ao da publicação.",
+  "gerado_em": "2026-12-23T00:46:17Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

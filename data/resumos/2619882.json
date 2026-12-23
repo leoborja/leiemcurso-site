@@ -1,0 +1,50 @@
+{
+ "id": 2619882,
+ "titulo": "Restringe o uso de aviões da FAB a quatro autoridades e limita o sigilo desses voos ao fim da viagem",
+ "tldr": [
+  "Só o presidente e o vice da República e os presidentes do STF, da Câmara e do Senado poderão pedir voos da FAB, com justificativa de custo e lista de passageiros. O sigilo do voo acaba quando ele termina.",
+  "Presidente e vice-presidente da República, presidentes do STF, da Câmara e do Senado, Ministério da Defesa e Comando da Aeronáutica.",
+  "Tramita junto com o PL 2483/2025 (apensado), em comissão da Câmara desde 22/06/2026; último andamento em 08/07/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T06:11:52Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2619882",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3120463",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.429, de 1992",
+  "Lei nº 12.527, de 2011"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "265e0a55fb59e41b",
+ "hash_tramitacao": "1d371f15e326f792",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Força Aérea Brasileira (FAB) transporta autoridades em aviões oficiais, pagos com dinheiro público e operados pelo Comando da Aeronáutica.",
+  "na_pratica": [
+   "Cada pedido de voo deve mostrar por que o avião oficial é melhor que voo comercial, com nome, cargo e CPF de todos os passageiros e a agenda oficial.",
+   "Um sistema eletrônico, a ser criado em 180 dias, recusa pedidos incompletos ou com CPF inexistente.",
+   "Só a Aeronáutica preenche assentos vagos, com outras autoridades ou o Correio Aéreo Nacional; a autoridade não pode indicar passageiros de fora da comitiva oficial.",
+   "Descartar listas de passageiros, pôr sigilo indevido ou levar passageiro não autorizado passa a ser improbidade administrativa."
+  ],
+  "hoje": "A lei de acesso à informação permite classificar dados como ultrassecretos, secretos ou reservados, com sigilo de até 25, 15 ou 5 anos.",
+  "segundo_o_autor": "Segundo a justificação, auditoria do Tribunal de Contas da União achou uso excessivo de voos da FAB, assentos vazios, passageiros desnecessários e listas descartadas. A autora afirma que o texto incorpora parte da decisão do tribunal e acrescenta regras de transparência que ela não trouxe. Ela cita que o tribunal apontou economia de aproximadamente R$ 81,6 milhões por ano com voos comerciais.",
+  "depende_de": "Entra em vigor na publicação; o sistema eletrônico deve ser implantado em até 180 dias.",
+  "gerado_em": "2026-12-22T06:11:52Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

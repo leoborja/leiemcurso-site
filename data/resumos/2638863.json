@@ -1,0 +1,47 @@
+{
+ "id": 2638863,
+ "titulo": "Exclui do cálculo do Bolsa Família a renda de diaristas, garçons e trabalhadores de eventos",
+ "tldr": [
+  "Valores recebidos por diaristas, garçons e trabalhadores de eventos como autônomos ou em contrato intermitente deixam de contar na renda familiar usada para entrar e permanecer no Bolsa Família.",
+  "Diaristas, garçons e trabalhadores do setor de eventos autônomos ou intermitentes e suas famílias beneficiárias do Bolsa Família.",
+  "Tramita junto com o PL 857/2024 na Comissão de Previdência, Assistência Social, Infância, Adolescência e Família, onde foi recebido em 27/10/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:56:56Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2638863",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3160947",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 14.601, de 2023"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "e893d1d06a55f701",
+ "hash_tramitacao": "678de05fc4ba2144",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Bolsa Família é um programa federal de transferência direta de renda, ligado ao Ministério do Desenvolvimento e Assistência Social, que usa a renda mensal da família para definir quem recebe.",
+  "na_pratica": [
+   "Famílias do Bolsa Família deixam de ter somada à renda o que diaristas, garçons e trabalhadores de eventos ganham como autônomos ou em contrato intermitente (trabalho chamado conforme a demanda).",
+   "Os dados desses contratos passam a ser registrados em campo próprio do eSocial, sistema federal de informações trabalhistas, acessível aos gestores do Bolsa Família."
+  ],
+  "hoje": "Hoje ficam fora do cálculo da renda apenas benefícios públicos eventuais ou temporários, indenizações por danos e outros auxílios assistenciais do poder público, além do que o regulamento indicar.",
+  "segundo_o_autor": "Segundo a justificação, a renda irregular desses trabalhadores é contada como se fosse estável, o que pode levar à suspensão do benefício em um mês com mais diárias. O autor afirma que excluir essa renda remove o desestímulo a aceitar trabalho eventual. Ele argumenta que o registro em campo próprio no eSocial evita alertas automáticos de inconsistência no cadastro.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-22T04:56:56Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

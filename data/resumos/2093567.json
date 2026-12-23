@@ -1,0 +1,49 @@
+{
+ "id": 2093567,
+ "titulo": "Obriga o município de origem do paciente a reembolsar a cidade que o atendeu pelo SUS",
+ "tldr": [
+  "Quando o SUS de uma cidade atende morador de outra com 300 mil habitantes ou mais e sem plano de saúde, a cidade de origem terá de pagar o gasto em até 15 dias após ser avisada.",
+  "Prefeituras e redes municipais de saúde, pacientes atendidos fora da cidade onde moram e a Agência Nacional de Saúde Suplementar.",
+  "Pronto para votação na Comissão de Saúde da Câmara, com parecer favorável da relatoria em forma de substitutivo. Foi retirado de pauta em 16/12/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:22:35Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2093567",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1481736",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.656, de 1998"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "8c0e3cfa80ceb8ce",
+ "hash_tramitacao": "81672a699916792d",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O SUS é o sistema público de saúde, e cada prefeitura mantém sua rede de atendimento. A lei já obriga planos de saúde a reembolsar o SUS quando seus clientes usam a rede pública; o projeto cria regra parecida entre municípios.",
+  "na_pratica": [
+   "A cidade que atendeu prova o endereço do paciente por declaração dele ou pela origem do veículo que o levou; após 24 horas sem identificar, a busca acaba.",
+   "A cidade que atendeu confere se o paciente tem plano de saúde no cadastro da agência reguladora; se não tiver, envia ofício cobrando a cidade de origem.",
+   "O município de origem que atrasar paga juros de 1% ao mês e multa de 5%, e a dívida é inscrita em dívida ativa e cobrada na Justiça.",
+   "Os valores seguem a tabela usada no reembolso dos planos ao SUS, vão direto para a saúde da cidade credora e só podem pagar o próprio atendimento."
+  ],
+  "hoje": "Hoje a lei prevê reembolso só dos planos de saúde ao SUS: a operadora paga em 15 dias após a cobrança, com juros de 1% ao mês e multa de 10% se atrasar, e o dinheiro vai ao Fundo Nacional de Saúde.",
+  "segundo_o_autor": "Segundo a justificação, cidades que investem em saúde viram a primeira opção dos vizinhos e recebem pacientes de fora, o que sobrecarrega a rede. O autor afirma que alguns municípios preferem comprar ambulâncias para levar pacientes a outras cidades em vez de melhorar o próprio atendimento. Segundo ele, o reembolso segue a lógica do ressarcimento dos planos ao SUS e cria incentivo para cada cidade investir na sua rede.",
+  "depende_de": "Entra em vigor na publicação; cada município pode criar regras próprias, e a agência reguladora tem 90 dias, quando pedido, para liberar a consulta ao cadastro.",
+  "gerado_em": "2026-12-23T00:22:35Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "id": 2364569,
+ "titulo": "Garante a empregados domésticos o abono salarial do PIS e cria contribuição do patrão",
+ "tldr": [
+  "Empregados domésticos passam a ter direito ao abono salarial anual do PIS. Em troca, o empregador doméstico passa a recolher 1% sobre o salário para o PIS/Pasep.",
+  "Empregados domésticos e seus empregadores.",
+  "Tramita junto (apensado) ao PLP 10/2019 e chegou à Comissão de Trabalho da Câmara em 11/07/2023, último andamento."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:52:25Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2364569",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2277206",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei Complementar nº 150, de 2015",
+  "Lei nº 8.036, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "eca5fcc0c536b1f6",
+ "hash_tramitacao": "0ae23879c35abfb2",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O abono salarial do PIS é um pagamento anual a trabalhadores que ganham até dois salários mínimos de empregadores que contribuem para o PIS/Pasep. O Simples Doméstico é a guia única de impostos e contribuições paga pelo patrão doméstico.",
+  "na_pratica": [
+   "Empregados domésticos passam a ter direito ao abono salarial anual, nas regras que valem para os demais trabalhadores.",
+   "Empregadores domésticos passam a recolher 1% sobre o salário para o PIS/Pasep, na mesma guia do Simples Doméstico, até o dia 7 do mês seguinte.",
+   "Se o valor não for pago no prazo, o empregador paga os encargos previstos na legislação do imposto de renda."
+  ],
+  "hoje": "A guia do Simples Doméstico reúne INSS do empregado e do patrão, seguro contra acidentes, FGTS de 8%, 3,2% para indenização na demissão e imposto de renda. Não há contribuição para o PIS.",
+  "segundo_o_autor": "Segundo a justificação, o abono do PIS é o único direito trabalhista que o empregado doméstico não tem, porque a lei de 2015 não incluiu o patrão doméstico entre os que contribuem para o PIS. O autor afirma que criar essa contribuição, no mesmo percentual usado para outros contribuintes, remove a barreira. Ele cita a emenda constitucional de 2013 que igualou os direitos dos domésticos aos dos demais trabalhadores.",
+  "depende_de": "Entra em vigor na publicação, mas a contribuição de 1% só passa a ser cobrada 120 dias depois.",
+  "gerado_em": "2026-12-22T15:52:25Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

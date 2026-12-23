@@ -1,0 +1,47 @@
+{
+ "id": 2432404,
+ "titulo": "Torna públicos nome e CPF de condenados por crimes sexuais e cria cadastro nacional de consulta",
+ "tldr": [
+  "A consulta processual passa a mostrar nome, CPF, crime e pena do réu condenado em primeira instância por crimes sexuais listados na lei. Os dados da vítima continuam em sigilo.",
+  "Pessoas condenadas por crimes contra a dignidade sexual, a Justiça, que mantém a consulta processual, e qualquer cidadão que queira consultar os dados.",
+  "Virou a Lei 15.035 em 27/11/2024, com veto parcial. Em 08/12/2025, o Congresso comunicou à Câmara que vai analisar o veto."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-14T23:31:11Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2432404",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2419737",
+ "inteiro_teor": "completo",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/L15035.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "599600956bdf0997",
+ "hash_tramitacao": "a0fada8fa287342b",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Os crimes contra a dignidade sexual, como o estupro, estão no Código Penal. Hoje existe um Cadastro Nacional de Pessoas Condenadas por Crime de Estupro, cujos dados servem de base para o novo cadastro público.",
+  "na_pratica": [
+   "O sistema de consulta processual passa a mostrar nome completo, CPF, crime e pena do réu a partir da condenação em primeira instância.",
+   "O juiz pode manter o sigilo desses dados, desde que explique o motivo na decisão.",
+   "Se o réu for absolvido em recurso, os dados voltam a ficar em sigilo.",
+   "O réu condenado passa a ser monitorado por dispositivo eletrônico, e é criado o Cadastro Nacional de Pedófilos e Predadores Sexuais, aberto a consulta."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o sigilo imposto a todos esses processos impede que cidadãos e empregadores saibam quem foi condenado por crime sexual. Para o autor, tornar públicos o nome e o crime a partir da condenação em primeira instância ajuda a prevenir novos crimes e incentiva denúncias. Ele afirma que os dados da vítima precisam continuar em sigilo e que o cadastro de condenados por estupro, que já existe, não é público.",
+  "depende_de": "A lei vale desde a publicação. O texto não diz quem cria e mantém o cadastro nacional.",
+  "gerado_em": "2026-12-14T23:31:11Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "id": 2490307,
+ "titulo": "Cria sistema digital para avisar operadoras de saúde sobre decisões judiciais urgentes",
+ "tldr": [
+  "Operadoras e prestadores de saúde terão de cadastrar e-mail ou WhatsApp no Tribunal de Justiça do estado para receber na hora decisões liminares sobre remédios e tratamentos, pelo sistema “Saúde Justa”.",
+  "Operadoras de saúde, hospitais, clínicas, farmácias, Tribunais de Justiça, Ministério Público, Defensoria Pública e pacientes.",
+  "Pronto para votação na Comissão de Saúde da Câmara, com parecer da relatora pela aprovação mantido em 27/04/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:41:04Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2490307",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2873772",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "ee1caa5fe75cf271",
+ "hash_tramitacao": "464f6920c8e3732c",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Decisões liminares são ordens provisórias e urgentes de um juiz, como mandar fornecer um remédio ou tratamento a um paciente antes do fim do processo.",
+  "na_pratica": [
+   "Operadoras de saúde têm 30 dias após a publicação para cadastrar e-mail ou WhatsApp no Tribunal de Justiça do estado e não podem recusar as notificações.",
+   "Os Tribunais de Justiça devem conectar seus sistemas ao “Saúde Justa” para enviar as liminares automaticamente.",
+   "A operadora deve confirmar o recebimento, e o sistema permite informar à Justiça o cumprimento.",
+   "A operadora que não cumprir a liminar no prazo fica sujeita a multa e suspensão temporária de atividades."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, pacientes dependem de decisões judiciais para receber remédios e tratamentos urgentes, mas a comunicação lenta entre Justiça e operadoras atrasa o cumprimento. O autor afirma que o cadastro de e-mail ou WhatsApp garante que a operadora saiba da decisão e a cumpra rápido. Segundo ele, isso evita recusas no fornecimento de remédios e tratamentos.",
+  "depende_de": "Depende de normas conjuntas do Poder Executivo e do Judiciário; o texto não indica a fonte dos recursos para criar o sistema.",
+  "gerado_em": "2026-12-22T04:41:04Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

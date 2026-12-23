@@ -1,0 +1,49 @@
+{
+ "id": 2392870,
+ "titulo": "Muda as regras de pagamento das custas de recurso nos Juizados Especiais para evitar a perda do recurso",
+ "tldr": [
+  "Quem recorre nos Juizados Especiais passa a comprovar o pagamento das custas ao apresentar o recurso. Pagamento a menor, erro na guia ou falta de custas de citação não derrubam o recurso de imediato: há 2 dias úteis para corrigir.",
+  "Pessoas e empresas que recorrem de decisões nos Juizados Especiais Cíveis e seus advogados.",
+  "Na Comissão de Constituição e Justiça, o relator deu parecer pela aprovação com texto alternativo, junto com outro projeto apensado; o prazo de emendas terminou em 17/12/2026 sem emendas."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T05:54:08Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2392870",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2338951",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.099, de 1995"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "f0bcbf5136e83845",
+ "hash_tramitacao": "1dee49d50f9d45ab",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Os Juizados Especiais Cíveis julgam causas mais simples. Na primeira instância não há custas, mas quem recorre paga o chamado preparo; sem ele, o recurso é declarado deserto, ou seja, não é analisado.",
+  "na_pratica": [
+   "Quem recorre deve comprovar o pagamento das custas no momento em que apresenta o recurso, quando a lei exigir esse pagamento.",
+   "Se o valor pago for menor que o devido, o advogado é intimado e tem 2 dias úteis para completar antes de o recurso ser derrubado.",
+   "Erro no preenchimento da guia de custas não derruba o recurso; havendo dúvida, o relator deve intimar o recorrente para corrigir em 2 dias úteis.",
+   "Falta de pagamento das despesas de citação ou intimação só derruba o recurso se não for corrigida em 2 dias úteis após intimação."
+  ],
+  "hoje": "O pagamento das custas do recurso deve ser feito nas quarenta e oito horas seguintes à sua apresentação, sem aviso do juízo, e quem não paga perde o recurso.",
+  "segundo_o_autor": "Segundo a justificação, os Juizados estão derrubando recursos por falhas que poderiam ser corrigidas facilmente, como diferenças de centavos nas custas. O autor quer evitar abusos e permitir corrigir falhas sem aplicar a deserção. Ele lembra que a lei dos Juizados dispensa custas na primeira instância para facilitar o acesso à Justiça.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T05:54:08Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

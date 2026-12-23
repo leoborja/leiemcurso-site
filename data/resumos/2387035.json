@@ -1,0 +1,47 @@
+{
+ "id": 2387035,
+ "titulo": "Cria programa com pagamento extra a servidores do INSS para reduzir a fila de benefícios",
+ "tldr": [
+  "Servidores e peritos do INSS que aderirem podem receber R$ 68,00 ou R$ 75,00 conforme tabela de processos concluídos, para analisar pedidos atrasados. A lei também permite perícia por telemedicina e transforma cargos vagos.",
+  "Quem aguarda benefícios do INSS, servidores e peritos médicos do INSS, servidores federais, policiais e bombeiros do DF e servidores da Funai e da saúde indígena.",
+  "Virou a Lei 14.724, sancionada com vetos em 14/11/2023. Parte dos vetos foi derrubada em 09/05/2024 e promulgada em 23/05/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T00:16:27Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2387035",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2326876",
+ "inteiro_teor": "cortado",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/L14724.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "df09f5c7eebcdca6",
+ "hash_tramitacao": "2e493d8b22aba943",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O INSS administra aposentadorias e outros benefícios, que dependem de análise de documentos e, em alguns casos, de perícia médica.",
+  "na_pratica": [
+   "Entram no programa pedidos parados há mais de 45 dias e perícias em agências com espera acima de 30 dias ou com prazo judicial vencido.",
+   "Servidores que aderem e batem a meta normal podem receber R$ 68,00, e peritos R$ 75,00, conforme tabela de processos concluídos; o valor não entra na aposentadoria.",
+   "O Ministério da Previdência pode fazer perícias por telemedicina em municípios com falta de peritos ou espera longa.",
+   "São transformados 13.375 cargos vagos do governo federal em outros cargos, sem aumento de despesa."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a exposição de motivos, o projeto reúne reajustes de policiais e bombeiros do Distrito Federal, regras para servidores em terras indígenas e um programa para reduzir a fila do INSS. O Poder Executivo afirma que o reajuste das forças de segurança do DF cumpre acordo com as categorias e seria pago pelo fundo federal que mantém essas forças. Segundo ele, o texto também garante reajuste já concedido por medida provisória.",
+  "depende_de": "O programa durou 9 meses, prorrogáveis por 3, e sua vigência já se encerrou; dependia de ato conjunto de ministros e do limite do orçamento do INSS.",
+  "gerado_em": "2026-12-15T00:16:27Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "id": 2461762,
+ "titulo": "Muda regras de cadastros de devedores, como prazo para negativar e aviso de cada anotação",
+ "tldr": [
+  "O nome do consumidor só pode ir para cadastros de inadimplentes 30 dias após o vencimento, cada anotação exige aviso prévio por escrito, e acordo em dia na Justiça cancela a negativação.",
+  "Consumidores com dívidas, credores, empresas de proteção ao crédito como os cadastros de inadimplentes, e a Justiça.",
+  "Aguarda parecer na Comissão de Defesa do Consumidor, onde o relator foi designado em 23/04/2026. O PL 6958/2025 tramita junto com ele."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:50:12Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2461762",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2483718",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.078, de 1990",
+  "Lei nº 13.105, de 2015"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "60e24e5a5f39fd6a",
+ "hash_tramitacao": "b60155c8cc70fcc1",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Os cadastros de proteção ao crédito reúnem informações sobre dívidas de consumidores e são consultados por empresas antes de vender a prazo ou emprestar. O Código de Defesa do Consumidor define as regras desses cadastros.",
+  "na_pratica": [
+   "Credores só podem incluir a dívida em cadastros de inadimplentes 30 dias depois do primeiro dia útil após o vencimento.",
+   "Os cadastros devem avisar o consumidor por escrito antes de cada nova anotação, mesmo que já exista outra em seu nome.",
+   "O prazo de 5 anos de permanência da dívida no cadastro passa a contar do dia seguinte ao vencimento, inclusive para dados vindos de cartórios de protesto.",
+   "Na Justiça, a negativação do devedor é cancelada se houver acordo sobre a dívida sendo cumprido."
+  ],
+  "hoje": "A dívida pode ficar no cadastro por até cinco anos, sem regra sobre quando o prazo começa. O consumidor deve ser avisado por escrito só da abertura do cadastro, e a negativação judicial cai com pagamento, garantia ou fim da cobrança.",
+  "segundo_o_autor": "Segundo a justificação, as dificuldades financeiras levam muitos consumidores à inadimplência, e a lei não dá proteção suficiente na cobrança e na negativação. O autor afirma que as mudanças tornam o processo mais transparente e preservam a dignidade do devedor, ampliando a chance de recuperação financeira. Ele cita que a regra sobre o início do prazo de 5 anos segue decisão do Superior Tribunal de Justiça.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T04:50:12Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

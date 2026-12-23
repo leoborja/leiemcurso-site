@@ -1,0 +1,51 @@
+{
+ "id": 2544871,
+ "titulo": "Cria Farmácia Popular digital, com receita eletrônica e entrega em casa a idosos e pessoas com deficiência",
+ "tldr": [
+  "Usuários do SUS com receita eletrônica recebem um código no aplicativo Meu SUS Digital para retirar remédios em farmácias credenciadas. Idosos e pessoas com deficiência têm prioridade para entrega em casa.",
+  "Usuários do SUS, idosos, pessoas com deficiência, farmácias credenciadas, profissionais que prescrevem e o Ministério da Saúde.",
+  "Aprovado nas comissões da Pessoa Idosa (10/12/2025) e da Pessoa com Deficiência (17/03/2026). Aguarda parecer na Comissão de Saúde da Câmara; prazo de emendas terminou em 15/04/2026, sem emendas."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T14:11:47Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2544871",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2973595",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 14.063",
+  "Lei nº 8.080",
+  "Lei nº 13.021"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "ffdc11e1bc67c37d",
+ "hash_tramitacao": "e3e5444db9955add",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Farmácia Popular é um programa do SUS que oferece remédios de graça ou com desconto em farmácias privadas credenciadas, pagas pelo governo federal pelo Fundo Nacional de Saúde.",
+  "na_pratica": [
+   "Receitas devem ser assinadas eletronicamente e registradas na rede nacional de dados de saúde, gerando um código QR para retirada.",
+   "Farmácias credenciadas devem validar o código on-line, registrar cada entrega de remédio e guardar comprovante eletrônico.",
+   "A União paga a entrega em casa de remédios gratuitos para idosos (60+) e pessoas com deficiência; nos remédios com copagamento, o usuário pode ter de pagar parte.",
+   "Farmácias com irregularidades ficam sujeitas a advertência, multa, suspensão e descredenciamento."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o Farmácia Popular já é uma rede consolidada e a versão digital aproveita sistemas públicos existentes, como o Meu SUS Digital. O autor afirma que a receita eletrônica e o código QR reduzem filas e fraudes, e a entrega em casa vence barreiras de deslocamento de idosos e pessoas com deficiência. Ele cita que o programa tem \"cerca de 24 mil credenciados ativos\".",
+  "depende_de": "Entra em vigor 180 dias após publicada; o Executivo regulamenta em até 180 dias, e a entrega gratuita a idosos e pessoas com deficiência é paga pela União.",
+  "gerado_em": "2026-12-22T14:11:47Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "id": 2628182,
+ "titulo": "Cria uma identidade ligada ao CPF que reúne o histórico de empresas de cada empreendedor",
+ "tldr": [
+  "O histórico de empresas abertas e fechadas por uma pessoa fica reunido em um registro ligado ao CPF, que bancos podem consultar com autorização dela.",
+  "Empreendedores, em especial microempreendedores e pequenas empresas, e bancos autorizados pelo Banco Central.",
+  "Aguarda parecer da relatora na Comissão de Indústria, Comércio e Serviços da Câmara; o prazo de emendas terminou em 10/12/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T03:30:13Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2628182",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3137976",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.709, de 2018",
+  "Lei nº 10.406, de 2002"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "ff9b8019368ac6b6",
+ "hash_tramitacao": "8e20a087cb699251",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Cada empresa tem seu CNPJ, cadastro na Receita, e a lei separa o patrimônio da empresa do de seus sócios. Hoje o histórico fica ligado a cada CNPJ, não à pessoa.",
+  "na_pratica": [
+   "O registro reúne as empresas em que a pessoa foi sócia ou administradora, com datas de abertura e fechamento, porte e atividade.",
+   "Bancos podem consultar o registro e usar o histórico para conceder e precificar crédito, só com consentimento do empreendedor.",
+   "Dados de cadastros privados, como os de inadimplência, só entram com consentimento específico, e informações negativas têm prazo máximo."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, quem fecha uma empresa perde todo o histórico e, ao abrir outra, recomeça do zero perante bancos e mercado. O autor afirma que o registro, chamado de \"CNPJ Portátil\", passa a valorizar a trajetória da pessoa sem mudar a separação entre empresa e sócio. O autor cita que há mais de 20 milhões de CNPJ ativos.",
+  "depende_de": "Entra em vigor 180 dias após a publicação e depende de regulamento do Poder Executivo que defina o órgão gestor e as regras de consentimento.",
+  "gerado_em": "2026-12-22T03:30:13Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "id": 2355930,
+ "titulo": "Obriga a impressão do voto na urna eletrônica e a contagem dos votos impressos na própria seção",
+ "tldr": [
+  "O eleitor conferiria um voto impresso antes de confirmar, e, ao fim da votação, os votos em papel seriam contados na seção, com fiscais de partidos e do Ministério Público.",
+  "Eleitores, mesários, partidos, Ministério Público Eleitoral e Justiça Eleitoral.",
+  "Retirado pelo autor em 30/06/2023; tramitava junto a outro projeto sobre o mesmo tema."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T16:33:16Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2355930",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2258003",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.504, de 1997"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "f48550f05535ea7e",
+ "hash_tramitacao": "f81e69f32868bf14",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Nas eleições brasileiras, o voto é dado na urna eletrônica, e a apuração e a soma dos votos são feitas por sistema eletrônico organizado pela Justiça Eleitoral.",
+  "na_pratica": [
+   "A urna passa a imprimir cada voto, que o eleitor confere antes de ele cair automaticamente numa urna lacrada.",
+   "Após a votação, os votos impressos são contados na seção, e partidos e Ministério Público podem ter fiscais em cada uma.",
+   "Recontagens são feitas na seção, e o Tribunal Superior Eleitoral treina mesários e fiscais de partidos."
+  ],
+  "hoje": "A lei prevê votação e soma dos votos por sistema eletrônico, com registro digital de cada voto e assinatura digital do arquivo de votos ao fim da eleição.",
+  "segundo_o_autor": "Segundo a justificação, o voto impresso conferido pelo eleitor aumenta a confiança no processo eleitoral. O autor afirma que a fiscalização de partidos e do Ministério Público reduz as possibilidades de fraude. Ele diz ainda que contar os votos na seção torna o processo mais rápido.",
+  "depende_de": "Entra em vigor na data de publicação; as despesas seriam pagas pelo Tesouro Nacional.",
+  "gerado_em": "2026-12-22T16:33:16Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

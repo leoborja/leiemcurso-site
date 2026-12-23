@@ -1,0 +1,49 @@
+{
+ "id": 2238159,
+ "titulo": "Obriga a reduzir PIS e Cofins sobre combustíveis quando os estados reduzirem o ICMS",
+ "tldr": [
+  "A cada três meses, o governo federal passa a ter de reduzir o PIS e a Cofins sobre gasolina, diesel, gás de cozinha, querosene de aviação e etanol na mesma proporção da queda média do ICMS dos estados.",
+  "Fabricantes e importadores de combustíveis, a União e os consumidores de combustíveis.",
+  "Aprovado na Comissão de Minas e Energia em 04/11/2026. Desde 13/11/2026 aguarda escolha de relator na Comissão de Finanças e Tributação."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:44:44Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2238159",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1861886",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 10.865, de 2004",
+  "Lei nº 9.718, de 1998"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "5ddba71a041941df",
+ "hash_tramitacao": "980640ef8c9b02c7",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "PIS e Cofins são contribuições federais que podem ser cobradas como um valor fixo por volume de combustível. O ICMS é o imposto dos estados sobre a venda de mercadorias.",
+  "na_pratica": [
+   "O Poder Executivo deve definir a cada três meses um percentual de redução do PIS e da Cofins sobre gasolina, diesel, gás de cozinha e querosene de aviação.",
+   "Esse percentual é calculado pela queda da média do ICMS dos estados, comparada com a média do primeiro trimestre de 2020.",
+   "A mesma regra passa a valer para o etanol hidratado vendido como combustível."
+  ],
+  "hoje": "Hoje o Poder Executivo pode, se quiser, fixar percentuais de redução dessas contribuições e alterá-los ou extingui-los a qualquer momento, sem regra de cálculo definida em lei.",
+  "segundo_o_autor": "Segundo a justificação, os combustíveis pesam no custo de vida e hoje a redução do PIS e da Cofins depende só da vontade do governo federal. O autor afirma que a Constituição exige que a lei defina essas regras. Segundo ele, ligar a redução federal à queda do ICMS cria um esforço conjunto entre União e estados, sem que um deles perca mais arrecadação que o outro.",
+  "depende_de": "Entra em vigor na data da publicação, e o Poder Executivo deve fixar os percentuais de redução a cada três meses.",
+  "gerado_em": "2026-12-23T00:44:44Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

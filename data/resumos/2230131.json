@@ -1,0 +1,47 @@
+{
+ "id": 2230131,
+ "titulo": "Inclui o CPF dos pais entre os dados obrigatórios do registro de nascimento",
+ "tldr": [
+  "O registro de nascimento feito em cartório passa a ter de trazer o número do CPF do pai e da mãe, além dos dados que já constam hoje.",
+  "Pais que registram filhos, cartórios de registro civil e pessoas registradas.",
+  "Tramita junto (apensado) com o projeto PL 6469/2013, aguardando análise nas comissões da Câmara. O último andamento, uma nova apensação, foi em 01/12/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:30:03Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2230131",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1835762",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 6.015"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "d7ced07a493c713b",
+ "hash_tramitacao": "ca2724d91abfe9a9",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "",
+  "na_pratica": [
+   "Cartórios passam a ter de anotar o CPF dos pais no registro de cada nascimento.",
+   "Pais que registram um filho passam a ter de informar seus números de CPF ao cartório."
+  ],
+  "hoje": "Hoje, o registro de nascimento traz nome, naturalidade e profissão dos pais, onde se casaram, a idade da mãe e o endereço do casal, mas não o CPF.",
+  "segundo_o_autor": "Segundo a justificação, o CPF dos pais no registro ajuda a distinguir pessoas com o mesmo nome e agiliza processos na Justiça. O autor dá o exemplo das ações de pensão alimentícia, em que o CPF permite consultar contas bancárias do devedor pelo sistema que liga o Judiciário aos bancos.",
+  "depende_de": "Entra em vigor 30 dias depois de publicada.",
+  "gerado_em": "2026-12-23T00:30:03Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

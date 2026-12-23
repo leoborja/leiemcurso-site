@@ -1,0 +1,49 @@
+{
+ "id": 2338868,
+ "titulo": "Permite que indústrias de reciclagem usem créditos de ICMS na compra de material reciclável isento",
+ "tldr": [
+  "Indústrias que transformam resíduos sólidos poderiam abater do ICMS valores ligados à compra de recicláveis, mesmo quando essa compra é isenta ou não tributada, o que hoje a lei proíbe.",
+  "Indústrias de reciclagem de resíduos sólidos e os estados e o Distrito Federal, que cobram o ICMS.",
+  "Aguarda parecer na Comissão de Finanças e Tributação da Câmara, que designou relator em 12/05/2026. Depois passa pela CCJ e vai ao Plenário."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:55:56Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2338868",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2216675",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei Complementar nº 87, de 1996",
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "e79288d57c286e7e",
+ "hash_tramitacao": "4312ef7996b2c901",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O ICMS é o imposto estadual sobre a circulação de mercadorias. A empresa desconta do imposto que deve o valor já pago nas etapas anteriores, os chamados créditos. A Lei Kandir define essas regras para todo o país.",
+  "na_pratica": [
+   "Indústrias de reciclagem passariam a ter direito a crédito de ICMS ao comprar material reciclável como matéria-prima, mesmo em compra isenta ou não tributada.",
+   "O direito valeria também quando o pagamento do imposto é adiado e cobrado da indústria compradora no lugar do vendedor.",
+   "Quais materiais contam como recicláveis seria definido pela lei de cada estado."
+  ],
+  "hoje": "A Lei Kandir não dá direito a crédito de ICMS nas compras isentas ou não tributadas, nem nas de mercadorias sem relação com a atividade da empresa.",
+  "segundo_o_autor": "Segundo a justificação, os estados costumam adiar o ICMS na venda de sucata e cobrá-lo da indústria compradora, que fica sem direito a crédito. O autor afirma que isso cobra mais imposto da reciclagem do que da indústria que usa matéria-prima extraída da natureza. Segundo ele, a Constituição permite essa exceção, e a mudança apoia a Política Nacional de Resíduos Sólidos.",
+  "depende_de": "Entraria em vigor na publicação. A lista de materiais depende da lei de cada estado.",
+  "gerado_em": "2026-12-23T00:55:56Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

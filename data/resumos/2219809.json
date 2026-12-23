@@ -1,0 +1,50 @@
+{
+ "id": 2219809,
+ "titulo": "Obriga bancos a liberar financiamento imobiliário na assinatura da escritura, antes do registro",
+ "tldr": [
+  "O dinheiro do financiamento imobiliário não pode mais ser retido até o registro do imóvel se houver escritura feita em cartório de notas da cidade do imóvel. Cartórios poderão trabalhar em meio eletrônico.",
+  "Compradores de imóvel financiado, bancos e financeiras do setor imobiliário, tabeliães de notas e cartórios de registro de imóveis.",
+  "A Comissão de Finanças e Tributação aprovou em 01/10/2025 parecer pela rejeição. Desde 08/10/2025 está na Comissão de Constituição e Justiça, aguardando relator."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T01:10:08Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2219809",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1805788",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.514, de 1997",
+  "Lei nº 8.935, de 1994"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "32847b29346c5930",
+ "hash_tramitacao": "75b199ec093b86ed",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Sistema de Financiamento Imobiliário reúne bancos e financeiras que emprestam para compra de imóveis. A escritura é feita no cartório de notas; o registro, que dá a propriedade, no cartório de registro de imóveis.",
+  "na_pratica": [
+   "Financiadoras de imóveis ficam proibidas de reter o pagamento quando houver escritura pública lavrada por tabelião da cidade do imóvel.",
+   "Nesse caso, o tabelião deve enviar a escritura eletronicamente ao cartório de imóveis, que registra ou faz exigências.",
+   "Cartórios de notas e de registro podem fazer seus atos em papel ou meio eletrônico, com certificado digital.",
+   "Em atos eletrônicos, a parte só pode escolher tabelião do estado do imóvel ou do estado onde mora."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a liberação do crédito só ocorre no registro do imóvel, o que pode levar mais de 6 (seis) meses. O autor afirma que liberar o dinheiro na escritura dá mais rapidez, já que o comprador paga o vendedor nesse momento. Ele argumenta que limitar a escolha do tabelião ao estado do imóvel evita disputa entre estados por causa das diferentes tabelas de taxas de cartório.",
+  "depende_de": "O texto não informa a data em que entra em vigor.",
+  "gerado_em": "2026-12-23T01:10:08Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

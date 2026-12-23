@@ -1,0 +1,49 @@
+{
+ "id": 2468530,
+ "titulo": "Proíbe valor mínimo de recarga no celular pré-pago e fixa validade mínima de 90 dias para os créditos",
+ "tldr": [
+  "O cliente pode recarregar qualquer valor, os créditos valem pelo menos 90 dias e a operadora deve informar a validade, oferecer consulta gratuita do saldo e avisar antes de o crédito acabar.",
+  "Usuários de telefonia pré-paga e as operadoras de telecomunicações.",
+  "Tramita junto com outro projeto na Comissão de Defesa do Consumidor da Câmara; em 29/08/2025 recebeu outro projeto apensado."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T14:49:15Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2468530",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2819490",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.472, de 1997"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "b5a358ad28cb409e",
+ "hash_tramitacao": "b2f9f4e492679349",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "No serviço pré-pago, o cliente paga antes por créditos que usa em ligações e internet. A Lei Geral de Telecomunicações dá à União, por meio do órgão regulador, a tarefa de organizar e fiscalizar esses serviços.",
+  "na_pratica": [
+   "Operadoras devem permitir recargas de qualquer valor, sem limite de quantidade, e podem variar a validade conforme o valor, sem baixar de 90 dias.",
+   "Ao recarregar, a validade de créditos antigos, mesmo vencidos, passa a ser a mais longa entre eles e os novos.",
+   "Operadoras devem informar a validade antes da compra, inclusive nos pontos de recarga, e oferecer consulta grátis do saldo por canal digital e por telefone.",
+   "Operadoras devem avisar o cliente quando os créditos estiverem perto de acabar ou de vencer."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, operadoras fixam recargas mínimas altas e prazos curtos de validade, e o cliente perde saldo pago. O autor afirma que a validade mínima, a recarga livre e a consulta gratuita dão mais controle ao consumidor. Ele cita dados da Anatel de que 42,56% dos acessos móveis eram pré-pagos em setembro de 2024 e diz que essas práticas empurram clientes para planos pós-pagos.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T14:49:15Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

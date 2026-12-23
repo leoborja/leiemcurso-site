@@ -1,0 +1,49 @@
+{
+ "id": 2400917,
+ "titulo": "Define regras para empresas que prestam serviços automatizados com inteligência artificial",
+ "tldr": [
+  "Quem presta serviço com IA sem intermediação humana passa a ter de se registrar na autoridade de proteção de dados, avisar o usuário e oferecer revisão humana de reclamações.",
+  "Pessoas e empresas que prestam serviços automatizados com IA e os usuários desses serviços.",
+  "Aguarda parecer na Comissão de Cultura da Câmara, que designou nova relatora em 20/05/2025; a relatoria anterior havia dado parecer pela rejeição em 10/12/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T07:01:01Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2400917",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2354386",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.709, de 2018"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "00041bc592312057",
+ "hash_tramitacao": "27e4a1298bbd285c",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Lei Geral de Proteção de Dados (LGPD) regula o uso de dados pessoais por empresas e governos e é fiscalizada por uma autoridade nacional. O projeto usa essa estrutura para regular serviços com inteligência artificial.",
+  "na_pratica": [
+   "Prestadores de serviço com IA passam a ser tratados como responsáveis pelos dados pessoais, com as obrigações da LGPD.",
+   "Esses prestadores devem se registrar na autoridade de proteção de dados e entregar um relatório de riscos atualizado todo ano.",
+   "O usuário deve ser avisado de que o serviço usa IA e pode pedir que uma pessoa revise sua reclamação.",
+   "Serviços que usam obras artísticas ou científicas seguem as regras de direito autoral."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o projeto já aprovado pela Câmara sobre IA é genérico e o do Senado, com 45 artigos, detalhado demais. A proposta seria um meio termo, apoiando-se na LGPD para fiscalizar e punir sem criar novos órgãos. O autor afirma que o modelo permite o desenvolvimento do setor com garantias aos usuários.",
+  "depende_de": "Entra em vigor um ano após a publicação.",
+  "gerado_em": "2026-12-22T07:01:01Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

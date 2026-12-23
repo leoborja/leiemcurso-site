@@ -1,0 +1,47 @@
+{
+ "id": 1202203903,
+ "titulo": "Muda os critérios de divisão do ICMS entre os municípios mineiros, com novas regras para a educação",
+ "tldr": [
+  "A parte do ICMS ligada à educação passa a ser dividida por índices de aprendizagem, rendimento, atendimento e gestão escolar, e mudam regras de área, mata seca, esportes e mínimo per capita.",
+  "Os municípios de Minas Gerais, a Fundação João Pinheiro e a Secretaria de Estado de Educação.",
+  "Virou a Lei nº 24.431, sancionada pelo Governador em 14/09/2023. Foi aprovada em 2º turno e em redação final em 31/08/2023; tramitou anexada a outro projeto."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T01:20:56Z",
+ "revisado": false,
+ "url_fonte": "https://www.almg.gov.br/projetos-de-lei/PL/3903/2022",
+ "url_inteiro_teor": "https://www.almg.gov.br/atividade-parlamentar/projetos-de-lei/texto/?tipo=PL&num=3903&ano=2022",
+ "inteiro_teor": "completo",
+ "texto_final": "https://www.almg.gov.br/legislacao-mineira/texto/LEI/24431/2023/",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "a4b5696efb04ca9e",
+ "hash_tramitacao": "ef37b14cc249af6d",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Parte do ICMS, imposto estadual, pertence aos municípios. Uma lei estadual de 2009 define os critérios para dividir essa parte entre as cidades mineiras, e a Fundação João Pinheiro calcula os índices.",
+  "na_pratica": [
+   "Na parcela da educação, 50% vai por desempenho em provas do 2º, 5º e 9º ano, ponderado por participação e nível socioeconômico.",
+   "Outros 20% vão por aprovação, abandono e idade-série; 15% por atendimento, como tempo integral; 15% por gestão e infraestrutura escolar.",
+   "Municípios com ICMS por habitante abaixo de 50% da média estadual recebem complemento; sem nenhum nessa situação, o valor vai ao ICMS Solidário.",
+   "A Fundação João Pinheiro publica os índices de educação até 31 de agosto de cada ano, com dados da Secretaria de Educação."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, uma emenda à Constituição de 2020 exige que os estados dividam ao menos 10 pontos percentuais do ICMS municipal por resultados de aprendizagem. O autor afirma que o projeto eleva o critério educação para cumprir essa regra. Ele também propõe aumentar os critérios de esportes, turismo, presídios e mínimo per capita, reduzindo só o valor adicionado fiscal.",
+  "depende_de": "Entra em vigor na publicação, mas vale para a divisão do dinheiro a partir de 1º de janeiro do ano seguinte; o questionário socioeconômico depende de regulamento.",
+  "gerado_em": "2026-12-15T01:20:56Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "id": 2600004,
+ "titulo": "Permite usar créditos de energia gerada pelo próprio consumidor em imóveis atendidos por outra distribuidora",
+ "tldr": [
+  "Quem gera a própria energia poderá abater créditos na conta de luz de outros imóveis seus atendidos por distribuidora diferente, pagando uma tarifa extra definida pela ANEEL.",
+  "Pessoas e empresas que geram a própria energia e têm imóveis ou filiais em áreas de distribuidoras distintas, além das distribuidoras.",
+  "Tramita junto (apensado) com o PL 3404/2025 na Comissão de Defesa do Consumidor da Câmara; último andamento em 19/05/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T07:40:31Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2600004",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3075809",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 14.300, de 2022"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "d518a066729d658f",
+ "hash_tramitacao": "cf64ef89bb8c8528",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Quem instala placas solares ou outra geração pequena injeta na rede a energia que sobra e recebe créditos para abater na conta de luz, num sistema de compensação regulado pela ANEEL, a agência do setor elétrico.",
+  "na_pratica": [
+   "Consumidores que geram energia podem mandar créditos para outras unidades suas, inclusive filiais, atendidas por outra distribuidora, se aderirem voluntariamente.",
+   "Empresas com os mesmos 8 primeiros dígitos do CNPJ contam como mesmo titular.",
+   "A unidade que recebe os créditos paga uma tarifa específica, calculada pela ANEEL, sem repassar custos a outros consumidores.",
+   "A Câmara de Comercialização de Energia Elétrica faz a contabilização e o acerto financeiro entre as distribuidoras."
+  ],
+  "hoje": "Os créditos só podem ser usados em outras unidades do mesmo titular se elas forem atendidas pela mesma distribuidora.",
+  "segundo_o_autor": "Segundo a justificação, empresas com matriz e filiais geram energia limpa numa unidade, mas não podem usar os créditos em outras atendidas por distribuidoras diferentes. O autor afirma que o texto cria só uma compensação contábil, sem transporte físico de energia. Ele diz que a tarifa específica preserva as distribuidoras e evita repasse de custos a quem não participa.",
+  "depende_de": "A ANEEL deve regulamentar em até 180 dias e pode autorizar projetos-piloto; a lei vale na publicação.",
+  "gerado_em": "2026-12-22T07:40:31Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

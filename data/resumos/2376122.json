@@ -1,0 +1,47 @@
+{
+ "id": 2376122,
+ "titulo": "Permite assinatura eletrônica no apoio a projetos de lei de iniciativa popular",
+ "tldr": [
+  "Eleitores poderão apoiar projetos de lei de iniciativa popular com assinatura eletrônica, além da assinatura em papel, seguindo padrão definido pela Câmara dos Deputados.",
+  "Eleitores que apoiam projetos de iniciativa popular, os organizadores desses projetos e a Câmara dos Deputados.",
+  "Tramita junto com outro projeto (apensado), com análise prevista no Plenário da Câmara; último andamento em 18/08/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:52:25Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2376122",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2307238",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.709, de 1998"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "544350ab7c6d5192",
+ "hash_tramitacao": "ee4c33d37800dc7b",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A iniciativa popular permite que eleitores apresentem um projeto de lei à Câmara dos Deputados. Para isso, o projeto precisa do apoio por assinatura de uma parcela mínima do eleitorado.",
+  "na_pratica": [
+   "Eleitores podem apoiar um projeto de iniciativa popular por assinatura eletrônica ou pela assinatura em papel.",
+   "A Câmara dos Deputados define o padrão da assinatura eletrônica aceita, seguindo a lei federal sobre assinaturas eletrônicas."
+  ],
+  "hoje": "O projeto precisa ser assinado por no mínimo um por cento do eleitorado nacional, em pelo menos cinco estados, com no mínimo três décimos por cento dos eleitores de cada um. A lei não fala em assinatura eletrônica.",
+  "segundo_o_autor": "Segundo a justificação, a lei de 2020 sobre assinaturas eletrônicas não bastou para que órgãos públicos passassem a usá-las. O texto aplica essa assinatura ao apoio a projetos populares, o que, segundo o autor, torna a contagem mais rápida e segura. Ele destaca que a assinatura em papel continua valendo.",
+  "depende_de": "Depende de a Câmara dos Deputados definir o padrão de assinatura eletrônica; a lei vale na publicação.",
+  "gerado_em": "2026-12-22T15:52:25Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

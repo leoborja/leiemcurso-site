@@ -1,0 +1,50 @@
+{
+ "id": 2418806,
+ "titulo": "Cria programa para renegociar dívidas de pequenas e médias empresas com garantia de fundo federal",
+ "tldr": [
+  "Empresas inadimplentes há mais de 90 dias, com receita anual de até R$ 20.000.000,00, podem quitar dívidas à vista com desconto ou com novo empréstimo de juros de até 1,4% ao mês e prazo de até 60 meses.",
+  "Pequenas e médias empresas endividadas, credores como bancos e lojas, instituições financeiras e o fundo federal de garantia FGO.",
+  "Tramita junto com o PL 4857/2023 na Comissão de Finanças e Tributação da Câmara, onde foi designado relator em 17/12/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:04:16Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2418806",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2390140",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 13.999, de 2020",
+  "Lei nº 12.087, de 2009"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "6cf053f0d1513a46",
+ "hash_tramitacao": "982b669249c4ac43",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O FGO é um fundo federal que garante empréstimos a pequenos negócios: se a empresa não paga, o fundo cobre o banco. Hoje ele garante as operações do Pronampe, programa de crédito para micro e pequenas empresas.",
+  "na_pratica": [
+   "Empresas com dívidas atrasadas há mais de 90 dias podem aderir por uma plataforma digital e escolher quais dívidas renegociar.",
+   "Bancos que emprestarem para quitar dívidas devem cobrar no máximo 1,4% ao mês, com prazo de 2 a 60 meses, e podem ter garantia do FGO de até R$ 2.000.000,00 por empresa.",
+   "Credores devem tirar o nome da empresa dos cadastros de inadimplentes em até 5 dias úteis após receber o pagamento.",
+   "Dívidas com garantia real, de crédito rural ou de financiamento imobiliário ficam fora do programa, que vale até 31 de dezembro de 2024."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, pequenos e médios negócios ainda sofrem com efeitos da pandemia de Covid-19, o que elevou dívidas e atrasos. O autor afirma que o Desenrola para pessoas físicas ajudou, mas faltava algo para empresas. Segundo ele, usar o fundo de garantia do Pronampe cria incentivo para tirar empresas da inadimplência.",
+  "depende_de": "Entra em vigor na publicação, mas requisitos e condições dependem de regulamento do Poder Executivo; o programa vale até 31 de dezembro de 2024.",
+  "gerado_em": "2026-12-22T15:04:16Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

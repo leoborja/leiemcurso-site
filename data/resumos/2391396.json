@@ -1,0 +1,48 @@
+{
+ "id": 2391396,
+ "titulo": "Cria programa que dá vale mensal para famílias de baixa renda comprarem carne",
+ "tldr": [
+  "Famílias pobres passam a receber todo mês um vale de no mínimo 80% do preço médio nacional do quilo da carne bovina, pago de preferência à mulher responsável.",
+  "Famílias no CadÚnico com renda por pessoa de até meio salário mínimo e famílias com alguém que recebe o BPC.",
+  "Aguarda designação de relator na Comissão de Previdência, Assistência Social, Infância, Adolescência e Família da Câmara; a relatora deixou a comissão sem parecer em 07/04/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T05:08:34Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2391396",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2335149",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.742, de 1993"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "c38e2db42732ed73",
+ "hash_tramitacao": "a63fb42768a8222e",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O CadÚnico é o cadastro federal de famílias de baixa renda usado por programas sociais. O BPC é o benefício de um salário mínimo pago a idosos de 65 anos ou mais e a pessoas com deficiência sem meios de se manter.",
+  "na_pratica": [
+   "Famílias do CadÚnico com renda por pessoa de até meio salário mínimo, ou com alguém que recebe BPC, podem receber o vale.",
+   "O valor mensal é de no mínimo 80% da média do preço nacional do quilo da carne bovina nos 6 meses anteriores.",
+   "O Poder Executivo organiza o programa usando a estrutura do Bolsa Família e limita o número de famílias ao dinheiro previsto no orçamento."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a alta do preço da carne bovina restringe o consumo de proteína pelas famílias pobres, que acabam com alimentação desequilibrada. O vale mensal atrelado ao preço da carne garante acesso a essa proteína. O autor cita o retorno do país ao Mapa da Fome da ONU e o direito à alimentação previsto na Constituição.",
+  "depende_de": "Depende de regulamento do Poder Executivo e do dinheiro previsto no orçamento; o texto não indica a fonte dos recursos.",
+  "gerado_em": "2026-12-22T05:08:34Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

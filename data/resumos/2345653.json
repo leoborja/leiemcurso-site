@@ -1,0 +1,44 @@
+{
+ "id": 2345653,
+ "titulo": "Cria cadastro nacional de pesquisas com remédios experimentais contra o câncer",
+ "tldr": [
+  "Passa a existir um cadastro público que reúne todas as pesquisas abertas com remédios experimentais contra o câncer aprovadas pelas regras de ética médica.",
+  "Pacientes com câncer, profissionais de saúde, centrais estaduais que marcam consultas e os Ministérios da Saúde e da Ciência e Tecnologia.",
+  "Aprovada nas comissões da Câmara, com texto final aprovado em 12/08/2026. Foi enviada ao Senado em 20/10/2026, onde aguarda análise."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T23:56:17Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2345653",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2230809",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "78b891b75c30d720",
+ "hash_tramitacao": "f43d569f566e9043",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Remédios experimentais são drogas ainda em teste em pesquisas clínicas. Essas pesquisas seguem protocolos, regras sobre quem pode participar, e precisam cumprir normas de ética médica.",
+  "na_pratica": [
+   "O cadastro deve divulgar em todo o país, de forma organizada, os protocolos de pesquisa abertos com remédios experimentais contra o câncer.",
+   "O público em geral, profissionais de saúde registrados e as centrais estaduais de marcação de consultas passam a ter acesso às informações.",
+   "Os Ministérios da Saúde e da Ciência e Tecnologia, ou um órgão indicado por eles, organizam os dados."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o câncer está entre as doenças que mais matam, e o autor cita que no Brasil morrem cerca de 225.000 pessoas por ano pela doença. O cadastro funcionaria como uma central de protocolos com novas drogas, para que médicos e pacientes encontrem tratamentos adequados ao tipo de câncer. O autor afirma que o projeto não gera custo, porque usaria estruturas já existentes, e que a ideia surgiu de casos apontados pelo conselho de medicina do Rio Grande do Sul.",
+  "depende_de": "Entra em vigor 45 dias após a publicação; o texto não indica a fonte dos recursos.",
+  "gerado_em": "2026-12-22T23:56:17Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "id": 2555826,
+ "titulo": "Reduz para 5 anos o prazo mínimo de guarda das imagens de exames médicos em meio digital",
+ "tldr": [
+  "Imagens de exames, como tomografias e mamografias, podem ser guardadas só em meio digital por no mínimo 5 anos. Os laudos continuam guardados por no mínimo 20 anos, também em meio digital.",
+  "Hospitais, clínicas e laboratórios que fazem exames, incluindo serviços públicos, e os pacientes.",
+  "Aguarda parecer na Comissão de Saúde da Câmara, onde um novo relator foi escolhido em 15/05/2026 depois que o anterior saiu sem parecer."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T14:11:52Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2555826",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2990766",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.787, de 2018"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "f6fe0a83d2517c6d",
+ "hash_tramitacao": "853a4ba4bbc78f13",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O prontuário é o registro de saúde do paciente. Uma lei de 2018 regula sua digitalização e guarda em sistemas eletrônicos, junto com a lei de proteção de dados pessoais.",
+  "na_pratica": [
+   "Serviços de saúde podem guardar as imagens de exames apenas em formato digital por no mínimo 5 anos a partir do exame, salvo norma técnica com prazo maior.",
+   "Os laudos dos exames devem ser guardados em formato digital por no mínimo 20 anos.",
+   "A guarda deve seguir regras de segurança da Autoridade Nacional de Proteção de Dados e do Conselho Federal de Medicina.",
+   "O paciente deve ser informado, na hora do exame, dos prazos de guarda e do direito de acessar imagens e laudos."
+  ],
+  "hoje": "A lei permite eliminar prontuários, em papel ou digitais, só depois de no mínimo 20 anos do último registro, salvo prazos diferentes definidos em regulamento.",
+  "segundo_o_autor": "Segundo a justificação, guardar imagens de exames por 20 anos custa caro, sobretudo para serviços públicos e pequenos prestadores. O autor afirma que o laudo assinado é o documento de maior valor clínico e judicial, por isso fica por 20 anos, enquanto a imagem pode ficar 5. Ele argumenta que 5 anos é o prazo da Justiça para ações por erro médico e segue a prática internacional.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-22T14:11:52Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

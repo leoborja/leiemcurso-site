@@ -1,0 +1,50 @@
+{
+ "id": 2423893,
+ "titulo": "Exclui descontos de ICMS dados por estados da cobrança de IRPJ, CSLL, PIS e Cofins",
+ "tldr": [
+  "Descontos de ICMS dados pelos estados após o cálculo do imposto deixam de entrar no cálculo de IRPJ, CSLL, PIS e Cofins e ficam fora da lei de 2023 sobre incentivos, sem exigência de provar investimento.",
+  "Empresas que recebem benefícios de ICMS dos estados e a Receita Federal.",
+  "Aguarda parecer na Comissão de Finanças e Tributação da Câmara; voltou ao relator em 08/07/2026. O parecer de 05/12/2024 foi pela incompatibilidade com o orçamento."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T06:21:21Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2423893",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2401164",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 14.789, de 2023",
+  "Lei nº 6.404, de 1976",
+  "Lei nº 5.172, de 1966"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "345c5dd6cbed8903",
+ "hash_tramitacao": "d182f5e243c03d6e",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O ICMS é o imposto estadual sobre circulação de mercadorias. Estados concedem descontos nele, como o crédito presumido, e a União discute se esses valores devem pagar tributos federais.",
+  "na_pratica": [
+   "Empresas com crédito presumido ou outro desconto de ICMS após o cálculo do imposto deixam de pagar IRPJ, CSLL, PIS e Cofins sobre esse benefício.",
+   "Essas empresas não precisam provar que o benefício serviu para implantar ou ampliar negócio, nem guardar o valor em reserva no balanço.",
+   "Por ser apresentada como lei interpretativa, a regra pode alcançar fatos passados, sem aplicar multas."
+  ],
+  "hoje": "A lei de 2023 permite a empresas tributadas pelo lucro real com incentivo para implantar ou ampliar negócios calcular um crédito fiscal, sob condições.",
+  "segundo_o_autor": "Segundo a justificação, União e empresas discutem há décadas se incentivos de ICMS devem pagar tributos federais. O autor afirma que a lei de 2023 abriu espaço para tributar todos esses incentivos e gerou milhares de ações judiciais. O autor cita redução de \"até 43,25%\" dos incentivos estaduais, e invoca decisões do STJ e do STF.",
+  "depende_de": "Entra em vigor na publicação e vale também para fatos anteriores, por ser lei interpretativa.",
+  "gerado_em": "2026-12-22T06:21:21Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

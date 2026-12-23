@@ -1,0 +1,50 @@
+{
+ "id": 2403070,
+ "titulo": "Cria compensação da União, de 2024 a 2033, a municípios que perderam salário-educação por decisão judicial",
+ "tldr": [
+  "Municípios que perderam salário-educação por decisão judicial receberiam compensação decrescente, de 100% da perda em 2024 a 10% em 2033. Para pagar, cria cobrança extra de até 1% sobre a folha de salários das empresas.",
+  "Municípios que perderam recursos do salário-educação, empresas que pagam a contribuição e a União.",
+  "Aguarda parecer na Comissão de Educação da Câmara; relator designado novamente em 28/04/2026. Outro projeto sobre o tema tramita junto."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:41:04Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2403070",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2357933",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.424, de 1996",
+  "Lei nº 8.212, de 1991"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "90955910817c56b7",
+ "hash_tramitacao": "00c962876dd6306f",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O salário-educação é uma contribuição paga pelas empresas sobre a folha de salários e repartida entre União, estados e municípios para financiar a educação básica pública.",
+  "na_pratica": [
+   "Municípios com queda de arrecadação por decisão judicial definitiva até 31/12/2023 recebem da União 100% da perda em 2024, 90% em 2025, e assim por diante até 10% em 2033.",
+   "A partir de 2034, a compensação acaba; os valores são corrigidos pela inflação medida pelo IPCA.",
+   "Empresas pagam alíquota extra de até 1% sobre a remuneração dos empregados durante a transição, reduzida à medida que a compensação cai.",
+   "O Tribunal de Contas da União faz os cálculos da compensação."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, uma decisão do STF passou a dividir o salário-educação só pelo número de alunos, e municípios de estados com arrecadação maior perderam recursos. O autor afirma que gastos com educação são difíceis de cortar e propõe transição gradual paga com cobrança extra temporária. Ele cita cálculo da Confederação Nacional de Municípios de que Santa Catarina perderá mais de R$ 176 milhões.",
+  "depende_de": "Entra em vigor na publicação; detalhes técnicos dependem de ato do Poder Executivo, e a compensação é paga com a alíquota extra de até 1% sobre a folha.",
+  "gerado_em": "2026-12-22T04:41:04Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

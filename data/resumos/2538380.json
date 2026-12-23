@@ -1,0 +1,49 @@
+{
+ "id": 2538380,
+ "titulo": "Muda o cálculo do teto das emendas parlamentares ao orçamento, usando 2016 como ano-base",
+ "tldr": [
+  "O teto das emendas individuais e das emendas não obrigatórias deixa de partir do valor do ano anterior e passa a partir do valor do orçamento de 2016, corrigido.",
+  "Deputados e senadores, que apresentam emendas ao orçamento, e os órgãos que recebem esse dinheiro.",
+  "Pronto para votação na Comissão de Finanças e Tributação, com parecer favorável de 29/05/2026; retirado de pauta em 10/06/2026. Depois vai à Comissão de Constituição e Justiça e ao Plenário."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T06:21:21Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2538380",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2961110",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei Complementar nº 210, de 2024",
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "db3f1a07cf9228bc",
+ "hash_tramitacao": "1e5c3b77a7756699",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Emendas parlamentares são a parte do orçamento federal em que deputados e senadores indicam onde gastar. Uma lei complementar de 2024 fixa um limite de crescimento para esse valor a cada ano.",
+  "na_pratica": [
+   "As emendas individuais, de execução obrigatória, passam a ter teto calculado a partir do valor do orçamento de 2016, corrigido pela regra do limite de gastos federal.",
+   "As emendas não obrigatórias passam a ter teto a partir do valor de 2016, corrigido pela inflação medida pelo IPCA.",
+   "As emendas de bancada estadual seguem com teto igual ao do ano anterior, corrigido pela regra do limite de gastos."
+  ],
+  "hoje": "Desde 2026, o teto das emendas é o do ano anterior, corrigido pela regra de gastos federal; nas emendas não obrigatórias, pela inflação medida pelo IPCA.",
+  "segundo_o_autor": "Segundo a justificação, as emendas cresceram a ponto de ocupar parte grande dos gastos livres da União, o que tira espaço de outros investimentos. Voltar ao valor de 2016 como base reduziria esse peso; o autor diz que 2016 é anterior ao crescimento das emendas de relator. O autor cita que, com a regra em 2025, haveria economia estimada em R$ 13,5 bilhões.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T06:21:21Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

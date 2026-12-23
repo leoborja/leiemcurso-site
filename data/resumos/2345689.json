@@ -1,0 +1,48 @@
+{
+ "id": 2345689,
+ "titulo": "Tira repasses vinculados e doações do cálculo de gastos com pessoal de estados e municípios",
+ "tldr": [
+  "Repasses federais de uso definido, doações e transferências internacionais deixam de contar como receita para o limite de gastos com pessoal. Salários pagos com esse dinheiro também deixam de contar como despesa.",
+  "Estados, Distrito Federal e municípios, incluindo seus Poderes Executivo e Legislativo.",
+  "Tramita junto com o PLP 1/2007 desde 29/03/2023 e depende de votação no Plenário. Em 19/06/2023 o autor pediu que volte a tramitar sozinho."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:53:53Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2345689",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2230890",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei Complementar nº 101"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "05c8b0511079ad0d",
+ "hash_tramitacao": "af7a3a99fa682c90",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Lei de Responsabilidade Fiscal define regras para as contas públicas. Ela usa a receita corrente líquida, soma das receitas de 12 meses com descontos, e a despesa total com pessoal, que inclui salários, aposentadorias e encargos.",
+  "na_pratica": [
+   "Estados e municípios passam a descontar da receita corrente líquida os repasses da União com uso definido, além de doações e transferências internacionais.",
+   "Gastos com pessoal pagos com esses repasses, doações ou transferências internacionais deixam de entrar na despesa total com pessoal.",
+   "O Poder Executivo federal define quais repasses da União são considerados de uso vinculado."
+  ],
+  "hoje": "Hoje os estados descontam da receita corrente líquida, entre outros itens, as parcelas entregues aos municípios pela Constituição, e a despesa com pessoal soma os gastos com ativos, inativos e pensionistas.",
+  "segundo_o_autor": "Segundo a justificação, repasses federais com destino fixo aumentam a receita dos entes e abrem espaço para que o Legislativo local amplie a folha. O autor afirma que esse gasto extra acaba pago com dinheiro livre do Executivo, o que desorganiza as finanças. Segundo ele, tirar esses valores dos dois lados da conta evita isso sem punir o Executivo.",
+  "depende_de": "Entra em vigor na data da publicação; o Poder Executivo federal define quais repasses têm uso vinculado.",
+  "gerado_em": "2026-12-22T15:53:53Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "id": 2466366,
+ "titulo": "Obriga hospitais e clínicas a enviar dados de atendimento à ANS para avaliar planos de saúde",
+ "tldr": [
+  "A ANS passa a receber dados diários de atendimento direto de hospitais, clínicas e laboratórios, sem passar pelas operadoras, e divulga notas e relatórios trimestrais das operadoras.",
+  "Operadoras de planos de saúde, hospitais, clínicas e laboratórios, a ANS e os beneficiários de planos.",
+  "Parecer pela aprovação apresentado em 18/06/2025 na Comissão de Defesa do Consumidor da Câmara, onde está pronto para votação."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T06:31:09Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2466366",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2814280",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.961, de 2000",
+  "Lei nº 9.656, de 1998"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "90cf5ad89b65caea",
+ "hash_tramitacao": "5d08c011b3641e7a",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A ANS é a agência federal ligada ao Ministério da Saúde que regula e fiscaliza os planos de saúde. A lei já lhe dá a tarefa de fixar critérios para medir a qualidade dos serviços das operadoras.",
+  "na_pratica": [
+   "Prestadores de saúde devem enviar todo dia à ANS, por meio eletrônico, dados de atendimentos, tempo de espera e resultados clínicos, respeitando a lei de proteção de dados.",
+   "A ANS deve publicar relatórios trimestrais e uma pontuação pública das operadoras, e pode fazer auditorias nos prestadores.",
+   "Operadoras devem mostrar esses relatórios aos clientes e não podem divulgar dados diferentes dos oficiais.",
+   "Se o prestador não enviar os dados, a operadora fica sujeita a advertência, multa e até cancelamento da autorização de funcionar."
+  ],
+  "hoje": "A ANS já deve fixar critérios para medir e controlar a qualidade dos serviços das operadoras, próprios ou contratados, mas a lei não cria um sistema de coleta direta junto aos prestadores.",
+  "segundo_o_autor": "Segundo a justificação, a avaliação de qualidade da ANS se apoia em dados fornecidos pelas próprias operadoras, que podem apresentá-los de forma favorável. A autora afirma que a coleta direta junto a hospitais e clínicas evita essa interferência e que relatórios públicos ajudam o consumidor a escolher o plano. Ela cita que há mais de 50 milhões de beneficiários de planos no Brasil.",
+  "depende_de": "Entra em vigor cento e oitenta dias após a publicação; o padrão de envio dos dados será definido pela ANS.",
+  "gerado_em": "2026-12-22T06:31:09Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "id": 120230629,
+ "titulo": "Cria programa que reserva ingressos de futebol a preço popular para pessoas de baixa renda",
+ "tldr": [
+  "Estádios e arenas de Belo Horizonte passam a reservar 20% dos ingressos de cada jogo, por até 30% do preço do ingresso mais barato, para inscritos no CadÚnico. Os ingressos que sobrarem após o início do jogo também saem a esse preço.",
+  "Pessoas de baixa renda inscritas no CadÚnico e quem administra estádios, arenas e outros locais de futebol na cidade.",
+  "Retirado pelo autor. O último andamento, em 01/09/2023, foi a resposta a um pedido de informações da Comissão de Legislação e Justiça."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T16:51:42Z",
+ "revisado": false,
+ "url_fonte": "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-proposicoes/projeto-de-lei/629/2023",
+ "url_inteiro_teor": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoVinculado?idDocumento=2c907f76891b2eb401891d830af306be",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "792ceb6838af08b1",
+ "hash_tramitacao": "32fedba42b7c41ea",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O CadÚnico é o cadastro do governo federal que identifica famílias de baixa renda para programas sociais. O texto usa esse cadastro para definir quem tem direito aos ingressos baratos.",
+  "na_pratica": [
+   "Os administradores de estádios e arenas devem reservar 20% dos ingressos vendidos antecipadamente para o programa.",
+   "Para comprar, a pessoa apresenta documento com foto e comprovante de inscrição no CadÚnico, e tem direito a 1 ingresso individual e intransferível.",
+   "Os ingressos que restarem depois do início da partida devem ser vendidos a preço popular.",
+   "Os responsáveis pela venda devem manter um cadastro atualizado dos beneficiários."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o futebol está cada vez mais caro e afasta o público de baixa renda dos estádios. O autor afirma que a reserva de ingressos baratos amplia esse acesso. Ele argumenta que vender por preço popular os lugares vazios após o início do jogo também gera renda para os estádios.",
+  "depende_de": "Entra em vigor na data de publicação, sem depender de regulamentação.",
+  "gerado_em": "2026-12-22T16:51:42Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

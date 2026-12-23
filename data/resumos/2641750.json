@@ -1,0 +1,49 @@
+{
+ "id": 2641750,
+ "titulo": "Obriga postos a vender gasolina com até 10% de etanol em pelo menos uma bomba",
+ "tldr": [
+  "Postos com 3 ou mais bicos de gasolina teriam de oferecer gasolina com no máximo 10% de etanol, com preço até 5% diferente da gasolina comum. Quem descumprir pode levar multa.",
+  "Postos de combustíveis, distribuidoras e donos de motos, carros antigos e veículos não flex.",
+  "Retirado pelo autor em 15/09/2026, a pedido dele."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T01:39:47Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2641750",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3167658",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 8.078, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "f805d75db78dc81d",
+ "hash_tramitacao": "5b49bd73de4ade22",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A gasolina vendida nos postos é misturada com etanol anidro em percentual definido pelo Conselho Nacional de Política Energética. A Agência Nacional do Petróleo (ANP) regula e fiscaliza o setor.",
+  "na_pratica": [
+   "Postos com 3 ou mais bicos de gasolina devem ter ao menos uma bomba de gasolina com até 10% de etanol, identificada como recomendada para motos, carros antigos e não flex.",
+   "Distribuidoras devem fornecer esse combustível aos postos; recusa sem motivo é infração à ordem econômica.",
+   "O preço não pode passar do da gasolina comum do mesmo posto, com diferença máxima de 5%.",
+   "A ANP fiscaliza: advertência na primeira vez; na reincidência, multa de R$ 50.000,00 a R$ 5.000.000,00 e interdição da bomba e, se a reincidência se repetir, suspensão."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o aumento do etanol na gasolina de 30% para 32%, aprovado em julho de 2026, prejudica veículos não adaptados. O autor afirma que oferecer gasolina com até 10% de etanol dá escolha a esses consumidores. Ele diz que motociclistas e entregadores de aplicativo são os mais afetados por maior consumo e desgaste.",
+  "depende_de": "Dependeria de regulamentação pelo Poder Executivo em 90 dias e normas da ANP em 60 dias; os postos teriam 180 dias após a regulamentação.",
+  "gerado_em": "2026-12-23T01:39:47Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

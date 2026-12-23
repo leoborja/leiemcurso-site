@@ -1,0 +1,48 @@
+{
+ "id": 474892,
+ "titulo": "Muda o critério do INSS para reconhecer doença como ligada ao trabalho e acaba com contestação da empresa",
+ "tldr": [
+  "A perícia do INSS reconhece a doença como ligada ao trabalho quando houver relação estatística entre a doença e o ramo da empresa, conforme tabela do regulamento. Acaba o pedido da empresa para afastar essa ligação e o recurso que suspendia a decisão.",
+  "Trabalhadores afastados por doença, empresas, empregadores domésticos e a perícia médica do INSS.",
+  "Está na Comissão de Trabalho da Câmara, que aguarda novo relator desde 25/03/2025. Outro projeto, o PL 270/2023, tramita junto com ele."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T01:21:45Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=474892",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=761356",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.213, de 1991"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "2d1ce85a5e3cd66a",
+ "hash_tramitacao": "66c9a2df292b9bc0",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Quando o INSS reconhece que a incapacidade do trabalhador vem do trabalho, o benefício é tratado como acidentário. Um dos critérios é o nexo epidemiológico: a ligação estatística entre certas doenças e certos ramos de atividade.",
+  "na_pratica": [
+   "A perícia do INSS passa a reconhecer a natureza acidentária ao constatar a relação entre a doença (pela CID 10) e a atividade da empresa (pela CNAE), conforme tabela do regulamento.",
+   "Empresas e empregadores domésticos deixam de poder pedir que esse critério não seja aplicado.",
+   "Deixa de existir o recurso com efeito de suspender a decisão no Conselho de Recursos da Previdência Social."
+  ],
+  "hoje": "A lei já prevê o nexo epidemiológico, mas a perícia deixa de aplicá-lo se ficar provado que não há ligação, e a empresa pode pedir sua não aplicação, com recurso que suspende a decisão.",
+  "segundo_o_autor": "Segundo a justificação, o nexo epidemiológico é só um dos critérios para ligar doença e trabalho, e tratá-lo à parte criou regras diferenciadas, como a possibilidade de a empresa contestar. O autor afirma que a regra sobre ausência de nexo é repetitiva e que o recurso com efeito suspensivo pode acabar favorecendo só a empresa. Ele diz que a lei já prevê recurso contra decisões do INSS e que o próprio INSS reconhece que esse recurso não suspende a decisão.",
+  "depende_de": "Entra em vigor na publicação; a lista de doenças e atividades depende das tabelas do regulamento.",
+  "gerado_em": "2026-12-23T01:21:45Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

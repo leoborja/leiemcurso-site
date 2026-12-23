@@ -1,0 +1,48 @@
+{
+ "id": 387287,
+ "titulo": "Muda as regras sobre quando o delegado pode conceder fiança sem passar pelo juiz",
+ "tldr": [
+  "O delegado passa a poder conceder fiança em infrações punidas com detenção ou prisão simples, em crimes sem violência com pena máxima de até quatro anos e mínima de até dois, e em crimes não intencionais.",
+  "Pessoas presas em flagrante, delegados de polícia e juízes criminais.",
+  "Tramita junto com outro projeto (PL 1341/2007) na Câmara. Último andamento em 16/05/2023, quando outro projeto foi juntado a este."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:59:19Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=387287",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=545645",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Decreto-Lei nº 3.689, de 1941"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "b153c87e54db2281",
+ "hash_tramitacao": "e5c6511220e44cdc",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Fiança é um valor pago para que a pessoa presa responda ao processo em liberdade. O Código de Processo Penal define quando o próprio delegado pode concedê-la e quando o pedido vai ao juiz.",
+  "na_pratica": [
+   "Delegados passam a poder conceder fiança em qualquer infração punida com detenção ou prisão simples.",
+   "Em crimes punidos com reclusão, o delegado pode conceder fiança se a pena máxima não passar de quatro anos, a mínima não passar de dois e não houver violência ou grave ameaça.",
+   "Em crimes culposos, cometidos sem intenção, o delegado pode conceder fiança qualquer que seja a pena."
+  ],
+  "hoje": "O delegado só pode conceder fiança quando a pena máxima de prisão não passa de 4 anos. Nos demais casos, a fiança é pedida ao juiz, que decide em 48 horas.",
+  "segundo_o_autor": "Segundo a justificação, uma lei mudou o Código Penal para trocar penas de prisão de até quatro anos por penas alternativas, mas as regras de liberdade provisória não foram ajustadas. Por isso, presos em flagrante que não irão para a prisão ao final ficam detidos dias esperando o juiz. O autor dá o exemplo de quem furta uma bebida de pequeno valor e não pode receber fiança do delegado.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-22T15:59:19Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

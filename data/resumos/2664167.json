@@ -1,0 +1,50 @@
+{
+ "id": 2664167,
+ "titulo": "Obriga bancos a avisar antes de fechar conta com saldo e a devolver por conta própria valores esquecidos",
+ "tldr": [
+  "Bancos e financeiras terão de avisar o cliente 90 dias antes de encerrar conta com dinheiro e devolver valores devidos em 30 dias, por Pix ou em outra conta, sem o cliente pedir.",
+  "Clientes de bancos, cooperativas de crédito, administradoras de consórcio e demais instituições autorizadas pelo Banco Central.",
+  "Apresentado em 10/12/2026, aguarda despacho da Mesa da Câmara para ser enviado às comissões."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T05:10:09Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664167",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3214013",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 13.506, de 2017",
+  "Lei nº 13.709, de 2018"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "8ccbabe7c630288d",
+ "hash_tramitacao": "ff2af440cab2c236",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Os valores a receber são quantias que bancos e financeiras reconhecem dever a clientes, como saldo de conta fechada ou tarifa cobrada a mais. Ficam listados num sistema do Banco Central, e o cliente precisa consultar e pedir a devolução.",
+  "na_pratica": [
+   "Instituições financeiras devem avisar por dois canais, um eletrônico, 90 dias antes de fechar conta com saldo, repetindo 30 dias antes; sem aviso, não podem fechá-la.",
+   "Instituições devem devolver os valores devidos em 30 dias, por crédito em conta ou Pix na chave do CPF ou CNPJ, sem exigir pedido nem conta no Gov.br.",
+   "Se não conseguirem devolver, devem manter o dinheiro à disposição do cliente e informar o sistema do Banco Central em 5 dias úteis.",
+   "Valores já existentes devem ser devolvidos em 180 dias após a lei valer; quem descumprir fica sujeito a punições do Banco Central e do Código de Defesa do Consumidor."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, bancos reconhecem dever dinheiro a clientes com cadastro conhecido, mas o valor não chega a eles porque o resgate exige consulta e conta Gov.br prata ou ouro. O autor afirma que transferir ao banco o dever de devolver corrige essa inversão. Ele cita dados do Banco Central de R$ 6,3 bilhões em valores a receber, e diz que em muitos casos recuperar custa mais que o próprio valor.",
+  "depende_de": "Entra em vigor 180 dias depois de publicada; o Banco Central deve regulamentar os procedimentos de devolução.",
+  "gerado_em": "2026-12-22T05:10:09Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "id": 2663696,
+ "titulo": "Obriga bancos a identificar o tipo de boleto e cria regras para contestar cobranças não reconhecidas",
+ "tldr": [
+  "Boletos que são só ofertas passam a exigir autorização prévia e comprovável do pagador e devem aparecer separados das cobranças. O pagador ganha canal gratuito para contestar boletos que não reconhece.",
+  "Quem paga boletos, bancos e instituições que emitem, registram ou exibem boletos, e empresas que enviam boletos de oferta.",
+  "Apresentado em 09/12/2026 na Câmara; aguarda despacho para ser enviado às comissões."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T05:10:09Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2663696",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3212982",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 12.865, de 2013",
+  "Lei nº 8.078, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "1a8413d5367b3638",
+ "hash_tramitacao": "67dafe97e5e0532e",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Boletos podem aparecer automaticamente no aplicativo do banco ligados ao CPF ou CNPJ do cliente. Há o boleto de cobrança, de uma dívida que o beneficiário diz existir, e o boleto de proposta, que é uma oferta de produto, serviço ou associação.",
+  "na_pratica": [
+   "Bancos e instituições de pagamento devem mostrar o tipo de boleto, quem recebe o dinheiro, com CPF ou CNPJ, e quem emitiu.",
+   "Empresas só podem enviar boleto de proposta com autorização prévia do pagador, registrada com data, horário, canal e conteúdo mostrado.",
+   "Boletos de proposta devem avisar que o pagamento é opcional e que não pagar não gera protesto, cobrança ou nome sujo.",
+   "O pagador pode contestar de graça um boleto que não reconhece e recebe protocolo para acompanhar o pedido."
+  ],
+  "hoje": "A lei dos meios de pagamento traz só princípios gerais para os serviços, como transparência e proteção dos interesses do usuário.",
+  "segundo_o_autor": "Segundo a justificação, a exibição eletrônica de boletos pode levar o usuário a confundir uma oferta com uma dívida e a pagar algo que não reconhece. O autor afirma que regras do Banco Central já exigem autorização prévia para boletos de proposta, e que o projeto dá força de lei a isso, com meios de comprovar a autorização e de contestar. Ele diz que autorizar o recebimento eletrônico de boletos não equivale a aceitar receber ofertas.",
+  "depende_de": "Entra em vigor cento e oitenta dias após a publicação; o Banco Central deve regulamentar a comprovação da autorização, a contestação e a rastreabilidade.",
+  "gerado_em": "2026-12-22T05:10:09Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

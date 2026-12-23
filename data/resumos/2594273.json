@@ -1,0 +1,45 @@
+{
+ "id": 2594273,
+ "titulo": "Define regras para o uso de inteligência artificial na análise de inteligência policial",
+ "tldr": [
+  "A polícia passa a poder usar inteligência artificial para analisar comunicações interceptadas legalmente, com proteção de dados e revisão humana. Fica proibida a vigilância em massa sem autorização legal e judicial específica.",
+  "Polícias e órgãos de segurança pública que fazem análise de inteligência e pessoas cujas comunicações são interceptadas.",
+  "Tramita junto com o PL 4356/2025. Em 28/10/2026 foi designado relator na Comissão de Segurança Pública e Combate ao Crime Organizado."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:56:56Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2594273",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3063479",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "4423fbe013365d73",
+ "hash_tramitacao": "152f2e900071394c",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A análise de inteligência policial é a coleta e interpretação de informações para apoiar decisões da polícia. O texto trata de sistemas de computador que aprendem e tiram conclusões sozinhos, a chamada inteligência artificial.",
+  "na_pratica": [
+   "As polícias ficam proibidas de usar inteligência artificial para decidir restrições de direitos ou ações de força sem revisão humana.",
+   "Toda decisão sensível tomada por sistema automatizado deve ser revisada por profissional treinado; sem isso, a decisão não vale.",
+   "Os resultados da análise de grampos por inteligência artificial precisam passar por autoridade competente antes de serem usados como prova ou em operações.",
+   "Os sistemas devem evitar discriminação por raça, gênero, religião ou orientação sexual e usar só dados obtidos de forma legal."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a falta de regras para o uso de inteligência artificial pela polícia pode gerar abusos e violar a privacidade. O autor afirma que o volume de comunicações grampeadas tornou inviável a análise manual. Segundo ele, a supervisão humana permanente evita a automação de injustiças já vista em outros países.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T04:56:56Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

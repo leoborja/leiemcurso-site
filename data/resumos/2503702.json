@@ -1,0 +1,48 @@
+{
+ "id": 2503702,
+ "titulo": "Exige confirmação no INSS para descontos de associações e de empréstimos em aposentadorias",
+ "tldr": [
+  "Desconto de associação só valeria com autorização confirmada pessoalmente em agência do INSS. Desconto de empréstimo exigiria confirmação pelo gov.br ou em agência, com teto de 45% do benefício.",
+  "Aposentados e pensionistas do INSS, associações de aposentados, bancos e financeiras de crédito consignado.",
+  "Arquivada em 03/09/2025. Tramitava junto com outro projeto sobre descontos no INSS e ficou prejudicada quando o Plenário da Câmara aprovou um texto substituto desse projeto."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T16:27:58Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2503702",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2897803",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.213, de 1991"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "3362f7c03322bcc4",
+ "hash_tramitacao": "c15ee2ab2fc5b015",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O INSS paga aposentadorias e pensões. A lei da Previdência lista os descontos permitidos no benefício, entre eles as parcelas do crédito consignado, empréstimo pago direto na folha.",
+  "na_pratica": [
+   "Associações de aposentados só podem descontar mensalidades se o filiado autorizar e confirmar presencialmente em agência do INSS.",
+   "Bancos só podem descontar empréstimos se o beneficiário confirmar a autorização pelo gov.br ou em agência do INSS.",
+   "O total descontado por empréstimos fica limitado a 45% do benefício: 35% para empréstimos e 5% para cada tipo de cartão consignado."
+  ],
+  "hoje": "A lei em vigor proíbe descontos para associações, mesmo autorizados, e permite descontar empréstimos dentro dos limites de outra lei.",
+  "segundo_o_autor": "Segundo a justificação, um esquema de fraude com entidades que tinham acordos com o INSS lesou aposentados e pensionistas. O texto garantiria que só o próprio beneficiário autorize descontos, dificultando a ação de criminosos. O autor cita estimativa de prejuízo de R$6,3 bilhões aos segurados.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T16:27:58Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "id": 2485561,
+ "titulo": "Permite que acordo coletivo autorize desconto no salário por horas devidas no banco de horas",
+ "tldr": [
+  "Acordos ou convenções coletivas poderão prever o desconto das horas não trabalhadas do banco de horas quando o empregado pede demissão ou é demitido por justa causa.",
+  "Empregados com banco de horas definido em acordo ou convenção coletiva, empresas e sindicatos.",
+  "Pronta para votação na Comissão de Trabalho, com parecer da relatoria pela aprovação. Em 22/10/2025 foi aprovado pedido de adiamento da discussão."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T14:38:57Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2485561",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2861400",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Decreto-Lei nº 5.452, de 1943"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "d3b32beeaa98512f",
+ "hash_tramitacao": "ac63ed356fd992a4",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Banco de horas é o sistema em que horas a mais trabalhadas num dia são compensadas com folga em outro, sem pagamento de hora extra. Quando definido por acordo ou convenção coletiva, a compensação deve ocorrer em até um ano.",
+  "na_pratica": [
+   "Sindicatos e empresas passam a poder incluir em acordo ou convenção coletiva o desconto salarial das horas que o empregado ficou devendo no banco de horas.",
+   "O desconto só pode ocorrer quando o empregado pede demissão ou quando é demitido por justa causa.",
+   "A regra vale apenas para o banco de horas negociado coletivamente, com compensação em até um ano."
+  ],
+  "hoje": "A CLT garante ao trabalhador, na saída da empresa, o pagamento das horas extras ainda não compensadas, mas não trata do caso inverso, quando o empregado deve horas.",
+  "segundo_o_autor": "Segundo a justificação, a CLT não trata do chamado banco de horas negativo, quando o empregado trabalhou menos do que o previsto. O autor cita caso em que o Tribunal Superior do Trabalho considerou válido acordo coletivo que permitia o desconto. Segundo ele, deixar isso escrito na lei dá segurança jurídica, e o texto repete as duas situações tratadas nesse julgamento.",
+  "depende_de": "Entra em vigor na data da publicação; depende de previsão em acordo ou convenção coletiva para ser aplicada.",
+  "gerado_em": "2026-12-22T14:38:57Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

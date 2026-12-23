@@ -1,0 +1,45 @@
+{
+ "id": 2582061,
+ "titulo": "Cria sistema para pagar pensão alimentícia por PIX automático, com bloqueio de contas em caso de atraso",
+ "tldr": [
+  "A pensão passa a ser paga por PIX agendado na data fixada pelo juiz ou no acordo. Se houver atraso, valores nas contas ligadas ao CPF do devedor são bloqueados e repassados a quem recebe.",
+  "Pessoas que pagam ou recebem pensão alimentícia, bancos, o Banco Central e o Conselho Nacional de Justiça.",
+  "Aguarda a escolha de relator na Comissão de Previdência, Assistência Social, Infância, Adolescência e Família da Câmara. Último andamento em 02/02/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T14:21:30Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2582061",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3040273",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "141e47ea2ca69166",
+ "hash_tramitacao": "b0619d944bc358f5",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Pensão alimentícia é o valor que uma pessoa deve pagar para o sustento de outra, como um filho, fixado por decisão judicial ou acordo. O PIX é o sistema de transferências instantâneas do Banco Central.",
+  "na_pratica": [
+   "O Banco Central e o Conselho Nacional de Justiça devem criar e manter juntos o sistema, ligando o PIX às bases dos tribunais.",
+   "Quem deve pensão tem o valor transferido automaticamente da conta, na data marcada pela decisão ou pelo acordo homologado.",
+   "Em caso de atraso, valores disponíveis em contas ligadas ao CPF do devedor são bloqueados, respeitado o processo legal.",
+   "O juiz e quem recebe a pensão são avisados na hora sobre pagamentos e atrasos, e o sistema emite comprovantes digitais."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a cobrança de pensões é lenta e depende de intermediação da Justiça, com alto custo. O autor cita que há mais de 900 mil processos de cobrança de alimentos no país. Segundo ele, o pagamento automático por PIX e o bloqueio em caso de atraso dispensam a cobrança manual e reduzem os processos. Ele afirma ainda que a medida reduz custos públicos.",
+  "depende_de": "O Poder Executivo deve regulamentar em 180 dias, e a lei vale 180 dias após publicada. Os gastos saem do orçamento do CNJ e do Banco Central, com possíveis convênios.",
+  "gerado_em": "2026-12-22T14:21:30Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

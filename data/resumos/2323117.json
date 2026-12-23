@@ -1,0 +1,50 @@
+{
+ "id": 2323117,
+ "titulo": "Muda a direção do FNDE, com conselho de cinco membros aprovados pelo Senado e mandato de 4 anos",
+ "tldr": [
+  "O FNDE passa a ser dirigido por um conselho de cinco diretores nomeados pelo Presidente da República após aprovação do Senado, com mandato fixo, e suas decisões dependem de análise de impacto.",
+  "O FNDE, o Ministério da Educação, o Senado e estados, municípios e entidades que recebem dinheiro do fundo.",
+  "Aguarda parecer na Comissão de Educação da Câmara; nova relatora foi designada em 25/04/2023 e o prazo de emendas terminou em 09/05/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T16:01:56Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2323117",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2169921",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 5.537, de 1968",
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "bff4452de415172b",
+ "hash_tramitacao": "0e4c3436a9004a89",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O FNDE é uma autarquia federal ligada à educação que financia ações de ensino. Pelo texto, é mantido com dinheiro do orçamento da União e regulado por um Conselho Deliberativo.",
+  "na_pratica": [
+   "O conselho do FNDE passa a ter cinco membros de nível superior, nomeados após aprovação do Senado, com mandato de 4 anos.",
+   "Os conselheiros só perdem o cargo por renúncia, condenação definitiva ou demissão em processo disciplinar.",
+   "O conselho passa a aprovar a política de compras, as contas do presidente e a ajuda financeira a estados e municípios.",
+   "Decisões do conselho devem ser precedidas de análise de impacto; quem decidir contra ela tem de justificar."
+  ],
+  "hoje": "O conselho é presidido pelo Ministro da Educação ou representante, e sua composição é definida na estrutura regimental do órgão.",
+  "segundo_o_autor": "Segundo a justificação, o orçamento do FNDE cresceu sem atualização das regras de gestão, o que aumentou a pressão política sobre o fundo. O autor cita 64,78 bilhões previstos no orçamento de 2022. Ele propõe perfil técnico, decisões em grupo, sabatina, mandatos e análise de impacto nas compras, usando como modelo leis como a da Anatel e a do CADE.",
+  "depende_de": "O Poder Executivo tem 60 dias para ajustar a estrutura do FNDE, remanejando cargos sem aumento de despesa.",
+  "gerado_em": "2026-12-22T16:01:56Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

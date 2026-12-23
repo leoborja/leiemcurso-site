@@ -1,0 +1,47 @@
+{
+ "id": 318352,
+ "titulo": "Obriga o protesto de títulos a trazer nome, endereço e CNPJ de todas as empresas envolvidas na dívida",
+ "tldr": [
+  "Registro, aviso ao devedor e documento de protesto passam a ter de trazer nome, endereço e CNPJ de quem apresentou o título, de quem o emitiu e de quem o cedeu, não só os do devedor.",
+  "Cartórios de protesto, empresas que levam títulos a protesto, como emissores e compradores de duplicatas, e as pessoas protestadas.",
+  "Está pronto para votação na Comissão de Indústria, Comércio e Serviços da Câmara. Foi retirado de pauta por ausência do relator em 08/12/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:22:47Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=318352",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=382746",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.492, de 1997"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "6e8fa4b8811e1f66",
+ "hash_tramitacao": "4abb5eba4f48543f",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O protesto é o ato feito em cartório que prova que alguém não pagou uma dívida registrada em título, como uma duplicata. Ele é feito pelo tabelião de protesto.",
+  "na_pratica": [
+   "Os cartórios passam a ter de incluir no registro, no aviso ao devedor e no documento de protesto nome, endereço e CNPJ de quem apresenta o título.",
+   "Esses documentos também devem trazer, no que couber, nome, endereço e CNPJ de quem emitiu o título, de quem o cedeu e do sacado."
+  ],
+  "hoje": "O registro do protesto e seu documento trazem, entre outros dados, só o nome e o endereço de quem apresenta o título, além de nome, documento e endereço do devedor.",
+  "segundo_o_autor": "Segundo a justificação, pessoas protestadas por engano não conseguem cancelar o protesto porque não acham as empresas que emitiram ou cederam o título. O autor cita empresas de fachada que emitem duplicatas falsas para obter dinheiro com empresas de factoring. Segundo ele, quem leva o título deveria informar o CNPJ de todos os envolvidos, o que garante o direito de defesa.",
+  "depende_de": "Entra em vigor na publicação.",
+  "gerado_em": "2026-12-23T00:22:47Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

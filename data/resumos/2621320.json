@@ -1,0 +1,49 @@
+{
+ "id": 2621320,
+ "titulo": "Reduz impostos sobre consumo de hospitais privados que atendem majoritariamente pelo SUS",
+ "tldr": [
+  "Hospitais privados não filantrópicos com pelo menos 60% dos atendimentos pelo SUS teriam desconto de 80% no IBS e na CBS sobre os serviços de saúde listados na lei. A taxa do governo sobre apostas de quota fixa subiria de 12% para 20%.",
+  "Hospitais privados não filantrópicos conveniados ao SUS, empresas de apostas e o Fundo Nacional de Saúde.",
+  "Retirado pelo autor em 07/07/2026, depois de pedir a retirada por erro de redação."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T01:39:39Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2621320",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3123114",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei Complementar nº 214, de 2025",
+  "Lei nº 13.756, de 2018"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "4de9ed8f01d114cb",
+ "hash_tramitacao": "2d8c026a6b105b3a",
+ "tentativa": 4,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O IBS e a CBS são os novos tributos sobre o consumo de bens e serviços. O IBS é dividido entre estados, municípios e o Distrito Federal, e a CBS é da União.",
+  "na_pratica": [
+   "Hospitais privados sem certificado beneficente e com contrato com o SUS têm desconto de 80% no IBS e na CBS sobre os serviços de saúde listados na lei, se 60% dos atendimentos do ano forem pelo SUS.",
+   "Empresas de apostas de quota fixa pagam 20% da receita líquida, que é o total apostado menos os prêmios pagos.",
+   "O Fundo Nacional de Saúde recebe 8% dessa receita líquida, valor que vem além do mínimo que a lei obriga a aplicar no SUS."
+  ],
+  "hoje": "Segundo o texto, a participação do governo sobre a receita líquida das apostas de quota fixa é de 12%.",
+  "segundo_o_autor": "Segundo a justificação, em alguns lugares a rede pública e a filantrópica não dão conta de todas as internações e consultas. O autor afirma que o desconto nos tributos estimula hospitais privados a oferecer mais leitos ao SUS. Para compensar a perda de arrecadação, ele propõe elevar a cobrança sobre as apostas.",
+  "depende_de": "Entraria em vigor 90 dias após a publicação. Segundo o autor, o aumento da cobrança sobre as apostas compensaria a perda de arrecadação.",
+  "gerado_em": "2026-12-23T01:39:39Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

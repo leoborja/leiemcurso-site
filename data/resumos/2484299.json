@@ -1,0 +1,48 @@
+{
+ "id": 2484299,
+ "titulo": "Fixa prazo de 10 dias úteis para empresas avisarem sobre vazamento de dados pessoais",
+ "tldr": [
+  "Quem trata dados pessoais terá 10 dias úteis para comunicar um incidente de segurança e 40 dias úteis para complementar as informações; pequenas empresas e startups têm prazos em triplo.",
+  "Empresas e órgãos que tratam dados pessoais, em especial pequenas empresas e startups, e as pessoas com dados afetados.",
+  "Aguarda escolha de relator na Comissão de Constituição e Justiça e de Cidadania da Câmara, onde chegou em 03/04/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T07:30:04Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2484299",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2856739",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.709, de 2018"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "1116a79460a4894d",
+ "hash_tramitacao": "44359be4a1175ef6",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Lei Geral de Proteção de Dados (LGPD) obriga quem controla dados pessoais a avisar a Autoridade Nacional de Proteção de Dados (ANPD) e as pessoas atingidas quando há incidente de segurança, como vazamento.",
+  "na_pratica": [
+   "O controlador dos dados passa a ter 10 dias úteis, contados de quando soube que o incidente afetou dados pessoais, para comunicar à ANPD e às pessoas.",
+   "As informações podem ser complementadas, com justificativa, em até 40 dias úteis após a comunicação.",
+   "Microempresas, empresas de pequeno porte e startups que se declarem como tal têm esses prazos contados em triplo."
+  ],
+  "hoje": "A LGPD diz apenas que a comunicação deve ser feita em prazo razoável, definido pela ANPD.",
+  "segundo_o_autor": "Segundo a justificação, a regra da ANPD exige o aviso em três dias úteis, prazo que o autor considera curto para investigar ataques complexos. Ele afirma que mais tempo permite comunicações mais precisas, sem informações incompletas. O autor argumenta ainda que prazos maiores para pequenas empresas e startups favorecem o empreendedorismo.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T07:30:04Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

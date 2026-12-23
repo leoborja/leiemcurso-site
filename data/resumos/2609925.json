@@ -1,0 +1,49 @@
+{
+ "id": 2609925,
+ "titulo": "Limita a tarifa mínima de água e esgoto e proíbe cobrar por unidades presumidas sem hidrômetro próprio",
+ "tldr": [
+  "A tarifa mínima precisa de estudo técnico, e o volume mínimo cobrado não pode passar de cinquenta por cento do consumo médio residencial da área, salvo justificativa técnica. Imóveis com um só hidrômetro pagam pelo volume medido.",
+  "Usuários de água e esgoto, inclusive condomínios com hidrômetro único, empresas de saneamento e agências reguladoras.",
+  "Tramita junto com outro projeto (apensado). Último andamento em 02/06/2026, na Comissão de Defesa do Consumidor da Câmara."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T07:14:15Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2609925",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3099808",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 11.445, de 2007"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "09cc5a6226649bcc",
+ "hash_tramitacao": "f8ef763690aed65a",
+ "tentativa": 4,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Lei do Saneamento Básico define as regras nacionais para os serviços de água e esgoto. Esses serviços são pagos pelos usuários por meio de tarifas, e agências reguladoras fiscalizam a cobrança.",
+  "na_pratica": [
+   "As empresas de saneamento devem divulgar todo ano como a tarifa é composta, seus custos, os investimentos feitos e indicadores de qualidade do serviço.",
+   "Os usuários passam a receber compensação automática quando a água ficar cortada por mais de 48 horas seguidas, salvo emergência justificada.",
+   "As agências reguladoras devem fixar metas progressivas para hidrômetros individuais, que podem ser financiados, parcelados ou subsidiados, sobretudo para baixa renda.",
+   "Condomínios só podem ter regra de cobrança diferente se houver norma da agência reguladora com justificativa técnica publicada."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, moradores relatam contas que não refletem o consumo real por causa da tarifa mínima, que cobra 10 mil litros mesmo de quem gasta menos. O autor afirma que nos condomínios com um só hidrômetro a multiplicação da tarifa mínima pesa mais sobre famílias de baixa renda e quem economiza. Segundo ele, o texto faz o usuário pagar só pelo que consome.",
+  "depende_de": "As agências reguladoras têm 24 meses para adaptar normas e contratos, respeitando o equilíbrio financeiro dos contratos em vigor; a lei vale na publicação.",
+  "gerado_em": "2026-12-22T07:14:15Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "id": 2604248,
+ "titulo": "Permite que empresas descontem PIS e Cofins pagos no frete de insumos isentos desses tributos",
+ "tldr": [
+  "Empresas poderão abater PIS e Cofins com o frete pago para receber matérias-primas isentas ou com alíquota zero. No PIS, o crédito exige que o frete tenha sido tributado.",
+  "Empresas que pagam PIS e Cofins pelo sistema que permite descontar créditos e contratam frete para receber insumos.",
+  "Tramita junto com o PL 5416/2023 na Comissão de Finanças e Tributação da Câmara, onde foi recebido em 25/03/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T05:47:14Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2604248",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3087169",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 10.637, de 2002",
+  "Lei nº 10.833, de 2003"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "36e7abf7bb502dec",
+ "hash_tramitacao": "b17751b3fe517719",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "PIS e Cofins são contribuições federais sobre o faturamento das empresas. No sistema chamado não cumulativo, a empresa desconta créditos referentes a gastos com insumos, que são bens e serviços usados para produzir.",
+  "na_pratica": [
+   "Empresas passam a poder descontar créditos sobre o frete de insumos isentos, com alíquota zero ou com cobrança suspensa.",
+   "No PIS/Pasep, o crédito sobre esse frete só vale se o serviço de transporte tiver sido tributado.",
+   "Na Cofins, o frete passa a ser tratado como operação separada do produto transportado, com direito a crédito mesmo se o produto for isento, tiver alíquota zero ou suspensão."
+  ],
+  "hoje": "A lei permite descontar créditos sobre bens e serviços usados como insumo e sobre o frete na venda pago pelo vendedor, mas não trata do frete na compra de insumos isentos.",
+  "segundo_o_autor": "Segundo a justificação, a Receita Federal negava esse crédito, mas tribunais e a própria Receita, numa resposta de 2025 a uma consulta, passaram a reconhecê-lo. O autor afirma que escrever isso na lei evita a volta da interpretação antiga e multas indevidas. Ele lembra que PIS e Cofins devem ser extintos em 2027 pela reforma tributária e diz que a lei reduziria as disputas até lá.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T05:47:14Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

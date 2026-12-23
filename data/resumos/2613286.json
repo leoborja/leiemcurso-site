@@ -1,0 +1,48 @@
+{
+ "id": 2613286,
+ "titulo": "Destina parte da economia com a ligação de Roraima à rede nacional para baixar a conta de luz local",
+ "tldr": [
+  "Entre 2026 e 2030, uma fatia decrescente (de 40% a 8%) da economia gerada pela ligação à rede nacional em 2025 passa a ser usada para reduzir as tarifas de energia da área atendida.",
+  "Consumidores de energia da área de distribuição ligada à rede nacional em 2025 e os demais consumidores do país que custeiam a CCC.",
+  "Aguarda parecer na Comissão de Minas e Energia da Câmara; o prazo para emendas terminou em 01/09/2026 sem emendas."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T05:13:58Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2613286",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3108198",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 12.111, de 2009"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "7393a896965feb55",
+ "hash_tramitacao": "2cee562950fab60d",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A CCC (Conta de Consumo de Combustíveis) é um fundo do setor elétrico que paga parte do custo de gerar energia em regiões fora da rede nacional, os sistemas isolados, que usam usinas a combustível.",
+  "na_pratica": [
+   "A área de distribuição ligada à rede nacional em 2025 recebe, para reduzir tarifas, 40% da queda de gastos da CCC em 2026.",
+   "Essa fatia cai a cada ano: 32% em 2027, 24% em 2028, 16% em 2029 e 8% em 2030.",
+   "A regra vale de 25 de janeiro de 2026 a 24 de janeiro de 2030."
+  ],
+  "hoje": "A CCC reembolsa a diferença entre o custo de gerar energia nos sistemas isolados e o custo médio da energia na rede nacional; a lei não prevê repasse da economia à área que se conectou.",
+  "segundo_o_autor": "Segundo a justificação, Roraima ficou décadas fora da rede nacional, dependente de energia a diesel. O autor afirma que, com a ligação, a economia da CCC iria quase toda para os demais consumidores do país, e os de Roraima teriam alta de tarifa em 2026 superior a 24%. Ele propõe dividir essa economia por cinco anos para evitar o aumento.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T05:13:58Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

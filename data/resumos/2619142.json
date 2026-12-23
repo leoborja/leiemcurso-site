@@ -1,0 +1,48 @@
+{
+ "id": 2619142,
+ "titulo": "Limita a correção da certidão de dívida ativa usada pelo fisco para cobrar tributos na Justiça",
+ "tldr": [
+  "O fisco só pode corrigir erros de digitação ou forma na certidão de dívida até a sentença. Se precisar mudar a base legal da cobrança, a execução é extinta e o fisco tem de cobrar de novo, se ainda houver prazo.",
+  "Contribuintes cobrados na Justiça por dívidas de tributos e os órgãos de cobrança da União, estados e municípios.",
+  "Apresentado em 28/04/2026, aguarda despacho do presidente da Câmara para ser enviado às comissões."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T01:56:22Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2619142",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3119515",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 5.172, de 1966"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "4f3e30a632bc2185",
+ "hash_tramitacao": "54b36a03e5d51e9e",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Certidão de Dívida Ativa é o documento que o governo emite para cobrar na Justiça um tributo não pago. O Código Tributário Nacional define o que ela deve conter.",
+  "na_pratica": [
+   "A Fazenda Pública só pode trocar ou emendar a certidão para corrigir erros materiais ou formais, até a sentença sobre a defesa do contribuinte.",
+   "Fica proibido usar a correção para incluir ou mudar a lei que fundamenta a cobrança.",
+   "Nesse caso a cobrança judicial é extinta, mas o fisco pode lançar o tributo de novo se ainda estiver no prazo legal."
+  ],
+  "hoje": "Hoje, erro ou falta de dados na certidão anula a cobrança, mas o fisco pode substituí-la até a decisão de primeira instância, reabrindo prazo de defesa só sobre a parte alterada.",
+  "segundo_o_autor": "Segundo a justificação, o Superior Tribunal de Justiça já decidiu que o fisco não pode mudar o fundamento legal da cobrança na certidão. O texto leva esse entendimento para a lei. O autor afirma que mudar a base legal no meio do processo prejudica a defesa do contribuinte.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-15T01:56:22Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

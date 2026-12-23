@@ -1,0 +1,51 @@
+{
+ "id": 2503641,
+ "titulo": "Exige autorização por escrito e verificação presencial para descontos em aposentadorias, pensões e BPC",
+ "tldr": [
+  "Consignados e mensalidades de associações só seriam descontados com autorização escrita e conferida ao vivo. Servidor que não exigir pode ser demitido, e o INSS devolve o que for indevido.",
+  "Aposentados, pensionistas e beneficiários do BPC, servidores do INSS, bancos e associações que recebem descontos.",
+  "Arquivada. Tramitava junto com outro projeto e foi declarada prejudicada em 03/09/2025, após o Plenário da Câmara aprovar o texto substituto do projeto principal."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T16:24:53Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2503641",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2897572",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 10.820, de 2003",
+  "Lei nº 8.112, de 1990",
+  "Lei nº 8.742, de 1993"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "fa6231937788233d",
+ "hash_tramitacao": "91023eea2bf0b8d9",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O BPC é um salário mínimo mensal pago a idosos de 65 anos ou mais e a pessoas com deficiência sem meios de se manter. Esses benefícios e as aposentadorias podem ter parcelas de empréstimo descontadas pelo INSS.",
+  "na_pratica": [
+   "O INSS só pode descontar empréstimo ou mensalidade de associação com autorização prévia, pessoal e escrita do titular, conferida ao vivo com assinatura presencial.",
+   "O servidor que deixar de exigir a autorização ou a verificação, por intenção ou descuido, fica sujeito a demissão.",
+   "O INSS deve ressarcir o beneficiário por desconto não autorizado ou fraudulento e pode cobrar depois do responsável.",
+   "A empresa que recebeu o valor e o servidor envolvido respondem juntos; dirigentes pagam com bens próprios se a empresa não tiver recursos."
+  ],
+  "hoje": "Pela lei atual, o beneficiário pode autorizar o INSS a descontar parcelas de empréstimo, seguindo normas do próprio INSS, e o INSS não responde pelas dívidas, só pela retenção e repasse dos valores.",
+  "segundo_o_autor": "Segundo a justificação, a operação Sem Desconto, da Polícia Federal e da Controladoria-Geral da União, revelou esquema de descontos ilegais por associações. O autor cita que cerca de R$ 6,3 bilhões foram descontados indevidamente entre 2019 e 2024. Ele afirma que autorização escrita com verificação ao vivo previne fraudes e que punir omissões e fraudes e acionar na Justiça empresas e servidores garante o ressarcimento.",
+  "depende_de": "O procedimento de verificação ao vivo depende de regulamentação do INSS; a lei vale na publicação.",
+  "gerado_em": "2026-12-22T16:24:53Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

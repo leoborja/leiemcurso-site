@@ -1,0 +1,45 @@
+{
+ "id": 2528142,
+ "titulo": "Cria o estatuto das fintechs, com regras e deveres para empresas de tecnologia financeira",
+ "tldr": [
+  "Define em lei o que é fintech, cria deveres de segurança e combate a fraudes, um ambiente de testes supervisionado e permite incentivos do governo ao setor.",
+  "Empresas de tecnologia que oferecem conta, pagamentos, crédito, investimentos, seguros ou câmbio digitais, e seus clientes.",
+  "Pronto para votação na Comissão de Defesa do Consumidor, com parecer do relator pela rejeição em 06/05/2026. Depois passa pelas comissões de Finanças e Tributação e de Constituição e Justiça e vai ao Plenário."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:21:38Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2528142",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2941294",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "d9523f7c7ced5f58",
+ "hash_tramitacao": "f29c3ecc8a756a61",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Fintechs são empresas que usam tecnologia para oferecer serviços financeiros digitais, como contas, pagamentos e crédito. Segundo o autor, hoje são reguladas por resoluções do Banco Central e do Conselho Monetário Nacional, sem lei específica.",
+  "na_pratica": [
+   "Para funcionar, a fintech deve comprovar a origem do dinheiro dos controladores e capacidade econômica compatível com o negócio.",
+   "Fintechs devem garantir segurança das operações, prevenir fraudes e lavagem de dinheiro e oferecer canais rápidos de solução de conflitos.",
+   "Cria um ambiente de testes (sandbox), com prazo e número de clientes limitados, para novos serviços sob acompanhamento dos reguladores.",
+   "Quem descumprir fica sujeito às punições já previstas nas leis do sistema financeiro e do consumidor."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, não existe lei específica sobre fintechs, só normas do Banco Central e do Conselho Monetário Nacional, e há brechas regulatórias e riscos de fraude. O autor afirma que fixar critérios em lei complementar dá bases mais sólidas à atuação do Banco Central. Ele cita que existem \"mais de mil empresas\" oferecendo esses serviços.",
+  "depende_de": "Entra em vigor na publicação, mas o sandbox e outras exigências dependem de regulamentação pelos órgãos reguladores.",
+  "gerado_em": "2026-12-22T04:21:38Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

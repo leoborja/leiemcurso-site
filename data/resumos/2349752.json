@@ -1,0 +1,50 @@
+{
+ "id": 2349752,
+ "titulo": "Inclui motoristas e entregadores de aplicativo na CLT como trabalhadores intermitentes",
+ "tldr": [
+  "Quem trabalhar ao menos 96 horas por mês pelo aplicativo passa a ter contrato intermitente pela CLT, com hora paga nunca abaixo do valor-hora do salário mínimo. O tempo conectado à espera de chamadas conta como trabalho.",
+  "Motoristas e entregadores de aplicativo, inclusive de bicicleta e moto, e as empresas de aplicativo.",
+  "Tramita junto com outro projeto sobre o tema, apensado. Está em comissão da Câmara; o último andamento foi em 30/05/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T06:49:44Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2349752",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2238786",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Decreto-Lei nº 5.452, de 1943",
+  "Lei nº 12.587, de 2012"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "fb1eb7fe82bc4f39",
+ "hash_tramitacao": "3cc735402de6dbb9",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O contrato intermitente é uma forma de emprego com carteira prevista na CLT em que o trabalhador é chamado só quando há serviço e recebe por hora, com férias, 13º e FGTS proporcionais.",
+  "na_pratica": [
+   "Motoristas e entregadores que somarem ao menos 96 horas mensais no aplicativo passam a ser empregados intermitentes, com os direitos da CLT.",
+   "A carga horária é medida pelo aplicativo e soma o tempo à espera de chamadas com o tempo transportando passageiros ou mercadorias.",
+   "A empresa deve disponibilizar contrato e recibos por aplicativo ou site, com autenticação eletrônica.",
+   "Para esses trabalhadores, deixam de valer as regras da CLT sobre convocação com antecedência."
+  ],
+  "hoje": "No contrato intermitente, o patrão convoca com três dias de antecedência e o empregado tem um dia útil para responder; a hora não pode ficar abaixo do valor-hora do salário mínimo.",
+  "segundo_o_autor": "Segundo a justificação, a tecnologia barateou entregas e corridas, mas criou trabalho sem direitos como FGTS, férias e 13º. O autor cita que 72,1% dos motoristas de aplicativo não contribuem para a Previdência. Ele menciona decisão da Suprema Corte do Reino Unido que reconheceu motoristas da Uber como trabalhadores com direito a salário mínimo e férias.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T06:49:43Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

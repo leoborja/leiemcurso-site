@@ -1,0 +1,49 @@
+{
+ "id": 2610302,
+ "titulo": "Proíbe inteligência artificial que imite profissionais de saúde sem supervisão humana",
+ "tldr": [
+  "Sistemas de inteligência artificial na saúde não poderão simular de forma realista médicos e outros profissionais sem supervisão de alguém habilitado, e terão de informar o paciente e registrar as interações.",
+  "Serviços de saúde públicos e privados, empresas de tecnologia em saúde, profissionais de saúde e pacientes.",
+  "Está na Comissão de Saúde da Câmara, com parecer da relatora pela aprovação com substitutivo. Prazo para emendas aberto em 09/12/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T03:41:12Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2610302",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3100346",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.080, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "98d2f4dee81438c0",
+ "hash_tramitacao": "b7cee317f368b024",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Lei Orgânica da Saúde regula todos os serviços de saúde no país, públicos ou privados, incluindo o SUS.",
+  "na_pratica": [
+   "Ferramentas de inteligência artificial ficam proibidas de simular profissionais de saúde, salvo com supervisão, revisão ou validação de profissional habilitado.",
+   "Pacientes devem ser avisados de que usam uma ferramenta automática, com sua finalidade e limitações, e dar consentimento.",
+   "Os serviços devem registrar as interações e decisões apoiadas por inteligência artificial para auditoria.",
+   "A decisão clínica final fica sempre com um profissional habilitado."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a inteligência artificial já é usada na saúde, mas traz riscos como erros, vieses e confiança excessiva nas respostas automáticas. O autor afirma que proibir a simulação de profissionais evita que pacientes confundam máquinas com atendimento clínico. Ele cita como exemplo a lei europeia, que trata aplicações médicas como de alto risco.",
+  "depende_de": "Entra em vigor cento e vinte dias após publicada; um regulamento deve classificar as aplicações por nível de risco ao paciente.",
+  "gerado_em": "2026-12-22T03:41:12Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

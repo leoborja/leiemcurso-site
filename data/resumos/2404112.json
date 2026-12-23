@@ -1,0 +1,48 @@
+{
+ "id": 2404112,
+ "titulo": "Permite empréstimo com desconto direto no auxílio-acidente do INSS",
+ "tldr": [
+  "Quem recebe auxílio-acidente poderá contratar crédito consignado, com parcelas descontadas do benefício, até o limite de 45% do valor.",
+  "Quem recebe auxílio-acidente do INSS, bancos que oferecem consignado e o INSS.",
+  "Aprovado nas comissões da Câmara, com redação final aprovada em 15/07/2025, e enviado ao Senado em 26/08/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:02:24Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2404112",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2360245",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.742, de 1993",
+  "Lei nº 10.820, de 2003"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "999f5369f98d9e10",
+ "hash_tramitacao": "ff76875163fdc4c5",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O crédito consignado é o empréstimo cuja parcela é descontada direto do salário ou benefício. O auxílio-acidente é pago pelo INSS a quem ficou com sequela que reduz a capacidade de trabalho.",
+  "na_pratica": [
+   "Quem recebe auxílio-acidente pode autorizar o INSS e o banco a descontar do benefício parcelas de empréstimos, financiamentos e cartão.",
+   "Para auxílio-acidente e BPC, os descontos não podem passar de 45% do benefício: 40% para empréstimos e 5% para cartão consignado."
+  ],
+  "hoje": "Entre os benefícios do INSS, a lei permite consignado só para aposentadoria, pensão ou BPC, benefício de um salário mínimo a idosos e pessoas com deficiência de baixa renda.",
+  "segundo_o_autor": "Segundo a justificação, a lei trata de forma desigual quem recebe auxílio-acidente, ao negar o consignado dado a aposentados e pensionistas. O autor afirma que o auxílio-acidente é renda de sustento como esses benefícios e por isso deve ter o mesmo tratamento. Ele argumenta que o consignado tem algumas das taxas de juros mais baixas do mercado.",
+  "depende_de": "Entra em vigor na publicação, seguindo regulamento e normas do INSS sobre o consignado.",
+  "gerado_em": "2026-12-23T00:02:23Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

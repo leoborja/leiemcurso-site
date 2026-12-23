@@ -1,0 +1,50 @@
+{
+ "id": 2624699,
+ "titulo": "Fixa em 9% a contribuição sobre o lucro de resseguradoras locais e libera o abatimento de prejuízos antigos",
+ "tldr": [
+  "Resseguradoras brasileiras pagam 9% de contribuição sobre o lucro e podem abater, sem o teto de 30% ao ano, prejuízos de resseguro não compensados em 3 anos.",
+  "Resseguradoras locais, empresas com sede no Brasil que seguram as próprias seguradoras, e a Receita Federal.",
+  "Consta na Câmara como aguardando sanção. O último andamento foi a publicação em 08/07/2026, depois de ser renumerado como projeto de lei; tramita com urgência aprovada em 20/05/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T23:57:35Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2624699",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3129313",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 7.689, de 1988",
+  "Lei nº 8.981, de 1995",
+  "Lei Complementar nº 105, de 2001"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "8848c23b2f23da96",
+ "hash_tramitacao": "ded96b2e51bcb4ce",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A CSLL é uma contribuição federal paga pelas empresas sobre o lucro, usada para financiar a seguridade social. Resseguro é o seguro das seguradoras: uma empresa assume parte dos riscos que a seguradora aceitou.",
+  "na_pratica": [
+   "Resseguradoras locais passam a ter alíquota de 9% de CSLL, separadas das seguradoras privadas, que seguem com 15%.",
+   "Resseguradoras podem abater do lucro, sem o limite de 30% por ano, prejuízos de resseguro que não foram totalmente compensados em 3 anos.",
+   "A regra do abatimento vale tanto para o Imposto de Renda quanto para a CSLL."
+  ],
+  "hoje": "A lei em vigor já lista 9% de CSLL para resseguradoras locais. O prejuízo de anos anteriores só pode reduzir o lucro tributável de cada ano em, no máximo, trinta por cento.",
+  "segundo_o_autor": "Segundo a justificação, resseguradoras estrangeiras operam no Brasil sem pagar os mesmos tributos que as locais, que têm carga de IRPJ e CSLL acima de 40%. O autor afirma que a alíquota menor e o fim do limite de compensação corrigem essa diferença e respeitam o caráter cíclico do resseguro. Ele cita que, em 2024, a fatia das resseguradoras nacionais no mercado recuou para 28%.",
+  "depende_de": "Entra em vigor na publicação, mas só produz efeitos a partir do primeiro dia do ano seguinte, respeitada a regra da Constituição sobre prazo para contribuições.",
+  "gerado_em": "2026-12-22T23:57:35Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "id": 2594391,
+ "titulo": "Cria regras de portabilidade de dados bancários e de transparência de tarifas para clientes de bancos",
+ "tldr": [
+  "Clientes podem levar seus dados financeiros a outro banco em até 5 dias úteis, sem custo; bancos só podem fechar por conta própria contas de pessoas físicas e MEIs em caso de fraude ou uso ilícito, com aviso de 60 dias.",
+  "Clientes de bancos e demais instituições autorizadas pelo Banco Central, o próprio Banco Central e órgãos de defesa do consumidor.",
+  "Retirado pelo autor em 11/02/2026, após pedido de 18/12/2025; o texto foi publicado no Diário da Câmara de 21/02/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T16:15:05Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2594391",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3063728",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 13.709, de 2018"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "925fa4f546ad9777",
+ "hash_tramitacao": "9dfe340d0adaed7e",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Open Finance é o sistema regulado pelo Banco Central em que o cliente autoriza o compartilhamento padronizado de seus dados financeiros entre instituições. A Lei Geral de Proteção de Dados já prevê o direito de levar dados pessoais a outro fornecedor.",
+  "na_pratica": [
+   "Bancos devem informar juros, prazos, reajustes e tarifas antes do contrato e ficam proibidos de cobrar encargo não avisado ou fazer débito automático sem autorização expressa.",
+   "Bancos devem enviar extrato mensal com o custo de cada serviço e permitir trocar o pacote de tarifas a qualquer momento, sem custo.",
+   "Fica proibido usar dados e análises automáticas de crédito para discriminar por raça, sexo, idade, deficiência, religião e outros fatores.",
+   "O banco que descumprir devolve em dobro o valor cobrado, paga multa e, se reincidir, pode ter suspensos novos contratos de crédito; as multas vão para um fundo de compensação ao consumidor."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, os clientes enfrentam tarifas ocultas, dificuldade para trocar de banco, poucas instituições dominando o mercado e fechamento de contas sem aviso. O autor afirma que portabilidade rápida, transparência obrigatória e uma plataforma pública de comparação aumentam a concorrência e o poder de escolha. Ele cita como inspiração o Open Banking do Reino Unido, regras da União Europeia e o Consumer Data Right da Austrália.",
+  "depende_de": "Entra em vigor 180 dias após a publicação e depende de regulamentação do Banco Central; o fundo recebe multas, doações e verbas do orçamento.",
+  "gerado_em": "2026-12-22T16:15:05Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

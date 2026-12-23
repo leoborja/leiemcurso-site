@@ -1,0 +1,47 @@
+{
+ "id": 2469600,
+ "titulo": "Muda a regra sobre quando começa o prazo para ações da massa falida e dos credores",
+ "tldr": [
+  "Reescreve a lei de falências para dizer que a falência ou o início da recuperação judicial não dá início à contagem do prazo para a massa falida ou os credores entrarem com ações.",
+  "Empresas em falência ou recuperação judicial, seus credores e os administradores judiciais que representam a massa falida.",
+  "Aprovado com texto alternativo na Comissão de Indústria, Comércio e Serviços em 09/06/2026. Aguarda designação de relator na Comissão de Constituição e Justiça desde 10/06/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T07:02:46Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2469600",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2821786",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 11.101, de 2005"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "db039fecb36f09f8",
+ "hash_tramitacao": "16066a4461dc92f9",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Na falência, os bens da empresa quebrada formam a massa falida, administrada por um gestor nomeado pela Justiça que representa os credores. A recuperação judicial é o processo em que a empresa em crise tenta renegociar suas dívidas sem fechar.",
+  "na_pratica": [
+   "A decretação da falência ou o início da recuperação judicial deixam de marcar o começo do prazo para a massa falida ou os credores entrarem com ação na Justiça.",
+   "O texto altera só a frase de abertura da regra e mantém os itens seguintes, que hoje tratam da suspensão de prazos e cobranças contra o devedor."
+  ],
+  "hoje": "A falência ou o início da recuperação judicial suspendem o prazo de prescrição das dívidas do devedor e as cobranças judiciais contra ele, além de proibir penhoras e apreensões de seus bens.",
+  "segundo_o_autor": "Segundo a justificação, uma turma do Superior Tribunal de Justiça mudou de entendimento: passou a decidir que a falência não faz nascer o direito da massa falida de questionar atos dos antigos gestores, e o prazo conta de quando a ação já poderia ser proposta. O autor relata que advogados veem nisso insegurança e risco de não recuperar bens desviados antes da quebra. Ele cita que a decisão teria sido tomada por 3 votos a 2.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T07:02:46Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

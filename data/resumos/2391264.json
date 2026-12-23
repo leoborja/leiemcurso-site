@@ -1,0 +1,49 @@
+{
+ "id": 2391264,
+ "titulo": "Permite que empresas descontem do imposto de renda gastos com plano de saúde pago via previdência privada",
+ "tldr": [
+  "Empresas poderiam abater no imposto as contribuições a previdência complementar usadas para pagar plano de saúde de empregados. Empresas do lucro presumido ganhariam um desconto no imposto devido sobre esses gastos.",
+  "Empresas que pagam previdência complementar a empregados e dirigentes, e esses trabalhadores.",
+  "Aguarda designação de relator na Comissão de Finanças e Tributação da Câmara desde 04/10/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:43:14Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2391264",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2334981",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.249, de 1995",
+  "Lei nº 4.506, de 1964"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "fe3d8bc1a4d1b7a0",
+ "hash_tramitacao": "146dcf6e595cc36a",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Previdência complementar é um plano de aposentadoria extra, além do INSS, que a empresa pode pagar para empregados. Lucro real e lucro presumido são formas de as empresas calcularem o imposto de renda.",
+  "na_pratica": [
+   "Empresas do lucro real passam a poder deduzir contribuições a previdência complementar usadas para pagar plano de saúde registrado na ANS dos empregados.",
+   "Empresas do lucro presumido passam a poder deduzir do imposto devido, a partir do exercício de 2024, o equivalente à alíquota do imposto aplicada sobre esses gastos.",
+   "Esse desconto cobre contribuições a benefícios previdenciários e as feitas à previdência complementar para pagar plano de saúde de empregados e dirigentes."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, só empresas do lucro real podem deduzir contribuições à previdência complementar, o que gera tributação dupla para as demais. O texto estenderia a dedução e permitiria pagar saúde do trabalhador por esses planos. O autor afirma que não haverá perda de arrecadação, porque os benefícios pagos continuam tributados.",
+  "depende_de": "O texto não traz cláusula de entrada em vigor; o desconto para empresas do lucro presumido vale a partir do exercício de 2024.",
+  "gerado_em": "2026-12-22T15:43:14Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

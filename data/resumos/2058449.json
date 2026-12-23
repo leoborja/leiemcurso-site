@@ -1,0 +1,49 @@
+{
+ "id": 2058449,
+ "titulo": "Cria regras nacionais para o cadastro de imóveis e terrenos das prefeituras e para avaliar o IPTU",
+ "tldr": [
+  "Municípios passam a manter um cadastro de todas as áreas do território, ligado ao registro de imóveis, e a atualizar o valor dos imóveis para o IPTU no máximo a cada 4 anos.",
+  "Municípios, o Distrito Federal, prefeitos e donos de imóveis que pagam IPTU.",
+  "Parecer aprovado na Comissão de Finanças e Tributação em 20/09/2023. Aguarda relator na Comissão de Constituição e Justiça e de Cidadania da Câmara desde 22/09/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:44:31Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2058449",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1422235",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei Complementar nº 101, de 2000"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "49c4a59a4ffd2c39",
+ "hash_tramitacao": "e92019f03e9e5302",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O cadastro territorial é o inventário oficial de cada pedaço de terra do município, com limites, uso e dono. Ele serve de base para cobrar o IPTU e planejar a cidade, e é administrado pela prefeitura.",
+  "na_pratica": [
+   "Prefeituras devem dar um código único a cada área, mapeá-la no sistema geodésico nacional e manter o cadastro sempre atualizado, com equipe técnica.",
+   "O valor dos imóveis para o IPTU deve seguir o valor de mercado e ser revisto a cada 4 anos, ou até 8 anos em cidades de até 20.000 habitantes sem variação significativa nos valores.",
+   "Municípios sem cadastro e avaliação atualizados têm 5 anos para enviá-los à Câmara Municipal.",
+   "O prefeito que for negligente na arrecadação ou na atualização do cadastro comete improbidade administrativa."
+  ],
+  "hoje": "A Lei de Responsabilidade Fiscal já exige que cada ente cobre todos os seus tributos e proíbe repasses voluntários a quem não cobrar seus impostos.",
+  "segundo_o_autor": "Segundo a justificação, o cadastro desatualizado reduz a arrecadação e faz pessoas em situações iguais pagarem valores diferentes. O autor afirma que os cadastros hoje servem quase só para cobrar tributos. Segundo ele, a lei transforma em regra diretrizes do Ministério das Cidades de 2007 e ajuda a aplicar o Estatuto da Cidade.",
+  "depende_de": "Entra em vigor na publicação; municípios têm 5 anos para enviar cadastro e avaliação à Câmara Municipal.",
+  "gerado_em": "2026-12-22T15:44:31Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

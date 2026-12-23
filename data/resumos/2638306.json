@@ -1,0 +1,49 @@
+{
+ "id": 2638306,
+ "titulo": "Obriga aplicativos de transporte e entrega a mostrar como o preço é dividido antes da contratação",
+ "tldr": [
+  "Aplicativos de corrida e de entrega passam a ter de exibir, antes da confirmação, quanto fica com a plataforma, com o motorista ou entregador e com a loja. Cobranças não informadas ficam proibidas.",
+  "Usuários e empresas de aplicativos de transporte individual e de entrega, motoristas, entregadores e estabelecimentos comerciais.",
+  "Tramita junto com o PL 1868/2025 e foi recebido pela Comissão de Defesa do Consumidor em 28/10/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:52:27Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2638306",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3159321",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.078, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "389bf0de276d3e2a",
+ "hash_tramitacao": "79336c2d3162c3e2",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Os aplicativos de transporte e entrega intermedeiam a contratação entre consumidor, prestador do serviço e, nas entregas, a loja. O valor pago pelo cliente é dividido entre esses participantes, a plataforma e os tributos.",
+  "na_pratica": [
+   "As plataformas devem mostrar, na tela principal e em tempo real, o valor total, a taxa retida, o repasse ao prestador e o valor da loja.",
+   "Se o preço mudar por tarifa dinâmica, a plataforma deve recalcular e mostrar a nova divisão antes da confirmação.",
+   "As plataformas devem guardar por no mínimo 12 meses o detalhamento de cada operação e entregar comprovante discriminado.",
+   "Quem descumprir fica sujeito às sanções do Código de Defesa do Consumidor e à devolução em dobro do valor cobrado indevidamente."
+  ],
+  "hoje": "O Código de Defesa do Consumidor garante informação clara sobre composição, tributos e preço de produtos e serviços, sem regra específica para aplicativos.",
+  "segundo_o_autor": "Segundo a justificação, o consumidor vê só o valor total e não sabe quanto vai para cada participante. O autor afirma que essa falta de informação dificulta comparar plataformas e pode esconder retenções desproporcionais. Ele cita uma portaria de 2026 da Secretaria Nacional do Consumidor com regras parecidas e defende levá-las para a lei, por ser mais estável.",
+  "depende_de": "Entra em vigor 180 dias após a publicação.",
+  "gerado_em": "2026-12-23T00:52:27Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

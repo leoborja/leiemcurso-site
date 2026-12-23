@@ -1,0 +1,49 @@
+{
+ "id": 2372882,
+ "titulo": "Cria sistema digital único de filas do SUS e permite contratar prestadores temporários",
+ "tldr": [
+  "Pacientes poderiam ver sua posição na fila de consultas, exames e cirurgias, e governos poderiam contratar prestadores de forma simplificada e temporária para reduzir esperas.",
+  "Usuários do SUS, União, estados, Distrito Federal, municípios e prestadores de saúde públicos e privados conveniados.",
+  "Ficou prejudicado em 21/02/2024, quando o Plenário da Câmara aprovou outro projeto sobre filas do SUS. Tramitava junto com outra proposta e foi arquivado."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T16:15:47Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2372882",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2297417",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.080, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "bf233d79ece8ab86",
+ "hash_tramitacao": "c668e049f653683c",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O SUS é o sistema público de saúde, mantido por União, estados e municípios, que também contratam hospitais e clínicas privados para atender a população.",
+  "na_pratica": [
+   "Todos os gestores de saúde devem usar um sistema digital único de filas, alimentado diariamente, inclusive por prestadores privados conveniados.",
+   "O paciente do SUS pode consultar sua posição na fila e deve ser avisado quando o procedimento for marcado.",
+   "Todo atendimento fora da ordem da fila deve ser registrado no sistema com justificativa.",
+   "Governos podem credenciar prestadores de forma temporária e simplificada quando faltar o serviço ou a espera passar do prazo."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a falta de informação sobre oferta e procura atrasa atendimentos e prejudica a igualdade de acesso no SUS. O autor afirma que o sistema de filas permite reduzir esperas e decidir melhor onde investir. Ele diz que o credenciamento temporário já deu bons resultados onde foi usado.",
+  "depende_de": "Entra em vigor na publicação; níveis de acesso para auditoria dependem de regulamento, e o texto não indica a fonte dos recursos.",
+  "gerado_em": "2026-12-22T16:15:47Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

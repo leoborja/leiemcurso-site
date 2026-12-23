@@ -1,0 +1,49 @@
+{
+ "id": 2458622,
+ "titulo": "Obriga governo a procurar beneficiários do BPC antes de bloquear ou suspender o benefício",
+ "tldr": [
+  "Antes de bloquear o benefício por falta de atualização do Cadastro Único, o governo deve procurar ativamente o beneficiário e enviar nova notificação com os prazos. A liberação passa a ser automática após a atualização.",
+  "Idosos e pessoas com deficiência que recebem o BPC, a União e os municípios.",
+  "Pronto para votação na Comissão de Previdência e Assistência Social, com parecer pela aprovação na forma de texto alternativo. O prazo de emendas terminou em 08/10/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T07:28:09Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2458622",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2477987",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.742, de 1993"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "903bceab779de20c",
+ "hash_tramitacao": "27cb3a3770ff20be",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O BPC paga um salário mínimo por mês a idosos com 65 anos ou mais e a pessoas com deficiência sem meios de se sustentar. O Cadastro Único é a base de dados do governo federal usada nos programas sociais.",
+  "na_pratica": [
+   "A União ou o município deve procurar ativamente quem precisa atualizar o Cadastro Único, para evitar o bloqueio do BPC.",
+   "O pagamento só pode ser bloqueado depois dessa busca e de uma nova notificação enviada aos endereços do cadastro e do banco, com os prazos para regularizar.",
+   "A suspensão exige prova de que a pessoa recebeu a notificação e não pode ocorrer se a atualização estiver em andamento.",
+   "O governo deve liberar o benefício automaticamente na data de pagamento seguinte à atualização do cadastro."
+  ],
+  "hoje": "Quem tem cadastro ausente ou desatualizado há mais de 24 meses tem 45 ou 90 dias para regularizar. Se não houver ciência da notificação, o pagamento é bloqueado 30 dias depois do envio.",
+  "segundo_o_autor": "Segundo a justificação, a lei de 2024 que compensou a desoneração da folha de pagamento criou regras de atualização e bloqueio que podem atingir milhões de pessoas no BPC. O autor afirma que o Estado deve assumir a busca dos beneficiários, sem exigências desproporcionais. Segundo ele, o benefício só deve ser cortado depois de comprovado que a pessoa foi avisada ou não foi encontrada.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T07:28:09Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

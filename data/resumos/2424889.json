@@ -1,0 +1,48 @@
+{
+ "id": 2424889,
+ "titulo": "Permite mudar o rito rápido da Justiça do Trabalho quando o patrão não é encontrado",
+ "tldr": [
+  "Se a empresa processada não for localizada, o juiz pode passar a ação para o rito comum e chamá-la por edital, aproveitando o que já foi feito. O processo só é arquivado se a falha do autor for injustificada.",
+  "Trabalhadores que entram com ações de menor valor na Justiça do Trabalho e empregadores processados que não são localizados.",
+  "Aguarda designação de relator na Comissão de Trabalho da Câmara desde 17/04/2024. Depois vai à Comissão de Constituição e Justiça."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:23:17Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2424889",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2403604",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Decreto-Lei nº 5.452, de 1943"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "c64df55bb11660b5",
+ "hash_tramitacao": "ad240c50539c7ccb",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Na Justiça do Trabalho, ações de menor valor seguem o procedimento sumaríssimo, um rito mais rápido. A citação por edital é o aviso publicado oficialmente para chamar ao processo quem não tem endereço conhecido.",
+  "na_pratica": [
+   "O juiz pode converter a ação do rito rápido para o rito comum quando for preciso chamar por edital um empregador que não foi encontrado.",
+   "Os atos já praticados no processo são aproveitados após a conversão.",
+   "O trabalhador que não indicar valor do pedido ou endereço do empregador só tem a ação arquivada e paga custas se a falha não tiver justificativa."
+  ],
+  "hoje": "No rito rápido não se faz citação por edital: o autor deve indicar nome e endereço corretos do empregador. Se não indicar, ou não informar o valor do pedido, a ação é arquivada e ele paga custas.",
+  "segundo_o_autor": "Segundo a justificação, a proibição do edital no rito rápido atrapalha trabalhadores, por exemplo quem precisa dar baixa na carteira de trabalho quando a empresa fechou ou sumiu. O autor propõe a conversão para o rito comum, já aceita em decisão de tribunal regional que ele cita. A inclusão do termo \"se injustificado\" vem de substitutivo a um projeto anterior dele.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T15:23:17Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

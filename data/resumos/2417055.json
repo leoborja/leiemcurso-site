@@ -1,0 +1,47 @@
+{
+ "id": 2417055,
+ "titulo": "Muda o cálculo do reajuste do piso dos professores e garante que ele não fique abaixo da inflação",
+ "tldr": [
+  "O reajuste anual do piso passa a seguir o crescimento do valor mínimo por aluno do Fundeb, sem poder ser menor que a inflação medida pelo INPC do ano anterior.",
+  "Professores da educação básica pública e redes de ensino de estados, Distrito Federal e municípios.",
+  "Tramita junto com o PL 5458/2020 na Comissão de Administração e Serviço Público. Último andamento em 11/06/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T06:40:10Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2417055",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2384454",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 11.738, de 2008"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "c2ea55a9772d7ca5",
+ "hash_tramitacao": "a6ea8c9d44992c04",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O piso do magistério é o menor salário que pode ser pago a professores da educação básica pública. O Fundeb é o fundo que reúne recursos de estados, municípios e União para financiar a educação básica.",
+  "na_pratica": [
+   "O reajuste do piso passa a usar o mesmo percentual de crescimento do valor anual mínimo por aluno do Fundeb nos anos iniciais do ensino fundamental.",
+   "O reajuste vale a partir de janeiro de cada ano e não pode ser menor que o INPC acumulado do ano anterior."
+  ],
+  "hoje": "O Ministério da Educação reajusta o piso todo janeiro pela inflação (INPC) mais metade da média de crescimento das receitas do Fundeb em 5 anos, com piso no INPC e teto no aumento da receita do fundo.",
+  "segundo_o_autor": "Segundo a justificação, a lei do piso usa um critério ligado a uma lei do Fundeb que foi revogada, o que gera dúvida sobre sua validade. O autor afirma que o texto atualiza a referência para a nova lei do Fundeb. Ele acrescenta a garantia de que o reajuste não fique abaixo da inflação, para evitar perdas salariais.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T06:40:10Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "id": 530923,
+ "titulo": "Cria regras para o juiz bloquear bens ligados a crimes e vendê-los antes do fim do processo",
+ "tldr": [
+  "O juiz pode bloquear bens, dinheiro e direitos ligados a crime durante a investigação ou o processo. O texto define quem pode pedir, como contestar e quando os bens podem ir a leilão antes da sentença.",
+  "Investigados e acusados, terceiros em cujo nome estejam os bens, empresas ligadas a eles, juízes, Ministério Público e polícias.",
+  "Tramita junto com o projeto do novo Código de Processo Penal (PL 8045/2010), ao qual está apensado. Último andamento em 21/04/2023, com a apensação de outro projeto."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T02:56:02Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=530923",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=949830",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Decreto-Lei nº 3.689, de 1941",
+  "Decreto-Lei nº 2.848, de 1940"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "020e596d7aca8b72",
+ "hash_tramitacao": "39e98605f7c563a9",
+ "tentativa": 4,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Código de Processo Penal define como correm as investigações e os processos criminais. Ele prevê medidas para guardar bens do investigado até a sentença, para garantir a devolução do que veio do crime e a reparação da vítima.",
+  "na_pratica": [
+   "O juiz pode bloquear bens a pedido do Ministério Público, da vítima ou da polícia, com prova do crime, indícios de autoria e origem ilícita e sinal de que o dono tende a se desfazer deles ou usá-los em crime.",
+   "Os bens bloqueados não podem ser vendidos, trocados ou transferidos, e o bloqueio pode atingir bens em nome de terceiros e de empresas ligadas ao acusado.",
+   "O dono pode contestar o bloqueio em até dez dias, e o juiz deve julgar a contestação em até sessenta dias.",
+   "Bens bloqueados podem ser leiloados antes da sentença, sem venda por menos de oitenta por cento do valor avaliado, segundo a justificação."
+  ],
+  "hoje": "O Código prevê o sequestro dos imóveis comprados pelo investigado com o dinheiro do crime, mesmo que já tenham sido passados a outra pessoa.",
+  "segundo_o_autor": "Segundo a justificação, enviada pelo Poder Executivo, os depósitos policiais e judiciais ficam lotados de bens apreendidos. O texto cria um procedimento rápido de venda antecipada, com avaliação prévia e preferência por leilão pela internet. O autor afirma que isso preserva o patrimônio do acusado, que recebe o valor corrigido se for absolvido.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-23T02:56:02Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

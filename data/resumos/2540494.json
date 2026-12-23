@@ -1,0 +1,48 @@
+{
+ "id": 2540494,
+ "titulo": "Define que fiador que paga dívida de empresa em recuperação judicial entra nas mesmas regras do credor",
+ "tldr": [
+  "O fiador que paga a dívida de uma empresa em recuperação judicial ocupa o lugar do credor original com os mesmos direitos. Não importa se pagou antes ou depois do pedido de recuperação.",
+  "Bancos e outros fiadores em cartas de fiança, credores e empresas em recuperação judicial.",
+  "Aprovado na Comissão de Indústria, Comércio e Serviços em 25/11/2025. Na Comissão de Constituição e Justiça, o relator apresentou parecer em 26/11/2026 e está pronto para pauta."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:09:31Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2540494",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2967134",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 11.101, de 2005"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "73b800ec2d8dc1be",
+ "hash_tramitacao": "87389718fecd1922",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A recuperação judicial é o processo em que uma empresa em crise negocia com os credores um plano para pagar as dívidas sem falir. Na carta de fiança, em geral um banco garante a dívida da empresa mediante uma taxa.",
+  "na_pratica": [
+   "O fiador que paga a dívida passa a ter as mesmas condições e privilégios do credor que substituiu.",
+   "Se a dívida original estava sujeita ao plano de recuperação, o crédito do fiador também fica, mesmo que ele pague depois do pedido.",
+   "Fica proibido tratar fiadores de forma diferente só pela data em que honraram a fiança."
+  ],
+  "hoje": "A lei diz que entram na recuperação judicial todas as dívidas existentes na data do pedido e que os credores mantêm seus direitos contra fiadores, mas não trata do crédito do fiador que paga.",
+  "segundo_o_autor": "Segundo a justificação, decisões do STJ deram tratamentos diferentes ao fiador que paga durante a recuperação, e em um período ele podia cobrar fora do plano. O autor afirma que o STJ revisou esse entendimento e que a lei deve fixar a regra. Ele reproduz artigo que diz que a cobrança fora do plano sufocava o caixa das empresas em crise.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T04:09:31Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

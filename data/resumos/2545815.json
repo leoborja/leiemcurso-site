@@ -1,0 +1,45 @@
+{
+ "id": 2545815,
+ "titulo": "Define como calcular o valor do IPVA e retira dele os impostos cobrados na compra do veículo",
+ "tldr": [
+  "O IPVA passa a ser calculado sobre o valor do veículo sem os tributos pagos na compra ou na importação. Para carros usados, vale a tabela de preço médio do estado, também sem esses tributos.",
+  "Donos de veículos, compradores de carros novos e importados e os governos dos estados e do Distrito Federal.",
+  "Teve urgência aprovada por unanimidade no Plenário da Câmara em 17/03/2026 e está pronto para pauta."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:16:04Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2545815",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2975050",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "cc39bdb2a8372266",
+ "hash_tramitacao": "cf7a2f1ab45d0ab4",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O IPVA é o imposto anual que os donos de veículos pagam aos estados e ao Distrito Federal. Cada estado cobra sobre um valor do veículo, chamado base de cálculo.",
+  "na_pratica": [
+   "No carro novo, o IPVA incide sobre o valor da nota fiscal com opcionais e despesas, sem os tributos da venda.",
+   "No veículo importado, vale o valor do documento de importação com as despesas, sem os tributos; no montado pelo dono, a soma das peças e serviços.",
+   "No carro usado, vale a tabela de preço médio publicada pela Secretaria de Fazenda do estado no ano anterior, sem a estimativa dos tributos.",
+   "Estados e Distrito Federal devem divulgar todo ano a estimativa dos tributos por marca, modelo, potência, espécie ou ano."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, os estados calculam o IPVA sobre valores que já incluem ICMS, IPI, Cofins e PIS, o que cobra imposto sobre imposto. O autor afirma que isso fere a regra de cobrar conforme a capacidade de pagar. Ele cita que, em outubro de 2024, 42,2% dos motoristas tinham débitos do tributo, e diz que um imposto menor pode reduzir a inadimplência e compensar a perda de arrecadação.",
+  "depende_de": "Entra em vigor na publicação, mas só produz efeitos em 1º de janeiro do ano seguinte.",
+  "gerado_em": "2026-12-23T00:16:03Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

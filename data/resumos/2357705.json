@@ -1,0 +1,49 @@
+{
+ "id": 2357705,
+ "titulo": "Muda os comandos manuais obrigatórios dos carros adaptados de locadoras para freio e acelerador",
+ "tldr": [
+  "Os carros adaptados que locadoras devem oferecer a pessoas com deficiência passam a ter comando manual de freio e de acelerador, e não mais de freio e de embreagem.",
+  "Locadoras de veículos e pessoas com deficiência que alugam carros adaptados.",
+  "Aprovado no Senado e na Comissão de Viação e Transportes da Câmara em 11/11/2026, aguarda parecer na Comissão de Defesa dos Direitos das Pessoas com Deficiência."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "justificacao_senado",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T23:56:17Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2357705",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2261488",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.146, de 2015"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "6b106ba1c4c0bb3f",
+ "hash_tramitacao": "e42705f4b5571dc6",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Estatuto da Pessoa com Deficiência obriga as locadoras a ter 1 veículo adaptado a cada 20 da frota e define os itens mínimos desse carro.",
+  "na_pratica": [
+   "Locadoras passam a ter de oferecer carros adaptados com comando manual de acelerador.",
+   "O comando manual de embreagem deixa de ser exigido.",
+   "Seguem obrigatórios câmbio automático, direção hidráulica, vidros elétricos e comando manual de freio."
+  ],
+  "hoje": "O carro adaptado deve ter, no mínimo, câmbio automático, direção hidráulica, vidros elétricos e comandos manuais de freio e de embreagem.",
+  "segundo_o_autor": "Segundo a justificação, a lei tem um erro de redação: exige câmbio automático, que dispensa embreagem, e ao mesmo tempo pede comando manual de embreagem. O autor afirma que quem precisa frear com as mãos também precisa acelerar com as mãos. Segundo ele, a regra atual expõe locadoras a punição e não garante o comando de acelerador.",
+  "depende_de": "Entra em vigor 90 dias após a publicação.",
+  "gerado_em": "2026-12-22T23:56:17Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

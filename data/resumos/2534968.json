@@ -1,0 +1,49 @@
+{
+ "id": 2534968,
+ "titulo": "Permite pedir fim de embargo ambiental em área rural só com a inscrição no Cadastro Ambiental Rural",
+ "tldr": [
+  "O pedido para suspender o embargo ambiental pode andar só com a inscrição do imóvel no cadastro, sem esperar a aprovação. O embargo fica restrito à área exata da infração.",
+  "Donos e possuidores de imóveis rurais com embargo ambiental e órgãos ambientais, como o Ibama.",
+  "Pronto para votação na Comissão de Agricultura, com parecer pela aprovação em forma de texto alternativo. Foi retirado de pauta em 08/04/2026 por ausência do relator."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T05:29:01Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2534968",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2954474",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 12.651, de 2012",
+  "Lei nº 10.267, de 2001"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "ae6dd065fbcca19c",
+ "hash_tramitacao": "a20a0c2f814d30d3",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Cadastro Ambiental Rural é um registro eletrônico nacional, obrigatório para todo imóvel rural, com dados ambientais da propriedade. Embargo é a proibição, pelo órgão ambiental, de obras ou atividades numa área por infração.",
+  "na_pratica": [
+   "Quem tem área embargada pode pedir o fim do embargo apenas com o imóvel inscrito no cadastro, sem precisar da aprovação do cadastro pelo órgão.",
+   "O órgão ambiental deve limitar o embargo à área da infração, marcada por coordenadas geográficas.",
+   "O embargo não pode atingir o imóvel inteiro nem ser ligado ao CPF do dono sem prova do tamanho da área degradada."
+  ],
+  "hoje": "A lei diz que o cadastro é obrigatório para todos os imóveis rurais e não serve como título de propriedade, mas não trata da exigência de cadastro para o fim de embargos.",
+  "segundo_o_autor": "Segundo a justificação, uma norma do Ibama de 2024 exige a aprovação do cadastro para encerrar embargos, requisito que a lei não prevê. O autor afirma que a demora dos órgãos estaduais em analisar os cadastros causa perda de renda e empregos no campo. Ele diz ainda que embargos têm atingido imóveis inteiros, e o texto exige que fiquem restritos à área da infração.",
+  "depende_de": "Entra em vigor na data de publicação, sem depender de regulamentação.",
+  "gerado_em": "2026-12-22T05:29:01Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

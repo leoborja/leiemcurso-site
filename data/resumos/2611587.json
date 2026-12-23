@@ -1,0 +1,48 @@
+{
+ "id": 2611587,
+ "titulo": "Permite usar créditos de energia gerada pelo próprio consumidor em imóvel de outra distribuidora",
+ "tldr": [
+  "Quem gera a própria energia poderá abater a sobra na conta de outro imóvel seu atendido por outra distribuidora, inclusive em outro estado, com intermediação da distribuidora local.",
+  "Pessoas e empresas com micro ou minigeração de energia, distribuidoras de energia e a Aneel. Não vale para geração compartilhada.",
+  "Tramita junto com outro projeto na Comissão de Defesa do Consumidor da Câmara, onde foi apensado em 19/05/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T07:40:31Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2611587",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3103613",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 14.300, de 2022"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "43663d9c0e45eb86",
+ "hash_tramitacao": "e07599f5aebd2062",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "No Sistema de Compensação de Energia, quem produz energia em casa ou na empresa injeta a sobra na rede e recebe créditos para abater da conta de luz.",
+  "na_pratica": [
+   "O dono de geração própria pode mandar sobra ou créditos de energia para outro imóvel em seu nome, ligado a outra distribuidora, até em outro estado.",
+   "A distribuidora onde fica a geração faz a intermediação com a distribuidora do outro imóvel.",
+   "A transferência entre distribuidoras não vale para grupos que dividem a geração entre vários consumidores."
+  ],
+  "hoje": "A sobra só pode ir para imóveis do mesmo dono, condomínio ou grupo atendidos pela mesma distribuidora da geração.",
+  "segundo_o_autor": "Segundo a justificação, a regra de usar créditos só na área da mesma distribuidora desestimula investir em geração nos estados com mais recursos energéticos. O autor afirma que a transferência entre distribuidoras amplia a escolha do consumidor. Ele cita dados da Aneel de mais de 4 milhões de centrais de geração distribuída em março de 2026.",
+  "depende_de": "Vale na publicação; a Aneel e as distribuidoras têm até 180 dias para adaptar regulamentos e procedimentos.",
+  "gerado_em": "2026-12-22T07:40:31Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

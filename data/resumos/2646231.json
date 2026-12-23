@@ -1,0 +1,45 @@
+{
+ "id": 2646231,
+ "titulo": "Limita apostas de quota fixa (bets) a R$ 100 por dia e R$ 500 por semana por CPF e destina dinheiro ao SUS",
+ "tldr": [
+  "As casas de apostas passam a bloquear apostas acima do limite por CPF, ficam proibidas de aceitar cartão de crédito e 10% de uma parte da arrecadação vai ao SUS para tratar o vício em jogo.",
+  "Apostadores, empresas de apostas de quota fixa (bets), o Fundo Nacional de Saúde e o SUS.",
+  "Tramita junto com o PL 5759/2025 na Comissão de Educação da Câmara, onde foi recebido em 30/11/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:00:14Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2646231",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3179093",
+ "inteiro_teor": "cortado",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "4c8a499ee37d81d0",
+ "hash_tramitacao": "9536b538bca665ca",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Apostas de quota fixa, as bets, são apostas em que o apostador já sabe quanto pode ganhar ao apostar. Elas são exploradas por empresas autorizadas pelo governo federal, sob regras de uma lei de 2023.",
+  "na_pratica": [
+   "Cada CPF pode apostar no máximo R$ 100,00 por dia e R$ 500,00 por semana, somando todas as casas de apostas do país.",
+   "As casas de apostas devem recusar a aposta que passe do limite, avisar o apostador e guardar registro da tentativa.",
+   "Apostadores só podem pagar à vista com conta própria; ficam proibidos cartão de crédito, conta de terceiros e notificações para estimular apostas.",
+   "10% de uma parcela da arrecadação das apostas vão ao Fundo Nacional de Saúde para prevenção e tratamento do vício em jogo no SUS."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a expansão das apostas trouxe endividamento e problemas de saúde mental que a autorregulação do mercado não resolve. O autor afirma que limites por CPF, um cadastro nacional e regras de publicidade reforçam a proteção do apostador sem proibir a atividade. Ele cita estudo segundo o qual 86% dos apostadores brasileiros estão endividados.",
+  "depende_de": "O Poder Executivo deve regulamentar a lei em até 180 dias, inclusive o controle centralizado dos limites por CPF; a lei vale na publicação.",
+  "gerado_em": "2026-12-22T04:00:14Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "id": 2349451,
+ "titulo": "Manda corrigir todo ano pelo INPC as faixas de saldo do saque-aniversário do FGTS",
+ "tldr": [
+  "Os valores das faixas de saldo e das parcelas extras do saque-aniversário passam a ser atualizados todo ano pela inflação medida pelo INPC. Os percentuais de saque continuam os mesmos.",
+  "Trabalhadores com conta no FGTS que optam pelo saque-aniversário.",
+  "Aguarda a escolha de relator na Comissão de Trabalho da Câmara desde 25/04/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T16:01:56Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2349451",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2238000",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "9ff179a876a8e5b4",
+ "hash_tramitacao": "64866a560ce27e99",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O FGTS é uma poupança em nome do trabalhador, formada por depósitos do empregador. Segundo o autor, no saque-aniversário o trabalhador retira por ano, no mês do aniversário, de 5% a 50% do saldo, conforme a faixa de saldo.",
+  "na_pratica": [
+   "Os valores das faixas de saldo usadas para calcular o saque-aniversário passam a ser corrigidos todo ano pelo INPC, índice oficial de inflação.",
+   "As parcelas adicionais somadas ao saque também passam a ter correção anual pelo INPC.",
+   "Os percentuais de saque de cada faixa ficam mantidos, segundo o texto."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a lei do FGTS permite ao Poder Executivo mudar, por decreto, as faixas, os percentuais e as parcelas extras do saque-aniversário, respeitado o mínimo de 5%. O autor afirma que isso deveria ser definido por lei e propõe tirar do Executivo esse poder, com correção anual pelo INPC. Ele dá como exemplo que um decreto poderia fixar 5% para todas as faixas, o que, segundo ele, quase acabaria com a modalidade.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-22T16:01:56Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

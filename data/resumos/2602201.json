@@ -1,0 +1,50 @@
+{
+ "id": 2602201,
+ "titulo": "Obriga plataformas a rotular conteúdo político impulsionado por algoritmo ou IA nas eleições",
+ "tldr": [
+  "Durante as eleições, as plataformas teriam de marcar conteúdo político gerado ou espalhado por algoritmos, guardar registros por 2 anos e analisar em até 48 horas denúncias de conteúdo manipulado.",
+  "Redes sociais, buscadores, aplicativos de mensagem e outras plataformas digitais, anunciantes e autoridades eleitorais.",
+  "Aguarda parecer na Comissão de Comunicação da Câmara, que designou relator em 07/05/2026. Tramita com prioridade."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:10:57Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2602201",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3081152",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 12.965, de 2014",
+  "Lei nº 13.709, de 2018"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "e773ce0281e29c33",
+ "hash_tramitacao": "9f8b336cc68f1298",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Marco Civil da Internet define direitos e deveres no uso da internet no Brasil, incluindo quando plataformas respondem por conteúdo publicado por terceiros.",
+  "na_pratica": [
+   "As plataformas devem exibir rótulo em conteúdo político gerado ou impulsionado por algoritmo, com o motivo da exibição e, se pago, quem pagou.",
+   "As plataformas devem guardar por 2 anos após a eleição registros sobre a origem e a difusão desses conteúdos e entregá-los a pedido do TSE, do Ministério Público Federal ou da Polícia Federal.",
+   "Pedidos dessas autoridades devem ser atendidos em 48 horas para dados essenciais e em 7 dias úteis para o restante.",
+   "Quem descumprir fica sujeito a sanções aplicadas pelo TSE."
+  ],
+  "hoje": "Pelo Marco Civil, a plataforma só responde por conteúdo de terceiros se não o retirar após ordem judicial específica.",
+  "segundo_o_autor": "Segundo a justificação, o uso de algoritmos e inteligência artificial para espalhar conteúdo eleitoral traz riscos às eleições e à transparência do financiamento. O autor afirma que as leis atuais não exigem rótulos, guarda de registros nem prazos rápidos de entrega às autoridades. Segundo ele, o texto equilibra liberdade de expressão e privacidade com fiscalização.",
+  "depende_de": "O TSE, com a autoridade de proteção de dados e o Ministério da Justiça, deve definir padrões técnicos em 120 dias; a guarda de registros vale em 180 dias.",
+  "gerado_em": "2026-12-22T04:10:57Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

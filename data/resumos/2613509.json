@@ -1,0 +1,48 @@
+{
+ "id": 2613509,
+ "titulo": "Muda o cálculo da pena para que o juiz parta do meio entre a pena mínima e a máxima",
+ "tldr": [
+  "Na primeira etapa do cálculo da pena, o juiz passa a partir do ponto médio entre o mínimo e o máximo previstos para o crime, e só pode ficar abaixo dele com justificativa concreta.",
+  "Pessoas condenadas por crimes e juízes criminais em todo o país.",
+  "Tramita junto com o PL 2798/2023 e está na Comissão de Constituição e Justiça da Câmara desde 27/05/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T07:23:25Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2613509",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3108845",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Decreto-Lei nº 2.848, de 1940"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "14fe3cf5db45ffce",
+ "hash_tramitacao": "bd0943218a23fc6d",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A pena-base é o primeiro passo do cálculo da pena no Código Penal: o juiz fixa um valor inicial dentro dos limites do crime, olhando fatores como antecedentes, motivos e consequências.",
+  "na_pratica": [
+   "Juízes passam a usar o meio entre a pena mínima e a máxima como ponto de partida da pena-base.",
+   "Para fixar a pena-base abaixo do meio, o juiz deve justificar com circunstâncias favoráveis concretas do caso.",
+   "O juiz pode subir acima do meio quando a conduta for mais reprovável, sem passar da pena máxima."
+  ],
+  "hoje": "O juiz escolhe a pena dentro dos limites previstos, conforme seja necessário e suficiente para reprovar e prevenir o crime, sem ponto de partida fixado na lei.",
+  "segundo_o_autor": "Segundo a justificação, a pena-base vem sendo fixada de forma automática no mínimo legal, mesmo em casos de maior reprovabilidade. O autor afirma que partir do ponto médio aproxima a pena aplicada da pena prevista, sem mudar os limites. Ele dá o exemplo do furto simples, de 1 a 4 anos, cujo ponto de partida seria 2 anos e 6 meses, e diz que aumentar penas em abstrato não adianta se o cálculo começa no mínimo.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T07:23:25Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

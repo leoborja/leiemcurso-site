@@ -1,0 +1,45 @@
+{
+ "id": 2341585,
+ "titulo": "Limita a 4 ingressos por CPF e 12 por CNPJ a venda pela internet para cada data de evento",
+ "tldr": [
+  "Ingressos para eventos abertos ao público passam a ter o CPF ou CNPJ do comprador no comprovante, com limite de compra por pessoa ou empresa em cada data.",
+  "Compradores de ingressos, organizadores de eventos e empresas que vendem ingressos.",
+  "Aguarda parecer na Comissão de Defesa do Consumidor da Câmara. O prazo para emendas terminou em 19/04/2023 sem nenhuma emenda."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T16:08:49Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2341585",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2221869",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "e7ca6c49f8fe2882",
+ "hash_tramitacao": "b71496081743f96d",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "",
+  "na_pratica": [
+   "Quem vende ingressos deve imprimir no comprovante, em papel ou eletrônico, o CPF ou o CNPJ do comprador.",
+   "Cada CPF pode comprar no máximo 4 ingressos, e cada CNPJ no máximo 12, para cada data de um mesmo evento.",
+   "Os responsáveis pela venda devem criar meios de controlar esse limite.",
+   "Quem descumprir fica sujeito às sanções administrativas e penais do Código de Defesa do Consumidor."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, intermediários e cambistas compram grande quantidade de ingressos e os revendem por preços muito acima do original. O autor afirma que isso deixa o público dependente desses intermediários em eventos concorridos. Segundo ele, limitar as compras por CPF e CNPJ impede a compra ilimitada para revenda.",
+  "depende_de": "Entra em vigor 90 dias depois de publicada.",
+  "gerado_em": "2026-12-22T16:08:49Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

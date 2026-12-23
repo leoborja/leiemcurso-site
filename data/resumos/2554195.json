@@ -1,0 +1,49 @@
+{
+ "id": 2554195,
+ "titulo": "Define regras para o relatório do COAF sobre movimentações financeiras suspeitas e seu envio a autoridades",
+ "tldr": [
+  "O relatório do COAF passa a ter definição em lei, só pode ser enviado por sistema eletrônico rastreável e não basta sozinho para abrir investigação criminal ou pedir medidas na Justiça.",
+  "O COAF, polícias, Ministério Público, comissões parlamentares de inquérito e pessoas investigadas.",
+  "Pronto para votação na Comissão de Finanças e Tributação, com parecer pela aprovação na forma de texto substituto e rejeição do projeto apensado. Prazo de emendas encerrado em 10/12/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T03:41:12Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2554195",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2987529",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 9.613, de 1998"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "8bea3c9047a91453",
+ "hash_tramitacao": "e062b1d962a740e8",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O COAF é a unidade de inteligência financeira do país: recebe avisos de operações suspeitas e, ao achar indícios de lavagem de dinheiro ou outro crime, avisa as autoridades. O Relatório de Inteligência Financeira (RIF) é o documento sigiloso que ele produz.",
+  "na_pratica": [
+   "O COAF continua obrigado a avisar autoridades, sem precisar de ordem judicial, mas fica proibido de pedir novas informações a bancos e outros obrigados por causa de pedido de autoridade ou CPI.",
+   "O relatório só pode ser enviado por sistema eletrônico com certificação do destinatário e rastreio; quem enviar por outro meio responde nas esferas administrativa, civil e penal.",
+   "Autoridades só podem pedir o relatório em procedimento formal já aberto e com fundados indícios de crime ou de outro ilícito.",
+   "A polícia ou o Ministério Público não pode abrir investigação nem pedir medidas à Justiça só com base no relatório; precisa reunir outras provas."
+  ],
+  "hoje": "A lei atual só diz que o COAF comunica às autoridades quando concluir que há crimes de lavagem, indícios deles ou outro ilícito, sem regular o formato nem o envio do relatório.",
+  "segundo_o_autor": "Segundo a justificação, decisões judiciais conflitantes sobre o envio do relatório do COAF geram insegurança para investigadores e acusados, por falta de lei específica. O autor afirma que fixar requisitos de produção e envio dá validade ao uso do documento. Ele cita que o número de relatórios passou de 4.304 em 2015 para 18.762 em 2024.",
+  "depende_de": "Um ato do COAF deve definir forma, conteúdo e requisitos de envio do relatório. A lei vale a partir da publicação.",
+  "gerado_em": "2026-12-22T03:41:12Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

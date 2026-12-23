@@ -1,0 +1,50 @@
+{
+ "id": 2631699,
+ "titulo": "Define prazos máximos para exames no SUS e obriga a rede pública a aceitar exames feitos na rede privada",
+ "tldr": [
+  "O Ministério da Saúde terá de fixar prazos máximos para exames, conforme o risco do paciente. Se o prazo vencer, o paciente pode fazer o exame no particular, sem reembolso, e o SUS deve aceitar o resultado.",
+  "Pacientes do SUS, profissionais da rede pública e o Ministério da Saúde.",
+  "Aguarda escolha de relator na Comissão de Saúde da Câmara desde 20/08/2026. Depois segue para a Comissão de Constituição e Justiça."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:50:56Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2631699",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3144995",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.080, de 1990",
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "6029528bce6efc99",
+ "hash_tramitacao": "72ddbf37d6a479ac",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "",
+  "na_pratica": [
+   "O Ministério da Saúde deve fixar prazos por pelo menos três níveis de risco, contados do registro eletrônico do pedido médico no sistema de regulação.",
+   "O paciente que fizer o exame pago no particular após o prazo mantém o lugar na fila do SUS, mas não tem direito a reembolso.",
+   "Profissionais da rede pública ficam proibidos de pedir repetição de exame, salvo dúvida técnica, validade vencida ou exigência do protocolo clínico, justificada no prontuário.",
+   "O Ministério da Saúde deve publicar os tempos de espera por região e enviar relatório anual ao Congresso."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a demora em exames é um dos principais gargalos do SUS e a falta de prazos em lei naturaliza filas longas. O autor afirma que deixar os prazos para regulamento respeita as diferenças regionais. Segundo ele, aceitar exames do particular evita repetições que desperdiçam dinheiro e atrasam o tratamento, sem custo ao poder público.",
+  "depende_de": "O Poder Executivo deve regulamentar em cento e oitenta dias e revisar os prazos a cada dois anos; o texto afirma que não cria obrigação de reembolso.",
+  "gerado_em": "2026-12-23T00:50:56Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

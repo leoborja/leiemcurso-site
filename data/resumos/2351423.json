@@ -1,0 +1,48 @@
+{
+ "id": 2351423,
+ "titulo": "Muda o local de cobrança do ISS sobre cartões de crédito e débito para a cidade do cliente",
+ "tldr": [
+  "O imposto sobre o serviço das administradoras de cartão passa a ir para o município onde mora o titular do cartão, e não para onde a empresa está sediada. A empresa repassa o valor em dez dias.",
+  "Administradoras de cartão de crédito e débito e os municípios.",
+  "Tramita junto com o PLP 34/2011 na Comissão de Finanças e Tributação da Câmara, que o recebeu em 16/06/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:59:19Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2351423",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2243791",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei Complementar nº 116, de 2003"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "a76f84957a81b633",
+ "hash_tramitacao": "43276fd1739326cf",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O ISS é o imposto municipal cobrado sobre serviços. As administradoras de cartão de crédito e débito pagam esse imposto sobre os serviços que prestam, e a lei define qual cidade fica com o dinheiro.",
+  "na_pratica": [
+   "O ISS dos serviços de cartão passa a ser devido no município de domicílio do consumidor final, o primeiro titular do cartão.",
+   "O domicílio é o endereço que o cliente informa à administradora para receber correspondências e cobranças.",
+   "As administradoras devem repassar o imposto ao município do cliente em dez dias; quem descumprir fica sujeito às punições da lei municipal."
+  ],
+  "hoje": "Em geral, o ISS é devido no local do estabelecimento de quem presta o serviço. Para cartões, a lei já manda registrar as maquininhas no domicílio de quem toma o serviço.",
+  "segundo_o_autor": "Segundo a justificação, o ISS de cartões fica hoje com a cidade onde está a empresa, nem sempre onde ocorre o consumo. O autor lembra que uma lei de 2016 já tentou mudar isso, mas foi suspensa pelo Supremo por não definir com clareza quem é o tomador do serviço. Segundo ele, o texto resolve isso ao definir o consumidor final e seu endereço.",
+  "depende_de": "Entra em vigor um ano após a publicação.",
+  "gerado_em": "2026-12-22T15:59:19Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

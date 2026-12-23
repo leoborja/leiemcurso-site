@@ -1,0 +1,51 @@
+{
+ "id": 2387421,
+ "titulo": "Cria programa que gera energia solar para famílias de baixa renda no lugar da tarifa social",
+ "tldr": [
+  "Usinas de energia renovável, de preferência solar, gerariam créditos de energia para famílias vulneráveis com consumo de até 220 kWh por mês, substituindo aos poucos o desconto da tarifa social.",
+  "Famílias de baixa renda, a estatal ENBPar, o BNDES, cooperativas de energia solar e consumidores do mercado livre de energia.",
+  "Tramitou junto com outro projeto sobre o tema, aprovado no Plenário da Câmara na forma de um texto substituto em 07/05/2024; este foi arquivado em 08/05/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T16:33:16Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2387421",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2327487",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 10.438, de 2002",
+  "Lei nº 14.182, de 2021",
+  "Lei nº 14.300, de 2022"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "0288811a631621ed",
+ "hash_tramitacao": "93128220db15e02e",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Tarifa Social de Energia Elétrica dá desconto na conta de luz a famílias de baixa renda. Ela é paga pela Conta de Desenvolvimento Energético, fundo do setor elétrico criado em lei que também financia outras políticas de energia.",
+  "na_pratica": [
+   "A ENBPar, estatal federal de energia, administraria o programa e operaria as usinas diretamente ou contratando cooperativas da região.",
+   "Famílias selecionadas por critérios de regulamento receberiam créditos de energia para abater na conta de luz.",
+   "O BNDES teria de oferecer financiamento com juros reduzidos, só para bens e serviços com pelo menos 70% de conteúdo nacional.",
+   "Consumidores que compram energia no mercado livre pagariam um encargo na conta para cobrir o que restar dos empréstimos do programa."
+  ],
+  "hoje": "O fundo do setor elétrico já paga o desconto na conta de luz das famílias de baixa renda. A ENBPar hoje cuida de usinas nucleares, de Itaipu e de alguns contratos e programas de energia.",
+  "segundo_o_autor": "Segundo a justificação, a geração de energia renovável não pode ficar restrita aos mais ricos, e as famílias precisam de uma saída da dependência da tarifa social. O programa usaria o dinheiro da tarifa social para ampliar a geração própria, sem aumentar o peso sobre o fundo do setor elétrico. O autor também defende os financiamentos e o conteúdo nacional mínimo para estimular a indústria do país.",
+  "depende_de": "Depende de regulamento para escolher as famílias e distribuir os créditos; o dinheiro viria do orçamento da União, de empréstimos de bancos públicos e do fundo que paga a tarifa social.",
+  "gerado_em": "2026-12-22T16:33:16Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

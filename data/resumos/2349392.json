@@ -1,0 +1,50 @@
+{
+ "id": 2349392,
+ "titulo": "Cria cadastro fiscal único para União, estados e municípios e uma nota fiscal nacional",
+ "tldr": [
+  "Os governos passam a compartilhar um cadastro fiscal pelo CNPJ. Uma nota fiscal nacional substitui as notas eletrônicas atuais, e um sistema online emite uma guia única de tributos.",
+  "Empresas que produzem, vendem ou importam combustíveis, energia, comunicações, cigarros, remédios e bebidas, além de União, estados e municípios.",
+  "Aguarda a escolha de relator na Comissão de Finanças e Tributação da Câmara, que o recebeu em 28/04/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:59:19Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2349392",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2237684",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.709, de 2018",
+  "Lei nº 5.172, de 1966"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "56e92e2ae1eac8fb",
+ "hash_tramitacao": "7d348349c319ea6e",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Hoje cada nível de governo cobra seus próprios impostos, como IPI, ICMS e ISS, e as empresas emitem notas fiscais eletrônicas de vários tipos. O texto cria sistemas para unificar essas informações.",
+  "na_pratica": [
+   "As empresas dos setores listados passam a ser identificadas só pelo CNPJ nos documentos fiscais.",
+   "A Nota-Fiscal Brasil substitui as notas eletrônicas de produtos, de serviços, ao consumidor e avulsa, emitidas por um sistema online chamado Ideia.",
+   "O sistema emite uma guia única de IRPJ, CSLL, IPI, Cofins, PIS, ICMS e ISS, e o valor é dividido na hora entre os governos.",
+   "Um comitê com quatro representantes da União, dois dos estados e dois dos municípios regulamenta tudo e pode incluir outros produtos."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o Brasil tem um dos sistemas de impostos mais complicados do mundo. O autor cita que são perdidas em média 1501 horas por ano para pagar impostos e prestar informações ao fisco. Ele afirma que compartilhar dados e digitalizar a cobrança reduz esse tempo e propõe começar por alguns produtos.",
+  "depende_de": "Produz efeitos 120 dias após a publicação e depende de regulamentação pelo comitê gestor de União, estados e municípios.",
+  "gerado_em": "2026-12-22T15:59:19Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

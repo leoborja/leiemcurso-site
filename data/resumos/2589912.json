@@ -1,0 +1,47 @@
+{
+ "id": 2589912,
+ "titulo": "Reajusta salários de policiais e bombeiros do Distrito Federal e muda regras de carreira",
+ "tldr": [
+  "A lei aumenta salários e auxílio-moradia das polícias e bombeiros do DF e dos ex-Territórios, extingue cargos vagos e muda regras de reserva, idades-limite e ingresso. Também autoriza reposicionar professores de carreiras federais.",
+  "Policiais civis, militares e bombeiros do DF, policiais e bombeiros dos ex-Territórios de Amapá, Rondônia e Roraima e do antigo DF, e professores de carreiras federais.",
+  "Medida provisória convertida na Lei 15.395, sancionada com vetos parciais em 27/04/2026 e publicada no Diário Oficial em 28/04/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-14T22:46:58Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2589912",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3075200",
+ "inteiro_teor": "cortado",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/L15395.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "2731b470aa1e42f7",
+ "hash_tramitacao": "b36bf97b5c0c5c9b",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A União organiza e mantém a Polícia Civil, a Polícia Militar e o Corpo de Bombeiros do Distrito Federal. Segundo a exposição de motivos, os reajustes são pagos pelo Fundo Constitucional do Distrito Federal.",
+  "na_pratica": [
+   "Policiais e bombeiros do DF e dos ex-Territórios passam a receber pelas novas tabelas salariais e de auxílio-moradia anexas à lei.",
+   "Policiais e bombeiros militares do DF podem pedir a reserva com 35 anos de serviço, sendo no mínimo 30 de atividade militar.",
+   "O curso de formação de oficiais da Polícia Militar do DF passa a exigir diploma de bacharel em Direito.",
+   "Professores de carreiras federais podem ser reposicionados pelo tempo de magistério, se houver dinheiro no orçamento e sem pagamento retroativo."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a exposição de motivos, o reajuste tem a finalidade de equilibrar os salários das forças de segurança do DF com os de forças federais e de outros estados, num local de custo de vida alto. O texto afirma que o aumento resulta de negociação entre União, governo do DF e entidades das categorias, em duas parcelas, e que a extinção de 344 cargos vagos viabiliza o reajuste do auxílio-moradia. A medida original tratava de reajustes e extinção de cargos; as mudanças de carreira e dos professores entraram no Congresso.",
+  "depende_de": "Entra em vigor na publicação; o reposicionamento dos professores depende de disponibilidade no orçamento.",
+  "gerado_em": "2026-12-14T22:46:58Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

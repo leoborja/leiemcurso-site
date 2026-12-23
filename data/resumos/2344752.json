@@ -1,0 +1,49 @@
+{
+ "id": 2344752,
+ "titulo": "Cria transição de 10 anos para municípios que perderem população no censo receberem menos do FPM",
+ "tldr": [
+  "Municípios que tiverem queda de população no novo censo não perdem de uma vez a parte do FPM. A redução é aplicada aos poucos, 10% por ano, ao longo de dez anos, partindo da população estimada em 2019.",
+  "Municípios do interior, capitais e municípios grandes do interior que tiverem redução de população no novo censo.",
+  "Tramita junto com o PLP 141/2007, com prioridade e sujeito a votação no Plenário da Câmara. Último andamento em 14/06/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:57:34Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2344752",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2226902",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei Complementar nº 91, de 1997",
+  "Lei nº 5.172, de 1966"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "216e6a41b69272dd",
+ "hash_tramitacao": "3417cbbffd1fa930",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Fundo de Participação dos Municípios (FPM) é um fundo federal que repassa dinheiro de impostos às prefeituras. Cada município recebe uma parte calculada pelo tamanho da população medida pelo IBGE.",
+  "na_pratica": [
+   "Municípios que perderem população no novo censo têm, no primeiro ano, o cálculo feito com a população de 2019 menos 10% da diferença para o número do censo.",
+   "A cada ano seguinte, até o décimo, a parte da diferença descontada sobe mais 10%.",
+   "A mesma transição vale para capitais e para municípios do interior que participam da reserva do FPM para cidades maiores."
+  ],
+  "hoje": "Desde 2019, municípios do interior que teriam a parte do FPM reduzida por estimativa do IBGE mantêm a parte de 2018 até que haja novo censo.",
+  "segundo_o_autor": "Segundo a justificação, as partes dos municípios do interior estão congeladas desde 2019 por causa do atraso do censo. O autor afirma que o censo de 2022 pode mostrar queda de população em alguns municípios, por migração ou envelhecimento, e reduzir o que eles recebem. Segundo ele, uma regra de transição em 10 anos suaviza esse efeito.",
+  "depende_de": "Entra em vigor na publicação e vale a partir do ano do orçamento seguinte à divulgação do novo censo.",
+  "gerado_em": "2026-12-22T15:57:34Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

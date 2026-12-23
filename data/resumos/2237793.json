@@ -1,0 +1,49 @@
+{
+ "id": 2237793,
+ "titulo": "Cria cadastro de médicos que atendem pessoas de baixa renda cobrando até o dobro da tabela do SUS",
+ "tldr": [
+  "Profissionais e clínicas se cadastram no Ministério da Saúde e atendem pessoas do Cadastro Único, que pagam a consulta direto a eles. Os médicos pagam metade do Imposto de Renda sobre essa renda.",
+  "Médicos, profissionais e estabelecimentos de saúde, pessoas inscritas no Cadastro Único e empresas que pagam juros sobre capital próprio a sócios.",
+  "Aguarda parecer na Comissão de Saúde da Câmara. O prazo de emendas terminou em 17/10/2024 sem emendas."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T01:30:27Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2237793",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1859575",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.249"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "7f25d0f519f48326",
+ "hash_tramitacao": "94f8a58fe7ec2247",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A tabela SUS é a lista de valores que o SUS paga por consultas e procedimentos. O Cadastro Único é o registro federal de famílias de baixa renda usado por programas sociais.",
+  "na_pratica": [
+   "O Ministério da Saúde passa a cadastrar, autorizar e divulgar a lista de profissionais do programa.",
+   "Os profissionais cadastrados cobram do paciente até 100% acima do valor da tabela SUS e devem entregar recibo com procedimento, data, horário, valor e nome do médico.",
+   "Cada profissional fica limitado a 35 atendimentos por dia, salvo autorização do Ministério da Saúde.",
+   "Empresas que pagam juros sobre capital próprio aos sócios passam a reter 16% de imposto na fonte sobre esses juros."
+  ],
+  "hoje": "Hoje, os juros que as empresas pagam aos sócios como remuneração do capital têm imposto retido na fonte de 17,5%.",
+  "segundo_o_autor": "Segundo a justificação, pacientes do SUS esperam meses ou anos por atendimento e muita gente não consegue pagar plano de saúde. O autor afirma que o programa oferece médicos a preços acessíveis a essas pessoas. Para compensar o desconto no Imposto de Renda dos médicos, ele propõe aumentar o imposto sobre os juros pagos a sócios de empresas.",
+  "depende_de": "Entra em vigor na data da publicação; o desconto no Imposto de Renda dos médicos vale a partir do ano-calendário fixado no texto.",
+  "gerado_em": "2026-12-23T01:30:27Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

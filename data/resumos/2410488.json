@@ -1,0 +1,50 @@
+{
+ "id": 2410488,
+ "titulo": "Proíbe decisões individuais de ministros que suspendam leis e fixa prazo para julgar liminares",
+ "tldr": [
+  "Decisões que suspendam leis ou atos dos presidentes da República, do Senado, da Câmara ou do Congresso passam a exigir voto da maioria do tribunal. Liminares em ações de controle de constitucionalidade devem ter o mérito julgado em até 6 meses.",
+  "Supremo Tribunal Federal, demais tribunais, tribunais estaduais e as Casas do Congresso Nacional.",
+  "Veio do Senado em 06/12/2023. A Comissão de Constituição e Justiça da Câmara aprovou em 09/10/2024, por 39 a 18. Aguarda criação de comissão especial; o último pedido é de 04/12/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "justificacao_senado",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:02:24Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2410488",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2371406",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "00a89cacdbe997da",
+ "hash_tramitacao": "2704baa2094dd14e",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Uma medida cautelar, ou liminar, é uma decisão provisória tomada antes do julgamento final. Hoje a Constituição exige maioria absoluta do tribunal para declarar uma lei inconstitucional.",
+  "na_pratica": [
+   "Ministros não podem mais, sozinhos, suspender leis ou atos dos presidentes da República, do Senado, da Câmara ou do Congresso.",
+   "No recesso, o presidente do tribunal pode suspender lei sozinho em caso de grave urgência, mas o tribunal tem 30 dias após a volta para decidir, ou a decisão perde efeito.",
+   "Se o mérito não for julgado em 6 meses após a liminar nessas ações, o caso vai à pauta com preferência; sem isso, a liminar perde efeito.",
+   "As Casas do Congresso que fizeram a lei questionada passam a ser chamadas a se manifestar antes do julgamento."
+  ],
+  "hoje": "A Constituição exige voto da maioria absoluta do tribunal para declarar lei inconstitucional, mas não proíbe liminar dada por um só ministro nem fixa prazo para julgar o mérito depois dela.",
+  "segundo_o_autor": "Segundo a justificação, decisões individuais e provisórias de ministros do Supremo têm definido questões nacionais por muito tempo. O autor cita que mais de 90% das liminares nesse tipo de ação na última década foram dadas por um só ministro. Segundo ele, exigir decisão do colegiado e prazo para o julgamento evita o fato consumado, e ele compara com países europeus, onde essa liminar individual não existe.",
+  "depende_de": "Entra em vigor 180 dias após publicada e vale também para liminares já dadas em processos sem julgamento final, com prazos reiniciados nessa data.",
+  "gerado_em": "2026-12-23T00:02:23Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

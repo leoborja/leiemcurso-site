@@ -1,0 +1,48 @@
+{
+ "id": 2363035,
+ "titulo": "Permite registrar duas mães ou dois pais na declaração de nascido vivo e cria campo para bebê intersexo",
+ "tldr": [
+  "A declaração de nascido vivo passa a usar 'mãe ou pessoa parturiente' e 'pai ou outro ascendente', com escolha da família no preenchimento. Também ganha campo para informar se o bebê é intersexo.",
+  "Casais do mesmo gênero que têm filhos, famílias de crianças intersexo, hospitais e o Ministério da Saúde.",
+  "Tramita em conjunto com outro projeto na Comissão de Previdência, Assistência Social, Infância, Adolescência e Família, que o recebeu em 04/07/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:53:53Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2363035",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2274307",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 12.662, de 2012",
+  "Lei nº 6.015, de 1973"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "d3afdf8c43769401",
+ "hash_tramitacao": "a1486b11d63f6705",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Declaração de Nascido Vivo é o documento emitido no parto que comprova o nascimento e é exigido para registrar a criança no cartório. Seus campos são definidos em lei.",
+  "na_pratica": [
+   "Hospitais devem permitir que os pais escolham como preencher os campos de filiação, que passam a ser 'mãe ou pessoa parturiente' e 'pai ou outro ascendente'.",
+   "A declaração passa a ter campo para indicar se a criança é intersexo, mesmo que o campo sexo não seja marcado como ignorado."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a declaração tem campos separados para mãe e pai, o que impede registrar duas mães ou dois pais. O autor relata o caso de um casal de mulheres em que só uma constou como mãe. Ele afirma que a certidão de nascimento já tem campo de filiação sem distinção e que o novo campo permitirá produzir dados sobre nascimentos de crianças intersexo.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T15:53:53Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

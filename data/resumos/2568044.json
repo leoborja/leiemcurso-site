@@ -1,0 +1,48 @@
+{
+ "id": 2568044,
+ "titulo": "Cria sistema nacional de rastreio com código nas embalagens para verificar se a bebida é original",
+ "tldr": [
+  "Cada garrafa de bebida passa a ter um código legível pelo celular, permitindo ao consumidor checar a autenticidade na compra e ao governo seguir os lotes.",
+  "Produtores, envasadoras, importadores, distribuidores e comerciantes de bebidas, além dos consumidores.",
+  "Arquivado. Ficou prejudicado em 28/10/2025, quando o Plenário da Câmara aprovou outro projeto ao qual tramitava junto (apensado)."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T16:15:47Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2568044",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3014840",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.918, de 1994"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "e98a9aa35f45fbf9",
+ "hash_tramitacao": "e23ba8ec5b79365e",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A lei federal de bebidas obriga o registro, a padronização, a inspeção e a fiscalização da produção e do comércio de bebidas. A parte sanitária cabe ao SUS.",
+  "na_pratica": [
+   "Produtores, envasadoras e importadores devem pôr em cada embalagem um código de barras bidimensional único.",
+   "Distribuidores e comerciantes devem preservar o código e registrar a movimentação dos produtos.",
+   "Fica proibido apagar, adulterar ou reutilizar o código, e rótulos devem indicar que a verificação eletrônica está disponível."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, bebidas falsificadas trazem risco à saúde e reduzem a arrecadação de impostos. A autora cita 48 casos em investigação de intoxicação por metanol no país. Segundo ela, o sistema dá rastreio completo e permite ao consumidor checar o produto de graça, com implantação gradual conforme o porte da empresa.",
+  "depende_de": "Vale 90 dias após publicada. O Poder Executivo regulamenta em 180 dias, com prazo de até 18 meses para a obrigação valer por inteiro.",
+  "gerado_em": "2026-12-22T16:15:47Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

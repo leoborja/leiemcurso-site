@@ -1,0 +1,44 @@
+{
+ "id": 2491238,
+ "titulo": "Cria programa que devolve tributos federais pagos em compras por hospitais e entidades filantrópicas",
+ "tldr": [
+  "Entidades sem fins lucrativos de saúde, assistência social ou educação passam a poder receber de volta, ou compensar, IPI, PIS e Cofins pagos em compras como remédios, energia e equipamentos.",
+  "Hospitais e entidades filantrópicas sem fins lucrativos com certificado de entidade beneficente e a Receita Federal.",
+  "Aguarda escolha de relator na Comissão de Finanças e Tributação da Câmara desde 27/05/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T07:01:01Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2491238",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2875866",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "9d111480fb1d5051",
+ "hash_tramitacao": "1b10306398cf2fd5",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "IPI, PIS e Cofins são tributos federais embutidos no preço de produtos e serviços. O programa atende entidades filantrópicas com certificado de entidade beneficente, o Cebas.",
+  "na_pratica": [
+   "Entidades habilitadas recebem a devolução em dinheiro na conta ou como crédito para abater dívidas federais próprias.",
+   "A devolução só vale para compras com nota fiscal eletrônica, de fornecedores regulares e ligadas à atividade principal da entidade.",
+   "Para entrar, a entidade precisa ter o Cebas válido, estar em dia com tributos e apresentar relatório anual de compras."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, hospitais filantrópicos e entidades beneficentes enfrentam dificuldades financeiras que afetam seus serviços. O autor afirma que devolver parte dos tributos permite reinvestir o dinheiro no atendimento. Ele argumenta que exigir nota fiscal também ajuda a combater a informalidade.",
+  "depende_de": "O Poder Executivo deve regulamentar em até cento e vinte dias, fixando percentuais e prazos; os gastos saem do orçamento próprio da União.",
+  "gerado_em": "2026-12-22T07:01:01Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

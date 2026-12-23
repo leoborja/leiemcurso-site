@@ -1,0 +1,51 @@
+{
+ "id": 2604767,
+ "titulo": "Exige certificação prévia para sistemas de inteligência artificial usados em setores de alto risco",
+ "tldr": [
+  "Sistemas de IA classificados como de risco alto ou crítico só poderão operar após certificação da ANPD e registro público, com supervisão humana, testes de vieses e registro de todas as decisões.",
+  "Empresas que desenvolvem ou operam inteligência artificial em setores como saúde, justiça e infraestrutura crítica, e os consumidores afetados.",
+  "Tramita junto com o PL 7132/2025 no Plenário da Câmara, com urgência aprovada em 16/12/2026. A relatoria foi designada em 17/12/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:38:57Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2604767",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3088155",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 13.709, de 2018",
+  "Lei nº 12.965, de 2014",
+  "Lei nº 8.078, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "99de35f3c7b24fb8",
+ "hash_tramitacao": "7fd2a6869eb2d9d3",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A ANPD (Autoridade Nacional de Proteção de Dados) é o órgão federal que fiscaliza o uso de dados pessoais. O projeto dá a ela o papel de certificar sistemas de inteligência artificial de risco alto ou crítico.",
+  "na_pratica": [
+   "Sistemas de IA são classificados em risco baixo, médio, alto ou crítico, com revisão em prazo não superior a 24 meses.",
+   "Os de risco alto ou crítico só podem funcionar com certificado da ANPD, avaliação de impacto e registro público.",
+   "Esses sistemas precisam de supervisão humana, testes de segurança e vieses e registros que não podem ser apagados.",
+   "Empresas que usam essa IA com consumidores devem avisar o uso, oferecer revisão humana e responder por danos mesmo sem culpa."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o uso da IA em áreas de alto risco exige regras que conciliem inovação com segurança, privacidade e direitos. O autor afirma que a certificação e a fiscalização por setor dão previsibilidade e reduzem riscos. Ele compara com o regulamento europeu de inteligência artificial e defende sistemas especializados em vez de modelos genéricos em saúde e justiça.",
+  "depende_de": "Entra em vigor na publicação; a ANPD deve editar normas técnicas, com prazo de até 180 dias para parte delas.",
+  "gerado_em": "2026-12-22T04:38:57Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "id": 2346879,
+ "titulo": "Limita reajustes de todos os planos de saúde a um índice anual da ANS baseado na inflação",
+ "tldr": [
+  "Os reajustes por aumento de custos de planos individuais, familiares e coletivos ficariam limitados a um índice anual da ANS, com ao menos 80% baseado no IPCA da saúde. Qualquer reajuste dependeria de aprovação prévia da ANS.",
+  "Operadoras de planos de saúde, usuários de planos individuais, familiares e coletivos e a ANS.",
+  "Retirado pelo autor em 07/08/2024. Tramitava junto com outro projeto (apensado), com urgência e votação no Plenário."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T16:24:53Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2346879",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2232322",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.656, de 1998"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "4f8d7f10648da40d",
+ "hash_tramitacao": "a9a77182d78b4f58",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Planos de saúde privados são regulados por lei de 1998 e fiscalizados pela ANS, a Agência Nacional de Saúde Suplementar. Os usuários pagam mensalidades às operadoras, que cobrem consultas, exames e internações.",
+  "na_pratica": [
+   "A ANS passaria a fixar todo ano um teto de reajuste por variação de custos, válido para todos os tipos de contrato, inclusive coletivos.",
+   "Ao menos 80% do cálculo do teto teria de vir da inflação medida pelo IPCA do IBGE, ponderada por preços da área de saúde.",
+   "As operadoras só poderiam aplicar cláusula de reajuste com aprovação prévia da ANS, em contratos individuais ou coletivos de qualquer data."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o índice anual da ANS fica sempre acima da inflação e não vale para planos coletivos e empresariais, a maioria dos contratos. O autor cita que em 2017 e 2018 o índice foi mais de três vezes superior à inflação. Ele propõe usar o IPCA da saúde como base principal para frear aumentos.",
+  "depende_de": "Entraria em vigor cento e oitenta dias após a publicação; o índice anual depende de definição da ANS.",
+  "gerado_em": "2026-12-22T16:24:53Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

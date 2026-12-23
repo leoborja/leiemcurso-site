@@ -1,0 +1,45 @@
+{
+ "id": 2259727,
+ "titulo": "Define que dados da produção agropecuária pertencem ao produtor e cria regras para empresas de tecnologia",
+ "tldr": [
+  "Empresas que coletam dados de fazendas passam a precisar de autorização do produtor para usar ou vender esses dados, devem permitir levá-los a outro fornecedor e respondem por vazamentos, com multa de 40% do valor anual do contrato.",
+  "Produtores rurais e empresas, públicas ou privadas, que fornecem tecnologia para coletar, guardar ou processar dados agropecuários.",
+  "Pareceres aprovados nas comissões de Agricultura (23/04/2025) e de Comunicação (08/10/2025), com conclusões divergentes; por isso irá ao Plenário. Está na Comissão de Constituição e Justiça desde 29/10/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T01:11:20Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2259727",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1921036",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "6d4bb4a4ecd495d3",
+ "hash_tramitacao": "4191f505b62e46d5",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Máquinas, sensores e programas usados no campo registram informações sobre solo, sementes, plantio e criação de animais. O texto chama esses registros de agrodados e trata da relação entre o produtor e a empresa de tecnologia contratada.",
+  "na_pratica": [
+   "O produtor passa a ser o dono exclusivo dos dados coletados, e a empresa deve detalhar no contrato como vai usá-los e obter permissão explícita.",
+   "O produtor pode cortar o acesso da empresa aos dados a qualquer momento, com aviso de 30 dias.",
+   "A empresa deve registrar quem usou os dados, quando e para quê, e entregá-los em formato que outro fornecedor consiga usar.",
+   "Vazamento ou uso sem registro permitem cancelar o contrato e geram multa de 40% do valor anual; não conseguir transferir os dados gera multa contratual de no mínimo 40%."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o uso de tecnologia no campo gera grande volume de dados sobre sementes, solo e técnicas produtivas, sem regra própria de proteção. O autor propõe uma regulação mínima que confirme o produtor como dono dos dados. Ele afirma que isso dá segurança ao produtor sem impedir a atuação das empresas de tecnologia.",
+  "depende_de": "O texto não traz data de entrada em vigor nem exige regulamentação.",
+  "gerado_em": "2026-12-23T01:11:20Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

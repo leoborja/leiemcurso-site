@@ -1,0 +1,48 @@
+{
+ "id": 2200297,
+ "titulo": "Permite ao consumidor exigir desconto ou trocar o troco por produto quando a loja não tiver moedas",
+ "tldr": [
+  "Se a loja anunciar preço com centavos e não tiver troco, o consumidor escolhe: exigir o arredondamento do preço para baixo até ser possível dar o troco, ou aceitar outro produto ou serviço no lugar dele.",
+  "Consumidores que pagam em dinheiro e lojas e prestadores de serviço que anunciam preços com centavos.",
+  "Tramita junto com o PL 2600/2019 na Comissão de Defesa do Consumidor da Câmara, que teve nova relatoria designada em 13/03/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T01:03:25Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2200297",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1741977",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.078, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "7e50f84eac87128d",
+ "hash_tramitacao": "cc62a561bb259458",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Código de Defesa do Consumidor é a lei que define os direitos de quem compra produtos e serviços e as obrigações de quem os vende, incluindo o cumprimento do preço anunciado.",
+  "na_pratica": [
+   "Lojas que anunciam preço fracionado e não têm moedas para o troco ficam obrigadas a aceitar a escolha do consumidor.",
+   "O consumidor pode exigir que o preço seja arredondado para baixo até o valor que a loja consiga devolver em troco.",
+   "Se preferir, o consumidor pode aceitar outro produto ou serviço no lugar do troco; a decisão é dele."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, lojas anunciam preços com centavos para atrair clientes, mas muitas vezes não têm troco e acabam dando produtos de pouco valor que o cliente não quer. O autor cita o exemplo de um produto anunciado por R$127,34. Segundo ele, deixar a escolha com o consumidor e arredondar o preço para baixo garante que a oferta anunciada seja cumprida.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-23T01:03:25Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

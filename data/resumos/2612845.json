@@ -1,0 +1,51 @@
+{
+ "id": 2612845,
+ "titulo": "Obriga identificar com marca e rótulo conteúdos criados por inteligência artificial, inclusive deepfakes",
+ "tldr": [
+  "Empresas de IA devem inserir marcas digitais que mostrem a origem do conteúdo, e plataformas passam a avisar o usuário quando algo foi gerado por IA. Deepfakes têm rotulagem reforçada.",
+  "Fornecedores de modelos de IA, plataformas digitais, sites e serviços que publicam conteúdo feito por IA no Brasil, e seus usuários.",
+  "Tramita junto com o PL 6326/2025 e outros textos sobre IA. Em 16/12/2026, o Plenário da Câmara aprovou urgência para o conjunto; relator designado em 17/12/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:38:57Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2612845",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3106977",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 13.709",
+  "Lei nº 12.965, de 2014",
+  "Lei nº 8.078"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "728571938565e289",
+ "hash_tramitacao": "1599b308734ea7e3",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Deepfakes são vídeos, áudios ou imagens que simulam de forma realista a fala ou a imagem de uma pessoa real. O texto entrega à Autoridade Nacional de Proteção de Dados (ANPD) a definição dos padrões técnicos.",
+  "na_pratica": [
+   "Fornecedores de modelos de IA devem, quando tecnicamente viável, gravar nos conteúdos metadados ou marca d'água que permitam verificar a origem.",
+   "Plataformas devem exibir o aviso \"gerado por IA\" ou \"assistido por IA\" e manter um painel com informações sobre a origem do conteúdo.",
+   "Plataformas devem guardar os registros de origem e entregá-los mediante ordem judicial ou requisição administrativa.",
+   "Fica proibida a distribuição anônima de deepfakes de teor sexual envolvendo pessoa real identificável."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a difusão de conteúdos de IA traz riscos de desinformação, fraude e violação de privacidade. O autor afirma que o texto adapta ao Brasil regras da União Europeia, com marcação, rotulagem e guarda de registros. Segundo ele, deixar os detalhes técnicos para uma autoridade especializada evita regras obsoletas ou rígidas demais.",
+  "depende_de": "Entra em vigor na publicação, mas as obrigações seguem prazos escalonados e padrões a serem definidos pela autoridade técnica.",
+  "gerado_em": "2026-12-22T04:38:57Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

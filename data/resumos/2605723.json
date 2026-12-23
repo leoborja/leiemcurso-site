@@ -1,0 +1,48 @@
+{
+ "id": 2605723,
+ "titulo": "Permite semáforos que abrem automaticamente para ambulâncias, bombeiros e polícia",
+ "tldr": [
+  "Veículos de emergência passam a poder ter sinal verde liberado automaticamente na rota por comunicação com os semáforos. Cidades com mais de 100.000 habitantes devem prever isso nos planos de mobilidade ao renovar ou comprar semáforos.",
+  "Ambulâncias, bombeiros, polícia e fiscalização de trânsito, o órgão federal de trânsito e municípios com mais de 100.000 habitantes.",
+  "Aguarda parecer na Comissão de Viação e Transportes da Câmara; o prazo de emendas terminou em 22/04/2026. Há pedido de 14/04/2026 para juntá-lo ao PL 8.085/2014."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:50:12Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2605723",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3090368",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.503, de 1997"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "fd0e70ecdc05d7ba",
+ "hash_tramitacao": "a4e06062defd762a",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Código de Trânsito dá prioridade de passagem a ambulâncias, bombeiros, polícia e fiscalização de trânsito em serviço de urgência. A chamada onda verde é a sequência de sinais abertos ao longo de um trajeto.",
+  "na_pratica": [
+   "Ambulâncias, bombeiros, polícia e veículos de fiscalização podem ter os semáforos liberados automaticamente ao longo da rota de emergência.",
+   "O órgão federal de trânsito passa a definir os padrões técnicos e de segurança dos semáforos inteligentes.",
+   "Municípios com mais de 100.000 habitantes devem incluir a tecnologia nos planos de mobilidade ao renovar ou comprar semáforos."
+  ],
+  "hoje": "Com sirene e luzes ligadas, os veículos de emergência têm prioridade, e os motoristas devem liberar a faixa da esquerda; a passagem em cruzamentos deve ser feita com velocidade reduzida.",
+  "segundo_o_autor": "Segundo a justificação, ambulâncias e viaturas avançam sinais vermelhos confiando só em sirene e luzes, o que é perigoso, e o tempo de resposta do SAMU é alto. O autor cita que cerca de 60% dos acidentes de trânsito no Brasil ocorrem em cruzamentos. Segundo ele, abrir o sinal automaticamente reduz o tempo de deslocamento e o risco de colisões, como em cidades dos Estados Unidos e da Europa.",
+  "depende_de": "Entra em vigor na publicação; depende de o órgão federal de trânsito definir os padrões técnicos dos semáforos.",
+  "gerado_em": "2026-12-22T04:50:12Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

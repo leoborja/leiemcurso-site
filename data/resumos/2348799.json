@@ -1,0 +1,49 @@
+{
+ "id": 2348799,
+ "titulo": "Obriga seguradoras a avisar beneficiários e familiares sobre seguro de vida após a morte do segurado",
+ "tldr": [
+  "Cartórios passam a comunicar mortes à Susep, que repassa os dados às seguradoras; elas terão 30 dias, após saber do óbito, para avisar beneficiários ou familiares do seguro de vida.",
+  "Seguradoras, cartórios de registro civil, a Susep e beneficiários e familiares de segurados.",
+  "Tramita junto com o PL 2138/2021 na Comissão de Finanças e Tributação da Câmara. Último andamento em 26/03/2025, com relator designado para o projeto principal."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T07:39:55Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2348799",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2235399",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 6.015, de 1973"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "14bb2bcd7a331c59",
+ "hash_tramitacao": "530c4e623b93c5bd",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Susep (Superintendência de Seguros Privados) é o órgão federal que fiscaliza as seguradoras. No seguro de vida, quem contrata indica beneficiários que recebem o valor quando o segurado morre.",
+  "na_pratica": [
+   "Cartórios de registro civil passam a comunicar cada óbito à Susep, além da Receita Federal e da secretaria de segurança.",
+   "A Susep deve repassar às seguradoras os dados de óbitos que recebe dos cartórios.",
+   "Seguradoras devem consultar esses dados todo mês e avisar beneficiários ou familiares em até 30 dias após saber da morte.",
+   "Na contratação, a seguradora deve alertar o cliente sobre manter atualizados os dados dos beneficiários."
+  ],
+  "hoje": "O cartório comunica o óbito à Receita Federal e à Secretaria de Segurança Pública do estado que emitiu a identidade, salvo quando a idade do falecido torna isso desnecessário.",
+  "segundo_o_autor": "Segundo a justificação, cabe ao beneficiário pedir a indenização, e se a família não sabe do seguro o valor pode nunca ser reclamado. O autor afirma que hoje não há obrigação de a seguradora avisar. O fluxo de dados do cartório à Susep e às seguradoras, segundo ele, resolve isso.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-22T07:39:55Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

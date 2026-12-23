@@ -1,0 +1,45 @@
+{
+ "id": 2263546,
+ "titulo": "Permite que médicos e clínicas abatam do Imposto de Renda o valor de atendimentos gratuitos a pessoas pobres",
+ "tldr": [
+  "Médicos e clínicas autorizados pelo Ministério da Saúde poderão descontar do Imposto de Renda devido até 70% do valor que o SUS paga por consulta ou exame semelhante feito de graça.",
+  "Médicos e clínicas privadas, pessoas com renda familiar de até um salário mínimo, Ministério da Saúde e Receita Federal.",
+  "Pronto para votação na Comissão de Saúde da Câmara, que tem parecer pela aprovação com texto alternativo. Foi retirado de pauta pela última vez em 13/09/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:46:42Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2263546",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1933159",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "d73ff7ae7d98f562",
+ "hash_tramitacao": "cfd268ffca3d785b",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Imposto de Renda é cobrado de pessoas e empresas pela União. O projeto cria um desconto nesse imposto ligado ao atendimento gratuito em saúde, controlado pelo Ministério da Saúde e pela Receita Federal.",
+  "na_pratica": [
+   "Médicos e clínicas devem pedir ao Ministério da Saúde o direito ao desconto, informando quantos e quais atendimentos gratuitos farão e apresentando certidões sem dívidas com a União e o INSS.",
+   "Só contam atendimentos a quem tem renda familiar mensal de até um salário mínimo e é atendido pela assistência social; atendimentos pagos pelo SUS ficam de fora.",
+   "Quem recebe o benefício deve entregar relatório anual até 30 de abril e manter placa visível avisando que oferece atendimento gratuito.",
+   "Quem descumprir as condições perde o direito ao desconto, cancelado pelo Ministério da Saúde."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a procura pelo SUS supera a oferta de médicos e hospitais em muitas regiões, com longas filas. O autor cita pesquisa em que 45% dos pacientes na fila esperavam havia mais de seis meses. Ele afirma que o desconto no imposto estimula médicos privados a atender de graça e que, por ser calculado abaixo da tabela do SUS, gera economia para o Estado.",
+  "depende_de": "Entra em vigor na publicação; o benefício depende de reconhecimento pelo Ministério da Saúde, e o texto não indica de onde sai o valor que deixa de ser arrecadado.",
+  "gerado_em": "2026-12-22T15:46:42Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

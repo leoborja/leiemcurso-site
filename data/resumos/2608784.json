@@ -1,0 +1,49 @@
+{
+ "id": 2608784,
+ "titulo": "Inclui perguntas sobre animais domésticos no Censo Demográfico do IBGE",
+ "tldr": [
+  "O questionário do Censo passa a perguntar se há animais no domicílio, quantos e de que espécie, vacinação, castração, origem e cadastro no SinPatinhas, e o IBGE publica relatório com os dados.",
+  "O IBGE, os domicílios recenseados e os Ministérios do Meio Ambiente e da Saúde.",
+  "Aguarda novo relator na Comissão de Meio Ambiente e Desenvolvimento Sustentável da Câmara após renúncia do relator em 06/08/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T05:44:18Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2608784",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3097179",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.184, de 1991",
+  "Lei nº 6.938, de 1981"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "044dbcd0d8342343",
+ "hash_tramitacao": "6b1986b289e48554",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Censo Demográfico é a pesquisa do IBGE que visita os domicílios do país. O SinPatinhas é o cadastro nacional de animais domésticos citado no texto.",
+  "na_pratica": [
+   "O IBGE deve incluir as perguntas sobre animais no questionário de amostra a partir do próximo Censo após a lei.",
+   "O IBGE deve divulgar relatório por estado e município, feito com os Ministérios do Meio Ambiente e da Saúde, e enviá-lo ao Congresso em até doze meses após a coleta.",
+   "Os dados devem orientar políticas de bem-estar animal, controle populacional, zoonoses e combate a maus-tratos."
+  ],
+  "hoje": "A lei do Censo só define que o Censo Demográfico ocorre em intervalo de no máximo dez anos, fixado pelo Poder Executivo.",
+  "segundo_o_autor": "Segundo a justificação, o país não tem dados oficiais sobre animais domésticos, o que dificulta ações contra raiva, leptospirose e abandono. O autor afirma que o Censo, de cobertura universal, resolve isso com baixo custo. Ele diz que o SinPatinhas depende de adesão voluntária e que as duas ferramentas se completam. O autor cita estimativa de 'mais de 150 milhões de animais domésticos'.",
+  "depende_de": "Entra em vigor na publicação e vale a partir do próximo Censo; o IBGE inclui as perguntas no planejamento da pesquisa.",
+  "gerado_em": "2026-12-22T05:44:18Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

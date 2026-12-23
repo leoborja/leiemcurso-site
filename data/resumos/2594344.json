@@ -1,0 +1,49 @@
+{
+ "id": 2594344,
+ "titulo": "Permite que quem gera a própria energia venda parte dos créditos a outros consumidores",
+ "tldr": [
+  "Consumidores com painéis solares ou pequena geração poderão vender créditos de energia a outros participantes na área da mesma distribuidora, até 20% do que consomem por mês.",
+  "Consumidores com micro ou minigeração de energia, compradores desses créditos, distribuidoras e a ANEEL.",
+  "Tramita junto com outro projeto (apensado) na Comissão de Defesa do Consumidor da Câmara, onde foi recebido em 17/03/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T06:16:41Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2594344",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3063645",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 14.300, de 2020"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "79371e201d2c07d0",
+ "hash_tramitacao": "aacbd0b9081af6eb",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Quem produz a própria energia, como com painéis solares, participa de um sistema de compensação: a energia que sobra vira crédito para abater contas futuras. A ANEEL é a agência que regula o setor.",
+  "na_pratica": [
+   "O consumidor-gerador pode vender, por contrato, créditos do mês a outros participantes atendidos pela mesma distribuidora.",
+   "O vendedor precisa se registrar na ANEEL, emitir nota fiscal, pagar tributos e seguir o Código de Defesa do Consumidor.",
+   "Os créditos vendidos não podem passar de 20% da energia que o vendedor consome por mês e não têm descontos nas tarifas de uso da rede.",
+   "O vendedor responde por danos que causar ao comprador ou a terceiros e pode ser punido se descumprir as regras."
+  ],
+  "hoje": "A lei define crédito de energia como o excedente não usado no mês, que fica guardado para contas seguintes ou é vendido à própria distribuidora local.",
+  "segundo_o_autor": "Segundo a justificação, consumidores que geram energia acumulam sobras que não conseguem usar. O autor afirma que esses créditos têm valor e que o texto permite negociá-los de forma limitada, sem criar novo regime de comercialização. Segundo ele, limites, registro na ANEEL e fiscalização evitam riscos ao sistema elétrico.",
+  "depende_de": "Entra em vigor na publicação, mas a venda depende de regulamento e do registro do vendedor na ANEEL.",
+  "gerado_em": "2026-12-22T06:16:41Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

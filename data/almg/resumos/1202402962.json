@@ -1,0 +1,43 @@
+{
+ "id": 1202402962,
+ "titulo": "Revoga lei estadual de 2023 que aumentou em 2% o imposto sobre vários produtos",
+ "tldr": [
+  "A Lei nº 24.471, de 2023, deixa de valer. Segundo a descrição oficial do projeto, essa lei aumentou em 2% o imposto sobre vários produtos.",
+  "Consumidores e empresas de Minas Gerais e o Estado, que arrecada o imposto.",
+  "Chegou à Comissão de Constituição e Justiça em 07/11/2024 e aguarda a escolha de relator."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:47:08Z",
+ "revisado": false,
+ "url_fonte": "https://www.almg.gov.br/projetos-de-lei/PL/2962/2024",
+ "url_inteiro_teor": "https://www.almg.gov.br/atividade-parlamentar/projetos-de-lei/texto/?tipo=PL&num=2962&ano=2024",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "fd1961057bfa09b3",
+ "hash_tramitacao": "cf5feb84d0351dcd",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Segundo a descrição oficial do projeto, a Lei nº 24.471, de 2023, foi enviada pelo Governador e aumentou em 2% a taxa de imposto sobre vários produtos. O texto não diz quais são os produtos.",
+  "na_pratica": [
+   "A lei de 2023 que aumentou o imposto deixa de valer por completo.",
+   "O texto não diz como fica a cobrança do imposto depois que a lei for revogada."
+  ],
+  "hoje": "Segundo a descrição oficial do projeto, a lei em vigor aumentou em 2% a taxa de imposto sobre vários produtos.",
+  "segundo_o_autor": "",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T04:47:08Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

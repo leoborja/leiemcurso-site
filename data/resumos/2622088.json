@@ -1,0 +1,49 @@
+{
+ "id": 2622088,
+ "titulo": "Cria política para reduzir faltas em consultas e exames do SUS e reaproveitar vagas",
+ "tldr": [
+  "União, estados e municípios passam a adotar, aos poucos, confirmação prévia de agendamentos, lembretes, cancelamento fácil e listas de encaixe para ocupar vagas de quem falta, e a divulgar dados de faltas.",
+  "Usuários do SUS que agendam consultas e exames, e gestores de saúde da União, estados e municípios.",
+  "Aguarda designação de relator na Comissão de Saúde da Câmara desde 13/11/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:42:50Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2622088",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3124316",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.080, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "a48337f1d700a093",
+ "hash_tramitacao": "81df9d031695fd4a",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Absenteísmo é quando o paciente falta à consulta, ao exame ou ao procedimento marcado. No SUS, as vagas são organizadas pelos governos federal, estaduais e municipais.",
+  "na_pratica": [
+   "Os governos devem adotar confirmação do agendamento por meio digital ou telefone, lembretes e canais simples de cancelamento e remarcação.",
+   "Vagas canceladas ou não confirmadas devem ser repassadas a pacientes de listas de encaixe, sempre que possível.",
+   "Os gestores do SUS devem divulgar índice de faltas, reaproveitamento de vagas e tempo médio de espera.",
+   "A adoção é gradual, conforme a capacidade tecnológica de cada ente, e segue normas do Ministério da Saúde."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, parte das vagas do SUS fica vazia por faltas enquanto pacientes esperam meses na fila. O autor cita que as faltas variam entre 20% e 30% em consultas especializadas. Ele afirma que confirmação, lembretes e encaixes reduzem o problema com baixo custo, usando estrutura já existente.",
+  "depende_de": "Depende de regulamentação pelo Poder Executivo federal e entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-23T00:42:50Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

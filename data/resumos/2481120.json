@@ -1,0 +1,45 @@
+{
+ "id": 2481120,
+ "titulo": "Define quando os conselhos de medicina podem requisitar prontuários de pacientes",
+ "tldr": [
+  "Os conselhos de medicina só poderão pedir prontuários em casos de denúncia formal, ordem judicial ou fiscalização com dados anonimizados, com pedido fundamentado e termo de sigilo.",
+  "Conselho Federal e Conselhos Regionais de Medicina, médicos, profissionais de saúde e pacientes.",
+  "Aguarda parecer na Comissão de Saúde da Câmara; o prazo de emendas terminou em 27/08/2025 sem emendas."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T14:49:15Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2481120",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2844883",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "1f73778f4857b8c9",
+ "hash_tramitacao": "046bb53f5bc39ba4",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O prontuário é o registro do atendimento e da saúde do paciente. Os conselhos de medicina fiscalizam a conduta ética e técnica dos médicos.",
+  "na_pratica": [
+   "Os conselhos só podem pedir prontuário por denúncia formal contra médico, por ordem judicial em caso de crime ou em auditoria com dados que não identifiquem o paciente.",
+   "Cada pedido deve ter justificativa técnica e legal detalhada e termo de responsabilidade garantindo o sigilo.",
+   "Prontuário pedido fora dessas regras não pode ser acessado, e o descumprimento é tratado como violação de sigilo profissional.",
+   "Os conselhos devem publicar relatório anual com o número, o motivo e os resultados dos pedidos."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, houve pedidos amplos de prontuários sem motivo claro, e o autor cita o caso do Centro de Assistência Integral à Saúde da Mulher da Unicamp. O autor afirma que delimitar situações e critérios evita abusos e reforça o sigilo médico e a proteção de dados. Ele compara com a lei americana HIPAA, que restringe o acesso a prontuários.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-22T14:49:15Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

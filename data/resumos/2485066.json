@@ -1,0 +1,47 @@
+{
+ "id": 2485066,
+ "titulo": "Revalida pagamentos pendentes do orçamento de 2019 a 2022 e dá prazo até o fim de 2026",
+ "tldr": [
+  "Restos a pagar de 2019 a 2022, gastos já reservados mas não executados, que foram cancelados voltam a valer e podem ser concluídos até o fim de 2026, só para licitações iniciadas ou convênios pendentes.",
+  "Órgãos federais, estados, municípios e entidades com convênios e obras financiados por esses valores.",
+  "Virou a Lei Complementar 215, sancionada e publicada em 21/03/2025. A Câmara aprovou o texto em 18/03/2025 por 347 votos a 114."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-14T23:55:47Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2485066",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2858595",
+ "inteiro_teor": "completo",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/leis/lcp/Lcp215.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "626cd4e767f48228",
+ "hash_tramitacao": "f7ca2686ab27feff",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Restos a pagar não processados são despesas que o governo reservou no orçamento de um ano, mas cujo serviço ou obra ainda não foi entregue e conferido até o fim desse ano.",
+  "na_pratica": [
+   "Valores de 2019 a 2022 cancelados e vigentes em dezembro de 2024 voltam a valer e podem ser executados até o fim de 2026.",
+   "A regra só vale para despesas com licitação já iniciada ou para convênios que aguardam cumprir uma condição para liberar o dinheiro.",
+   "Obras e serviços com indícios de irregularidade apontados pelo Tribunal de Contas da União não podem receber, salvo se a apuração for favorável ou o problema for corrigido.",
+   "Os valores revalidados devem seguir regras de transparência e rastreio da Lei de Responsabilidade Fiscal."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, concluir esses pagamentos exige etapas demoradas, e a pandemia de COVID-19 atrasou a execução do orçamento. O autor afirma que o cancelamento em 31 de dezembro de 2024 deixaria obrigações legítimas sem cumprir. Segundo ele, o novo prazo garante a conclusão de obras e serviços já previstos. O projeto original valia para restos a pagar inscritos a partir de 2019, incluindo os cancelados em 31/12/2024.",
+  "depende_de": "Entra em vigor na publicação; os pagamentos usam valores já reservados em orçamentos de 2019 a 2022.",
+  "gerado_em": "2026-12-14T23:55:47Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

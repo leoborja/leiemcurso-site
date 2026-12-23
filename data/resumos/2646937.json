@@ -1,0 +1,51 @@
+{
+ "id": 2646937,
+ "titulo": "Aumenta para R$ 60 mil por mês o limite de isenção de imposto sobre vendas de ações e o amplia a outros ativos",
+ "tldr": [
+  "Quem vende até R$ 60.000,00 por mês em ações, fundos imobiliários, BDRs e fundos de índice (exceto os de renda fixa), inclusive no mesmo dia, deixa de pagar imposto de renda sobre o lucro. O limite passa a ser corrigido pela inflação.",
+  "Pessoas físicas que investem em bolsa de valores e o Poder Executivo federal, que terá limites de gastos com publicidade, diárias e eventos.",
+  "Aguarda escolha de relator na Comissão de Administração e Serviço Público da Câmara desde 01/12/2026. Depois vai a Finanças e Tributação e Constituição e Justiça."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-08T18:07:46Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2646937",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3181667",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 11.033, de 2004",
+  "Lei nº 8.668, de 1993",
+  "Lei Complementar nº 101, de 2000"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "14eb44a8e0454733",
+ "hash_tramitacao": "490b2cf17c415b4a",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Quem vende ações com lucro paga imposto de renda, mas pequenos investidores pessoas físicas ficam isentos se as vendas do mês não passarem de um limite. A regra está em lei federal de 2004.",
+  "na_pratica": [
+   "Investidores pessoas físicas ficam isentos se as vendas do mês somarem até R$ 60.000,00 em ações, BDRs, fundos imobiliários, Fiagro e fundos de índice, exceto os de renda fixa.",
+   "Operações de compra e venda no mesmo dia (day trade) entram na isenção; o imposto retido nelas pode ser descontado ou devolvido.",
+   "O limite passa a ser corrigido todo ano pela inflação do IPCA, com valor divulgado pela Receita Federal.",
+   "Ganhos em investimentos de longo prazo em títulos que financiam a produção ficam isentos, e o governo federal terá limites de gasto com publicidade e viagens."
+  ],
+  "hoje": "Hoje a isenção vale só para ações e ouro, quando as vendas do mês somam até R$ 20.000,00, sem correção. Day trade paga 20% e ganho com cotas de fundo imobiliário paga 20%.",
+  "segundo_o_autor": "Segundo a justificação, o limite de R$ 20.000,00 está igual desde 2005 e perdeu valor com a inflação, o que aumentou o imposto sem decisão do Congresso. O autor afirma que o projeto só recompõe o valor e trata igual ações e fundos com as mesmas ações. Ele cita dados da B3 de 5,5 milhões de investidores pessoas físicas em renda variável.",
+  "depende_de": "Só produz efeitos a partir de 1º de janeiro do ano cujo orçamento tenha considerado a perda de arrecadação; o texto limita gastos do governo como compensação.",
+  "gerado_em": "2026-12-08T18:07:46Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

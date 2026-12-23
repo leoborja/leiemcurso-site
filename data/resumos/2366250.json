@@ -1,0 +1,50 @@
+{
+ "id": 2366250,
+ "titulo": "Isenta a gorjeta de imposto de renda e de contribuições para a Previdência",
+ "tldr": [
+  "A gorjeta deixa de pagar imposto de renda e de entrar no cálculo das contribuições ao INSS do patrão e do empregado. O texto também diz que gorjeta é do trabalhador e não é receita da empresa.",
+  "Empregados de bares, restaurantes, hotéis, motéis e similares que recebem gorjeta, e as empresas desses setores.",
+  "Tramita junto com o PL 5964/2019 em comissão da Câmara; outros dois projetos foram juntados a ele. O último andamento, em 16/07/2025, foi a escolha de nova relatoria."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T14:58:23Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2366250",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2280907",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 7.713, de 1988",
+  "Lei nº 8.212, de 1991"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "379130401d9932c5",
+ "hash_tramitacao": "7f6810bbd39f127b",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Gorjeta é o valor que o cliente dá ao empregado ou a taxa de serviço cobrada pela empresa para repassar aos funcionários. A Seguridade Social reúne previdência, saúde e assistência.",
+  "na_pratica": [
+   "Trabalhadores deixam de pagar imposto de renda sobre o que recebem de gorjeta.",
+   "Empresas deixam de pagar a contribuição à Seguridade Social sobre as gorjetas dos empregados.",
+   "Empregados deixam de ter a gorjeta contada no valor sobre o qual contribuem ao INSS.",
+   "A gorjeta, espontânea ou cobrada como taxa de serviço, passa a ser definida em lei como do trabalhador, e não receita da empresa."
+  ],
+  "hoje": "A lei inclui expressamente as gorjetas na remuneração sobre a qual a empresa contribui para a Seguridade Social e no valor sobre o qual o empregado contribui.",
+  "segundo_o_autor": "Segundo a justificação, a Receita tem tratado a gorjeta como parte do faturamento dos estabelecimentos para cobrar impostos. O autor afirma que isso distorce o conceito, porque o valor pertence só ao trabalhador como gratificação pelo serviço. Por isso o texto isenta a gorjeta e diz que ela não é receita do empregador.",
+  "depende_de": "Entra em vigor na data da publicação; o texto não indica como compensar a perda de arrecadação.",
+  "gerado_em": "2026-12-22T14:58:23Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

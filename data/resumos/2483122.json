@@ -1,0 +1,50 @@
+{
+ "id": 2483122,
+ "titulo": "Converte em aforamento as ocupações de terrenos da União cadastradas até 31/12/2024",
+ "tldr": [
+  "Ocupações de terrenos da União cadastradas até 31/12/2024 viram aforamento automaticamente. Os cartórios passam a ter de avisar o órgão federal sobre vendas desses imóveis, e a multa por atraso passa a ser deles.",
+  "Ocupantes e compradores de imóveis em terrenos da União, cartórios de registro de imóveis e a Secretaria do Patrimônio da União.",
+  "Está pronta para votação na Comissão de Relações Exteriores e de Defesa Nacional da Câmara, com parecer do relator pela aprovação com emenda, de 17/11/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T14:30:05Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2483122",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2852088",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Decreto-Lei nº 9.760, de 1946",
+  "Lei nº 9.636, de 1988"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "ae4583b8126a0e06",
+ "hash_tramitacao": "57f05e5333c48643",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Terrenos de marinha e à beira de rios são da União. Quem os usa pode ser ocupante inscrito ou foreiro (aforamento), que tem o domínio útil e paga uma taxa anual, o foro. Na venda, paga-se o laudêmio. A Secretaria do Patrimônio da União administra.",
+  "na_pratica": [
+   "Inscrições de ocupação cadastradas até 31/12/2024 passam automaticamente a ser aforamento, salvo exceções previstas em lei.",
+   "O superintendente do Patrimônio da União tem 90 dias para analisar o pedido de aforamento; sem resposta, o pedido é considerado aprovado.",
+   "O cartório deve comunicar a venda do imóvel em até 60 dias, sob multa de 0,50% ao mês sobre o valor do terreno.",
+   "A faixa de segurança à beira da praia fica limitada às áreas declaradas por ato do Ministro da Defesa."
+  ],
+  "hoje": "Hoje é o comprador quem deve pedir, em 60 dias, a transferência das obrigações para seu nome, sob multa de 0,50% ao mês. A lei não fixa prazo para a análise do pedido de aforamento.",
+  "segundo_o_autor": "Segundo a justificação, as razões que protegiam os terrenos de marinha desde o Império não existem mais, e os ocupantes enfrentam mais entraves que os foreiros, inclusive para obter financiamento em bancos públicos. O autor afirma que imóveis em ocupação valem menos que vizinhos aforados. Ele defende que os cartórios respondam pela comunicação das vendas, para livrar os compradores de multa por atraso.",
+  "depende_de": "Entra em vigor na data de publicação; o ministério responsável define procedimentos simplificados para o aforamento.",
+  "gerado_em": "2026-12-22T14:30:05Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "id": 2614858,
+ "titulo": "Cria programa permanente de parcelamento de dívidas federais com descontos para micro e pequenas empresas",
+ "tldr": [
+  "Micro e pequenas empresas podem pagar dívidas com a Receita Federal à vista ou em até 120 meses, com redução de multas e juros, e ganhar 10% extra de desconto se mantiverem empregos.",
+  "Microempresas e empresas de pequeno porte, inclusive do Simples Nacional, com dívidas na Receita Federal ou na Procuradoria da Fazenda Nacional.",
+  "Aguarda despacho do presidente da Câmara dos Deputados desde a apresentação, em 09/04/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T01:56:22Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2614858",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3111028",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei Complementar nº 123, de 2006",
+  "Lei Complementar nº 101, de 2000"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "963da850527e6dec",
+ "hash_tramitacao": "e3a791bd9166e613",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Microempresas e empresas de pequeno porte têm tratamento tributário diferenciado por lei, que inclui o Simples Nacional, guia única de impostos. O programa trata de dívidas cobradas pela Receita Federal e pela Procuradoria-Geral da Fazenda Nacional.",
+  "na_pratica": [
+   "Empresas que pagarem à vista têm 100% de desconto nas multas e 90% nos juros; em até 60 meses, 80% e 70%; em até 120 meses, 60% e 50%.",
+   "Após os descontos, juros e multas não podem passar de 20% do valor principal da dívida; a parcela mínima é R$ 100,00 (micro) ou R$ 300,00 (pequena).",
+   "Empresas que mantiverem os empregados por 12 meses ou contratarem 1 novo empregado ganham 10% a mais de desconto.",
+   "Empresas que deixarem de pagar 3 parcelas perdem o parcelamento; condenadas por sonegação ou lavagem não podem aderir."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, juros e multas chegam a mais de 40% da dívida de pequenas empresas, o que transforma dificuldades temporárias em falência. O autor afirma que um programa contínuo de parcelamento, com teto para os encargos, permite a recuperação desses negócios. Ele defende o desconto extra como forma de ligar a política fiscal à manutenção de empregos.",
+  "depende_de": "Entra em vigor em 1º de janeiro de 2027; o Executivo regulamenta em 60 dias. A perda de receita seria coberta por cobrança de dívidas antigas e corte de benefícios fiscais.",
+  "gerado_em": "2026-12-15T01:56:22Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

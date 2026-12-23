@@ -1,0 +1,44 @@
+{
+ "id": 2418933,
+ "titulo": "Torna automática a volta do BPC suspenso quando o beneficiário deixa de trabalhar",
+ "tldr": [
+  "Encerrado o emprego ou a atividade empresarial e o seguro-desemprego, o BPC volta a ser pago sem pedido, perícia médica ou nova avaliação da deficiência.",
+  "Pessoas com deficiência que recebem o BPC e tiveram o benefício suspenso por trabalhar ou empreender, e o INSS.",
+  "Tramita junto com o PL 2846/2022 na Comissão de Previdência, Assistência Social, Infância, Adolescência e Família. Outro projeto foi anexado a ele em 08/01/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T14:21:30Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2418933",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2390519",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "8cf9ac4d28d66aaf",
+ "hash_tramitacao": "c1de5ba8eccc0c68",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O BPC é um benefício assistencial pago pelo INSS e previsto na Lei Orgânica da Assistência Social. O texto trata do caso em que ele é suspenso porque o beneficiário com deficiência passou a trabalhar ou abriu empresa.",
+  "na_pratica": [
+   "O INSS passa a ter de retomar o pagamento do BPC por conta própria quando o emprego ou a empresa do beneficiário terminar.",
+   "Se houver seguro-desemprego, a retomada ocorre após o fim dele, desde que a pessoa não tenha direito a benefício da Previdência.",
+   "O beneficiário não precisa fazer novo pedido, perícia ou reavaliação, mas continua sujeito à revisão periódica já prevista na lei."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, quem perde o emprego precisa pedir ao INSS a volta do BPC, e a demora prejudica quem tenta voltar ao mercado de trabalho. O autor afirma que o INSS já usa o eSocial para suspender o benefício e pode usar os mesmos dados para retomá-lo. Ele diz que isso também reduz a fila de pedidos no órgão.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T14:21:30Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

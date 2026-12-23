@@ -1,0 +1,48 @@
+{
+ "id": 2564651,
+ "titulo": "Muda o critério de audição usado para reconhecer a deficiência auditiva em lei",
+ "tldr": [
+  "O exame que define a deficiência auditiva passa a medir a frequência de 4.000 Hz no lugar de 3.000 Hz. Surdez em um só ouvido passa a contar com média de 81 dB ou mais.",
+  "Pessoas com perda auditiva em um ou nos dois ouvidos que pedem reconhecimento como pessoas com deficiência.",
+  "Aguarda parecer na Comissão de Saúde da Câmara; a relatora havia dado parecer pela aprovação, mas o projeto voltou a ela em 30/11/2026 após outro ser juntado."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:09:31Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2564651",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3007933",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 14.768, de 2023"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "59baf1dbc3d3ab25",
+ "hash_tramitacao": "a91ac6b68098a93b",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A lei de 2023 define quem tem deficiência auditiva para fins legais, inclusive a surdez em um só ouvido. O reconhecimento dá acesso a direitos de pessoas com deficiência e é feito com base em audiograma, exame que mede a audição.",
+  "na_pratica": [
+   "Pessoas com perda nos dois ouvidos são reconhecidas se a média nas frequências de 500, 1.000, 2.000 e 4.000 Hz for de 41 dB ou mais.",
+   "Pessoas com perda em um só ouvido são reconhecidas se a média for de 81 dB ou mais nesse ouvido, incluindo surdez profunda.",
+   "A lei passa a falar em perda irreversível da audição, no lugar de perda de longo prazo."
+  ],
+  "hoje": "Hoje a lei considera deficiência auditiva a perda de longo prazo com média de 41 dB ou mais nas frequências de 500, 1.000, 2.000 e 3.000 Hz, e só a perda total conta quando atinge um ouvido.",
+  "segundo_o_autor": "Segundo a justificação, usar 3.000 Hz no cálculo foge do padrão internacional, como o da Organização Mundial da Saúde, que usa 4.000 Hz. O autor afirma que isso subestima perdas causadas por ruído, comuns em trabalhadores e idosos. Ele argumenta ainda que surdez profunda e surdez total limitam a pessoa da mesma forma e devem ter o mesmo tratamento.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T04:09:31Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

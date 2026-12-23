@@ -1,0 +1,50 @@
+{
+ "id": 2662748,
+ "titulo": "Limita a 1% ao mês os juros do consignado de aposentados, pensionistas do INSS e beneficiários do BPC",
+ "tldr": [
+  "Empréstimos com desconto no benefício passam a ter juros de no máximo 1% ao mês, sem tarifas disfarçadas nem venda casada de seguro. O cartão consignado fica fora do limite.",
+  "Aposentados e pensionistas do INSS, beneficiários do BPC e bancos que oferecem crédito consignado.",
+  "Apresentado na Câmara em 08/12/2026; aguarda distribuição às comissões pela Mesa Diretora."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T01:25:38Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662748",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3211501",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 10.820, de 2003",
+  "Lei nº 8.742, de 1993"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "73d8fab9ac1bb028",
+ "hash_tramitacao": "451989f82b964471",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O crédito consignado é o empréstimo pago por desconto direto no benefício. A Lei 10.820 permite que aposentados, pensionistas do INSS e quem recebe o BPC, benefício de um salário mínimo a idosos e pessoas com deficiência pobres, autorizem esse desconto.",
+  "na_pratica": [
+   "Bancos passam a não poder cobrar mais de 1% ao mês de juros nesses empréstimos, mesmo com juros sobre juros, em qualquer canal.",
+   "Ficam proibidas tarifas ou encargos que substituam juros para passar do limite e a exigência de seguro ou outro produto para liberar o crédito.",
+   "Antes de contratar, o beneficiário deve receber valor líquido, juros, custo total, parcelas e quanto pagará a mais em reais.",
+   "O limite vale para contratos, renovações e portabilidades feitos após a lei, sem recálculo dos antigos; o que for cobrado acima não entra no saldo devedor."
+  ],
+  "hoje": "Hoje a lei permite o desconto no benefício para pagar empréstimos, seguindo normas do INSS ouvido o Conselho Nacional de Previdência Social, sem fixar teto de juros.",
+  "segundo_o_autor": "Segundo a justificação, o desconto automático dá segurança ao banco, mas recai sobre a principal ou única renda de muitas famílias. O autor afirma que o teto barateia a dívida sem aumentar a parte do benefício que pode ser comprometida nem obrigar bancos a emprestar. Ele cita que 1% ao mês equivale a aproximadamente 12,68% ao ano.",
+  "depende_de": "Entra em vigor 30 dias após a publicação; INSS, Conselho Monetário Nacional e Banco Central podem regulamentar detalhes, sem elevar o limite.",
+  "gerado_em": "2026-12-15T01:25:38Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

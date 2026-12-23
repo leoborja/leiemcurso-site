@@ -1,0 +1,51 @@
+{
+ "id": 2182107,
+ "titulo": "Muda a cobrança de imposto de renda sobre fundos fechados e sobre a variação do câmbio em empresas no exterior",
+ "tldr": [
+  "Fundos fechados passam a ter rendimentos tributados duas vezes por ano, como os abertos, e os acumulados até 31 de maio de 2019 são cobrados de uma vez. Muda também a tributação de parte dos fundos de participações e do câmbio em controladas no exterior.",
+  "Cotistas e administradores de fundos de investimento fechados, fundos de participações, e bancos e instituições autorizadas pelo Banco Central com empresas controladas no exterior.",
+  "Está na Comissão de Finanças e Tributação da Câmara, em regime de prioridade. O relator devolveu o projeto sem parecer em 24/06/2024, e aguarda novo relator."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T01:31:20Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2182107",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1678108",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 11.033, de 2004",
+  "Lei nº 11.053, de 2004",
+  "Lei nº 11.312, de 2006"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "32e97af87030ec89",
+ "hash_tramitacao": "245d88b6cdf7c02c",
+ "tentativa": 4,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Fundos fechados são fundos de investimento em que o cotista só resgata as cotas no fim do prazo do fundo. O imposto de renda sobre seus rendimentos é retido pelo administrador do fundo.",
+  "na_pratica": [
+   "Administradores de fundos fechados devem reter o imposto no último dia útil de maio e de novembro de cada ano, sobre o ganho das cotas.",
+   "Fundos de participações que não forem entidades de investimento, conforme a Comissão de Valores Mobiliários, passam a pagar imposto como empresas.",
+   "Fundos imobiliários, de ações e de direitos creditórios continuam com as regras atuais.",
+   "A variação do câmbio de investimentos em controladas no exterior entra no cálculo dos tributos da controladora aos poucos, a partir de 2020, até valer por inteiro a partir de 2023."
+  ],
+  "hoje": "Quando o projeto foi apresentado, nos fundos fechados o imposto era cobrado só quando o cotista recebia rendimentos por amortização ou resgate de cotas.",
+  "segundo_o_autor": "Segundo a exposição de motivos, fundos fechados têm poucos cotistas e forte planejamento tributário, e o imposto só é cobrado na amortização ou no resgate das cotas. O texto passa a cobrar à medida que os rendimentos surgem, como nos fundos abertos, para reduzir distorções e aumentar a arrecadação. Sobre o câmbio, o Poder Executivo afirma que hoje o investimento no exterior e sua proteção cambial são tributados de forma diferente, e propõe tratá-los juntos.",
+  "depende_de": "A Receita Federal deve regulamentar a lei, que entra em vigor na publicação e produz efeitos a partir de 1º de janeiro de 2019.",
+  "gerado_em": "2026-12-23T01:31:19Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "id": 2268834,
+ "titulo": "Cria opção de declarar o Imposto de Renda em conjunto pela família, com cálculo que divide a renda",
+ "tldr": [
+  "Famílias poderão somar as rendas e dividir o total por um coeficiente que varia conforme cônjuge, filhos e outros dependentes antes de aplicar a tabela do Imposto de Renda, com limite de redução por filho.",
+  "Contribuintes do Imposto de Renda com cônjuge, companheiro ou dependentes, e a Receita Federal.",
+  "Aguarda parecer na Comissão de Finanças e Tributação da Câmara; em 25/03/2025 o autor pediu que outro projeto fosse juntado a este."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T01:26:27Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2268834",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1959967",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "a65b891a9b03b55a",
+ "hash_tramitacao": "59ecad76f6658e9b",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Imposto de Renda da pessoa física é cobrado por uma tabela progressiva: quanto maior a renda, maior a alíquota. O cálculo é feito sobre a renda de cada pessoa.",
+  "na_pratica": [
+   "Contribuintes com dependente, cônjuge ou companheiro podem optar por pagar o imposto em conjunto; companheiros precisam de mais de cinco anos juntos ou filho em comum.",
+   "A renda somada é dividida por um coeficiente: 1 por contribuinte, 0,50 para cada um dos dois primeiros filhos e 1,00 a partir do terceiro.",
+   "Dependentes com doença rara, moléstia grave, deficiência ou invalidez contam 1,50 no coeficiente.",
+   "A redução por filho tem limite calculado com base em R$ 250 por fator de dependente."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a Constituição prevê proteção especial à família, mas o Imposto de Renda atual pode tratar pior casais e pais do que solteiros sem filhos. O autor propõe dividir a renda familiar antes de aplicar a tabela, inspirado no modelo francês. Ele afirma que o limite por filho faz famílias de menor renda ganharem proporcionalmente mais.",
+  "depende_de": "Depende de regulamentação pelo Poder Executivo e só produz efeitos a partir de 1º de janeiro do ano seguinte à publicação.",
+  "gerado_em": "2026-12-23T01:26:27Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

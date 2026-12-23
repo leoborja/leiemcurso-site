@@ -1,0 +1,50 @@
+{
+ "id": 2667910,
+ "titulo": "Define direitos digitais do usuário do SUS, como ver seus registros e acompanhar a fila de atendimento",
+ "tldr": [
+  "O usuário do SUS passa a ter direito de acessar seus dados de saúde, acompanhar pedidos de exame ou consulta na fila e pedir correções, sem perder atendimento por não ter internet ou celular.",
+  "Usuários do SUS e gestores da saúde pública da União, estados e municípios.",
+  "Apresentado em 21/12/2026; aguarda distribuição às comissões pela Mesa Diretora da Câmara."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:50:20Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667910",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3220325",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 8.080, de 1990",
+  "Lei nº 13.787, de 2018"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "c3dff2359391d76e",
+ "hash_tramitacao": "aa792371958008cf",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A regulação assistencial é o sistema que organiza a fila de pedidos de consultas, exames e procedimentos no SUS. Outra lei trata da digitalização dos prontuários de pacientes.",
+  "na_pratica": [
+   "O usuário pode consultar de graça seus atendimentos, exames, receitas e remédios retirados, quando registrados nos sistemas do SUS.",
+   "Quem tem pedido na fila pode ver a data de registro, a situação atual e, se houver dado oficial, a previsão de atendimento, sem garantia de data.",
+   "Os sistemas da fila devem registrar mudanças de prioridade ou situação do pedido, e o usuário pode obter informação sobre os acessos aos seus dados.",
+   "O SUS deve manter alternativa não digital para quem não tem aparelho, internet ou familiaridade com tecnologia."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, prontuários eletrônicos e sistemas de fila já fazem parte do SUS, mas faltam garantias legais para o cidadão. O autor afirma que o texto dá acesso aos dados e torna rastreáveis as mudanças na fila, o que coíbe quem passe à frente sem motivo. Ele diz que o projeto também garante ao paciente cópia eletrônica do prontuário.",
+  "depende_de": "Entra em vigor 180 dias depois de publicada e depende de regulamentação do Poder Executivo e de acordo entre União, estados e municípios.",
+  "gerado_em": "2026-12-22T04:50:20Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

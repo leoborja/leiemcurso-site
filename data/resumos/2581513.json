@@ -1,0 +1,44 @@
+{
+ "id": 2581513,
+ "titulo": "Cria cadastro nacional de pacientes com doenças raras no Ministério da Saúde",
+ "tldr": [
+  "Hospitais e clínicas, públicos e privados, passam a ter de informar ao Ministério da Saúde cada caso confirmado de doença rara. Os dados ficam sob sigilo.",
+  "Pacientes com doenças raras, estabelecimentos de saúde públicos e privados e o Ministério da Saúde.",
+  "Aguarda parecer da relatoria na Comissão de Saúde da Câmara. O prazo para emendas terminou em 19/03/2026 sem nenhuma emenda apresentada."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T06:05:36Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2581513",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3039449",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "9b7838c14271de26",
+ "hash_tramitacao": "91aeccff5ccb39cf",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Doenças raras afetam poucas pessoas em comparação com outras doenças. O cadastro proposto fica no Ministério da Saúde e se liga aos sistemas de informação do SUS.",
+  "na_pratica": [
+   "Estabelecimentos de saúde públicos e privados passam a ter de notificar os casos confirmados de doença rara, conforme regras do Ministério da Saúde.",
+   "Os dados do cadastro só podem ser usados para planejar políticas públicas, gerir a rede de saúde e fazer pesquisas científicas.",
+   "A coleta e o uso dos dados seguem a Lei Geral de Proteção de Dados Pessoais."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, faltam no país informações integradas sobre doenças raras, o que leva a diagnósticos tardios e tratamentos fragmentados. O autor afirma que um cadastro central dá dados confiáveis para planejar ações e compras do SUS. Ele cita que cerca de 13 milhões de brasileiros vivam com alguma condição rara, segundo a Sociedade Brasileira de Reumatologia.",
+  "depende_de": "A notificação depende de regulamento do Ministério da Saúde; a lei vale a partir da publicação.",
+  "gerado_em": "2026-12-22T06:05:36Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

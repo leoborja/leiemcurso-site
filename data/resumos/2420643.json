@@ -1,0 +1,49 @@
+{
+ "id": 2420643,
+ "titulo": "Cria imposto de 0,075% retido na fonte sobre toda operação em bolsa e mercados de renda variável",
+ "tldr": [
+  "Acaba a cobrança de imposto sobre o lucro em bolsa e, no lugar dela, cria um imposto de 0,075% sobre cada operação, com ou sem lucro. A corretora ou a bolsa desconta o valor, e o investidor não precisa emitir guia de pagamento.",
+  "Investidores em ações, mercados futuros, opções e day trade, além de corretoras, bolsas e câmaras de liquidação.",
+  "Retirado pelo autor em 11/06/2025. Antes disso, estava na Comissão de Finanças e Tributação da Câmara. O último andamento foi em 17/06/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T16:24:53Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2420643",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2394183",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 11.033, de 2004"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "be262310e9021560",
+ "hash_tramitacao": "cd0f6db989ee497d",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Renda variável são aplicações cujo rendimento não é fixo, como ações e contratos negociados na bolsa. O imposto de renda sobre o lucro dessas operações vai para a União.",
+  "na_pratica": [
+   "Quem negocia na bolsa paga 0,075% sobre cada compra ou venda, com lucro ou com prejuízo.",
+   "A corretora que recebe a ordem, a bolsa ou a entidade que liquida a operação desconta o imposto e repassa ao Tesouro Nacional até o terceiro dia útil da semana seguinte.",
+   "Os investidores ficam dispensados de emitir guias para pagar esse imposto.",
+   "O texto revoga a isenção para quem vende até R$ 20.000,00 por mês em ações e a regra de tributação dos ganhos líquidos em bolsa."
+  ],
+  "hoje": "Pela lei em vigor, a pessoa física não paga imposto sobre o lucro com ações à vista quando vende até R$ 20.000,00 por mês.",
+  "segundo_o_autor": "Segundo a justificação, quem lucra mais de vinte mil reais por mês precisa emitir guia e pagar o imposto por conta própria, e isso gera custos e processos fiscais em massa. O autor propõe trocar esse modelo por uma alíquota trinta vezes maior que a atual retenção simbólica, cobrada pelas próprias instituições do mercado. Ele cita que a B3 movimentou 7,46 trilhões em 2022 e espera mais arrecadação e menos burocracia.",
+  "depende_de": "Entra em vigor no primeiro dia útil do ano seguinte ao da publicação. A forma de retenção seria regulamentada pela Receita Federal.",
+  "gerado_em": "2026-12-22T16:24:53Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

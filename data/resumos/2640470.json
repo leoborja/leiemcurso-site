@@ -1,0 +1,50 @@
+{
+ "id": 2640470,
+ "titulo": "Cria política para rastrear e monitorar veículos oficiais do governo federal",
+ "tldr": [
+  "Órgãos do Executivo federal passam a adotar aos poucos rastreamento e monitoramento eletrônico de seus veículos, com regras sobre uso e proteção dos dados; estados e municípios podem aderir.",
+  "Órgãos e entidades do Poder Executivo federal e, por adesão voluntária, outros Poderes, estatais, estados e municípios.",
+  "Tramita junto com o PL 3795/2026 e está na Comissão de Administração e Serviço Público da Câmara; publicação encaminhada em 03/11/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:46:17Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2640470",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3164219",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 13.709, de 2018",
+  "Lei Complementar nº 101, de 2000"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "c9e7a94934b5bf5e",
+ "hash_tramitacao": "3a8f712d68977d47",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A frota pública federal são os carros, barcos, aeronaves e máquinas usados por órgãos do Executivo federal. O texto trata do rastreamento e da telemetria desses veículos.",
+  "na_pratica": [
+   "Órgãos do Executivo federal devem avaliar, para veículos novos comprados ou alugados após 180 dias da lei, se é viável instalar rastreamento.",
+   "Veículos já em uso entram aos poucos no plano, começando pelos de maior risco, valor ou uso em serviços essenciais.",
+   "Antes de ligar o monitoramento contínuo, os órgãos devem ajustar regras de proteção de dados e controle de acesso.",
+   "Estados e municípios podem aderir por convênio, sem receber dinheiro automático da União."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a falta de controle facilita furto, roubo, extravio e uso indevido de veículos oficiais. O autor afirma que o rastreamento ajuda a localizar veículos e reduzir custos, e que a adesão voluntária preserva a autonomia de estados e municípios. Ele diz que limitar o uso dos dados às finalidades da lei evita vigilância pessoal de servidores.",
+  "depende_de": "Entra em vigor 180 dias depois de publicada; a adoção das tecnologias depende da disponibilidade de orçamento, e o Poder Executivo pode regulamentar.",
+  "gerado_em": "2026-12-23T00:46:17Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

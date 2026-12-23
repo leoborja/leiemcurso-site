@@ -1,0 +1,50 @@
+{
+ "id": 2348594,
+ "titulo": "Define regras para a ABIN acessar dados sigilosos, usar agentes infiltrados e prestar contas ao Congresso",
+ "tldr": [
+  "A agência de inteligência passa a precisar de autorização judicial para técnicas sigilosas e para acessar dados em segredo de justiça. Também passa a entregar relatórios periódicos ao Congresso.",
+  "A ABIN e seus servidores, os órgãos do Sistema Brasileiro de Inteligência, juízes, o Ministério Público Federal e o Congresso Nacional.",
+  "Tramita junto com o PL 199/2021 na Comissão de Constituição e Justiça e de Cidadania. Em 07/08/2025, foi designado relator para o PL 4510/2020, ao qual o projeto está apensado."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T14:56:10Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2348594",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2234810",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.883, de 1999",
+  "Lei nº 9.807, de 1999"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "247009a35e1d60c8",
+ "hash_tramitacao": "c626c42de00a9952",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A ABIN, Agência Brasileira de Inteligência, coleta e analisa informações para assessorar o Presidente da República. Os órgãos do Sistema Brasileiro de Inteligência lhe fornecem dados.",
+  "na_pratica": [
+   "A ABIN deve pedir ao juiz, com justificativa, acesso a dados sob segredo de justiça e o uso de técnicas sigilosas especiais. O Ministério Público Federal é ouvido nos pedidos de técnicas sigilosas especiais.",
+   "Cada autorização para técnicas sigilosas vale por até 90 dias, com renovações possíveis se o juiz aceitar.",
+   "Agentes podem usar identidade falsa e se infiltrar em casos de suspeita de espionagem, terrorismo ou ameaça ao Estado, com proteção da identidade.",
+   "A ABIN passa a enviar ao Congresso relatórios semestral, anual e extraordinários, e um relatório anual público sobre informações que deixam de ser sigilosas."
+  ],
+  "hoje": "Hoje, a lei já diz que os órgãos do sistema de inteligência fornecem dados à ABIN em condições definidas por ato presidencial. Ela não traz as regras de autorização judicial descritas no projeto.",
+  "segundo_o_autor": "Segundo a justificação, faltam regras claras e transparentes para o tratamento de dados pessoais pela atividade de inteligência. O autor defende que o controle judicial protege a privacidade e ainda mantém o sigilo das operações. Ele afirma que os relatórios ao Congresso e a publicação das informações que deixam de ser sigilosas aumentam a fiscalização.",
+  "depende_de": "Entra em vigor na data da publicação. A infiltração depende de regulamento específico, e o repasse de dados depende de ato presidencial.",
+  "gerado_em": "2026-12-22T14:56:10Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

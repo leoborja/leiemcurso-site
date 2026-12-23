@@ -1,0 +1,48 @@
+{
+ "id": 2215264,
+ "titulo": "Simplifica o credenciamento de médicos especialistas no SUS e aprova pedido não analisado no prazo",
+ "tldr": [
+  "O credenciamento de médicos especialistas para atender pelo SUS passa a ter processo simplificado. Se o pedido não for negado no prazo do regulamento, o médico fica credenciado.",
+  "Médicos especialistas que querem atender pelo SUS, gestores do SUS e pacientes da rede pública.",
+  "Aprovado na Comissão de Finanças e Tributação em 11/12/2024. Está na Comissão de Constituição e Justiça, sem relator desde 10/02/2026. Tramita com outro projeto apensado."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T01:09:18Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2215264",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1789843",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.080, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "b40c060a3fbcc615",
+ "hash_tramitacao": "f3e75b5ab6dc4562",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Quando a rede pública não dá conta do atendimento de uma região, o SUS pode contratar serviços privados de forma complementar, por contrato ou convênio. O texto trata do credenciamento de médicos especialistas nesse modelo.",
+  "na_pratica": [
+   "Médicos especialistas passam a se credenciar no SUS por processo simplificado, com critérios objetivos definidos em regulamento.",
+   "Gestores do SUS passam a ter prazo, fixado em regulamento, para analisar o pedido de credenciamento.",
+   "O médico cujo pedido não for negado dentro desse prazo passa a ser considerado credenciado automaticamente."
+  ],
+  "hoje": "A lei permite ao SUS usar serviços privados quando os seus forem insuficientes, formalizados por contrato ou convênio, sem regra específica de prazo para credenciar médicos.",
+  "segundo_o_autor": "Segundo a justificação, em várias regiões os pacientes não conseguem consulta com especialistas e enfrentam filas longas, enquanto médicos que querem atender pelo SUS não conseguem habilitação por falta de canal ou demora na análise. O autor afirma que o prazo com aprovação automática obriga os gestores a analisar os pedidos com rapidez. Ele diz que isso melhoraria o acesso a consultas de média complexidade.",
+  "depende_de": "Depende de regulamento que defina os critérios e o prazo de análise; entra em vigor cento e vinte dias depois de publicada.",
+  "gerado_em": "2026-12-23T01:09:18Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

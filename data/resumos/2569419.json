@@ -1,0 +1,49 @@
+{
+ "id": 2569419,
+ "titulo": "Cria cadastro nacional de entidades proibidas de receber verbas por desviar emendas parlamentares",
+ "tldr": [
+  "Instituição que desviar ou fraudar dinheiro de emenda parlamentar fica proibida de receber novas transferências federais por 5 a 20 anos e entra num cadastro público. Pode sair após ressarcir todo o dano, pagar multa e adotar programa de integridade.",
+  "Entidades que recebem dinheiro de emendas parlamentares e órgãos públicos beneficiários de transferências federais.",
+  "Aguarda despacho do presidente da Câmara desde 08/10/2025, data em que foi apresentado. Será votado pelo Plenário."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T02:13:16Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2569419",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3016787",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei Complementar nº 101, de 2000"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "9e732187eeceec03",
+ "hash_tramitacao": "554e14e242fb0bfb",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Emendas parlamentares são a parte do orçamento federal que deputados e senadores indicam para estados, municípios e entidades. A Lei de Responsabilidade Fiscal define regras de controle dos gastos públicos.",
+  "na_pratica": [
+   "Entidades que desviarem, fraudarem ou omitirem de propósito a prestação de contas de emendas ficam impedidas de receber verbas federais por 5 a 20 anos.",
+   "O cadastro de punidos será público e ligado ao TransfereGov, sistema federal de transferências.",
+   "A entidade pode sair do cadastro se devolver todo o dano, pagar multa e adotar programa de integridade.",
+   "Órgãos públicos com desvio intencional ficam até cinco anos sem novas transferências do mesmo tipo."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, há casos recorrentes de desvio e falta de prestação de contas de emendas, e o projeto vale para todas as emendas, inclusive as chamadas emendas PIX. O autor afirma que as leis atuais têm punições separadas por setor, sem instrumento único. Segundo ele, o cadastro impede que entidades fraudulentas voltem a receber dinheiro. Ele cita levantamento do TCU segundo o qual mais de 15% das transferências por emendas tiveram alguma irregularidade.",
+  "depende_de": "O Poder Executivo deve regulamentar a lei em 90 dias, inclusive as regras de saída do cadastro.",
+  "gerado_em": "2026-12-15T02:13:16Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

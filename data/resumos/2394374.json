@@ -1,0 +1,48 @@
+{
+ "id": 2394374,
+ "titulo": "Permite cobrar taxa de quem cancela pedido de comida por delivery mais de dez minutos após a confirmação",
+ "tldr": [
+  "Em entregas de produtos perecíveis ou de consumo imediato, o cliente que desistir sem motivo depois de dez minutos da confirmação poderia pagar taxa de cancelamento de até o preço do produto.",
+  "Consumidores que compram por delivery e restaurantes e lojas que entregam produtos perecíveis ou de consumo imediato.",
+  "Retirada pelo autor em 09/07/2025, quando aguardava parecer na Comissão de Defesa do Consumidor da Câmara."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T16:25:34Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2394374",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2341499",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.078, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "963497857ae34844",
+ "hash_tramitacao": "cf4b4fd040ef685f",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Código de Defesa do Consumidor garante o direito de arrependimento: quem compra fora da loja, como por telefone ou aplicativo, pode desistir sem dar motivo e receber o dinheiro de volta.",
+  "na_pratica": [
+   "Clientes de delivery de comida ou produtos perecíveis podem desistir sem custo nos primeiros dez minutos após a loja confirmar o pedido.",
+   "Depois desses dez minutos, a loja pode cobrar taxa de cancelamento que não passe do preço de venda do produto.",
+   "Lojas ficam proibidas de cobrar qualquer outro encargo além dessa taxa."
+  ],
+  "hoje": "Quem compra fora da loja pode desistir em até 7 dias da compra ou do recebimento e tem direito à devolução imediata do valor pago, corrigido.",
+  "segundo_o_autor": "Segundo a justificação, o direito de arrependimento foi pensado para compras por telefone ou em casa e, aplicado ao delivery de alimentos, gera prejuízo, pois a comida preparada precisa ser descartada. O autor afirma que a taxa equilibra a proteção do consumidor e o fornecedor. Ele lembra que, na pandemia, uma lei suspendeu esse direito para delivery de perecíveis e medicamentos.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T16:25:34Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "id": 2604863,
+ "titulo": "Condiciona reajustes da conta de luz a investimentos da distribuidora e audiência no estado",
+ "tldr": [
+  "A agência de energia só poderá aprovar reajuste se a distribuidora cumpriu seus investimentos, e o índice só passa a valer após audiência na Assembleia Legislativa. Aumentos acima de 15% seriam divididos em ao menos 6 meses.",
+  "Consumidores de energia elétrica, distribuidoras, a Aneel e as Assembleias Legislativas.",
+  "Aguarda parecer na Comissão de Defesa do Consumidor da Câmara. O prazo para emendas terminou em 04/05/2026 sem nenhuma emenda."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:30:57Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2604863",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3088338",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.427, de 1996",
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "6c2b366c8ff2ea6e",
+ "hash_tramitacao": "6adb07ba4829d950",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Aneel é a agência federal ligada ao Ministério de Minas e Energia que regula e fiscaliza o setor elétrico. Ela aprova os reajustes anuais das tarifas cobradas pelas distribuidoras de energia.",
+  "na_pratica": [
+   "A Aneel só pode aprovar o reajuste se a distribuidora comprovar que fez, no ano anterior, os investimentos previstos no plano aprovado.",
+   "O novo índice só vale depois de audiência pública na Assembleia Legislativa do estado afetado.",
+   "Quando o reajuste médio passar de 15%, o aumento deve ser aplicado em no mínimo 6 parcelas mensais.",
+   "O Congresso pode suspender a aprovação de reajuste que descumpra essas regras."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a lei permite reajustes desproporcionais sem considerar a realidade local. O autor cita o reajuste de Roraima em 2026, com índices superiores a 24%. Ele afirma que a audiência dá voz aos representantes locais e que o parcelamento evita que famílias fiquem inadimplentes e percam o acesso à energia.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T04:30:57Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

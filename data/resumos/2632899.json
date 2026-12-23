@@ -1,0 +1,50 @@
+{
+ "id": 2632899,
+ "titulo": "Proíbe saques e pagamentos em dinheiro vivo com verbas de emendas parlamentares",
+ "tldr": [
+  "Todo dinheiro de emendas parlamentares teria de circular só por meios eletrônicos rastreáveis, como transferência e Pix. Bancos teriam de bloquear saques em espécie nessas contas e avisar os órgãos de controle.",
+  "União, estados, municípios, entidades e empresas que recebem verbas de emendas, bancos, Banco Central, Coaf e tribunais de contas.",
+  "Foi arquivado em 16/11/2026 porque passou a tramitar como projeto de lei complementar, com novo número."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T01:40:28Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2632899",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3148033",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 4.320, de 1964",
+  "Lei Complementar nº 101, de 2000"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "4002d481a5c8b597",
+ "hash_tramitacao": "143261a69e2e67ac",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Emendas parlamentares são valores que deputados e senadores indicam no orçamento público para obras e serviços em estados, municípios e entidades. O dinheiro é repassado e gasto por quem recebe.",
+  "na_pratica": [
+   "Prefeituras, entidades e empresas que recebem verbas de emendas ficam proibidas de sacar ou pagar em dinheiro físico, inclusive a fornecedores.",
+   "Bancos devem bloquear saques em espécie nessas contas e avisar os órgãos de controle sobre tentativas.",
+   "Pagamento em dinheiro vivo é anulado, e o responsável pode responder por improbidade e crime.",
+   "Tribunais de contas e controladorias devem acompanhar os gastos em tempo real e publicar os dados em formato aberto."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a falta de regra em lei contra o uso de dinheiro vivo dificulta saber o destino final das verbas e facilita desvios e lavagem de dinheiro. O texto exige meios eletrônicos rastreáveis e põe os bancos como controle preventivo. O autor cita decisão do Supremo que proibiu saques em espécie dessas verbas e deu 60 dias ao Banco Central para regulamentar.",
+  "depende_de": "Entra em vigor na publicação; o Banco Central, com o Coaf, deve regulamentar os procedimentos em 60 dias.",
+  "gerado_em": "2026-12-23T01:40:28Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

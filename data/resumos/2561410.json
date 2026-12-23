@@ -1,0 +1,49 @@
+{
+ "id": 2561410,
+ "titulo": "Obriga planos de saúde a avisar cada cliente sobre saída ou troca de hospital, clínica ou médico",
+ "tldr": [
+  "O aviso de descredenciamento ou troca de prestador passa a ser enviado a cada consumidor, pelo canal eletrônico que ele indicar ou por meio que comprove o recebimento.",
+  "Operadoras de planos de saúde e seus clientes.",
+  "Aprovado no Senado, está em revisão na Câmara. Em 16/12/2026 foi distribuído às comissões de Defesa do Consumidor, de Saúde e de Constituição e Justiça."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "justificacao_senado",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T23:56:27Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2561410",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3001175",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.656, de 1998"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "7787ddbf9ad123ac",
+ "hash_tramitacao": "2257912fe0a0146a",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Descredenciamento é quando um hospital, clínica ou profissional deixa de atender pelo plano de saúde. A Agência Nacional de Saúde Suplementar (ANS) regula os planos.",
+  "na_pratica": [
+   "As operadoras passam a ter de comunicar cada cliente, individualmente, quando um prestador sair da rede ou for trocado.",
+   "O aviso deve ir pelo canal eletrônico indicado pelo consumidor, como e-mail ou aplicativo.",
+   "Se o cliente não indicar canal, a operadora deve usar meio individual que comprove que a mensagem foi recebida."
+  ],
+  "hoje": "A lei permite trocar um prestador por outro equivalente, com aviso aos consumidores 30 dias antes; no caso de hospital, a ANS também deve ser avisada. A lei não diz como o aviso deve ser feito.",
+  "segundo_o_autor": "Segundo a justificação, os clientes muitas vezes só descobrem a saída de um hospital ou médico durante internação ou atendimento urgente. O autor afirma que o aviso no site da operadora é pouco consultado e que a Justiça já exige comunicação individual. Segundo ele, a regra em lei reduz as ações judiciais.",
+  "depende_de": "Entra em vigor 180 dias depois de publicada.",
+  "gerado_em": "2026-12-22T23:56:27Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

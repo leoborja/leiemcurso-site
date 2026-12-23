@@ -1,0 +1,44 @@
+{
+ "id": 1201900127,
+ "titulo": "Cria sistema de alerta para identificar pessoas desaparecidas atendidas na rede pública de Minas Gerais",
+ "tldr": [
+  "Um sistema estadual cruzaria dados de pessoas atendidas em hospitais, asilos, albergues e abrigos com o cadastro de desaparecidos do Estado, avisando autoridades e familiares.",
+  "Pessoas desaparecidas e suas famílias, hospitais, postos de saúde, abrigos, asilos, albergues, clínicas e a Polícia Civil.",
+  "Aguarda parecer de 1º turno na Comissão de Constituição e Justiça, que designou relatoria em 31/03/2023. Tramita junto com outra proposição."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T06:00:40Z",
+ "revisado": false,
+ "url_fonte": "https://www.almg.gov.br/projetos-de-lei/PL/127/2019",
+ "url_inteiro_teor": "https://www.almg.gov.br/atividade-parlamentar/projetos-de-lei/texto/?tipo=PL&num=127&ano=2019",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "aaa4edd6bda46ffc",
+ "hash_tramitacao": "e291a5a6472f3979",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Minas Gerais mantém uma base de dados de pessoas desaparecidas na internet, citada no texto. A Polícia Civil tem uma divisão própria para esses casos.",
+  "na_pratica": [
+   "O sistema passa a ter acesso aos dados de identificação de quem é atendido em hospitais públicos, postos de saúde, asilos, albergues, abrigos e clínicas.",
+   "Quando houver coincidência com alguém cadastrado como desaparecido, o sistema alerta autoridades e familiares.",
+   "A Divisão de Referência da Pessoa Desaparecida da Polícia Civil deve ser notificada logo após a identificação."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, hospitais e abrigos recebem diariamente pessoas sem identificação, por acidentes, mal súbito ou perda de memória. O autor cita que em Minas há 20 mil desaparecidos. Ele afirma que o sistema facilita o reencontro com as famílias.",
+  "depende_de": "As despesas correm por verbas próprias do orçamento; entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T06:00:40Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

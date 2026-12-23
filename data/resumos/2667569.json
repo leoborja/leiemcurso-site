@@ -1,0 +1,52 @@
+{
+ "id": 2667569,
+ "titulo": "Permite que empresas descontem do Imposto de Renda gastos com capacitação de jovens em tecnologia",
+ "tldr": [
+  "Empresas no lucro real podem abater até 5% do Imposto de Renda devido com cursos de tecnologia para empregados de 18 a 29 anos, feitos com universidades, institutos ou escolas técnicas públicas, Senai ou Senat.",
+  "Empresas tributadas pelo lucro real, empregados de 18 a 29 anos e instituições públicas de ensino, Senai e Senat.",
+  "Aprovado no Senado, chegou à Câmara para revisão em 18/12/2026 e aguarda os primeiros passos de tramitação."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "justificacao_senado",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T16:15:47Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667569",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3219753",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 10.973, de 2004",
+  "Lei Complementar nº 101, de 2000",
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "c4a926b08db1e399",
+ "hash_tramitacao": "b7536c7dd2d7d2af",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O lucro real é o regime em que a empresa paga Imposto de Renda sobre o lucro efetivamente apurado. O desconto proposto é uma renúncia fiscal: a União deixa de arrecadar parte do imposto.",
+  "na_pratica": [
+   "Empresas no lucro real podem abater do Imposto de Renda custos com instrutores, material e salário dos empregados durante cursos de programação, dados, segurança digital e inteligência artificial.",
+   "O abatimento fica limitado a 5% do imposto devido e não vale para a Contribuição Social sobre o Lucro Líquido.",
+   "Os cursos têm de ser feitos em parceria com universidade pública, instituto federal, escola técnica pública, Senai ou Senat, que certificam os alunos.",
+   "A renúncia total da União fica limitada a R$ 100.000.000,00 por ano."
+  ],
+  "hoje": "A lei de incentivo à inovação já permite que governos apoiem a formação de pessoal qualificado em projetos de pesquisa; o texto acrescenta o estímulo à capacitação de jovens em tecnologia.",
+  "segundo_o_autor": "Segundo a justificação, faltam profissionais de tecnologia no país e muitos jovens não estudam nem trabalham. O autor cita estimativa da Brasscom de demanda por 800 mil profissionais até 2025, com só 270 mil vagas preenchidas. Ele afirma que o desconto no imposto estimula as empresas a treinar jovens e que a parceria obrigatória com instituições públicas de ensino ou Senai evita cursos de fachada.",
+  "depende_de": "Depende de regulamento para comprovar gastos; só produz efeito em 1º de janeiro do ano seguinte à inclusão da renúncia no demonstrativo que acompanha o projeto de orçamento.",
+  "gerado_em": "2026-12-22T16:15:47Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "id": 2620292,
+ "titulo": "Cria programa para famílias superendividadas com câmaras municipais de renegociação e trégua de cobranças",
+ "tldr": [
+  "Cada município terá uma câmara gratuita para renegociar dívidas. Famílias superendividadas ganham 90 dias sem cobranças, e nenhum crédito poderá comprometer mais de 30% da renda familiar. O ensino médio público terá educação financeira.",
+  "Famílias endividadas, bancos e outros credores, prefeituras, escolas públicas de ensino médio, Ministério da Fazenda e Banco Central.",
+  "Aguarda parecer na Comissão de Educação da Câmara; o prazo de emendas terminou em 08/07/2026 sem emendas."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T06:11:52Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2620292",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3121323",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.078, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "38f8a642a2816de6",
+ "hash_tramitacao": "5f4ce3e96442ae54",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Superendividamento, pelo texto, é quando a pessoa de boa-fé não consegue pagar suas dívidas de consumo sem ficar com menos de um salário mínimo para viver.",
+  "na_pratica": [
+   "Credores convocados pela câmara municipal devem comparecer em 15 dias úteis, sob pena de multa de R$ 500,00 a R$ 50.000,00 e suspensão de juros.",
+   "Durante a trégua de 90 dias, prorrogável, credores não podem cobrar, negativar, processar nem cortar água, luz ou telefone pela dívida.",
+   "Bancos devem checar a renda antes de emprestar e ficam proibidos de conceder crédito que comprometa mais de 30% da renda familiar.",
+   "Credores infratores pagam multa de R$ 500,00 a R$ 10.000.000,00, aplicada pelo Procon ou pelo Banco Central, e podem perder a autorização para funcionar."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, as famílias vivem um endividamento recorde, puxado pelos juros do cartão de crédito rotativo. A autora afirma que as leis atuais tratam só a dívida já feita, sem atendimento local nem trégua durante a renegociação, e que o teto de renda trava novos casos. Ela cita que são 81,7 milhões de brasileiros com nome restrito, segundo a Serasa, e se inspira em modelos da França e do Reino Unido.",
+  "depende_de": "Regulamentação em 90 dias; câmaras municipais valem 180 dias após a publicação, com verba do Fundo Nacional de Assistência Social via convênio.",
+  "gerado_em": "2026-12-22T06:11:52Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

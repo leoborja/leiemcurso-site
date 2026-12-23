@@ -1,0 +1,50 @@
+{
+ "id": 2345557,
+ "titulo": "Muda o desempate no tribunal de recursos fiscais e tira multas de quem pagar tributo já sob fiscalização",
+ "tldr": [
+  "Acaba a regra que decidia a favor do contribuinte no empate no tribunal de recursos fiscais. Sob fiscalização aberta até a vigência da medida, quem confessar e pagar tudo até 30/04/2023, antes da cobrança formal, fica sem multa.",
+  "Empresas e pessoas com disputas tributárias na Receita Federal e no Conselho Administrativo de Recursos Fiscais.",
+  "Perdeu a validade em 01/06/2023 sem ser votada pelo Congresso. Em 04/08/2023 a Câmara recebeu o aviso do fim do prazo para regras sobre seus efeitos."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T01:36:09Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2345557",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2479821",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.988, de 2020",
+  "Lei nº 10.522, de 2002"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "0b9e66716b0662f7",
+ "hash_tramitacao": "18d869ddfa3cb4e1",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Conselho Administrativo de Recursos Fiscais é o tribunal do Ministério da Fazenda que julga recursos de contribuintes contra cobranças da Receita Federal, com conselheiros da Fazenda e dos contribuintes.",
+  "na_pratica": [
+   "Em caso de empate no Conselho, o resultado passa a seguir a regra do decreto do processo fiscal, e não mais a regra que favorecia o contribuinte.",
+   "Quem, sob fiscalização iniciada até a vigência da medida, confessar e pagar todo o tributo até 30 de abril de 2023, antes de a cobrança ser formalizada, não paga multa de mora nem de ofício.",
+   "Disputas de até mil salários mínimos passam a ser tratadas como de baixa complexidade, com regras próprias.",
+   "A Receita pode avisar o contribuinte de divergências antes da fiscalização, sem que isso conte como início de procedimento fiscal."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a exposição de motivos, a regra que decide a favor do contribuinte no empate mudou decisões em grandes temas tributários. O Poder Executivo estima que cerca de R$ 59 bilhões por ano deixariam de ser cobrados. Ele afirma que a decisão a favor do contribuinte encerra a cobrança, enquanto a decisão a favor da Fazenda ainda pode ir à Justiça.",
+  "depende_de": "Entrou em vigor na publicação; a Receita Federal pode regulamentar a autorregularização e o perdão de multas.",
+  "gerado_em": "2026-12-23T01:36:09Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

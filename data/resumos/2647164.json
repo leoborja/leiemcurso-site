@@ -1,0 +1,51 @@
+{
+ "id": 2647164,
+ "titulo": "Cria piso nacional de referência de R$ 7.000,00 para guardas municipais, com ajuda financeira da União",
+ "tldr": [
+  "Fixa R$ 7.000,00 mensais, para 40 horas semanais, como salário inicial de referência das guardas municipais. Cada município adota por lei própria, e a União pode ajudar a pagar.",
+  "Guardas municipais concursados, as prefeituras que aderirem e a União.",
+  "Recebido pela Comissão de Segurança Pública e Combate ao Crime Organizado da Câmara em 03/12/2026; aguarda relator."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-08T18:19:52Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2647164",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3182125",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 13.022, de 2014",
+  "Lei nº 13.675, de 2018",
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "befcfc25c108b155",
+ "hash_tramitacao": "3aee3fd1411e18c7",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Guardas municipais são corporações civis criadas por lei de cada município e fazem parte do Sistema Único de Segurança Pública. O salário é pago pela prefeitura e definido em lei municipal.",
+  "na_pratica": [
+   "O piso de R$ 7.000,00 é corrigido todo janeiro pela inflação medida pelo INPC e não pode cair.",
+   "Horas extras, adicional noturno, auxílios, diárias e gratificações eventuais não contam para atingir o piso.",
+   "Municípios que aderirem podem receber dinheiro da União para pagar a diferença, com transição para chegar ao piso.",
+   "Cada município só aplica o piso se aprovar lei própria, respeitando seu orçamento e as regras fiscais."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, as guardas municipais ganharam mais responsabilidades e foram reconhecidas pelo Supremo como parte da segurança pública. O autor afirma que, como a Constituição proíbe impor despesa a município sem indicar a fonte, o piso vem com ajuda federal por adesão. Segundo ele, a União pode apoiar primeiro os municípios que arrecadam menos, com transição de até quatro anos.",
+  "depende_de": "Entra em vigor 180 dias após publicado; a União precisa regulamentar a ajuda financeira, e o gasto depende de previsão no orçamento.",
+  "gerado_em": "2026-12-08T18:19:52Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

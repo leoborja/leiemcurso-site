@@ -1,0 +1,48 @@
+{
+ "id": 2326120,
+ "titulo": "Desvincula do carro vendido as dívidas e multas anteriores à transferência não registradas no sistema",
+ "tldr": [
+  "Dívidas de impostos e multas do veículo que não constavam no cadastro nacional na data da venda deixariam de pesar sobre o carro e seriam cobradas do dono anterior.",
+  "Compradores e vendedores de veículos usados, revendedoras e órgãos de trânsito e fazendas estaduais.",
+  "Aprovado na Comissão de Viação e Transportes em 17/04/2024. Na Comissão de Constituição e Justiça, aguarda novo relator após a saída do anterior em 15/04/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T01:21:45Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2326120",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2181632",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.503"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "d46960e110f71822",
+ "hash_tramitacao": "98542ec6226ddbff",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Renavam é o cadastro nacional de veículos, onde ficam registradas as dívidas de cada um. Na venda, o comprador precisa transferir o registro para o seu nome.",
+  "na_pratica": [
+   "Débitos do veículo que não estavam no Renavam até a data da transferência ficam automaticamente desligados do carro.",
+   "O antigo dono continua podendo ser cobrado por esses débitos.",
+   "A regra vale para impostos, encargos e multas de trânsito anteriores à venda."
+  ],
+  "hoje": "O Código de Trânsito obriga o antigo dono a comunicar a venda ao órgão de trânsito em 60 dias se o comprador não fizer a transferência; senão, responde junto pelas multas até a comunicação.",
+  "segundo_o_autor": "Segundo a justificação, é comum surgirem multas e impostos atrasados depois da venda, prejudicando o comprador e as revendedoras, porque as dívidas ficam ligadas ao carro. O autor afirma que quem compra de boa-fé, com certidão de nada consta, não deve ser prejudicado pela demora da administração. Segundo ele, a cobrança passa a recair sobre o antigo dono.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-23T01:21:45Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

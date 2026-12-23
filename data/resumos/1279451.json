@@ -1,0 +1,49 @@
+{
+ "id": 1279451,
+ "titulo": "Aumenta a pena de crimes contra a honra cometidos pela internet e muda regras do Marco Civil da Internet",
+ "tldr": [
+  "Calúnia, difamação e injúria pela internet passam a ter pena em dobro. Se o crime contra a honra levar à morte da vítima, por qualquer meio, a pena é quintuplicada e o crime vira hediondo.",
+  "Autores e vítimas de crimes contra a honra, provedores de internet, polícia, Ministério Público e juízes criminais.",
+  "Tramita junto com o PL 215/2015, que tem urgência aprovada desde 12/11/2025. Em 07/04/2026, o Plenário da Câmara designou um relator para o projeto principal."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:16:04Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=1279451",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1336275",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 12.965, de 2014"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "d906154d4afbf30b",
+ "hash_tramitacao": "df4fa07c6cd9c0b2",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Marco Civil da Internet é a lei que define direitos e deveres no uso da internet no Brasil. Ela obriga provedores a guardar registros de conexão e de acesso a sites e aplicativos, e só os entrega com ordem judicial.",
+  "na_pratica": [
+   "Quem cometer crime contra a honra pela internet terá pena de reclusão em dobro e não poderá pagar fiança; a ação deixa de depender de queixa da vítima.",
+   "Polícia e Ministério Público podem pedir registros aos provedores sem ordem judicial, só para investigar crime contra a honra pela internet, com indícios fortes e sem outra prova possível.",
+   "Pedir ou fornecer registros fora dos casos previstos em lei vira crime, com pena de 2 a 4 anos de reclusão e multa.",
+   "Provedor que não retirar conteúdo após ordem judicial paga multa de R$ 50.000,00, em dobro na reincidência."
+  ],
+  "hoje": "O Marco Civil exige, em qualquer caso, autorização judicial para entregar registros de conexão e de acesso a aplicações. O provedor só responde por conteúdo de terceiros se descumprir ordem judicial de retirada.",
+  "segundo_o_autor": "Segundo a justificação, a internet derrubou os controles da imprensa tradicional e facilitou boatos e ofensas a partir de perfis anônimos. A autora cita o caso de uma dona de casa morta em Guarujá após um boato em rede social. Segundo ela, o Estado deve agir de forma mais enérgica, e as autoridades terão acesso imediato aos registros e até sessenta dias para concluir a investigação. Ela também defende o direito de pedir a retirada de conteúdo que ligue a pessoa a crime do qual foi absolvida.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-23T00:16:03Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "id": 2373185,
+ "titulo": "Permite que a agência de energia elétrica localize imóvel ou cliente pelo endereço, e não só pelo código",
+ "tldr": [
+  "A Aneel, agência que regula o setor elétrico, pode usar o endereço informado pelo consumidor para localizar o imóvel na fiscalização das distribuidoras, sem depender só do código da unidade.",
+  "A Aneel, as empresas distribuidoras de energia e os consumidores de energia elétrica.",
+  "A Comissão de Minas e Energia aprovou parecer favorável, com substitutivo, em 16/12/2026. Desde 17/12/2026 está na Comissão de Constituição e Justiça e de Cidadania, à espera de relator."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:41:03Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2373185",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2298374",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.427, de 1996"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "0a68594a6244cbad",
+ "hash_tramitacao": "4f8e85bf571b516c",
+ "entenda": {
+  "contexto": "A Aneel é a agência federal ligada ao Ministério de Minas e Energia que fiscaliza as empresas que distribuem energia elétrica.",
+  "na_pratica": [
+   "A Aneel pode usar o endereço dado pelo consumidor para localizar o imóvel ao fiscalizar a qualidade do serviço de energia.",
+   "A Aneel deve proteger os dados pessoais dos consumidores conforme a Lei Geral de Proteção de Dados."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a Aneel depende só do código de identificação para localizar um imóvel, o que limita a fiscalização quando o consumidor não tem esse dado ou o informa errado. O autor afirma que permitir o uso do endereço resolve isso. Ele cita que muitos consumidores informam apenas o endereço nos serviços online das distribuidoras.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T03:41:12Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

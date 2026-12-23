@@ -1,0 +1,49 @@
+{
+ "id": 2470422,
+ "titulo": "Cria o imposto federal sobre grandes fortunas para patrimônios acima de R$ 15 milhões",
+ "tldr": [
+  "Quem tiver patrimônio acima de R$ 15.000.000,00 em 1º de janeiro passa a pagar um imposto anual de 1% a 2%, conforme a faixa de valor, cobrado pela Receita Federal.",
+  "Pessoas residentes no Brasil, pessoas e empresas do exterior com bens no país e heranças ainda não partilhadas, com patrimônio acima de R$ 15 milhões.",
+  "Aguarda despacho do presidente da Câmara desde 19/11/2024, sem envio às comissões; será votada pelo Plenário."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T02:31:55Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2470422",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2823531",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "222bd2412537c881",
+ "hash_tramitacao": "6a871885f110c168",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Constituição permite à União criar um imposto sobre grandes fortunas, mas só por lei complementar, que até hoje não foi aprovada. O texto cria esse imposto, a ser pago pelos donos de grandes patrimônios e administrado pela Receita Federal.",
+  "na_pratica": [
+   "Patrimônios de R$ 15.000.000,01 a R$ 30.000.000,00 pagam 1,00%; até R$ 50.000.000,00, 1,50%; acima disso, 2,00%, com parcelas a deduzir.",
+   "Do valor dos bens podem ser descontadas dívidas da compra dos bens, a casa de moradia até R$ 1.000.000,00 e bens de trabalho até R$ 100.000,00.",
+   "Bens não declarados são presumidos comprados com renda sonegada do Imposto de Renda, salvo prova em contrário.",
+   "Os bens são avaliados pelo valor de mercado, e impostos como IPTU e ITR pagos sobre eles podem ser abatidos."
+  ],
+  "hoje": "A Constituição prevê que a União pode cobrar imposto sobre grandes fortunas nos termos de lei complementar, que ainda não existe.",
+  "segundo_o_autor": "Segundo a justificação, mais de trinta anos após a Constituição o imposto ainda não foi criado. A autora afirma que cobrar de quem tem mais patrimônio reforça o caixa da União para gastos com saúde e assistência após a pandemia. Ela cita que o patrimônio respondeu, em 2018, por apenas 4,64% da arrecadação, e menciona proposta semelhante na Argentina.",
+  "depende_de": "Entra em vigor na publicação, mas depende de regulamentação do Poder Executivo, inclusive sobre os critérios de avaliação dos bens.",
+  "gerado_em": "2026-12-15T02:31:55Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

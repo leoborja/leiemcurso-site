@@ -1,0 +1,48 @@
+{
+ "id": 2589151,
+ "titulo": "Proíbe contas que juntam dinheiro de vários clientes sem identificar cada movimentação",
+ "tldr": [
+  "Instituições sujeitas à lei contra lavagem de dinheiro passam a ter de registrar cada transação de forma individual, com cliente e beneficiário final, e ficam proibidas de manter as chamadas contas-bolsão.",
+  "Bancos, fintechs e demais empresas obrigadas a seguir a lei contra lavagem de dinheiro, além de seus administradores.",
+  "Tramita junto com outro projeto sobre o tema na Comissão de Segurança Pública e Combate ao Crime Organizado da Câmara. Último andamento em 02/02/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T14:20:17Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2589151",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3054093",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.613, de 1998"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "40ac5100567f8ccf",
+ "hash_tramitacao": "91213ae1dbb19c71",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A lei contra lavagem de dinheiro obriga instituições financeiras e outras empresas a guardar registros de clientes e avisar as autoridades sobre operações suspeitas, sob pena de sanções.",
+  "na_pratica": [
+   "Instituições financeiras devem garantir que cada transação identifique o cliente, o beneficiário final e a movimentação, para envio separado às autoridades.",
+   "Fica proibido manter contas que reúnam dinheiro de vários clientes sob um só registro sem permitir identificar origem e destino de cada parte.",
+   "Quem descumprir fica sujeito a advertência, multa de até o dobro do valor da operação ou do lucro, ou até R$ 20 milhões, afastamento de administradores e cassação da autorização."
+  ],
+  "hoje": "As sanções da lei contra lavagem valem para quem descumpre as regras de cadastro, registro e comunicação de operações; não há na lei atual regra específica sobre contas que agrupam clientes.",
+  "segundo_o_autor": "Segundo a justificação, fintechs estariam sendo usadas por organizações criminosas para lavar dinheiro, e o autor cita entrevista de chefe da Receita Federal em São Paulo. O problema central seriam as contas-bolsão, que misturam recursos de vários clientes e impedem rastrear cada movimentação. O autor afirma que a proposta não onera operações legítimas nem cria tributo.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T14:20:17Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

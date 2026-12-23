@@ -1,0 +1,49 @@
+{
+ "id": 2615512,
+ "titulo": "Exclui do lucro de empresas controladas no exterior ganhos e perdas ainda não realizados de valor de mercado",
+ "tldr": [
+  "Ganhos ou perdas só por mudança no valor de mercado de bens e dívidas deixam de entrar no lucro tributado no ano. Passam a ser tributados quando o bem for vendido, baixado ou depreciado, ou a dívida for paga.",
+  "Pessoas físicas residentes no Brasil que controlam certas empresas, fundos ou outras entidades no exterior.",
+  "Aguarda escolha de relator na Comissão de Finanças e Tributação da Câmara desde 26/05/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T07:32:10Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2615512",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3112192",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 14.754, de 2023"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "160b10bbf62f70f2",
+ "hash_tramitacao": "80c0f0d44ecc431d",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A pessoa física no Brasil que controla certas empresas no exterior (como as de paraísos fiscais) tem o lucro delas tributado todo ano em 31 de dezembro, mesmo sem receber dividendos, com alíquota de 15%.",
+  "na_pratica": [
+   "O lucro tributável da controlada passa a excluir o ganho ou a perda com a reavaliação de bens e dívidas a preço de mercado.",
+   "A exclusão só vale se esse ganho ou perda estiver registrado na contabilidade em uma conta separada ligada ao bem ou à dívida.",
+   "O valor excluído volta a ser tributado quando o bem for vendido, depreciado ou baixado, ou quando a dívida for paga.",
+   "Se a controlada distribuir lucro acima do valor apurado com a exclusão, a diferença é tributada pelas regras da lei para o lucro da controlada."
+  ],
+  "hoje": "A lei tributa em 31 de dezembro de cada ano o lucro apurado pelas controladas no exterior de pessoas físicas residentes no Brasil, sem prever exclusão para ganhos de valor de mercado.",
+  "segundo_o_autor": "Segundo a justificação, o lucro tributado pode incluir ganhos ou perdas com oscilações de mercado que não foram efetivamente realizados. O autor afirma que isso conflita com a regra das pessoas físicas, tributadas só sobre o que recebem. Ele compara com as empresas brasileiras do lucro real, que já excluem esses resultados até a realização, se controlados em subcontas. Diz ainda que o projeto não tem a finalidade de adiar a tributação.",
+  "depende_de": "Entra em vigor na data da publicação; a incorporação do ganho ou perda ao custo, em caso de distribuição maior, segue regulamento.",
+  "gerado_em": "2026-12-22T07:32:10Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

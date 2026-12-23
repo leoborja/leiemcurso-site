@@ -1,0 +1,49 @@
+{
+ "id": 2626519,
+ "titulo": "Obriga bancos a bloquear transações feitas em celular invadido e a rastrear dinheiro de golpes",
+ "tldr": [
+  "Bancos e instituições de pagamento terão de detectar e barrar operações com acesso remoto ou tela falsa no celular e bloquear e rastrear valores de golpes. Se falharem, respondem pelo prejuízo.",
+  "Bancos, instituições de pagamento e demais autorizadas pelo Banco Central e seus clientes, com atenção especial a idosos e pessoas com deficiência.",
+  "Tramita junto com outro projeto sobre o tema na Comissão de Defesa do Consumidor da Câmara, onde foi recebido em 09/07/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T06:02:33Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2626519",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3133628",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 8.078, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "417307831ea7f727",
+ "hash_tramitacao": "404f27b5c3323dd8",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Engenharia social é o golpe em que o criminoso engana a vítima, muitas vezes por telefone, para que ela faça uma transferência ou deixe o celular ser controlado à distância.",
+  "na_pratica": [
+   "Bancos devem identificar, na hora da operação, aplicativos de acesso remoto ou que sobrepõem a tela e impedir a transação.",
+   "Em operação suspeita, o banco deve reforçar a autenticação, de preferência por canal separado, alertar o cliente e permitir o bloqueio, com prioridade a quem tem sessenta anos ou mais.",
+   "Ao saber da fraude, todos os bancos envolvidos devem bloquear e rastrear o dinheiro na hora e compartilhar informações entre si.",
+   "Presume-se falha do banco quando a operação ocorre em celular invadido ou sem as proteções da lei."
+  ],
+  "hoje": "Hoje o fornecedor responde por danos de serviço defeituoso mesmo sem culpa, mas se livra se provar culpa exclusiva do consumidor ou de terceiro.",
+  "segundo_o_autor": "Segundo a justificação, golpes por telefone e acesso remoto ao celular crescem e atingem sobretudo idosos. O autor afirma que bancos costumam negar responsabilidade alegando culpa do cliente e que critérios legais claros resolvem essa incerteza. Ele observa que, além do Pix, TED, boleto e empréstimos também são alvo e não têm mecanismo de devolução parecido.",
+  "depende_de": "Entra em vigor 180 dias após a publicação; critérios técnicos, prazos e procedimentos dependem de regulamentação do Banco Central.",
+  "gerado_em": "2026-12-22T06:02:33Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "id": 2627510,
+ "titulo": "Cria programa com desconto no imposto de renda para doações a conselhos comunitários de segurança",
+ "tldr": [
+  "Doações de pessoas e empresas a conselhos comunitários de segurança certificados, para câmeras, equipamentos e reformas, passam a poder ser descontadas do imposto de renda por cinco anos.",
+  "Conselhos comunitários de segurança, pessoas e empresas doadoras, órgãos de segurança pública, Guardas Municipais e a Receita Federal.",
+  "Aguarda parecer na Comissão de Segurança Pública e Combate ao Crime Organizado da Câmara; o prazo de emendas terminou em 01/09/2026 sem emendas."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T05:13:58Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2627510",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3136138",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 9.250, de 1995",
+  "Lei nº 9.249, de 1995"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "97455d253d6241f5",
+ "hash_tramitacao": "e3b0f83558e53cb4",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Conselhos comunitários de segurança são associações sem fins lucrativos de moradores, reconhecidas pelo governo estadual, que apoiam políticas locais de segurança. O texto diz que eles não têm poder de polícia nem fazem patrulhamento.",
+  "na_pratica": [
+   "Pessoas e empresas que doarem a conselhos certificados podem abater o valor do imposto de renda, nas regras do programa.",
+   "Os conselhos precisam ter CNPJ, conselho fiscal com pelo menos três membros, conta bancária própria e divulgação pública das contas.",
+   "O dinheiro pode pagar câmeras, alarmes, equipamentos, reformas de bases comunitárias e capacitação.",
+   "O Ministério da Justiça e Segurança Pública mantém cadastro dos conselhos e publica relatórios sobre o programa."
+  ],
+  "hoje": "A lei do imposto de renda já permite abater doações a fundos da criança e do idoso, a projetos culturais e ao audiovisual, com limite somado de doze por cento do imposto devido.",
+  "segundo_o_autor": "Segundo a justificação, os conselhos relatam falta de recursos para a segurança e de regras claras para receber ajuda. O autor afirma que empresas e cidadãos querem doar câmeras ou reformar bases, mas não têm um caminho legal e controlado para isso. Ele diz que o texto amplia um modelo já apresentado no Senado.",
+  "depende_de": "Depende de regulamentação do Poder Executivo e de instruções da Receita; o desconto no imposto só vale a partir do ano seguinte à publicação e dura cinco anos.",
+  "gerado_em": "2026-12-22T05:13:58Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

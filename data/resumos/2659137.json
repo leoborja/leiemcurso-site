@@ -1,0 +1,49 @@
+{
+ "id": 2659137,
+ "titulo": "Obriga operadoras a bloquear em até 24 horas celulares registrados como roubados, furtados ou perdidos",
+ "tldr": [
+  "O boletim de ocorrência com o código do aparelho passa a valer como pedido de bloqueio. Operadoras devem bloquear o celular mesmo com outro chip e avisar quem estiver usando o aparelho.",
+  "Operadoras de telefonia móvel, vítimas de roubo ou furto de celular, quem usa aparelho com restrição, polícias e a Anatel.",
+  "Apresentado em 24/11/2026, aguarda autorização de despacho na Câmara dos Deputados."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T01:36:57Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2659137",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3203788",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.078, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "b3ec44b1747dadc4",
+ "hash_tramitacao": "ad46fa750ad9ca52",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Todo celular tem um código único, o IMEI. Há um cadastro nacional, mantido por órgão federal de segurança, com os códigos de aparelhos roubados, furtados ou extraviados.",
+  "na_pratica": [
+   "Operadoras devem bloquear o aparelho em até 24 horas após a informação e conferir todo mês os celulares ativos com o cadastro de restrição.",
+   "Quem estiver usando celular bloqueado recebe mensagem com orientação para entregá-lo à polícia e alerta sobre o crime de receptação.",
+   "O desbloqueio é gratuito e feito em 48 horas, após prova de que o aparelho foi recuperado.",
+   "Operadoras que descumprirem pagam multa de R$ 100.000,00 a R$ 10.000.000,00 por infração, aplicada pela Anatel."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o boletim de ocorrência não impede que o celular continue funcionando e sendo vendido. O autor cita que a polícia do Maranhão convocou cerca de 2.200 pessoas usando aparelhos com registro de roubo após cruzamento manual de dados. Segundo ele, o projeto torna essa conferência automática e obrigatória para as operadoras.",
+  "depende_de": "Entra em vigor cento e oitenta dias após a publicação e depende de regulamentação; os custos ficam com as operadoras.",
+  "gerado_em": "2026-12-15T01:36:56Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

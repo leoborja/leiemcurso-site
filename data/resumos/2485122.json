@@ -1,0 +1,50 @@
+{
+ "id": 2485122,
+ "titulo": "Aumenta para 50 anos o limite de prisão e muda as frações para passar a regimes mais brandos",
+ "tldr": [
+  "O tempo máximo de prisão sobe de 40 para 50 anos. A maioria das frações da pena exigidas antes de passar a um regime menos rigoroso sobe, mas a de primário por crime hediondo cai de 70% para 60%.",
+  "Pessoas condenadas à prisão em todo o país.",
+  "Tramita junto com o PL 1692/2023 na Comissão de Constituição e Justiça e de Cidadania da Câmara, com último andamento em 13/02/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T14:11:52Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2485122",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2859061",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Decreto-Lei nº 2.848, de 1940",
+  "Lei nº 7.210, de 1984"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "7db7ee62738dda73",
+ "hash_tramitacao": "da20e3bd3a52e0c8",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Progressão de regime é a passagem do preso para um regime menos rigoroso, como do fechado ao semiaberto, decidida pelo juiz após o cumprimento de parte da pena.",
+  "na_pratica": [
+   "Condenados passam a cumprir no máximo 50 anos de prisão.",
+   "Presos primários por crime sem violência precisam cumprir 26% da pena para progredir; por estelionato e outras fraudes, 30%.",
+   "Primários por crime com violência precisam cumprir 45%, e reincidentes, 50%.",
+   "Reincidentes em crime hediondo com morte precisam cumprir 90%, sem livramento condicional; primários por crime hediondo, 60%."
+  ],
+  "hoje": "O limite de prisão é de 40 anos. Primários por crime violento progridem com 25% da pena; primários por crime hediondo, com 70%; reincidentes em hediondo com morte, com 85%.",
+  "segundo_o_autor": "Segundo a justificação, o limite de 40 anos ficou desproporcional porque a expectativa de vida aumentou. A autora cita que ela subiu de 62,5 anos em 1980 para 76,6 anos em 2022, segundo o IBGE. Ela afirma que percentuais maiores evitam a progressão precoce e diz que fraudes ficaram mais frequentes com a internet.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-22T14:11:52Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

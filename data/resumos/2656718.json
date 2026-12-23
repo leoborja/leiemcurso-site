@@ -1,0 +1,48 @@
+{
+ "id": 2656718,
+ "titulo": "Muda o número de parcelas do seguro-desemprego conforme a taxa de desemprego do país",
+ "tldr": [
+  "O trabalhador demitido receberia de 1 a 6 parcelas, conforme a taxa nacional de desocupação do IBGE: uma parcela com desemprego até 5% e seis com desemprego acima de 13%.",
+  "Trabalhadores demitidos que pedem seguro-desemprego; não vale para domésticos, pescadores artesanais no defeso e resgatados de trabalho escravo.",
+  "Aguarda despacho do Presidente da Câmara. Em 01/12/2026 o autor pediu a retirada do projeto."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T01:25:38Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2656718",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3200755",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 7.998, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "30031588fcd08516",
+ "hash_tramitacao": "e34fc0fe27181a4a",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O seguro-desemprego é um benefício pago ao trabalhador desempregado com dinheiro do Fundo de Amparo ao Trabalhador (FAT), fundo federal administrado por um conselho chamado Codefat.",
+  "na_pratica": [
+   "Trabalhadores demitidos passam a ter o número de parcelas definido pela última taxa de desemprego do IBGE divulgada antes da demissão.",
+   "O número de parcelas fica fixo durante todo o recebimento, mesmo que a taxa mude depois.",
+   "Quem já recebe o benefício antes da lei continua nas regras antigas."
+  ],
+  "hoje": "Hoje o trabalhador recebe de 3 a 5 parcelas, conforme quanto tempo trabalhou nos 36 meses antes da demissão e se é o primeiro, segundo ou terceiro pedido.",
+  "segundo_o_autor": "Segundo a justificação, o modelo atual dá duração parecida ao benefício com desemprego alto ou baixo. O autor propõe ligar as parcelas à taxa de desocupação: menos parcelas quando há mais vagas, mais parcelas em crise. Ele afirma que isso ajusta os gastos do FAT e estimula a volta ao trabalho.",
+  "depende_de": "Entra em vigor 180 dias após a publicação; o Poder Executivo tem 90 dias para regulamentar.",
+  "gerado_em": "2026-12-15T01:25:38Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

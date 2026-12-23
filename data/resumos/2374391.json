@@ -1,0 +1,48 @@
+{
+ "id": 2374391,
+ "titulo": "Define regras para fixar o número de deputados federais de cada estado conforme a população",
+ "tldr": [
+  "O Tribunal Superior Eleitoral publicaria, até doze meses antes de cada eleição, quantos deputados cada estado elege, com base nos dados mais recentes do IBGE, sem passar de quinhentos e treze no total.",
+  "Os estados, o Distrito Federal, eleitores e candidatos a deputado federal.",
+  "Tramita junto (apensado) a outro projeto de lei complementar, de 2012, sujeito ao Plenário; o último andamento foi em 26/09/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:44:31Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374391",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2302359",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "d5cb0f71ae21b113",
+ "hash_tramitacao": "e2358de578fe9008",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Câmara dos Deputados tem representantes eleitos em cada estado e no Distrito Federal. A Constituição manda que uma lei complementar fixe o número por estado, proporcional à população, com mínimo de oito e máximo de setenta.",
+  "na_pratica": [
+   "O número de deputados federais passa a ser sempre proporcional à população, sem ultrapassar quinhentos e treze no total.",
+   "O Tribunal Superior Eleitoral deve publicar a nova divisão de vagas até doze meses antes de cada eleição, com base nos dados do IBGE.",
+   "Nenhum estado pode ter menos de oito deputados, e o estado mais populoso terá setenta."
+  ],
+  "hoje": "A Constituição exige que uma lei complementar fixe o total de deputados e a bancada de cada estado conforme a população, com ajustes no ano anterior às eleições, entre oito e setenta por estado.",
+  "segundo_o_autor": "Segundo a justificação, a divisão de deputados por estado não é atualizada desde 1993, e os Censos de 2000, 2010 e 2022 não foram usados. O autor lembra que o Supremo Tribunal Federal derrubou uma tentativa do Tribunal Superior Eleitoral de atualizar a divisão em 2013, e afirma que cabe ao Congresso fazer isso. Ele quer que a mudança valha a partir das eleições de 2026.",
+  "depende_de": "Entra em vigor na publicação; a divisão de vagas depende de cálculo do Tribunal Superior Eleitoral com dados do IBGE.",
+  "gerado_em": "2026-12-22T15:44:31Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

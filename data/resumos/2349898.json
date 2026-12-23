@@ -1,0 +1,48 @@
+{
+ "id": 2349898,
+ "titulo": "Obriga o uso de nota fiscal eletrônica com identificação das partes na venda de ouro como mercadoria",
+ "tldr": [
+  "Operações com ouro que não é tratado como investimento financeiro passariam a exigir nota fiscal eletrônica assinada digitalmente, autorizada antes pelo fisco estadual e com os nomes de vendedor e comprador.",
+  "Empresas e pessoas que vendem ou compram ouro como mercadoria e os fiscos estaduais.",
+  "Foi retirado pelo autor, que alegou erro no registro do tipo de projeto; o pedido foi aceito pela Mesa da Câmara em 24/04/2023. Publicação registrada em 25/04/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T16:35:03Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2349898",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2239209",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei Complementar nº 87, de 1996"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "c85ddc7eaabdd271",
+ "hash_tramitacao": "403b5278c610e600",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O ICMS é o imposto estadual sobre a circulação de mercadorias, regulado pela Lei Kandir. O ouro pode ser investimento financeiro, com regras próprias, ou mercadoria comum, caso em que paga ICMS.",
+  "na_pratica": [
+   "Quem vende ouro como mercadoria passa a ter de emitir nota fiscal eletrônica com assinatura digital do emitente.",
+   "A nota precisa ser autorizada pelo fisco do estado do contribuinte antes da operação e identificar todas as partes envolvidas.",
+   "A exigência vale para o ouro que a lei não classifica como investimento financeiro ou instrumento de câmbio."
+  ],
+  "hoje": "Hoje a Lei Kandir diz que o ICMS sobre ouro que não é investimento financeiro é devido no estado de onde ele foi extraído, mas não fixa regra nacional sobre o tipo de nota fiscal.",
+  "segundo_o_autor": "Segundo a justificação, cada estado define suas regras de nota fiscal, e empresas de fachada emitem documentos falsos na venda de ouro, o que permite sonegação e comércio de ouro de garimpo ilegal. O autor afirma que uma nota eletrônica rastreável, com identificação das partes, dificulta essas práticas. Ele argumenta que a União perde porque é dona dos recursos minerais e recebe parte da compensação paga pela mineração.",
+  "depende_de": "Entra em vigor 90 dias depois de publicada.",
+  "gerado_em": "2026-12-22T16:35:03Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "id": 2367598,
+ "titulo": "Cria o Desenrola Brasil, programa de renegociação de dívidas de pessoas com nome negativado",
+ "tldr": [
+  "Credores dão descontos, e devedores quitam com dinheiro próprio ou um novo empréstimo, com garantia pública de até R$ 5.000,00 para quem tem baixa renda. As renegociações vão até 31 de dezembro de 2023.",
+  "Pessoas inscritas em cadastros de inadimplentes, empresas credoras, bancos, o Ministério da Fazenda e o Banco Central.",
+  "Perdeu a validade em 03/10/2023 sem ser votada no Congresso. Em 06/12/2023 foi comunicado o fim do prazo para regular seus efeitos."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T01:39:47Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2367598",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2479837",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 12.087, de 2009",
+  "Lei nº 14.257, de 2021"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "d7f04dd16ecd3ea1",
+ "hash_tramitacao": "9becc76e1a69ffbf",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Fundo de Garantia de Operações, o FGO, tem participação da União e cobre o banco quando o cliente não paga. O texto usa parte do dinheiro do fundo reservado ao Pronampe, programa de crédito a pequenas empresas.",
+  "na_pratica": [
+   "Credores que aderirem devem dar descontos ou tirar dívidas pequenas dos cadastros, e retirar dos cadastros as dívidas renegociadas.",
+   "Na Faixa 1, quem ganha até dois salários mínimos ou está no CadÚnico, com dívida negativada até 31 de dezembro de 2022, tem garantia do FGO de até R$ 5.000,00.",
+   "Ficam fora da Faixa 1 as dívidas com garantia real, o crédito rural e o financiamento imobiliário.",
+   "O Banco Central supervisiona o programa, e o FGO pode contratar sem licitação uma entidade para operá-lo."
+  ],
+  "hoje": "Pela lei, quando o limite é definido por operação, os fundos garantidores com participação da União cobrem até 80% de cada operação garantida.",
+  "segundo_o_autor": "Segundo a exposição de motivos, a inadimplência das famílias cresceu depois da pandemia, e o nome negativado dificulta conseguir novo crédito e se recuperar financeiramente. O programa estimula descontos e renegociação, com garantia pública para os mais pobres. O texto cita cerca de 70 milhões de brasileiros inadimplentes.",
+  "depende_de": "As renegociações só começam após ato do Ministro da Fazenda, que define prazos, juros e condições. A garantia sai de parte dos recursos do FGO reservados ao Pronampe.",
+  "gerado_em": "2026-12-23T01:39:47Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

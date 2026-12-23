@@ -1,0 +1,44 @@
+{
+ "id": 2241964,
+ "titulo": "Cria leilões para dar dinheiro extra a bancos que renegociarem dívidas com juros mais baixos",
+ "tldr": [
+  "Para receber recursos extras do Banco Central e do fundo que garante depósitos, os bancos que renegociam dívidas de clientes participam de leilões. Tem preferência quem oferecer a menor taxa de juros.",
+  "Bancos e outras instituições financeiras, o Banco Central, o Ministério da Economia e pessoas e empresas com dívidas.",
+  "Está na Comissão de Finanças e Tributação aguardando novo relator. O último relator deixou a comissão sem dar parecer em 24/04/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:23:17Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2241964",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1870360",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "dc5a6343172e5328",
+ "hash_tramitacao": "758a83e22e53d3e4",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O compulsório é a parte dos depósitos que os bancos são obrigados a deixar parada no Banco Central. O FGC é um fundo mantido pelos próprios bancos para garantir os depósitos dos clientes.",
+  "na_pratica": [
+   "Os bancos só recebem dinheiro extra do compulsório, do Banco Central ou do FGC se participarem de leilões, dando os próprios créditos como garantia.",
+   "Os bancos com a menor taxa efetiva de juros cobrada dos clientes têm prioridade, e cada banco pode pedir até o valor das operações menos 10%.",
+   "O Ministério da Economia executa o orçamento das operações e deve publicar um relatório sobre a redução dos juros cobrados dos clientes."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, os juros cobrados de pessoas e empresas continuam altos mesmo com a queda da taxa básica de juros. O autor afirma que, quando receberam dinheiro extra no passado, os bancos não reduziram a diferença entre o que pagam e o que cobram. Segundo ele, o leilão cria competição ao dar prioridade a quem oferecer melhores condições, sem impor regras.",
+  "depende_de": "Entra em vigor na publicação. O repagamento segue as regras de empréstimos do Banco Central.",
+  "gerado_em": "2026-12-22T15:23:17Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

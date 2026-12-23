@@ -1,0 +1,47 @@
+{
+ "id": 493688,
+ "titulo": "Proíbe incluir o próprio ICMS no cálculo do ICMS",
+ "tldr": [
+  "O valor do ICMS deixa de fazer parte da base sobre a qual o próprio imposto é calculado, ou seja, o imposto deixa de incidir sobre ele mesmo.",
+  "Empresas que pagam ICMS, consumidores que compram mercadorias e serviços, e os estados e o Distrito Federal, que cobram o imposto.",
+  "Aprovado com mudanças na Comissão de Finanças e Tributação em 20/05/2026, agora aguarda relator na Comissão de Constituição e Justiça da Câmara. Depois vai ao Plenário."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:55:56Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=493688",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=845640",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei Complementar nº 87, de 1996"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "7b72f6952ae9bd51",
+ "hash_tramitacao": "5efde2cc2aa5be7f",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O ICMS é o imposto estadual cobrado sobre a venda de mercadorias, o transporte entre cidades e estados e a comunicação. Quem cobra são os estados e o Distrito Federal, e o valor costuma vir embutido no preço.",
+  "na_pratica": [
+   "Os estados ficam proibidos de somar o valor do ICMS à base usada para calcular o próprio ICMS.",
+   "O ICMS destacado na nota fiscal passa a ser o valor devido em cada operação, e não só uma indicação para controle."
+  ],
+  "hoje": "A lei manda incluir o próprio ICMS na base de cálculo do imposto, e o valor destacado na nota serve só para controle.",
+  "segundo_o_autor": "Segundo a justificação, a inclusão do ICMS no próprio cálculo faz o contribuinte pagar uma alíquota real maior do que a anunciada, que fica escondida. O autor afirma que a regra está na Constituição e anuncia uma proposta de emenda constitucional junto com este projeto.",
+  "depende_de": "Entra em vigor na publicação, mas só produz efeitos a partir de 1º de janeiro do ano seguinte.",
+  "gerado_em": "2026-12-23T00:55:56Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

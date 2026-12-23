@@ -1,0 +1,49 @@
+{
+ "id": 2434706,
+ "titulo": "Cria operador nacional para monitorar em tempo real estoques e venda de combustíveis",
+ "tldr": [
+  "Uma entidade privada sem fins lucrativos, regulada pelo governo, passa a acompanhar online produção, transporte e venda de combustíveis, avisar autoridades sobre irregularidades e publicar preços dos postos.",
+  "Refinarias, produtores de biocombustíveis, importadores, transportadoras, postos de combustíveis, fiscos federal e estaduais e consumidores.",
+  "Tramita em regime de urgência, aprovado em 30/10/2025. O relator apresentou parecer preliminar no Plenário em 15/12/2025, e o texto está pronto para pauta desde 16/12/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:16:58Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2434706",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2425811",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.478, de 1997"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "bce7920ca9712305",
+ "hash_tramitacao": "9cf6fc015bac7d69",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O setor de combustíveis reúne refino, importação, distribuição e revenda em postos, regulados por uma agência federal. O projeto cria um operador nos moldes do que, segundo o autor, existe no setor elétrico.",
+  "na_pratica": [
+   "Refinarias, importadores, transportadoras e postos passam a integrar o operador, que coleta em tempo real dados de estoque e movimentação.",
+   "O operador deve enviar relatórios a fiscos, Ministério Público Federal e Ministério da Justiça e avisar sobre fraudes fiscais, de qualidade ou na mistura de biocombustíveis.",
+   "O operador deve publicar na internet dados para consumidores, inclusive preços dos postos, e terá diretoria com 3 indicados pelo governo e 2 pelas empresas.",
+   "O aumento de arrecadação federal atribuído ao operador vai por cinco anos ao Fundo Nacional de Segurança Pública, e 70% disso é repassado aos estados."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a proposta saiu de um grupo de trabalho da Câmara sobre digitalização e desburocratização. O autor afirma que o monitoramento online permite cruzar o que as distribuidoras declaram com o que os postos vendem, detectando sonegação e adulteração. Ele compara com o setor elétrico, onde os agentes medem o fluxo de energia continuamente, e diz esperar mais concorrência e transparência de preços.",
+  "depende_de": "O governo deve autorizar o operador e definir suas regras de organização; vários pontos dependem de regulamento. Entra em vigor na publicação.",
+  "gerado_em": "2026-12-23T00:16:58Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

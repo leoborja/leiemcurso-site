@@ -1,0 +1,45 @@
+{
+ "id": 520967,
+ "titulo": "Cria cadastro único e pela internet de empregados domésticos no FGTS e no INSS",
+ "tldr": [
+  "O empregador poderá inscrever o empregado doméstico no FGTS pela internet só com o CPF, e esse registro alimentaria automaticamente os cadastros do INSS e da Receita, em formulário único.",
+  "Empregadores e empregados domésticos, a Caixa Econômica Federal, o INSS e a Receita Federal.",
+  "Veio do Senado e aguarda designação de relator na Comissão de Trabalho da Câmara, após o relator anterior sair da comissão em 01/04/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:03:27Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=520967",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1387946",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "db70f1208bbb7ab2",
+ "hash_tramitacao": "f09c38f1af4599d6",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O FGTS é uma conta em nome do trabalhador em que o empregador deposita valores mensais, administrada pela Caixa. Para registrar um empregado doméstico, o empregador também lida com cadastros no INSS e na Receita Federal.",
+  "na_pratica": [
+   "Empregadores domésticos podem inscrever o empregado no FGTS pela internet, com exigência apenas do CPF, e emitir as guias de pagamento.",
+   "A Caixa deve comunicar a inscrição ao INSS para informar ou criar o número de identificação do trabalhador.",
+   "A inscrição do empregador no cadastro do INSS na Receita Federal passa a ser feita automaticamente a partir do registro na Caixa.",
+   "Todos os passos de registro no FGTS e no INSS ficam reunidos em um formulário único na internet."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "",
+  "depende_de": "Entra em vigor na publicação, mas a comunicação ao INSS, o cadastro automático e o formulário único dependem de regulamentação.",
+  "gerado_em": "2026-12-23T00:03:27Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

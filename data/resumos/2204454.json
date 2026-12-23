@@ -1,0 +1,49 @@
+{
+ "id": 2204454,
+ "titulo": "Corrige todo ano pela inflação o repasse da merenda escolar e dobra o valor para municípios mais pobres",
+ "tldr": [
+  "O valor por aluno do programa federal de merenda seria reajustado todo ano pelo INPC. Escolas de municípios em extrema pobreza receberiam o dobro, com dinheiro preferencial do Fundo Social do petróleo.",
+  "Alunos da educação básica pública, estados e municípios, especialmente os com 30% ou mais das famílias em extrema pobreza.",
+  "Tramita junto com o PL 8816/2017 e foi recebido pela Comissão de Educação em 01/07/2019; último andamento em 01/09/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:52:27Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2204454",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1751377",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 11.947, de 2009",
+  "Lei nº 12.858, de 2013"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "a30dc181d220acb5",
+ "hash_tramitacao": "166e75a2abb04327",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O PNAE é o programa federal de merenda escolar: o FNDE repassa dinheiro do orçamento da União a estados e municípios conforme o número de alunos, e o recurso só pode comprar alimentos.",
+  "na_pratica": [
+   "O valor por aluno repassado para a merenda passa a ser reajustado todo ano pelo INPC, índice de inflação.",
+   "Escolas em municípios com 30% ou mais das famílias em extrema pobreza passam a receber o dobro por aluno.",
+   "A parcela do Fundo Social do petróleo já reservada à educação deve ir preferencialmente para esses aumentos."
+  ],
+  "hoje": "Hoje a lei manda calcular o repasse da merenda pelo número de alunos matriculados, conforme o censo escolar do Ministério da Educação.",
+  "segundo_o_autor": "Segundo a justificação, os valores da merenda estão defasados e o governo federal os atualiza conforme sua disponibilidade de orçamento. O autor cita que a última atualização da tabela ocorreu em 2017. Ele espera que o valor maior ajude a reduzir desigualdades e propõe que o Fundo Social cubra o custo extra.",
+  "depende_de": "Entra em vigor na publicação; o texto indica o Fundo Social do petróleo como fonte preferencial dos recursos.",
+  "gerado_em": "2026-12-23T00:52:27Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

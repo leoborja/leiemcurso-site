@@ -1,0 +1,46 @@
+{
+ "id": 2345368,
+ "titulo": "Define prazos de inscrição no CAR para imóveis rurais aderirem à regularização ambiental",
+ "tldr": [
+  "Imóveis rurais acima de 4 módulos fiscais tinham até 31 de dezembro de 2023 para entrar no CAR e ter direito ao PRA; os menores e da agricultura familiar, até 31 de dezembro de 2025.",
+  "Proprietários e posseiros de imóveis rurais, órgãos ambientais e bancos que financiam a atividade rural.",
+  "Virou a Lei 14.595 em 05/06/2023, com vetos parciais. Parte dos vetos foi derrubada em 14/12/2023 e promulgada."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T00:16:27Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2345368",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2479811",
+ "inteiro_teor": "completo",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/L14595.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "396464d41736745d",
+ "hash_tramitacao": "696fd5f6eb0fe177",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O CAR, Cadastro Ambiental Rural, registra a situação ambiental dos imóveis rurais. O PRA, Programa de Regularização Ambiental, permite ao dono recuperar áreas desmatadas mediante termo de compromisso com o órgão ambiental.",
+  "na_pratica": [
+   "O dono do imóvel tem 1 ano, após ser notificado pelo órgão ambiental, para pedir adesão ao PRA.",
+   "Quem está no prazo de adesão ou cumpre o termo não pode ser autuado por desmatamento irregular em APP, Reserva Legal ou área de uso restrito antes de 22 de julho de 2008.",
+   "Durante o termo de compromisso, bancos não podem negar financiamento ao produtor por descumprir a lei florestal.",
+   "Os órgãos ambientais devem publicar na internet dados sobre cadastros, pedidos de adesão e termos assinados."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "",
+  "depende_de": "Entra em vigor na publicação; a adesão ao PRA depende de notificação e validação do cadastro pelo órgão ambiental.",
+  "gerado_em": "2026-12-15T00:16:27Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

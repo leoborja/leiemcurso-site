@@ -1,0 +1,43 @@
+{
+ "id": 1202403139,
+ "titulo": "Aumenta o limite das dívidas judiciais do Estado pagas como de pequeno valor, fora da fila de precatórios",
+ "tldr": [
+  "Condenações judiciais contra o Estado abaixo de 7.000 Ufemgs passam a ser pagas como crédito de pequeno valor, sem entrar na fila dos precatórios.",
+  "Pessoas e empresas que ganham ações na Justiça contra o Estado de Minas Gerais, e o próprio Estado.",
+  "Aguarda parecer de 1º turno na Comissão de Constituição e Justiça, que designou relatoria em 17/02/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:38:05Z",
+ "revisado": false,
+ "url_fonte": "https://www.almg.gov.br/projetos-de-lei/PL/3139/2024",
+ "url_inteiro_teor": "https://www.almg.gov.br/atividade-parlamentar/projetos-de-lei/texto/?tipo=PL&num=3139&ano=2024",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "8941ddd62fdcb740",
+ "hash_tramitacao": "ab9ed53b251fe682",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Quando o Estado perde uma ação, paga por precatório, que entra numa fila e no orçamento seguinte, ou por requisição de pequeno valor, paga direto. A Ufemg é a unidade fiscal de Minas usada para fixar esse limite.",
+  "na_pratica": [
+   "Credores do Estado com valor apurado abaixo de 7.000 Ufemgs passam a receber pela via rápida, sem precatório.",
+   "O limite vale para qualquer tipo de crédito, e fica proibido dividir o valor para caber no limite."
+  ],
+  "hoje": "Segundo a ementa e a justificação, o limite atual para o crédito de pequeno valor é de 4.723 Ufemgs.",
+  "segundo_o_autor": "Segundo a justificação, o pagamento de precatórios em Minas é demorado. O autor afirma que elevar o limite agiliza o pagamento aos credores e reduz a fila de precatórios pequenos. Ele cita decisão do STF que validou lei do Distrito Federal sobre o tema, de iniciativa parlamentar.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-22T04:38:05Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

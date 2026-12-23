@@ -1,0 +1,47 @@
+{
+ "id": 621439,
+ "titulo": "Permite ao aposentado que segue trabalhando receber o FGTS direto, sem passar pela conta",
+ "tldr": [
+  "O aposentado empregado poderia pedir que o depósito mensal do FGTS seja pago diretamente a ele, e poderia sacar o saldo da conta todo mês.",
+  "Trabalhadores aposentados que continuam empregados e seus empregadores.",
+  "Aguarda designação de relator na Comissão de Trabalho da Câmara. Último andamento em 01/08/2023, quando outro projeto foi anexado a este."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:53:53Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=621439",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1270319",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.036, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "dbf39eb895eea04b",
+ "hash_tramitacao": "bb93a16cd1c1f668",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O FGTS é uma conta em nome do trabalhador na qual o empregador deposita todo mês 8% do salário. O dinheiro só pode ser sacado em situações listadas na lei, como demissão sem justa causa ou aposentadoria.",
+  "na_pratica": [
+   "Empregadores passariam a pagar o valor do FGTS direto ao empregado aposentado, quando ele pedir, em vez de depositá-lo na conta vinculada.",
+   "O empregado aposentado poderia sacar o dinheiro da sua conta do FGTS todo mês."
+  ],
+  "hoje": "O empregador deposita 8% do salário numa conta vinculada até o dia 20 de cada mês. A aposentadoria pela Previdência Social é um dos casos em que a conta pode ser sacada.",
+  "segundo_o_autor": "Segundo a justificação, o FGTS é uma poupança, e esse objetivo não se aplica da mesma forma a quem já se aposentou. O autor afirma que, se a aposentadoria já dá direito ao saque, o depósito pode ir direto ao trabalhador. Ele diz ainda que há dúvida sobre o saque de quem se aposentou antes de dezembro de 2006 e que o texto deixa claro que todos podem sacar.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T15:53:53Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

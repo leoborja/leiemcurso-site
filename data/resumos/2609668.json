@@ -1,0 +1,45 @@
+{
+ "id": 2609668,
+ "titulo": "Cria portal público com preços de combustíveis em tempo real e controle de margens pela ANP",
+ "tldr": [
+  "Importadores, distribuidoras e postos passam a informar preços à ANP em tempo real. A ANP define margem máxima de venda e investiga quem a ultrapassar, podendo multar.",
+  "Importadores, distribuidoras e postos de combustíveis, a ANP e consumidores.",
+  "Em 14/05/2026 foi anexado ao PL 4358/2024 e tramita em conjunto, recebido pela Comissão de Minas e Energia da Câmara."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T14:11:47Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2609668",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3099257",
+ "inteiro_teor": "cortado",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "5586b4f8bdd06e4b",
+ "hash_tramitacao": "25309bf7448651b3",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A ANP, agência federal do petróleo, gás e biocombustíveis, regula a venda de combustíveis. Segundo o autor, ela hoje pesquisa preços por amostragem e com frequência limitada.",
+  "na_pratica": [
+   "Importadores, distribuidoras e postos devem informar à ANP, em tempo real, preços de compra e venda, volumes, custos de transporte e localização.",
+   "A ANP deve manter site público, em até 120 dias, para consultar preços de cada posto, podendo criar aplicativo.",
+   "A ANP passa a fixar margens máximas de venda; passar delas é indício de abuso e abre processo administrativo.",
+   "Sem justificativa econômica, a empresa pode levar advertência, multa, suspensão ou cassação da autorização, e o caso pode ir ao CADE."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a ANP faz levantamentos por amostragem e com frequência limitada, o que dificulta acompanhar a formação dos preços. O autor afirma que divulgar preços em tempo real e definir referências de margem ajuda a identificar abusos e cartéis. Ele cita sistemas parecidos na França e na Espanha, onde postos informam preços a portais públicos.",
+  "depende_de": "Entra em vigor 30 dias após publicada; a regulamentação deve sair em até 90 dias e o portal em até 120 dias.",
+  "gerado_em": "2026-12-22T14:11:47Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

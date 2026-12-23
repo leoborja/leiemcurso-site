@@ -1,0 +1,48 @@
+{
+ "id": 2423652,
+ "titulo": "Cria no sistema nacional de informações em saúde um cadastro específico de pessoas com deficiência",
+ "tldr": [
+  "O sistema de dados do SUS passa a ter um módulo para registrar pessoas com deficiência, seus atendimentos e condições de saúde, respeitando o sigilo médico. Os dados servem para planejar políticas e serviços.",
+  "Pessoas com deficiência atendidas pelo SUS e os gestores do SUS na União, estados e municípios.",
+  "Aprovado no Plenário da Câmara em 11/11/2025, na forma de substitutivo da Comissão de Saúde. Enviado ao Senado em 17/11/2025, onde aguarda análise."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T23:56:47Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2423652",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2400723",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.080, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "b48e077b5c57bc2d",
+ "hash_tramitacao": "28703d1ca308d36f",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O sistema nacional de informações em saúde reúne dados sobre doenças e atendimentos de todo o país, organizado pelo Ministério da Saúde com estados e municípios do SUS.",
+  "na_pratica": [
+   "O sistema de informações em saúde deve ter um módulo próprio para cadastrar pessoas com deficiência.",
+   "O cadastro reúne dados sobre atendimentos no SUS, condições de saúde e doenças associadas, com proteção do sigilo médico.",
+   "Os dados devem ser usados para criar indicadores, planejar serviços especializados e identificar necessidades de cada tipo de deficiência."
+  ],
+  "hoje": "A lei manda o Ministério da Saúde, com estados e municípios, organizar um sistema nacional de informações em saúde sobre doenças e prestação de serviços, sem cadastro específico de pessoas com deficiência.",
+  "segundo_o_autor": "Segundo a justificação, os sistemas de informação permitem planejar melhor as políticas de saúde. O autor afirma que cadastrar pessoas com deficiência ajuda a conhecer suas necessidades e a garantir acesso aos serviços em todos os níveis do SUS. Segundo ele, isso também melhora a distribuição de recursos e a integração dos serviços.",
+  "depende_de": "Entra em vigor na publicação; parte dos dados a coletar será definida em regulamento.",
+  "gerado_em": "2026-12-22T23:56:47Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

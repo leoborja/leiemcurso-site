@@ -1,0 +1,50 @@
+{
+ "id": 2646963,
+ "titulo": "Cria regras para municípios vizinhos pedirem ao estado a gestão de ônibus entre suas cidades",
+ "tldr": [
+  "Municípios próximos, em consórcio ou convênio, podem pedir ao estado para operar ônibus entre si quando o serviço falta ou é fraco. O estado tem 90 dias para responder e só pode negar por motivos listados.",
+  "Municípios do mesmo estado vizinhos ou com sedes a até 50 km, governos estaduais, empresas de ônibus municipais e intermunicipais e passageiros.",
+  "Tramita junto com o PL 4590/2026 e foi recebido pela Comissão de Viação e Transportes da Câmara em 04/12/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:22:35Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2646963",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3181750",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 12.587, de 2012",
+  "Lei nº 14.133, de 2021"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "dd6609fd63b837f3",
+ "hash_tramitacao": "75a3f02b0b6c371a",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O ônibus entre cidades de um mesmo estado é serviço do governo estadual. A Política Nacional de Mobilidade Urbana já permite que o estado passe esse serviço aos municípios, por consórcio ou convênio, sem dizer como pedir.",
+  "na_pratica": [
+   "Os municípios podem pedir a delegação quando houver menos de 4 viagens diárias em cada sentido nos dias úteis entre eles, ou nenhuma.",
+   "O estado deve decidir em 90 dias e só pode negar se o serviço já bastar, por desequilíbrio comprovado de contrato vigente que não possa ser compatibilizado ou por risco técnico atestado.",
+   "Linhas municipais já existentes podem ser prolongadas até a cidade vizinha, com integração de tarifa e bilhete comum.",
+   "A ANTT, agência federal de transportes terrestres, pode autorizar a empresa municipal a cruzar a divisa entre estados em cidades a até 50 km."
+  ],
+  "hoje": "A lei já permite que o estado delegue aos municípios o transporte entre cidades de caráter urbano, por consórcio ou convênio, mas não fixa prazo nem critérios para o pedido.",
+  "segundo_o_autor": "Segundo a justificação, moradores de cidades pequenas dependem da cidade vizinha para trabalhar, estudar e ter atendimento de saúde, mas faltam ônibus porque as empresas preferem linhas mais lucrativas, e o ônibus municipal para na divisa. O autor afirma que a lei já permite a delegação, mas ela quase não é usada por falta de procedimento e prazo. Segundo ele, o projeto aproveita frota existente e respeita a autonomia dos estados.",
+  "depende_de": "Entra em vigor na publicação; a autorização da ANTT entre estados segue regulamento.",
+  "gerado_em": "2026-12-23T00:22:35Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

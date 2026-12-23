@@ -1,0 +1,48 @@
+{
+ "id": 2302040,
+ "titulo": "Dá a caminhoneiros autônomos o crédito do ICMS sobre combustível fornecido por quem os subcontrata",
+ "tldr": [
+  "Quando a empresa que subcontrata o frete fornece o combustível, o crédito do ICMS desse combustível passa a ser do caminhoneiro, que pode usá-lo para pagar impostos estaduais ou pedir o valor em dinheiro.",
+  "Transportadores autônomos de cargas, empresas que os subcontratam e fornecem combustível, e governos estaduais e do Distrito Federal.",
+  "Aguarda parecer na Comissão de Viação e Transportes da Câmara, que designou nova relatoria em 26/11/2026. A decisão final cabe ao Plenário."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:30:09Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2302040",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2086490",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei Complementar nº 87, de 1996"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "23b0419af76b8bf5",
+ "hash_tramitacao": "e3f4e9a8bdde4071",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O ICMS é imposto estadual sobre circulação de mercadorias e alguns serviços, como transporte entre cidades. Quem paga o imposto numa etapa pode abater esse valor, chamado crédito, nas etapas seguintes.",
+  "na_pratica": [
+   "Caminhoneiros autônomos passam a ter o crédito do ICMS do combustível recebido, mesmo sem serem contribuintes do imposto.",
+   "O crédito acumulado a cada bimestre pode quitar impostos estaduais ou ser devolvido em dinheiro em até 30 dias do pedido.",
+   "Empresas que fornecem o combustível devem cancelar o crédito que usaram e informar ao fisco quem é o caminhoneiro (por exemplo, pelo CPF) e o valor dos créditos."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, os caminhoneiros recebem combustível das contratantes e têm o valor, com ICMS, descontado do frete. Como a maioria não é contribuinte do imposto, o ICMS vira custo e reduz o ganho. O autor afirma que o texto segue a regra do Código Tributário de favorecer quem de fato arcou com o imposto.",
+  "depende_de": "Entra em vigor na publicação, e estados e Distrito Federal devem regulamentar em 30 dias.",
+  "gerado_em": "2026-12-23T00:30:09Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "id": 2605096,
+ "titulo": "Torna crime criar imagens de abuso sexual infantil com inteligência artificial e cria rede de investigação",
+ "tldr": [
+  "Gerar ou divulgar imagens, vídeos ou áudios falsos de crianças em cenas sexuais passa a ser crime, mesmo que a criança não exista; cria um banco para bloquear arquivos de abuso já identificados.",
+  "Usuários e plataformas digitais, polícias, órgãos de perícia e condenados por crimes sexuais contra vulneráveis.",
+  "Está na Comissão de Ciência, Tecnologia e Inovação, aguardando novo relator: o anterior devolveu o projeto sem parecer em 24/11/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:19:21Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2605096",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3089054",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.069, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "d6b6ceac2313c23f",
+ "hash_tramitacao": "d810183934089d2a",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Estatuto da Criança e do Adolescente (ECA) é a lei que define direitos e crimes contra crianças e adolescentes. O texto inclui nele um novo crime ligado a conteúdo criado por inteligência artificial.",
+  "na_pratica": [
+   "Quem criar por inteligência artificial cenas sexuais simulando criança ou adolescente pode pegar de 4 a 8 anos de reclusão e multa.",
+   "Quem distribuir, vender ou guardar esse conteúdo recebe a mesma pena, aumentada de um terço se usar o rosto de criança real.",
+   "O Ministério da Justiça coordena rede que junta dados das polícias e da perícia sobre crimes sexuais contra crianças.",
+   "Um banco nacional usa a 'impressão digital' de arquivos para bloquear em plataformas imagens de abuso já classificadas."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, as polícias estaduais não trocam dados automaticamente e a lei atual foca em imagens de crianças reais. O autor afirma que a inteligência artificial já cria imagens realistas de crianças inexistentes e que punir esse conteúdo impede mercados que normalizam a pedofilia. Segundo ele, ligar dados de condenados a fronteiras e transportes reduz o risco de reincidência.",
+  "depende_de": "Entra em vigor na publicação; o texto não indica a fonte dos recursos para a rede e o banco de dados.",
+  "gerado_em": "2026-12-22T04:19:21Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

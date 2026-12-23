@@ -1,0 +1,49 @@
+{
+ "id": 2355631,
+ "titulo": "Limita o preço de passagens aéreas vendidas nos quinze dias antes do voo",
+ "tldr": [
+  "Nos voos nacionais regulares, a passagem vendida nos quinze dias antes da viagem não pode custar mais que o dobro da tarifa média cobrada pela empresa naquele voo nos seis meses anteriores.",
+  "Companhias aéreas de voos domésticos regulares, passageiros que compram passagem perto da data e a Agência Nacional de Aviação Civil.",
+  "Tramita junto com o PL 7449/2014, em regime de urgência, e será votado no Plenário da Câmara. O último andamento foi a publicação, em 24/05/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T16:01:56Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2355631",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2257368",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 11.182, de 2005"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "aed678c45b5dce16",
+ "hash_tramitacao": "07952f16d0f897d1",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Agência Nacional de Aviação Civil (Anac) é o órgão federal que regula o transporte aéreo. As companhias aéreas definem livremente o preço das passagens.",
+  "na_pratica": [
+   "As companhias aéreas devem limitar o preço das passagens vendidas nos quinze dias antes do voo ao dobro da tarifa média daquele voo nos seis meses anteriores.",
+   "A Anac pode liberar do limite os voos em que a maior parte das passagens é vendida nos trinta dias antes da partida.",
+   "Nos voos novos, o limite dos primeiros seis meses é calculado pela tarifa média do voo com horário mais próximo.",
+   "As companhias passam a ser obrigadas a informar à Anac os preços que cobram."
+  ],
+  "hoje": "Hoje as companhias aéreas definem livremente os preços, e a Anac pode, mas não é obrigada a, exigir que elas informem os valores cobrados.",
+  "segundo_o_autor": "Segundo a justificação, as passagens ficam cada vez mais caras perto da data do voo, e a mais cara pode custar dezenas de vezes a mais barata. O autor afirma que isso pesa sobre quem precisa viajar com urgência, por doença ou velório. Ele propõe manter a liberdade de preços, mas limitar a variação. O autor cita que, na linha Brasília-Fortaleza, menos de 7% das tarifas de 2022 ficariam acima do limite.",
+  "depende_de": "Entra em vigor sessenta dias depois de publicada.",
+  "gerado_em": "2026-12-22T16:01:56Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

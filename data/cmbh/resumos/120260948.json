@@ -1,0 +1,45 @@
+{
+ "id": 120260948,
+ "titulo": "Institui programa para avisar pacientes na véspera e liberar consultas desmarcadas nas UBS",
+ "tldr": [
+  "A rede municipal de saúde poderá enviar mensagem na véspera da consulta pedindo confirmação. Horários liberados pelo próprio paciente vão para quem está na fila; quem não responde mantém a consulta.",
+  "Pacientes com consultas marcadas nas Unidades Básicas de Saúde de Belo Horizonte e quem está na fila de espera.",
+  "Em 1º turno, aguarda parecer na Comissão de Orçamento e Finanças, que designou relatoria em 27/11/2026. Três comissões já aprovaram parecer."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T23:48:26Z",
+ "revisado": false,
+ "url_fonte": "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-proposicoes/projeto-de-lei/948/2026",
+ "url_inteiro_teor": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoVinculado?idDocumento=2c907f76a10b76cd01a116a9df450a53",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "80b046909ae20567",
+ "hash_tramitacao": "568cb1e010bd5287",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "As Unidades Básicas de Saúde (UBS) são os postos de saúde da rede municipal, ligados ao SUS. O texto trata das faltas a consultas marcadas sem aviso, chamadas de absenteísmo.",
+  "na_pratica": [
+   "Pacientes podem receber mensagem por aplicativo na véspera para confirmar ou desmarcar a consulta.",
+   "O horário só pode ser repassado a outro paciente se o titular ou seu responsável desistir expressamente.",
+   "Quem não tem celular, internet ou não responde não pode ter o atendimento restringido.",
+   "Os dados só podem ser usados para confirmar e remarcar consultas, e o paciente pode recusar as mensagens."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a proposta veio de alunos de um colégio de Belo Horizonte. Eles citam dados da Câmara que indicam a perda de cerca de uma a cada quatro consultas por falta. A solução seria campanhas de conscientização e um robô de WhatsApp que confirma a presença na véspera, para que a recepção repasse os horários. O autor afirma que é uma solução simples e de baixo custo.",
+  "depende_de": "O Poder Executivo pode regulamentar; as despesas saem do orçamento já existente, com reforço se preciso. Entra em vigor na publicação.",
+  "gerado_em": "2026-12-22T23:48:26Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

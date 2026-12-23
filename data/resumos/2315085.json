@@ -1,0 +1,50 @@
+{
+ "id": 2315085,
+ "titulo": "Cria programa para faculdades privadas renegociarem dívidas de tributos federais após a pandemia",
+ "tldr": [
+  "Mantenedoras de faculdades em crise podem suspender por 12 meses o pagamento de dívidas com a União vencidas até 31/12/2021 e depois pagá-las em até 180 parcelas, com corte de 40% nas multas.",
+  "Entidades mantenedoras de instituições privadas de ensino superior, com ou sem fins lucrativos, seus alunos, o Ministério da Educação e a Procuradoria-Geral da Fazenda Nacional.",
+  "Aguarda parecer na Comissão de Educação da Câmara, que designou relatora em 09/04/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T01:24:04Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2315085",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2137932",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 11.096, de 2005",
+  "Lei nº 9.394, de 1996"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "2f01f31b8facc8b7",
+ "hash_tramitacao": "4b22f765a83d6924",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Proies II, criado pelo texto, é um programa para entidades que mantêm faculdades privadas renegociarem dívidas de tributos federais com a União. A dívida é cobrada pela Procuradoria-Geral da Fazenda Nacional, e as regras de entrada são definidas pelo Poder Executivo.",
+  "na_pratica": [
+   "Mantenedoras de faculdades em grave crise financeira podem ficar 12 meses sem pagar tributos federais vencidos até 31/12/2021, com redução de 40% nas multas.",
+   "Depois desse prazo, a dívida deve ser paga em até 180 parcelas mensais, corrigidas pela taxa Selic mais 2% ao ano.",
+   "Para entrar, a mantenedora deve apresentar plano de recuperação, balanços auditados, indicadores de qualidade do ensino e a lista de bens dela e de seus dirigentes.",
+   "Quem aderir precisa de autorização prévia para abrir, mudar ou fechar cursos e alterar vagas, e perde o benefício se deixar de pagar tributos em dia ou piorar a qualidade."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, as medidas de isolamento na pandemia levaram a cancelamento de matrículas e redução de mensalidades, e várias instituições de ensino entraram em recuperação judicial ou fecharam. O autor afirma que o programa, inspirado em outro de 2012, permite que essas entidades renegociem dívidas com a União e continuem funcionando. Ele diz que o custo é compensado com recursos hoje destinados ao Fundo da Marinha Mercante, e cita o valor de R$ 1,0 bilhão por ano.",
+  "depende_de": "Entra em vigor em 1º de janeiro de 2023; depende de ato do Poder Executivo com as regras de ingresso e usa parte de uma taxa sobre frete marítimo para custear o programa.",
+  "gerado_em": "2026-12-23T01:24:04Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

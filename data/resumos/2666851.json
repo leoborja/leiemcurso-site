@@ -1,0 +1,51 @@
+{
+ "id": 2666851,
+ "titulo": "Acaba com o recolhimento automático do IBS e da CBS no momento do pagamento das compras",
+ "tldr": [
+  "Deixa de existir o split payment, em que a parte do imposto é separada automaticamente quando o pagamento é processado. O imposto continua devido e pode ser pago pela empresa ou pelo comprador.",
+  "Empresas que pagam IBS e CBS, plataformas digitais de venda, instituições de pagamento e o fisco federal, estadual e municipal.",
+  "Apresentado em 16/12/2026, aguarda despacho da Mesa Diretora da Câmara; será votado pelo Plenário."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T05:01:37Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2666851",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3218445",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei Complementar nº 214, de 2025",
+  "Lei Complementar nº 227, de 2026",
+  "Lei Complementar nº 123, de 2006"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "2ee6d8c6e1596f90",
+ "hash_tramitacao": "cd1484072a8d5492",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O IBS (de estados e municípios) e a CBS (da União) são os novos tributos sobre consumo da reforma tributária. O split payment separa o valor desses tributos no momento em que o pagamento da compra é liquidado e o envia ao fisco.",
+  "na_pratica": [
+   "Empresas deixam de ter o imposto descontado automaticamente no pagamento das vendas e passam a recolhê-lo pela apuração periódica.",
+   "Empresas compradoras do regime regular podem pagar elas mesmas o IBS e a CBS da compra.",
+   "O crédito do imposto nas compras fica liberado sem exigir pagamento prévio até que exista o recolhimento pelo comprador.",
+   "Valores já separados antes da nova lei seguem as regras da época, inclusive para devolução."
+  ],
+  "hoje": "Hoje a lei inclui o recolhimento no pagamento da transação entre as formas de quitar IBS e CBS e torna plataformas digitais responsáveis pelo imposto em certos casos.",
+  "segundo_o_autor": "Segundo a justificação, a separação automática do imposto antecipa a saída de dinheiro das empresas e reduz o caixa para pagar fornecedores e salários. O autor cita alertas de entidades e especialistas de que pequenos negócios e firmas com pouco acesso a crédito sofrem mais. Segundo ele, o texto mantém a obrigação de pagar e a fiscalização, preservando o pagamento pelo comprador.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T05:01:37Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

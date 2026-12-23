@@ -1,0 +1,45 @@
+{
+ "id": 2192913,
+ "titulo": "Fixa prazo de 120 dias para o governo analisar regras de fabricação na Zona Franca de Manaus",
+ "tldr": [
+  "Se o governo não decidir em 120 dias sobre o processo produtivo básico de um produto, a empresa pode pedir à Suframa, que deve fixá-lo em até 60 dias.",
+  "Empresas que fabricam na Zona Franca de Manaus, a Suframa e os ministérios que analisam os pedidos.",
+  "Virou a Lei 14.697, sancionada em 11/10/2023 e publicada em 16/10/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T00:23:45Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2192913",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1714142",
+ "inteiro_teor": "completo",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/L14697.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "675cd376ff9d2c9a",
+ "hash_tramitacao": "f24e6d66ddd53794",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O processo produtivo básico (PPB) é a lista mínima de etapas de fabricação que uma empresa precisa cumprir para ter os benefícios fiscais da Zona Franca de Manaus. A Suframa é a autarquia federal que administra a Zona Franca.",
+  "na_pratica": [
+   "Ministérios da Indústria e da Ciência, com a Suframa, têm 120 dias, contados do protocolo no grupo técnico interministerial, para fixar o PPB.",
+   "A empresa que não tiver resposta em 120 dias pode pedir a definição ao Conselho de Administração da Suframa, que tem até 60 dias para decidir."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a lei já dava 120 dias para análise do PPB, mas não dizia o que acontecia se o prazo fosse descumprido. O autor afirma que a demora deixa as fábricas da Zona Franca defasadas frente às concorrentes. Ele cita que a aprovação de um PPB chega a levar mais de 2 anos.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-15T00:23:45Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

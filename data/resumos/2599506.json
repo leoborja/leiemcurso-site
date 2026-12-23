@@ -1,0 +1,49 @@
+{
+ "id": 2599506,
+ "titulo": "Exclui a pensão alimentícia do Imposto de Renda de quem recebe",
+ "tldr": [
+  "Quem recebe pensão alimentícia deixa de pagar Imposto de Renda sobre ela e de recolher o imposto mensal (carnê-leão). O valor só é informado na declaração anual, sem entrar no cálculo.",
+  "Quem recebe pensão alimentícia, qualquer que seja a origem, e a Receita Federal.",
+  "Tramita junto com o PL 1630/2022 e foi recebido pela Comissão de Previdência, Assistência Social, Infância, Adolescência e Família em 16/03/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T06:16:41Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2599506",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3072422",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 7.713, de 1988",
+  "Lei nº 9.250, de 1995"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "0ee076588ca7269a",
+ "hash_tramitacao": "d2cf3742c2f10a11",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Pensão alimentícia é o valor que uma pessoa paga para o sustento de outra, como um filho ou ex-cônjuge. Carnê-leão é o pagamento mensal do Imposto de Renda feito pelo próprio contribuinte sobre certos rendimentos.",
+  "na_pratica": [
+   "A pensão fica fora do Imposto de Renda qualquer que seja a origem, incluindo decisão judicial, escritura pública ou acordo homologado.",
+   "Quem recebe pensão não precisa mais recolher o carnê-leão sobre esse valor.",
+   "Na declaração anual, a pensão aparece só como informação, conforme regra da Receita Federal."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o Supremo Tribunal Federal já decidiu que cobrar Imposto de Renda sobre pensão alimentícia é inconstitucional, mas as leis ainda não foram ajustadas. O autor afirma que mudar o texto legal dá segurança e evita dúvidas na declaração e no carnê-leão. Ele diz que a medida não cria despesa nem renúncia incompatível com a Constituição, pois só segue o STF.",
+  "depende_de": "A Receita Federal regulamenta em 60 dias. Vale na publicação, mas só para rendimentos a partir de 1º de janeiro do ano seguinte.",
+  "gerado_em": "2026-12-22T06:16:41Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "id": 2351571,
+ "titulo": "Cria programa que permite abater do Imposto de Renda doações para tratamentos de saúde inovadores",
+ "tldr": [
+  "Pessoas e empresas tributadas pelo lucro real podem descontar do Imposto de Renda doações e patrocínios a tratamentos e pesquisas em saúde não oferecidos pelo SUS, até 2% do imposto devido.",
+  "Contribuintes pessoa física, empresas no lucro real, pacientes e entidades que oferecem tratamentos experimentais.",
+  "Tramita junto (apensado) com outro projeto na Comissão de Ciência, Tecnologia e Inovação da Câmara. Último andamento em 09/04/2024, com designação de relatora para o projeto principal."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:23:14Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2351571",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2244429",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.249, de 1995",
+  "Lei nº 12.715, de 2012"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "beca94fde050686c",
+ "hash_tramitacao": "9a24995d22c8181b",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O programa seria bancado por doações de pessoas e empresas descontadas do Imposto de Renda, no modelo do Pronon, programa federal de apoio ao combate ao câncer. Os tratamentos apoiados precisam de aprovação prévia do Ministério da Saúde.",
+  "na_pratica": [
+   "Pessoas físicas podem deduzir na declaração anual do Imposto de Renda doações e patrocínios ao programa, limitados a 2% do imposto devido.",
+   "Empresas tributadas pelo lucro real podem deduzir até 2% do imposto devido em cada período, sem lançar o valor como despesa.",
+   "As doações podem ser em dinheiro, bens, cessão de imóveis ou equipamentos, manutenção, remédios ou material hospitalar.",
+   "Os tratamentos e pesquisas apoiados precisam de aprovação prévia do Ministério da Saúde."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, doenças como câncer e problemas do coração são as principais causas de morte, e novos tratamentos demoram a chegar ao SUS ou custam caro. O autor afirma que, nos moldes da Lei Rouanet, o incentivo fiscal leva a iniciativa privada a financiar esses tratamentos. Ele cita remédios contra o melanoma incorporados em agosto de 2020 que ainda não estavam disponíveis dois anos depois.",
+  "depende_de": "Os tratamentos dependem de aprovação do Ministério da Saúde e de condições fixadas pelo Poder Executivo; vale na publicação, com deduções a partir do ano-calendário de 2023.",
+  "gerado_em": "2026-12-22T15:23:13Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,51 @@
+{
+ "id": 2600611,
+ "titulo": "Prioriza o pagamento às vítimas com bens tomados de condenados antes de o dinheiro ir ao Estado",
+ "tldr": [
+  "Dinheiro e bens tomados de condenados passam a pagar primeiro a indenização da vítima fixada na sentença. Bens só vão em definitivo a órgãos públicos depois disso, salvo se o juiz justificar que não prejudica o ressarcimento.",
+  "Vítimas de crimes, terceiros de boa-fé, juízes e fundos e órgãos públicos que recebem bens do crime.",
+  "Aguarda parecer na Comissão de Segurança Pública e Combate ao Crime Organizado da Câmara; o prazo de emendas terminou em 25/03/2026 sem emendas."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T05:47:14Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2600611",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3078116",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Decreto-Lei nº 3.689, de 1941",
+  "Lei nº 9.613, de 1998",
+  "Lei nº 11.343, de 2006"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "e6cde2e30ac8600b",
+ "hash_tramitacao": "de39bd0e4e433d0c",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Após a condenação, a Justiça pode tirar do condenado bens ligados ao crime e vendê-los em leilão. Esse dinheiro hoje vai, em regra, ao Fundo Penitenciário Nacional ou ao fundo antidrogas.",
+  "na_pratica": [
+   "O dinheiro do leilão de bens do condenado deve pagar de imediato e por inteiro a indenização fixada para a vítima.",
+   "Bens só passam em definitivo a órgãos públicos depois de reparada a vítima ou se o juiz justificar que isso não a prejudica.",
+   "Em casos de lavagem de dinheiro, o juiz criminal deve avisar o juiz cível, se houver execução em andamento, para reservar o valor da indenização.",
+   "Valores de casos de drogas só vão ao Fundo Nacional Antidrogas depois de paga a indenização à vítima."
+  ],
+  "hoje": "A lei manda recolher ao Estado o que não couber à vítima ou a terceiro de boa-fé, ressalvando seus direitos, mas não fixa que ela seja paga primeiro.",
+  "segundo_o_autor": "Segundo a justificação, bens tomados do crime muitas vezes vão automaticamente a fundos públicos, e a vítima precisa abrir outra ação na Justiça cível. O autor afirma que o texto garante que o dinheiro já sob guarda do Estado repare primeiro a vítima. Segundo ele, o confisco em favor do Estado deve vir só depois.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-22T05:47:14Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

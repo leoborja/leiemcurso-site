@@ -1,0 +1,47 @@
+{
+ "id": 2254055,
+ "titulo": "Proíbe suspender o CPF de quem teve o título de eleitor cancelado por faltar a três eleições",
+ "tldr": [
+  "O cancelamento do título por não votar em 3 eleições seguidas deixa de poder causar irregularidade ou suspensão do CPF.",
+  "Eleitores com título cancelado por ausência às eleições e a Receita Federal, que administra o CPF.",
+  "Aguarda novo relator na Comissão de Constituição e Justiça da Câmara desde 19/03/2025. Havia parecer pela aprovação na forma do texto da Comissão de Finanças e Tributação."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T01:25:00Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2254055",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1899145",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 4.737, de 1965"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "9efde448cd421c3b",
+ "hash_tramitacao": "eddae215e5bf30ae",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O CPF é o cadastro de pessoas físicas da Receita Federal, usado em contas bancárias, empréstimos e benefícios. O título de eleitor é emitido pela Justiça Eleitoral.",
+  "na_pratica": [
+   "Quem deixar de votar em 3 eleições seguidas continua perdendo o título, mas o CPF não pode ficar irregular ou suspenso por esse motivo.",
+   "A regra vale só para esse motivo de cancelamento; as demais causas previstas no Código Eleitoral não são afetadas."
+  ],
+  "hoje": "O Código Eleitoral manda cancelar o título de quem deixa de votar em 3 eleições consecutivas, e não trata do efeito sobre o CPF.",
+  "segundo_o_autor": "Segundo a justificação, o cancelamento do título é usado para suspender o CPF, o que impede abrir conta, pedir empréstimo, tirar passaporte ou receber aposentadoria. O autor afirma que a pandemia expôs o problema, pois parte das pessoas não conseguia pedir o auxílio emergencial. Ele cita que a Receita regularizou 13,6 milhões de CPF para dar acesso ao auxílio.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-23T01:25:00Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

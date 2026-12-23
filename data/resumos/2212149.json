@@ -1,0 +1,49 @@
+{
+ "id": 2212149,
+ "titulo": "Define regras para distribuir à população remédios recebidos em doação",
+ "tldr": [
+  "Programas de doação de remédios passam a ter farmacêutico responsável, triagem obrigatória, descarte dos impróprios e controle de estoque com registro de quem recebe.",
+  "União, estados, municípios, entidades e instituições que recebem e distribuem remédios doados, farmacêuticos e quem recebe os remédios.",
+  "Está na Comissão de Saúde da Câmara, sem relator desde 12/03/2026, quando o último relator deixou a comissão. Outros dois projetos tramitam junto com ele."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T01:03:25Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2212149",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1778761",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.080, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "88563ad9b9aaa9ed",
+ "hash_tramitacao": "34bd7cfe99c68e1b",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Remédios comprados e não usados podem ser doados a programas que os repassam de graça à população. O texto diz que esses programas são do poder público e podem ser feitos com entidades, igrejas, universidades e escolas técnicas.",
+  "na_pratica": [
+   "Os programas podem receber remédios de pessoas, empresas e profissionais de saúde e devem entregá-los de graça.",
+   "Um farmacêutico deve avaliar cada remédio doado; remédio vencido, sem validade, manipulado, violado ou sensível ao calor vai para o descarte.",
+   "Os remédios devem ser entregues com bula impressa, que pode ser reimpressa por farmacêutico se estiver faltando.",
+   "Os programas devem controlar o estoque e registrar lote, validade e dados de quem recebe cada remédio."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, muitas casas guardam remédios sem uso e o descarte costuma ser no esgoto, o que contamina solo e água. O autor afirma que já há programas municipais de doação, mas não existe lei nacional sobre o tema. Segundo ele, regras de triagem, guarda e descarte reduzem riscos como remédios adulterados ou mal conservados. O autor estima que cerca de 24 bilhões de doses não são usadas por ano no país.",
+  "depende_de": "Entra em vigor noventa dias depois de publicada.",
+  "gerado_em": "2026-12-23T01:03:25Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

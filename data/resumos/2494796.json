@@ -1,0 +1,49 @@
+{
+ "id": 2494796,
+ "titulo": "Permite importar sem ordem judicial remédios sem registro no Brasil para doenças raras ou de alto risco",
+ "tldr": [
+  "Pacientes podem importar remédio não registrado no Brasil, se não houver alternativa no país, se o produto tiver registro no exterior e houver prescrição médica. Quem não puder pagar tem a importação feita pelo governo federal.",
+  "Pacientes com doenças raras ou com alto risco de morte, médicos, entidades sem fins lucrativos, o governo federal e a Anvisa.",
+  "Aguarda a escolha de relator na Comissão de Saúde da Câmara, onde chegou em 28/05/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T06:49:44Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2494796",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2881168",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 6.360, de 1976"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "66b73c7609b511f9",
+ "hash_tramitacao": "f3d0ccebfa8825e3",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Anvisa é a agência federal que registra medicamentos; pela lei de vigilância sanitária, só empresas autorizadas pelo Ministério da Saúde podem importar remédios.",
+  "na_pratica": [
+   "Pacientes passam a poder importar remédio sem registro na Anvisa, sem ordem judicial, se não houver tratamento registrado no país ou se os existentes falharem.",
+   "O remédio deve ter registro em agência estrangeira reconhecida pela Anvisa e prescrição médica explicando riscos e benefícios.",
+   "O governo federal faz a importação quando o paciente comprovar que não pode pagar; também podem importar o próprio paciente ou entidade sem fins lucrativos.",
+   "O médico responde pela indicação e o paciente pelo aceite; a importação não equivale a registro nem permite venda no país."
+  ],
+  "hoje": "Pela lei em vigor, só empresas autorizadas pelo Ministério da Saúde e licenciadas pela vigilância sanitária local podem importar medicamentos.",
+  "segundo_o_autor": "Segundo a justificação, o registro na Anvisa pode ser demorado e impede pacientes com doenças raras de usar remédios já aprovados no exterior. O autor afirma que a importação individual, com prescrição e regras da Anvisa, garante acesso sem liberar a venda. Ele cita agências como a dos Estados Unidos e a da União Europeia como referência.",
+  "depende_de": "Entra em vigor na publicação; a Anvisa pode criar regras extras, e o texto não indica a fonte dos recursos para as compras do governo federal.",
+  "gerado_em": "2026-12-22T06:49:43Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

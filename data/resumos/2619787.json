@@ -1,0 +1,51 @@
+{
+ "id": 2619787,
+ "titulo": "Condiciona verbas federais de segurança à integração dos estados ao sistema nacional de dados policiais",
+ "tldr": [
+  "Estados que não enviarem dados ao sistema nacional de informações de segurança perdem acesso a novos repasses. Todo boletim de ocorrência passa a ter campos mínimos, inclusive se a vítima tem deficiência.",
+  "Estados, Distrito Federal, polícias, delegacias da mulher e mulheres com deficiência vítimas de crimes.",
+  "Aprovado na Comissão de Defesa dos Direitos das Pessoas com Deficiência em 17/11/2026; aguarda parecer na Comissão de Defesa dos Direitos da Mulher desde 18/11/2026; prazo de emendas encerrado em 10/12/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:22:35Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2619787",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3120334",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 12.681, de 2012",
+  "Lei nº 13.146",
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "b060ff630b9af251",
+ "hash_tramitacao": "8592ccbb75927cc7",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Sinesp é o sistema federal, criado em 2012, que reúne dados de segurança pública de todo o país. O boletim de ocorrência é o registro feito na polícia.",
+  "na_pratica": [
+   "Estados e o Distrito Federal têm 12 meses para se integrar ao Sinesp e enviar dados ao menos mensalmente, sob pena de perder novos convênios federais após 90 dias de aviso.",
+   "As polícias devem usar um padrão mínimo de boletim, com sexo, raça, idade e deficiência da vítima, informada por ela mesma.",
+   "O policial não pode recusar o registro nem contestar a deficiência declarada pela vítima.",
+   "Delegacias da mulher devem ter acessibilidade, e o governo federal publica dados trimestrais anonimizados."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, os dados de segurança pública são fragmentados porque os estados aderem ao Sinesp de forma desigual. O autor afirma que isso impede estatísticas nacionais comparáveis e deixa invisíveis as mulheres com deficiência vítimas de crimes. Ele compara a condição para receber verbas com o modelo usado no Fundeb e no SUS.",
+  "depende_de": "O Poder Executivo federal deve definir o padrão do boletim em 90 dias; os estados têm 12 meses para aderir, prorrogáveis por mais 12 meses para quem não tem sistema eletrônico.",
+  "gerado_em": "2026-12-23T00:22:35Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "id": 2365139,
+ "titulo": "Muda o Estatuto da Microempresa e cria o Simples Trabalhista para pequenos negócios",
+ "tldr": [
+  "Altera regras do Simples Nacional, de licença de funcionamento e de pagamentos trabalhistas de pequenas empresas. Cria guia única mensal para FGTS e contribuições ao INSS dessas empresas e dos MEIs.",
+  "Microempreendedores individuais, microempresas, empresas de pequeno porte, prefeituras, Receita Federal e o Sebrae.",
+  "Foi aprovado na Comissão de Indústria, Comércio e Serviços em 29/10/2024. Aguarda novo relator na Comissão de Previdência, Assistência Social e Família; em 15/04/2026 foi devolvido sem parecer."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T05:08:34Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2365139",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2278422",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei Complementar nº 123, de 2006",
+  "Decreto-Lei nº 5.452, de 1943"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "054fb59145e9fddd",
+ "hash_tramitacao": "fb7125375c99c3e1",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Simples Nacional é um regime que junta vários tributos de micro e pequenas empresas numa só guia, administrado por União, estados e municípios. O Estatuto da Microempresa reúne as regras desse tratamento diferenciado.",
+  "na_pratica": [
+   "Microempreendedores individuais e pequenas empresas de atividade de baixo risco ficam dispensados de alvará de funcionamento.",
+   "O eSocial deve gerar guia única, com vencimento no dia 20, juntando FGTS e contribuições ao INSS de micro e pequenas empresas.",
+   "Para MEIs, a guia única do dia 20 inclui também o pagamento mensal do MEI.",
+   "O Sebrae e uma secretaria do Ministério da Fazenda podem receber dados fiscais das pequenas empresas por convênio, sem poder repassá-los a terceiros."
+  ],
+  "hoje": "Hoje os municípios emitem alvará provisório que permite começar a funcionar logo após o registro, salvo em atividade de alto risco; a lei não traz a dispensa de alvará para MEIs.",
+  "segundo_o_autor": "Segundo a justificação, o texto reproduz sugestões do Fórum Permanente das Microempresas, que reúne o governo federal e entidades do setor. O autor diz que o objetivo é atualizar a lei e retirar travas ao crescimento dos pequenos negócios. Ele cita a ampliação do acesso ao Simples, mais espaço em compras públicas e permissão para alugar imóveis próprios dentro do regime.",
+  "depende_de": "Entra em vigor na publicação, mas algumas mudanças no cálculo do Simples só valem a partir do oitavo mês seguinte.",
+  "gerado_em": "2026-12-22T05:08:34Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

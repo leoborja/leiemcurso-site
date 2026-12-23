@@ -1,0 +1,44 @@
+{
+ "id": 2298063,
+ "titulo": "Cria desconto na conta de luz para quem reduzir o consumo e proíbe as bandeiras tarifárias",
+ "tldr": [
+  "Consumidores residenciais que reduzirem o consumo em pelo menos 5% em relação a agosto de 2021 ganham desconto proporcional na tarifa, de até 50%. Fica proibida a cobrança extra das bandeiras tarifárias.",
+  "Consumidores residenciais de energia elétrica e distribuidoras de energia.",
+  "Aguarda parecer na Comissão de Minas e Energia da Câmara, onde um relator foi designado em 08/08/2023. Outro projeto foi juntado a ele."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:49:54Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2298063",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2070890",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "5a7901f54c9dfb37",
+ "hash_tramitacao": "142fd1d584dbd0e9",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "As bandeiras tarifárias são cobranças extras na conta de luz que repassam ao consumidor, antes do reajuste anual, o custo da energia comprada pelas distribuidoras.",
+  "na_pratica": [
+   "Consumidores residenciais que gastarem ao menos 5% menos energia que em agosto de 2021 passam a ter desconto na tarifa.",
+   "O desconto cresce a cada ponto percentual de economia, limitado a 50%.",
+   "As distribuidoras ficam proibidas de cobrar antecipadamente do consumidor o custo da energia comprada, como nas bandeiras tarifárias."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a bandeira de escassez hídrica encareceu a conta mesmo para quem economiza. O autor afirma que as bandeiras funcionam mais como arrecadação para distribuidoras do que como incentivo à economia, e cita conclusão do TCU de que consumidores anteciparam R$ 21,6 bilhões. Para ele, um desconto proporcional à economia induz mais a redução do consumo.",
+  "depende_de": "O Poder Executivo deve regulamentar a lei em até 60 dias após a publicação.",
+  "gerado_em": "2026-12-22T15:49:54Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

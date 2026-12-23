@@ -1,0 +1,45 @@
+{
+ "id": 2602905,
+ "titulo": "Cria índice oficial que mede os resultados de presidentes, governadores e prefeitos em todos os mandatos",
+ "tldr": [
+  "Cada chefe do Executivo eleito passa a ter uma nota pública calculada pela evolução de indicadores de educação, saúde, segurança, saneamento e economia durante seus mandatos.",
+  "Presidente, governadores e prefeitos, órgãos públicos que produzem dados dessas áreas e o Tribunal Superior Eleitoral.",
+  "Aguarda escolha de relator na Comissão de Administração e Serviço Público da Câmara desde 19/03/2026. Depois vai à Comissão de Constituição e Justiça."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T06:05:36Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2602905",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3082991",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "6057621f62493755",
+ "hash_tramitacao": "d0615b7ecf519439",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O índice proposto somaria a trajetória do político em todos os cargos do Executivo que ocupou, usando dados oficiais de cada área, e seria centralizado pelo Tribunal Superior Eleitoral.",
+  "na_pratica": [
+   "Órgãos oficiais de cada área devem calcular sua parte do índice e enviar ao Tribunal Superior Eleitoral, que consolida e publica a nota de cada gestor.",
+   "O índice usa, por exemplo, provas como Saeb e Pisa, vacinação, mortalidade infantil, criminalidade, esgoto, desemprego e renda.",
+   "Calamidade, epidemias, eventos climáticos extremos e grave comoção interna podem excluir uma área do cálculo no período.",
+   "O índice deve ficar público, em linguagem clara, numa plataforma aberta e atualizada."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o sistema político tem servido mais à classe política que ao povo, e o eleitor escolhe sem clareza sobre as opções. O índice mostraria quem tem histórico de melhores entregas como gestor. O autor espera que isso oriente o voto e direcione os políticos ao que a população quer.",
+  "depende_de": "Entra em vigor 180 dias após a publicação; a forma de cálculo depende de regulamento, e o texto não indica a fonte dos recursos.",
+  "gerado_em": "2026-12-22T06:05:36Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

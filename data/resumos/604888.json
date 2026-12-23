@@ -1,0 +1,48 @@
+{
+ "id": 604888,
+ "titulo": "Permite assinaturas eletrônicas em projetos de lei de iniciativa popular",
+ "tldr": [
+  "Assinaturas eletrônicas de eleitores passam a contar para apresentar projeto de lei de iniciativa popular. Projetos sem o mínimo de assinaturas seguem como sugestões legislativas.",
+  "Eleitores que apoiam projetos de iniciativa popular e a Câmara dos Deputados, que os recebe.",
+  "Vindo do Senado, aguarda votação no Plenário da Câmara, com outros projetos apensados. Último andamento em 15/08/2023, com nova apensação."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:08:54Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=604888",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1214822",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.709, de 1998",
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "0b59c91738f4c3f9",
+ "hash_tramitacao": "ceb5726a31814cec",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A iniciativa popular permite que eleitores apresentem um projeto de lei à Câmara dos Deputados, desde que reúnam um número mínimo de assinaturas.",
+  "na_pratica": [
+   "Eleitores podem apoiar projetos de iniciativa popular com assinatura eletrônica, somada às assinaturas no papel.",
+   "Projetos que não alcançarem o número mínimo de assinaturas passam a tramitar como sugestões legislativas."
+  ],
+  "hoje": "O projeto de iniciativa popular precisa da assinatura de ao menos um por cento do eleitorado nacional, em pelo menos cinco estados, com não menos de três décimos por cento dos eleitores de cada um.",
+  "segundo_o_autor": "",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-23T00:08:54Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

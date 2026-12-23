@@ -1,0 +1,50 @@
+{
+ "id": 2426917,
+ "titulo": "Cria regras próprias para os novos impostos sobre consumo nas operações com imóveis",
+ "tldr": [
+  "Define como IBS e CBS incidem sobre construção, venda, aluguel, administração e corretagem de imóveis, lista operações livres desses tributos, como doação e herança, e cria opções de regime e créditos.",
+  "Construtoras, incorporadoras, loteadoras, imobiliárias, locadores e locatários, União, estados e municípios.",
+  "Aguarda despacho do presidente da Câmara dos Deputados. Em 15/05/2024 houve pedido para que tramite junto com o PLP 29/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T02:31:55Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2426917",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2407759",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Constituição Federal",
+  "Lei nº 8.245, de 1991"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "f5e84fe4875914b6",
+ "hash_tramitacao": "12a102ef65f9d6fa",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A reforma tributária de 2023 criou o IBS, imposto de estados e municípios, e a CBS, contribuição federal, que vão substituir tributos sobre consumo. A Constituição prevê lei complementar para regimes específicos, como o de imóveis.",
+  "na_pratica": [
+   "Empresas que constroem, vendem, alugam, administram ou intermedeiam imóveis passam a pagar IBS e CBS quando recebem o dinheiro da operação.",
+   "Doação, herança, usucapião, permuta, desapropriação e outras operações ficam livres de IBS e CBS.",
+   "O valor do terreno sem infraestrutura, taxas de condomínio e seguro contra incêndio ficam fora da base de cálculo.",
+   "Nos aluguéis, IBS e CBS são somados ao valor e repassados ao inquilino, com destaque no documento fiscal."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a reforma tributária exige regras específicas para as operações com imóveis. O autor afirma que o texto dá segurança jurídica e livra de tributo operações não comerciais, como usucapião e herança, para incentivar a regularização fundiária. Ele cita como referência países da União Europeia que usam regimes próprios para imóveis no imposto sobre valor agregado.",
+  "depende_de": "Entra em vigor na publicação; a Receita Federal e o Comitê Gestor do IBS devem regulamentar em até 120 dias.",
+  "gerado_em": "2026-12-15T02:31:55Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

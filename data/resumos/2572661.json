@@ -1,0 +1,49 @@
+{
+ "id": 2572661,
+ "titulo": "Proíbe vender dados pessoais sensíveis e limita a biometria em prédios e o acesso a processos",
+ "tldr": [
+  "Fica proibido divulgar ou vender dados sensíveis fora dos casos da lei. Exigir biometria para entrar em locais privados passa a ter condições, e o acesso a processos judiciais com esses dados fica restrito.",
+  "Empresas e sites que tratam dados pessoais, prédios e locais privados com controle por biometria, o Judiciário e a autoridade nacional de proteção de dados.",
+  "Aguarda a escolha de relator na Comissão de Constituição e Justiça e de Cidadania da Câmara, que a recebeu em 24/11/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T14:29:59Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2572661",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3023293",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.709, de 2018"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "6d3f27a7dcbf81d7",
+ "hash_tramitacao": "0d147b6ddbef9843",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A LGPD é a lei que regula o uso de dados pessoais por empresas e governos. Dados sensíveis são os que exigem proteção maior, como os de saúde, e só podem ser usados com consentimento ou em casos que a lei lista.",
+  "na_pratica": [
+   "Empresas e pessoas ficam proibidas de divulgar, compartilhar, ceder ou vender dados pessoais sensíveis fora dos casos permitidos pela lei.",
+   "Locais privados só podem exigir biometria na entrada se houver base legal e motivo de segurança, relatório de impacto sobre os dados e aviso claro ao titular.",
+   "Processos judiciais com dados sensíveis só podem ser acessados com pedido justificado, ordem judicial, autorização expressa em lei ou, em pesquisa, jornalismo ou interesse público relevante, com anonimização e sigilo.",
+   "A autoridade nacional de proteção de dados passa a coordenar com Ministério Público, Polícia Federal e Procons ações contra o comércio ilegal de dados."
+  ],
+  "hoje": "Dados sensíveis só podem ser usados com consentimento ou em casos listados na lei. A autoridade nacional pode proibir ou regular seu compartilhamento para lucro, e a lei já proíbe isso com dados de saúde, salvo exceções.",
+  "segundo_o_autor": "Segundo a justificação, sites vendem dados como CPF, endereço e informações de processos judiciais sem consentimento, o que alimenta fraudes e golpes. O autor afirma que exigir reconhecimento facial em prédios cria bancos de biometria privados sem fiscalização. Ele compara com a Alemanha e com a lei europeia, que controlam esses dados com mais rigor.",
+  "depende_de": "O Conselho Nacional de Justiça deve fazer normas sobre acesso e anonimização de dados nos processos; a lei entra em vigor na publicação.",
+  "gerado_em": "2026-12-22T14:29:59Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

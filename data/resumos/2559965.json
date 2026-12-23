@@ -1,0 +1,45 @@
+{
+ "id": 2559965,
+ "titulo": "Obriga chatbots de inteligência artificial a adotar medidas de proteção à saúde mental dos usuários",
+ "tldr": [
+  "Responsáveis por chatbots passam a ter de prevenir danos à saúde mental, avisar que o serviço não substitui psicólogo, emitir alertas em situações de risco e indicar o CVV e os CAPS do SUS.",
+  "Desenvolvedores e responsáveis por sistemas de inteligência artificial de conversa e os usuários desses sistemas.",
+  "Tramita apensado ao PL 4348/2025 na Comissão de Comunicação. O último andamento, uma designação de relatoria, é de 07/05/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:10:57Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2559965",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2998075",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "c0029aff46bf3be3",
+ "hash_tramitacao": "45d2c9655c23f7ec",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Chatbots de inteligência artificial generativa são programas que conversam com as pessoas por texto, voz ou imagem, simulando um diálogo humano.",
+  "na_pratica": [
+   "Empresas de chatbots devem manter sigilo das conversas, seguindo a Lei Geral de Proteção de Dados Pessoais.",
+   "Os sistemas devem alertar sobre risco de automutilação, suicídio ou crise emocional e indicar o CVV e os Centros de Atenção Psicossocial do SUS.",
+   "As empresas devem elaborar relatórios periódicos anônimos, conforme regulamento, sobre temas sensíveis nas conversas e as respostas dadas.",
+   "Quem descumprir sofre sanção administrativa do Sistema Nacional de Regulação e Governança de Inteligência Artificial, sem prejuízo de punições civis ou penais."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, cresce o uso de chatbots como apoio emocional, e há casos no exterior de psicose, suicídio e dependência emocional ligados a essas conversas. O autor cita que 1 em cada 10 brasileiros utiliza algum chatbot como conselheiro para questões pessoais e emocionais. Segundo ele, as regras alinham essas ferramentas à rede pública de atenção psicossocial e obrigam as empresas a mostrar seus limites.",
+  "depende_de": "Depende de regulamentação conjunta do órgão que coordena o sistema nacional de IA e do Ministério da Saúde, ouvido o Conselho Federal de Psicologia; vale na publicação.",
+  "gerado_em": "2026-12-22T04:10:57Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

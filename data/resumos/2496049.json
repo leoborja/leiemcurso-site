@@ -1,0 +1,50 @@
+{
+ "id": 2496049,
+ "titulo": "Cria programa que permite abater do Imposto de Renda doações para pagar faculdade de alunos de baixa renda",
+ "tldr": [
+  "Pessoas e empresas poderão abater do Imposto de Renda, por 5 anos, doações a faculdades privadas participantes. O dinheiro serve só para reduzir a mensalidade de alunos de baixa renda.",
+  "Estudantes de baixa renda em faculdades privadas, faculdades que aderirem, pessoas físicas e empresas tributadas pelo lucro real.",
+  "Aguarda parecer do relator na Comissão de Educação da Câmara. O prazo para emendas terminou em 02/10/2025 sem emendas."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T07:35:54Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2496049",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2883362",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.532, de 1997",
+  "Lei nº 9.249, de 1995"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "b19baed036b7a025",
+ "hash_tramitacao": "c4a68844f2115e37",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "",
+  "na_pratica": [
+   "Pessoas físicas podem abater as doações do Imposto de Renda até 6% do imposto devido, somando com outras deduções que já existem.",
+   "Empresas tributadas pelo lucro real podem abater até 1% do imposto devido em cada período, sem lançar a doação como despesa.",
+   "Só podem ser beneficiados alunos inscritos no CadÚnico, com renda familiar de até um salário mínimo por pessoa e sem diploma de graduação.",
+   "As faculdades precisam aderir junto ao Ministério da Educação, registrar as doações e emitir comprovante ao doador."
+  ],
+  "hoje": "Hoje, outras deduções do Imposto de Renda da pessoa física, como as doações previstas em lei, já somadas não podem passar de 6% do imposto devido.",
+  "segundo_o_autor": "Segundo a justificação, as universidades públicas não comportam toda a demanda e as mensalidades privadas são altas para a maioria das famílias. O autor cita que mensalidades ultrapassam, em muitos casos, R$ 10.000,00. Ele afirma que os limites de dedução e o prazo de cinco anos equilibram o incentivo e as contas públicas e permitem avaliar o programa antes de renová-lo.",
+  "depende_de": "Depende de regulamentação do Poder Executivo; vale a partir do primeiro dia do ano seguinte à publicação, por 5 anos.",
+  "gerado_em": "2026-12-22T07:35:54Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

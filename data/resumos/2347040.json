@@ -1,0 +1,45 @@
+{
+ "id": 2347040,
+ "titulo": "Cria sistema federal de reconhecimento facial para buscar crianças e adolescentes desaparecidos",
+ "tldr": [
+  "O governo federal passa a ter de instalar e operar um sistema de reconhecimento facial para localizar crianças e adolescentes desaparecidos, com revisão humana de cada identificação.",
+  "Crianças e adolescentes desaparecidos e suas famílias, o Poder Executivo federal e órgãos de segurança pública dos estados e municípios.",
+  "Tramita junto com o PL 572/2021 e está na Comissão de Constituição e Justiça da Câmara, que o recebeu em 25/10/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:44:31Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2347040",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2232617",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "c04208458ef10261",
+ "hash_tramitacao": "6121907a63903f9e",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Reconhecimento facial é uma tecnologia que compara imagens de rostos com fotos guardadas em um banco de dados para identificar pessoas.",
+  "na_pratica": [
+   "O Poder Executivo deve instalar e operar o sistema de busca por reconhecimento facial.",
+   "Estados e municípios podem se integrar ao sistema por convênio e receber as informações, respondendo pelo uso que fizerem delas.",
+   "Todo alerta de identificação deve ser revisado por um agente público antes de qualquer ação.",
+   "Os dados são tratados como dados pessoais sensíveis, sob a LGPD, e guardados até a pessoa ser encontrada e, se menor, entregue à família."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, milhares de crianças e adolescentes desaparecem todo ano no Brasil, por causas como conflitos familiares, maus-tratos e exploração. O autor cita que cerca de 50 mil desaparecem por ano. Ele afirma que um sistema de reconhecimento facial ajudaria a polícia a localizá-los e que uma lei daria mais segurança jurídica a uma política já adotada por decreto federal, inspirada em lei do Rio Grande do Sul.",
+  "depende_de": "Entra em vigor na publicação; a integração com estados e municípios depende de convênio, e o texto não indica a fonte dos recursos.",
+  "gerado_em": "2026-12-22T15:44:31Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "id": 2607445,
+ "titulo": "Obriga grandes plataformas digitais a enviar denúncias de ameaças contra mulheres direto à polícia",
+ "tldr": [
+  "Redes sociais, jogos e fóruns com mais de 2 milhões de usuários mensais passam a ligar seus canais de denúncia às polícias, com alerta imediato em ameaças à vida de mulheres e envio periódico de casos de misoginia.",
+  "Plataformas digitais com mais de 2 milhões de usuários ativos mensais no Brasil, polícias civis e federal, Delegacias da Mulher e centrais de denúncia.",
+  "Aguarda parecer na Comissão de Segurança Pública e Combate ao Crime Organizado da Câmara; o prazo de emendas terminou em 23/04/2026 sem nenhuma apresentada."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:50:12Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2607445",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3093994",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 10.446",
+  "Lei nº 15.211, de 2025"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "c59a9f27f0d7f967",
+ "hash_tramitacao": "a522d7cf02cce63d",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O ECA Digital, lei de 2025, já obriga serviços digitais usados por crianças e adolescentes a ter canais de denúncia de violações. O projeto liga esses canais aos sistemas das polícias e das Delegacias da Mulher.",
+  "na_pratica": [
+   "Plataformas com mais de 2 milhões de usuários mensais passam a enviar, em tempo real, alerta automático à polícia quando houver denúncia de plano de crime contra mulheres.",
+   "Essas plataformas passam a repassar em lotes periódicos denúncias recorrentes de misoginia, com conteúdo, IP, localização aproximada e contexto.",
+   "Os provedores passam a guardar por no mínimo 180 dias, sem ordem judicial, os dados das contas alvo de alerta.",
+   "A plataforma que não fizer a integração responde civil e administrativamente, com multa proporcional ao faturamento bruto."
+  ],
+  "hoje": "Serviços digitais usados por crianças e adolescentes devem ter canal de denúncia e, quando for o caso, avisar as autoridades, conforme regulamento.",
+  "segundo_o_autor": "Segundo a justificação, crimes contra mulheres são planejados em fóruns e redes, mas as denúncias ficam presas dentro das empresas. O autor cita alta de 224,9% nas denúncias de misoginia digital no último ano. Segundo ele, a conexão automática faz os dados chegarem à polícia na hora, e o limite de 2 milhões de usuários alcança também fóruns e aplicativos de conversa. Ele compara com regras da Austrália e da União Europeia.",
+  "depende_de": "Entra em vigor 180 dias após a publicação; o Poder Executivo regulamenta as multas e os padrões técnicos da conexão.",
+  "gerado_em": "2026-12-22T04:50:12Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

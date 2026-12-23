@@ -1,0 +1,45 @@
+{
+ "id": 2607597,
+ "titulo": "Permite usar câmeras e reconhecimento facial das cidades para vigiar agressores com medida protetiva",
+ "tldr": [
+  "Juízes podem cadastrar ordens de afastamento em sistemas de câmeras e sensores urbanos, incluindo dados faciais do agressor. O sistema pode alertar a polícia quando ele se aproximar da vítima.",
+  "Mulheres com medida protetiva, agressores, juízes, polícias, guardas municipais e órgãos de segurança pública.",
+  "Aprovado na Comissão de Segurança Pública em 14/07/2026; aguarda parecer da relatora na Comissão de Defesa dos Direitos da Mulher, com prazo de emendas encerrado em 02/09/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T05:13:58Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2607597",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3094353",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "c5eb2fe8bb2c6fb8",
+ "hash_tramitacao": "aa9b4efc092227df",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Lei Maria da Penha permite que o juiz proíba o agressor de se aproximar ou falar com a vítima, por meio de medidas protetivas de urgência. Descumprir essas medidas é crime previsto na própria lei.",
+  "na_pratica": [
+   "O juiz pode definir uma área proibida ao agressor em torno da vítima ou de locais específicos e registrar a ordem no sistema de monitoramento.",
+   "O juiz pode autorizar o cadastro da biometria ou do rosto do agressor nos bancos de dados das câmeras urbanas.",
+   "Os sistemas podem enviar alertas automáticos à polícia quando identificarem possível descumprimento da medida.",
+   "Os dados coletados só podem ser usados para proteger a vítima, seguindo a Lei Geral de Proteção de Dados."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, muitas medidas protetivas falham porque o Estado não detecta a tempo quando o agressor as descumpre. O autor afirma que integrar as câmeras e sensores já usados pelas cidades ao Judiciário permite identificar aproximações mais rápido. Ele cita pesquisa do DataSenado segundo a qual aproximadamente 97% dos episódios de violência contra a mulher ocorrem em ambientes urbanos.",
+  "depende_de": "A integração entre órgãos depende de convênios; a União pode criar programas de apoio técnico e financeiro. Entra em vigor na publicação.",
+  "gerado_em": "2026-12-22T05:13:58Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

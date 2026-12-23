@@ -1,0 +1,49 @@
+{
+ "id": 2537281,
+ "titulo": "Obriga tribunais a publicar online e em tempo real a distribuição de processos",
+ "tldr": [
+  "Todos os tribunais, inclusive STF e STJ, passam a ter de mostrar online como os processos são sorteados entre juízes, abrir o código do sistema e fazer auditoria externa todo ano.",
+  "Todos os tribunais e juízes de primeira instância do país, o Conselho Nacional de Justiça e cidadãos que acompanham processos.",
+  "Está na Comissão de Constituição e Justiça e de Cidadania da Câmara, sem relator desde que o anterior deixou a comissão, em 20/07/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T05:54:08Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2537281",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2958600",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 12.527"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "359f6281584bd3c9",
+ "hash_tramitacao": "eefe9edb414fcb9f",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Quando um processo chega à Justiça, um sistema eletrônico de cada tribunal define qual juiz ou unidade vai cuidar dele. Esse é o sistema de distribuição de que o projeto trata.",
+  "na_pratica": [
+   "Os tribunais devem mostrar na internet, em tempo real, para quem cada processo foi distribuído, com dados ocultos nos casos sob segredo de justiça.",
+   "O código do sistema de distribuição deve ficar aberto para qualquer pessoa inspecionar, respeitada a segurança da informação.",
+   "Os tribunais devem publicar relatórios a cada três meses com a distribuição por juiz, guardados por cinco anos, e fazer auditoria externa anual.",
+   "A autoridade que descumprir responde pelas punições da Lei de Acesso à Informação, além de outras na esfera administrativa, civil e penal."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a falta de informação sobre como os sistemas distribuem os processos gera desconfiança e suspeitas de direcionamento a juízes. O autor afirma que abrir o código e permitir auditoria independente deixa a distribuição rastreável. Ele diz que a medida segue os princípios constitucionais de publicidade e impessoalidade.",
+  "depende_de": "Os tribunais têm até doze meses para adaptar os sistemas, e o Conselho Nacional de Justiça deve regulamentar os padrões técnicos e as auditorias.",
+  "gerado_em": "2026-12-22T05:54:08Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

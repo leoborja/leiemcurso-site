@@ -1,0 +1,48 @@
+{
+ "id": 376476,
+ "titulo": "Mantém em 2008 os índices de divisão do Fundo de Participação dos Municípios usados em 2007",
+ "tldr": [
+  "Os índices do fundo usados em 2007 são mantidos em 2008. A regra que recalcula pela população as parcelas dos municípios com índices congelados desde 1997 passa a valer a partir de 2009.",
+  "Municípios, inclusive capitais, que recebem repasses do Fundo de Participação dos Municípios.",
+  "Vindo do Senado, está pronto para votação no Plenário da Câmara, com outros projetos apensados. Último andamento em 01/08/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:08:54Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=376476",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=522345",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei Complementar nº 91, de 1997",
+  "Lei Complementar nº 106, de 2001"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "e19087e1195151d1",
+ "hash_tramitacao": "f4b734a0b7633949",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Fundo de Participação dos Municípios é dinheiro federal repartido entre as prefeituras. A parte de cada cidade é definida por um índice calculado com base no número de habitantes, segundo dados do IBGE.",
+  "na_pratica": [
+   "Os municípios mantêm, no ano do orçamento de 2008, os mesmos índices de participação no fundo usados em 2007.",
+   "Os municípios que tinham índices congelados desde 1997 só passam a ter o cálculo pela população a partir de 1º de janeiro de 2009."
+  ],
+  "hoje": "Os municípios que tinham índices de 1997 mantidos passaram, desde 1º de janeiro de 2008, a ter a parcela calculada pelo número de habitantes.",
+  "segundo_o_autor": "",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-23T00:08:54Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

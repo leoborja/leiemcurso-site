@@ -1,0 +1,51 @@
+{
+ "id": 2653946,
+ "titulo": "Cria imposto de renda de 15% sobre lucros e dividendos pagos a pessoas físicas",
+ "tldr": [
+  "Todo lucro ou dividendo pago a pessoa física passa a ter 15% de imposto retido na fonte, qualquer que seja o valor. A alíquota sobre remessas ao exterior também vai a 15%.",
+  "Sócios e acionistas que recebem lucros e dividendos e as empresas que os distribuem.",
+  "Apresentado em 13/11/2026. Os autores pediram a retirada do projeto em 19/11/2026; aguarda despacho do presidente da Câmara."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T01:36:57Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2653946",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3195958",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.249, de 1995",
+  "Lei nº 9.250, de 1995",
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "4b6c04a4bffb4e61",
+ "hash_tramitacao": "a44e7dc8120dbed7",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Lucros e dividendos são a parte do resultado de uma empresa repassada a sócios e acionistas. Pelo texto, a empresa pagadora retém o imposto e o repassa à Receita Federal.",
+  "na_pratica": [
+   "Pessoas físicas que recebem lucros ou dividendos pagam 15% de imposto, sem faixa de isenção e sem deduções.",
+   "O valor retido é descontado do imposto devido na declaração anual do contribuinte.",
+   "Empresas que distribuem lucros devem reter o imposto na hora do pagamento, recolhê-lo e informar a Receita Federal.",
+   "Fica proibido dividir pagamentos ou usar intermediários para reduzir ou evitar o imposto."
+  ],
+  "hoje": "Hoje lucros e dividendos não têm imposto na fonte nem entram no imposto do beneficiário no país, com as exceções da lei; remessas ao exterior pagam 10%.",
+  "segundo_o_autor": "Segundo a justificação, o país isenta lucros e dividendos desde 1996, enquanto assalariados pagam imposto sobre o salário. Os autores afirmam que a lei de 2025 passou a tributar sobretudo distribuições acima de R$ 50 mil mensais e criou a tributação mínima anual das altas rendas, mas trabalho e capital ainda têm tratamento diferente. Eles citam que o Brasil era, com Estônia e Letônia, um dos únicos países sem esse imposto.",
+  "depende_de": "Vale a partir de 1º de janeiro do ano seguinte à publicação; o Poder Executivo deve regulamentar em 90 dias.",
+  "gerado_em": "2026-12-15T01:36:56Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

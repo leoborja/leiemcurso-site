@@ -1,0 +1,48 @@
+{
+ "id": 2363139,
+ "titulo": "Muda as faixas de desconto da Tarifa Social de Energia Elétrica para famílias de baixa renda",
+ "tldr": [
+  "O desconto passa a ser de 65% até 100 kWh por mês, 40% entre 101 e 180 kWh e 10% entre 181 e 250 kWh. Acima de 250 kWh não há desconto.",
+  "Consumidores residenciais de baixa renda atendidos pela tarifa social e distribuidoras de energia.",
+  "Tramita junto com o PL 1178/2022 e está na Comissão de Finanças e Tributação da Câmara desde 03/07/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:49:54Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2363139",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2274571",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 12.212, de 2010"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "b2d60751dc1e7859",
+ "hash_tramitacao": "21d3a9d4dd12ee3b",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Tarifa Social de Energia Elétrica é um desconto na conta de luz para consumidores residenciais de baixa renda, aplicado pelas distribuidoras de energia.",
+  "na_pratica": [
+   "Famílias de baixa renda passam a ter 65% de desconto sobre o consumo de até 100 kWh por mês.",
+   "O consumo entre 101 e 180 kWh por mês ganha 40% de desconto, e entre 181 e 250 kWh, 10%.",
+   "O consumo acima de 250 kWh por mês continua sem desconto."
+  ],
+  "hoje": "Hoje o desconto é de 100% sobre o consumo de até 80 kWh por mês, e não há desconto sobre o que passar disso.",
+  "segundo_o_autor": "Segundo a justificação, o uso de aparelhos eletrônicos, aulas online e trabalho em casa aumentou o consumo de energia em todas as classes sociais. O autor afirma que os descontos não são atualizados desde 2010 e que o texto os ajusta a essa nova realidade.",
+  "depende_de": "Entra em vigor na data da publicação; o texto não indica a fonte dos recursos para os descontos.",
+  "gerado_em": "2026-12-22T15:49:54Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,51 @@
+{
+ "id": 2499275,
+ "titulo": "Muda as regras de cobrança de dívidas na Justiça do Trabalho e cria fundo para pagar trabalhadores",
+ "tldr": [
+  "Reorganiza a fase de cobrança dos processos trabalhistas, aumenta custas para o devedor que não paga e cria o Funget, fundo que paga ao trabalhador quando a cobrança contra o empregador fracassa.",
+  "Trabalhadores com créditos na Justiça do Trabalho, empregadores devedores e a própria Justiça do Trabalho.",
+  "Aguarda parecer na Comissão de Trabalho da Câmara; prazo de emendas encerrado em 08/04/2026 sem emendas."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T05:29:01Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2499275",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2889883",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 13.105, de 2015",
+  "Decreto-Lei nº 5.452, de 1943",
+  "Lei nº 8.078, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "686a7021f7cbc7f6",
+ "hash_tramitacao": "fb05e9a275e4074d",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Execução trabalhista é a fase do processo em que a Justiça cobra do empregador o valor que ele foi condenado a pagar ao trabalhador. As regras estão na CLT.",
+  "na_pratica": [
+   "O devedor que não pagar no prazo passa a pagar custas de 5% sobre o valor da dívida, com mínimo de R$ 200,00.",
+   "O processo trabalhista deixa de ser extinto por ficar parado durante a cobrança (a chamada prescrição intercorrente).",
+   "O juiz pode adotar as medidas necessárias, inclusive de pressão, para garantir o pagamento, e a Justiça pode cobrar dos sócios quando a empresa não paga.",
+   "O devedor que tiver a dívida paga pelo Funget fica 5 anos impedido de participar de licitações, exercer atividade empresarial e usar crédito da União."
+  ],
+  "hoje": "Hoje as custas da cobrança são pagas ao final, com valores fixos menores, como R$ 44,26 para embargos e agravos e teto de R$ 1.915,38 nos autos de arrematação.",
+  "segundo_o_autor": "Segundo a justificação, a cobrança trabalhista é lenta e pouco efetiva, e as regras da CLT estão defasadas em relação ao Código de Processo Civil. O autor afirma que o texto traz desse código ferramentas de cobrança e cria o fundo para pagar credores mesmo quando a cobrança falha. Ele cita que, em 2023, o índice de efetividade foi de 54,67%.",
+  "depende_de": "Entra em vigor na publicação; o trecho disponível do texto não mostra como o Funget é financiado.",
+  "gerado_em": "2026-12-22T05:29:01Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

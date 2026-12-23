@@ -1,0 +1,50 @@
+{
+ "id": 2612785,
+ "titulo": "Cria regras de governança para companhias abertas e bancos, com conselhos independentes e rodízio de auditoria",
+ "tldr": [
+  "Companhias abertas passam a ter conselho com maioria independente, comitês obrigatórios, aprovação prévia de negócios com pessoas ligadas à empresa, troca periódica de auditoria e punições para administradores.",
+  "Companhias abertas, instituições financeiras supervisionadas pelo Banco Central, seus administradores, auditores e denunciantes.",
+  "Aguarda relator na Comissão de Finanças e Tributação da Câmara. Em 04/08/2026 foi pedida sua tramitação conjunta com o PL 2581/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T05:44:18Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2612785",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3106852",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 6.404, de 1976",
+  "Lei nº 4.595, de 1964"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "65b3fad44d0077ab",
+ "hash_tramitacao": "844146170c970f17",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Companhias abertas são empresas com ações negociadas na bolsa, fiscalizadas pela Comissão de Valores Mobiliários (CVM). Os bancos são fiscalizados pelo Banco Central. A lei das sociedades por ações define como essas empresas são administradas.",
+  "na_pratica": [
+   "Companhias abertas passam a ter conselho de administração com pelo menos 5 membros, a maioria independente, sem vínculo de emprego, parentesco ou serviço com a empresa nos últimos 3 anos.",
+   "Companhias abertas ficam obrigadas a manter comitês de auditoria, de riscos e de indicações e remuneração, com pelo menos 3 membros cada.",
+   "Negócios com controladores ou administradores acima de um valor fixado pela CVM dependem de aprovação de comitê independente e de divulgação imediata ao mercado.",
+   "Companhias abertas devem contratar todo ano uma auditoria de controles internos feita por firma diferente da que audita o balanço."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, diferenças de informação e conflitos entre donos e gestores têm levado a fraudes e prejuízos a investidores, e o autor cita os casos Americanas e Banco Master. Ele afirma que conselheiros independentes, transparência e troca de auditoria em até 7 anos reduzem esses riscos. Também propõe que CVM e Banco Central possam multar e afastar administradores.",
+  "depende_de": "Entra em vigor 180 dias após publicada; CVM e Banco Central têm 120 dias para regulamentar, e a troca de auditoria tem transição de até 3 anos.",
+  "gerado_em": "2026-12-22T05:44:18Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "id": 2257488,
+ "titulo": "Cria regras para a atividade de operador logístico e para títulos emitidos por armazéns gerais",
+ "tldr": [
+  "Define o operador logístico, empresa que faz transporte, armazenagem e gestão de estoque, com regras de prazo de entrega, responsabilidade por danos e títulos de armazéns. Revoga o decreto de 1903 sobre armazéns gerais.",
+  "Operadores logísticos, empresas de armazéns gerais, armazenadores e quem contrata esses serviços.",
+  "Aprovado nas comissões da Câmara até 01/09/2026, mas houve recurso em 27/10/2026 para que o Plenário vote o texto. Aguarda a decisão sobre o recurso."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:15:42Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2257488",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1912444",
+ "inteiro_teor": "cortado",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "79c505834eb045f3",
+ "hash_tramitacao": "080c71650292fe29",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O operador logístico é a empresa que, para um cliente, transporta, guarda e controla o estoque de mercadorias. Armazéns gerais podem emitir títulos, como o warrant, que representam a mercadoria guardada e podem ser negociados.",
+  "na_pratica": [
+   "Operadores logísticos podem atuar sem licença ou registro prévio, salvo os exigidos por lei específica.",
+   "Contratos com transporte devem prever prazo de entrega; sem acordo sobre prazo e multa, o operador não responde por reclamação do cliente.",
+   "A mercadoria fica à disposição do interessado por 30 dias após a conferência; depois, o operador pode devolvê-la ou entregá-la à autoridade.",
+   "Comunicações, contratos e títulos podem ser feitos em meio digital, a critério de quem emite."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o operador logístico atua em todo o país sem tratamento legal organizado nem classificação econômica própria, o que gera insegurança jurídica. O texto cria um marco legal que reconhece a atividade. O autor cita que o setor tem cerca de 269 empresas, e afirma que a pandemia de COVID-19 mostrou a necessidade de manter a logística funcionando.",
+  "depende_de": "Entra em vigor na publicação; o Poder Executivo deve regulamentá-la em 180 dias.",
+  "gerado_em": "2026-12-23T00:15:42Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

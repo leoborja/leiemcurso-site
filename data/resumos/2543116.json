@@ -1,0 +1,48 @@
+{
+ "id": 2543116,
+ "titulo": "Muda o cálculo da renda familiar para cotas em universidades e escolas técnicas federais",
+ "tldr": [
+  "A renda usada para as cotas passa a ser a média de, no mínimo, três meses antes da inscrição. Renda variável pode ser comprovada por autodeclaração, e autônomos e rurais podem descontar gastos da atividade.",
+  "Candidatos às vagas para baixa renda em universidades e institutos técnicos federais, em especial filhos de autônomos, informais, profissionais liberais e trabalhadores rurais.",
+  "Aguarda parecer na Comissão de Educação da Câmara; o prazo para emendas terminou em 07/04/2026 sem nenhuma emenda."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T05:29:01Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2543116",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2971602",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 12.711, de 2012"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "9b296e46ad17e718",
+ "hash_tramitacao": "19dca5ca07241dd2",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Lei de Cotas reserva vagas em universidades e escolas técnicas federais para alunos de escola pública. Metade dessas vagas vai para famílias com renda de até 1 salário mínimo por pessoa.",
+  "na_pratica": [
+   "As instituições federais passam a calcular a renda pela média mensal bruta de, no mínimo, os três meses anteriores à inscrição.",
+   "Famílias com renda variável podem comprovar ganhos por autodeclaração, junto com comprovantes financeiros.",
+   "Trabalhadores rurais, autônomos e profissionais liberais podem descontar da renda bruta as despesas da atividade, se tiverem comprovantes."
+  ],
+  "hoje": "A lei reserva vagas para famílias com renda de até 1 salário mínimo por pessoa, mas não diz como essa renda é apurada.",
+  "segundo_o_autor": "Segundo a justificação, a renda de autônomos e informais varia de mês a mês, e passa pela conta deles dinheiro que não é salário, o que faz a renda parecer maior. A média de três meses e a autodeclaração com comprovantes reduziriam essa distorção. O autor afirma que essas famílias estão entre as que a política de cotas quer alcançar.",
+  "depende_de": "Entra em vigor na data da publicação; a forma de comprovar a renda variável e os gastos dedutíveis depende de regulamento.",
+  "gerado_em": "2026-12-22T05:29:01Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

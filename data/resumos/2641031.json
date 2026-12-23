@@ -1,0 +1,49 @@
+{
+ "id": 2641031,
+ "titulo": "Cria sistema para registrar e acompanhar todas as etapas da gestão do BPC",
+ "tldr": [
+  "Cada pedido de BPC passa a ter um código próprio que registra todas as etapas, do pedido ao fim do benefício, integrando os sistemas do governo.",
+  "Ministério do Desenvolvimento e Assistência Social, INSS, Dataprev e pessoas idosas e com deficiência que pedem ou recebem o BPC.",
+  "Recebido em 16/11/2026 pela Comissão de Previdência, Assistência Social, Infância, Adolescência e Família da Câmara, aguardando relator."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:38:00Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2641031",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3164799",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 8.742, de 1993"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "72092e09698306d7",
+ "hash_tramitacao": "bd5918d4d34542f2",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O BPC é o benefício de um salário-mínimo por mês pago à pessoa idosa ou com deficiência que comprova não ter como se manter nem ser mantida pela família. Faz parte da assistência social, que não exige contribuição.",
+  "na_pratica": [
+   "O Ministério do Desenvolvimento e Assistência Social deve manter o sistema com o INSS e a Dataprev, empresa de tecnologia da Previdência.",
+   "Cada benefício ganha um identificador próprio, que não substitui CPF nem NIS e serve só para controle e auditoria.",
+   "O sistema deve integrar dados do Cadastro Único, das avaliações sociais e de deficiência e dos pagamentos.",
+   "O governo fica proibido de usar o sistema para criar novas exigências para conceder ou manter o benefício."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, as informações do BPC ficam espalhadas em bases diferentes, o que dificulta acompanhar os processos e achar gargalos. O autor afirma que integrar os registros permite reconstruir a trajetória de cada pedido e melhorar a gestão. Ele diz que a medida vale só para o trabalho do Estado e não fiscaliza beneficiários.",
+  "depende_de": "Entra em vigor cento e oitenta dias após a publicação, depende de regulamentação e será paga com o orçamento dos órgãos, podendo usar sistemas já existentes.",
+  "gerado_em": "2026-12-23T00:38:00Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

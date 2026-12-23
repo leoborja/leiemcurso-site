@@ -1,0 +1,43 @@
+{
+ "id": 2454466,
+ "titulo": "Permite atualizar o valor de imóveis no imposto de renda pagando 4% e isenta a casa onde a pessoa mora",
+ "tldr": [
+  "A pessoa pode declarar o imóvel pelo valor de mercado e pagar 4% de imposto sobre a diferença em relação ao preço de compra. A atualização do imóvel de moradia principal fica isenta.",
+  "Pessoas físicas residentes no Brasil que têm imóveis e declaram imposto de renda.",
+  "Estava apensado a outro projeto e foi declarado prejudicado em 29/10/2025, quando o Plenário da Câmara aprovou um texto substituto."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T16:19:07Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2454466",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2468122",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "5ca0e973c3c7f02b",
+ "hash_tramitacao": "a3e7e1c911e95f47",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Na declaração anual do imposto de renda, o imóvel fica registrado pelo valor pago na compra. Ao vender, a pessoa paga imposto sobre o ganho, que é a diferença entre o valor de compra e o de venda.",
+  "na_pratica": [
+   "Proprietários podem atualizar o valor do imóvel na declaração anual e pagar 4% de imposto de renda sobre o aumento, em caráter definitivo.",
+   "Quem atualizar o valor do imóvel onde mora fica isento desse imposto."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a valorização dos imóveis acompanha em geral a inflação, e quem vende um imóvel depois de anos paga imposto sobre um ganho que é só correção do preço. O autor atribui a inflação aos gastos do governo. Para ele, o contribuinte acaba punido duas vezes.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T16:19:07Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

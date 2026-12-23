@@ -1,0 +1,49 @@
+{
+ "id": 2354216,
+ "titulo": "Cria transição de 10% ao ano para cidades que perdem verba do FPM após novo censo",
+ "tldr": [
+  "Municípios cuja fatia do FPM cair por causa de um novo censo mantêm a fatia anterior, que é reduzida aos poucos: 10% da diferença no primeiro ano, somando mais 10% a cada ano até chegar ao valor novo.",
+  "Municípios que perdem participação no Fundo de Participação dos Municípios após novo censo, e os demais que dividem o fundo.",
+  "Tramita junto com o PLP 160/2022, sujeito a votação no Plenário da Câmara. Último andamento em 15/06/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:59:19Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2354216",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2252521",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei Complementar nº 91, de 1997",
+  "Lei nº 5.172, de 1966"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "080b452319229f87",
+ "hash_tramitacao": "29852781ea94865e",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O FPM é um fundo que reparte entre as prefeituras parte do que a União arrecada com impostos. Cada cidade do interior recebe uma fatia (coeficiente) conforme o número de habitantes medido pelo IBGE.",
+  "na_pratica": [
+   "Municípios que teriam a fatia do FPM reduzida por um novo censo do IBGE mantêm a fatia do ano anterior.",
+   "O ganho dessa manutenção é cortado em 10% ao ano, de forma acumulada, e redistribuído às demais cidades até chegar à fatia calculada pelo censo.",
+   "Se sair um novo censo antes do fim da transição, ela é suspensa e começa outra com base nos dados novos."
+  ],
+  "hoje": "A lei mantém, desde 2019 e até a atualização por novo censo, as fatias de 2018 das cidades que perderiam verba por estimativa anual do IBGE.",
+  "segundo_o_autor": "Segundo a justificação, o uso de dados do Censo 2022 para recalcular o FPM reduziria de forma brusca a verba de vários municípios. A autora cita levantamento da Confederação Nacional de Municípios com prejuízo de R$ 3 bilhões para 702 municípios. Segundo ela, a redução de 10% por ano dá cerca de 10 anos para as prefeituras se planejarem sem cortar serviços.",
+  "depende_de": "Entra em vigor na data da publicação; a transição só começa após a divulgação de um censo do IBGE.",
+  "gerado_em": "2026-12-22T15:59:19Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

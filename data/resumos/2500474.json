@@ -1,0 +1,50 @@
+{
+ "id": 2500474,
+ "titulo": "Cria regras de consentimento, devolução e transparência para descontos em aposentadorias do INSS",
+ "tldr": [
+  "Descontos voluntários no benefício passam a exigir autorização detalhada, verificada por biometria, assinatura eletrônica qualificada ou dupla checagem e renovada em até 5 anos. Cria sistema público de consulta.",
+  "Aposentados e pensionistas do INSS, entidades com acordos de desconto com o INSS, o INSS e órgãos de controle.",
+  "Arquivada em 03/09/2025. Tramitava junto com outro projeto sobre descontos no INSS e ficou prejudicada quando o Plenário da Câmara aprovou um texto substituto desse projeto."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T16:27:58Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2500474",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2892035",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Decreto-Lei nº 2.848, de 1940",
+  "Lei nº 13.709, de 2018"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "ce954aacf19230a3",
+ "hash_tramitacao": "a6a348fb0af335b1",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Descontos voluntários são valores tirados do benefício do INSS para pagar entidades, com autorização do aposentado, diferentes dos obrigatórios como pensão alimentícia.",
+  "na_pratica": [
+   "O INSS deve avisar o beneficiário de cada novo pedido de desconto; se ele não responder no prazo de 10 a 30 dias, o desconto é recusado.",
+   "A entidade que descontar indevidamente devolve o valor corrigido em 60 dias; se não pagar, o INSS retém repasses e cobra a dívida.",
+   "A pena de estelionato aumenta de 1/3 a 1/2 se o crime for feito por desconto não autorizado no benefício.",
+   "Um sistema público mostra os descontos de cada pessoa e permite contestá-los, com resposta em até 15 dias úteis."
+  ],
+  "hoje": "O Código Penal pune o estelionato com 1 a 5 anos de reclusão e multa, com aumento de um terço se a vítima for entidade pública ou de assistência social.",
+  "segundo_o_autor": "Segundo a justificação, a operação \"Sem Desconto\" expôs descontos indevidos feitos por entidades com acordos com o INSS, sem checagem biométrica. O texto exigiria consentimento verificado, devolução corrigida e fiscalização por órgãos de controle. O autor cita que mais de 90 % dos aposentados entrevistados disseram não ter autorizado os descontos.",
+  "depende_de": "O Poder Executivo regulamenta em até 180 dias; o sistema usa a estrutura da Dataprev, e descontos atuais têm até 12 meses para se adequar.",
+  "gerado_em": "2026-12-22T16:27:58Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

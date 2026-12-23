@@ -1,0 +1,45 @@
+{
+ "id": 2561007,
+ "titulo": "Centraliza na Polícia Federal a emissão de certidões e folhas de antecedentes criminais",
+ "tldr": [
+  "Certidões e folhas de antecedentes criminais passam a sair só pelo sistema nacional de identificação criminal da Polícia Federal. Depois de 180 dias de transição, estados e outros órgãos não podem mais usar sistemas próprios.",
+  "Polícia Federal, secretarias estaduais de segurança, institutos de identificação, tribunais e quem precisa de certidão de antecedentes.",
+  "Aprovado na Comissão de Segurança Pública e Combate ao Crime Organizado em 02/06/2026. Aguarda relator na Comissão de Finanças e Tributação desde 08/06/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T07:14:15Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2561007",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3000487",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "4c39c0df07c5f37b",
+ "hash_tramitacao": "f582e9efb9eef415",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A certidão de antecedentes criminais é o documento que informa se a pessoa tem registros criminais. O SINIC é o sistema nacional de identificação criminal, administrado pela Polícia Federal.",
+  "na_pratica": [
+   "Secretarias de segurança, o Conselho Nacional de Justiça e os tribunais devem integrar seus dados ao sistema da Polícia Federal.",
+   "As certidões devem reunir inquéritos, processos em andamento e condenações definitivas.",
+   "O Fundo Nacional de Segurança Pública deve pagar uma ferramenta que ligue os sistemas das polícias e do Judiciário.",
+   "Só os institutos oficiais de identificação podem fazer a checagem biométrica das pessoas cadastradas."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, cada estado tem seu próprio sistema de antecedentes, o que gera dados conflitantes, duplicados e brechas para identidades falsas. Reunir tudo no sistema da Polícia Federal daria um padrão nacional, com biometria feita pelos institutos oficiais. O autor diz que juízes, promotores e policiais teriam acesso mais rápido a dados confiáveis.",
+  "depende_de": "O Poder Executivo deve regulamentar em 90 dias; os estados têm 180 dias para se adaptar; o dinheiro da ferramenta vem do Fundo Nacional de Segurança Pública.",
+  "gerado_em": "2026-12-22T07:14:15Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

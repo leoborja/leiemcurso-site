@@ -1,0 +1,49 @@
+{
+ "id": 2667976,
+ "titulo": "Define a meta de ao menos um ponto de medição da qualidade do ar em cada município",
+ "tldr": [
+  "A rede nacional de medição da poluição do ar deve se expandir aos poucos até cobrir todos os municípios, priorizar partículas finas como as da fumaça e divulgar dados abertos com a situação de cada estação.",
+  "Órgãos ambientais da União, estados e municípios, SUS, defesa civil e a população em geral.",
+  "Apresentado em 21/12/2026, aguarda envio às comissões pela Mesa da Câmara."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:50:20Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667976",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3220433",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 14.850, de 2024"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "f40f3256a28892bc",
+ "hash_tramitacao": "4aad908033156583",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Política Nacional de Qualidade do Ar, de 2024, prevê uma rede de monitoramento criada pelos órgãos ambientais e o MonitorAr, sistema federal que reúne e divulga dados das estações estaduais.",
+  "na_pratica": [
+   "Os órgãos ambientais devem ampliar a rede até ter ao menos um ponto de monitoramento em cada município, com prioridade para áreas sem cobertura, considerando também queimadas.",
+   "A medição deve priorizar o material particulado fino (MP2,5), partículas muito pequenas no ar.",
+   "Sensores de baixo custo podem ser usados, desde que identificados e sem valer automaticamente como medição oficial.",
+   "O MonitorAr deve mostrar, quando tecnicamente possível, mapas, medições passadas e dados abertos, além de indicar estação parada, para não confundir falta de registro com ar limpo."
+  ],
+  "hoje": "O monitoramento cabe aos órgãos ambientais, que devem criar uma rede nacional. O MonitorAr reúne dados das estações estaduais, e os estados divulgam os dados por um índice de qualidade do ar.",
+  "segundo_o_autor": "Segundo a justificação, a fumaça de incêndios, como na Amazônia, atinge municípios sem estrutura para medir a poluição. O autor afirma que a lei de 2024 criou a rede, mas é preciso evitar que a medição fique concentrada nas capitais. Segundo ele, admitir várias tecnologias permite ampliar a cobertura sem exigir estações caras em todo município.",
+  "depende_de": "A ampliação depende do orçamento e dos recursos de cada governo envolvido, de forma progressiva; a lei entra em vigor na publicação.",
+  "gerado_em": "2026-12-22T04:50:20Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

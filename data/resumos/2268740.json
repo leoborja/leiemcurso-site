@@ -1,0 +1,45 @@
+{
+ "id": 2268740,
+ "titulo": "Obriga escritura de imóvel a informar o valor e se o pagamento foi em dinheiro vivo",
+ "tldr": [
+  "Comprador e vendedor passam a declarar ao cartório o valor do negócio e se pagaram em espécie; se houver dinheiro vivo, o tabelião avisa a Unidade de Inteligência Financeira em 24 horas.",
+  "Compradores e vendedores de imóveis e tabeliães de cartórios de notas.",
+  "Recebeu parecer favorável do relator na Comissão de Constituição e Justiça em 20/12/2023, sem votação. Aguarda novo relator desde 06/03/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:29:32Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2268740",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1959767",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "eda24c246c1c13cf",
+ "hash_tramitacao": "c7dfdf17bc3ad939",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A escritura pública é o documento feito no cartório de notas que formaliza a compra e venda de um imóvel. A Unidade de Inteligência Financeira, antigo Coaf, recebe avisos de operações suspeitas.",
+  "na_pratica": [
+   "Comprador e vendedor de imóvel passam a declarar o valor do negócio e se o pagamento foi feito, no todo ou em parte, em dinheiro vivo.",
+   "O tabelião deve registrar essa declaração na escritura, junto com os comprovantes de impostos e certidões.",
+   "Comprador e vendedor respondem juntos pela veracidade da declaração.",
+   "Se a compra foi paga em espécie, o tabelião deve comunicar a Unidade de Inteligência Financeira em até 24 horas."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a compra de imóveis em dinheiro vivo é comum e indica que o dinheiro pode ter origem irregular, e a lei não exige informar a forma de pagamento. O autor afirma que registrar o valor e o uso de espécie ajuda no combate à corrupção, sem custo para cartórios ou para as partes. Ele cita como exemplo um relatório do Ministério Público do Rio sobre compra de apartamentos com depósitos em dinheiro.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-22T15:29:32Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

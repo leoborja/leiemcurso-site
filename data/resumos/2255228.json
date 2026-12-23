@@ -1,0 +1,51 @@
+{
+ "id": 2255228,
+ "titulo": "Cria um título negociável lastreado em mensalidades escolares e dá socorro a escolas na pandemia",
+ "tldr": [
+  "Cria o Certificado de Recebíveis Educacionais, título vendido no mercado com base nas mensalidades a receber das escolas. Prevê isenção de impostos, adia mensalidades por 3 meses e autoriza o BNDES a antecipar recebíveis de faculdades privadas.",
+  "Instituições de ensino públicas e privadas, estudantes e responsáveis, empresas securitizadoras, investidores e o BNDES.",
+  "Aprovado no Senado, aguarda parecer na Comissão de Educação da Câmara. A última relatora foi designada em 09/04/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:08:54Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2255228",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1904164",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.514, de 1997",
+  "Lei nº 9.430, de 1996",
+  "Lei nº 9.779, de 1999"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "c033bedf63ae45bd",
+ "hash_tramitacao": "d4a0f0657c00302b",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Recebíveis são valores que uma empresa tem a receber no futuro, como mensalidades. Pelo texto, empresas chamadas securitizadoras compram esses valores das escolas e emitem títulos vendidos a investidores, que recebem o dinheiro das mensalidades.",
+  "na_pratica": [
+   "Só companhias securitizadoras de créditos educacionais podem emitir o certificado, que deve ser registrado e pode ser negociado na bolsa.",
+   "Estudantes cujas mensalidades geraram os créditos têm os vencimentos adiados por 3 meses durante a calamidade da Covid-19.",
+   "Investidores ficam isentos de IOF nas negociações e de Imposto de Renda sobre os ganhos, exceto residentes em paraísos fiscais, durante o período da calamidade.",
+   "O BNDES fica autorizado a antecipar até R$ 30.000.000,00 por faculdade privada, sem exigir certidões de quitação de tributos e do FGTS."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "",
+  "depende_de": "O Conselho Monetário Nacional regulamenta as regras do certificado; as antecipações do BNDES usam recursos do Programa Emergencial de Suporte a Empregos.",
+  "gerado_em": "2026-12-23T00:08:54Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

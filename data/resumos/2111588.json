@@ -1,0 +1,46 @@
+{
+ "id": 2111588,
+ "titulo": "Define tabela de preços dos cartórios do Distrito Federal e cria fundo para registros civis gratuitos",
+ "tldr": [
+  "Cartórios do DF passam a cobrar conforme tabelas fixas corrigidas pelo IPCA, sem taxa de urgência, e devolvem em dobro o que cobrarem indevidamente por dolo ou culpa. Usuários pagam 7% a mais para um fundo de compensação.",
+  "Usuários e titulares de cartórios de notas e de registro do Distrito Federal e dos Territórios, a Corregedoria e o Tribunal de Justiça do DF.",
+  "Virou a Lei 14.756, sancionada com vetos em 15/12/2023. Parte dos vetos foi derrubada em 09/05/2024 e promulgada em 22/05/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T00:16:27Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2111588",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1491024",
+ "inteiro_teor": "completo",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/L14756.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "462760402ad7e795",
+ "hash_tramitacao": "ab6fcc949d23d557",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Emolumentos são os valores pagos pelos usuários aos cartórios por serviços como escrituras, certidões e registros. No Distrito Federal, a fiscalização cabe ao Tribunal de Justiça do Distrito Federal e dos Territórios.",
+  "na_pratica": [
+   "Cartórios devem expor as tabelas de preços e dar recibo detalhado; atos fora das tabelas são gratuitos.",
+   "Fica proibido cobrar taxa extra por urgência ou plantão; cobrança indevida por dolo ou culpa é devolvida em dobro, ou em triplo se houver condenação em processo administrativo.",
+   "Usuários pagam 7% sobre os emolumentos a uma conta que repassa dinheiro aos cartórios de registro civil, a maior parte conforme o número de registros gratuitos de nascimento e óbito.",
+   "O Tribunal de Justiça pode inspecionar a qualquer tempo os livros contábeis dos cartórios."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "",
+  "depende_de": "A conta de compensação segue ato do Tribunal de Justiça do DF; as tabelas são reajustadas pelo IPCA com base em 2016, e os efeitos respeitam os prazos constitucionais para novas cobranças.",
+  "gerado_em": "2026-12-15T00:16:27Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "id": 2640619,
+ "titulo": "Cria sistema nacional de alerta para riscos de perda de natureza, línguas e saberes de povos tradicionais",
+ "tldr": [
+  "Cria um sistema que cruza dados de desmatamento, fogo, clima e conflitos com dados sobre línguas indígenas e saberes tradicionais, gerando indicador, mapa de risco e alertas, com proteção de dados sensíveis.",
+  "Povos indígenas, quilombolas e comunidades tradicionais e órgãos federais de meio ambiente, clima e cultura.",
+  "Aguarda escolha de relator na Comissão da Amazônia e dos Povos Originários e Tradicionais da Câmara, que o recebeu em 04/11/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:44:44Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2640619",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3164373",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 12.187, de 2009",
+  "Lei nº 6.938, de 1981"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "cad1ddae145b9195",
+ "hash_tramitacao": "8db7669d422c5205",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Perda biocultural, segundo o texto, é a ameaça conjunta à biodiversidade e às línguas, saberes, modos de vida e territórios de povos indígenas e comunidades tradicionais. O sistema entra nas políticas nacionais de clima e de meio ambiente.",
+  "na_pratica": [
+   "O sistema pode usar indicadores como desmatamento, queimadas, garimpo ilegal, invasões, línguas ameaçadas e espécies de uso cultural.",
+   "Dados comunitários sobre saberes, locais sagrados e plantas medicinais só entram no sistema seguindo a lei e com regras de acesso restrito.",
+   "O sistema usa bases e órgãos já existentes, sem criar órgão, cargo, fundo ou despesa automática.",
+   "O Poder Executivo pode regulamentar o indicador, os níveis de alerta, o mapa de risco e as respostas a alertas de risco elevado ou crítico."
+  ],
+  "hoje": "As políticas de clima e de meio ambiente já têm instrumentos como monitoramento climático, sistema de informações ambientais e zoneamento.",
+  "segundo_o_autor": "Segundo a justificação, o país monitora desmatamento e clima, mas não tem instrumento que mostre quando a degradação ameaça também línguas e saberes tradicionais. O sistema combina esses dados num indicador e num mapa de risco para orientar fiscalização e proteção. O autor afirma que divulgar dados sensíveis pode estimular biopirataria, por isso prevê níveis de acesso.",
+  "depende_de": "Entra em vigor 180 dias depois de publicada e pode ser regulamentado pelo Poder Executivo federal.",
+  "gerado_em": "2026-12-23T00:44:44Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

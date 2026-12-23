@@ -1,0 +1,49 @@
+{
+ "id": 2611533,
+ "titulo": "Proíbe crédito do Agora Tem Especialistas por atendimento já ressarcido ao SUS por plano de saúde",
+ "tldr": [
+  "Um atendimento pago ao SUS pelo plano de saúde do paciente não pode também gerar crédito tributário ao hospital. O governo terá de cruzar os dados dos dois sistemas antes de aprovar os créditos.",
+  "Hospitais e clínicas do programa, operadoras de planos de saúde, o Ministério da Saúde, o Ministério da Fazenda e a ANS.",
+  "Aguarda designação de relator na Comissão de Saúde da Câmara, onde chegou em 29/04/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:30:57Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2611533",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3103514",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 15.233, de 2025",
+  "Lei nº 9.656, de 1998"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "52e988a9fc17ace8",
+ "hash_tramitacao": "7343464191b9801b",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Agora Tem Especialistas dá a hospitais privados créditos para abater tributos federais em troca de atender pacientes do SUS. Já os planos de saúde devem ressarcir o SUS quando seus clientes são atendidos na rede pública, em cobrança feita pela ANS, agência que regula os planos.",
+  "na_pratica": [
+   "Hospitais ficam proibidos de obter crédito do programa por atendimento que também gere ressarcimento ao SUS pelo plano de saúde.",
+   "O Poder Executivo deve cruzar automaticamente os dados do programa com os da ANS antes de aprovar os créditos e enviar relatório anual ao Congresso.",
+   "Atendimentos feitos antes do cruzamento seguem as regras antigas, mas podem ser revistos em processo administrativo se houver duplicidade."
+  ],
+  "hoje": "O hospital aprovado no programa pode usar créditos equivalentes aos atendimentos feitos, com limite anual de R$ 2.000.000.000,00; quem age em desacordo paga multa de até 20% do crédito e devolve o valor abatido.",
+  "segundo_o_autor": "Segundo a justificação, o programa e o ressarcimento dos planos ao SUS funcionam sob órgãos diferentes, o que abre espaço para pagar duas vezes pelo mesmo atendimento. O texto proíbe a soma dos dois e cria o cruzamento de dados antes da aprovação dos créditos. O autor cita que o Supremo Tribunal Federal já reconheceu o ressarcimento ao SUS como compatível com a Constituição.",
+  "depende_de": "Depende de o Poder Executivo implantar a integração entre os sistemas; entra em vigor na publicação.",
+  "gerado_em": "2026-12-22T04:30:57Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

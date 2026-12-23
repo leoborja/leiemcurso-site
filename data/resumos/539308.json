@@ -1,0 +1,48 @@
+{
+ "id": 539308,
+ "titulo": "Reduz de 513 para 300 o número máximo de deputados federais",
+ "tldr": [
+  "O limite de deputados federais na Câmara cai de 513 para 300, mantida a divisão das vagas entre estados e Distrito Federal de acordo com a população, calculada pelo IBGE no ano anterior à eleição.",
+  "A Câmara dos Deputados, os estados e o Distrito Federal, os partidos e os eleitores em geral.",
+  "Está pronto para votação no Plenário da Câmara, com outros projetos tramitando junto. O último andamento, uma mudança nos projetos ligados a ele, é de 30/04/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:15:42Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=539308",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=975621",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei Complementar nº 78, de 1993",
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "9e4b3647ddc39f49",
+ "hash_tramitacao": "ee92961c0d669da4",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Constituição manda que uma lei complementar fixe o número de deputados federais, proporcional à população dos estados e do Distrito Federal. O IBGE fornece os dados da população e o Tribunal Superior Eleitoral calcula as vagas.",
+  "na_pratica": [
+   "A Câmara dos Deputados passa a ter no máximo 300 deputados federais.",
+   "As vagas continuam divididas entre estados e Distrito Federal pela população, com dados do IBGE do ano anterior à eleição."
+  ],
+  "hoje": "A lei limita a Câmara a 513 deputados federais, divididos pela população dos estados e do Distrito Federal.",
+  "segundo_o_autor": "Segundo a justificação, o número atual de deputados é excessivo e o Legislativo não precisa ser inchado para ser forte. O autor afirma que 300 membros bastam para representar a diversidade do país e permitem cortar estruturas administrativas e despesas. Ele diz que o dinheiro economizado pode ir para saúde, educação e segurança e que a Câmara funcionaria mais rápido.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-23T00:15:42Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

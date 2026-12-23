@@ -1,0 +1,49 @@
+{
+ "id": 2242347,
+ "titulo": "Cria programa que paga parte do salário reduzido de empregados de empresas em crise",
+ "tldr": [
+  "Empresas em dificuldade poderiam reduzir jornada e salário em até 50% por acordo coletivo, e o empregado receberia compensação de 50% da perda, sem poder ser demitido sem justa causa no período.",
+  "Empresas em dificuldade econômica, seus empregados, sindicatos, o Ministério da Economia e o Fundo de Amparo ao Trabalhador.",
+  "Aguarda parecer na Comissão de Indústria, Comércio e Serviços, que designou nova relatora em 21/05/2026; tem um projeto apensado."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:57:53Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2242347",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1871540",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei Complementar nº 101, de 2000"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "42ff4fe23260263a",
+ "hash_tramitacao": "ea3593c88c4b91e2",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Programa de Seguro Emprego seria administrado pelo Ministério da Economia, com recursos do FAT, o Fundo de Amparo ao Trabalhador, que também paga o seguro-desemprego.",
+  "na_pratica": [
+   "Empresas afetadas por crise do setor, desastres ou pandemias podem aderir por até 12 meses, após acordo coletivo que reduza jornada e salário em até 50%.",
+   "Empregados com salário reduzido recebem 50% do valor perdido, limitado a 65% da parcela máxima do seguro-desemprego.",
+   "A empresa não pode demitir sem justa causa os empregados atingidos durante o programa e por um terço desse período depois.",
+   "Quem descumprir devolve ao FAT o que recebeu, corrigido, com multa de 100%, em dobro se houver fraude."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, as medidas de isolamento na pandemia de COVID-19 derrubaram produção e consumo e ameaçam empregos e renda. O programa permite a redução de jornada e salário com compensação paga ao trabalhador para manter os postos de trabalho. O autor cita políticas semelhantes adotadas em outros países.",
+  "depende_de": "Depende de regulamentação do Poder Executivo, que define critérios de adesão e fixa até fevereiro de cada ano o teto de gastos do programa.",
+  "gerado_em": "2026-12-23T00:57:53Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

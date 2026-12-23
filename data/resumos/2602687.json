@@ -1,0 +1,48 @@
+{
+ "id": 2602687,
+ "titulo": "Cria código único e painel público para acompanhar as emendas parlamentares ao orçamento federal",
+ "tldr": [
+  "Cada emenda ganha um código eletrônico para acompanhar em tempo real o uso do dinheiro e a obra. Desviar o dinheiro da finalidade passa a ser tratado como improbidade administrativa.",
+  "Parlamentares, órgãos que executam emendas, quem recebe esses recursos e o cidadão, que ganha acesso ao painel.",
+  "Aguarda designação de relator na Comissão de Administração e Serviço Público, que recebeu o projeto em 13/10/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:50:56Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2602687",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3082357",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "4116163363167dd5",
+ "hash_tramitacao": "a48b55f12ef45564",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Emendas parlamentares são a parte do orçamento federal que deputados e senadores indicam para obras, serviços ou repasses a estados, municípios e entidades.",
+  "na_pratica": [
+   "Cada emenda passa a ter um código eletrônico único para acompanhar em tempo real o andamento físico e o dinheiro gasto.",
+   "Fica criado um Painel Público Nacional de Emendas, aberto a qualquer pessoa.",
+   "Quem usar o dinheiro de uma emenda para outra finalidade responde por improbidade administrativa, nos termos da lei atual."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o volume de dinheiro das emendas cresceu e falta um sistema nacional padronizado para acompanhá-lo. O autor afirma que o código único e o painel aberto permitem a cidadãos, fiscais e ao próprio Congresso ver para onde vai o dinheiro. Ele diz que tratar o desvio como improbidade reforça a punição e ajuda a prevenir irregularidades.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-23T00:50:56Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

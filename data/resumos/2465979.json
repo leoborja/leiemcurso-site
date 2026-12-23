@@ -1,0 +1,47 @@
+{
+ "id": 2465979,
+ "titulo": "Permite dedução de tributo a empresa com filial no exterior mesmo sem lucro tributável no Brasil",
+ "tldr": [
+  "A empresa brasileira com controlada no exterior pode usar a dedução no Imposto de Renda e na CSLL prevista em lei mesmo quando, no período, não tiver lucro tributável no Brasil.",
+  "Empresas brasileiras que controlam filiais ou empresas no exterior e a Receita Federal.",
+  "Aguarda parecer na Comissão de Desenvolvimento Econômico; a nova relatora foi designada em 02/03/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T06:59:36Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2465979",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2682191",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 12.973, de 2014"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "1bb044104c2ebd47",
+ "hash_tramitacao": "50d14a0e230e4358",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Empresas brasileiras pagam Imposto de Renda e CSLL, uma contribuição sobre o lucro, também sobre lucros de controladas no exterior. A lei permite abater valores acrescentados por regras de controle de preços entre empresas do mesmo grupo.",
+  "na_pratica": [
+   "Empresas que somam o lucro da controlada estrangeira ao seu podem abater esses acréscimos mesmo em ano de prejuízo fiscal.",
+   "A dedução continua limitada ao lucro da controlada, proporcional à participação e restrita a operações com essa controlada."
+  ],
+  "hoje": "A lei permite a dedução só se o imposto sobre o lucro do exterior tiver sido pago, e a limita ao imposto devido no Brasil por esses ajustes.",
+  "segundo_o_autor": "Segundo a justificação, a lei não deixa claro se a dedução vale quando a empresa tem prejuízo e não paga imposto. O autor cita uma resposta da Receita Federal de 2024 que admitiu a dedução nesses casos para evitar que a mesma despesa seja tributada duas vezes. Segundo ele, colocar esse entendimento na lei dá segurança às empresas.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T06:59:36Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "id": 2345695,
+ "titulo": "Define quando uma sentença dos Juizados Especiais não é considerada fundamentada",
+ "tldr": [
+  "Juízes dos Juizados Especiais passam a ter de explicar como a lei se aplica ao caso, responder aos argumentos das partes e justificar quando não seguem precedentes, sob pena de a sentença ser tida como sem fundamentação.",
+  "Juízes dos Juizados Especiais e pessoas com processos nesses juizados.",
+  "Está na Comissão de Constituição e Justiça da Câmara. O relator saiu da comissão em 07/04/2026 sem dar parecer. Em 23/03/2026, o PL 720/2026 passou a tramitar junto."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T05:37:15Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2345695",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2230897",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.099, de 1995"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "a212ec96e761a385",
+ "hash_tramitacao": "0e41ac913180e1ad",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Os Juizados Especiais são órgãos da Justiça criados pela União e pelos estados para conciliar e julgar causas mais simples, com procedimento mais rápido e informal.",
+  "na_pratica": [
+   "Sentenças que só copiam a lei, usam conceitos vagos sem explicar o caso ou servem para qualquer decisão deixam de ser consideradas fundamentadas.",
+   "O juiz passa a ter de enfrentar todos os argumentos que poderiam mudar a decisão e explicar por que deixa de seguir precedente citado pela parte.",
+   "Quando duas normas entram em conflito, o juiz deve explicar os critérios usados para escolher uma delas.",
+   "Acordo de partilha de imóveis homologado em divórcio consensual pode ser refeito por novo acordo, se o pedido não decorrer de vício, erro de consentimento ou litígio sobre os bens."
+  ],
+  "hoje": "A sentença dos Juizados só precisa citar os elementos que convenceram o juiz e um breve resumo da audiência, sem relatório, e não pode condenar a pagar valor indefinido.",
+  "segundo_o_autor": "Segundo a justificação, o Código de Processo Civil de 2015 lista casos em que uma decisão não está fundamentada, mas enunciados de juízes dizem que isso não vale nos Juizados Especiais. O autor afirma que a rapidez e a simplicidade dos juizados não podem justificar decisões mal explicadas. A solução, segundo ele, é copiar essa lista do Código para a lei dos Juizados, encerrando a divergência.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-22T05:37:15Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

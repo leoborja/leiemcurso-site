@@ -1,0 +1,48 @@
+{
+ "id": 2191138,
+ "titulo": "Manda a Receita Federal publicar tabela de preço da terra por município para o imposto rural",
+ "tldr": [
+  "O valor da terra no imposto rural passaria a seguir tabela de preços médios por município da Receita Federal, com dados do Incra. A declaração teria de bater com o Cadastro Ambiental Rural.",
+  "Proprietários e posseiros de imóveis rurais que pagam ITR, a Receita Federal e o Incra.",
+  "Rejeitado pela Comissão de Agricultura em 27/11/2024. Aguarda relator na Comissão de Finanças e Tributação desde 03/12/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T01:32:04Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2191138",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1707717",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.393"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "7d3aa17bd122f97c",
+ "hash_tramitacao": "e075d489c007794a",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O ITR é o imposto federal anual sobre a propriedade ou posse de imóveis fora da zona urbana. Pequenas propriedades exploradas pela família do dono que não tem outro imóvel ficam livres do imposto.",
+  "na_pratica": [
+   "A Receita Federal deve fazer e divulgar uma tabela de preços médios da terra por município, com informações do Incra.",
+   "O valor da terra usado no ITR passa a refletir o preço de mercado em 1º de janeiro, conforme essa tabela.",
+   "Proprietários devem declarar o uso do imóvel igual ao registrado no Cadastro Ambiental Rural, sob pena de multa."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a autoavaliação do preço da terra pelo dono é subjetiva e permite que alguns subavaliem suas terras. O autor afirma que a tabela feita pela Receita com o Incra dá a todos a mesma base de preços. Ele diz que a regra atual, que usa levantamentos de secretarias de agricultura, não funciona porque muitas prefeituras não fazem esse serviço.",
+  "depende_de": "Entra em vigor na publicação; a tabela de preços e as multas dependem de regulamento.",
+  "gerado_em": "2026-12-23T01:32:04Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

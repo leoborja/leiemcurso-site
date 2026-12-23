@@ -1,0 +1,48 @@
+{
+ "id": 2297444,
+ "titulo": "Isenta pequenas empresas do Simples de IRPJ e CSLL e cobra imposto de renda sobre lucros pagos aos sócios",
+ "tldr": [
+  "Micro e pequenas empresas do Simples deixam de pagar imposto de renda da empresa e CSLL na parte da receita até o limite de microempresa, com alíquotas menores nas duas primeiras faixas. Lucros pagos a sócios passam a ter imposto retido.",
+  "Microempresas e empresas de pequeno porte do Simples Nacional e seus sócios e titulares.",
+  "A Comissão de Desenvolvimento Econômico aprovou o parecer do relator em 09/11/2022. Está na Comissão de Finanças e Tributação, que designou relator em 12/11/2025; depois vai ao Plenário."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T01:09:18Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2297444",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2068443",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei Complementar nº 123, de 2006"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "23d29ce6ae0a5650",
+ "hash_tramitacao": "08f92299fcab2791",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Simples Nacional é o regime em que micro e pequenas empresas pagam vários tributos numa guia única, com alíquota conforme a receita dos últimos 12 meses. Microempresa é a que fatura até R$ 360.000,00 por ano.",
+  "na_pratica": [
+   "Microempresas e pequenas empresas do Simples ficam isentas de IRPJ e CSLL sobre a parte da receita de até R$ 360.000,00.",
+   "As alíquotas das duas primeiras faixas caem; no comércio, a primeira faixa passa a 3,64%.",
+   "Valores pagos ou distribuídos aos sócios passam a ter imposto de renda retido na fonte pela tabela progressiva, descontado depois na declaração anual."
+  ],
+  "hoje": "Hoje os lucros distribuídos aos sócios de empresas do Simples são isentos de imposto de renda, até um limite, exceto pró-labore, aluguéis e serviços prestados.",
+  "segundo_o_autor": "Segundo a justificação, a crise agravada pela Covid-19 atingiu pequenas e médias empresas, e o objetivo é cobrar tributos conforme a capacidade de pagar. Retirar IRPJ e CSLL das faixas até R$ 360 mil reduz as alíquotas, e o autor cita que a medida beneficiaria \"quase 900 mil empresas\". Os lucros dos sócios seriam tributados pela mesma tabela dos demais contribuintes.",
+  "depende_de": "O texto fixa a vigência em 1º de janeiro de 2021, data anterior à sua apresentação.",
+  "gerado_em": "2026-12-23T01:09:18Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

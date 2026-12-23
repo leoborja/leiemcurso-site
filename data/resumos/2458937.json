@@ -1,0 +1,48 @@
+{
+ "id": 2458937,
+ "titulo": "Muda o limite de guardas municipais para 0,4% da população em todas as cidades",
+ "tldr": [
+  "Todas as cidades passam a poder ter guarda municipal de até 0,4% da população, com acréscimo de 50% onde não há unidade fixa da Polícia Militar ou a criminalidade justificar.",
+  "Municípios e suas guardas municipais, sobretudo cidades com mais de 50 mil habitantes.",
+  "Aprovado na Comissão de Segurança Pública em 20/05/2025. Aguarda relator na Comissão de Constituição e Justiça desde 28/05/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T06:49:44Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2458937",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2478732",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.022, de 2014"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "4ad12e17b1c3b272",
+ "hash_tramitacao": "8c51743b3633bc12",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Guardas municipais são forças de segurança criadas e mantidas pelas prefeituras. Uma lei federal de 2014 fixa normas gerais para elas, inclusive o número máximo de guardas.",
+  "na_pratica": [
+   "Prefeituras de qualquer tamanho passam a poder ter até 0,4% da população em guardas municipais.",
+   "Cidades sem unidade fixa da Polícia Militar, ou com criminalidade que justifique, podem aumentar esse limite em 50%.",
+   "Se a população cair segundo o IBGE, o efetivo existente é preservado e ajustado por lei municipal."
+  ],
+  "hoje": "O limite é de 0,4% da população em cidades de até 50 mil habitantes, 0,3% entre 50 mil e 500 mil e 0,2% acima de 500 mil.",
+  "segundo_o_autor": "Segundo a justificação, a regra atual permite que cidades pequenas tenham, proporcionalmente, o dobro de guardas das grandes. O autor afirma que um percentual único corrige essa diferença e reforça a segurança, sobretudo nos grandes centros. Ele cita estudo do FMI segundo o qual o PIB do Brasil cresceria mais com menos criminalidade.",
+  "depende_de": "O texto não traz cláusula de entrada em vigor; o ajuste em caso de queda da população depende de lei municipal.",
+  "gerado_em": "2026-12-22T06:49:43Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

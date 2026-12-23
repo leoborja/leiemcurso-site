@@ -1,0 +1,49 @@
+{
+ "id": 2616076,
+ "titulo": "Torna bancos responsáveis por fraudes quando não bloqueiam operações fora do padrão do cliente",
+ "tldr": [
+  "Bancos, fintechs e instituições de pagamento passam a responder por golpes e operações não autorizadas se não tiverem sistemas para detectar e barrar transações atípicas. Uso de senha ou biometria não basta para isentá-los.",
+  "Clientes de bancos, fintechs e instituições de pagamento, e essas próprias instituições.",
+  "Tramita junto com o PL 6080/2025 na Comissão de Defesa do Consumidor da Câmara. O último andamento, em 27/11/2026, foi a anexação de outro projeto a este."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:09:31Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2616076",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3113307",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.078, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "1b38a62900ddc6b9",
+ "hash_tramitacao": "50ea9328211b3126",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Segundo o autor, o Código de Defesa do Consumidor já prevê que o fornecedor responde por defeito no serviço, mesmo sem culpa. O projeto detalha essa regra para fraudes contra clientes de bancos, fintechs e instituições de pagamento.",
+  "na_pratica": [
+   "Bancos, fintechs e instituições de pagamento passam a ter de monitorar movimentações de forma automática, bloquear as suspeitas, pedir confirmação extra ao cliente e avisá-lo na hora.",
+   "São consideradas atípicas as operações fora do histórico do cliente, de valor incompatível com sua renda, em sequência incomum ou para vários destinatários desconhecidos.",
+   "A instituição só deixa de pagar o prejuízo se provar que seus sistemas não falharam e que a culpa foi só do cliente; ter passado dados a golpista não presume culpa.",
+   "O uso de senha, biometria ou autenticação eletrônica na operação não afasta, sozinho, a responsabilidade da instituição."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, cresceram os golpes em que criminosos manipulam o cliente, como a falsa central de atendimento, e os bancos negam ressarcimento alegando que a operação foi validada por senha. O autor afirma que deixar claro o dever de vigiar e bloquear operações fora do padrão põe o risco em quem pode evitá-lo. Ele argumenta que os bancos já têm tecnologia para detectar esses padrões a custo baixo. O autor cita que houve mais de 4,5 milhões de tentativas de fraude bancária em 2024, segundo a Federação Brasileira de Bancos.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T04:09:31Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

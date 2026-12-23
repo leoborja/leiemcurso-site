@@ -1,0 +1,44 @@
+{
+ "id": 1202503612,
+ "titulo": "Autoriza o Tribunal de Justiça a criar cadastro de contatos de gestores do SUS para agilizar processos",
+ "tldr": [
+  "O Tribunal de Justiça de Minas Gerais fica autorizado a manter um banco com telefones e e-mails oficiais de gestores da saúde, para avisá-los mais rápido em processos judiciais.",
+  "Secretários municipais de saúde, gestores de hospitais públicos e conveniados ao SUS, gestores regionais de regulação e o Tribunal de Justiça.",
+  "Na Comissão de Constituição e Justiça, aguardando parecer; a relatoria foi definida em 11/04/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:27:08Z",
+ "revisado": false,
+ "url_fonte": "https://www.almg.gov.br/projetos-de-lei/PL/3612/2025",
+ "url_inteiro_teor": "https://www.almg.gov.br/atividade-parlamentar/projetos-de-lei/texto/?tipo=PL&num=3612&ano=2025",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "0272967ddbd70036",
+ "hash_tramitacao": "d34c022dc5c9d1bc",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "As Centrais de Regulação do SUS organizam o encaminhamento de pacientes para consultas, exames e internações. Em processos sobre saúde, a Justiça precisa notificar os gestores responsáveis.",
+  "na_pratica": [
+   "Municípios, hospitais e regionais de saúde do SUS em Minas passam a ter de enviar e atualizar todo ano os contatos pedidos pelo Tribunal.",
+   "Cada um deve indicar um responsável pelos dados e pode receber notificação administrativa se não fizer isso.",
+   "Só órgãos judiciais e servidores autorizados terão acesso, seguindo a Lei Geral de Proteção de Dados."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, intimar gestores da saúde é difícil por falta de contatos atualizados e dependência de meios formais, como cartas, o que atrasa decisões. O autor afirma que o banco permite notificações eletrônicas imediatas e reduz custos. Ele diz que a proposta segue o Código de Processo Civil, que favorece o uso de tecnologia na Justiça.",
+  "depende_de": "O Tribunal de Justiça deve regulamentar o funcionamento do banco de dados; a lei entra em vigor na publicação.",
+  "gerado_em": "2026-12-22T04:27:08Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

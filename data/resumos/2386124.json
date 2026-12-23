@@ -1,0 +1,50 @@
+{
+ "id": 2386124,
+ "titulo": "Cria regras para planos em que empresas oferecem a colaboradores a opção de comprar suas ações",
+ "tldr": [
+  "Define como funcionam as stock options, diz que não são salário, ficam fora de encargos trabalhistas e previdenciários, e só pagam imposto de renda sobre o ganho na venda das ações.",
+  "Empresas que oferecem planos de opção de compra de ações ou quotas e trabalhadores, prestadores e colaboradores que participam deles.",
+  "Tramita junto com outro projeto na Comissão de Trabalho da Câmara, que aprovou audiência pública em 16/10/2024. A Comissão de Indústria, Comércio e Serviços aprovou outra em 10/09/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "justificacao_senado",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:08:54Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2386124",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2324818",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 6.404, de 1976"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "e50b31b768212b97",
+ "hash_tramitacao": "2474e6b6c96dae74",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Stock options são planos em que a empresa dá a alguém o direito de comprar no futuro ações ou quotas dela por preço fixado antes. A Lei das Sociedades Anônimas já permite isso, com plano aprovado em assembleia.",
+  "na_pratica": [
+   "Empresas devem definir no plano os beneficiários, prazos e preços, com carência mínima de 12 meses para exercer a opção.",
+   "Quem compra as ações pelo plano só pode vendê-las após 12 meses, salvo decisão contrária da empresa.",
+   "A opção não integra o contrato de trabalho e não serve de base para encargo trabalhista, previdenciário ou tributo.",
+   "O beneficiário paga imposto de renda só ao vender as ações, sobre a diferença entre o valor de venda e o valor econômico da participação no exercício da opção."
+  ],
+  "hoje": "A Lei das Sociedades Anônimas permite que o estatuto preveja opção de compra de ações a administradores, empregados ou prestadores, dentro do capital autorizado e com plano aprovado em assembleia.",
+  "segundo_o_autor": "Segundo a justificação, esses planos são usados no Brasil desde a década de 1980, mas a falta de lei gera disputas administrativas e judiciais sobre sua natureza e tributação. O autor afirma que o texto deixa claro que a opção é um negócio comercial, com risco, e cria critérios para cobrar imposto. Ele cita decisões do Tribunal Superior do Trabalho que não consideraram esses valores como remuneração.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-23T00:08:54Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

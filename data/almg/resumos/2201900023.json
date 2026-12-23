@@ -1,0 +1,45 @@
+{
+ "id": 2201900023,
+ "titulo": "Define como calcular os gastos mínimos de Minas Gerais com saúde e educação",
+ "tldr": [
+  "Limita quanto das despesas deixadas para pagar no ano seguinte pode contar para o mínimo da saúde. Também obriga o Estado a repassar o dinheiro da saúde e da educação em prazos fixos durante o mês.",
+  "O governo de Minas Gerais, o Fundo Estadual de Saúde e o órgão estadual responsável pela educação básica.",
+  "Aprovado em 1º turno no Plenário em 20/11/2019, por 60 votos a 2, na forma de um texto substitutivo. A Comissão de Saúde aprovou parecer favorável para o 2º turno em 04/12/2019; está pronto para o Plenário."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T23:40:35Z",
+ "revisado": false,
+ "url_fonte": "https://www.almg.gov.br/projetos-de-lei/PLC/23/2019",
+ "url_inteiro_teor": "https://www.almg.gov.br/atividade-parlamentar/projetos-de-lei/texto/?tipo=PLC&num=23&ano=2019",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "33b80cef419ef790",
+ "hash_tramitacao": "58e083071c4cf1a4",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Constituição obriga o Estado a aplicar uma parte mínima da arrecadação de impostos em saúde e em educação. O texto define que gastos contam para cumprir esse mínimo.",
+  "na_pratica": [
+   "Na saúde, despesas deixadas para pagar no ano seguinte só contam até o limite de 15% do valor mínimo do ano.",
+   "Se essas despesas da saúde forem canceladas, o dinheiro tem de ser aplicado em saúde até o fim do ano seguinte, além do mínimo.",
+   "O Poder Executivo deve repassar todo mês ao Fundo Estadual de Saúde o percentual mínimo do que arrecadou.",
+   "O dinheiro da educação deve ir para uma conta específica em três repasses por mês, e eventuais faltas devem ser corrigidas a cada trimestre."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, não há limite para lançar despesas como contas a pagar no ano seguinte, e isso infla o cálculo do mínimo da saúde. Os autores citam que essas despesas passaram de 50% do montante mínimo. Eles dizem que a regra semelhante para a educação torna a obrigação mais transparente e segue os órgãos de controle, e que os repasses periódicos seguem a lei federal de diretrizes da educação.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T23:40:35Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

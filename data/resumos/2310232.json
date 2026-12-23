@@ -1,0 +1,49 @@
+{
+ "id": 2310232,
+ "titulo": "Cria sistema nacional para acompanhar pacientes com suspeita ou diagnóstico de câncer no SUS",
+ "tldr": [
+  "O SUS passa a ter um sistema que registra cada pessoa com suspeita ou diagnóstico de câncer e acompanha os exames e o tratamento. Quando uma etapa atrasa, o serviço de saúde deve entrar em contato com o paciente.",
+  "Pessoas com suspeita ou diagnóstico de câncer atendidas pelo SUS, unidades de saúde e gestores de saúde federais, estaduais e municipais.",
+  "A Câmara aprovou em Plenário, em 25/03/2025, uma nova versão do texto feita pela relatoria da Comissão de Saúde. O projeto foi enviado ao Senado em 07/04/2025 e aguarda análise lá."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T23:56:47Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2310232",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2117148",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 14.238, de 2021"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "172530fae86ffc11",
+ "hash_tramitacao": "a977ee16241d8d31",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Estatuto da Pessoa com Câncer é a lei de 2021 que garante direitos a esses pacientes, como diagnóstico precoce, tratamento e prioridade no atendimento. O projeto inclui nele a \"navegação\": o acompanhamento de cada paciente ao longo do atendimento no SUS.",
+  "na_pratica": [
+   "A unidade de saúde deve incluir no sistema quem tiver exame alterado, suspeita de câncer ou diagnóstico confirmado.",
+   "Depois da inclusão, cada caso é avaliado para identificar atrasos ou falhas no diagnóstico ou no tratamento.",
+   "Se o prazo previsto para uma etapa vencer, o serviço de saúde local deve procurar o paciente e registrar no sistema o que encontrou.",
+   "Os gestores de saúde podem pagar serviços privados para fazer exames quando a rede pública não conseguir fazê-los a tempo."
+  ],
+  "hoje": "Hoje o Estatuto garante à pessoa com câncer o direito ao diagnóstico precoce, ao tratamento e à prioridade no atendimento. A lei não cria um sistema de acompanhamento individual dos pacientes.",
+  "segundo_o_autor": "Segundo a justificação, o diagnóstico de câncer no SUS costuma chegar tarde, e o acesso ao tratamento é desigual, como apontou uma auditoria do Tribunal de Contas da União. O autor afirma que acompanhar cada paciente permite ver os atrasos e agir a tempo, sobretudo para quem tem pouca escolaridade. O autor cita um projeto piloto em São João de Meriti que teria elevado de 24% para mais de 80% a taxa de início do tratamento do câncer de mama em 60 dias.",
+  "depende_de": "O texto original entra em vigor na publicação e prevê regulamento para a busca ativa. A versão aprovada pela Câmara substituiu o original e não veio nas fontes.",
+  "gerado_em": "2026-12-22T23:56:47Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

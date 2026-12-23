@@ -1,0 +1,45 @@
+{
+ "id": 2452837,
+ "titulo": "Proíbe reduzir adicionais pessoais incorporados aos salários de servidores da Câmara",
+ "tldr": [
+  "Os adicionais pessoais incorporados ao salário de servidores da Câmara ficam validados e não podem ser reduzidos nem descontados em reajustes. Os reajustes de 2016 e 2023 são validados, e os de 2023 ainda não aplicados passam a valer.",
+  "Servidores ativos, aposentados e pensionistas do quadro de pessoal da Câmara.",
+  "Virou a Lei 14.983 em 20/09/2024, com veto parcial. Em 08/12/2025, a Câmara recebeu ofício do Congresso sobre a análise do veto."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-14T23:31:11Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2452837",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2464378",
+ "inteiro_teor": "completo",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/L14983.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "919249fe0c84f6be",
+ "hash_tramitacao": "56960eabb9506396",
+ "tentativa": 4,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "As vantagens pessoais nominalmente identificadas são valores que um servidor incorporou ao salário por funções ou regras antigas e que seguem sendo pagos só a ele. A lei trata desses valores para o pessoal da Câmara.",
+  "na_pratica": [
+   "Servidores, aposentados e pensionistas da Câmara mantêm os adicionais pessoais incorporados, inclusive os de 1998 a 2001, e eles não podem ser cortados nem compensados por reajustes.",
+   "Os reajustes desses adicionais previstos nas leis de 2016 e 2023 ficam validados; os de 2023 ainda não aplicados passam a valer a partir da lei, sem pagamento de atrasados.",
+   "Quem teve o adicional reduzido volta a receber o valor anterior a partir da lei, sem pagamento de atrasados."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "",
+  "depende_de": "Vale desde a publicação. A aplicação dos reajustes de 2023 pendentes e a volta dos valores cortados não geram pagamento retroativo. O texto não indica a fonte dos recursos.",
+  "gerado_em": "2026-12-14T23:31:11Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

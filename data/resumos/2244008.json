@@ -1,0 +1,47 @@
+{
+ "id": 2244008,
+ "titulo": "Cria política para resgatar, abrigar e cuidar de animais atingidos por desastres e acidentes",
+ "tldr": [
+  "Governos passam a ter deveres de resgate e abrigo de animais em desastres, empresas licenciadas podem ter de custear esse cuidado, e vira crime provocar desastre ambiental que prejudique animais.",
+  "União, estados, municípios, empresas sujeitas a licenciamento ambiental, donos de barragens e donos de animais domésticos.",
+  "Virou a Lei 15.355, sancionada em 11/03/2026. A Câmara aprovou o texto em 05/02/2025 e ele voltou ao Senado antes da sanção."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-14T22:57:22Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2244008",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1874722",
+ "inteiro_teor": "completo",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/L15355.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "a9ae8af26cb1f218",
+ "hash_tramitacao": "ec1340e7a611a654",
+ "tentativa": 4,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A lei cria a Amar, política nacional de proteção a animais domésticos e silvestres afetados por emergências, acidentes e desastres. Ela divide tarefas entre União, estados e municípios e liga a política à Defesa Civil e ao licenciamento ambiental.",
+  "na_pratica": [
+   "Os municípios devem organizar o resgate de animais, oferecer abrigos temporários e, quando preciso, retirar animais de áreas de alto risco.",
+   "Empresas que dependem de licença ambiental podem ser obrigadas a ter plano de emergência e a custear resgate, abrigo, comida e veterinário dos animais.",
+   "Quem provoca desastre ambiental que prejudique a vida ou o bem-estar de animais fica sujeito às mesmas penas do crime de maus-tratos.",
+   "Animais resgatados que estejam sofrendo devem passar por veterinário; os domésticos devem, sempre que possível, ser identificados para voltar ao dono. Vidas humanas têm prioridade."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, os rompimentos de barragens em Mariana e Brumadinho mataram e feriram muitos animais, e o Brasil não tinha lei para protegê-los em desastres. O autor propõe que empresas com risco de causar danos ambientais possam ser obrigadas pelo órgão de licenciamento a adotar medidas de prevenção e de resgate. Ele cita o furacão Katrina, nos Estados Unidos, que levou o país a criar uma lei para incluir animais nos planos de emergência.",
+  "depende_de": "Entra em vigor na publicação; a União deve editar normas para aplicar a política, e a lei não indica a fonte dos recursos públicos.",
+  "gerado_em": "2026-12-14T22:57:22Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

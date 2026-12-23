@@ -1,0 +1,48 @@
+{
+ "id": 2292301,
+ "titulo": "Permite que mães completem as contribuições da aposentadoria por idade em parcelas descontadas do benefício",
+ "tldr": [
+  "Seguradas do INSS com filhos podem se aposentar por idade com um salário-mínimo mesmo sem ter completado o tempo mínimo de contribuição, pagando o que falta em até 60 parcelas sem juros nem multa.",
+  "Mulheres seguradas do INSS que têm filhos ou equiparados e não completaram o tempo mínimo de contribuição para a aposentadoria por idade.",
+  "Aprovado na Comissão de Previdência e Assistência Social em 29/11/2023. Aguarda parecer na Comissão de Finanças e Tributação; o prazo de emendas terminou em 19/03/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:30:26Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2292301",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2050615",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.213, de 1991"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "a3f9406e327f4845",
+ "hash_tramitacao": "82cde5e7c735e21f",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A aposentadoria por idade do INSS exige idade mínima e um número mínimo de contribuições pagas, chamado carência.",
+  "na_pratica": [
+   "Seguradas que comprovem ter filhos ou equiparados têm garantida a aposentadoria por idade no valor de 1 salário-mínimo.",
+   "Elas podem parcelar as contribuições que faltam para a carência em até 60 meses, sem juros ou multa.",
+   "As parcelas são calculadas como as dos microempreendedores individuais e descontadas do próprio benefício até a quitação."
+  ],
+  "hoje": "A aposentadoria por idade é paga a quem completa a carência exigida e tem 65 anos, se homem, ou 60, se mulher; a lei não prevê parcelar as contribuições que faltam.",
+  "segundo_o_autor": "Segundo a justificação, o trabalho doméstico e o cuidado com os filhos fazem muitas mulheres perderem anos de contribuição e não atingirem os 15 anos exigidos. O autor propõe parcelar o que falta, com desconto no benefício. Ele cita como exemplo a Argentina, que passou a contar o cuidado materno como tempo de serviço, e compara com parcelamentos dados a grandes devedores da previdência.",
+  "depende_de": "Entra em vigor na data de publicação; o texto não indica a fonte dos recursos.",
+  "gerado_em": "2026-12-22T15:30:26Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

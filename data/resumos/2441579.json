@@ -1,0 +1,50 @@
+{
+ "id": 2441579,
+ "titulo": "Muda regras de energia na região Norte para permitir a troca de controle da distribuidora do Amazonas",
+ "tldr": [
+  "Permite converter contratos de energia de usinas a gás em contratos de energia de reserva e prevê que a distribuidora em crise troque de dono por valor simbólico, com alívio temporário em regras pagas por um fundo do setor.",
+  "A distribuidora de energia do Amazonas, usinas a gás dos sistemas isolados, a Aneel, a Câmara de Comercialização de Energia Elétrica e os consumidores de energia.",
+  "Aguarda parecer na Comissão de Minas e Energia, que designou novo relator em 15/07/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T06:02:33Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2441579",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2438957",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 12.111, de 2009",
+  "Lei nº 12.783, de 2013"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "7b4b4c228ceb4b15",
+ "hash_tramitacao": "e9d1a6ba759eb562",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Os Sistemas Isolados são regiões não ligadas à rede elétrica nacional. A Conta de Consumo de Combustíveis, um fundo do setor elétrico, reembolsa a diferença entre o custo de gerar energia ali e o custo médio da rede nacional.",
+  "na_pratica": [
+   "Usinas a gás com custo de gasoduto reembolsado pela Conta de Consumo de Combustíveis podem, por escolha delas, converter em energia de reserva contratos com certas distribuidoras isoladas.",
+   "Nesses contratos, preço e reembolso pela conta seguem os do contrato original até o fim dele; depois, valem os de contratos regulados de usinas ligadas ao mesmo gasoduto.",
+   "Distribuidora sem condições de prestar o serviço pode ter o controle transferido por valor simbólico, com plano aprovado pela Aneel e aceito por credores e acionistas.",
+   "O novo dono pode ter, por até três ciclos de tarifa, metas de eficiência mais flexíveis cobertas pelo fundo, e deve renunciar a ações contra a União."
+  ],
+  "hoje": "Uma regra da lei limita a energia considerada no reembolso dos sistemas isolados ao nível eficiente de perdas definido pela Aneel; o projeto revoga essa regra.",
+  "segundo_o_autor": "Segundo a justificação, a distribuidora de energia do Amazonas enfrenta dificuldades financeiras e logo perderá alívios previstos em contrato e em lei. O autor afirma que a troca de controle, com medidas de apoio, mantém o serviço com o menor efeito na conta de luz. Ele diz que o texto repete uma medida provisória sobre o tema, mas por projeto de lei, porque o assunto não seria urgente.",
+  "depende_de": "Entra em vigor na publicação; a Aneel deve publicar os modelos de contrato e aprovar os planos de troca de controle.",
+  "gerado_em": "2026-12-22T06:02:33Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

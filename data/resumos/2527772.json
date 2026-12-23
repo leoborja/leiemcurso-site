@@ -1,0 +1,50 @@
+{
+ "id": 2527772,
+ "titulo": "Suspende regras de contratação de energia da lei das eólicas no mar e manda devolver valores na conta de luz",
+ "tldr": [
+  "Ficam sem efeito trechos que obrigam contratar pequenas hidrelétricas, hidrogênio e eólicas e prorrogam contratos de fontes alternativas. Consumidores recebem de volta, corrigido pelo IPCA, o que pagaram a mais por essas regras.",
+  "Consumidores de energia elétrica, geradores de pequenas hidrelétricas, biomassa, eólicas e hidrogênio, e o setor elétrico.",
+  "Aguarda parecer na Comissão de Minas e Energia, onde o prazo de emendas terminou sem emendas em 24/03/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T14:12:10Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2527772",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2940509",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 15.097, de 2025",
+  "Lei nº 14.182, de 2021"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "9631f5a7e35bab9e",
+ "hash_tramitacao": "92a7865c4151afa8",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A lei de 2025 sobre geração de energia no mar alterou a lei de privatização da Eletrobras. O Poder Executivo vetou alguns trechos, mas o Congresso derrubou os vetos e esses trechos passaram a valer.",
+  "na_pratica": [
+   "Fica suspensa a obrigação de contratar pequenas hidrelétricas de até 50 MW por região, como 3.000 MW no Centro-Oeste.",
+   "Fica suspensa a contratação de 250 MW de energia de hidrogênio a partir do etanol no Nordeste e de 300 MW de eólicas no Sul.",
+   "As suspensões valem desde a promulgação desses trechos, e os consumidores devem receber de volta o que foi cobrado a mais, corrigido pelo IPCA.",
+   "Voltam a valer o artigo inicial da lei da Eletrobras e as regras dos contratos de fontes alternativas (Proinfa) como estavam em 17/06/2025."
+  ],
+  "hoje": "A lei em vigor manda contratar pequenas hidrelétricas por região, 250 MW de hidrogênio no Nordeste e 300 MW de eólicas no Sul, e revogou uma regra sobre os contratos de fontes alternativas.",
+  "segundo_o_autor": "Segundo a justificação, a derrubada dos vetos repassa ao consumidor custos de contratos de energia sem necessidade de oferta. O autor afirma que suspender os trechos e devolver os valores protege sobretudo os consumidores de baixa renda. Ele cita estimativa de entidades de consumidores de aumento médio de 3,5% nas contas de luz.",
+  "depende_de": "Entra em vigor na data da publicação; o texto não diz quem paga a devolução aos consumidores.",
+  "gerado_em": "2026-12-22T14:12:10Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

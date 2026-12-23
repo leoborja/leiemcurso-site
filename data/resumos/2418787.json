@@ -1,0 +1,45 @@
+{
+ "id": 2418787,
+ "titulo": "Cria programa que devolve parte de tributos federais a quem pede nota fiscal com CPF",
+ "tldr": [
+  "Consumidores que pedirem nota fiscal eletrônica com CPF dividem créditos de até 30% dos tributos federais pagos pela loja, conforme o valor das compras ou por sorteio. Lojas que não emitirem nota pagam multa.",
+  "Consumidores pessoas físicas, lojas e prestadores de serviço, e o Ministério da Fazenda.",
+  "Tramita junto com o PL 737/2015 na Comissão de Finanças e Tributação. Em 09/04/2026, o autor pediu tramitação com prioridade (urgência)."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T05:16:32Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2418787",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2390094",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "32ca1587ce195ef3",
+ "hash_tramitacao": "a1bc93d311318c4e",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A nota fiscal registra a venda e permite cobrar os tributos sobre ela. No programa, o dinheiro devolvido sai do Tesouro Nacional e o Ministério da Fazenda administra e fiscaliza.",
+  "na_pratica": [
+   "Consumidores com CPF na nota podem usar os créditos para pagar tributos federais ou pedir depósito em conta; créditos não usados em 12 meses são cancelados.",
+   "Quem deve à União não pode usar os créditos; compras de energia elétrica, gás canalizado e comunicação não geram crédito.",
+   "Lojas que não emitirem nota ou dificultarem o pedido de CPF pagam R$ 1.000,00 por documento, com reduções maiores para empresas do Simples.",
+   "O Ministério da Fazenda pode criar sorteios de prêmios para consumidores identificados na nota."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o programa reduz a carga de tributos do consumidor e ajuda a combater a sonegação. O autor afirma que isso aumentaria a arrecadação e a participação da sociedade no controle público. Ele cita Japão, Itália e México e estados brasileiros com programas parecidos.",
+  "depende_de": "Valores, cronograma e regras dos sorteios dependem de regulamento do Ministério da Fazenda. A lei vale na publicação.",
+  "gerado_em": "2026-12-22T05:16:32Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

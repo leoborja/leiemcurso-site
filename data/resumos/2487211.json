@@ -1,0 +1,48 @@
+{
+ "id": 2487211,
+ "titulo": "Prevê moradia sem custo do Minha Casa, Minha Vida a família cujo imóvel do programa sofreu desastre",
+ "tldr": [
+  "Cria uma nova forma de atendimento no programa: a família que perdeu ou teve danificado o imóvel recebe outra moradia nova ou reformada, paga integralmente pelo governo.",
+  "Famílias com imóvel obtido pelo Minha Casa, Minha Vida danificado por desastres, que quitaram ou pagaram parte do financiamento.",
+  "Aguarda novo relator na Comissão de Desenvolvimento Urbano da Câmara; o relator anterior deixou a comissão sem parecer, e o projeto foi devolvido em 27/07/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T05:44:18Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2487211",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2867911",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 14.620, de 2023"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "137910bb824c3e6a",
+ "hash_tramitacao": "a00ceeae803370d2",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Minha Casa, Minha Vida é o programa federal de moradia para famílias de baixa renda em áreas urbanas e rurais. Ele funciona por linhas de atendimento, como imóveis subsidiados, financiados, locação social e melhorias habitacionais, regulamentadas pelo Ministério das Cidades.",
+  "na_pratica": [
+   "Famílias cujo imóvel do programa foi total ou parcialmente danificado por desastre passam a poder receber outra moradia nova, reformada ou modernizada, sem pagar por ela.",
+   "Só têm acesso as famílias que quitaram o financiamento ou já pagaram um percentual mínimo dele, a ser definido em regulamento.",
+   "Têm prioridade nessa linha as famílias que quitaram todo o financiamento ou atingiram o percentual previsto em regulamento."
+  ],
+  "hoje": "A lei do programa prevê moradias subsidiadas e financiadas, mas não tem uma linha específica de atendimento para quem teve o imóvel do programa danificado por desastre.",
+  "segundo_o_autor": "Segundo a justificação, famílias de programas habitacionais ficam desamparadas em desastres, como nas enchentes do Rio Grande do Sul em 2024 e em Porto Velho em 2025. O texto garante nova moradia gratuita a quem já quitou ou pagou boa parte do financiamento, para que não seja cobrado de novo. O autor afirma que a medida reduz a pressão sobre auxílios emergenciais e cita que, em 2023, quase dois milhões de brasileiros foram afetados por calamidades reconhecidas pela União.",
+  "depende_de": "O percentual de pagamento exigido depende de regulamento; a lei entra em vigor na publicação e o texto não indica a fonte dos recursos.",
+  "gerado_em": "2026-12-22T05:44:18Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

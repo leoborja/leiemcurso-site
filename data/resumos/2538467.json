@@ -1,0 +1,47 @@
+{
+ "id": 2538467,
+ "titulo": "Proíbe exigir novo licenciamento de veículo transferido para outro estado no mesmo ano",
+ "tldr": [
+  "Quem muda o carro de estado mantém válido o licenciamento pago no estado de origem, e o Detran do novo estado fica proibido de cobrar outro no mesmo ano.",
+  "Donos de veículos que mudam de domicílio entre estados e os Detrans estaduais.",
+  "Aguarda parecer na Comissão de Viação e Transportes da Câmara. Em 14/04/2026 foi pedido que tramite junto com outro projeto que muda o Código de Trânsito."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T05:16:32Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2538467",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2961301",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.503, de 1997"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "b4ccf423efa50368",
+ "hash_tramitacao": "b8eb95053cf1c10e",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O licenciamento é o registro anual obrigatório que permite ao veículo circular, feito pelo órgão de trânsito do estado onde ele está registrado, como o Detran.",
+  "na_pratica": [
+   "Donos de veículos transferidos para outro estado continuam com o licenciamento do estado de origem válido.",
+   "Os Detrans de destino ficam proibidos de exigir novo licenciamento no mesmo ano, se o documento estiver regular e válido."
+  ],
+  "hoje": "O Código de Trânsito já diz que, na mudança de residência ou domicílio, o licenciamento de origem vale durante o ano, mas não proíbe expressamente a cobrança de um novo.",
+  "segundo_o_autor": "Segundo a justificação, Detrans exigem novo pagamento de licenciamento ao transferir o veículo para outro estado, mesmo com o documento ainda válido. O autor dá o exemplo de um carro licenciado em outubro de 2024, válido até outubro de 2025, cobrado de novo em janeiro de 2025. Ele classifica isso como cobrança em dobro e diz que a regra dá mais coerência entre os Detrans.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T05:16:32Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

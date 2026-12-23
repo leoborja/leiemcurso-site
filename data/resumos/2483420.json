@@ -1,0 +1,45 @@
+{
+ "id": 2483420,
+ "titulo": "Obriga operadoras de celular a confirmar a identidade de quem liga e de quem ativa um chip",
+ "tldr": [
+  "Quem recebe uma ligação passa a ver se o número é verificado, sem expor dados do dono. A ativação de chip passa a exigir checagem de identidade, como biometria, e não basta informar o CPF.",
+  "Operadoras de telefonia móvel e clientes de celular.",
+  "Aprovado no Plenário da Câmara em 28/10/2025, na forma de um texto substituto da Comissão de Defesa do Consumidor, e enviado ao Senado em 04/11/2025. Último andamento em 19/11/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T23:56:47Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2483420",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2853164",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "07487c2be3e5af57",
+ "hash_tramitacao": "f20d0d2724a92742",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Anatel, Agência Nacional de Telecomunicações, regula e fiscaliza as operadoras de celular. O texto trata de golpes feitos por ligação e de como os chips são habilitados.",
+  "na_pratica": [
+   "Operadoras devem mostrar, na hora da chamada, que o número de quem liga está validado, por exemplo com um selo, sem revelar dados pessoais.",
+   "Operadoras só podem ativar chips após validar a identidade do titular por reconhecimento facial, biometria ou outro método seguro.",
+   "Fica proibido ativar linha só com dados digitados pelo cliente, como o CPF sem outra verificação.",
+   "Operadora que descumprir fica sujeita a multa e suspensão de serviços, conforme regras da Anatel. O Plenário aprovou um texto substituto, que pode diferir destes pontos."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, criminosos usam a facilidade de comprar e ativar chips para aplicar golpes financeiros e extorsões, inclusive contra idosos. O autor afirma que validar a identidade na ativação e autenticar as chamadas dificulta o uso de linhas para crimes. Segundo ele, a proposta equilibra privacidade e identificação, porque a verificação não expõe dados dos usuários.",
+  "depende_de": "Depende de regulamentação da Anatel; as operadoras têm 180 dias após a publicação para se adaptar.",
+  "gerado_em": "2026-12-22T23:56:47Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "id": 2335811,
+ "titulo": "Obriga bancos a limitar transações pelo histórico do cliente e a criar meios contra fraudes no Pix",
+ "tldr": [
+  "Bancos terão de fixar limites conforme o histórico do cliente, que poderá desligar funções de pagamento. O Banco Central criará base de dados contra fraudes e haverá meios para devolver valores furtados.",
+  "Bancos e empresas de pagamento, clientes que usam Pix e aplicativos e o Banco Central.",
+  "Tramita junto com o PL 3190/2021 em comissão da Câmara. Último andamento em 22/12/2025, com juntada de proposição a uma apensada."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T01:11:20Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2335811",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2210320",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "31eb2333c84e75a7",
+ "hash_tramitacao": "e97f3e62e7e841c4",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Sistema de Pagamentos Brasileiro reúne as instituições que fazem transferências e pagamentos no país; o Pix faz parte dele. O Banco Central regula esse sistema, seguindo o Conselho Monetário Nacional.",
+  "na_pratica": [
+   "Bancos e empresas de pagamento devem fixar limites de transação compatíveis com o histórico de cada cliente.",
+   "Clientes podem desligar ou excluir funções de pagamento, inclusive o Pix, nos aplicativos.",
+   "O Banco Central deve criar uma base de dados para ajudar as instituições a combater fraudes.",
+   "Participantes do sistema devem ter tecnologia para devolver valores tirados por fraude e inibir repasses irregulares para esconder dinheiro de fraude."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o Pix trouxe ganhos, mas também aumentou fraudes, inclusive por quadrilhas organizadas. O autor cita que os prejuízos mensais dos bancos com fraudes digitais superam os R$ 300 milhões. Segundo ele, limites por histórico e a opção de desligar funções reduzem esses crimes, e o Banco Central deve dividir a responsabilidade.",
+  "depende_de": "A devolução de valores e o bloqueio de repasses dependem de regulamentação do Poder Executivo; a base de dados segue regras do Conselho Monetário Nacional.",
+  "gerado_em": "2026-12-23T01:11:20Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

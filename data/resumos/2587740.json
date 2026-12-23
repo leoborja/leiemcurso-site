@@ -1,0 +1,45 @@
+{
+ "id": 2587740,
+ "titulo": "Obriga aplicativos e sites a verificar a identidade dos usuários e a sinalizar publicidade",
+ "tldr": [
+  "Plataformas de internet passam a ter de conferir a identidade de quem se cadastra, permitir que agências de checagem marquem informações e identificar claramente anúncios pagos. Quem descumprir pode levar multa e até ser proibido de operar no país.",
+  "Provedores de aplicativos e sites, sobretudo os que publicam conteúdo de terceiros, seus usuários e agências de checagem de fatos.",
+  "Tramita junto (apensado) ao PL 3058/2023 na Comissão de Comunicação da Câmara, onde foi recebido em 05/02/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T14:11:52Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2587740",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3052085",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "55ea57eacbdbc964",
+ "hash_tramitacao": "fbc9ef07095703bb",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Marco Civil da Internet é a lei de 2014 que define direitos e deveres de usuários e empresas na internet no Brasil. O texto acrescenta a ele uma parte sobre identificação de usuários e sinalização de conteúdos.",
+  "na_pratica": [
+   "Provedores de aplicação devem verificar a identidade dos usuários cadastrados, podendo comparar os dados com bancos públicos ou privados e mantendo o sigilo.",
+   "Aplicações com menos de um milhão de usuários que não permitam publicar conteúdo de terceiros podem ser dispensadas da verificação.",
+   "Plataformas com conteúdo de terceiros devem oferecer meio gratuito para agências de checagem, homologadas pela autoridade de proteção de dados, sinalizarem informações.",
+   "Quem descumprir pode receber advertência, multa de até 2% do faturamento no Brasil limitada a R$ 50.000.000,00, multa diária de até R$ 100.000,00, suspensão ou proibição das atividades."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, as grandes plataformas viraram espaços de debate público, mas também servem para mensagens de ódio, venda de produtos ilegais e informações falsas, às vezes pagas. A proposta se apoia em quatro pontos: identificar usuários, permitir sinalização por agências de checagem, marcar a publicidade e punir as plataformas. A autora diz que a identificação se inspira em regras do Banco Central e pode usar documentos do Gov.br.",
+  "depende_de": "Entra em vigor 180 dias depois de publicada; a homologação das agências de checagem depende de regulamento.",
+  "gerado_em": "2026-12-22T14:11:52Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

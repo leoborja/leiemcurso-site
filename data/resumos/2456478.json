@@ -1,0 +1,47 @@
+{
+ "id": 2456478,
+ "titulo": "Faz falta grave na prisão reiniciar a contagem de prazo para o livramento condicional",
+ "tldr": [
+  "O preso que cometer falta grave tem o prazo para pedir o livramento condicional zerado, e a nova contagem passa a usar o restante da pena.",
+  "Presos condenados a pena de prisão e a Justiça responsável pela execução das penas.",
+  "Aprovado na Comissão de Segurança Pública em 16/06/2026. Desde 18/06/2026 aguarda relator na Comissão de Constituição e Justiça; depois vai ao Plenário."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T06:51:03Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2456478",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2472609",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Decreto-Lei nº 2.848, de 1940"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "1c7bd22594457d4c",
+ "hash_tramitacao": "b855eec4e9199547",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O livramento condicional permite ao condenado cumprir o resto da pena em liberdade, sob condições, se cumprir parte da pena e tiver bom comportamento.",
+  "na_pratica": [
+   "O condenado que cometer falta grave durante a pena perde o tempo já contado para pedir o livramento condicional.",
+   "Depois da falta, a fração exigida de pena cumprida passa a ser calculada sobre a pena que ainda falta cumprir."
+  ],
+  "hoje": "Para o livramento, o preso deve cumprir parte da pena, como mais de um terço se não for reincidente, e não ter cometido falta grave nos últimos 12 meses.",
+  "segundo_o_autor": "Segundo a justificação, o Superior Tribunal de Justiça entende que a falta grave não interrompe o prazo do livramento, por falta de regra na lei. O autor compara com a progressão de regime, em que a lei já prevê essa interrupção. Segundo ele, a mudança estimula o bom comportamento e reduz a reincidência.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-22T06:51:03Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

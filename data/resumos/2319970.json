@@ -1,0 +1,48 @@
+{
+ "id": 2319970,
+ "titulo": "Permite a eleitores e entidades fiscalizar e refazer a apuração e manda divulgar boletins de urna na internet",
+ "tldr": [
+  "Eleitores, candidatos, OAB, Ministério Público e entidades civis poderiam fiscalizar a totalização e montar sistema próprio de apuração. Os boletins de urna iriam para a internet logo após a votação.",
+  "Eleitores, candidatos, partidos, federações, OAB, Ministério Público, entidades da sociedade civil e a Justiça Eleitoral.",
+  "Tramita apensado a outro projeto sobre o tema. O último andamento foi em 29/02/2024, quando o conjunto foi devolvido ao relator na Comissão de Constituição e Justiça e de Cidadania."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:30:26Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2319970",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2158852",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.504, de 1997"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "c3848c92fc6833f4",
+ "hash_tramitacao": "17cee6f331bf8b94",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O boletim de urna é o papel impresso por cada urna ao fim da votação, com o total de votos da seção. A Lei das Eleições define quem pode fiscalizar a votação, a apuração e a soma dos resultados.",
+  "na_pratica": [
+   "Federações, OAB e Ministério Público passam a poder fiscalizar todas as fases da votação e da apuração, ao lado de partidos e coligações.",
+   "Eleitores cadastrados e entidades podem criar sistema próprio de apuração, e a Justiça Eleitoral deve fornecer os dados ao mesmo tempo que o TSE apura.",
+   "A Justiça Eleitoral deve publicar na internet, logo após a votação, os boletins de urna em imagem e em dados abertos, e é proibido alterar esses dados ao divulgá-los."
+  ],
+  "hoje": "Partidos e coligações fiscalizam todas as fases; só partidos podem montar sistema próprio de apuração. Os dados do processamento são entregues a partidos e coligações diariamente.",
+  "segundo_o_autor": "Segundo a justificação, há debate sobre a confiança da população no sistema de votação e apuração. Abrir os dados a eleitores e entidades permitiria comparar o boletim afixado na seção com o usado na totalização. O autor afirma que o projeto não trata de voto impresso e que o resultado oficial continua sendo o do TSE.",
+  "depende_de": "Entra em vigor na publicação; as regras de segurança da fiscalização ficam a cargo do TSE.",
+  "gerado_em": "2026-12-22T15:30:26Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

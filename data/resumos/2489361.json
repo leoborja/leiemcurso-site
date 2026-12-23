@@ -1,0 +1,47 @@
+{
+ "id": 2489361,
+ "titulo": "Proíbe planos de saúde de exigir relatório médico para autorizar exames simples",
+ "tldr": [
+  "Operadoras de planos de saúde deixam de poder pedir relatório do médico para liberar exames de baixa complexidade. Um regulamento define quais são esses exames e pode criar exceções.",
+  "Usuários de planos de saúde, médicos que pedem exames e operadoras de planos privados.",
+  "Tramita junto com o PL 3256/2023, com urgência, e será votado no Plenário da Câmara. Em 03/10/2025 foi designado relator no Plenário para o conjunto de projetos."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T07:35:54Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2489361",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2872453",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.656, de 1998"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "e2ef10c649a8b311",
+ "hash_tramitacao": "243533b8ec53b405",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Planos de saúde são contratos com empresas privadas, as operadoras, que cobrem consultas, exames e internações em troca de mensalidade. Eles seguem a Lei dos Planos de Saúde e são fiscalizados pela ANS, a Agência Nacional de Saúde Suplementar.",
+  "na_pratica": [
+   "Operadoras de planos de saúde ficam proibidas de exigir relatório médico como condição para autorizar exames de baixa complexidade.",
+   "O regulamento define o alcance da regra e pode listar casos em que o relatório ainda pode ser pedido."
+  ],
+  "hoje": "A lei obriga os planos com atendimento ambulatorial a cobrir exames e outros serviços de diagnóstico pedidos pelo médico, mas não trata de relatório médico para autorizá-los.",
+  "segundo_o_autor": "Segundo a justificação, usuários enfrentam burocracia para fazer exames simples, como de sangue, urina, radiografias e ultrassonografias, por causa da exigência de relatório médico. O autor afirma que a proibição reduz atrasos em diagnósticos e tratamentos. Ele argumenta que a exigência contraria o Código de Defesa do Consumidor e pode ferir o sigilo médico, e cita como possíveis exceções exames repetidos com muita frequência ou suspeita de fraude.",
+  "depende_de": "Entra em vigor na publicação, mas a definição de quais exames são atingidos e das exceções depende de regulamento.",
+  "gerado_em": "2026-12-22T07:35:54Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

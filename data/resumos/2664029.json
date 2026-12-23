@@ -1,0 +1,50 @@
+{
+ "id": 2664029,
+ "titulo": "Proíbe o Poder Executivo de aumentar por decreto o IOF sobre aplicações isentas de imposto de renda",
+ "tldr": [
+  "O governo deixa de poder subir por decreto o IOF sobre investimentos e créditos cujos rendimentos são isentos de imposto de renda, como LCI, LCA e poupança. Aumentos feitos a partir de 07/12/2026 perdem efeito.",
+  "Investidores e emissores de títulos com rendimento isento de imposto de renda e o Poder Executivo federal.",
+  "Apresentado em 09/12/2026, aguarda análise de constitucionalidade na Mesa da Câmara antes de ser enviado às comissões."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T05:10:09Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664029",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3213505",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.894, de 1994",
+  "Lei nº 11.033, de 2004",
+  "Lei nº 12.431, de 2011"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "2da875a4e627bf9b",
+ "hash_tramitacao": "8ec5b9be4d6f6df3",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O IOF é um imposto federal sobre empréstimos, câmbio, seguros e investimentos. O Poder Executivo pode mudar suas alíquotas sem lei, dentro de limites legais. Alguns investimentos, como LCI, LCA e fundos imobiliários, têm rendimento isento de imposto de renda por lei.",
+  "na_pratica": [
+   "O Poder Executivo fica proibido de aumentar o IOF sobre aplicações e créditos com rendimento isento de imposto de renda, inclusive retirando alíquota zero ou criando nova cobrança.",
+   "Decretos que aumentem esse IOF publicados a partir de 07/12/2026 perdem efeito, voltando as alíquotas daquela data.",
+   "A proibição não vale para operações de câmbio nem para aumentos feitos por lei."
+  ],
+  "hoje": "Hoje o Poder Executivo pode alterar as alíquotas do IOF, até 1,5% ao dia sobre créditos e investimentos, conforme objetivos das políticas monetária e fiscal.",
+  "segundo_o_autor": "Segundo a justificação, a isenção de imposto de renda de LCI, LCA, fundos imobiliários e poupança é escolha do Congresso. O autor afirma que, após uma medida provisória de 2025 para tributar esses títulos perder a validade, cogita-se obter o mesmo efeito subindo o IOF por decreto. Segundo ele, a vedação mantém o câmbio fora para preservar o uso do IOF na política cambial.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-22T05:10:09Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

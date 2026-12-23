@@ -1,0 +1,49 @@
+{
+ "id": 2364663,
+ "titulo": "Permite que o eleitor destine seu voto de legenda a uma candidata mulher ou a um candidato negro",
+ "tldr": [
+  "Ao dar voto de legenda para deputado ou vereador, o eleitor poderá indicar que ele vá para mulher ou negro. O voto conta para a mulher ou o negro mais votado não eleito da lista e tem os efeitos de voto nominal.",
+  "Eleitores, legendas e candidatas mulheres e candidatos negros nas eleições para deputado e vereador.",
+  "Aguarda a escolha de relator na Comissão de Constituição e Justiça da Câmara desde 04/07/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:49:54Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2364663",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2277422",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 4.737, de 1965",
+  "Lei nº 9.504, de 1997"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "719d1e5e5fb83c6d",
+ "hash_tramitacao": "b1c19efadd168170",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Nas eleições para deputado e vereador, o eleitor pode votar em um candidato ou só no número da legenda, o chamado voto de legenda. As vagas são divididas pelos votos totais de cada legenda e ocupadas pelos candidatos mais votados.",
+  "na_pratica": [
+   "A urna eletrônica e a cédula de papel devem permitir que o eleitor marque o voto de legenda como voto para candidata mulher ou candidato negro.",
+   "Esses votos vão para a candidata mulher ou o candidato negro mais votado entre os não eleitos da mesma lista de candidaturas.",
+   "Esses votos passam a ter os mesmos efeitos legais dos votos dados pelo nome a candidatas mulheres ou candidatos negros."
+  ],
+  "hoje": "Hoje o voto de legenda é contado só para a legenda, no cargo escolhido, e as vagas são ocupadas pela ordem de votação dos candidatos.",
+  "segundo_o_autor": "Segundo a justificação, a Emenda Constitucional 111, de 2021, conta em dobro os votos em mulheres e negros na divisão de dinheiro público dos fundos eleitoral e partidário. O autor afirma que o projeto deixa quem dá voto de legenda estender esse efeito. Segundo ele, a mudança aumenta a chance de eleição desses candidatos, mas tem efeito limitado porque o voto de legenda é baixo.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T15:49:54Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

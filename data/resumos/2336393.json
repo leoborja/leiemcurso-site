@@ -1,0 +1,47 @@
+{
+ "id": 2336393,
+ "titulo": "Cria o Desenrola Brasil para renegociar dívidas de pessoas com nome em cadastro de inadimplentes",
+ "tldr": [
+  "Devedores com nome negativado podem renegociar dívidas com desconto, por plataforma digital. Na Faixa 1, o novo empréstimo tem juros de até 1,99% ao mês.",
+  "Pessoas com nome em cadastros de inadimplentes, bancos, empresas credoras, emissores de cartão de crédito e o Banco Central.",
+  "Virou a Lei 14.690, sancionada e publicada em 03/10/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T00:23:45Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2336393",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2212050",
+ "inteiro_teor": "cortado",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/L14690.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "c7ce836b513e01f2",
+ "hash_tramitacao": "a92831de6c376c8d",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Desenrola Brasil é um programa federal de renegociação de dívidas privadas. Na Faixa 1, a garantia dos empréstimos vem do FGO, fundo federal de garantia de operações; o programa é supervisionado pelo Banco Central.",
+  "na_pratica": [
+   "Quem ganha até 2 salários mínimos ou está no CadÚnico pode renegociar na Faixa 1 dívidas negativadas até 31/12/2022, em até 60 meses, com parcela mínima de R$ 50,00.",
+   "Credores devem tirar do cadastro de inadimplentes a dívida renegociada na Faixa 1 em até 5 dias úteis após receber.",
+   "Para participar da Faixa 1 como credores, bancos com captação acima de R$ 30.000.000.000,00 devem tirar dos cadastros registros de até R$ 100,00.",
+   "Caixa e Banco do Brasil devem orientar de graça, nas agências, quem tiver dificuldade com a plataforma."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, perto de 80% das famílias estão endividadas, sobretudo no cartão de crédito, com juros altos. O autor propunha trocar dívida cara por dívida mais barata e limitar os juros do rotativo do cartão. Ele afirma que a regra do Conselho Monetário Nacional sobre o cartão não resolveu o problema. O projeto original criava o ReFamília, para renda de até R$ 5 mil, e mandava limitar os juros do rotativo.",
+  "depende_de": "Quase tudo vale na publicação; um artigo vale 180 dias depois. O programa durou até 31/12/2023, e o Desenrola Brasil 3.0 vai até 30/06/2028. A garantia da Faixa 1 vem do FGO.",
+  "gerado_em": "2026-12-15T00:23:45Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

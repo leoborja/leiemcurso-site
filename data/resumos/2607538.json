@@ -1,0 +1,49 @@
+{
+ "id": 2607538,
+ "titulo": "Permite a empresas abater do Imposto de Renda doações ao programa federal de apoio ao transporte de cargas",
+ "tldr": [
+  "Empresas no lucro real podem descontar do Imposto de Renda devido o valor doado ao Procargas, até 2% do imposto em cada período, a partir de 2026.",
+  "Empresas tributadas pelo lucro real que doarem ao Procargas e a Receita Federal, que fiscaliza o benefício.",
+  "Aguarda parecer na Comissão de Viação e Transportes da Câmara; o prazo de emendas terminou em 23/04/2026 sem nenhuma apresentada."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:50:12Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2607538",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3094209",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.249, de 1995"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "ad2bc7279cab36da",
+ "hash_tramitacao": "59272500d3c95695",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Procargas é um programa federal, criado em 2015, para estimular o transporte de cargas por terra no país. Segundo o autor, a lei que o criou não definiu de onde viria o dinheiro.",
+  "na_pratica": [
+   "Empresas tributadas pelo lucro real podem abater do Imposto de Renda o valor doado ao Procargas, até 2% do imposto devido em cada período.",
+   "Empresas não podem abater a doação do adicional do Imposto de Renda nem usá-la para reduzir o lucro tributável e a contribuição sobre o lucro (CSLL).",
+   "Quem usar o benefício de forma irregular paga multa de duas vezes o valor abatido.",
+   "O Poder Executivo fixa por ano o valor máximo total das deduções."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a lei do Procargas não criou fonte de recursos, porque a contribuição prevista para financiá-lo foi retirada do texto na votação. O autor afirma que a dedução permite às empresas destinar parte do imposto a ações de transporte de cargas. Ele se baseia na lei de incentivo ao esporte, que usa o mesmo modelo.",
+  "depende_de": "Entra em vigor na publicação; o teto anual das deduções depende de ato do Poder Executivo.",
+  "gerado_em": "2026-12-22T04:50:12Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "id": 2613360,
+ "titulo": "Cria categoria de veículo para caminhonetes e jipes com suspensão elevada e regras para regularizá-los",
+ "tldr": [
+  "Caminhonetes, jipes e SUVs com suspensão elevada de 26 mm a 152 mm poderiam circular legalmente após laudo de engenheiro e vistoria. Circular com elevação acima de 25 mm sem homologação vira infração com multa e apreensão.",
+  "Donos de caminhonetes, jipes e SUVs com suspensão modificada, oficinas, engenheiros, centros de inspeção, Detrans e o Contran.",
+  "Retirado pelo autor em 07/07/2026, a pedido feito em 14/04/2026. A retirada foi publicada em 15/07/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T16:15:05Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2613360",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3108571",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.503, de 1997"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "6671f021ae92ada4",
+ "hash_tramitacao": "94ac1efa319de08d",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Código de Trânsito Brasileiro classifica os veículos por tipo e define as regras de circulação. O Contran, conselho federal de trânsito, regulamenta o código, e os Detrans fazem o registro dos veículos nos estados.",
+  "na_pratica": [
+   "O dono precisa de laudo de engenheiro habilitado e de vistoria em centro credenciado para registrar o veículo na nova categoria no Detran.",
+   "A elevação permitida vai de 26 mm a 152 mm, com altura total máxima de 2,80 m e ajuste de freios, direção e faróis.",
+   "Quem circular sem homologação paga R$ 195,23 com lift até 100 mm, ou R$ 293,47 e 2 meses sem dirigir acima disso, com apreensão do veículo.",
+   "Quem já tem suspensão elevada tem 12 meses para se regularizar sem multa."
+  ],
+  "hoje": "O Código de Trânsito proíbe mudar características de fábrica do veículo sem autorização prévia; jipes podem trocar o tamanho de roda e pneu dentro das regras do fabricante e do Contran.",
+  "segundo_o_autor": "Segundo a justificação, elevar a suspensão é comum no Brasil, mas não há regra específica, e donos de veículos seguros ficam sujeitos a apreensão por irregularidade formal. O texto cria requisitos técnicos, exige laudo e vistoria e dá prazo de transição. O autor compara com práticas dos Estados Unidos, Austrália e Europa.",
+  "depende_de": "Entra em vigor na publicação, mas só produz todos os efeitos após o Contran regulamentar centros de inspeção, laudo e vistoria, em até 180 dias.",
+  "gerado_em": "2026-12-22T16:15:05Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

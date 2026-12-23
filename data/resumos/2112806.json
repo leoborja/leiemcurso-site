@@ -1,0 +1,49 @@
+{
+ "id": 2112806,
+ "titulo": "Faz o dinheiro do FGTS render igual à poupança, inclusive os saldos já existentes",
+ "tldr": [
+  "Depósitos e saldos das contas do FGTS passam a render pelas regras da poupança. Descontos dados a quem pega empréstimo do fundo ficam limitados, e o trabalhador em risco de morte por acidente ou doença grave pode sacar.",
+  "Trabalhadores com conta no FGTS, quem toma empréstimos com dinheiro do fundo e o Conselho Curador do FGTS.",
+  "Aguarda relator na Comissão de Desenvolvimento Urbano desde 27/07/2026. Tramita com outros projetos apensados."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:52:27Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2112806",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1495978",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 8.036, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "2a78c96ac555a0e2",
+ "hash_tramitacao": "31ce2a33310a1c57",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O FGTS é uma conta em nome do trabalhador na qual o empregador deposita 8% do salário todo mês. O fundo empresta esse dinheiro para habitação e saneamento, sob regras de um Conselho Curador.",
+  "na_pratica": [
+   "Trabalhadores passam a ter depósitos e saldos do FGTS remunerados com os mesmos parâmetros da poupança.",
+   "Descontos a quem toma empréstimo do fundo ficam limitados a 50% do lucro efetivo do ano anterior e só valem se o patrimônio do fundo for de ao menos 15% dos ativos.",
+   "Trabalhadores podem sacar o FGTS se eles ou dependentes estiverem em risco de morte por acidente ou doença grave.",
+   "Contratos já firmados pelo FGTS ficam mantidos como estão."
+  ],
+  "hoje": "Hoje os depósitos do FGTS são corrigidos pelos parâmetros de atualização da poupança, mais juros de 3% ao ano.",
+  "segundo_o_autor": "Segundo a justificação, o rendimento do FGTS é baixo e perde para a inflação. O autor critica outro projeto que só melhorava o rendimento dos novos depósitos e defende aplicar a regra da poupança também aos saldos antigos. Ele cita que o lucro efetivo do fundo em 2015 foi de R$ 23,8 bilhões, para sustentar que o FGTS pode pagar esse rendimento.",
+  "depende_de": "Entra em vigor cento e vinte dias depois de publicada; o novo saque depende de regulamento.",
+  "gerado_em": "2026-12-23T00:52:27Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

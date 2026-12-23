@@ -1,0 +1,46 @@
+{
+ "id": 2519886,
+ "titulo": "Cria programa que paga hospitais privados com abatimento de impostos para atender pacientes do SUS",
+ "tldr": [
+  "Hospitais privados que aderem ao programa fazem consultas, exames e cirurgias especializadas para o SUS. Em troca, recebem créditos para abater tributos federais, com limite de R$ 2 bilhões por ano.",
+  "Pacientes do SUS que esperam atendimento especializado, hospitais privados, clínicas e planos de saúde que executam atendimentos, o Ministério da Saúde e o Grupo Hospitalar Conceição.",
+  "A medida provisória virou a Lei 15.233 em 07/10/2025. A Câmara aprovou o texto em 24/09/2025, por 403 votos a 6."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-14T23:31:11Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2519886",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2931755",
+ "inteiro_teor": "cortado",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/L15233.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "ca8dbfd25c5a1f22",
+ "hash_tramitacao": "c33bd6e6c8fc49bb",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Programa Agora Tem Especialistas é federal e é gerido pelo Ministério da Saúde. Hospitais privados aderem a ele para atender pacientes do SUS em especialidades e, em troca, recebem créditos que servem para abater tributos federais devidos.",
+  "na_pratica": [
+   "Hospitais privados aceitos no programa recebem créditos no valor dos atendimentos feitos e usam esses créditos para pagar tributos federais, com limite de R$ 2 bilhões por ano.",
+   "Hospitais com dívidas com a seguridade social precisam regularizá-las antes de entrar no programa. Quem fizer novas dívidas é excluído.",
+   "Quem descumprir as regras paga multa de até 20% do crédito e devolve os impostos abatidos indevidamente.",
+   "O Hospital Nossa Senhora da Conceição passa a se chamar Grupo Hospitalar Conceição e atua só no SUS, com funcionários contratados pela CLT."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "",
+  "depende_de": "Depende de normas dos Ministérios da Saúde e da Fazenda e de edital para credenciar hospitais. O programa dura até 31 de dezembro de 2030, e a perda de arrecadação deve entrar no orçamento a partir de 2026.",
+  "gerado_em": "2026-12-14T23:31:11Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

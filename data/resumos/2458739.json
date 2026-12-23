@@ -1,0 +1,49 @@
+{
+ "id": 2458739,
+ "titulo": "Limita reajustes anuais de todos os planos de saúde a índice da ANS baseado na inflação",
+ "tldr": [
+  "Os reajustes anuais por aumento de custos de todos os tipos de plano passam a ter teto definido pela ANS, calculado com ao menos 90% de peso na inflação oficial (IPCA). Todo reajuste dependerá de aprovação prévia da agência.",
+  "Usuários e operadoras de planos de saúde, inclusive os de autogestão e os coletivos, e a ANS.",
+  "Tramita em regime de urgência, junto com o PL 2822/2024, e será votado no Plenário da Câmara. Em 03/10/2025 foi designado relator no Plenário para o conjunto de projetos."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T07:35:54Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2458739",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2478269",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.656, de 1998"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "c942a861dd3e3bcb",
+ "hash_tramitacao": "912c7c500a6b3b8c",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Planos de autogestão são planos de saúde mantidos por entidades ou empresas para seus próprios funcionários ou associados. Todos os planos são regulados pela ANS, a Agência Nacional de Saúde Suplementar.",
+  "na_pratica": [
+   "Operadoras de planos de saúde só podem reajustar a mensalidade por aumento de custos até o índice fixado a cada ano pela ANS.",
+   "O índice vale para todos os tipos de contratação, individual, familiar ou coletiva.",
+   "A ANS deve calcular o índice com no mínimo 90% de peso no IPCA ajustado por preços da saúde, e pode usar fatores de produtividade.",
+   "Qualquer reajuste em contratos individuais ou coletivos passa a depender de aprovação prévia da ANS, seja qual for a data do contrato."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, usuários de planos de autogestão reclamam de aumentos altos e pouco transparentes, e o teto da ANS não vale para planos coletivos. O autor afirma que fixar em lei um limite baseado na inflação restringe esses aumentos. Ele cita que a ANS concedeu reajuste de 6,31% aos planos individuais enquanto planos de autogestão impuseram reajustes acima de 23%.",
+  "depende_de": "Entra em vigor cento e oitenta dias após a publicação.",
+  "gerado_em": "2026-12-22T07:35:54Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

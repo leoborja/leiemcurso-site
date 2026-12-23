@@ -1,0 +1,50 @@
+{
+ "id": 2251432,
+ "titulo": "Cria 13º para quem recebe Bolsa Família e BPC e reajuste anual do Bolsa Família pela inflação",
+ "tldr": [
+  "Beneficiários do Bolsa Família e do BPC passam a receber um abono de fim de ano, integral ou proporcional aos meses recebidos. O Bolsa Família passa a ser reajustado todo 1º de janeiro pela inflação. Muda a cobrança de IR sobre fundos fechados.",
+  "Famílias do Bolsa Família, idosos e pessoas com deficiência no BPC e cotistas e administradores de fundos de investimento fechados.",
+  "Aguarda parecer na Comissão de Previdência, Assistência Social, Infância, Adolescência e Família, onde ganhou novo relator em 14/03/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:30:26Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2251432",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1889509",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 11.033, de 2004",
+  "Lei nº 8.742, de 1993"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "4ad295209c091be5",
+ "hash_tramitacao": "6c807cac9e5378e2",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Bolsa Família paga uma renda mensal a famílias pobres. O BPC é um benefício assistencial pago a idosos e pessoas com deficiência de baixa renda. Ambos são pagos pela União, sem contribuição do beneficiário.",
+  "na_pratica": [
+   "Quem recebe Bolsa Família em dezembro passa a receber o valor em dobro; quem recebeu só até novembro ganha valor proporcional aos meses.",
+   "Beneficiários do BPC passam a ter abono natalino de um salário mínimo, proporcional a 1/12 por mês de benefício no ano.",
+   "Os valores do Bolsa Família passam a subir todo 1º de janeiro pelo INPC do ano anterior, ou pelo IPCA se este for menor.",
+   "Cotistas de fundos de investimento fechados passam a pagar imposto de renda nos meses de maio e novembro, retido pelo administrador do fundo."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, beneficiários do Bolsa Família e do BPC não têm abono de fim de ano, e o Bolsa Família não tem regra de reajuste pela inflação. O texto cria o abono, inclusive proporcional para quem saiu antes de dezembro, e o reajuste anual, como já ocorre com o BPC e as aposentadorias do INSS. O autor afirma que o gasto pode ser pago com o imposto de renda cobrado de fundos de investimento fechados.",
+  "depende_de": "Entra em vigor na publicação; o pagamento em 2020 dependia de dinheiro extra no orçamento aprovado pelo Congresso e de caber no teto de gastos.",
+  "gerado_em": "2026-12-22T15:30:26Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

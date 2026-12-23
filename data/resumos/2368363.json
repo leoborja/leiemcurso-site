@@ -1,0 +1,48 @@
+{
+ "id": 2368363,
+ "titulo": "Inclui segurança, imutabilidade e uso de blockchain entre os deveres de órgãos públicos com seus dados",
+ "tldr": [
+  "A Lei de Acesso à Informação passa a exigir que órgãos públicos protejam dados contra alteração e ataques cibernéticos, e permite que adotem blockchain com planos e parcerias.",
+  "Órgãos e entidades públicas sujeitos à Lei de Acesso à Informação.",
+  "Aprovado com texto alternativo na Comissão de Administração e Serviço Público em 22/04/2025. Aguarda relator na Comissão de Constituição e Justiça desde 24/04/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T07:11:17Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2368363",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2286029",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 12.527, de 2011"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "818bd437a62455d3",
+ "hash_tramitacao": "cca83a19202409fa",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Lei de Acesso à Informação define como órgãos públicos guardam e divulgam informações. Blockchain é um registro digital distribuído em vários computadores, feito para dificultar alterações.",
+  "na_pratica": [
+   "Órgãos públicos passam a ter de garantir que as informações sejam auditáveis, imutáveis e permanentes, além de disponíveis, autênticas e íntegras.",
+   "Órgãos devem adotar medidas de segurança contra acessos não autorizados e ataques cibernéticos.",
+   "Órgãos podem fazer plano com metas e cronograma, inclusive usando blockchain, e firmar parcerias com entidades públicas ou privadas."
+  ],
+  "hoje": "A lei exige que os órgãos protejam a informação garantindo que esteja disponível, seja autêntica e não tenha sido modificada; não fala em auditoria, imutabilidade nem blockchain.",
+  "segundo_o_autor": "Segundo a justificação, os dados públicos são guardados em sistemas centralizados, sujeitos a vazamentos, ataques e falhas técnicas. O autor afirma que o blockchain mantém os dados seguros e potencialmente imutáveis. Ele cita que o governo enfrentou quase cinco mil incidentes cibernéticos em 2021 e menciona usos da tecnologia na Estônia e na Receita Federal.",
+  "depende_de": "O texto não define data de vigência e deixa o plano com blockchain a critério de cada órgão.",
+  "gerado_em": "2026-12-22T07:11:17Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

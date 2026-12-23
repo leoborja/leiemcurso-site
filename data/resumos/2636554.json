@@ -1,0 +1,51 @@
+{
+ "id": 2636554,
+ "titulo": "Define quem paga a renda da mulher afastada do trabalho por violência doméstica",
+ "tldr": [
+  "Na mulher afastada por ordem judicial, o empregador paga os primeiros 15 dias e o INSS paga depois, por até 6 meses. Sem INSS, o município paga um benefício. Ela também ganha 18 meses de estabilidade no emprego.",
+  "Mulheres vítimas de violência doméstica afastadas do trabalho, empregadores, o INSS e os municípios.",
+  "Tramita junto com o PL 5605/2025 na Comissão de Trabalho da Câmara, onde foi anexado em 10/11/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T00:30:31Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2636554",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3155603",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 8.213, de 1991",
+  "Lei nº 11.340, de 2006",
+  "Decreto-Lei nº 5.452, de 1943"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "a50b5e51ffb2c766",
+ "hash_tramitacao": "a8064fd3547bef93",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Lei Maria da Penha permite ao juiz afastar a vítima do trabalho e manter seu emprego por até seis meses. O auxílio-doença é pago pelo INSS a segurados que ficam sem poder trabalhar por mais de 15 dias.",
+  "na_pratica": [
+   "Empregadores pagam salário integral nos primeiros 15 dias do afastamento da vítima.",
+   "O INSS paga auxílio-doença pelo restante, limitado a 6 meses, sem exigir perícia médica nem tempo mínimo de contribuição.",
+   "Mulheres sem vínculo com o INSS e sem meios de se manter recebem do município um benefício de assistência social.",
+   "A empregada não pode ser demitida sem justa causa por 18 meses após o fim do afastamento; demissão por ser vítima vira discriminação."
+  ],
+  "hoje": "A lei garante a manutenção do emprego por até seis meses, mas não diz quem paga a renda da mulher. O auxílio-doença exige incapacidade para trabalhar por mais de 15 dias.",
+  "segundo_o_autor": "Segundo a justificação, a lei nunca definiu quem paga a renda da mulher afastada, o que gerou anos de insegurança e processos. O autor cita que a violência afeta a vida profissional de 46% das vítimas. Ele afirma que o texto segue decisão do STF de dezembro de 2025, que pôs esse pagamento a cargo da Previdência ou da assistência social.",
+  "depende_de": "Entra em vigor 30 dias após a publicação. O texto não indica a fonte dos recursos para o benefício pago pelos municípios.",
+  "gerado_em": "2026-12-15T00:30:31Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

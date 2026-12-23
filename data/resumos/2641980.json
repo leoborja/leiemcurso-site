@@ -1,0 +1,49 @@
+{
+ "id": 2641980,
+ "titulo": "Proíbe apostas em bets por quem deve ao poder público ou está inadimplente com credores privados",
+ "tldr": [
+  "Empresas de apostas terão de checar o CPF e barrar ou encerrar contas de quem está na dívida ativa, no Cadin, com título protestado, crédito atrasado há mais de 90 dias ou nome negativado.",
+  "Pessoas com dívidas com o governo ou com credores privados, empresas de apostas e a Secretaria de Prêmios e Apostas do Ministério da Fazenda.",
+  "Aguarda designação de relator na Comissão de Finanças e Tributação da Câmara, que recebeu o projeto em 24/11/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:30:09Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2641980",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3168660",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 14.181, de 2021"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "5e93979dc0e19ea1",
+ "hash_tramitacao": "bf7037ceaa3a202b",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "As apostas de quota fixa são as apostas esportivas e jogos online das bets, reguladas por lei de 2023. A Secretaria de Prêmios e Apostas do Ministério da Fazenda mantém um sistema de consulta de quem está impedido de apostar.",
+  "na_pratica": [
+   "Empresas de apostas devem consultar o CPF no cadastro e pelo menos a cada 15 dias, e encerrar a conta em até 3 dias úteis, devolvendo o dinheiro depositado.",
+   "Quem deve ao poder público é desbloqueado automaticamente ao quitar, parcelar ou suspender a dívida; quem deve a credor privado, ao quitar, cancelar o protesto ou baixar a anotação.",
+   "A empresa recebe só a resposta \"impedido\" ou \"não impedido\", sem detalhes da dívida.",
+   "A Secretaria de Prêmios e Apostas deve integrar os cadastros por convênio com Fazenda, Banco Central, cartórios de protesto e birôs de crédito."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, desde outubro de 2025 o Ministério da Fazenda já bloqueia por CPF beneficiários do Bolsa Família e do BPC nas bets. O autor propõe usar o mesmo sistema para devedores do governo, pela proteção do dinheiro público, e para inadimplentes privados, com base nas regras contra o superendividamento. Ele cita como salvaguardas o desbloqueio automático e o sigilo sobre a dívida.",
+  "depende_de": "O Poder Executivo deve regulamentar em 90 dias, e as empresas têm 120 dias após isso para adaptar seus sistemas; estados e municípios entram por convênio.",
+  "gerado_em": "2026-12-23T00:30:09Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

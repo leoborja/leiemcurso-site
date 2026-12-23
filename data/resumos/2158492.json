@@ -1,0 +1,47 @@
+{
+ "id": 2158492,
+ "titulo": "Dispensa de novas perícias quem recebe aposentadoria por incapacidade ou BPC com incapacidade permanente",
+ "tldr": [
+  "Aposentados cuja perícia constatar incapacidade permanente, irreversível ou irrecuperável, e beneficiários do BPC com impedimento desse tipo, deixam de ser reavaliados, salvo suspeita fundamentada de fraude ou erro.",
+  "Segurados do INSS aposentados ou afastados por incapacidade, beneficiários e candidatos ao BPC e pessoas com aids, Alzheimer, Parkinson e ELA.",
+  "Virou a Lei 15.157, promulgada em 01/07/2025, depois que o Congresso derrubou o veto total dado em 27/11/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-14T22:51:28Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2158492",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1614253",
+ "inteiro_teor": "completo",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/L15157.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "ceb1600c5c10d411",
+ "hash_tramitacao": "37263526cfbf834e",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O BPC é um benefício assistencial pago a pessoas com deficiência de baixa renda. A aposentadoria por incapacidade é paga pelo INSS a quem não pode mais trabalhar. Nos dois casos, a perícia médica do INSS avalia a condição da pessoa.",
+  "na_pratica": [
+   "Aposentados por incapacidade cuja perícia apontar incapacidade permanente, irreversível ou irrecuperável ficam livres de reavaliações, salvo suspeita fundamentada de fraude ou erro.",
+   "Beneficiários do BPC com impedimento permanente, irreversível ou irrecuperável deixam de passar por perícia periódica, com a mesma exceção para fraude ou erro.",
+   "Segurados com aids, Alzheimer, Parkinson ou ELA ficam dispensados das reavaliações do auxílio por incapacidade e da aposentadoria.",
+   "A perícia de segurados e de candidatos ao BPC com aids deve ter ao menos 1 médico especialista em infectologia."
+  ],
+  "hoje": "Antes, segundo a justificação, a lei mandava rever o BPC a cada 2 (dois) anos, e o aposentado por invalidez podia ser chamado para nova avaliação a qualquer momento.",
+  "segundo_o_autor": "Segundo a justificação, pessoas com deficiência definitiva, sem chance de voltar a trabalhar, são obrigadas a apresentar laudos médicos atualizados ao INSS. O autor afirma que, comprovada a incapacidade permanente, o laudo deve ser definitivo, sem novas revisões. Segundo ele, isso reduz a burocracia e evita idas repetidas ao médico. O projeto original não tratava de doenças específicas nem de infectologista na perícia.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-14T22:51:28Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "id": 2554647,
+ "titulo": "Torna digital o pedido de certificado de entidade beneficente e cria aprovação automática após 180 dias",
+ "tldr": [
+  "O pedido e a renovação do certificado de entidade beneficente passam a correr só pela internet. Se o governo não decidir em 180 dias, o pedido é considerado aprovado.",
+  "Entidades beneficentes de assistência social, saúde e educação e os órgãos federais que analisam a certificação.",
+  "Aguarda parecer na Comissão de Previdência, Assistência Social, Infância, Adolescência e Família; o prazo de emendas terminou em 31/08/2026 sem emendas."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T05:24:25Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2554647",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2988337",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei Complementar nº 187, de 2021"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "01cf11bd4b388d46",
+ "hash_tramitacao": "f71709091f7db830",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Lei Complementar 187 define as condições para que entidades beneficentes deixem de pagar contribuições para a seguridade social à União. Para isso, elas precisam de uma certificação concedida pelo governo federal.",
+  "na_pratica": [
+   "Os órgãos responsáveis devem manter um sistema digital único com a lista de exigências, checagem automática de documentos públicos, protocolo automático e andamento em tempo real.",
+   "Pedidos e recursos sem decisão em 180 dias passam a ser considerados aprovados automaticamente.",
+   "Se houver pedido de documento extra, o órgão tem até 30 dias após recebê-lo para se manifestar.",
+   "O sistema deve ter um painel público com total de pedidos, aprovações, recusas, pendências, motivos de recusa e tempo médio de análise."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a burocracia e a demora são os principais entraves à certificação, e é comum pedidos serem recusados por falhas em documentos. O autor afirma que digitalizar o processo e fixar prazos resolve isso. Ele cita que apenas 11.868 de cerca de 815 mil organizações têm o certificado e defende que o tema pode ser tratado por lei comum.",
+  "depende_de": "Entra em vigor 180 dias depois de publicada.",
+  "gerado_em": "2026-12-22T05:24:25Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

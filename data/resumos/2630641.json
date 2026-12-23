@@ -1,0 +1,48 @@
+{
+ "id": 2630641,
+ "titulo": "Muda a contagem de prazos de processos civis em citações feitas por meio eletrônico",
+ "tldr": [
+  "Na citação pelo Domicílio Judicial Eletrônico, o prazo passa a correr só no dia útil seguinte ao quinto dia útil após a confirmação; nos portais dos tribunais, segue a regra própria.",
+  "Partes de processos civis, advogados e tribunais que usam citação eletrônica.",
+  "Recebido pela Comissão de Constituição e Justiça e de Cidadania em 24/07/2026; aguarda designação de relator."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T05:44:18Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2630641",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3143339",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.105, de 2015"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "5ea5c710680ff39f",
+ "hash_tramitacao": "9b139aec3a61e815",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Citação é o aviso oficial de que alguém está sendo processado. O Domicílio Judicial Eletrônico é a plataforma do Conselho Nacional de Justiça que concentra essas comunicações; os tribunais também têm portais próprios.",
+  "na_pratica": [
+   "Quem é citado pelo Domicílio Judicial Eletrônico tem o quinto dia útil após a confirmação excluído da contagem; o prazo começa no dia útil seguinte.",
+   "Comunicações feitas nos sistemas próprios dos tribunais continuam com prazo a partir do dia útil seguinte à consulta ou ao fim do prazo para consultar.",
+   "A regra do quinto dia útil passa a valer só para o Domicílio Judicial Eletrônico."
+  ],
+  "hoje": "Na citação eletrônica, o prazo começa no dia útil seguinte à consulta ou ao fim do prazo para consulta; na citação por meio eletrônico com confirmação, no quinto dia útil seguinte à confirmação.",
+  "segundo_o_autor": "Segundo a justificação, a convivência de duas regras para comunicações eletrônicas gera dúvidas sobre o início dos prazos e risco de perda de prazo. O autor afirma que o texto separa as regras dos portais dos tribunais e do Domicílio Judicial Eletrônico e deixa claro como contar o prazo. Ele diz que o Conselho Nacional de Justiça já adota esse entendimento em resoluções, mas que falta previsão em lei.",
+  "depende_de": "Entra em vigor na data de publicação, sem outra condição prevista no texto.",
+  "gerado_em": "2026-12-22T05:44:18Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

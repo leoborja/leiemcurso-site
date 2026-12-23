@@ -1,0 +1,45 @@
+{
+ "id": 2465779,
+ "titulo": "Permite que empresas do Simples Nacional paguem parte dos impostos do mês e deixem o resto para depois",
+ "tldr": [
+  "Micro e pequenas empresas do Simples podem pagar no mínimo 20% da guia mensal e quitar o restante no mês seguinte ou em até 12 vezes, até 3 vezes por ano.",
+  "Microempresas e empresas de pequeno porte do Simples Nacional e a Receita Federal.",
+  "Em 12/11/2024 a Mesa da Câmara mandou renumerar o texto como projeto de lei complementar, e ele passou a tramitar com outro número."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T16:27:58Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2465779",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2658273",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "6dccee3a586f6bf5",
+ "hash_tramitacao": "6303b08477514fc8",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Simples Nacional é um regime que junta vários impostos de micro e pequenas empresas em uma guia mensal única, o DAS.",
+  "na_pratica": [
+   "Empresas do Simples podem pagar só 20% da guia mensal e somar o resto à guia seguinte, com correção e encargos.",
+   "A empresa pode, em vez disso, parcelar o saldo em até 12 vezes, com correção e encargos.",
+   "O pagamento parcial pode ser usado até 3 vezes por ano, e só de novo depois de quitado o saldo anterior.",
+   "Quem não pagar o saldo tem a dívida inscrita na Dívida Ativa da União."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, as micro e pequenas empresas sofrem com falta de dinheiro em crises e acabam acumulando dívidas de impostos. O autor afirma que o pagamento parcial, parecido com o pagamento mínimo da fatura do cartão de crédito, dá fôlego sem que a empresa fique inadimplente. Ele argumenta que isso preserva a arrecadação no médio prazo.",
+  "depende_de": "A Receita Federal deve regulamentar a lei em até 90 dias depois da publicação.",
+  "gerado_em": "2026-12-22T16:27:58Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

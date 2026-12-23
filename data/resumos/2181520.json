@@ -1,0 +1,49 @@
+{
+ "id": 2181520,
+ "titulo": "Cria cadastro nacional de mandados de apreensão de adolescentes no Conselho Nacional de Justiça",
+ "tldr": [
+  "O juiz deve registrar em até 24 horas, num banco de dados do Conselho Nacional de Justiça, a ordem de apreensão de adolescente acusado de ato infracional. Qualquer policial do país poderá cumpri-la.",
+  "Adolescentes acusados de atos infracionais, juízes, policiais, promotores, a Defensoria Pública e o Conselho Nacional de Justiça.",
+  "Pronto para votação na Comissão de Constituição e Justiça, com parecer favorável e substitutivo. Foi retirado de pauta em 17/12/2025 pela ausência do relator."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T01:09:18Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2181520",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1675946",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 8.069, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "e5a4e61139d7c77c",
+ "hash_tramitacao": "85d5629aa683dd2a",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Ato infracional é a conduta de adolescente que seria crime ou contravenção se praticada por adulto. Quando o adolescente processado não é encontrado, o juiz expede um mandado de busca e apreensão.",
+  "na_pratica": [
+   "O juiz deve registrar o mandado de apreensão do adolescente no banco do Conselho Nacional de Justiça em até 24 horas após expedi-lo.",
+   "Qualquer policial pode cumprir o mandado registrado, mesmo fora da área do juiz que o expediu, e deve avisar o juiz e o promotor do local.",
+   "O adolescente apreendido deve ser informado de seus direitos e, se não indicar advogado, a Defensoria Pública é avisada.",
+   "Fica proibido divulgar atos judiciais, policiais e administrativos sobre adolescentes acusados de ato infracional."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, processos contra adolescentes não localizados ficam parados porque não existe cadastro nacional dos mandados de busca e apreensão. O autor compara com os mandados de prisão de adultos, que já vão para um cadastro único no Conselho Nacional de Justiça e podem ser cumpridos em qualquer estado. Segundo ele, o mesmo sistema deve valer para adolescentes.",
+  "depende_de": "O Conselho Nacional de Justiça deve regulamentar o registro; a lei entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-23T01:09:18Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

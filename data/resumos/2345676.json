@@ -1,0 +1,44 @@
+{
+ "id": 2345676,
+ "titulo": "Define o cálculo do salário mínimo de 2023 com reajuste pela inflação e ganho real de 5,90%",
+ "tldr": [
+  "O salário mínimo de 2023 seria reajustado pela inflação de 2022 medida pelo INPC, de 5,93%, mais 5,90% de ganho real, igual ao crescimento acumulado do PIB entre 2019 e 2022.",
+  "Trabalhadores que recebem salário mínimo e quem tem renda ou benefício atrelado a ele; o efeito é geral.",
+  "Declarado prejudicado em 30/08/2023 pela Comissão de Trabalho, após a Lei 14.663/2023 sobre o tema, e arquivado em 24/10/2023. Tramitava junto (apensado) com outro projeto."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T16:33:16Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2345676",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2230861",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "71a3d62a68a1337a",
+ "hash_tramitacao": "1a1940e1536e2c03",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O salário mínimo é o menor valor que um trabalhador pode receber por mês no país.",
+  "na_pratica": [
+   "O salário mínimo de 2023 passaria a ser corrigido pelo INPC de 2022, índice de inflação do IBGE, de 5,93%.",
+   "Sobre o valor corrigido seriam acrescidos 5,90% de ganho real, igual ao crescimento acumulado da economia de 2019 a 2022.",
+   "O cálculo usaria 3,03% como crescimento da economia em 2022, conforme estimativa do Banco Central de 9 de janeiro de 2023."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, quem venceu a eleição presidencial de 2022 prometeu na campanha retomar os ganhos reais do salário mínimo, mas o Poder Executivo indicou ganho de apenas 1,38%. O autor cita a promessa de fixar o valor em R$ 1.320,00, contra R$ 1.302,00 já definidos por medida provisória. Ele defende que o ganho real reponha todo o crescimento da economia entre 2019 e 2022.",
+  "depende_de": "Valeria a partir de 1º de janeiro de 2023 e entraria em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T16:33:16Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "id": 2313313,
+ "titulo": "Permite corrigir recurso judicial que não comprovou feriado local",
+ "tldr": [
+  "Se quem recorre não prova um feriado local que afeta o prazo, o tribunal manda corrigir a falha em vez de recusar o recurso, ou pode ignorá-la se a informação já estiver no processo eletrônico.",
+  "Partes e advogados que apresentam recursos e os tribunais.",
+  "Virou a Lei 14.939 em 30/07/2024. A Câmara aprovou a mudança do Senado em 08/07/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T00:04:03Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2313313",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2128050",
+ "inteiro_teor": "completo",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/L14939.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "826927a88e293ead",
+ "hash_tramitacao": "46ba5b53f57a1e3b",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Feriados locais podem estender o prazo para recorrer de uma decisão. O Código de Processo Civil exige que quem recorre prove o feriado.",
+  "na_pratica": [
+   "Quem recorre continua tendo de comprovar o feriado local no momento em que apresenta o recurso.",
+   "Se não comprovar, o tribunal deve mandar corrigir a falha.",
+   "O tribunal pode desconsiderar a falha se a informação sobre o feriado já constar do processo eletrônico."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-15T00:04:03Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

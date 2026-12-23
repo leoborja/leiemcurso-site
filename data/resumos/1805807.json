@@ -1,0 +1,50 @@
+{
+ "id": 1805807,
+ "titulo": "Muda as regras para cobrar dívidas reconhecidas pela Justiça do Trabalho",
+ "tldr": [
+  "A CLT ganha novas regras de cobrança: prazo de 8 dias para pagar a condenação, multa de 10%, parcelamento, penhora e leilão preferencialmente eletrônicos e reunião de processos contra o mesmo devedor.",
+  "Trabalhadores e empregadores com processos na Justiça do Trabalho, a União, a Receita Federal e os tribunais do trabalho.",
+  "Veio do Senado e está na Comissão de Trabalho da Câmara, sem relator: o último saiu em 04/02/2026 e o projeto foi devolvido sem parecer em 05/03/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:03:27Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=1805807",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1392963",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Decreto-Lei nº 5.452, de 1943",
+  "Lei nº 8.212, de 1991"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "cd7679fc0e5e91ba",
+ "hash_tramitacao": "6ce5714e1c387ef8",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Depois que a Justiça do Trabalho condena alguém, começa a fase de execução, em que o juiz cobra o valor e pode penhorar bens. Essa fase também cobra contribuições ao INSS ligadas à condenação.",
+  "na_pratica": [
+   "O devedor tem 8 dias, contados da decisão que fecha a conta, para pagar com correção e juros, sob multa de 10%.",
+   "O devedor pode depositar 30% e pagar o resto em até 6 parcelas mensais.",
+   "O juiz deve agir por conta própria para garantir o pagamento, e penhoras e leilões serão feitos preferencialmente por meio eletrônico.",
+   "Sem bens achados, os credores têm 30 dias para indicá-los; se não indicarem, o processo fica arquivado por 1 ano, com o devedor no Banco Nacional de Devedores Trabalhistas."
+  ],
+  "hoje": "O devedor é citado para pagar em 48 horas ou garantir a execução, com depósito, seguro-garantia ou indicação de bens; se não fizer isso, seus bens são penhorados.",
+  "segundo_o_autor": "",
+  "depende_de": "Entra em vigor 90 dias após publicada; penhora e leilão eletrônicos dependem de regras do Conselho Superior da Justiça do Trabalho e dos tribunais.",
+  "gerado_em": "2026-12-23T00:03:27Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

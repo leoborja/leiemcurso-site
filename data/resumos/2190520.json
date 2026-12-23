@@ -1,0 +1,49 @@
+{
+ "id": 2190520,
+ "titulo": "Obriga empresas a informar à Receita Federal quem são as pessoas que de fato as controlam",
+ "tldr": [
+  "Empresas e entidades com CNPJ devem declarar seus donos reais, os beneficiários finais. Parte dos dados fica pública na internet, e quem não declarar tem o CNPJ suspenso e fica impedido de usar bancos.",
+  "Empresas, associações, cooperativas e fundações com CNPJ, inclusive estrangeiras com atividade no Brasil, a Receita Federal e as Juntas Comerciais.",
+  "Aguarda relatoria na Comissão de Finanças e Tributação desde 29/05/2024. Antes, a Comissão de Indústria, Comércio e Serviços aprovou, em 28/05/2024, parecer pela rejeição."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T01:34:40Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2190520",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1707393",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.430, de 1996"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "4207a899e3cfe808",
+ "hash_tramitacao": "5c384b944412e14f",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Beneficiário final é a pessoa física que, no fim da cadeia, é dona de uma empresa ou a controla, mesmo por meio de outras empresas. O texto define essa figura e entrega a coleta dos dados à Receita Federal e às Juntas Comerciais.",
+  "na_pratica": [
+   "É beneficiário final quem tem pelo menos 15% do capital ou dos votos, ou quem tem preponderância nas decisões e pode eleger ou remover a maioria dos administradores.",
+   "As entidades declaram os dados na abertura, atualizam em até 30 dias após qualquer mudança e confirmam tudo todo ano até 15 de março.",
+   "Nome, ano de nascimento, nacionalidade e país de residência do beneficiário final ficam públicos na internet, em formato aberto.",
+   "Quem não declarar tem o CNPJ suspenso e não pode movimentar contas, aplicar ou pegar empréstimos; quem mentir responde por crime e pelos danos."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, empresas pouco transparentes, como offshores, são usadas para esconder dinheiro ilícito e fugir de impostos. O autor cita que estudo do Banco Mundial encontrou essas estruturas em 70% de 200 casos de grande corrupção. Segundo ele, o cadastro segue recomendações do G-20 e leis da União Europeia, e o limite de 15% fica entre o de outros países.",
+  "depende_de": "O texto não diz quando entra em vigor; a Receita Federal deve adaptar seu sistema e publicar manuais.",
+  "gerado_em": "2026-12-23T01:34:40Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

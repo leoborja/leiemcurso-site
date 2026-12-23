@@ -1,0 +1,43 @@
+{
+ "id": 2532058,
+ "titulo": "Restabelece a isenção de imposto de importação para compras do exterior de até US$ 50",
+ "tldr": [
+  "Compras do exterior de até US$ 50 ficam com alíquota zero; acima disso, a alíquota é de 60%, com desconto de US$ 20 no imposto.",
+  "Consumidores que compram produtos do exterior e a Receita Federal.",
+  "Recebeu parecer pela aprovação, com texto alternativo, em comissão da Câmara, mas foi declarado prejudicado em 04/11/2026, junto com o PL 3368/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:48:09Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2532058",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2949317",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "deb6464a6b8722ed",
+ "hash_tramitacao": "5227c8d7834ac4ab",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Imposto de Importação é cobrado pela União sobre produtos vindos do exterior. Encomendas internacionais pagam por um sistema simplificado, com alíquotas por faixa de valor.",
+  "na_pratica": [
+   "Quem compra do exterior até US$ 50 deixa de pagar Imposto de Importação.",
+   "Compras acima de US$ 50 pagam 60%, com dedução de US$ 20 no valor do imposto."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a taxa de 20% fez consumidores desistirem de compras e limitou o acesso a produtos indisponíveis no país. O autor afirma que a isenção reduz custos da Receita Federal e dos Correios e diminui a burocracia. Ele argumenta que essas remessas são uma fração pequena do mercado e não pesam no orçamento.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-22T04:48:09Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

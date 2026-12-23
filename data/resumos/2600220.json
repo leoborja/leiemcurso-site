@@ -1,0 +1,49 @@
+{
+ "id": 2600220,
+ "titulo": "Cria certidão provisória de terra rural para obter crédito quando a regularização demorar mais de 24 meses",
+ "tldr": [
+  "Se o pedido de regularização da terra ficar 24 meses sem decisão, o órgão emite uma certidão provisória que permite ao produtor pedir crédito rural com dinheiro público.",
+  "Produtores rurais com pedido de regularização fundiária pendente, órgãos fundiários, bancos de crédito rural e a União.",
+  "Aguarda parecer na Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural; o prazo de emendas terminou em 08/04/2026 sem emendas."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T05:16:32Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2600220",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3077395",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.465, de 2017"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "af2756d2625317b1",
+ "hash_tramitacao": "e0acf77bb300d0b9",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Regularização fundiária rural é o processo público para dar título de propriedade a quem ocupa terra no campo. Sem esse título, o produtor tem dificuldade de oferecer a terra como garantia para empréstimos rurais.",
+  "na_pratica": [
+   "O órgão fundiário deve emitir a certidão se o pedido completo ficar 24 meses sem decisão nem aviso de pendências.",
+   "O texto lista condições ligadas por 'ou': imóvel em cadastro oficial; sem sobreposição total com terra indígena demarcada ou área de proteção integral; ou sem decisão definitiva contra a ocupação.",
+   "Bancos de crédito rural devem aceitar a certidão, mas podem analisar risco e pedir outras garantias.",
+   "Se a garantia principal for o próprio imóvel, a União cobre o risco residual quando a certidão cair só por erro ou demora injustificada do órgão e o produtor agiu de boa-fé."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, produtores protocolam o pedido de regularização e esperam anos sem resposta, sem poder usar a terra como garantia de crédito. O autor cita auditoria do Tribunal de Contas da União segundo a qual Mato Grosso levaria 178 anos para concluir seus processos. Ele afirma que a certidão não antecipa o título nem afrouxa controles ambientais.",
+  "depende_de": "Depende de regulamento e de normas do Conselho Monetário Nacional; o texto não indica a fonte dos recursos para a União cobrir perdas dos bancos.",
+  "gerado_em": "2026-12-22T05:16:32Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

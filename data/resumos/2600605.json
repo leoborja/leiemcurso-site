@@ -1,0 +1,49 @@
+{
+ "id": 2600605,
+ "titulo": "Define regra nacional para calcular o IPVA com tabela de preço de fábrica e desconto por idade do veículo",
+ "tldr": [
+  "A base do IPVA passa a ser o valor do veículo novo sem impostos, reduzido conforme a idade, até 26% após 15 anos. Preço de mercado fica proibido, salvo de forma temporária quando faltar valor na tabela nacional.",
+  "Donos de veículos, estados e Distrito Federal, fabricantes e importadores e a Secretaria Nacional de Trânsito.",
+  "Aguarda parecer na Comissão de Viação e Transportes, que designou relatora em 08/04/2026. Tramita com prioridade e precisa ir ao Plenário."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T05:16:32Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2600605",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3078109",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "90059a60fbe201fa",
+ "hash_tramitacao": "4cc86e176eaf91a4",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O IPVA é o imposto anual que donos de veículos pagam aos estados e ao Distrito Federal. A Constituição permite que lei complementar fixe regras gerais sobre a base de cálculo dos impostos.",
+  "na_pratica": [
+   "A Secretaria Nacional de Trânsito passa a manter tabela nacional pública com o valor de cada modelo novo sem impostos.",
+   "A base de cálculo cai com a idade: 88% do valor base com 1 ano, 57% com 5 anos, 38% com 10 e 26% com 15 anos ou mais.",
+   "Fabricantes e importadores devem fornecer dados de preço; informação falsa ou omissão intencional sujeita a sanções do regulamento.",
+   "Estados continuam definindo alíquotas e isenções e têm até 24 meses para migrar os casos ainda sem valor na tabela."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o IPVA costuma ser calculado por tabelas de preço de mercado, o que gera oscilações, disputas judiciais e distorções. O autor afirma que uma tabela nacional com dados de fabricantes e uma depreciação fixa de 15 anos tornam o cálculo previsível e verificável. Ele diz que os estados mantêm autonomia sobre alíquotas e isenções.",
+  "depende_de": "Entra em vigor 180 dias após a publicação e vale a partir do ano seguinte; depende de regulamento para o envio de dados pelos fabricantes.",
+  "gerado_em": "2026-12-22T05:16:32Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

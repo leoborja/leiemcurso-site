@@ -1,0 +1,48 @@
+{
+ "id": 2413764,
+ "titulo": "Amplia desconto nas tarifas de transmissão e distribuição para pequenas hidrelétricas",
+ "tldr": [
+  "Pequenas hidrelétricas de até 5.000 kW, só registradas na ANEEL, passam a ser compensadas pelo risco de falta de água com desconto de 100%, e não 50%, nas tarifas de uso da rede, por até 7 anos.",
+  "Pequenas usinas hidrelétricas de até 5.000 kW sem outorga, registradas na ANEEL.",
+  "A Comissão de Minas e Energia aprovou parecer com texto alternativo em 20/05/2026. Desde 21/05/2026 está em outra comissão, aguardando relator."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T07:40:31Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2413764",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2376922",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.203, de 2015"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "5cc3e65fe03eec7b",
+ "hash_tramitacao": "63cbbd65082ee465",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Usinas hidrelétricas dividem entre si o risco de gerar menos por falta de chuva num mecanismo comum. A lei permite que elas renegociem esse risco, com aval da ANEEL, agência que regula o setor elétrico, mediante contrapartida.",
+  "na_pratica": [
+   "Centrais hidrelétricas de até 5.000 kW, só registradas na ANEEL, passam a entrar na compensação pelo risco de falta de água.",
+   "O desconto nas tarifas de uso das redes de transmissão e distribuição sobe de 50% para 100%, limitado a 7 anos.",
+   "O valor considera a correção pelo IPCA e a média de preços de energia da primeira semana de janeiro de 2024."
+  ],
+  "hoje": "A lei permite renegociar o risco de falta de água das usinas que participam do mecanismo comum, com aval da ANEEL e contrapartida dos geradores.",
+  "segundo_o_autor": "Segundo a justificação, desde 2015 as usinas do mecanismo comum passaram a receber bem menos do que sua garantia, chegando a cerca de 50% em alguns meses, o que gerou ações na Justiça. O autor afirma que a solução de 2015 só atendeu usinas que vendem a distribuidoras. Segundo ele, incluir as pequenas centrais mantém as atuais e incentiva novos investimentos.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T07:40:31Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

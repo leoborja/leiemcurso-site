@@ -1,0 +1,44 @@
+{
+ "id": 2640817,
+ "titulo": "Cria alerta oficial quando o preço da cesta básica sobe muito acima da meta de inflação",
+ "tldr": [
+  "Se a inflação dos alimentos da cesta básica em uma capital passar em 50% o teto da meta, um relatório é enviado ao governo, que tem 30 dias para propor medidas.",
+  "Famílias de baixa renda, o Ministério do Desenvolvimento e Assistência Social, a Conab e o Congresso Nacional.",
+  "Aguarda parecer do relator na Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural da Câmara; o prazo de emendas terminou em 14/12/2026 sem emendas."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:23:03Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2640817",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3164572",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "e17caf4a454b8d04",
+ "hash_tramitacao": "59031f9df6ba752c",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Cesta Básica Nacional de Alimentos foi criada pela reforma tributária. A meta de inflação é fixada pelo Conselho Monetário Nacional, e o IBGE mede os preços pelo IPCA.",
+  "na_pratica": [
+   "O órgão de monitoramento deve enviar relatório imediato ao ministério e ao Congresso quando a inflação de 12 meses da cesta numa capital passar em 50% o teto da meta.",
+   "O Ministério do Desenvolvimento e Assistência Social tem 30 dias para fazer parecer com recomendações.",
+   "As recomendações devem incluir pedido de crédito extra para programas de renda, uso de estoques da Conab e propostas de subsídio."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, alimentos pesam mais no orçamento dos pobres, e altas regionais de preço ampliam a fome, sobretudo no Norte e Nordeste. O autor afirma que um gatilho com critérios fixos obriga o governo a dar uma resposta rápida. Ele diz que o texto só recomenda medidas, sem invadir competências de estados.",
+  "depende_de": "Entra em vigor na publicação; as medidas sugeridas devem respeitar a Lei de Responsabilidade Fiscal.",
+  "gerado_em": "2026-12-23T00:23:03Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

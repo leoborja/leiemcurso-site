@@ -1,0 +1,45 @@
+{
+ "id": 2424078,
+ "titulo": "Cria portabilidade automática de salário e empréstimo pago com débito direto na conta-salário",
+ "tldr": [
+  "O trabalhador poderia levar o salário para o banco que escolher. Criaria um crédito pago por débito na conta-salário e permitiria cobrar parcelas atrasadas em contas de outros bancos.",
+  "Trabalhadores com carteira assinada, bancos e instituições de pagamento, e o Banco Central.",
+  "Retirado pelo autor em 10/05/2024, a pedido dele, e não tramita mais."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T02:56:02Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2424078",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2401665",
+ "inteiro_teor": "cortado",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "ba6be3668a79910a",
+ "hash_tramitacao": "87ee6d36f843dbe9",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Conta-salário é a conta aberta pelo empregador num banco escolhido por ele para depositar o salário. O Banco Central autoriza e fiscaliza bancos e instituições de pagamento.",
+  "na_pratica": [
+   "Bancos teriam de oferecer a portabilidade de salário em canais digitais e atender o pedido em até 2 dias úteis.",
+   "O trabalhador poderia autorizar o banco a descontar da conta-salário as parcelas de um empréstimo.",
+   "Com autorização do cliente, o banco credor poderia debitar parcelas atrasadas em contas dele em outros bancos.",
+   "Compartilhar dados sem autorização do trabalhador sujeitaria o banco a penalidades definidas pelo Banco Central."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o crédito consignado só funciona para servidores públicos e aposentados do INSS, deixando de fora o trabalhador do setor privado. O autor afirma que o novo crédito com desconto na conta-salário alcança esse trabalhador. Ele diz que a portabilidade automática aumenta a concorrência e incentiva melhores serviços e condições.",
+  "depende_de": "O Banco Central teria de regulamentar a portabilidade em até 180 dias, e o Conselho Monetário Nacional, criar o sistema de troca de dados.",
+  "gerado_em": "2026-12-23T02:56:02Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

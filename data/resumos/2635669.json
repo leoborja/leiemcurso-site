@@ -1,0 +1,48 @@
+{
+ "id": 2635669,
+ "titulo": "Permite ao juiz pedir dados a bancos e órgãos para achar e pagar consumidores lesados em ações coletivas",
+ "tldr": [
+  "O juiz poderá requisitar dados de bancos, empresas de cartão e órgãos públicos para identificar consumidores prejudicados. Quando possível, o dinheiro da indenização irá direto a eles.",
+  "Consumidores lesados em ações coletivas, bancos, empresas de pagamento e de cartão, órgãos públicos e a Justiça.",
+  "Aguarda parecer na Comissão de Defesa do Consumidor da Câmara; o prazo de emendas terminou em 14/10/2026 sem nenhuma apresentada."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:50:46Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2635669",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3154270",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.078, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "ceb67e6f65f92f84",
+ "hash_tramitacao": "a566a7bcc01d3a83",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Em ações coletivas de consumo, a empresa condenada indeniza um grupo de consumidores. Se poucos se apresentam, entidades autorizadas podem cobrar a indenização, que vai para um fundo público de reparação de direitos coletivos.",
+  "na_pratica": [
+   "O juiz pode requisitar informações a bancos, empresas de pagamento, administradoras de cartão e órgãos públicos para identificar os consumidores lesados.",
+   "O pedido de dados deve respeitar as regras de proteção de dados pessoais e de sigilo.",
+   "Sempre que possível, a indenização deve ser paga diretamente aos consumidores identificados, conforme a sentença."
+  ],
+  "hoje": "Se em um ano não aparecerem interessados em número compatível com o dano, entidades autorizadas podem cobrar a indenização, que vai para um fundo público, e não aos consumidores.",
+  "segundo_o_autor": "Segundo a justificação, poucos consumidores pedem a indenização porque é difícil identificá-los, sobretudo em operações eletrônicas e financeiras. O autor afirma que bancos e empresas de cartão têm dados que permitem achar os lesados. Ele cita uma decisão recente do Superior Tribunal de Justiça que admitiu a requisição desses dados.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-23T00:50:46Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

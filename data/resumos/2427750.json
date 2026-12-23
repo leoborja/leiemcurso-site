@@ -1,0 +1,49 @@
+{
+ "id": 2427750,
+ "titulo": "Obriga notas fiscais a mostrar quanto do que o Estado arrecada vai para salários de servidores",
+ "tldr": [
+  "Notas fiscais passam a trazer a arrecadação federal do ano anterior, o gasto com folha de pagamento e, em destaque, o percentual da arrecadação gasto com o funcionalismo. Também inclui os novos tributos da reforma na lista exibida.",
+  "Empresas que emitem notas fiscais e consumidores em geral.",
+  "Aprovado nas comissões de Indústria (12/11/2024) e de Defesa do Consumidor (08/10/2025); aguarda relator na Comissão de Administração e Serviço Público desde 03/11/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T14:39:18Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2427750",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2409160",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Constituição Federal",
+  "Lei nº 12.741"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "dc9d3bb4358e9fcf",
+ "hash_tramitacao": "d605270faf9841a3",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Lei de transparência fiscal obriga que documentos fiscais de vendas ao consumidor mostrem o valor aproximado dos impostos embutidos no preço. A reforma tributária de 2023 criou novos tributos, como o IBS.",
+  "na_pratica": [
+   "Empresas passam a ter de incluir nas notas fiscais o IBS, o imposto de importação e a nova contribuição sobre bens e serviços na conta dos tributos.",
+   "Notas fiscais devem trazer o valor aproximado arrecadado pela União no ano anterior e o gasto com folha de pagamento da União, do estado e do município.",
+   "As notas devem exibir em letras maiores a frase 'O Estado brasileiro gasta (percentual)% da sua arrecadação com o funcionalismo público', atualizada a cada ano."
+  ],
+  "hoje": "As notas já devem informar o valor aproximado de tributos como ICMS, ISS, IPI, IOF, PIS/Pasep, Cofins e Cide, sem dados sobre gastos do governo.",
+  "segundo_o_autor": "Segundo a justificação, a lei precisa ser ajustada às mudanças da reforma tributária de 2023. O autor afirma que mostrar a arrecadação e o gasto com folha de pagamento nas notas dá transparência ao uso do dinheiro público. Segundo ele, a mensagem em destaque estimula um debate público mais informado sobre os gastos do Estado.",
+  "depende_de": "Entra em vigor 180 dias depois de publicada.",
+  "gerado_em": "2026-12-22T14:39:18Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

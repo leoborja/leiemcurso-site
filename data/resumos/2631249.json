@@ -1,0 +1,45 @@
+{
+ "id": 2631249,
+ "titulo": "Cria sistema nacional que usa dados públicos para medir a eficiência da administração pública",
+ "tldr": [
+  "O governo passa a ter um sistema técnico que cruza dados de orçamento, contratos e programas para gerar indicadores de eficiência e riscos, publicados em portal aberto, sem aplicar punições.",
+  "Órgãos da administração pública federal e, depois, estados e municípios; tribunais de contas e órgãos de controle.",
+  "Aguarda escolha de relator na Comissão de Administração e Serviço Público da Câmara, que recebeu o projeto em 13/10/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:50:46Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2631249",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3144289",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "ceff05eafeda0f03",
+ "hash_tramitacao": "836110e2cf15a122",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O sistema seria um conjunto de painéis e análises estatísticas sobre gastos e resultados do governo, coordenado por um órgão técnico definido pelo Poder Executivo, com um comitê independente para validar os métodos.",
+  "na_pratica": [
+   "O sistema deve usar, de preferência, dados já existentes, como execução do orçamento, contratos e convênios, e publicá-los em formato aberto.",
+   "Os métodos e os códigos de programação usados devem ser públicos e auditáveis.",
+   "Os relatórios servem só como orientação: não geram punição automática nem obrigam o gestor a decidir algo.",
+   "A implantação começa com programas federais e depois se estende a estados e municípios."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o governo produz muitos dados, mas tem pouca capacidade de analisá-los e comparar resultados. O autor afirma que o sistema transforma esses dados em indicadores e permite achar falhas antes do desperdício. Ele dá como exemplo a detecção de preços muito diferentes entre órgãos em compras públicas.",
+  "depende_de": "Depende de regulamentação pelo Poder Executivo, que define o órgão coordenador; entra em vigor na publicação. O texto não indica a fonte dos recursos.",
+  "gerado_em": "2026-12-23T00:50:46Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

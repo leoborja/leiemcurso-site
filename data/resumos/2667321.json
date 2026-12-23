@@ -1,0 +1,49 @@
+{
+ "id": 2667321,
+ "titulo": "Obriga órgãos ambientais a proteger e garantir a continuidade de suas bases de dados",
+ "tldr": [
+  "Órgãos ambientais passam a ter de inventariar bases de dados, fazer cópias de segurança, registrar versões e garantir a recuperação dos dados quando trocarem de fornecedor.",
+  "Órgãos e entidades do Sistema Nacional do Meio Ambiente e empresas e parceiros que armazenam ou processam seus dados.",
+  "Apresentado na Câmara em 17/12/2026; aguarda distribuição às comissões."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T05:01:37Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667321",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3219203",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 10.650, de 2003"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "63b862ebb3488979",
+ "hash_tramitacao": "c4b42333c529d58b",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Sisnama é o conjunto de órgãos públicos de meio ambiente. Uma lei de 2003 trata do acesso público aos dados e informações ambientais que esses órgãos guardam.",
+  "na_pratica": [
+   "Os órgãos ambientais devem manter inventário público das bases de dados, com responsáveis, finalidade e frequência de atualização.",
+   "Os órgãos devem fazer cópias de segurança, testar a recuperação e ter procedimentos para responder e comunicar incidentes.",
+   "Contratos com fornecedores devem garantir a devolução dos dados ao fim do vínculo e limitar seu uso, inclusive para treinar inteligência artificial.",
+   "Classificar uma base como estratégica não basta para restringir o acesso, que depende de lei e decisão justificada."
+  ],
+  "hoje": "Qualquer pessoa pode pedir por escrito informações ambientais aos órgãos do Sisnama, que devem responder em até trinta dias, ressalvados sigilos protegidos por lei.",
+  "segundo_o_autor": "Segundo a justificação, séries históricas de dados ambientais reúnem décadas de registros cuja perda dificilmente seria reparada, e plataformas podem parar por falha, incidente de segurança ou fim de contrato. O autor afirma que cópias, documentação e planos de transição reduzem esse risco. Ele cita o apoio de R$ 147,6 milhões do Fundo Amazônia ao projeto SIM-Biomas, do INPE.",
+  "depende_de": "Entra em vigor 180 dias após publicada; depois disso, os órgãos têm 180 dias para fazer um plano de adequação das bases existentes.",
+  "gerado_em": "2026-12-22T05:01:37Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

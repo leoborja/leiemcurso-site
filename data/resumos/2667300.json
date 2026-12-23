@@ -1,0 +1,51 @@
+{
+ "id": 2667300,
+ "titulo": "Cria regras de rastreamento da madeira nativa da extração à venda final e prevê punições para fraudes",
+ "tldr": [
+  "Cada lote ou tora de madeira nativa passa a ter vínculo verificável com a autorização de origem, e os saldos eletrônicos precisam bater com o estoque físico. O texto cria infrações e regras para compras públicas.",
+  "Empresas que extraem, transportam, armazenam, processam e vendem madeira nativa, órgãos ambientais da União e dos estados e órgãos públicos que compram madeira.",
+  "Apresentado na Câmara em 17/12/2026; aguarda envio às comissões."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T05:01:37Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667300",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3219174",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 12.651, de 2012",
+  "Lei nº 9.605, de 1998",
+  "Lei nº 6.938, de 1981"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "a8535d8a59a533cf",
+ "hash_tramitacao": "3192dab3e1aad74b",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Código Florestal prevê um sistema nacional que integra os controles federais e estaduais de origem da madeira e exige documento de origem para transporte e armazenamento.",
+  "na_pratica": [
+   "Na exploração com inventário árvore por árvore, cada árvore autorizada recebe marcação física durável e código digital único ligado às toras; nos demais casos, o controle é feito por lotes.",
+   "Serrarias e depósitos devem registrar entradas, saídas, estoques e perdas e conferir, ao menos uma vez por ano, o estoque físico com o saldo do sistema.",
+   "Saldos eletrônicos de madeira não podem ser vendidos ou transferidos separados da madeira real.",
+   "As novas sanções só valem a partir da data fixada em cronograma para cada obrigação."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, madeira extraída ilegalmente ganha aparência de regular por meio de documentos e saldos eletrônicos. O autor afirma que exigir correspondência entre autorização, madeira existente e saldos reduz essa fraude e protege quem trabalha de forma legal. Ele cita estudo do Ipea de 2024 que aponta a rastreabilidade como instrumento contra a concorrência desleal.",
+  "depende_de": "Entra em vigor 180 dias após publicada; cada obrigação depende de cronograma, e a implantação segue as disponibilidades do orçamento.",
+  "gerado_em": "2026-12-22T05:01:37Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

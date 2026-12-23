@@ -1,0 +1,49 @@
+{
+ "id": 2550760,
+ "titulo": "Suspende a geração de novas cobranças mensais do MEI após 6 meses seguidos sem pagamento",
+ "tldr": [
+  "Depois de 6 meses consecutivos sem pagar a guia mensal, o MEI deixa de receber novas cobranças até quitar ou parcelar a dívida, ou pedir para continuar no regime. A dívida antiga segue cobrável.",
+  "Microempreendedores individuais (MEI) inadimplentes, a Receita Federal e o Comitê Gestor do Simples Nacional.",
+  "Aprovado na Comissão de Indústria, Comércio e Serviços em 28/04/2026. Desde 04/05/2026 aguarda relator na Comissão de Finanças e Tributação; depois vai ao Plenário."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:30:57Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2550760",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2981645",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei Complementar nº 123, de 2006"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "a65870ce1117767a",
+ "hash_tramitacao": "e37a5e42f9393b89",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O MEI é um regime para pequenos empreendedores com receita de até R$ 81.000,00 por ano, que pagam impostos em valor fixo mensal por uma guia única, o DAS-MEI. As regras do Simples Nacional são definidas por um comitê gestor com União, estados e municípios.",
+  "na_pratica": [
+   "O MEI com 6 meses seguidos sem pagar o DAS-MEI deixa de ter novas guias mensais geradas automaticamente.",
+   "A suspensão não tira o MEI do regime nem cancela sua inscrição, e ele deve ser avisado por meio eletrônico pela Receita ou outro canal oficial.",
+   "As dívidas já existentes continuam sujeitas a cobrança, inscrição em dívida ativa e parcelamento.",
+   "A geração das guias volta sozinha quando o MEI paga ou parcela os débitos antigos."
+  ],
+  "hoje": "Hoje o MEI paga um valor fixo mensal no Simples Nacional, independentemente do que faturou no mês.",
+  "segundo_o_autor": "Segundo a justificação, o MEI que deixa de pagar continua acumulando cobranças mensais que viram dívidas quase impossíveis de quitar. A pausa daria tempo para quitar, parcelar ou fechar a empresa antes disso. O autor afirma que a medida também reduz o uso do MEI só para obter benefícios como previdência e mantém a exclusão automática após 12 meses já prevista em lei.",
+  "depende_de": "O Comitê Gestor do Simples Nacional tem até 90 dias após a publicação para regulamentar a suspensão.",
+  "gerado_em": "2026-12-22T04:30:57Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

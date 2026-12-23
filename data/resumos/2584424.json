@@ -1,0 +1,49 @@
+{
+ "id": 2584424,
+ "titulo": "Muda as regras de envio de dados de cartórios de registro civil ao INSS",
+ "tldr": [
+  "Cartórios passam a disponibilizar ao INSS, por sistema eletrônico nacional, registros de nascimentos, casamentos e óbitos, com regra de proteção de dados e preferência por consulta direta.",
+  "Cartórios de registro civil, o INSS e órgãos públicos que consultam esses dados, além das pessoas registradas.",
+  "Aguarda parecer na Comissão de Previdência, Assistência Social, Infância, Adolescência e Família; o prazo de emendas terminou em 01/09/2026 sem emendas."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T05:24:25Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2584424",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3045073",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.212, de 1991"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "dc4194ea54f2639f",
+ "hash_tramitacao": "b4943ab279e02162",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Os cartórios de registro civil registram nascimentos, casamentos e óbitos. O INSS usa esses dados para conceder e cortar benefícios, como no caso de morte do segurado.",
+  "na_pratica": [
+   "Cartórios de registro civil passam a disponibilizar só ao INSS, em até 1 dia útil, a lista de registros pelo Serviço Eletrônico de Registros Públicos.",
+   "Cartórios devem avisar o INSS de mudanças nos dados já informados, como CPF e data de nascimento.",
+   "Órgãos públicos devem consultar os dados direto no sistema eletrônico, sob fiscalização da Justiça; o envio em massa só vale se isso for inviável.",
+   "O uso das informações deve seguir a Lei Geral de Proteção de Dados."
+  ],
+  "hoje": "Hoje o cartório envia ao INSS, em até 1 dia útil, pelo Sistema Nacional de Informações de Registro Civil, nascimentos, casamentos, óbitos e também averbações, anotações e retificações.",
+  "segundo_o_autor": "Segundo a justificação, o modelo de envio periódico de dados ficou ultrapassado com a criação do serviço eletrônico de registros públicos em 2022. O autor afirma que a consulta direta é mais segura e evita envio repetido de dados. Ele argumenta que o texto se alinha à lei de proteção de dados e mantém alternativas quando o acesso direto não for possível.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T05:24:25Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

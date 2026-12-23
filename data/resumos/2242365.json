@@ -1,0 +1,44 @@
+{
+ "id": 2242365,
+ "titulo": "Cria lista única por estado de pacientes à espera de internação durante a emergência da covid-19",
+ "tldr": [
+  "Leitos vagos, públicos e privados, passam a ser ocupados pela ordem de chegada dos pacientes com indicação de internação, numa lista pública por estado. O SUS paga as internações em hospitais privados.",
+  "Pacientes com indicação de internação, hospitais públicos e privados e gestores do SUS federal, estaduais e municipais.",
+  "Está na Comissão de Saúde da Câmara, aguardando parecer. Em 14/06/2023 a comissão aprovou pedido para declarar prejudicadas propostas ligadas à covid-19."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:57:34Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2242365",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1871582",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "1c5fbabea29af0e0",
+ "hash_tramitacao": "aa7dbfcc29ebd7d5",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "",
+  "na_pratica": [
+   "Os gestores de saúde de cada estado devem montar uma lista dos pacientes com indicação médica de internação, ordenada pela chegada ao hospital.",
+   "Hospitais públicos e privados passam a ocupar leitos vagos seguindo essa lista; o SUS reembolsa as internações privadas pelos valores da sua tabela.",
+   "Os estados e o Ministério da Saúde devem publicar a lista na internet, e todas as esferas do SUS, o número de leitos vagos e ocupados."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a pandemia pode esgotar os leitos e abrir espaço para que a internação siga critérios pessoais, com privilégios para alguns. O autor afirma que a ordem de chegada é um critério objetivo e que a divulgação da lista permite aos próprios pacientes fiscalizar. Ele diz que a regra deve durar só enquanto durar a emergência da covid-19.",
+  "depende_de": "Entra em vigor na publicação e perde efeito quando terminar a emergência nacional de saúde decretada por causa da covid-19.",
+  "gerado_em": "2026-12-22T15:57:34Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

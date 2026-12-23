@@ -1,0 +1,49 @@
+{
+ "id": 2355719,
+ "titulo": "Muda o repasse da merenda escolar para dar mais dinheiro por aluno pobre e reajustar valores todo ano",
+ "tldr": [
+  "O valor federal por aluno passa a ser ao menos 25% maior para estudantes pobres e 50% maior para os extremamente pobres. Os valores por aluno passam a ser corrigidos todo ano pela inflação medida pelo IPCA.",
+  "Estados, municípios e Distrito Federal que recebem verba da merenda e alunos da educação básica pública em situação de pobreza.",
+  "Tramita junto com o PL 3086/2019 e está na Comissão de Educação da Câmara. Último andamento em 03/09/2026, quando outro projeto foi juntado a ele."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T05:13:58Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2355719",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2257499",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 11.947, de 2009"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "84985ba728ca42ab",
+ "hash_tramitacao": "eebbd81835658c53",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O PNAE é o programa federal da merenda escolar: a União repassa, pelo FNDE (fundo federal da educação), dinheiro a estados, municípios e escolas federais, que só pode ser usado para comprar alimentos para alunos da educação básica pública.",
+  "na_pratica": [
+   "O repasse a cada rede passa a ser calculado pelo valor por aluno, vezes o número de matriculados, vezes os dias letivos.",
+   "Alunos em situação de pobreza passam a valer pelo menos 25% a mais no cálculo; os em extrema pobreza, pelo menos 50% a mais.",
+   "Os valores por aluno passam a ser reajustados todo ano pela inflação (IPCA) dos 12 meses anteriores.",
+   "O conselho do FNDE continua a definir os demais critérios de divisão do dinheiro."
+  ],
+  "hoje": "O repasse é calculado pelo número de alunos matriculados segundo o censo escolar, e o conselho do FNDE define os valores por aluno, sem diferença por renda nem reajuste anual obrigatório em lei.",
+  "segundo_o_autor": "Segundo a justificação, os valores por aluno são iguais para todas as redes, e as que atendem alunos mais pobres ou têm menos dinheiro recebem o mesmo que as mais ricas. O autor propõe pesos maiores para matrículas de alunos vulneráveis, com base em estudo do movimento Todos pela Educação. Ele cita que os valores ficaram sem alteração de 2017 até o reajuste de 2023 e por isso inclui a correção anual.",
+  "depende_de": "Os limites de renda que definem pobreza e extrema pobreza serão fixados em regulamento. Entra em vigor na publicação.",
+  "gerado_em": "2026-12-22T05:13:58Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

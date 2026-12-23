@@ -1,0 +1,46 @@
+{
+ "id": 1202402205,
+ "titulo": "Define regras para vistorias de veículos usados vendidos por lojas e cobra taxa de transferência uma só vez",
+ "tldr": [
+  "A taxa estadual de transferência em vendas de seminovos por lojas passa a ser cobrada uma vez, na saída do estoque. Regras sobre vistoria cautelar e empresas credenciadas estão suspensas por decisão judicial.",
+  "Concessionárias e lojas de veículos usados, empresas credenciadas de vistoria, compradores de veículos e o órgão estadual de trânsito.",
+  "Virou a Lei nº 25.384 em 24/07/2025, com veto parcial. A Assembleia derrubou o veto e promulgou os trechos vetados em 15/09/2025; o Tribunal de Justiça suspendeu esses trechos em 17/04/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T03:24:53Z",
+ "revisado": false,
+ "url_fonte": "https://www.almg.gov.br/projetos-de-lei/PL/2205/2024",
+ "url_inteiro_teor": "https://www.almg.gov.br/atividade-parlamentar/projetos-de-lei/texto/?tipo=PL&num=2205&ano=2024",
+ "inteiro_teor": "completo",
+ "texto_final": "https://www.almg.gov.br/legislacao-mineira/texto/LEI/25384/2025/",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "563d87b3dbe81755",
+ "hash_tramitacao": "284479b60f4b50e1",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A vistoria cautelar é uma checagem da identificação e da situação do veículo antes da venda. A lei prevê que ela seja feita por empresas credenciadas pela Coordenadoria Estadual de Gestão de Trânsito.",
+  "na_pratica": [
+   "Lojas que vendem seminovos pagam a taxa de transferência uma única vez, na conclusão da venda registrada no sistema nacional de veículos em estoque.",
+   "Continua obrigatória a vistoria de identificação na saída do estoque, salvo na transferência de estoque entre lojistas.",
+   "Trechos suspensos pela Justiça previam vistoria cautelar por empresa credenciada, ao preço de 60 Ufemgs, e distribuição aleatória das vistorias.",
+   "Também está suspenso o limite de empresas de vistoria por município e o máximo de dezesseis vistorias por dia por vistoriador."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "",
+  "depende_de": "Entrou em vigor trinta dias após a publicação; o limite de empresas por município depende de regulamento, e os trechos promulgados estão suspensos pela Justiça.",
+  "gerado_em": "2026-12-22T03:24:53Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}
