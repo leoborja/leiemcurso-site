@@ -1,0 +1,51 @@
+{
+ "id": 2401662,
+ "titulo": "Cria programa contínuo, enquanto durar a fila, para reduzir espera no INSS com pagamento extra a servidores",
+ "tldr": [
+  "Servidores do INSS recebem pagamento extra de R$ 106,00, conforme tabela de processos concluídos, sem imposto de renda. O INSS passa a fiscalizar e multar cartórios que não enviam dados de nascimentos e óbitos.",
+  "Servidores do INSS, segurados que esperam análise de benefícios e cartórios de registro civil.",
+  "Pronto para votação na Comissão de Previdência, Assistência Social, Infância, Adolescência e Família, com parecer favorável. Em 08/08/2024 houve pedido para mudar a comissão."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:14:59Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2401662",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2355795",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 8.213, de 1991",
+  "Lei nº 10.855, de 2004",
+  "Lei nº 8.212, de 1991"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "19e86764ab6eec5c",
+ "hash_tramitacao": "10dfbdd8b792420f",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O INSS analisa pedidos de aposentadoria, pensão e auxílios. Cartórios de registro civil devem informar ao INSS nascimentos, casamentos e óbitos em até 1 dia útil.",
+  "na_pratica": [
+   "Entram no programa os pedidos com análise atrasada há mais de trinta dias ou com prazo judicial perto de vencer.",
+   "Servidores recebem R$ 106,00, pagos conforme tabela de processos concluídos definida pelo Ministro da Previdência, sem exigência de carga extra para participar.",
+   "Pensões ligadas a benefício anterior e casos pós-perícia devem ser analisados em até 15 dias.",
+   "Analistas do Seguro Social passam a fiscalizar e autuar cartórios que não enviam os dados ao INSS."
+  ],
+  "hoje": "A lei já pune o cartório que não envia ou envia dados errados ao INSS, mas não diz quem fiscaliza essa obrigação.",
+  "segundo_o_autor": "Segundo a justificação, os servidores do INSS lidam com excesso de processos e levam a culpa pelos atrasos. O texto amplia o programa criado por medida provisória, incluindo processos com trinta dias de atraso em vez de quarenta e cinco. O autor propõe subir o pagamento de R$ 68,00 para R$ 106,00 e cita que a fila passa de 1,6 milhão de pedidos.",
+  "depende_de": "Entra em vigor na publicação; os critérios de pagamento dependem de ato do Ministro da Previdência Social e o dinheiro sai do Fundo do Regime Geral e de receita do INSS.",
+  "gerado_em": "2026-12-22T15:14:59Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

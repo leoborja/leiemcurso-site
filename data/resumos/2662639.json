@@ -1,0 +1,47 @@
+{
+ "id": 2662639,
+ "titulo": "Cria contribuição de 5% sobre a receita de grandes empresas digitais e muda regras de outros tributos",
+ "tldr": [
+  "Grandes plataformas digitais pagam 5% sobre a receita mensal com publicidade, intermediação de vendas e venda de dados ligados a usuários no Brasil. A lei também trata de créditos de bancos, do Imposto Seletivo e do Imposto de Renda sobre alguns títulos.",
+  "Grupos com receita global de pelo menos € 750 milhões e receita de pelo menos R$ 100 milhões com serviços digitais ligados ao Brasil, além de bancos e investidores.",
+  "Virou a Lei 15.588/2026, sancionada em 15/12/2026, depois de a Câmara votar as emendas do Senado em 10/12/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:29:25Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662639",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3211371",
+ "inteiro_teor": "cortado",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/L15588.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "fdd6182ce53e8f2a",
+ "hash_tramitacao": "6e0b987c4706925e",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A CIDE-Digital é uma contribuição federal cobrada de grandes empresas que vendem anúncios na internet, operam marketplaces, lojas de aplicativos e redes sociais, ou vendem dados de usuários. A Receita Federal administra e fiscaliza a cobrança.",
+  "na_pratica": [
+   "Empresas que se enquadram pagam 5% sobre a receita bruta mensal desses serviços, até o último dia útil do mês seguinte.",
+   "Empresas brasileiras que pagam esses serviços a firmas do exterior devem reter e recolher a contribuição.",
+   "Empresas estrangeiras devem se registrar na Receita, nomear representante no Brasil e entregar declaração.",
+   "Ficam fora da cobrança serviços financeiros, telecomunicações, venda direta pelo próprio fornecedor e anúncios em sites jornalísticos."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, grandes plataformas lucram com a atenção e os dados de brasileiros sem tributação proporcional no país e causam danos como golpes e prejuízos à saúde mental de jovens. O autor afirma que a contribuição alcança só grandes grupos e que o dinheiro vai para proteção de crianças, combate a fraudes, saúde mental e jornalismo. Ele cita que França, Reino Unido, Itália, Espanha e Áustria já tributam esses serviços. A justificação falava em receita global mínima de R$ 3 bilhões; a lei usa € 750 milhões.",
+  "depende_de": "A cobrança começa no primeiro dia do quarto mês após a publicação; as regras do Imposto Seletivo valem a partir de 2 de fevereiro de 2027.",
+  "gerado_em": "2026-12-22T04:29:25Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

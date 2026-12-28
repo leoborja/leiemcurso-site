@@ -1,0 +1,51 @@
+{
+ "id": 2432389,
+ "titulo": "Cria auxílio emergencial de R$ 600 mensais para trabalhadores de baixa renda durante calamidade pública",
+ "tldr": [
+  "Durante calamidade pública nacional, trabalhadores informais, MEIs e autônomos de baixa renda recebem R$ 600 por mês, até 2 cotas por família. O texto também aplica a essas situações as medidas de uma lei de 2022.",
+  "Trabalhadores sem emprego formal, informais, MEIs e autônomos com renda familiar baixa, bancos públicos federais e o INSS.",
+  "Tramita junto com o PL 83/2022 na Comissão de Previdência, Assistência Social, Infância, Adolescência e Família. Em 20/03/2026, o parecer voltou à relatoria para reexame."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T05:56:20Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2432389",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2419664",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Constituição Federal",
+  "Lei nº 8.742, de 1993",
+  "Lei nº 8.213, de 1991"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "0969fa86e7d4fcf1",
+ "hash_tramitacao": "0252ef513afe0756",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Pela Constituição, a calamidade pública nacional é decretada pelo Congresso a pedido do presidente da República, e a União passa a ter regras especiais de gasto e contratação para atender à crise.",
+  "na_pratica": [
+   "Trabalhadores maiores de 18 anos (ou mães adolescentes), sem emprego formal e com renda per capita até meio salário mínimo ou renda familiar até 3 salários mínimos recebem R$ 600 por mês.",
+   "Cada família recebe até 2 cotas, e quem sustenta sozinho a família recebe 2. Família que recebe Bolsa Família fica com 1 cota do auxílio mais o Bolsa Família.",
+   "Bancos públicos federais pagam por conta poupança digital aberta automaticamente, sem tarifa de manutenção e sem exigir documentos.",
+   "Quem tiver outros rendimentos acima da faixa de isenção do Imposto de Renda devolve o valor recebido na declaração anual."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, enchentes, temporais, secas e incêndios estão mais frequentes e tiram renda das famílias mais pobres. O autor cita o auxílio emergencial da pandemia de Covid-19 como exemplo e afirma que ele preservou renda e reduziu a pobreza. Segundo ele, deixar essa política prevista em lei evita perda de tempo em debate quando a crise acontece.",
+  "depende_de": "Entra em vigor na publicação, mas depende de regulamentação do Poder Executivo; o trecho disponível do texto não indica a fonte dos recursos.",
+  "gerado_em": "2026-12-22T05:56:20Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "id": 2539187,
+ "titulo": "Cria modelo único de boletim de ocorrência para as polícias e envia os dados a sistema nacional",
+ "tldr": [
+  "Todas as forças de segurança do país passam a usar o mesmo modelo de boletim de ocorrência, e os dados registrados devem entrar no sistema nacional de informações de segurança pública.",
+  "Polícias e demais forças de segurança que integram o Sistema Único de Segurança Pública, nos estados e na União.",
+  "Aprovado na Comissão de Segurança Pública e Combate ao Crime Organizado em 25/11/2025. Desde 26/11/2025 aguarda relator na Comissão de Constituição e Justiça."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T14:29:59Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2539187",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2964811",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "a2c84fffc54c6d9a",
+ "hash_tramitacao": "91b7b39fc4016af9",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Sistema Único de Segurança Pública (Susp) reúne as forças de segurança federais, estaduais e municipais. O Sinesp é o sistema nacional que reúne dados de segurança pública, prisões, armas e drogas.",
+  "na_pratica": [
+   "As forças de segurança que fazem parte do Susp passam a ter de usar um boletim de ocorrência com modelo padronizado.",
+   "Os dados desses boletins passam a integrar o Sinesp, o sistema nacional de informações de segurança pública."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, há dificuldade histórica em obter dados de segurança pública no país. O autor afirma que um boletim padronizado garante registros completos e consistentes, e que reunir os dados no Sinesp ajuda a identificar padrões de crime e planejar políticas. Ele diz ainda que a medida permite à população e a entidades de direitos humanos acompanhar o trabalho das polícias.",
+  "depende_de": "Entra em vigor na data de publicação; o texto não diz quem define o modelo do boletim.",
+  "gerado_em": "2026-12-22T14:29:59Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

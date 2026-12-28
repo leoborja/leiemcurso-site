@@ -1,0 +1,51 @@
+{
+ "id": 2163674,
+ "titulo": "Cria o voto distrital misto para eleger deputados e vereadores",
+ "tldr": [
+  "O eleitor passa a dar dois votos: um em candidato do seu distrito e outro em uma legenda. Metade das vagas sai dos distritos, e a divisão total das cadeiras segue os votos dados às legendas.",
+  "Eleitores, legendas e candidatos a deputado federal, estadual, distrital e vereador, além da Justiça Eleitoral.",
+  "Veio do Senado e aguarda parecer na Comissão de Constituição e Justiça da Câmara, que designou novo relator em 10/04/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T02:56:02Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2163674",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1626744",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.504, de 1997",
+  "Lei nº 4.737, de 1965",
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "c18e64e48738413d",
+ "hash_tramitacao": "b09bc398a8955430",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Deputados e vereadores são eleitos pelo sistema proporcional, em que as vagas são divididas entre as legendas conforme os votos recebidos. A Justiça Eleitoral organiza as eleições e a contagem.",
+  "na_pratica": [
+   "Cada legenda passa a registrar um candidato e um suplente por distrito, e o mais votado no distrito ganha a vaga.",
+   "A Justiça Eleitoral deve dividir cada estado ou município em distritos contíguos e compactos, com população parecida: diferença de até 5%, ou até 10% em alguns distritos.",
+   "O número de distritos é a parte inteira da metade das cadeiras; as demais vagas vão para listas ordenadas das legendas.",
+   "Se o eleito de um distrito sair, assume o suplente registrado com ele."
+  ],
+  "hoje": "Hoje cada legenda pode registrar candidatos até 100% das vagas mais 1, e as cadeiras são repartidas por um cálculo que divide os votos válidos pelo número de vagas (quociente eleitoral).",
+  "segundo_o_autor": "",
+  "depende_de": "Entra em vigor na publicação, mas não vale para eleição que ocorra até um ano depois, como exige a Constituição para mudanças eleitorais.",
+  "gerado_em": "2026-12-23T02:56:02Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

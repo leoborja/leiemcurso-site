@@ -1,0 +1,49 @@
+{
+ "id": 2213797,
+ "titulo": "Dá a acionistas minoritários voz na escolha de peritos e amplia prazo para pedir reembolso de ações",
+ "tldr": [
+  "Minoritários passam a indicar peritos para avaliar as ações de quem sai da empresa, podem contratar assistente técnico para contestar o laudo e ganham mais prazo para pedir o reembolso.",
+  "Acionistas de sociedades anônimas, especialmente minoritários e dissidentes, e as próprias companhias.",
+  "Aprovado na Comissão de Desenvolvimento Econômico em 03/12/2025. Chegou à Comissão de Constituição e Justiça em 10/12/2025 e aguarda designação de relator."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T01:10:08Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2213797",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1785648",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 6.404, de 1976"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "1cad9c736e70c700",
+ "hash_tramitacao": "c1029aefb8730a04",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Em uma sociedade anônima, o acionista que discorda de certas decisões da assembleia pode sair da empresa e receber o valor de suas ações, o chamado reembolso.",
+  "na_pratica": [
+   "Acionistas minoritários passam a apresentar uma lista própria de peritos ou empresas para avaliar as ações, ao lado da lista da administração.",
+   "Dissidentes e minoritários podem contratar assistente técnico para acompanhar a avaliação e fazer perguntas, que devem ser respondidas por escrito.",
+   "O assistente pode contestar o laudo em até 15 dias, e os peritos respondem em até 15 dias, podendo mudar a avaliação.",
+   "O acionista passa a ter 90 dias após a publicação da ata da assembleia para pedir o reembolso."
+  ],
+  "hoje": "Só o conselho de administração ou a diretoria indica os peritos, escolhidos pela assembleia. O reembolso deve ser pedido em até 30 dias após a publicação da ata.",
+  "segundo_o_autor": "Segundo a justificação, os peritos que avaliam as ações são indicados só pela administração, sem participação dos minoritários. O texto inclui uma lista deles, assistente técnico e direito de contestar o laudo. O autor afirma que isso aumentaria a confiança no mercado de ações e defende ampliar o prazo de 30 para 90 dias.",
+  "depende_de": "Entra em vigor 90 dias depois de publicada.",
+  "gerado_em": "2026-12-23T01:10:08Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

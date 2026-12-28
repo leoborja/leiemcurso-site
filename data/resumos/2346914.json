@@ -1,0 +1,50 @@
+{
+ "id": 2346914,
+ "titulo": "Cria etapas obrigatórias no SUS para o aborto legal em caso de gravidez resultante de estupro",
+ "tldr": [
+  "A gestante teria de relatar o estupro a dois profissionais e assinar termos, inclusive um que alerta para crime se não houve estupro; a equipe deveria avisar a polícia e guardar provas.",
+  "Mulheres e meninas grávidas após estupro, médicos e equipes de saúde que fazem o procedimento.",
+  "Aguarda parecer na Comissão de Defesa dos Direitos da Mulher da Câmara; o prazo de emendas terminou em 04/11/2025 sem emendas."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T14:39:14Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2346914",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2232363",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.080, de 1990",
+  "Decreto-Lei nº 2.848, de 1940"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "6ae1ff94650c8375",
+ "hash_tramitacao": "793e919bfc18a8d6",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Código Penal não pune o aborto feito por médico quando a gravidez resulta de estupro, desde que a gestante, ou seu representante se for incapaz, consinta. A Lei 8.080 organiza o SUS.",
+  "na_pratica": [
+   "A gestante deve relatar o estupro, com local, data e tipo de violência, a dois profissionais de saúde, em termo assinado.",
+   "O médico emite parecer após exames, e pelo menos três membros da equipe assinam a aprovação do procedimento.",
+   "A gestante assina termo com aviso de que pode responder por falsidade e aborto se não tiver sido vítima de estupro.",
+   "Os profissionais devem comunicar a polícia e guardar provas, como fragmentos do embrião, para exame genético."
+  ],
+  "hoje": "O Código Penal exige só que o aborto seja feito por médico e precedido do consentimento da gestante, ou de seu representante se incapaz.",
+  "segundo_o_autor": "Segundo a justificação, uma portaria do Ministério da Saúde de 2020 criava esse protocolo e foi revogada. O autor afirma que as regras protegiam a paciente, davam segurança aos profissionais e ajudavam a identificar o agressor. Ele propõe pôr o protocolo em lei para que não mude a cada troca de governo.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-22T14:39:14Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

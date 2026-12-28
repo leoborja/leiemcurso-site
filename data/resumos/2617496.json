@@ -1,0 +1,45 @@
+{
+ "id": 2617496,
+ "titulo": "Cria um auto de vistoria dos bombeiros com validade nacional para circos itinerantes",
+ "tldr": [
+  "Circos que viajam passam a ter um documento de segurança contra incêndio válido em todo o país por dois anos, sem nova vistoria em cada estado, salvo exceções, e com teto para a taxa.",
+  "Circos itinerantes, Corpos de Bombeiros estaduais e do Distrito Federal, estados e municípios.",
+  "Apresentado em 22/04/2026, aguarda despacho do Presidente da Câmara dos Deputados para seguir às comissões."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T01:56:22Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2617496",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3116120",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "5aa61a11f4e90880",
+ "hash_tramitacao": "559f9ed668586e1b",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Auto de Vistoria do Corpo de Bombeiros é o documento que atesta a segurança contra incêndio e pânico de um local que recebe público. Ele é emitido pelo Corpo de Bombeiros de cada estado.",
+  "na_pratica": [
+   "O Corpo de Bombeiros do estado onde o circo estiver deve agendar a vistoria em até quinze dias úteis e emitir o laudo em até dez dias úteis.",
+   "Nova vistoria só pode ser exigida se houver mudança na estrutura, risco imediato ou documento vencido; fora disso, o agente responde por abuso de autoridade.",
+   "A taxa de vistoria tem teto de até dois, quatro ou seis salários mínimos, conforme a capacidade de público do circo.",
+   "O circo sem o documento válido recebe notificação com prazo mínimo de trinta dias, pode ser interditado e multado."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, circos que viajam enfrentam em cada estado vistorias diferentes, prazos imprevisíveis e custos repetidos. Um documento único, com validade nacional e registro em sistema compartilhado, uniformizaria as exigências. O autor afirma que circos não devem ser avaliados como prédios permanentes, como shoppings ou teatros.",
+  "depende_de": "Depende de regulamento nacional e de decreto do Poder Executivo em cento e oitenta dias; estados e municípios têm o mesmo prazo para adaptar suas leis.",
+  "gerado_em": "2026-12-15T01:56:22Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

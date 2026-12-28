@@ -1,0 +1,49 @@
+{
+ "id": 2234655,
+ "titulo": "Cria sistema nacional de informações sobre políticas para crianças de até 6 anos",
+ "tldr": [
+  "A União mantém um site público com dados de programas para crianças de 0 a 6 anos e do dinheiro gasto neles. Orçamentos de todos os governos passam a mostrar esses gastos em anexo próprio.",
+  "Governos federal, estaduais, do Distrito Federal e municipais.",
+  "Aprovado nas comissões da Câmara, com redação final em 26/09/2023, foi enviado ao Senado em 25/10/2023, onde aguarda análise."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:03:27Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2234655",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1848543",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.257, de 2016"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "71eb931bc8245d61",
+ "hash_tramitacao": "e9681504f5b9ffab",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Primeira infância são os primeiros 6 anos de vida. Uma lei de 2016, o Marco Legal da Primeira Infância, fixa princípios para as políticas públicas voltadas a essa fase.",
+  "na_pratica": [
+   "A União deve criar e manter um sistema na internet com indicadores e gastos com crianças de 0 a 6 anos.",
+   "Estados e municípios devem enviar os dados e respondem pela exatidão das informações.",
+   "As leis de orçamento devem trazer anexo com os recursos para a primeira infância.",
+   "Governos que atualizarem os dados todo ano têm prioridade em convênios e repasses voluntários da União para a área."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o Marco Legal da Primeira Infância não esgota o tema. O objetivo é reunir e divulgar os indicadores dessas políticas e mostrar nos orçamentos quanto cada governo destina às crianças pequenas. As autoras afirmam que isso permite verificar se os compromissos viram dinheiro de fato.",
+  "depende_de": "Entra em vigor na publicação; um comitê intersetorial define os dados, e ato do Poder Executivo define como calcular os valores.",
+  "gerado_em": "2026-12-23T00:03:27Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

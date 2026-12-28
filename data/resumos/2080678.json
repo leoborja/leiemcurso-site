@@ -1,0 +1,47 @@
+{
+ "id": 2080678,
+ "titulo": "Exclui o adicional de quebra de caixa da base da contribuição ao INSS",
+ "tldr": [
+  "O valor pago a empregados que lidam com dinheiro para cobrir diferenças no caixa deixa de entrar no cálculo da contribuição previdenciária.",
+  "Empregados que recebem adicional de quebra de caixa, seus empregadores e o INSS.",
+  "Aprovado com texto alternativo na Comissão de Previdência, Assistência Social, Infância, Adolescência e Família em 19/06/2024. Desde 04/07/2024 está na Comissão de Trabalho, sem relator."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T01:32:04Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2080678",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1446643",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.212, de 1991"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "0c99e8dc2f8f2db0",
+ "hash_tramitacao": "3e5d35ad8b421485",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A quebra de caixa é um valor extra pago a quem lida com dinheiro, para cobrir eventuais diferenças. O salário de contribuição é a parte da remuneração sobre a qual se calcula a contribuição ao INSS.",
+  "na_pratica": [
+   "Empresas deixam de recolher contribuição previdenciária sobre a quebra de caixa paga por acordo coletivo ou por decisão própria.",
+   "O valor também deixa de contar no salário de contribuição do empregado."
+  ],
+  "hoje": "Entra no salário de contribuição toda a remuneração paga para retribuir o trabalho, a qualquer título, inclusive gorjetas.",
+  "segundo_o_autor": "Segundo a justificação, o adicional é pago a caixas, cobradores e bilheteiros para cobrir diferenças, e a lei trabalhista não o obriga. O autor afirma que decisões divergentes no Superior Tribunal de Justiça geram incerteza sobre a cobrança. Segundo ele, a lei resolve a dúvida e reduz o custo da folha.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-23T01:32:04Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

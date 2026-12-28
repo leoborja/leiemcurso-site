@@ -1,0 +1,49 @@
+{
+ "id": 2656713,
+ "titulo": "Cria regras de planejamento, rastreio e comprovação de entregas para gastos com emendas parlamentares",
+ "tldr": [
+  "Repasses de emendas e de gastos livres do governo federal passam a depender de plano de trabalho aprovado, com etapas, prova de cada entrega e identificação de quem controla as entidades que recebem.",
+  "Parlamentares, órgãos federais, estados, municípios, consórcios e entidades privadas que recebem ou executam esses recursos.",
+  "Apresentado em 19/11/2026, aguarda despacho do Presidente da Câmara dos Deputados; será votado no Plenário."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T01:36:57Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2656713",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3200750",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei Complementar nº 210, de 2024"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "7f19c0e48396e306",
+ "hash_tramitacao": "12ab2a110d585f03",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Emendas parlamentares são indicações de deputados e senadores sobre onde gastar parte do orçamento federal. Uma lei complementar de 2024 regula como essas emendas são propostas e executadas.",
+  "na_pratica": [
+   "Quem executa o recurso precisa de plano de trabalho aprovado, com cronograma e provas de cada entrega; a análise sai em até 30 dias, prorrogáveis uma vez por até 15.",
+   "Fica proibido repassar a entidade privada dirigida ou controlada pelo parlamentar que indicou, seus assessores, agentes envolvidos ou parentes até o terceiro grau.",
+   "Entidades privadas devem informar dirigentes e donos reais antes de receber, e fica proibido pagar comissão a quem intermedeia a obtenção da emenda.",
+   "Nota fiscal, foto ou declaração do executor sozinhas não comprovam a entrega, e o atesto do gabinete não substitui a verificação técnica."
+  ],
+  "hoje": "A lei de emendas proíbe impor às emendas regras que não valham também para os gastos livres do Poder Executivo, e lista de forma fechada os impedimentos técnicos que podem travar sua execução.",
+  "segundo_o_autor": "",
+  "depende_de": "",
+  "gerado_em": "2026-12-15T01:36:56Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

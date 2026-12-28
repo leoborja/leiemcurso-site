@@ -1,0 +1,50 @@
+{
+ "id": 2632577,
+ "titulo": "Obriga bancos a devolver em até 5 dias úteis o dinheiro de vítimas de golpes no Pix e em transferências",
+ "tldr": [
+  "A vítima de fraude em Pix ou transferência recebe o valor de volta do próprio banco, mesmo que o dinheiro não seja recuperado; a perda é dividida meio a meio com o banco que recebeu a transferência.",
+  "Pessoas físicas, microempresas e pequenas empresas, bancos, instituições de pagamento, operadoras de telefonia e provedores de internet.",
+  "Aguarda designação de relator na Comissão de Comunicação da Câmara desde 18/08/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:50:46Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2632577",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3147140",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 12.865, de 2013",
+  "Lei nº 8.078, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "7fef04d466cbd085",
+ "hash_tramitacao": "10fc7eb7a389b8fe",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Pix é o sistema de pagamento instantâneo regulado pelo Banco Central. Hoje o Banco Central mantém um mecanismo que devolve à vítima de golpe só o saldo que ainda estiver na conta do golpista.",
+  "na_pratica": [
+   "Bancos e instituições de pagamento devem ressarcir a vítima em até 5 dias úteis da contestação, prazo que pode chegar a 35 dias úteis se faltar informação.",
+   "A vítima deve contestar em até 80 dias da transação; o banco só nega se provar que ela participou da fraude ou agiu com dolo ou culpa grave.",
+   "Operadoras de telefonia pagam parte do prejuízo, até o valor da transação, se a fraude veio de troca de chip ou linha liberada sem conferir identidade.",
+   "O Conselho Monetário Nacional fixa por ano o valor máximo do ressarcimento por golpe."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o mecanismo atual do Banco Central só devolve o saldo que sobrou, e os golpistas espalham o dinheiro em segundos. O autor cita que a recuperação média ficou em torno de 9% do valor contestado. Ele afirma que garantir o ressarcimento e dividir a perda entre os bancos transfere o risco a quem opera o sistema, como fez o Reino Unido desde 2024.",
+  "depende_de": "Entra em vigor 180 dias após publicada e depende de regulamentação do Banco Central, seguindo o Conselho Monetário Nacional, e da Agência Nacional de Telecomunicações.",
+  "gerado_em": "2026-12-23T00:50:46Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

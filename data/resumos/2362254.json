@@ -1,0 +1,44 @@
+{
+ "id": 2362254,
+ "titulo": "Inclui o custo extra de obras na Amazônia Legal no cálculo de preços de obras públicas",
+ "tldr": [
+  "Orçamentos de obras na Amazônia Legal passariam a considerar o \"custo amazônico\", e prefeituras da região teriam de justificá-lo ao pedir convênios.",
+  "Prefeituras da Amazônia Legal, órgãos que firmam convênios para obras e empresas de construção civil.",
+  "Retirado pelo autor em 21/06/2023, sem tramitar em comissões."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T16:33:16Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2362254",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2272928",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "279e0a734da5fb86",
+ "hash_tramitacao": "6af42a30e77413db",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Tabela SINAPI, mantida pela Caixa e pelo IBGE, é a referência de preços da construção civil usada em obras e convênios públicos. A Amazônia Legal reúne estados da região Norte, Mato Grosso e parte do Maranhão.",
+  "na_pratica": [
+   "O preço estimado de obras na Amazônia Legal deve somar os custos adicionais da região, definidos pela Caixa e pelo IBGE.",
+   "Prefeituras da Amazônia Legal devem apresentar justificativa financeira desse custo ao pedir convênios para obras.",
+   "Essa justificativa passa a fazer parte do orçamento do convênio e deve ser considerada na conferência com a Tabela SINAPI."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, obras na Amazônia custam mais por causa de transporte, clima, solo e acesso, e esses custos não aparecem na Tabela SINAPI. O autor afirma que incluir o custo amazônico torna a formação de preços mais transparente. Ele cita que a região tem em torno de 775 municípios.",
+  "depende_de": "Entra em vigor na data de publicação; o valor do custo amazônico depende de definição da Caixa e do IBGE.",
+  "gerado_em": "2026-12-22T16:33:16Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

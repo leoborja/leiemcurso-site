@@ -1,0 +1,44 @@
+{
+ "id": 1202504299,
+ "titulo": "Cria programa estadual que envia alertas de segurança pública para celulares em áreas de risco",
+ "tldr": [
+  "O Estado passa a enviar alertas para celulares que estejam em áreas de risco, com dados da polícia, dos bombeiros e da Defesa Civil, sobre crimes, emergências e rotas alternativas.",
+  "A população de Minas Gerais com celular e os órgãos estaduais de segurança e defesa civil.",
+  "Na Comissão de Segurança Pública, em 1º turno. Em 17/12/2025 a comissão pediu informações à Polícia Militar, aos Bombeiros e ao Gabinete Militar. Antes, a Comissão de Constituição e Justiça aprovou parecer com substitutivo."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T03:39:44Z",
+ "revisado": false,
+ "url_fonte": "https://www.almg.gov.br/projetos-de-lei/PL/4299/2025",
+ "url_inteiro_teor": "https://www.almg.gov.br/atividade-parlamentar/projetos-de-lei/texto/?tipo=PL&num=4299&ano=2025",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "d4ed61bd893f3ddd",
+ "hash_tramitacao": "c83a646b0c58527c",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O programa Sentinela Digital MG seria gerido pela Secretaria de Estado de Justiça e Segurança Pública, com dados oficiais de polícias, bombeiros e Defesa Civil.",
+  "na_pratica": [
+   "Celulares na área afetada recebem alertas preventivos, com base em índices de crime, e emergenciais, sobre ocorrências em andamento.",
+   "Pelo envio direto às antenas (cell broadcast), não é preciso cadastro e não há coleta de dados pessoais.",
+   "Quem se cadastrar em aplicativos do Estado pode cancelar a qualquer momento, mas segue recebendo alertas de emergência à vida."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, os riscos urbanos estão mais frequentes e pessoas informadas reagem melhor a emergências. O autor cita uma redução de 22,8% nos roubos de celulares entre 2022 e 2023, que atribui em parte a alertas como o programa federal Celular Seguro. Ele afirma que o sistema também combate boatos.",
+  "depende_de": "O custo sai do orçamento próprio, com reforço se preciso; o Poder Executivo regulamenta e pode fazer convênios.",
+  "gerado_em": "2026-12-22T03:39:44Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

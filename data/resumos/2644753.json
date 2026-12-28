@@ -1,0 +1,49 @@
+{
+ "id": 2644753,
+ "titulo": "Cria regras para órgãos públicos enviarem dados eletronicamente a juízes que decidem proteção a vítimas",
+ "tldr": [
+  "Polícia, perícia e saúde passam a enviar eletronicamente ao juiz laudos, prontuários pertinentes e medidas protetivas antes de decisões como a audiência de custódia.",
+  "Órgãos de segurança pública, perícia oficial e saúde, Poder Judiciário, vítimas de crimes e pessoas presas.",
+  "Retirada pelo autor em 28/10/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T01:36:09Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2644753",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3175446",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 13.709, de 2018"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "88267fdb1d7b2207",
+ "hash_tramitacao": "12be0a389f20987b",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A audiência de custódia é quando um juiz analisa, logo após a prisão, se a pessoa fica presa ou responde em liberdade. O texto trata da troca de dados entre sistemas de órgãos públicos.",
+  "na_pratica": [
+   "Órgãos públicos passam a ter de disponibilizar ao juiz laudos, registros médicos pertinentes, medidas protetivas e ocorrências anteriores ligadas ao caso.",
+   "Quando um exame não estiver pronto, o juiz deve ser informado se ele foi pedido, está em andamento ou concluído.",
+   "Pedidos ligados a preso aguardando audiência de custódia devem ser marcados como urgentes.",
+   "Agentes que usarem os dados fora da finalidade respondem nas esferas administrativa, civil e penal."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, um homem preso em Campinas (SP) em 11 de agosto de 2026 foi solto no dia seguinte sem que o juiz tivesse o laudo e o prontuário da vítima. O autor afirma que a informação existe, mas não chega a tempo a quem decide. Segundo ele, o texto usa sistemas já existentes, sem criar novo banco de dados.",
+  "depende_de": "Entra em vigor 180 dias após publicada; os padrões técnicos devem sair em até 180 dias, ouvida a autoridade nacional de proteção de dados.",
+  "gerado_em": "2026-12-23T01:36:09Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

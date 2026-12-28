@@ -1,0 +1,47 @@
+{
+ "id": 2207806,
+ "titulo": "Proíbe cobrar juros de dívidas de consumo enquanto o nome do devedor estiver negativado",
+ "tldr": [
+  "Depois que a dívida de consumo é registrada em sistema de proteção ao crédito, ela só pode ser corrigida pela inflação oficial, sem juros nem outros encargos.",
+  "Consumidores com nome negativado e lojas, bancos e outros credores em relações de consumo.",
+  "Pronto para votação na Comissão de Defesa do Consumidor, com parecer do relator pela rejeição apresentado em 26/03/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T01:26:27Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2207806",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1763987",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.078, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "a5a029cc85352a52",
+ "hash_tramitacao": "2d4d1a99cd8ef636",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Os cadastros de proteção ao crédito reúnem dados de consumidores com contas atrasadas e são consultados por lojas e bancos antes de vender a prazo. O Código de Defesa do Consumidor trata esses cadastros como entidades de caráter público.",
+  "na_pratica": [
+   "Credores ficam proibidos de somar juros ou encargos à dívida de consumo durante o tempo em que ela está registrada no sistema de proteção ao crédito.",
+   "A dívida registrada passa a poder ser corrigida só por índices oficiais de atualização monetária."
+  ],
+  "hoje": "Hoje o Código de Defesa do Consumidor limita a cinco anos as informações negativas nesses cadastros.",
+  "segundo_o_autor": "Segundo a justificação, o crédito fácil e a pouca educação financeira levaram muitas famílias ao endividamento. O autor afirma que suspender juros durante a negativação dá fôlego para quitar a dívida. Ele diz que a maioria dos devedores age de boa-fé.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-23T01:26:27Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

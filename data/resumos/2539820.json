@@ -1,0 +1,44 @@
+{
+ "id": 2539820,
+ "titulo": "Define regras para a digitalização do SUS, com prontuário eletrônico unificado e fundo próprio",
+ "tldr": [
+  "O SUS passa a ter um prontuário eletrônico unificado, padrões para os sistemas trocarem dados, um órgão de gestão digital no Ministério da Saúde e um fundo para essa modernização.",
+  "Usuários e profissionais do SUS, Ministério da Saúde, estados, municípios e serviços privados que atendem pelo SUS.",
+  "Aguarda parecer na Comissão de Ciência, Tecnologia e Inovação da Câmara, com relator designado em 19/03/2026. Outros projetos tramitam junto; o último foi anexado em 22/04/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T07:14:15Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2539820",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2966235",
+ "inteiro_teor": "cortado",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "2879dfb2a553dfeb",
+ "hash_tramitacao": "b513d50dc4d7328c",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O SUS é o sistema público de saúde, gerido por União, estados e municípios. O texto cria um fundo especial, só para tecnologia e treinamento, e um comitê nacional com gestores, profissionais e sociedade civil.",
+  "na_pratica": [
+   "O Ministério da Saúde passa a ter um sistema integrado de gestão digital que define e fiscaliza os padrões técnicos de todos os sistemas.",
+   "O prontuário unificado deve reunir consultas, exames e imagens de todos os atendimentos do SUS, com senha em várias etapas e criptografia.",
+   "Os sistemas atuais têm 24 meses para migrar, com projetos-piloto e treinamento de servidores."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o SUS sofre com dados espalhados, cadastros duplicados e exames repetidos. O prontuário unificado e o uso de dados permitiriam, por exemplo, que o histórico de um paciente do Amazonas chegasse a um especialista em São Paulo. O autor cita estudos de que a digitalização pode reduzir custos em até 20% e compara com Estônia e Coreia do Sul.",
+  "depende_de": "Entra em vigor na publicação, com prazo de 24 meses para a transição; o financiamento inclui um fundo especial criado pelo texto, entre outras fontes.",
+  "gerado_em": "2026-12-22T07:14:15Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "id": 2614726,
+ "titulo": "Reduz de 17,5% para 15% o imposto de renda na fonte sobre juros sobre capital próprio",
+ "tldr": [
+  "O imposto descontado na hora em que a empresa paga juros sobre capital próprio a sócios e acionistas volta a ser de 15%, em vez dos 17,5% de hoje.",
+  "Empresas que pagam juros sobre capital próprio e os sócios e acionistas que recebem esses valores.",
+  "Aguarda parecer na Comissão de Indústria, Comércio e Serviços da Câmara. O prazo de emendas terminou em 10/12/2026 sem emendas."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T03:41:12Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2614726",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3110688",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.249, de 1995"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "d3a35cb9ca2b8971",
+ "hash_tramitacao": "b428968f3e78e20c",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Juros sobre capital próprio são uma forma de a empresa remunerar sócios e acionistas pelo dinheiro investido nela. A empresa pode descontar esse valor do lucro tributável, e o imposto de renda é retido na fonte quando o valor é pago.",
+  "na_pratica": [
+   "Empresas que pagam juros sobre capital próprio passam a reter 15% de imposto de renda na data do pagamento ou do crédito.",
+   "Sócios e acionistas que recebem esses juros passam a ter desconto menor de imposto sobre o valor recebido."
+  ],
+  "hoje": "A lei em vigor fixa em 17,5% o imposto de renda retido na fonte sobre os juros sobre capital próprio.",
+  "segundo_o_autor": "Segundo a justificação, a alíquota subiu de 15% para 17,5% com a Lei Complementar nº 224, de 2025, o que encareceu o capital das empresas. O autor afirma que isso desestimula o investimento dos próprios sócios e empurra as empresas para empréstimos com juros altos. Ele cita a taxa Selic em 15% e defende a volta aos 15% para atrair capital.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T03:41:12Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

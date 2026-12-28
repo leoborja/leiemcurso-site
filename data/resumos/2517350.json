@@ -1,0 +1,47 @@
+{
+ "id": 2517350,
+ "titulo": "Dá ao Comitê Brasileiro de Clubes parte das loterias e revoga a fatia da federação nacional de clubes",
+ "tldr": [
+  "O Comitê Brasileiro de Clubes passa a receber 0,01% da arrecadação das loterias numéricas, e a parcela da Fenaclubes é revogada. O dinheiro deve ser usado na capacitação de gestores de clubes.",
+  "O Comitê Brasileiro de Clubes, a Federação Nacional dos Clubes Esportivos (Fenaclubes) e gestores de clubes esportivos.",
+  "Virou a Lei 15.523/2026 em 28/09/2026. Foi aprovada nas comissões da Câmara em 2025, com redação final em 03/03/2026, e depois no Senado."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-14T22:36:29Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2517350",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2919552",
+ "inteiro_teor": "completo",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/L15523.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "c10ed123c7355bfc",
+ "hash_tramitacao": "f743c09f1d01aed8",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Parte do dinheiro das loterias de números vai para entidades do esporte. O Comitê Brasileiro de Clubes representa os clubes esportivos no sistema nacional do esporte.",
+  "na_pratica": [
+   "O Comitê Brasileiro de Clubes passa a receber 0,01% da arrecadação das loterias de prognósticos numéricos.",
+   "Esse valor deve ser usado em capacitação, formação e treinamento de gestores de clubes esportivos.",
+   "A Fenaclubes deixa de receber recursos das loterias.",
+   "O Tribunal de Contas da União fiscaliza o uso do dinheiro pelo comitê."
+  ],
+  "hoje": "Uma parcela da arrecadação ia para a Fenaclubes, que devia usá-la na capacitação de gestores de clubes sociais.",
+  "segundo_o_autor": "Segundo a justificação, a Fenaclubes é uma entidade sindical fora do sistema nacional do esporte e já repassava os recursos ao Comitê, que organiza o Congresso Brasileiro de Clubes. O autor afirma que concentrar o dinheiro no Comitê melhora o controle e a transparência. Ele cita conclusão do TCU de que o Comitê executava o evento.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-14T22:36:29Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

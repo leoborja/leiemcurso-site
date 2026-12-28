@@ -1,0 +1,50 @@
+{
+ "id": 2601261,
+ "titulo": "Cria plataforma on-line da SUSEP para resolver conflitos entre consumidores e seguradoras",
+ "tldr": [
+  "Seguradoras e planos de previdência privada passam a oferecer acesso a uma plataforma pública de mediação, conciliação e decisão técnica de reclamações. O uso é opcional e não impede ir à Justiça.",
+  "Segurados e beneficiários, seguradoras, resseguradoras, entidades de previdência privada aberta, corretores e a SUSEP.",
+  "Apresentado em 06/02/2026, aguarda despacho do presidente da Câmara dos Deputados."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T02:04:22Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2601261",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3079473",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.709, de 2018",
+  "Lei nº 8.078, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "4d684115227cde1d",
+ "hash_tramitacao": "74600627bfc93963",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A SUSEP (Superintendência de Seguros Privados) é o órgão federal que autoriza e fiscaliza seguradoras, resseguradoras (que seguram as seguradoras) e planos de previdência privada aberta.",
+  "na_pratica": [
+   "Consumidores podem levar reclamações e pedidos de cobertura à plataforma e escolher entre decisão só orientadora ou obrigatória, esta só com acordo das duas partes.",
+   "A análise do pedido começa em até 5 dias úteis; mediação tem meta de 30 dias úteis e decisão técnica, prazo de 60 dias úteis.",
+   "Seguradoras ficam proibidas de pôr no contrato cláusula que impeça o uso da plataforma ou da Justiça.",
+   "A SUSEP fiscaliza e pode aplicar advertência, multa e restrições a empresas que descumprirem as regras."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, uma plataforma pública regulada pela SUSEP permite resolver disputas de seguro de forma rápida, técnica e padronizada. O autor afirma que o texto preserva o acesso à Justiça, ao exigir consentimento para decisões obrigatórias. Segundo ele, a plataforma também gera estatísticas anônimas para a fiscalização e reduz o número de processos.",
+  "depende_de": "A SUSEP deve regulamentar em 180 dias; as empresas têm 12 meses depois disso para aderir. A SUSEP pode usar recursos próprios, convênios e parcerias.",
+  "gerado_em": "2026-12-15T02:04:22Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

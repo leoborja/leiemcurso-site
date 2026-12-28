@@ -1,0 +1,49 @@
+{
+ "id": 2614671,
+ "titulo": "Cria faixa de transição com imposto progressivo para o MEI que passar do limite de faturamento",
+ "tldr": [
+  "O MEI que faturar acima do limite entra automaticamente numa faixa intermediária, com imposto escalonado e obrigações simplificadas, antes de virar microempresa.",
+  "Microempreendedores individuais que ultrapassam o limite de faturamento anual do MEI.",
+  "Apresentada em 08/04/2026; em 18/06/2026 a Mesa mandou renumerá-la como projeto de lei complementar. Foi encaminhada à publicação em 19/06/2026 e publicada no DCD em 20/06/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T01:56:22Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2614671",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3110614",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei Complementar nº 123, de 2006"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "80cc9bc0b0fa9e9e",
+ "hash_tramitacao": "10430ff3a9ba6078",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Simples Nacional é o regime unificado de cobrança de impostos de microempresas e pequenas empresas. O MEI, microempreendedor individual, é a forma mais simples, com limite de faturamento anual.",
+  "na_pratica": [
+   "O MEI que ultrapassar o limite entra automaticamente numa faixa de transição, até um teto de faturamento a ser definido em regulamento.",
+   "Quem está na faixa paga imposto escalonado conforme o faturamento e fica dispensado de contabilidade completa.",
+   "O Poder Executivo deve oferecer orientação técnica ao empreendedor e publicar relatório anual sobre empresas beneficiadas e arrecadação.",
+   "Ao fim do período na faixa, o empreendedor vira microempresa automaticamente; a política será avaliada em 5 anos."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, ao passar do limite do MEI o empreendedor cai num regime com muito mais imposto e obrigações, o chamado “efeito penhasco”, e muitos limitam o faturamento para evitar isso. O autor afirma que a faixa intermediária permite crescer de forma gradual. Ele diz que parte dos desenquadrados volta à informalidade e menciona o caso de Roraima.",
+  "depende_de": "Entra em vigor na publicação, mas o teto da faixa, a cobrança escalonada e os procedimentos dependem de regulamento do Poder Executivo.",
+  "gerado_em": "2026-12-15T01:56:22Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

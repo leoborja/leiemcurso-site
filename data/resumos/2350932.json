@@ -1,0 +1,51 @@
+{
+ "id": 2350932,
+ "titulo": "Exclui da receita tributável o que empresas pagam a plataformas de aplicativos e perdoa dívidas",
+ "tldr": [
+  "Taxas e comissões pagas a plataformas de aplicativos, como as de entrega, deixam de contar como receita da empresa para ICMS, ISS, PIS, Cofins e Simples. Dívidas federais sobre esses valores são perdoadas.",
+  "Empresas que vendem por aplicativos, inclusive micro e pequenas do Simples Nacional, e a União, estados e municípios.",
+  "Na Comissão de Finanças e Tributação, aguardando novo relator desde 20/10/2025, quando o anterior devolveu o projeto sem parecer. Depois vai à Comissão de Constituição e Justiça e ao Plenário."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T14:39:18Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2350932",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2241607",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei Complementar nº 123, de 2006",
+  "Lei Complementar nº 87, de 1996",
+  "Lei Complementar nº 116, de 2003"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "e680e8f1f6716c36",
+ "hash_tramitacao": "dd9c4f55d3a6a3cb",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Empresas pagam impostos calculados sobre sua receita bruta, o total que faturam. Quando vendem por aplicativos, parte do valor fica com a plataforma como comissão ou taxa, e o texto trata de como esse valor entra na conta dos impostos.",
+  "na_pratica": [
+   "Micro e pequenas empresas do Simples Nacional deixam de somar à receita bruta os valores pagos a plataformas de aplicativos.",
+   "Sobre esses valores deixam de incidir o ICMS, dos estados, e o ISS, dos municípios.",
+   "Os valores também saem da receita usada para o imposto de renda das empresas, o PIS e a Cofins.",
+   "Dívidas com a União originadas da cobrança de tributos sobre esses valores ficam perdoadas, inclusive as que estão suspensas."
+  ],
+  "hoje": "A lei do Simples considera receita bruta o valor das vendas e serviços, menos vendas canceladas e descontos incondicionais, sem tratar de valores pagos a aplicativos.",
+  "segundo_o_autor": "Segundo a justificação, os valores repassados às plataformas já são tributados nelas e, cobrados também das lojas, viram tributação dupla. O autor afirma que empresas do Simples fazem em torno de 50% das vendas por aplicativos de entrega. Ele diz que o tema é disputado na Justiça e que o perdão evita punir quem seguiu uma interpretação razoável.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-22T14:39:18Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

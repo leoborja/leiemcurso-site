@@ -1,0 +1,49 @@
+{
+ "id": 2644764,
+ "titulo": "Cria regras específicas de licenciamento ambiental para centros de dados",
+ "tldr": [
+  "Centros de dados passam a ter licenciamento ambiental próprio, que avalia consumo de água e energia, e os de médio e grande porte não podem obter licença por autodeclaração.",
+  "Empresas que constroem ou operam centros de dados, órgãos ambientais da União, estados e municípios e comunidades próximas a esses empreendimentos.",
+  "Recebido pela Comissão de Direitos Humanos, Minorias e Igualdade Racial em 27/11/2026, aguarda a escolha de relator. Depois passa por outras três comissões e por Constituição e Justiça."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:30:09Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2644764",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3175457",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 6.938, de 1981"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "9b56b765893af71b",
+ "hash_tramitacao": "09b8bb65b8b7ac6b",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Centros de dados são instalações que guardam e processam dados em computadores e usam muita energia e sistemas de refrigeração. O Conselho Nacional do Meio Ambiente (Conama) define critérios para o licenciamento ambiental, concedido pelos órgãos ambientais.",
+  "na_pratica": [
+   "O Conama deve fixar critérios para classificar centros de dados por porte e risco ambiental, considerando energia, água, resíduos, ruído e calor.",
+   "Centros de dados de médio ou grande porte ficam proibidos de usar a licença autodeclaratória, chamada Licença por Adesão e Compromisso.",
+   "A análise deve considerar a falta de água na região, áreas protegidas, povos indígenas e quilombolas e a concentração de outros centros de dados.",
+   "Empreendedores de centros de médio ou grande porte devem enviar relatório de consumo de água e energia, divulgado na internet pelo órgão ambiental."
+  ],
+  "hoje": "A lei da Política Nacional do Meio Ambiente já dá ao Conama o poder de criar normas e critérios para o licenciamento de atividades poluidoras, sem regra específica para centros de dados.",
+  "segundo_o_autor": "Segundo a justificação, centros de dados podem consumir muita energia e água e, quando concentrados numa região, pressionar rios e o abastecimento. A autora afirma que regras próprias tornam o licenciamento proporcional ao risco de cada empreendimento. Ela argumenta que as leis gerais de licenciamento de 2025 não impedem a União de criar regras específicas para o setor.",
+  "depende_de": "Entra em vigor na publicação, mas a classificação dos centros de dados depende de critérios a serem definidos pelo Conama.",
+  "gerado_em": "2026-12-23T00:30:09Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

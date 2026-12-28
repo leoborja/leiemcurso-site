@@ -1,0 +1,49 @@
+{
+ "id": 2352061,
+ "titulo": "Cria imposto cobrado uma única vez sobre patrimônios acima de R$ 10 milhões",
+ "tldr": [
+  "Quem tiver mais de R$ 10.000.000,00 em bens em 31 de dezembro do ano da lei paga uma vez o novo imposto, com alíquotas de 1,50% a 3,50%, e um adicional sobre bens no exterior.",
+  "Pessoas físicas residentes no Brasil, pessoas e empresas do exterior com patrimônio no país e espólios com patrimônio acima de R$ 10 milhões.",
+  "Tramita junto com outro projeto sobre o tema e aguarda análise do Plenário da Câmara; o último andamento foi em 02/06/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T16:01:56Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2352061",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2246234",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "e1559451fd2291c9",
+ "hash_tramitacao": "0d343399c0ea394e",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Constituição autoriza a União a criar um imposto sobre grandes fortunas por lei complementar. O texto atribui a cobrança e a fiscalização à Receita Federal.",
+  "na_pratica": [
+   "Pessoas com patrimônio acima de R$ 10.000.000,00 pagam alíquotas de 1,50%, 2,50% ou 3,50%, conforme a faixa, com parcela a deduzir.",
+   "Bens no exterior pagam adicional de 1,00% ou 1,75%, conforme a faixa.",
+   "O imposto é pago uma única vez, até 30 de abril do ano seguinte ao da publicação da lei.",
+   "Casais tributam cada um seus bens particulares e metade dos bens comuns; a Receita Federal fiscaliza e cobra."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, os gastos com o auxílio emergencial na pandemia e com o Bolsa Família exigem novas fontes de dinheiro. O autor afirma que o imposto ajuda a reduzir o rombo nas contas públicas e os juros da dívida. Ele argumenta que a parcela mais rica deve contribuir mais, de acordo com sua capacidade de pagar.",
+  "depende_de": "Entra em vigor na publicação; o patrimônio é medido em 31 de dezembro daquele ano e o pagamento vence até 30 de abril do ano seguinte.",
+  "gerado_em": "2026-12-22T16:01:56Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

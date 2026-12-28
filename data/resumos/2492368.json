@@ -1,0 +1,48 @@
+{
+ "id": 2492368,
+ "titulo": "Permite ao juiz quebrar sigilo bancário e fiscal de quem deve pensão alimentícia e esconde renda ou bens",
+ "tldr": [
+  "Em ações de pensão alimentícia, o juiz passa a poder mandar abrir dados bancários e fiscais do devedor quando houver sinais de que ele esconde renda ou patrimônio. Os dados só podem ser usados no processo.",
+  "Pessoas que pagam ou recebem pensão alimentícia, em especial crianças e adolescentes, e juízes de ações de alimentos.",
+  "Aprovada pelo Plenário da Câmara na forma de um texto substitutivo em 25/03/2026, com prioridade. Foi enviada ao Senado em 10/04/2026, onde aguarda análise."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T23:56:47Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2492368",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2877385",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.105, de 2015"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "459b85a015b57d48",
+ "hash_tramitacao": "48706521b97faccc",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Pensão alimentícia é o valor que uma pessoa paga para o sustento de outra, como pai ou mãe para um filho. O juiz fixa o valor de acordo com a necessidade de quem recebe e a capacidade de quem paga.",
+  "na_pratica": [
+   "O juiz pode determinar a quebra do sigilo por conta própria ou a pedido da parte interessada.",
+   "O devedor de pensão pode ter dados bancários e fiscais abertos se houver indícios de que oculta renda ou bens, ou se não informar o suficiente para fixar ou revisar o valor.",
+   "A decisão deve ser excepcional e justificada, e as informações obtidas ficam em sigilo, usadas só no processo."
+  ],
+  "hoje": "O Código de Processo Civil lista os poderes do juiz para conduzir o processo, como adotar medidas para garantir o cumprimento de ordens judiciais, mas a lista não cita a quebra de sigilo em ações de pensão.",
+  "segundo_o_autor": "Segundo a justificação, devedores de pensão escondem renda ou bens de propósito, o que dificulta calcular sua real capacidade de pagar. A regra expressa daria ao juiz uma ferramenta para fixar o valor correto, com sigilo sobre os dados. O autor cita decisão do Superior Tribunal de Justiça que admitiu a quebra do sigilo fiscal para garantir o direito à alimentação de um filho menor.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-22T23:56:47Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

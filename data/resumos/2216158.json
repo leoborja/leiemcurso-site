@@ -1,0 +1,45 @@
+{
+ "id": 2216158,
+ "titulo": "Proíbe bancos de cobrar no cheque especial juros maiores que os do empréstimo pessoal",
+ "tldr": [
+  "Os juros do cheque especial ficam limitados aos do empréstimo pessoal sem garantia. Uma taxa maior só pode ser autorizada por regulamento se a diferença vier de custos diferentes entre as duas modalidades.",
+  "Bancos e instituições financeiras e os clientes que usam cheque especial.",
+  "Tramita junto com o PL 1156/2003 e aguarda encaminhamento na Mesa Diretora da Câmara. O último andamento foi um pedido de desapensação de outro projeto, em 29/08/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:46:42Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2216158",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1793430",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "f68c36a0baac6db2",
+ "hash_tramitacao": "a618f5d760f3e995",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O cheque especial é um limite de crédito ligado à conta corrente: o cliente pode gastar além do saldo e paga juros sobre o valor usado. O empréstimo pessoal é um crédito contratado à parte, também sem bem dado em garantia.",
+  "na_pratica": [
+   "Instituições financeiras não podem cobrar no cheque especial juros acima dos cobrados no empréstimo pessoal.",
+   "A taxa usada na comparação é, no máximo, a média das taxas de empréstimos pessoais com prazo de até cento e oitenta dias.",
+   "Se o banco só oferecer empréstimos com prazo maior que cento e oitenta dias, vale a média das taxas que ele pratica.",
+   "O regulamento pode liberar taxa maior no cheque especial, desde que a diferença seja toda explicada por custos diferentes."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, os juros bancários seguiram altos mesmo com a queda da taxa básica de juros, passando de 300% ao ano em alguns casos. O autor afirma que não há diferença de custo que explique a distância entre cheque especial e empréstimo pessoal, já que nos dois não há garantia. Segundo ele, fixar como referência a média dos empréstimos de prazo curto evita discussões na Justiça sobre qual taxa comparar.",
+  "depende_de": "Entra em vigor trinta dias depois de publicada; o regulamento pode autorizar exceções.",
+  "gerado_em": "2026-12-22T15:46:42Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

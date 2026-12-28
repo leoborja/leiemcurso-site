@@ -1,0 +1,45 @@
+{
+ "id": 2599579,
+ "titulo": "Define regras de proteção de dados pessoais em plataformas de ensino a distância",
+ "tldr": [
+  "Plataformas de ensino online ficam proibidas de usar dados de alunos e professores para publicidade ou venda e devem seguir regras de segurança e avisar vazamentos.",
+  "Empresas de plataformas de ensino a distância, escolas e faculdades que as usam, alunos, pais e professores.",
+  "Na Comissão de Educação da Câmara, aguarda novo relator: o anterior devolveu o projeto sem parecer em 17/11/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:29:16Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2599579",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3072499",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "13a415aa91e18133",
+ "hash_tramitacao": "af0d808f37381e23",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Plataformas de ensino a distância são sites e aplicativos usados para aulas, provas e contato entre alunos e professores, e guardam dados como notas e frequência.",
+  "na_pratica": [
+   "As plataformas não podem usar dados para traçar perfil comercial, repassar a terceiros para venda nem rastrear o usuário fora do ambiente de estudo.",
+   "Avaliações não podem ser decididas por sistema automático sem supervisão humana.",
+   "Em caso de vazamento, a plataforma deve avisar os usuários imediatamente e a autoridade competente em até 48 horas.",
+   "Usuários podem corrigir dados, apagar dados desnecessários e levar dados acadêmicos, quando aplicável; as escolas devem registrar como os dados são usados."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, as plataformas de ensino reúnem grande volume de dados sensíveis, como desempenho e dificuldades de aprendizagem, muitos operados por empresas privadas. O autor afirma que a Lei Geral de Proteção de Dados precisa de regras complementares para o ambiente escolar. Ele destaca o risco maior no caso de crianças e adolescentes.",
+  "depende_de": "Entra em vigor na publicação; o Executivo tem 180 dias para definir padrões técnicos, auditoria e protocolos de segurança.",
+  "gerado_em": "2026-12-22T04:29:16Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

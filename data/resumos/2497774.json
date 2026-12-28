@@ -1,0 +1,49 @@
+{
+ "id": 2497774,
+ "titulo": "Define regras para estados abaterem dívida com a União e para a gestão de dois fundos federativos",
+ "tldr": [
+  "A União poderia contratar o BNDES para avaliar empresas estaduais oferecidas para abater dívidas, e o Banco do Brasil criaria e administraria fundos que repassam dinheiro e dão garantias de empréstimos aos estados.",
+  "Estados que aderirem ao Propag, a União, o BNDES, o Banco do Brasil e os tribunais de contas estaduais.",
+  "Perdeu a validade em 12/08/2025 sem ser votada, ao fim do prazo na comissão mista do Congresso. O último andamento, de 14/10/2025, comunica o fim do prazo para o decreto legislativo."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T01:39:47Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2497774",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2887194",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei Complementar nº 212, de 2025"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "25c69c4c128956c8",
+ "hash_tramitacao": "1f78ff920eef4ec3",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Propag é um programa federal em que estados renegociam dívidas com a União, podendo pagar com dinheiro, empresas, bens ou créditos. Ele prevê um fundo que repassa recursos aos estados para investimentos e uma parte separada para garantir seus empréstimos.",
+  "na_pratica": [
+   "O BNDES poderia ser contratado sem licitação para avaliar participações em empresas estaduais oferecidas à União, e seus custos seriam descontados do valor abatido da dívida.",
+   "O Banco do Brasil criaria e administraria o Fundo de Equalização Federativa e o Fundo Garantidor Federativo, com patrimônio separado do banco.",
+   "Estados que não comprovassem o uso correto do dinheiro ou o cumprimento das metas teriam valores retidos e poderiam perdê-los para outros estados.",
+   "Cada estado teria de criar conta ou fundo específico para guardar os recursos do programa até pagar os investimentos."
+  ],
+  "hoje": "A lei do Propag já prevê o fundo de repasse aos estados e manda separar 10% dos recursos para garantir empréstimos, mas deixa para regulamento os critérios dessas garantias.",
+  "segundo_o_autor": "",
+  "depende_de": "Valia a partir da publicação; regras de retenção, limites de garantia e prazos dependeriam do estatuto de cada fundo.",
+  "gerado_em": "2026-12-23T01:39:47Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

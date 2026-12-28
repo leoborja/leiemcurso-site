@@ -1,0 +1,45 @@
+{
+ "id": 1201502052,
+ "titulo": "Proíbe tarifa de energia residencial por horário em Minas Gerais e cria descontos por faixa de consumo",
+ "tldr": [
+  "Distribuidoras de energia não poderiam cobrar de residências preços diferentes conforme o horário de uso nem tarifa ou taxa mínima. O texto também prevê descontos por faixa de consumo mensal.",
+  "Consumidores residenciais de energia elétrica e concessionárias de energia que atuam em Minas Gerais.",
+  "Desarquivado em 16/06/2015 e anexado no mesmo dia ao PL 1855/2015, com o qual tramita. Não há andamento posterior registrado."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T06:55:01Z",
+ "revisado": false,
+ "url_fonte": "https://www.almg.gov.br/projetos-de-lei/PL/2052/2015",
+ "url_inteiro_teor": "https://www.almg.gov.br/atividade-parlamentar/projetos-de-lei/texto/?tipo=PL&num=2052&ano=2015",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "1a5fd8e8111077bb",
+ "hash_tramitacao": "cbd5d3d3855b8405",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A conta de luz é cobrada por concessionárias, empresas autorizadas a distribuir energia. A justificação trata da \"tarifa amarela\", modelo com preço mais alto em horários de pico de consumo.",
+  "na_pratica": [
+   "As concessionárias só podem cobrar a energia medida de fato, sem tarifa ou taxa mínima.",
+   "O consumo até 30 kWh por mês tem desconto de 65%; de 31 a 100 kWh, de 40%; de 101 a 220 kWh, de 10%.",
+   "O desconto entra como crédito na conta seguinte; se não for dado, a empresa devolve em dobro o que foi cobrado a mais, com correção e multa.",
+   "Quem agir com fraude ou má-fé perde o desconto."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a tarifa amarela, com preço maior no horário de pico, pode encarecer a conta residencial sem garantia de redução. O autor afirma que a Cemig já cobra uma das tarifas residenciais mais altas do país. Ele defende descontos para quem economiza, em vez de cobrança maior no pico.",
+  "depende_de": "Entra em vigor na data de publicação; o texto não fala em regulamentação.",
+  "gerado_em": "2026-12-22T06:55:01Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "id": 2317334,
+ "titulo": "Permite que juiz peça a corretoras de criptomoedas informações sobre criptoativos de uma parte do processo",
+ "tldr": [
+  "O juiz, a pedido de uma das partes, pode enviar ofício a corretoras de criptoativos para saber se alguém tem moedas digitais guardadas ou negociadas nelas.",
+  "Corretoras de criptoativos, partes em processos judiciais e juízes.",
+  "Pronto para votação na Comissão de Constituição e Justiça e de Cidadania da Câmara, com parecer favorável da relatoria na forma de texto alternativo apresentado em 28/09/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:44:31Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2317334",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2144892",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "57ec3bb213a5b6f9",
+ "hash_tramitacao": "0351fd64abe5ef81",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Criptoativos são valores digitais, como moedas virtuais, negociados pela internet com criptografia e que não são moeda oficial. As corretoras (exchanges) são empresas que intermedeiam a compra, a venda e a guarda desses ativos.",
+  "na_pratica": [
+   "Juízes passam a poder enviar ofício a corretoras de criptoativos, desde que uma das partes do processo peça.",
+   "Corretoras recebem pedidos de informação sobre a existência de moedas digitais e tokens de pagamento ligados a uma pessoa.",
+   "A regra entra no Código de Processo Civil, que trata dos processos na Justiça comum, e define o que é criptoativo e corretora."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, as empresas que negociam moedas virtuais não são reguladas pelo Banco Central nem pela CVM, e esses bens não aparecem no sistema usado pelos juízes para achar dinheiro em bancos. O autor afirma que, se o juiz pode pedir dados a bancos para localizar bens de devedores, deve poder pedir também às corretoras. Segundo ele, a cobrança de dívidas na Justiça é feita no interesse do credor.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-22T15:44:31Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

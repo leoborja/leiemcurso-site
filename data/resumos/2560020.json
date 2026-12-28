@@ -1,0 +1,45 @@
+{
+ "id": 2560020,
+ "titulo": "Define regras para guardar e transferir documentos de alunos de faculdades fechadas pelo MEC",
+ "tldr": [
+  "A dona da faculdade fechada fica responsável pelos registros dos alunos e deve passá-los a outra instituição, que emite os diplomas. Documentos perdidos podem ser refeitos com provas do próprio aluno.",
+  "Alunos e ex-alunos de faculdades descredenciadas, as mantenedoras, as instituições que recebem os registros e o Ministério da Educação.",
+  "Aguarda parecer na Comissão de Educação da Câmara, que designou nova relatora em 31/03/2026. Depois segue para a Comissão de Constituição e Justiça."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T05:37:15Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2560020",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2998150",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "67a2d1f67d7d9667",
+ "hash_tramitacao": "ca861573849b51e8",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O descredenciamento é quando o Ministério da Educação tira de uma faculdade a autorização para funcionar. O acervo acadêmico são os registros dos alunos, como notas e disciplinas cursadas, usados para emitir diplomas.",
+  "na_pratica": [
+   "A mantenedora, empresa ou entidade dona da faculdade fechada, deve guardar os registros e transferi-los a outra instituição autorizada.",
+   "A instituição que recebe os registros passa a emitir diplomas e documentos e deve garantir que estejam completos.",
+   "O Ministério da Educação supervisiona a transferência para que a emissão de documentos não pare.",
+   "Se faltarem documentos, a instituição receptora deve reconstituí-los, podendo usar documentos e testemunhos apresentados pelo ex-aluno."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, ex-alunos de faculdades fechadas enfrentam processos na Justiça para obter o diploma porque os registros foram transferidos incompletos. O autor cita o caso de uma faculdade da Bahia cujos registros foram para o Instituto Federal da Bahia e outros em Pernambuco, Paraná e São Paulo. Ele afirma que regras claras e a aceitação de provas do aluno reduziriam esses processos.",
+  "depende_de": "Entra em vigor na publicação; a transferência segue regulamento do Ministério da Educação.",
+  "gerado_em": "2026-12-22T05:37:15Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

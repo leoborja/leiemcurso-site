@@ -1,0 +1,45 @@
+{
+ "id": 2485284,
+ "titulo": "Cria sistema para agendar consultas de retorno no SUS com prioridade",
+ "tldr": [
+  "O SUS passa a ter agendamento centralizado de consultas de retorno, por plataforma digital e telefone exclusivo, com prioridade sobre novos atendimentos.",
+  "Pacientes do SUS, em especial os com doenças crônicas, as unidades de saúde e o Ministério da Saúde.",
+  "Aguarda parecer na Comissão de Saúde da Câmara, com relatora designada de novo em 27/04/2026. Tramita junto com outro projeto, apensado em 06/11/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:41:04Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2485284",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2860502",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "205fc0a4b1cd2f76",
+ "hash_tramitacao": "59d6d7327e278fe1",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "",
+  "na_pratica": [
+   "Cria-se uma plataforma digital central e um telefone exclusivo, com horário estendido, para marcar consultas de retorno.",
+   "Pacientes com doenças crônicas ou em tratamento contínuo passam a ter prioridade na marcação.",
+   "As unidades devem informar o paciente sobre o agendamento no atendimento, e deve haver um canal para ele avaliar o serviço.",
+   "O Ministério da Saúde deve fazer as normas para pôr o sistema em funcionamento em todo o país."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, os usuários do SUS têm dificuldade para marcar consultas de retorno, que servem para avaliar exames e o andamento do tratamento. O autor afirma que um agendamento centralizado e com prioridade torna o acesso mais rápido e permite tratamento mais cedo, com mais chances de recuperação.",
+  "depende_de": "Entra em vigor na publicação, mas depende de normas do Ministério da Saúde; o texto não indica a fonte dos recursos.",
+  "gerado_em": "2026-12-22T04:41:04Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

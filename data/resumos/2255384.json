@@ -1,0 +1,49 @@
+{
+ "id": 2255384,
+ "titulo": "Limita parcelas do Fies a 30% da renda e suspende cobrança de quem está sem renda",
+ "tldr": [
+  "Contratos do Fies até 2017 teriam parcelas limitadas a 30% da renda e cobrança suspensa sem multa para quem não tem renda. Nos contratos a partir de 2018, acaba o pagamento mínimo.",
+  "Estudantes com financiamento do Fies, em contratos antigos (até 2017), novos (a partir de 2018) e do Programa Fies.",
+  "Aguarda parecer na Comissão de Educação da Câmara, que fez audiência pública em 24/06/2022. O prazo de emendas terminou em 28/03/2023 sem emendas."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T16:06:15Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2255384",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1904611",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 10.260, de 2001"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "ffede5ee92ac3626",
+ "hash_tramitacao": "d8da08ee9cfe0ca0",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Fies é o financiamento federal de mensalidades em faculdades pagas, ligado ao Ministério da Educação. O estudante paga a dívida em parcelas depois de terminar o curso.",
+  "na_pratica": [
+   "Nos contratos até 2017 e do Programa Fies, estudantes sem renda e sem contribuir ao INSS ficam sem pagar as parcelas enquanto durar a situação, sem juros, multas nem nome negativado.",
+   "Nos contratos até 2017 e do Programa Fies, a parcela não pode passar de 30% da renda bruta do beneficiário.",
+   "No Programa Fies, parcelas acima de 30% da renda devem ser recalculadas sem prejuízo ao beneficiário.",
+   "Nos contratos a partir de 2018, a parcela passa a ser só um percentual da renda mensal, sem valor mínimo."
+  ],
+  "hoje": "Hoje, nos contratos do Fies até 2017, o estudante paga juros durante o curso e tem carência de 18 meses após concluí-lo para começar a quitar a dívida.",
+  "segundo_o_autor": "Segundo a justificação, a inadimplência do Fies é alta e a renegociação federal atraiu poucos estudantes. O autor cita 47% de inadimplentes segundo o FNDE. Ele afirma que o pagamento mínimo pune quem não tem renda e que os contratos antigos não têm limite ligado à renda. Segundo ele, a proposta segue modelos do Reino Unido e da Austrália.",
+  "depende_de": "Entra em vigor na publicação; a comprovação de falta de renda segue regulamento.",
+  "gerado_em": "2026-12-22T16:06:15Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

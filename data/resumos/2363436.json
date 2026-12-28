@@ -1,0 +1,49 @@
+{
+ "id": 2363436,
+ "titulo": "Cria política nacional e subsistema no SUS para atender pessoas com doenças raras",
+ "tldr": [
+  "O SUS passa a ter uma rede nacional de serviços e laboratórios para doenças raras, coordenada pelo Ministério da Saúde. A União paga as ações e os remédios, e todo caso deve ser notificado.",
+  "Pessoas com doenças raras e suas famílias, médicos que as atendem, o Ministério da Saúde e as secretarias de saúde de estados e municípios.",
+  "Tramita junto com o PL 1502/2023 e está na Comissão de Saúde da Câmara, que designou relatora para o grupo de projetos em 23/04/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:50:12Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2363436",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2275184",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.080, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "df99e9f1ba83510e",
+ "hash_tramitacao": "83ae9702212c3c46",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Doenças raras são as que atingem poucas pessoas; o texto define o limite como até 65 casos por 100.000 habitantes. O SUS é financiado por União, estados e municípios, e o texto passa à União o custeio desse atendimento.",
+  "na_pratica": [
+   "O Ministério da Saúde passa a coordenar uma rede nacional de serviços especializados e de laboratórios para exames genéticos, e a encaminhar cada paciente ao serviço adequado.",
+   "Todo caso de doença rara no Brasil passa a ser de notificação obrigatória, e os dados dos pacientes ficam centralizados e tratados como informação pessoal sensível.",
+   "O médico que receitar remédio ainda em pesquisa ou não autorizado, ou que tiver conflito de interesses com o fabricante, responde pelos danos causados ao SUS.",
+   "O paciente pode ser atendido em unidade do SUS por especialista de sua confiança, mas o SUS não paga os honorários nem tratamentos experimentais ou fora dos protocolos."
+  ],
+  "hoje": "A lei do SUS garante igualdade no atendimento, sem preconceitos ou privilégios, e prevê o uso de dados de doenças para definir prioridades, mas não tem regras próprias para doenças raras.",
+  "segundo_o_autor": "Segundo a justificação, o atendimento segue uma portaria de 2014 e vários estados ainda não têm serviço de referência, além de faltarem médicos geneticistas. O autor cita que o diagnóstico demora entre 5 a 10 anos. Ele propõe unificar o atendimento sob gestão do Ministério da Saúde, com apoio da telemedicina, e afirma que a compra centralizada de remédios pode reduzir custos.",
+  "depende_de": "Entra em vigor 180 dias depois de publicada; o texto determina que a União pague as ações com recursos próprios, sem indicar a fonte específica.",
+  "gerado_em": "2026-12-22T04:50:12Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "id": 1202300014,
+ "titulo": "Reserva 15% das moradias de programas estaduais de habitação popular para pessoas com deficiência e idosos",
+ "tldr": [
+  "Os programas estaduais de moradia popular passam a reservar 12% das unidades para pessoas com deficiência ou mobilidade reduzida e 3% para idosos, de preferência no térreo.",
+  "Pessoas com deficiência, com mobilidade reduzida ou idosas, e seus responsáveis, que se inscrevem em programas estaduais de moradia popular.",
+  "Virou a Lei 25.128, sancionada pelo Governador em 03/01/2025. O texto aprovado foi um substitutivo, com emendas no 2º turno."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T00:54:05Z",
+ "revisado": false,
+ "url_fonte": "https://www.almg.gov.br/projetos-de-lei/PL/14/2023",
+ "url_inteiro_teor": "https://www.almg.gov.br/atividade-parlamentar/projetos-de-lei/texto/?tipo=PL&num=14&ano=2023",
+ "inteiro_teor": "completo",
+ "texto_final": "https://www.almg.gov.br/legislacao-mineira/texto/LEI/25128/2025/",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "98f32bb5e94d5db9",
+ "hash_tramitacao": "050535cb4254aa76",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Os programas estaduais de financiamento de moradia popular vendem casas e apartamentos financiados a famílias inscritas e selecionadas por critérios próprios.",
+  "na_pratica": [
+   "Para ter direito à reserva, a pessoa ou seu responsável precisa se inscrever no programa e cumprir os critérios de seleção. O direito só pode ser usado uma vez.",
+   "Nos prédios, as unidades reservadas devem ficar de preferência no térreo e, depois, nos andares mais baixos.",
+   "Se não houver inscritos para as unidades reservadas, elas são liberadas para qualquer comprador.",
+   "Essas pessoas e suas famílias têm direito a ter o valor de venda ajustado à sua capacidade de pagamento, nos termos de regulamento."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, as políticas de habitação popular atendem uma parcela vulnerável da população, em grande parte formada por idosos e pessoas com deficiência ou mobilidade reduzida. O autor afirma que as moradias devem estar preparadas para essas pessoas, no térreo ou com elevador. Ele aponta as barreiras de acessibilidade do dia a dia. O projeto original tratava só de imóveis financiados pela Companhia de Habitação do Estado, a Cohab-MG.",
+  "depende_de": "Entra em vigor na data da publicação. A escolha das unidades no térreo e o ajuste do preço dependem de regulamento.",
+  "gerado_em": "2026-12-15T00:54:04Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "id": 2426826,
+ "titulo": "Cria pesquisa com consumidores para avaliar a qualidade das distribuidoras de energia elétrica",
+ "tldr": [
+  "A opinião dos consumidores passa a fazer parte dos indicadores de qualidade. Se menos de 50% avaliarem bem o serviço, a distribuidora é multada, e a tarifa pode cair 50% na revisão periódica.",
+  "Empresas distribuidoras de energia elétrica, consumidores de energia e a Aneel.",
+  "Tramita junto com outro projeto na Comissão de Defesa do Consumidor da Câmara, que designou novo relator em 17/04/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:59:23Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2426826",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2407589",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.427, de 1996"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "0fb9aff315ddcd74",
+ "hash_tramitacao": "25c254789fcba57b",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Aneel é a agência federal que regula e fiscaliza a produção, a transmissão e a distribuição de energia elétrica, incluindo as empresas que levam a luz até as casas.",
+  "na_pratica": [
+   "A Aneel passa a coordenar consultas públicas em que os usuários avaliam o serviço da distribuidora, que paga pela pesquisa.",
+   "A distribuidora com avaliação satisfatória abaixo de 50% dos usuários fica sujeita a multa em favor dos consumidores.",
+   "Se a distribuidora não atingir esse mínimo no ciclo de revisão de tarifas, a nova tarifa é reduzida em 50%."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, os dados de falta de luz são informados pelas próprias distribuidoras, e nenhum indicador da Aneel considera a opinião dos consumidores. O autor afirma que ouvir quem paga a tarifa é a forma mais confiável de medir a qualidade e que ligar a avaliação a multas e tarifas leva as empresas a melhorar. Ele cita apagões e quedas de energia em Pernambuco e São Paulo como exemplo.",
+  "depende_de": "Entra em vigor na publicação; o Poder Executivo deve regulamentar em até 90 dias.",
+  "gerado_em": "2026-12-22T04:59:23Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

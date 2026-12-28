@@ -1,0 +1,51 @@
+{
+ "id": 2563330,
+ "titulo": "Cria crimes e regras de segurança contra o golpe do falso advogado e fraudes com processos eletrônicos",
+ "tldr": [
+  "Cria crimes para quem usa credenciais da Justiça ou se passa por advogado, exige dos tribunais login com mais de uma verificação e proteção de dados nos processos, e cria cadastro nacional de condenados por estelionato eletrônico.",
+  "Tribunais, advogados, partes de processos, bancos, provedores de internet, emissores de certificado digital e o Ministério da Justiça.",
+  "O Plenário da Câmara aprovou um texto substitutivo em 17/03/2026. Foi enviado ao Senado em 08/04/2026, onde aguarda análise."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:02:38Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2563330",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3004912",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 12.965, de 2014",
+  "Decreto-Lei nº 2.848, de 1940",
+  "Lei nº 13.709, de 2018"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "15574b82a19f4311",
+ "hash_tramitacao": "35ba308d75bd0a09",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O golpe do falso advogado usa dados de processos judiciais, muitos acessíveis pela internet, para alguém se passar pelo advogado da parte e pedir dinheiro. O Conselho Nacional de Justiça define regras para os sistemas eletrônicos dos tribunais.",
+  "na_pratica": [
+   "Os tribunais têm 180 dias para exigir verificação em mais de uma etapa no acesso, marca d'água nos documentos baixados e separação sigilosa de telefone, e-mail e endereço das partes.",
+   "O juiz pode bloquear valores e chaves Pix de investigados por até 72 horas, renováveis, e mandar bancos devolverem valores transferidos no golpe.",
+   "Bancos devem manter canais de atendimento a vítimas funcionando sem interrupção para suspender transferências.",
+   "Valores recuperados vão primeiro para reparar as vítimas, antes de qualquer destinação à União."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, golpistas usam dados públicos de processos para se passar por advogados e pedir depósitos às partes. O autor afirma que o texto fecha brechas de segurança com crimes novos, bloqueio rápido de valores e proteção de dados nos tribunais. Ele cita que a OAB registrou \"2.619 manifestações\" sobre o golpe até 12 de agosto de 2025.",
+  "depende_de": "Entra em vigor 90 dias após a publicação; o Conselho Nacional de Justiça e o Banco Central devem editar normas técnicas.",
+  "gerado_em": "2026-12-23T00:02:38Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

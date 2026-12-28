@@ -1,0 +1,43 @@
+{
+ "id": 2403101,
+ "titulo": "Exclui o valor do frete do cálculo do imposto de importação",
+ "tldr": [
+  "O imposto de importação passa a ser calculado só sobre o valor da mercadoria. O custo do frete deixa de entrar na conta.",
+  "Pessoas e empresas que importam mercadorias e pagam imposto de importação.",
+  "Aguarda parecer na Comissão de Desenvolvimento Econômico da Câmara, onde o parecer da relatoria é pela rejeição. Foi retirado de pauta em 25/02/2026. O PL 1858/2024 tramita junto a ele."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T07:08:13Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2403101",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2357992",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "fa7d7c029e9e5197",
+ "hash_tramitacao": "5910f49ceecf4b1d",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O imposto de importação é um tributo federal pago por quem traz mercadorias do exterior. Ele é cobrado sobre um valor de referência chamado base de cálculo.",
+  "na_pratica": [
+   "Quem importa passa a pagar o imposto apenas sobre o valor da mercadoria.",
+   "A lei passa a proibir que o valor do frete seja somado à base de cálculo do imposto."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o que se importa é a mercadoria, não o frete, e por isso não seria razoável incluir o frete no cálculo do imposto. O autor afirma que as regras do comércio exterior são complexas e geram muitos processos que chegam ao Superior Tribunal de Justiça.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T07:08:12Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

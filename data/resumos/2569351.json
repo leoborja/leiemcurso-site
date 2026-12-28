@@ -1,0 +1,49 @@
+{
+ "id": 2569351,
+ "titulo": "Obriga a liberação de dinheiro depositado em processo judicial só por transferência eletrônica em 24 horas",
+ "tldr": [
+  "O dinheiro depositado em conta judicial passa a ser liberado apenas por transferência para a conta indicada pelo beneficiário, e o banco tem até vinte e quatro horas para creditar após a ordem do juiz.",
+  "Quem tem valores a receber em processos judiciais, seus advogados, os bancos que guardam depósitos judiciais e os juízes.",
+  "Aguarda designação de relator na Comissão de Constituição e Justiça e de Cidadania da Câmara, onde chegou em 24/11/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T14:30:05Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2569351",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3016710",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.105, de 2015"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "9b0571955bc9166e",
+ "hash_tramitacao": "6d932d41760a3442",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Em processos judiciais, o dinheiro pago por uma parte fica numa conta bancária ligada ao processo até o juiz autorizar a retirada pela outra parte, o chamado levantamento.",
+  "na_pratica": [
+   "Bancos que guardam depósitos judiciais passam a ter de creditar o valor em até vinte e quatro horas após receber a ordem eletrônica do juiz.",
+   "O beneficiário ou seu advogado indica a conta que recebe o dinheiro, e o texto não prevê outra forma de retirada.",
+   "Se o crédito foi vendido a terceiro sem aprovação do juiz e já está pago, o comprador recebe o que pagou e seus custos; a sobra vai a quem as partes indicarem.",
+   "Em caso de desacordo ou tentativa de fraude nessa venda de crédito, o juiz decide."
+  ],
+  "hoje": "A retirada é feita por mandado de levantamento, ordem expedida pelo juiz, que pode ser substituída por transferência eletrônica para a conta indicada por quem cobra a dívida.",
+  "segundo_o_autor": "Segundo a justificação, muitos bancos ainda exigem alvarás em papel ou a ida das partes à agência para liberar valores já reconhecidos pela Justiça, o que gera filas e deslocamentos. O autor afirma que a transferência direta em até 24 horas resolve isso, já que o Judiciário opera em meio digital. Ele também diz que juízes às vezes interferem em vendas de créditos feitas por acordo entre as partes, e que a regra proposta devolve o valor a quem pagou e evita calote.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-22T14:30:05Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

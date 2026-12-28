@@ -1,0 +1,47 @@
+{
+ "id": 46249,
+ "titulo": "Cria nova lei sobre registro, venda, uso e fiscalização de agrotóxicos e revoga a lei de 1989",
+ "tldr": [
+  "Uma nova lei passa a regular todo o ciclo dos agrotóxicos, da pesquisa ao descarte das embalagens, com regras de registro, reanálise, venda com receita, crimes e uma taxa de registro. A lei de agrotóxicos de 1989 deixa de valer.",
+  "Fabricantes, importadores, vendedores e aplicadores de agrotóxicos, produtores rurais, órgãos federais de agricultura, saúde e meio ambiente e os estados.",
+  "Virou a Lei 14.785/2023 em 27/12/2023, com veto parcial. O Congresso rejeitou vetos em 09/05/2024 e em 17/06/2025; a última comunicação é de 07/07/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-14T23:46:52Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=46249",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1672866",
+ "inteiro_teor": "cortado",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/L14785.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "aaf357ca1354d044",
+ "hash_tramitacao": "52703aac336f7331",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Agrotóxicos são produtos usados na lavoura, em pastagens e florestas plantadas para controlar pragas. Para serem produzidos, vendidos e usados no país precisam de registro em órgão federal, e os estados podem legislar de forma complementar sobre uso e comércio.",
+  "na_pratica": [
+   "Agrotóxicos, produtos de controle ambiental e afins só podem ser pesquisados, produzidos, vendidos e usados se registrados no órgão federal registrante.",
+   "Agricultores só compram agrotóxicos com receita agronômica emitida por profissional habilitado.",
+   "Empresas registrantes pagam uma Taxa de Avaliação e de Registro, cujo dinheiro vai para o Fundo Federal Agropecuário e financia análise de registros, fiscalização e capacitação.",
+   "Quem já atua no setor tem 360 dias, a partir da publicação, para se adequar às novas regras; produzir ou vender em desacordo com a lei é crime."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a lei de 1989 proibia o registro de produtos sem antídoto ou que causam câncer, mas não tratava dos agrotóxicos voláteis, que se espalham pelo ar. O autor cita danos a lavouras vizinhas e árvores urbanas causados pelo herbicida 2,4-D, sobretudo no Sul, e leis municipais que proibiram esse produto. O projeto original alterava a lei de 1989 para proibir o registro do 2,4-D e de outras substâncias voláteis e ajustava as penas dos infratores.",
+  "depende_de": "Entra em vigor na publicação; quem já atua tem 360 dias para se adequar, e a inspeção e fiscalização dependem de regulamento do órgão registrante.",
+  "gerado_em": "2026-12-14T23:46:52Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "id": 384232,
+ "titulo": "Permite candidaturas avulsas, sem filiação partidária, com apoio de um número mínimo de eleitores",
+ "tldr": [
+  "A filiação partidária deixa de ser obrigatória para se candidatar: basta, nos termos de uma lei, reunir o apoio de um número mínimo de eleitores.",
+  "Cidadãos que queiram se candidatar de forma avulsa, legendas políticas e a Justiça Eleitoral.",
+  "Está na Comissão de Constituição e Justiça e de Cidadania da Câmara, sem relator desde 10/02/2026. Há parecer pela admissibilidade de 21/08/2024. Tramita com outras propostas apensadas."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T01:09:18Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=384232",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=539380",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "e449d6ea6ae3c06f",
+ "hash_tramitacao": "dabb706db22690ad",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Constituição lista condições para alguém poder ser candidato, como nacionalidade, alistamento eleitoral, domicílio, idade mínima e filiação partidária.",
+  "na_pratica": [
+   "Pessoas sem filiação partidária passam a poder se candidatar se obtiverem o apoio de um número mínimo de eleitores.",
+   "Uma lei deve definir quantos apoios são exigidos e como comprová-los."
+  ],
+  "hoje": "A filiação partidária é condição obrigatória para alguém ser candidato.",
+  "segundo_o_autor": "Segundo a justificação, a filiação obrigatória supõe legendas com ideologias definidas, o que não reflete o sistema brasileiro. O autor afirma que a regra gera troca de legenda e que há pessoas com representação de fato fora delas. Ele cita que países como Estados Unidos, Itália e Chile permitem candidaturas avulsas.",
+  "depende_de": "Depende de lei que fixe o número mínimo de apoios; a mudança segue a regra de não valer para eleição que ocorra até um ano após a vigência.",
+  "gerado_em": "2026-12-23T01:09:18Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

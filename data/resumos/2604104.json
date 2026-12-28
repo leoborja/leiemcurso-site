@@ -1,0 +1,43 @@
+{
+ "id": 2604104,
+ "titulo": "Permite suspender a importação de arroz quando o preço fica abaixo do custo de produção",
+ "tldr": [
+  "O Poder Executivo fica autorizado a suspender por um tempo a importação de arroz quando o preço de venda no país estiver abaixo do custo médio de produção calculado pela Conab.",
+  "Produtores e importadores de arroz, com casca ou beneficiado, e o Poder Executivo federal.",
+  "Foi aprovado na Comissão de Desenvolvimento Econômico em 29/04/2026. Aguarda parecer na Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural, onde o prazo para emendas terminou em 14/05/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T14:12:10Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2604104",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3086864",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "a8bfb63b670d05d5",
+ "hash_tramitacao": "8ff44f41afd1dbd6",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Conab (Companhia Nacional de Abastecimento) é o órgão que, pelo texto, calcula o custo médio de produção do arroz. O texto trata da importação de arroz com casca ou beneficiado.",
+  "na_pratica": [
+   "O Poder Executivo pode suspender temporariamente a importação de arroz quando o preço de venda ficar abaixo do custo médio de produção calculado pela Conab.",
+   "A suspensão só pode ser decretada se os estoques do país, públicos e privados, forem suficientes para o abastecimento por pelo menos 90 dias."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, os preços do arroz têm ficado abaixo do custo de produção, situação agravada pela entrada de arroz importado em condições que o autor chama de desleais. Ele afirma que a política de preços mínimos não basta para conter as perdas. Segundo ele, a exigência de estoques para 90 dias protege o consumidor.",
+  "depende_de": "As regras da suspensão dependem de regulamento do Poder Executivo. A lei vale a partir da publicação.",
+  "gerado_em": "2026-12-22T14:12:10Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

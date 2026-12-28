@@ -1,0 +1,46 @@
+{
+ "id": 2498090,
+ "titulo": "Cria programa temporário que paga extra a servidores do INSS e peritos para analisar pedidos de benefícios",
+ "tldr": [
+  "Servidores do INSS e peritos médicos federais que já cumpriram a meta normal recebem pagamentos de R$ 68 ou R$ 75 conforme tabela de tarefas concluídas no programa.",
+  "Servidores do INSS, peritos médicos federais e quem aguarda análise de benefício previdenciário ou assistencial.",
+  "Virou a Lei 15.201 em 09/09/2025, após aprovação no Plenário da Câmara em 07/08/2025 e no Senado em 12/08/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-14T23:31:11Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2498090",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2887613",
+ "inteiro_teor": "completo",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/L15201.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "9c49c0745819e9df",
+ "hash_tramitacao": "6da679b95e42f76d",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O INSS analisa pedidos de aposentadorias, auxílios e do BPC, benefício pago a idosos e pessoas com deficiência de baixa renda. Peritos médicos federais avaliam a saúde de quem pede benefício por doença.",
+  "na_pratica": [
+   "Entram no programa pedidos parados há mais de 30 dias ou com prazo judicial vencido, além de revisões de benefícios e avaliações sociais do BPC.",
+   "Servidores do INSS recebem R$ 68 e peritos R$ 75 por pagamento, conforme tabela de tarefas concluídas; o valor não entra no salário nem na aposentadoria.",
+   "O programa dura 12 meses a partir de 15/04/2025 e pode ser prorrogado uma vez, no máximo até 31 de dezembro de 2026.",
+   "O Ministério da Previdência e o INSS devem publicar relatórios a cada três meses com processos analisados e valores economizados."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "",
+  "depende_de": "O pagamento depende de autorização na lei orçamentária anual e na de diretrizes orçamentárias, e de ato conjunto de três ministérios que defina regras e metas.",
+  "gerado_em": "2026-12-14T23:31:11Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

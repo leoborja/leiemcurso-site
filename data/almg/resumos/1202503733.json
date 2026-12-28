@@ -1,0 +1,46 @@
+{
+ "id": 1202503733,
+ "titulo": "Autoriza Minas Gerais a transferir, vender ou usar imóveis do Estado para pagar a dívida com a União",
+ "tldr": [
+  "O Governo pode entregar à União, vender em leilão ou fazer parcerias com imóveis listados na lei, como o do Hospital Risoleta Tolentino Neves, e usar todo o dinheiro para abater a dívida. É uma autorização, não uma obrigação.",
+  "O Governo de Minas, autarquias, fundações e empresas estaduais donas dos imóveis listados, e a Universidade Federal de São João del-Rei.",
+  "Virou a Lei 25.871, sancionada pelo Governador em 15/05/2026. Foi aprovada no Plenário em 2º turno em 13/05/2026, por 44 votos a 5, na forma de substitutivo."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T00:23:24Z",
+ "revisado": false,
+ "url_fonte": "https://www.almg.gov.br/projetos-de-lei/PL/3733/2025",
+ "url_inteiro_teor": "https://www.almg.gov.br/atividade-parlamentar/projetos-de-lei/texto/?tipo=PL&num=3733&ano=2025",
+ "inteiro_teor": "completo",
+ "texto_final": "https://www.almg.gov.br/legislacao-mineira/texto/LEI/25871/2026/",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "0766e5369c6de257",
+ "hash_tramitacao": "58bb4fd975c1599d",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Propag é um programa federal de 2025 para estados renegociarem dívidas com a União. Ele permite abater parte da dívida entregando bens, como imóveis.",
+  "na_pratica": [
+   "O Governo pode vender os imóveis em leilão pelo valor de mercado, com desconto de até 25% se não houver comprador.",
+   "Após duas tentativas sem venda, o imóvel pode ser vendido diretamente, com corretor pago pelo comprador.",
+   "O Governo deve mandar à Assembleia, a cada seis meses, relatório com imóveis negociados, valores e descontos.",
+   "O Expominas de São João del-Rei pode ser doado à universidade federal local e volta ao Estado se não tiver uso educacional em cinco anos."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "",
+  "depende_de": "A entrega dos imóveis à União depende da adesão do Estado ao Propag; entra em vigor na publicação.",
+  "gerado_em": "2026-12-15T00:23:24Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

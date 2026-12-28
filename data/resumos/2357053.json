@@ -1,0 +1,46 @@
+{
+ "id": 2357053,
+ "titulo": "Cria novas regras para limitar o crescimento dos gastos federais e fixar metas para as contas públicas",
+ "tldr": [
+  "Os gastos de cada Poder federal passam a ter teto anual, corrigido pela inflação e por um crescimento real atrelado à receita. A lei de diretrizes orçamentárias fixa metas de resultado das contas, e há medidas de ajuste se não forem cumpridas.",
+  "Poder Executivo federal, tribunais, Câmara, Senado, Tribunal de Contas da União, Ministério Público da União e Defensoria Pública da União.",
+  "Virou a Lei Complementar 200, de 30/08/2023, com vetos parciais. O Congresso derrubou os vetos em 14/12/2023 e as partes vetadas foram promulgadas."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-14T23:55:47Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2357053",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2260147",
+ "inteiro_teor": "cortado",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/leis/lcp/Lcp200.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "5105cf4a5052ae88",
+ "hash_tramitacao": "2a967a4b005e30cf",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "As despesas primárias são os gastos do governo federal sem contar juros da dívida. O resultado primário é a diferença entre o que a União arrecada e gasta, fora os juros; o Banco Central faz essa conta.",
+  "na_pratica": [
+   "Cada Poder e órgão federal tem um limite anual de gastos, corrigido pela inflação medida pelo IPCA e por um crescimento real ligado à variação da receita.",
+   "A lei de diretrizes orçamentárias deve fixar metas de resultado das contas para o ano e os 3 seguintes, compatíveis com uma dívida sustentável.",
+   "Se o resultado do ano anterior ficar abaixo de 0,5% do PIB, o Poder Executivo deve explicar as causas e as medidas de melhoria em audiência pública.",
+   "O orçamento anual deve reservar para investimentos pelo menos o equivalente a 0,6% do PIB estimado."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "",
+  "depende_de": "A maior parte vale desde a publicação; as mudanças na Lei de Responsabilidade Fiscal valem desde 1º de janeiro de 2024.",
+  "gerado_em": "2026-12-14T23:55:47Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

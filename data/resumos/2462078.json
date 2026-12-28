@@ -1,0 +1,45 @@
+{
+ "id": 2462078,
+ "titulo": "Permite descontar do imposto de renda doações de alimentos a bancos de alimentos e projetos parecidos",
+ "tldr": [
+  "Pessoas e empresas podem abater do imposto de renda o valor de alimentos ou dinheiro doados a órgãos e entidades que alimentam pessoas carentes, até 4% do imposto devido.",
+  "Pessoas físicas e empresas que pagam imposto de renda e entidades e órgãos que distribuem alimentos a pessoas carentes.",
+  "Tramita junto com outro projeto (apensado) e foi recebido pela Comissão de Saúde da Câmara em 30/10/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:13:51Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2462078",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2484236",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "cce3b981eca20fd4",
+ "hash_tramitacao": "6bbb0090838f4fbc",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Bancos de alimentos recebem doações e as repassam a pessoas carentes; o texto exige que essas entidades sejam reconhecidas pelo Ministério do Desenvolvimento e Assistência Social.",
+  "na_pratica": [
+   "Contribuintes podem abater do imposto de renda doações em alimentos, com valor comprovado, ou em dinheiro a entidades reconhecidas pelo ministério.",
+   "O abatimento é limitado a 4% do imposto devido e não reduz outras deduções já existentes.",
+   "A entidade que recebe deve emitir recibo ao doador.",
+   "Em caso de fraude, o contribuinte paga multa de duas vezes o valor do benefício obtido indevidamente."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o abatimento no imposto pode incentivar pessoas e empresas a doar alimentos a quem não tem renda. O autor afirma que a medida ajuda no combate à insegurança alimentar. Ele explica que o prazo de cinco anos segue a lei de diretrizes do orçamento, que proíbe benefício tributário por prazo maior.",
+  "depende_de": "Vale por cinco anos a partir da publicação; os recibos seguem regulamento a ser editado.",
+  "gerado_em": "2026-12-22T15:13:50Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

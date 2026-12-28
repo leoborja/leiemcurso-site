@@ -1,0 +1,47 @@
+{
+ "id": 2454495,
+ "titulo": "Limita pagamento de precatórios de estados e municípios e reabre parcelamento de dívidas previdenciárias",
+ "tldr": [
+  "Estados, Distrito Federal e municípios passam a pagar precatórios até um teto anual de 1% a 5% da receita, conforme o tamanho da dívida atrasada. Municípios podem parcelar dívidas com a União.",
+  "Estados, Distrito Federal, municípios, credores de precatórios e regimes de previdência dos servidores.",
+  "Virou a Emenda Constitucional 136/2025, promulgada em 09/09/2025. A Câmara aprovou o texto em dois turnos em 15/07/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-14T23:40:26Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2454495",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2468192",
+ "inteiro_teor": "cortado",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/constituicao/Emendas/Emc/emc136.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "8291546ae3eac8c3",
+ "hash_tramitacao": "70b978167bb1fb00",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Precatórios são dívidas do poder público reconhecidas pela Justiça em decisão definitiva. O governo devedor precisa pôr o valor no orçamento, e o pagamento é feito por meio dos tribunais.",
+  "na_pratica": [
+   "Estados e municípios pagam precatórios até um limite anual, de 1% a 5% da receita do ano anterior, que sobe com a dívida atrasada.",
+   "Quem não liberar o dinheiro no prazo tem as contas bloqueadas por ordem do Tribunal de Justiça e fica impedido de receber transferências voluntárias.",
+   "Credores não pagos podem fazer acordo para receber em parcela única no ano seguinte, abrindo mão de parte do valor.",
+   "A partir de 2036, os limites sobem 0,5 ponto percentual a cada 10 anos se ainda houver precatórios atrasados."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, as dívidas previdenciárias dos municípios cresceram, e o último parcelamento teve baixa adesão. O autor afirma que os tribunais exigem pagamentos de precatórios acima de 5% da receita em alguns municípios, o que trava serviços. Ele propõe limitar esses pagamentos e reabrir o parcelamento. O projeto original tratava só de municípios; a emenda final inclui estados e Distrito Federal.",
+  "depende_de": "Entra em vigor na publicação; a linha de crédito federal para precatórios depende de lei complementar.",
+  "gerado_em": "2026-12-14T23:40:26Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

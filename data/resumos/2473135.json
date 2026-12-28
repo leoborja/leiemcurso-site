@@ -1,0 +1,45 @@
+{
+ "id": 2473135,
+ "titulo": "Cria sistema de inteligência artificial ligado ao Cadastro Único para atender famílias vulneráveis",
+ "tldr": [
+  "O governo federal passa a ter de criar um sistema de inteligência artificial que analisa dados do Cadastro Único e encaminha serviços como consultas médicas, cestas básicas e matrículas escolares.",
+  "Famílias em situação de vulnerabilidade inscritas no Cadastro Único e o Ministério da Cidadania.",
+  "Aprovado na Comissão de Ciência, Tecnologia e Inovação da Câmara em 02/12/2026, depois de aprovado na Comissão de Integração Nacional e Desenvolvimento Regional em 20/08/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-08T18:37:36Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2473135",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2828907",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "6097c0aacc5f3fab",
+ "hash_tramitacao": "9e4ee7c17896d650",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Cadastro Único é o registro federal das famílias de baixa renda, usado para dar acesso a programas sociais do governo.",
+  "na_pratica": [
+   "O Ministério da Cidadania deve desenvolver e gerir o sistema, podendo fazer parcerias com empresas, inclusive startups.",
+   "O sistema deve prever necessidades de saúde, educação, moradia e alimentação das famílias e encaminhar serviços automaticamente.",
+   "O uso dos dados deve seguir a Lei Geral de Proteção de Dados, com tecnologia segura e auditável.",
+   "A implantação começa com projetos-piloto em municípios de maior pobreza e menor índice de desenvolvimento humano."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a Constituição e a lei da assistência social obrigam o Estado a atender as necessidades básicas dos mais pobres. O autor afirma que a análise de dados por inteligência artificial antecipa demandas e reduz filas nos serviços sociais. Ele cita o Canadá como país que usa sistemas digitais para prever necessidades sociais.",
+  "depende_de": "O Poder Executivo deve regulamentar a lei em 90 dias; o texto não indica a fonte dos recursos para o sistema.",
+  "gerado_em": "2026-12-08T18:37:36Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

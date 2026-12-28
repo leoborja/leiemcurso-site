@@ -1,0 +1,48 @@
+{
+ "id": 2379692,
+ "titulo": "Permite deduzir do imposto de renda gastos com remédios para doenças incuráveis e remédios de alto custo",
+ "tldr": [
+  "Compras de remédios para doenças incuráveis ou de alto custo passam a reduzir o valor sobre o qual se calcula o imposto de renda da pessoa física.",
+  "Contribuintes do imposto de renda que compram remédios para doenças incuráveis ou de alto custo.",
+  "Tramita junto com outro projeto na Comissão de Finanças e Tributação; o principal voltou à relatoria para reexame em 05/06/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:21:40Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2379692",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2313027",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.250, de 1995"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "e1fa789e02a3936d",
+ "hash_tramitacao": "90f1d537d0e94ea2",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Na declaração do imposto de renda, alguns gastos, como os de saúde, podem ser descontados da renda antes do cálculo do imposto.",
+  "na_pratica": [
+   "Contribuintes podem incluir como despesa de saúde dedutível os remédios para doenças incuráveis.",
+   "Remédios de alto custo também passam a ser dedutíveis.",
+   "O texto não define quais doenças são incuráveis nem o que é alto custo."
+  ],
+  "hoje": "A lei permite deduzir pagamentos a médicos, dentistas, psicólogos, fisioterapeutas, hospitais, exames e próteses, sem citar remédios.",
+  "segundo_o_autor": "Segundo a justificação, remédios só são dedutíveis quando entram na conta do hospital; comprados na farmácia, não, mesmo com receita. O autor propõe permitir a dedução nesses casos e cita lúpus, autismo, epilepsia e doenças raras como exemplos de gastos elevados.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-22T15:21:40Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

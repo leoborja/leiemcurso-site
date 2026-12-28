@@ -1,0 +1,50 @@
+{
+ "id": 2612809,
+ "titulo": "Cria regime nacional para identificar e restringir devedores contumazes de impostos",
+ "tldr": [
+  "Define quem é devedor contumaz, como quem deve mais de R$ 15.000.000,00 de forma repetida, e lista as restrições permitidas, como fiscalização especial e proibição de contratar com o governo.",
+  "Pessoas e empresas com dívidas tributárias altas e reiteradas, a Receita Federal, e estados e municípios que aderirem.",
+  "Aguarda designação de relator na Comissão de Finanças e Tributação, onde chegou em 18/05/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T14:11:47Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2612809",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3106889",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 6.830, de 1980",
+  "Lei nº 5.172, de 1966"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "d01d29b8d94f6062",
+ "hash_tramitacao": "6260768f86813e3f",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Devedor contumaz é quem deixa de pagar impostos de forma repetida. Segundo o autor, uma lei complementar de 2026 já criou um regime federal para esses devedores, e o texto quer completá-lo.",
+  "na_pratica": [
+   "Pessoas ou empresas com dívidas acima de R$ 15.000.000,00 ou maiores que o próprio patrimônio, repetidas no período de doze meses, podem ser classificadas como devedores contumazes.",
+   "Os classificados podem perder incentivos fiscais e ser impedidos de participar de licitações.",
+   "A emissão de notas fiscais eletrônicas pode ser bloqueada por um tempo, só quando provado seu uso fraudulento para escapar da cobrança.",
+   "Estados, Distrito Federal e municípios podem aderir ao regime por convênio."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a lei complementar de 2026 criou o regime federal, mas sem cooperação entre União, estados e municípios nem programa de regularização com redução de medidas. O autor afirma que o texto preenche essas lacunas. Diante do alerta da Fiesp sobre falta de critérios objetivos, ele aponta a lista fechada de medidas e a análise de proporcionalidade. Ele cita que o critério federal alcança \"aproximadamente 1.000 contribuintes\".",
+  "depende_de": "Vigora na publicação, mas critérios técnicos dependem de regulamento, e partes operacionais e tecnológicas têm prazo próprio.",
+  "gerado_em": "2026-12-22T14:11:47Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "id": 2537501,
+ "titulo": "Dá desconto extra na conta de luz nos meses de frio abaixo de 10 graus",
+ "tldr": [
+  "Em cidades com temperatura mínima abaixo de 10ºC, famílias da tarifa social podem ter até 100% de desconto sobre até 220 kWh por mês. Outras casas podem ter desconto parcial; pequenos produtores rurais também têm direito.",
+  "Famílias de baixa renda da tarifa social, outras residências e pequenos produtores rurais das cidades afetadas, e as distribuidoras de energia.",
+  "Aguarda parecer do relator na Comissão de Minas e Energia da Câmara; prazo de emendas terminou em 28/10/2025 sem emendas."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T14:39:14Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2537501",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2958990",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 12.212, de 2010"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "adeb30b7f933a26c",
+ "hash_tramitacao": "0c3418e7ee686840",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Tarifa Social de Energia Elétrica dá desconto na conta de luz a famílias de baixa renda inscritas no CadÚnico ou com quem recebe o BPC. O desconto é pago pela Conta de Desenvolvimento Energético (CDE), fundo do setor elétrico.",
+  "na_pratica": [
+   "Famílias da tarifa social em cidades com mínima abaixo de 10ºC têm desconto adicional integral sobre até 220 kWh no mês seguinte ao frio.",
+   "Outras residências da cidade podem ter desconto proporcional à vulnerabilidade, conforme critérios da Aneel, a agência reguladora de energia.",
+   "A distribuidora aplica o desconto automaticamente, com base em boletins do Instituto Nacional de Meteorologia."
+  ],
+  "hoje": "A tarifa social dá desconto de 100% só sobre os primeiros 80 kWh do mês; acima disso, o desconto é zero.",
+  "segundo_o_autor": "Segundo a justificação, em estados como Santa Catarina o frio intenso obriga famílias e pequenos produtores a usar aquecedores, o que eleva a conta de luz. O autor afirma que o desconto temporário e regional alivia a fatura nesses meses. Segundo ele, o impacto no orçamento é controlado e o custo é pago pela CDE.",
+  "depende_de": "Depende de regulamentação da Aneel; o desconto é pago pela Conta de Desenvolvimento Energético ou outro fundo do setor definido em regulamento.",
+  "gerado_em": "2026-12-22T14:39:14Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

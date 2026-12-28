@@ -1,0 +1,45 @@
+{
+ "id": 2504778,
+ "titulo": "Obriga fabricantes de celulares a liberar o pagamento por aproximação para outras empresas de pagamento",
+ "tldr": [
+  "Fabricantes de celulares e de sistemas operacionais não poderão bloquear o uso da tecnologia de pagamento por aproximação por bancos e outras instituições autorizadas pelo Banco Central, sob pena de multa de até 10% do faturamento.",
+  "Fabricantes de celulares, desenvolvedores de sistemas operacionais, instituições de pagamento e consumidores.",
+  "Aprovado na Comissão de Ciência, Tecnologia e Inovação em 20/05/2026. Aguarda parecer na Comissão de Defesa do Consumidor; prazo de emendas encerrado em 30/06/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T06:42:03Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2504778",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2899430",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "6bf84b53926ac31a",
+ "hash_tramitacao": "ea07d0fe047a9b12",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O NFC é a tecnologia que permite pagar encostando o celular na maquininha. O texto trata do acesso de bancos e outras instituições autorizadas pelo Banco Central a esse recurso nos aparelhos.",
+  "na_pratica": [
+   "Fabricantes e donos de sistemas operacionais devem dar acesso ao NFC a todas as instituições de pagamento autorizadas pelo Banco Central, sem exigir exclusividade de suas próprias carteiras digitais.",
+   "Essas empresas devem publicar a documentação técnica necessária e entregar relatório anual sobre critérios de acesso e parcerias exclusivas.",
+   "O consumidor deve ser avisado na compra do aparelho sobre qualquer limite às funções de pagamento.",
+   "Quem descumprir fica sujeito a advertência, multa de até 10% do faturamento anual no Brasil e suspensão da venda de aparelhos; o CADE pode abrir processo."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a motivação foi a notícia de que a Apple não liberou o Pix por aproximação em seus aparelhos iOS. O autor afirma que grandes empresas fabricam aparelhos, sistemas e carteiras digitais ao mesmo tempo e fecham o mercado. Segundo ele, o projeto garante acesso igual ao NFC e prevê punições com atuação do CADE e do Banco Central.",
+  "depende_de": "Entra em vigor 90 dias após a publicação; o Poder Executivo deve regulamentar em até 180 dias.",
+  "gerado_em": "2026-12-22T06:42:03Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

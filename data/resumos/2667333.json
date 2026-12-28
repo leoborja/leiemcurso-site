@@ -1,0 +1,50 @@
+{
+ "id": 2667333,
+ "titulo": "Define que a vigilância do local de trabalho de quem prescreve cuida das receitas eletrônicas da telessaúde",
+ "tldr": [
+  "Na telessaúde, o cadastro e a numeração de receitas eletrônicas ficam com a vigilância sanitária do local de trabalho do prescritor e valem em todo o país, sem novo cadastro onde está o paciente.",
+  "Médicos e outros prescritores que atendem a distância, pacientes de outros estados, farmácias e vigilâncias sanitárias.",
+  "Apresentado na Câmara dos Deputados em 17/12/2026; ainda não foi enviado às comissões."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T05:01:37Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667333",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3219220",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.080, de 1990",
+  "Lei nº 9.782, de 1999"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "cb668275241190ba",
+ "hash_tramitacao": "b8031b69914f4460",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A telessaúde é o atendimento de saúde a distância, regulado na Lei Orgânica da Saúde. Receitas eletrônicas de alguns remédios dependem de cadastro e numeração dados pela vigilância sanitária.",
+  "na_pratica": [
+   "Prescritores se cadastram e pedem numeração só na vigilância do seu endereço principal de trabalho.",
+   "Fica proibido exigir novo cadastro, cotas por estado ou endereço profissional no local do paciente.",
+   "Farmácias não podem recusar a receita só por causa de onde está o prescritor ou de quem deu a numeração.",
+   "As vigilâncias locais continuam fiscalizando farmácias e serviços em seu território."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, orientação da Anvisa prevê que médicos com pacientes em vários estados peçam cotas a cada vigilância estadual. O autor afirma que um critério único, o local de trabalho do prescritor, evita pedidos repetidos e interpretações diferentes. Ele diz que travas na receita podem interromper tratamentos no SUS.",
+  "depende_de": "Entra em vigor cento e oitenta dias após publicada; a Anvisa deve definir os procedimentos nacionais, inclusive para falhas no sistema.",
+  "gerado_em": "2026-12-22T05:01:37Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "id": 381206,
+ "titulo": "Cria cadastro nacional eletrônico com prontuários de pacientes do SUS e da rede privada",
+ "tldr": [
+  "Cria o Sistema Nacional de Cadastro da Saúde, com prontuários eletrônicos acessíveis só com autorização do paciente, e pune quem vazar os dados.",
+  "Pacientes, profissionais de saúde e estabelecimentos públicos e privados de saúde.",
+  "Tramita junto com o PL 5875/2013 no Plenário da Câmara, em regime de urgência aprovado em 02/12/2026. A relatora foi designada em 04/12/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T18:43:51Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=381206",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=532124",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "1133721411db0064",
+ "hash_tramitacao": "3a4fef0edd7aff5c",
+ "entenda": {
+  "contexto": "Hoje os prontuários médicos são registrados de forma variada, em papel e em sistemas eletrônicos próprios de cada serviço de saúde, público ou privado.",
+  "na_pratica": [
+   "O Poder Público passa a manter um cadastro eletrônico nacional com os registros clínicos de pacientes atendidos em serviços públicos e privados.",
+   "Todo brasileiro e estrangeiro residente tem direito a registro nesse cadastro, identificado por um cartão com número próprio.",
+   "Profissionais de saúde só podem acessar os dados com autorização do paciente.",
+   "Servidor público ou profissional de saúde que revelar dados sem justa causa fica sujeito às penas do Código Penal, além de sanções disciplinares."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, os prontuários médicos hoje misturam papel e sistemas eletrônicos isolados, sem um cadastro nacional unificado nem obrigação para o setor privado. O autor afirma que o novo sistema preenche essa lacuna legal, dando continuidade ao Cartão SUS já instituído por portaria do Ministério da Saúde em 2002, com regras de segurança para proteger os dados contra uso fraudulento.",
+  "depende_de": "Entra em vigor em 180 dias; o Poder Público deve definir as tecnologias de segurança da informação por regulamento.",
+  "gerado_em": "2026-12-08T01:26:25Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

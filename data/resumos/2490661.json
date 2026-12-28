@@ -1,0 +1,49 @@
+{
+ "id": 2490661,
+ "titulo": "Cria fila única nacional no SUS com aplicativo, prazos máximos de espera e punição para fraude",
+ "tldr": [
+  "Consultas, exames e cirurgias eletivas do SUS passam a ter fila nacional, com consulta por aplicativo, metas de tempo de espera e prioridade com apoio de inteligência artificial. Fraudar os dados da fila vira infração.",
+  "Usuários do SUS, Ministério da Saúde, estados, municípios e profissionais que lançam dados na fila.",
+  "Aguarda parecer na Comissão de Saúde da Câmara, que designou novo relator em 13/04/2026. O PL 5085/2025 tramita junto; há pedido de desapensação."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T05:16:32Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2490661",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2874396",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.080, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "5bac45330598794e",
+ "hash_tramitacao": "4add42951384586d",
+ "tentativa": 4,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O SUS é regido pela Lei Orgânica da Saúde, que organiza as ações e serviços públicos de saúde no país. Procedimentos eletivos são os que não são de urgência.",
+  "na_pratica": [
+   "O Ministério da Saúde passa a gerir a fila nacional, com estados e municípios, e a fixar tempos máximos de espera.",
+   "Pacientes podem acompanhar posição e previsão de atendimento por um aplicativo gratuito.",
+   "Estados e municípios que reduzirem filas podem receber verba federal extra, conforme metas.",
+   "Quem lançar dados falsos na fila pode levar advertência, suspensão de até 12 meses, multa ou demissão, se houver dolo comprovado, e pena de reclusão de 1 a 5 anos."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, demora, falta de transparência e diferenças regionais no acesso a consultas e exames afetam milhões de brasileiros. A autora afirma que a fila única eliminaria filas paralelas e favorecimentos, e que o aplicativo daria transparência. Ela defende que a inteligência artificial prioriza casos graves sem substituir a decisão médica.",
+  "depende_de": "Prazos das metas, divulgação dos dados e valor das multas dependem de regulamentação do Poder Executivo; o texto não indica a fonte dos recursos extras.",
+  "gerado_em": "2026-12-22T05:16:32Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "id": 2486433,
+ "titulo": "Obriga o SUS a oferecer leito de UTI em até 48 horas, inclusive em hospital privado",
+ "tldr": [
+  "Se faltar vaga pública de UTI, o gestor de saúde deve usar leitos de hospitais privados para cumprir o prazo de 48 horas após o pedido entrar no sistema de regulação.",
+  "Pacientes do SUS, gestores de saúde da União, estados e municípios e hospitais privados e filantrópicos.",
+  "Tramita junto com o PL 3984/2023. Foi recebido pela Comissão de Saúde da Câmara em 24/04/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T07:11:17Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2486433",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2864967",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.080, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "fecf569641685eaf",
+ "hash_tramitacao": "00cb3cf9ae1a0cbb",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A UTI é a ala do hospital para pacientes em estado crítico. No SUS, o pedido de vaga é registrado num sistema de regulação, que distribui os leitos disponíveis.",
+  "na_pratica": [
+   "O governo responsável deve garantir leito de UTI em até 48 horas, podendo requisitar leitos de hospitais privados, conveniados ou não ao SUS.",
+   "Hospitais privados e filantrópicos devem informar todo dia a ocupação de suas UTIs em sistema próprio.",
+   "O pagamento pelo leito privado parte da tabela do SUS como valor mínimo e não pode passar do dobro dela.",
+   "A União ajuda a pagar esses leitos com repasses do Fundo Nacional de Saúde a estados e municípios."
+  ],
+  "hoje": "A lei já permite que o poder público requisite bens e serviços privados, com justa indenização, em perigo iminente, calamidade ou epidemia.",
+  "segundo_o_autor": "Segundo a justificação, a falta de leito de UTI na rede pública não pode livrar o Estado da responsabilidade pela saúde de quem precisa. O autor afirma que permitir o uso de leitos privados com pagamento justo viabiliza o prazo de 48 horas. Ele diz que esse uso tem base na Constituição e na Lei Orgânica da Saúde.",
+  "depende_de": "Vale na publicação, mas a requisição de leitos e o sistema de ocupação dependem de regulamento da União; parte do custo vem do Fundo Nacional de Saúde.",
+  "gerado_em": "2026-12-22T07:11:17Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

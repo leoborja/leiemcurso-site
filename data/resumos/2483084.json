@@ -1,0 +1,49 @@
+{
+ "id": 2483084,
+ "titulo": "Exclui salário de safra do cálculo de renda para benefícios sociais",
+ "tldr": [
+  "O salário de contrato de safra deixa de contar na renda familiar usada para manter os benefícios sociais que o trabalhador já recebe. O texto também tira da lei a indenização de fim de contrato e prevê registro eletrônico.",
+  "Trabalhadores rurais contratados por safra que recebem benefícios sociais, como o Bolsa Família, e os empregadores rurais.",
+  "A Comissão de Agricultura aprovou parecer em 03/09/2025. Pronto para votação na Comissão de Trabalho, onde foi retirado de pauta em 06/05/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:21:38Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2483084",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2851657",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 5.889, de 1973",
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "22583ef879b974ab",
+ "hash_tramitacao": "fef22f824c348268",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O contrato de safra é o emprego rural cuja duração depende das épocas do ano na agricultura, como plantio e colheita.",
+  "na_pratica": [
+   "Trabalhadores de safra que já recebem benefícios sociais não têm o salário da safra contado na renda familiar usada para mantê-los.",
+   "Empregadores deixam de pagar ao safrista, no fim do contrato, a indenização de 1/12 do salário por mês trabalhado.",
+   "Empregadores podem registrar as informações trabalhistas e fiscais em sistema eletrônico oferecido pelo Poder Executivo."
+  ],
+  "hoje": "Ao fim do contrato de safra, o empregador paga ao safrista indenização de 1/12 do salário mensal por mês trabalhado ou fração acima de 14 dias.",
+  "segundo_o_autor": "Segundo a justificação, safristas evitam a carteira assinada por medo de perder o Bolsa Família, já que o salário da colheita ultrapassa o limite de renda. O autor afirma que ignorar essa renda incentiva a formalização. Ele argumenta que o FGTS já substitui a indenização de fim de contrato e que a Justiça cobra as duas.",
+  "depende_de": "Entra em vigor na publicação; o sistema eletrônico depende de o Poder Executivo disponibilizá-lo na internet.",
+  "gerado_em": "2026-12-22T04:21:38Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

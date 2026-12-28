@@ -1,0 +1,45 @@
+{
+ "id": 2645610,
+ "titulo": "Dá prazo de 10 dias para a Anvisa decidir pedidos de uso de remédio sem registro, com aprovação automática",
+ "tldr": [
+  "A Anvisa terá 10 dias corridos, ou 72 horas em caso de risco de morte, para decidir. Sem decisão no prazo, o pedido vale como autorizado para o paciente.",
+  "Pacientes com doenças graves sem alternativa de tratamento no país, seus médicos, fabricantes de remédios e a Anvisa.",
+  "Tramita junto (apensado) ao PL 5231/2026 desde 13/11/2026; foi publicado em 27/11/2026 e segue em análise nas comissões da Câmara."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:32:14Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2645610",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3177112",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "c76f135916e60e80",
+ "hash_tramitacao": "a19dda6972aae15f",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Uso compassivo é a liberação de um remédio ainda não registrado no Brasil para um paciente específico, com doença grave e sem outra opção. Quem autoriza é a Anvisa, agência federal que controla medicamentos.",
+  "na_pratica": [
+   "A Anvisa pode pedir documentos uma única vez, em até 3 dias úteis; o prazo fica suspenso até a resposta, sem recomeçar do zero.",
+   "Sem decisão no prazo, a autorização automática vale para fornecimento, transporte e importação do remédio só para o paciente do pedido.",
+   "O pedido exige doença grave, falta de alternativa no país, indicação do médico, consentimento do paciente, dados científicos e concordância do fabricante.",
+   "Pedidos parados quando a lei começar a valer devem ser decididos em 48 horas, ou serão considerados autorizados."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, pacientes graves sem alternativa podem perder a chance de tratamento pela demora da Anvisa. A aprovação automática ao fim do prazo protegeria o paciente da falta de resposta. O autor cita o caso de um paciente com lesão medular que tenta acesso à polilaminina.",
+  "depende_de": "Entra em vigor na publicação; a Anvisa regulamenta os procedimentos, sem poder criar exigências que limitem a autorização automática.",
+  "gerado_em": "2026-12-23T00:32:14Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

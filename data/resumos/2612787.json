@@ -1,0 +1,51 @@
+{
+ "id": 2612787,
+ "titulo": "Cria regras de auditoria e rotulagem para sistemas de inteligência artificial durante eleições",
+ "tldr": [
+  "Empresas de inteligência artificial com uso relevante no Brasil terão de passar por auditoria, publicar relatórios de risco e rotular conteúdo eleitoral gerado por IA. Fica proibida a mensagem política personalizada por perfil psicológico perto das eleições.",
+  "Empresas que oferecem sistemas de inteligência artificial com operação significativa no Brasil, o TSE, os TREs e a Autoridade Nacional de Proteção de Dados.",
+  "Aguarda designação de relator na Comissão de Ciência, Tecnologia e Inovação da Câmara desde 06/05/2026. Depois passa por Comunicação, Constituição e Justiça e pelo Plenário."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:10:57Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2612787",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3106854",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 13.709, de 2018",
+  "Lei nº 12.965, de 2014",
+  "Lei nº 9.504, de 1997"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "675ed80931258ba6",
+ "hash_tramitacao": "104bd4a2f7df01df",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Sistemas de inteligência artificial, como assistentes de conversa, geram e recomendam textos, imagens e vídeos. O texto dá ao TSE, à Justiça Eleitoral regional e à ANPD, órgão que fiscaliza o uso de dados pessoais, o papel de fiscalizar essas regras.",
+  "na_pratica": [
+   "Provedores com 100.000 usuários ativos mensais, ou presença ou oferta dirigida no Brasil, devem auditar seus sistemas uma vez por ano e até 30 dias antes de cada período eleitoral.",
+   "O período eleitoral vai, em regra, dos 90 dias antes da eleição até 48 horas após a votação, e o TSE pode ajustá-lo.",
+   "Nesse período, os provedores devem rotular conteúdo eleitoral gerado por IA e não podem direcionar mensagens políticas com base em perfis psicológicos ou comportamentais.",
+   "Os provedores devem cooperar com TSE, TREs e ANPD e ficam sujeitos a sanções administrativas em caso de infração."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, eleitores consultam assistentes de IA sobre candidatos, e testes mostraram recomendações concentradas em certos candidatos e posições. O autor afirma que as resoluções do TSE sobre deepfakes e rotulagem não têm base em lei e não tratam de efeitos mais sutis, como respostas que reforçam opiniões do usuário. Segundo ele, uma lei permite sanções proporcionais e apuração rápida, e cita o caso Cambridge Analytica como exemplo de uso de perfis psicológicos para persuadir eleitores.",
+  "depende_de": "Parte das regras vale 90 dias após a publicação e as demais em prazos do próprio texto; TSE e ANPD devem fixar critérios e padrões em até 90 dias.",
+  "gerado_em": "2026-12-22T04:10:57Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

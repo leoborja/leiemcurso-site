@@ -1,0 +1,45 @@
+{
+ "id": 2601016,
+ "titulo": "Cria programa que fornece 30 litros de leite por mês a famílias do Bolsa Família com desconto no benefício",
+ "tldr": [
+  "Famílias do Bolsa Família passam a receber 30 litros de leite por mês, com preço subsidiado pelo governo federal. O valor cobrado é descontado direto do benefício.",
+  "Famílias do Bolsa Família inscritas no CadÚnico, com prioridade para as que têm crianças de 0 a 6 anos, gestantes e idosos, e produtores de leite.",
+  "Aguarda a escolha de relator na Comissão de Previdência, Assistência Social, Infância, Adolescência e Família da Câmara desde 11/03/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T06:39:22Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2601016",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3078804",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "4e3126526a23e290",
+ "hash_tramitacao": "dcd2af35090ddcf6",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Bolsa Família é um programa federal que paga renda mensal a famílias pobres inscritas no CadÚnico, o cadastro de programas sociais do governo.",
+  "na_pratica": [
+   "Famílias do Bolsa Família passam a ter adesão obrigatória ao programa e direito a 30 litros de leite UHT por mês; leite em pó não é permitido.",
+   "Cada família paga um valor por litro menor que o preço médio da região, descontado do Bolsa Família e mostrado no extrato.",
+   "O governo federal paga a diferença e compra o leite por pregão, só de produtores brasileiros ou cooperativas.",
+   "A entrega é feita em postos credenciados, unidades de saúde ou comércios parceiros."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a ideia é garantir que parte do Bolsa Família vá direto para alimentação básica de crianças, gestantes e idosos. O autor descreve a vinculação do benefício ao leite como parcial e voluntária. Ele afirma que o programa também cria um mercado fixo para produtores de leite, sobretudo da agricultura familiar e cooperativas.",
+  "depende_de": "Entra em vigor na publicação; o Poder Executivo define todo ano o valor do subsídio. O texto não indica a fonte dos recursos.",
+  "gerado_em": "2026-12-22T06:39:22Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

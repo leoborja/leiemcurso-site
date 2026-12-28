@@ -1,0 +1,47 @@
+{
+ "id": 2184543,
+ "titulo": "Inclui em lei a ajuda de custo do SUS para paciente que se trata fora da sua cidade",
+ "tldr": [
+  "O SUS pode pagar transporte, alimentação e pernoite a paciente encaminhado para tratamento em outro município, e a um acompanhante, se houver dinheiro disponível.",
+  "Pacientes do SUS encaminhados para outro município e seus acompanhantes, além dos gestores municipais, estaduais e federal do SUS.",
+  "Virou a Lei 15.390, sancionada com veto parcial em 15/04/2026. O projeto saiu da Câmara para o Senado em 26/08/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-14T22:51:28Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2184543",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1687326",
+ "inteiro_teor": "completo",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/L15390.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "1939d2f8ca7999e0",
+ "hash_tramitacao": "5c0445683f811dea",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Tratamento Fora do Domicílio é a ajuda do SUS para quem precisa se tratar em outra cidade. A lei permite que o SUS pague, com divisão de custos acertada entre União, estados e municípios.",
+  "na_pratica": [
+   "A ajuda só vale com indicação de médico do SUS, autorização do gestor municipal ou estadual e atendimento garantido no destino, após esgotar o tratamento na própria cidade.",
+   "Fica proibido pagar a ajuda para deslocamentos de menos de 50 km ou entre cidades da mesma região metropolitana.",
+   "As diárias de alimentação e pernoite só são pagas se o gestor do SUS não oferecer comida e hospedagem.",
+   "A concessão depende de haver dinheiro no orçamento do estado ou do município que paga."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a ajuda já existia por uma portaria do Ministério da Saúde de 1999, mas costuma ser negada por depender do orçamento de estados e municípios. O autor afirma que o valor nunca foi reajustado e que o benefício pode ser extinto a qualquer momento. Pôr a ajuda em lei garantiria, segundo ele, que o paciente não perca o tratamento por falta de dinheiro para chegar até ele.",
+  "depende_de": "Entra em vigor 1 ano após a publicação; depende de regulamento do Poder Executivo federal e de dinheiro disponível no orçamento do estado ou do município.",
+  "gerado_em": "2026-12-14T22:51:28Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

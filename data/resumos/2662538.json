@@ -1,0 +1,45 @@
+{
+ "id": 2662538,
+ "titulo": "Cria aviso eletrônico de golpe financeiro da polícia ao banco e bloqueio temporário de valores",
+ "tldr": [
+  "O registro policial de golpe vira comunicação eletrônica ao banco da vítima, que deve agir em minutos. Em operações sem mecanismo próprio de devolução, valores podem ser retidos por até 24 horas; o juiz pode mandar rastrear o dinheiro.",
+  "Vítimas de golpes financeiros, bancos, instituições de pagamento, empresas de criptoativos, polícias e Judiciário.",
+  "Apresentado na Câmara em 07/12/2026; ainda não foi enviado às comissões."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T01:25:38Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662538",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3211098",
+ "inteiro_teor": "cortado",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "53db7bc966e65097",
+ "hash_tramitacao": "c4848be100b48d4a",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Golpes financeiros movem dinheiro rapidamente entre contas e meios de pagamento. Segundo o autor, já existem ferramentas como o mecanismo de devolução do Pix, mas não cobrem todas as operações.",
+  "na_pratica": [
+   "A polícia envia a comunicação ao banco da vítima em até 15 minutos, se a vítima quiser contestar as operações.",
+   "O banco deve confirmar o recebimento em até 5 minutos e acionar as outras instituições envolvidas em até 15 minutos.",
+   "Em operações sem mecanismo próprio de bloqueio, como o do Pix, a instituição decide em até 30 minutos se retém o valor, havendo sinais objetivos de fraude e risco de o dinheiro sumir.",
+   "A retenção cai após 24 horas sem ordem judicial; quem tiver valores retidos é avisado e pode contestar, com análise por pessoa em até 2 horas."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o dinheiro do golpe passa por várias instituições e as providências chegam tarde. O texto cria comunicação automática, retenção breve e ordem judicial de rastreamento contínuo. O autor afirma que o boletim não vira prova conclusiva nem dá ao delegado poder geral de bloquear contas.",
+  "depende_de": "Entra em vigor 180 dias após a publicação; regulamentação técnica em até 120 dias, e despesas dependem do orçamento.",
+  "gerado_em": "2026-12-15T01:25:38Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

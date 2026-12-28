@@ -1,0 +1,51 @@
+{
+ "id": 2191186,
+ "titulo": "Cria sorteio anual de autoridades para checagem do patrimônio pelo Tribunal de Contas da União",
+ "tldr": [
+  "Todo ano o Tribunal de Contas da União sorteará autoridades, como ministros, para investigação do patrimônio com a Receita e o Ministério Público. A Receita deve avisar automaticamente sobre declarações suspeitas.",
+  "Ministros e outras autoridades e agentes públicos obrigados a declarar bens, além do Tribunal de Contas da União, da Receita Federal e do Ministério Público.",
+  "A Comissão de Finanças e Tributação aprovou seu parecer em 17/06/2025. O projeto passou a depender do Plenário e aguarda relator na Comissão de Constituição e Justiça desde 03/07/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T01:19:31Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2191186",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1708037",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.730, de 1993",
+  "Lei nº 7.347, de 1985",
+  "Lei nº 8.429, de 1992"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "51c3f94fc7e9fd75",
+ "hash_tramitacao": "906454d025d8e7b8",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Uma lei de 1993 obriga autoridades e agentes públicos a entregar declaração de bens e rendas, que o Tribunal de Contas da União pode usar para conferir se o patrimônio é compatível com a renda.",
+  "na_pratica": [
+   "O Tribunal de Contas da União deve sortear, em sessão pública anual, 15 ministros e autoridades de mesmo nível e 50 membros de cada uma de outras quatro categorias para sindicância do patrimônio.",
+   "A investigação pode se estender a familiares e a empresas ligadas ao sorteado.",
+   "A Receita deve ter sistema que detecte declarações inconsistentes e avise o Tribunal, a corregedoria e o Ministério Público.",
+   "Deixar de aplicar a lei ou atrapalhar os trabalhos passa a ser ato de improbidade, e os resultados devem ser publicados na internet."
+  ],
+  "hoje": "Hoje o Tribunal de Contas da União pode analisar a evolução do patrimônio dos declarantes e trocar dados com a Receita, e seus funcionários devem manter sigilo sobre essas informações.",
+  "segundo_o_autor": "Segundo a justificação, a investigação criminal costuma começar só depois da notícia do crime, e a demora leva muitos casos a prescrever sem punição. O autor afirma que auditorias por sorteio, com dados já declarados, permitem descobrir irregularidades mais cedo e têm efeito preventivo. Ele cita como exemplo os sorteios de municípios feitos pela Controladoria-Geral da União.",
+  "depende_de": "Entra em vigor 60 dias após a publicação; o texto não indica a fonte dos recursos para o sistema da Receita.",
+  "gerado_em": "2026-12-23T01:19:31Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "id": 2640544,
+ "titulo": "Cria programa que reduz contribuição ao INSS de empresas que contratarem jovens no primeiro emprego",
+ "tldr": [
+  "Empresas que contratarem jovens de dezoito a vinte e nove anos sem emprego formal anterior, por prazo indeterminado, pagam dez em vez de vinte por cento de contribuição patronal por até doze meses, sobre até dois salários mínimos.",
+  "Jovens de dezoito a vinte e nove anos sem carteira assinada anterior e empresas que pagam contribuição previdenciária sobre a folha.",
+  "Aguarda escolha de relator na Comissão de Previdência, Assistência Social, Infância, Adolescência e Família da Câmara desde 05/11/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:42:50Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2640544",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3164298",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 8.212, de 1991"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "858f7533775db577",
+ "hash_tramitacao": "d1c215598b1cdd26",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A contribuição previdenciária patronal é o valor que a empresa paga ao INSS sobre os salários dos empregados. A lei em vigor fixa essa taxa em vinte por cento da remuneração.",
+  "na_pratica": [
+   "Empresas que contratarem jovem no primeiro emprego por prazo indeterminado pagam dez por cento de contribuição patronal sobre o salário dele, por até doze meses.",
+   "O desconto vale só sobre a parte do salário até dois salários mínimos; o que passar disso paga a taxa cheia.",
+   "Aprendizes, estagiários e contratos temporários, intermitentes ou por prazo determinado ficam de fora.",
+   "O desconto não alcança a contribuição do próprio trabalhador, o FGTS nem a contribuição para acidentes de trabalho."
+  ],
+  "hoje": "A empresa paga ao INSS vinte por cento sobre toda a remuneração dos empregados, sem desconto por idade ou primeiro emprego.",
+  "segundo_o_autor": "Segundo a justificação, jovens sem experiência enfrentam barreiras para o primeiro emprego formal, o que gera ciclos de informalidade, baixa renda e falta de proteção previdenciária. O autor afirma que um incentivo temporário, limitado e ligado à criação de vagas enfrenta isso. Ele diz que o texto segue as regras de responsabilidade fiscal, com prazo de cinco anos, metas e limite de perda de arrecadação.",
+  "depende_de": "O Poder Executivo deve regulamentar; o desconto só vale a partir do ano seguinte à publicação ou após noventa dias, o que ocorrer por último, cumpridas condições fiscais do próprio texto.",
+  "gerado_em": "2026-12-23T00:42:50Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

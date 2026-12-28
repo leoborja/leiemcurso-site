@@ -1,0 +1,49 @@
+{
+ "id": 2605434,
+ "titulo": "Cria tolerância de 20% sobre o limite de velocidade antes de aplicar multa por radar",
+ "tldr": [
+  "Radares só poderão gerar multa quando a velocidade medida passar o limite da via em mais de 20%. Autuações feitas com margem menor depois que a lei valer serão nulas.",
+  "Motoristas, o Conselho Nacional de Trânsito e os órgãos de trânsito da União, dos estados, do Distrito Federal e dos municípios.",
+  "Aguarda parecer na Comissão de Viação e Transportes, com novo relator designado em 13/05/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:00:30Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2605434",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3089855",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.503, de 1997"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "a784cbf4952df1b9",
+ "hash_tramitacao": "68cd6a505826563e",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Código de Trânsito Brasileiro define as infrações e multas. O Conselho Nacional de Trânsito edita as regras técnicas, como as de fiscalização por radar.",
+  "na_pratica": [
+   "Motoristas flagrados por radar só são multados quando superam o limite em mais de 20%, em qualquer via urbana ou rural e com qualquer equipamento.",
+   "Órgãos de trânsito e o Conselho Nacional de Trânsito ficam proibidos de fixar tolerância menor que 20%.",
+   "Multas aplicadas com tolerância menor, depois da lei, são nulas.",
+   "O motorista continua respondendo por danos de acidente causado pela velocidade, mesmo dentro da tolerância."
+  ],
+  "hoje": "O Código classifica o excesso de até 20% acima do limite como infração média, com multa; de mais de 20% até 50%, como grave.",
+  "segundo_o_autor": "Segundo a justificação, o Conselho Nacional de Trânsito usa hoje margens de 5% a 7%, que geram controvérsia entre os motoristas. O autor afirma que velocímetros, descidas e os próprios radares têm imprecisões. Ele dá o exemplo de que, numa via de 60 km/h, só haveria multa acima de 72 km/h, e diz que isso reduz a visão dos radares como forma de arrecadar.",
+  "depende_de": "Entra em vigor na publicação; o Conselho Nacional de Trânsito tem 90 dias para adaptar suas resoluções.",
+  "gerado_em": "2026-12-22T04:00:30Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,51 @@
+{
+ "id": 2260883,
+ "titulo": "Limita a R$ 250 a taxa de cartório para registrar garantias de crédito rural e cria regras de registro online",
+ "tldr": [
+  "Cartórios não podem cobrar mais de R$ 250 pelo registro de garantias de crédito rural. Cartórios devem implantar em 120 dias o sistema online de registro de imóveis.",
+  "Produtores rurais que tomam crédito, cartórios de registro de imóveis, a Corregedoria Nacional de Justiça e o Banco Central.",
+  "Aguarda parecer na Comissão de Finanças e Tributação da Câmara, que designou novo relator em 11/11/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:44:44Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2260883",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1924886",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 6.015, de 1973",
+  "Lei nº 10.169, de 2000",
+  "Lei nº 11.977, de 2009"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "4f3f4dbafbc98578",
+ "hash_tramitacao": "e5ca4bab3b10287c",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Emolumentos são as taxas que os cartórios cobram, com valores fixados por lei de cada estado. Para conseguir crédito rural, o produtor registra em cartório os bens dados como garantia.",
+  "na_pratica": [
+   "Cartórios ficam proibidos de cobrar mais de R$ 250 pelo registro de garantias de crédito rural.",
+   "Cartórios de imóveis devem implantar em 120 dias o sistema online de registro já previsto em lei, operado pelo Operador Nacional de Registro Eletrônico de Imóveis.",
+   "O penhor rural deixa de exigir registro em cartório e passa a ser registrado em entidade autorizada pelo Banco Central.",
+   "Cai o limite atual de 0,3% do valor do crédito para essas taxas, substituído pelo teto fixo."
+  ],
+  "hoje": "A taxa de garantias do crédito rural não pode passar do menor valor entre 0,3% do crédito e a tabela estadual. O prazo de registro é de 10 dias, ou 5 em casos simples.",
+  "segundo_o_autor": "Segundo a justificação, as taxas de cartório são altas e sem padrão entre estados, e o registro pode levar meses. O autor afirma que o teto nacional, prazo curto e o sistema online reduzem custo e demora. Ele cita dado da CNA de que esses valores elevam em 1,5 ponto percentual o custo do financiamento.",
+  "depende_de": "Entra em vigor na publicação; o sistema online segue regras da Corregedoria Nacional de Justiça, e a integração com o registro de ativos financeiros depende de ato conjunto dela com o Banco Central.",
+  "gerado_em": "2026-12-23T00:44:44Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

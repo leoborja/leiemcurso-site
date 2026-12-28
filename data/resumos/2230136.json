@@ -1,0 +1,48 @@
+{
+ "id": 2230136,
+ "titulo": "Dispensa assinatura dos vizinhos na planta de imóvel rural georreferenciado para corrigir registro",
+ "tldr": [
+  "Para corrigir medidas do limite de imóvel rural no cartório, os donos de terras vizinhas não precisariam mais assinar planta e memorial, se as coordenadas seguirem o padrão de precisão do Incra.",
+  "Proprietários de imóveis rurais, seus vizinhos de divisa e cartórios de registro de imóveis.",
+  "Aprovado com texto alternativo na Comissão de Agricultura em 09/04/2025. Tramita com outro projeto e aguarda relator na Comissão de Constituição e Justiça desde 15/04/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T01:21:45Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2230136",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1835775",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 6.015, de 1973"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "869aaa9747056ed9",
+ "hash_tramitacao": "63af4764880631e1",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O registro de imóveis no cartório descreve os limites de cada terreno. Quando o dono pede para corrigir as medidas da divisa, a Lei de Registros Públicos exige documentos técnicos assinados.",
+  "na_pratica": [
+   "Donos de imóveis rurais ficam dispensados de colher a assinatura dos vizinhos de divisa na planta e no memorial descritivo.",
+   "A dispensa vale quando a mudança de medida vem de coordenadas georreferenciadas ao Sistema Geodésico Brasileiro, com a precisão fixada pelo Incra.",
+   "A regra vale tanto se a correção mudar a área do imóvel quanto se não mudar."
+  ],
+  "hoje": "Para incluir ou alterar medidas da divisa, o pedido precisa de planta e memorial assinados por profissional habilitado e pelos vizinhos. Vizinho que não assinou é notificado e tem quinze dias para se manifestar.",
+  "segundo_o_autor": "Segundo a justificação, exigir a assinatura dos vizinhos trava a regularização no cartório de muitos imóveis rurais, o que dificulta obter financiamento e transferir a terra. O autor lembra que outra regra da mesma lei já troca a concordância dos vizinhos por uma declaração do dono. Segundo ele, a mudança segue a linha de reduzir burocracia.",
+  "depende_de": "Entra em vigor na data da publicação; a precisão exigida das coordenadas é definida pelo Incra.",
+  "gerado_em": "2026-12-23T01:21:45Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

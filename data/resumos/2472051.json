@@ -1,0 +1,44 @@
+{
+ "id": 2472051,
+ "titulo": "Obriga distribuidoras de energia a avisar na conta de luz quando o consumo sobe fora do normal",
+ "tldr": [
+  "A conta de luz passa a ter de alertar o consumidor quando o consumo do mês for atípico, isto é, igual ou superior a 35% do consumo do mesmo período do ano anterior.",
+  "Consumidores de energia elétrica e as empresas que distribuem energia por concessão ou permissão.",
+  "Aprovado na Comissão de Minas e Energia em 24/09/2025. Na Comissão de Defesa do Consumidor, um novo relator foi designado em 23/04/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:50:12Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2472051",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2827023",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "feb34c61ceafd137",
+ "hash_tramitacao": "db2100ec4534c974",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A distribuição de energia elétrica é feita por empresas que recebem do poder público uma concessão ou permissão, e são fiscalizadas pela Aneel, a agência reguladora do setor.",
+  "na_pratica": [
+   "As distribuidoras de energia passam a ter de informar na fatura quando o consumo do mês for atípico.",
+   "Considera-se atípico o consumo do mês igual ou superior a 35% do consumo no mesmo mês do ano anterior.",
+   "A distribuidora que não avisar pode levar multa da Aneel, conforme regulamento."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, muitos consumidores não percebem aumentos no consumo causados por defeitos em aparelhos ou fugas de corrente e, por isso, não corrigem o problema. O autor afirma que o aviso na fatura permite identificar e resolver essas falhas e reduzir a conta. Ele diz que o percentual de 35% se baseia em referências da Agência Internacional de Energia e cita que, no Reino Unido, alertas desse tipo reduziram o desperdício em 10%.",
+  "depende_de": "Entra em vigor na publicação; a multa depende de regulamento.",
+  "gerado_em": "2026-12-22T04:50:12Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "id": 2215296,
+ "titulo": "Obriga governos a divulgar dados e localização por GPS das obras públicas em formato aberto",
+ "tldr": [
+  "União, estados, Distrito Federal e municípios passam a publicar dados das obras públicas, como contrato, valor, prazos, origem do dinheiro e coordenadas geográficas, em formato usável por aplicativos de celular.",
+  "Órgãos da União, dos estados, do Distrito Federal e dos municípios; para municípios com menos de quinhentos mil habitantes a regra é opcional.",
+  "Teve parecer da Comissão de Finanças e Tributação publicado em 07/02/2020 e foi aprovado na Comissão de Constituição e Justiça em 20/06/2023. Aguarda envio ao Plenário desde 30/06/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:57:34Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2215296",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1789903",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei Complementar nº 101, de 2019"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "8f9373eda569b6d8",
+ "hash_tramitacao": "ee72bfcbab4f49b1",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Lei de Responsabilidade Fiscal define regras para o uso do dinheiro público e obriga os governos a dar transparência a orçamentos e gastos. Georreferenciamento é marcar a localização exata de algo por coordenadas geográficas.",
+  "na_pratica": [
+   "Os governos devem informar, para cada obra, o número do contrato, a empresa contratada, o objeto, as datas de início e fim previstas e o valor com acréscimos.",
+   "A divulgação deve indicar a origem do dinheiro e, se vier de emenda parlamentar, quem é o autor da emenda.",
+   "Cada obra deve ter um código com sua localização e os contatos do órgão que fiscaliza e de onde pedir os documentos da licitação.",
+   "O orçamento deve identificar as ações ligadas a obras com meta física e código de localização."
+  ],
+  "hoje": "A lei já obriga os governos a dar a qualquer pessoa acesso aos gastos no momento em que ocorrem, com processo, bem fornecido, quem recebeu e licitação, e às receitas.",
+  "segundo_o_autor": "Segundo a justificação, é preciso ampliar a fiscalização de obras públicas, que envolvem muito dinheiro. O autor descreve um cidadão recebendo no celular um alerta sobre a obra ao passar pelo local e podendo conferir valor, responsável e andamento. Ele afirma que a medida é viável porque quase todos os celulares têm geolocalização, como em aplicativos de mapas.",
+  "depende_de": "Entra em vigor dois anos após a publicação; as leis de diretrizes orçamentárias devem definir quais obras serão monitoradas.",
+  "gerado_em": "2026-12-22T15:57:34Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

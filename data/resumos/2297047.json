@@ -1,0 +1,51 @@
+{
+ "id": 2297047,
+ "titulo": "Cria conselho para administrar o fundo de aperfeiçoamento da Defensoria Pública da União",
+ "tldr": [
+  "O fundo da Defensoria Pública da União passa a ter um conselho curador que decide sobre o uso do dinheiro. Além de honorários, o fundo pode receber doações e outros recursos privados.",
+  "A Defensoria Pública da União, seus defensores e servidores.",
+  "Virou a Lei 14.941, sancionada em 30/07/2024. Foi aprovada na Câmara e no Senado."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "lei_atual",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-08T14:14:33Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2297047",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2066945",
+ "inteiro_teor": "completo",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/L14941.htm",
+ "leis_alteradas": [
+  "Lei Complementar nº 80, de 1994",
+  "Lei nº 14.941, de 2024"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "ddb2ff72f7e1515c",
+ "hash_tramitacao": "bbf88bf6c989a92d",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Defensoria Pública da União presta assistência jurídica gratuita a quem não pode pagar. Os honorários que recebe nos processos vão para um fundo que equipa o órgão e capacita defensores e servidores.",
+  "na_pratica": [
+   "O conselho é formado pelo Defensor Público-Geral Federal, que o preside, pelo vice, pelo diretor da escola da Defensoria e por 3 defensores eleitos para 2 anos.",
+   "O conselho aprova convênios e contratos e zela pelo uso do dinheiro no aparelhamento e na capacitação.",
+   "O fundo pode receber doações de pessoas e empresas, nacionais ou estrangeiras, e esses valores ficam fora do orçamento federal e não podem ser retidos."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a lei da Defensoria já manda destinar os honorários a fundos próprios, mas faltava regular seu uso e o de outras verbas privadas. O autor afirma que o conselho administrará esses recursos para o aperfeiçoamento da categoria. Segundo ele, a medida usa só recursos da própria Defensoria, sem impacto no orçamento.",
+  "depende_de": "Entra em vigor na publicação; o funcionamento do conselho depende de regulamento do Conselho Superior da Defensoria.",
+  "gerado_em": "2026-12-08T14:14:33Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

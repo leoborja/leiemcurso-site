@@ -1,0 +1,50 @@
+{
+ "id": 2632887,
+ "titulo": "Cria regras contra assédio financeiro e descontos indevidos de empréstimos no salário",
+ "tldr": [
+  "Empréstimos descontados em folha passam a exigir autorização expressa e verificável, ficam proibidas renovações automáticas e ofertas insistentes no trabalho, e os descontos devem preservar o mínimo para sobreviver.",
+  "Trabalhadores, aposentados e pensionistas com descontos na renda, bancos, correspondentes bancários e empregadores.",
+  "Aguarda escolha de relator na Comissão de Trabalho da Câmara desde 18/08/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:50:56Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2632887",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3148018",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 10.820, de 2003",
+  "Lei nº 8.078, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "e3d03877d8ff2455",
+ "hash_tramitacao": "e28dcfe94b311c77",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O crédito consignado é o empréstimo com parcelas descontadas direto do salário ou benefício. A Lei 10.820, de 2003, regula esse desconto para trabalhadores com carteira assinada.",
+  "na_pratica": [
+   "Bancos e intermediários não podem contratar, renovar ou refinanciar empréstimo sem autorização expressa e informada do trabalhador.",
+   "Empregadores e bancos ficam proibidos de condicionar benefícios ou atendimento à contratação de crédito e de fazer ofertas insistentes no trabalho e em canais institucionais.",
+   "Quem tem vários descontos voluntários deve receber informe mensal com margem usada, contratos ativos e total descontado.",
+   "Bancos e correspondentes têm 180 dias para adaptar contratos e canais de contestação de descontos."
+  ],
+  "hoje": "Trabalhadores com carteira podem autorizar desconto em folha de forma irrevogável e pedir bloqueio de novos descontos; nas verbas de demissão, o limite é 40%.",
+  "segundo_o_autor": "Segundo a justificação, o salário é base da subsistência e não pode virar instrumento de superendividamento. O autor cita que o endividamento das famílias situou-se em 49,9% em fevereiro de 2026, segundo o Banco Central. Ele afirma que o projeto não acaba com o consignado, mas cria regras de consentimento, informação e contestação.",
+  "depende_de": "Entra em vigor 180 dias depois de publicada.",
+  "gerado_em": "2026-12-23T00:50:56Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

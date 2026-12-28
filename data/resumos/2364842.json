@@ -1,0 +1,49 @@
+{
+ "id": 2364842,
+ "titulo": "Define novas regras de pensão por morte no INSS e para servidores federais e manda revisar pensões",
+ "tldr": [
+  "Cria regras próprias para a pensão por morte, como quem pode receber e desde quando. Manda revisar em 180 dias as pensões concedidas desde 13/11/2019 para ajustar o cálculo à nova lei.",
+  "Dependentes de segurados do INSS e de servidores públicos federais, o INSS, a União e estados e municípios que adotaram a reforma de 2019.",
+  "Pronto para votação na Comissão de Administração e Serviço Público da Câmara, onde o relator deu parecer favorável com mudanças. O prazo de emendas terminou em 19/03/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T06:16:41Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2364842",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2277664",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "0cc11216fc17c4b5",
+ "hash_tramitacao": "9d78e573954de88b",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A pensão por morte é paga aos dependentes de quem contribuía para o INSS ou para o regime de previdência dos servidores federais. Segundo o autor, a reforma da Previdência de 2019 reduziu seu valor.",
+  "na_pratica": [
+   "São dependentes cônjuge, companheiro, filhos menores de 21 anos ou com deficiência, pais e irmãos; a presença de uma classe exclui as seguintes.",
+   "A pensão é paga desde a morte se pedida em até 180 dias, para filhos menores de 16 anos, ou em até 90 dias, para os demais.",
+   "Quando o falecido mantinha casamento e união estável ao mesmo tempo, as duas famílias dividem a pensão em partes iguais.",
+   "O INSS e a União devem revisar em 180 dias as pensões concedidas desde 13/11/2019, com efeito financeiro a partir da publicação."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a reforma da Previdência de 2019 reduziu a pensão a uma cota de 50% da aposentadoria mais 10 pontos por dependente. O autor afirma que, quando o falecido não era aposentado, há dupla redução no cálculo. Ele diz que regular o tema por lei reduz as ações na Justiça e cita ação no Supremo Tribunal Federal que segue caminho semelhante.",
+  "depende_de": "Entra em vigor na publicação; parte das regras depende de regulamento, e o texto não indica a fonte dos recursos para a revisão das pensões.",
+  "gerado_em": "2026-12-22T06:16:41Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

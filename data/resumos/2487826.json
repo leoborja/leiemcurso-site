@@ -1,0 +1,47 @@
+{
+ "id": 2487826,
+ "titulo": "Obriga serviços do SUS a usar sistemas informatizados para gerenciar leitos de internação",
+ "tldr": [
+  "Hospitais públicos e privados conveniados ao SUS passam a ter de usar sistemas informatizados para controlar a ocupação e a liberação de leitos de internação.",
+  "Serviços públicos de saúde, serviços privados contratados ou conveniados ao SUS e pacientes que precisam de internação.",
+  "Pronta para votação na Comissão de Saúde da Câmara, mas retirada de pauta várias vezes, a última em 29/04/2026. Há pedido de urgência apresentado em 18/03/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:59:41Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2487826",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2869386",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.080, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "45f5e1983657c21b",
+ "hash_tramitacao": "0f08cb0242ea7e60",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Lei Orgânica da Saúde lista princípios que valem para todos os serviços do SUS, públicos ou privados contratados.",
+  "na_pratica": [
+   "Serviços públicos de saúde devem implantar sistemas informatizados para gerir o fluxo de leitos de internação.",
+   "Hospitais e clínicas privados que atendem pelo SUS por contrato ou convênio têm a mesma obrigação."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o SUS tem falta de leitos, e a distribuição manual das vagas é lenta e sujeita a erros. O autor afirma que sistemas com algoritmos alocam pacientes e liberam leitos mais rápido, sem precisar construir hospitais. Ele cita um hospital privado que, segundo ele, reduziu em 20% o tempo médio de permanência dos internados.",
+  "depende_de": "Entra em vigor 180 dias após a publicação; o texto não indica a fonte dos recursos para os sistemas.",
+  "gerado_em": "2026-12-23T00:59:41Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

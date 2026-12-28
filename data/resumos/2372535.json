@@ -1,0 +1,47 @@
+{
+ "id": 2372535,
+ "titulo": "Muda o cálculo do imposto de renda sobre a participação nos lucros paga em mais de uma parcela",
+ "tldr": [
+  "Parcelas da participação nos lucros que caem na faixa isenta da tabela do imposto deixam de entrar no recálculo feito quando o trabalhador recebe outra parcela no mesmo ano ou em mais de um ano.",
+  "Trabalhadores que recebem participação nos lucros ou resultados (PLR) em mais de uma parcela e as empresas que pagam e retêm o imposto.",
+  "Tramita junto com o PL 3972/2008 em comissão da Câmara. O último andamento, em 16/07/2025, foi a escolha de nova relatoria para o grupo de projetos."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T14:58:23Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2372535",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2296509",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 10.101, de 2000"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "3f355259ae9ec1e2",
+ "hash_tramitacao": "a13932e5cb8b1e7d",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A PLR é um valor que a empresa paga aos empregados conforme seus lucros ou resultados. Ela não conta como salário e tem imposto de renda próprio, descontado na fonte por uma tabela anual separada, cuja primeira faixa tem alíquota zero.",
+  "na_pratica": [
+   "Trabalhadores que recebem PLR em mais de uma parcela não pagam imposto sobre as parcelas que ficaram na faixa de alíquota zero, mesmo quando recebem outra parcela depois.",
+   "Empresas, ao recalcular o imposto retido, passam a deixar de fora essas parcelas isentas, no mesmo ano ou em anos diferentes."
+  ],
+  "hoje": "Quando há mais de uma parcela no mesmo ano, o imposto é recalculado sobre o total recebido no ano, descontado o que já foi retido. Valores pagos acumulados são tributados também de forma acumulada.",
+  "segundo_o_autor": "Segundo a justificação, um trabalhador que recebe uma primeira parcela isenta e depois outra no mesmo ano acaba pagando imposto também sobre a primeira, porque o cálculo soma tudo. O autor cita o exemplo de parcelas de R$ 4.000,00 e R$ 5.000,00. Ele critica essa regra e compara com os lucros pagos a donos e acionistas, que, segundo ele, não pagam imposto de renda.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T14:58:23Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

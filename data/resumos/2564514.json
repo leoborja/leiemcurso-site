@@ -1,0 +1,51 @@
+{
+ "id": 2564514,
+ "titulo": "Cria programa que permite reduzir em até 80% impostos e taxas de cartório na compra e venda de imóveis",
+ "tldr": [
+  "União, estados e municípios que aderirem podem reduzir em até 80% o ITBI, as taxas de cartório, o IBS, a CBS e o imposto de renda sobre o lucro na venda de imóveis por pessoas físicas.",
+  "Compradores e vendedores de imóveis, cartórios, e União, estados, Distrito Federal e municípios que aderirem.",
+  "Apresentado em 24/09/2025, aguarda despacho do Presidente da Câmara dos Deputados para seguir às comissões."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T02:13:16Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2564514",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3007564",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei Complementar nº 214, de 2025",
+  "Lei nº 8.981, de 1995",
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "703518c77eb31e0f",
+ "hash_tramitacao": "def03ac1a14a7bb7",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Ao vender um imóvel com lucro, a pessoa física paga imposto de renda sobre esse ganho. A transferência também paga o ITBI, imposto municipal, e taxas de cartório, e as vendas são tributadas pelos novos IBS e CBS.",
+  "na_pratica": [
+   "Os benefícios só valem em municípios que aderirem ao programa junto com o respectivo estado.",
+   "A União deve conceder a mesma porcentagem de redução dada pelos estados e municípios que aderirem.",
+   "Quem aderir fica obrigado a manter os incentivos enquanto o programa durar.",
+   "As partes podem reduzir a comissão de corretagem na mesma proporção, se quiserem."
+  ],
+  "hoje": "Hoje o IBS e a CBS na venda de imóveis têm redução de 50%, e o lucro da pessoa física na venda paga imposto de renda de 15% a 22,5%, conforme o valor do ganho.",
+  "segundo_o_autor": "Segundo a justificação, as transações com imóveis são encarecidas por tributos de todos os níveis de governo e por taxas de cartório. O autor afirma que o acordo entre os entes reduz esses custos e estimula o setor imobiliário e a construção civil. Ele cita dado do IBGE de que cerca de 20% da população mora de aluguel.",
+  "depende_de": "Depende da adesão conjunta de cada município e estado e dos procedimentos exigidos pela Constituição; o texto não indica compensação pela perda de arrecadação.",
+  "gerado_em": "2026-12-15T02:13:16Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

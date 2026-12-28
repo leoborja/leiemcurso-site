@@ -1,0 +1,47 @@
+{
+ "id": 2630796,
+ "titulo": "Exclui do ICMS a energia gerada pelo próprio consumidor e compensada na conta de luz",
+ "tldr": [
+  "A energia que a distribuidora entrega em troca da energia que o consumidor gerou, por exemplo com painéis solares, e jogou na rede deixa de pagar ICMS, imposto estadual.",
+  "Consumidores que geram a própria energia e a compensam na conta, distribuidoras de energia e estados.",
+  "Apresentado em 09/06/2026, aguarda despacho do presidente da Câmara para ser distribuído às comissões."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T01:56:22Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2630796",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3143709",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei Complementar nº 87, de 1996"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "1cd72e012e242687",
+ "hash_tramitacao": "61e8be09691434d8",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O ICMS é um imposto dos estados sobre circulação de mercadorias, inclusive energia. No sistema de compensação, quem gera energia injeta o excesso na rede e recebe créditos para abater o consumo.",
+  "na_pratica": [
+   "Não incide ICMS sobre a energia entregue pela distribuidora até o volume que o consumidor injetou na rede.",
+   "Também ficam sem ICMS os créditos de energia gerados no mesmo mês ou em meses anteriores, no próprio imóvel ou em outro do mesmo titular."
+  ],
+  "hoje": "A lei lista casos em que o ICMS não incide, como livros, exportações e serviços de transmissão e distribuição de energia, mas não cita a energia compensada.",
+  "segundo_o_autor": "Segundo a justificação, a energia injetada na rede e depois compensada não é uma venda, por isso não deveria haver ICMS. O autor afirma que não se trata de isenção ou benefício fiscal, e sim de deixar claro que o imposto não alcança essa energia. Isso daria mais segurança a quem gera a própria energia.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-15T01:56:22Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

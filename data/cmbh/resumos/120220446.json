@@ -1,0 +1,47 @@
+{
+ "id": 120220446,
+ "titulo": "Define regras para a cobrança eletrônica de passagens nos ônibus de Belo Horizonte",
+ "tldr": [
+  "Os ônibus passam a aceitar cartão recarregável, pagamento por aproximação, QR code, cartão de crédito e débito. Fica proibida taxa na recarga feita por pessoa física, e pode haver mais de uma operadora.",
+  "Passageiros, empresas de ônibus, operadoras de bilhetagem e a Superintendência de Mobilidade de Belo Horizonte.",
+  "Virou a Lei 11459/2023, publicada em 18/03/2023. No 2º turno, em 13/03/2023, o Plenário aprovou um texto substitutivo."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-14T17:16:51Z",
+ "revisado": false,
+ "url_fonte": "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-proposicoes/projeto-de-lei/446/2022",
+ "url_inteiro_teor": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoVinculado?idDocumento=2c907f768414caa20184441b1a481582",
+ "inteiro_teor": "completo",
+ "texto_final": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoVinculado?idDocumento=2c907f7686cc2ad40186f0fb8b8e2c07",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "297f029b78e04cdc",
+ "hash_tramitacao": "dafbe86217e7ac22",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A bilhetagem eletrônica é o conjunto de equipamentos e programas que cobra a passagem e conta os passageiros. A Superintendência de Mobilidade (Sumob) define suas regras e fiscaliza.",
+  "na_pratica": [
+   "A operadora da bilhetagem deve liberar em tempo real os dados do sistema, que pertencem à Prefeitura, em formato aberto.",
+   "A operadora deve permitir compra de créditos pela internet e por Pix e manter os equipamentos funcionando em toda a frota.",
+   "As empresas de ônibus têm até 90 dias após a lei para começar um projeto-piloto do novo sistema.",
+   "Nova tecnologia que elimine funções no transporte deve prever requalificação dos trabalhadores atingidos."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o pagamento eletrônico agiliza o embarque e reduz o tempo de viagem. O autor afirma que a tecnologia de aproximação evita depender de um único operador de bilhetagem, como ocorreria hoje. Ele defende a concorrência entre sistemas de cobrança em favor do usuário.",
+  "depende_de": "O Poder Executivo deve regulamentar a lei; mudanças no sistema dependem dos resultados do projeto-piloto, conforme decreto.",
+  "gerado_em": "2026-12-14T17:16:51Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

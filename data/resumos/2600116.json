@@ -1,0 +1,50 @@
+{
+ "id": 2600116,
+ "titulo": "Cria sistema de rastreamento de armas e munições de polícias e Forças Armadas",
+ "tldr": [
+  "Munições compradas por polícias e Forças Armadas terão código único gravado no estojo e no projétil. A falta de cuidado que deixa menor pegar arma passa a dar 4 a 8 anos se a arma for do Estado ou houver desvio.",
+  "Forças Armadas, órgãos de segurança pública e o Ministério da Justiça e Segurança Pública.",
+  "Aguarda parecer na Comissão de Segurança Pública e Combate ao Crime Organizado, com relator designado em 10/04/2026. Depois segue para as comissões de Finanças e de Constituição e Justiça e para o Plenário."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T05:16:32Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2600116",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3075978",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 10.826, de 2003",
+  "Lei nº 13.675, de 2018"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "a6b8dff52cec8991",
+ "hash_tramitacao": "60c3cabbc6df9acc",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Brasil tem dois cadastros de armas: o Sinarm, da Polícia Federal, e o Sigma, do Exército, que registra as armas das Forças Armadas, excluídas do Sinarm pelo Estatuto do Desarmamento.",
+  "na_pratica": [
+   "As munições vendidas a polícias e Forças Armadas devem ter gravado, a laser ou por método similar, no estojo e no projétil, código único que identifique o lote e o comprador.",
+   "Polícias e Forças Armadas devem fazer auditorias a cada três meses nos estoques e enviar os relatórios ao Ministério da Justiça.",
+   "Quem não impede que menor ou pessoa com deficiência mental pegue arma pode pegar 4 a 8 anos de reclusão se o material for do Estado ou se houver desvio.",
+   "Um módulo do sistema nacional de dados de segurança deve unir Sigma e Sinarm em tempo real."
+  ],
+  "hoje": "O crime de não tomar cuidados para impedir que menor ou pessoa com deficiência mental pegue uma arma tem pena de detenção de 1 a 2 anos e multa.",
+  "segundo_o_autor": "Segundo a justificação, munições desviadas de polícias e Forças Armadas abastecem facções criminosas. A marcação individual e a integração dos cadastros permitiriam identificar a origem exata do desvio. O autor afirma que a marcação atual por lote é insuficiente, pois um lote pode ter milhares de unidades enviadas a vários batalhões.",
+  "depende_de": "O Poder Executivo deve regulamentar em 90 dias. A nova pena vale na publicação e o restante 180 dias depois. O texto não indica a fonte dos recursos.",
+  "gerado_em": "2026-12-22T05:16:32Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

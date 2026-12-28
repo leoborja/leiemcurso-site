@@ -1,0 +1,46 @@
+{
+ "id": 2348811,
+ "titulo": "Define as regras do programa Minha Casa, Minha Vida, com faixas de renda e formas de atendimento",
+ "tldr": [
+  "O programa atende famílias de áreas urbanas com renda mensal de até R$ 8.000,00, com moradias novas ou reformadas, aluguel social e lotes com infraestrutura. Os contratos ficam de preferência no nome da mulher.",
+  "Famílias de áreas urbanas e rurais dentro dos limites de renda do programa, construtoras, agentes financeiros, estados, municípios e o Ministério das Cidades.",
+  "Virou a Lei 14.620, sancionada com vetos parciais em 13/07/2023. A Câmara aprovou o texto em 07/06/2023, e o Senado em 13/06/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T00:23:45Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2348811",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2479823",
+ "inteiro_teor": "cortado",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/L14620.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "b44a31c94ae86fff",
+ "hash_tramitacao": "7190bc5e84e7aaae",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Minha Casa, Minha Vida é o programa federal de moradia, com prioridade para famílias de baixa renda. Ele recebe dinheiro do orçamento da União e de fundos habitacionais, e o Ministério das Cidades regulamenta e coordena o programa.",
+  "na_pratica": [
+   "As famílias de renda mais baixa têm prioridade, e o subsídio para comprar ou construir a casa é dado uma única vez a cada pessoa.",
+   "Contratos e registros do programa são feitos, de preferência, no nome da mulher.",
+   "Construtoras que recebem pagamentos de etapas da obra com mais de 60 dias de atraso têm os valores corrigidos pelo índice de custo da construção (INCC).",
+   "Empreendimentos contratados até 25 de agosto de 2020 seguem a lei antiga, mas, se não houver beneficiários qualificados, adotam as faixas de renda e os critérios da nova lei."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "",
+  "depende_de": "Entra em vigor na publicação. Os recursos dependem do orçamento disponível, e várias regras dependem de regulamento do Ministério das Cidades e do Poder Executivo.",
+  "gerado_em": "2026-12-15T00:23:45Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

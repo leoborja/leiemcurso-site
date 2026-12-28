@@ -1,0 +1,45 @@
+{
+ "id": 1202504979,
+ "titulo": "Obriga concessionárias a liberar automaticamente nos pedágios estaduais os veículos isentos de tarifa",
+ "tldr": [
+  "Veículos com direito à isenção do pedágio, como ambulâncias, viaturas e carros oficiais, passam a cruzar as praças sem parar, identificados eletronicamente.",
+  "Concessionárias de rodovias estaduais, veículos oficiais, de saúde, de segurança e outros isentos de pedágio em Minas Gerais.",
+  "Anexado ao PL 1443/2023 desde 04/02/2026; em 10/06/2026 recebeu anexado o PL 5774/2026. Tramitam todos juntos."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T03:18:08Z",
+ "revisado": false,
+ "url_fonte": "https://www.almg.gov.br/projetos-de-lei/PL/4979/2025",
+ "url_inteiro_teor": "https://www.almg.gov.br/atividade-parlamentar/projetos-de-lei/texto/?tipo=PL&num=4979&ano=2025",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "fb4189210b580df6",
+ "hash_tramitacao": "b39608ce743271f7",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Nas rodovias estaduais administradas por empresas privadas, as concessionárias cobram pedágio, mas alguns veículos, como ambulâncias e carros oficiais, têm direito por lei a passar sem pagar.",
+  "na_pratica": [
+   "As concessionárias devem implantar identificação eletrônica, de preferência por TAG, que abra a cancela para os veículos isentos.",
+   "Fica proibido exigir que o veículo pare para conferência manual quando houver identificação eletrônica válida.",
+   "O sistema não gera tarifa para os veículos nem gasto para o Estado, e o custo pode ser absorvido pelas concessionárias.",
+   "O órgão estadual que regula as concessões define o cadastro dos veículos, fiscaliza e aplica as punições do contrato."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, veículos com direito à isenção, inclusive ambulâncias, precisam parar, se identificar manualmente e esperar a liberação nas praças. O autor afirma que a liberação automática corrige essa falha e traz eficiência e proteção à vida.",
+  "depende_de": "Entra em vigor na publicação; as concessionárias têm até 180 dias para adaptar seus sistemas.",
+  "gerado_em": "2026-12-15T03:18:08Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

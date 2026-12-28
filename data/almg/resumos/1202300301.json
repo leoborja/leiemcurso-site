@@ -1,0 +1,45 @@
+{
+ "id": 1202300301,
+ "titulo": "Autoriza o Estado a criar aplicativo de celular para chamar o Samu",
+ "tldr": [
+  "O Governo de Minas fica autorizado, mas não obrigado, a lançar um aplicativo gratuito para pedir socorro ao Samu, com envio de localização e fotos. O telefone 192 continua valendo.",
+  "Usuários do Samu em Minas Gerais, incluindo pessoas com deficiência auditiva, e os profissionais do serviço.",
+  "Aguarda parecer de 1º turno na Comissão de Constituição e Justiça, que recebeu em 18/06/2024 informações pedidas ao governo; diligência cumprida em 19/06/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T05:05:01Z",
+ "revisado": false,
+ "url_fonte": "https://www.almg.gov.br/projetos-de-lei/PL/301/2023",
+ "url_inteiro_teor": "https://www.almg.gov.br/atividade-parlamentar/projetos-de-lei/texto/?tipo=PL&num=301&ano=2023",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "db95c2a864d3f575",
+ "hash_tramitacao": "3f2e6cf4a2db7dfb",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Samu é o serviço público de atendimento móvel de urgência, acionado hoje pelo telefone 192, que envia equipes médicas ao local da ocorrência.",
+  "na_pratica": [
+   "O Poder Executivo pode criar um aplicativo gratuito para Android e iOS, com cadastro por nome, data de nascimento e CPF.",
+   "O usuário pode enviar localização por GPS, fotos e detalhes da ocorrência, e pedir socorro para outra pessoa.",
+   "Quem enviar informações falsas responde civil e criminalmente.",
+   "O aplicativo deve ser adaptado para pessoas surdas, e o Estado deve treinar os profissionais e divulgar o serviço."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o objetivo é ampliar o acesso ao Samu e reduzir a espera por atendimento. A autora afirma que a localização enviada facilita a chegada da equipe e que o cadastro ajuda a evitar trotes. Ela diz ainda que lugares sem sinal de telefone, mas com internet via rádio ou satélite, poderiam pedir socorro pelo aplicativo.",
+  "depende_de": "Depende de o Poder Executivo decidir criar o serviço, podendo fazer convênios e parcerias; o texto não indica a fonte dos recursos.",
+  "gerado_em": "2026-12-22T05:05:01Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

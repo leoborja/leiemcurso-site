@@ -1,0 +1,44 @@
+{
+ "id": 2268675,
+ "titulo": "Cria cadastro nacional público das pessoas vacinadas contra a Covid-19",
+ "tldr": [
+  "União, estados e municípios passam a manter um cadastro público na internet com dados de quem foi vacinado contra a Covid-19, como nome, idade, data, lote da vacina e local de aplicação.",
+  "Pessoas vacinadas contra a Covid-19, secretarias estaduais e municipais de saúde e o governo federal.",
+  "A Comissão de Saúde da Câmara registrou uma aprovação em 14/06/2023; o projeto segue nessa comissão, sem relator desde 19/03/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T01:25:00Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2268675",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1959618",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "1a61ad86d5008d45",
+ "hash_tramitacao": "872f8420e0e3e4f7",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O texto cria um cadastro nacional de vacinados contra a Covid-19, de responsabilidade conjunta de municípios, estados e União, alimentado pelas secretarias de saúde por meio do DataSUS, sistema de dados do SUS.",
+  "na_pratica": [
+   "As secretarias estaduais e municipais de saúde devem enviar ao cadastro dados como nome, gênero, raça, idade, data e lote da vacina e local da aplicação.",
+   "O cadastro fica aberto a qualquer pessoa no Portal da Transparência, e os dados devem ser entregues na hora ou em até uma hora após o pedido.",
+   "A doença que coloca a pessoa no grupo de risco não é divulgada; outros dados extras ficam sigilosos a pedido do paciente."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a falta de vacinas e de um plano nacional organizado levou a casos de pessoas que furaram a fila, em geral ligadas a administrações públicas. O autor afirma que o cadastro público combate essa fraude e permite à população saber quem está sendo vacinado e quando. Ele argumenta que, num país desigual, é preciso conhecer a vacinação por gênero, raça e grupo de risco.",
+  "depende_de": "Entra em vigor na data da publicação; o texto não indica a fonte dos recursos para o cadastro.",
+  "gerado_em": "2026-12-23T01:25:00Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

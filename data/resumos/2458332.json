@@ -1,0 +1,50 @@
+{
+ "id": 2458332,
+ "titulo": "Aumenta para 531 o número de deputados federais e redistribui as vagas entre os estados",
+ "tldr": [
+  "A Câmara passa a ter 531 deputados, distribuídos conforme a população medida no censo do IBGE, sem uso de estimativas. As despesas com gabinetes não podem subir por uma legislatura. Revoga a lei que fixa o total em 513.",
+  "Estados e Distrito Federal, eleitores, partidos e candidatos a deputado federal e estadual.",
+  "Aguarda despacho do Presidente da Câmara dos Deputados desde a apresentação, em 13/09/2024. Será votado no Plenário."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T02:31:55Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2458332",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2477030",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Constituição Federal",
+  "Lei Complementar nº 78, de 1993"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "f4b2a58d10feb7b6",
+ "hash_tramitacao": "fc8e0f4fd928177f",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Constituição manda que uma lei complementar fixe o total de deputados federais e quantos cada estado elege, proporcional à população, com mínimo de oito e máximo de setenta por estado.",
+  "na_pratica": [
+   "A Câmara dos Deputados passa a ter 531 cadeiras.",
+   "São Paulo fica com 70 deputados, Minas Gerais com 54, Rio de Janeiro com 46 e Bahia com 39; vários estados menores ficam com 8.",
+   "A divisão das vagas passa a usar só dados do censo do IBGE, proibidas estimativas.",
+   "Câmara e Assembleias não podem aumentar o gasto total com verbas de gabinete por uma legislatura."
+  ],
+  "hoje": "A lei em vigor limita a Câmara a 513 deputados e deixa ao Tribunal Superior Eleitoral calcular as vagas de cada estado com dados do IBGE.",
+  "segundo_o_autor": "Segundo a justificação, a divisão das vagas entre os estados não é atualizada há décadas, e o Supremo deu prazo ao Congresso para corrigir isso, sob pena de o Tribunal Superior Eleitoral fazê-lo. O autor afirma que o projeto ajusta a representação à população de cada estado. Ele diz que o aumento não elevará despesas, porque as verbas de gabinete ficam congeladas por uma legislatura.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-15T02:31:55Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

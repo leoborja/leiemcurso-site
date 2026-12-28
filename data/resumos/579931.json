@@ -1,0 +1,50 @@
+{
+ "id": 579931,
+ "titulo": "Cria uma Corte Constitucional no lugar do STF e muda a escolha de ministros do STJ",
+ "tldr": [
+  "O Supremo vira Corte Constitucional com quinze ministros, que só cuida de questões da Constituição. Ministros dela e do STJ passam a ser nomeados pelo presidente do Congresso, a partir de listas tríplices.",
+  "Ministros do Supremo Tribunal Federal e do Superior Tribunal de Justiça, juízes, Ministério Público, advogados e o Congresso Nacional.",
+  "Está na Comissão de Constituição e Justiça e de Cidadania da Câmara, sem relator desde 10/02/2026. Havia parecer pela admissibilidade apresentado em 07/06/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T01:11:20Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=579931",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1097045",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Constituição Federal",
+  "Lei nº 1.079, de 1950"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "41d58d14301bef71",
+ "hash_tramitacao": "64a49e2aa22e9d87",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Supremo Tribunal Federal é o tribunal que guarda a Constituição, e o Superior Tribunal de Justiça julga recursos sobre leis federais. Hoje os ministros do Supremo são nomeados pelo Presidente da República, com aprovação do Senado.",
+  "na_pratica": [
+   "A Corte Constitucional passa a ter quinze ministros, com mais de quarenta e menos de sessenta anos, que elegem seu presidente a cada dois anos.",
+   "Os nomes saem de listas de três candidatos feitas pelo Conselho Nacional de Justiça, pelo Conselho do Ministério Público e pela OAB, e precisam de aprovação da maioria absoluta da Câmara e do Senado.",
+   "O Superior Tribunal de Justiça passa a ter no mínimo sessenta ministros, escolhidos do mesmo modo, e assume o julgamento de autoridades como o Presidente da República em crimes comuns.",
+   "Os atuais ministros do Supremo passam a integrar a nova Corte."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a escolha dos ministros do Supremo fica só nas mãos do Presidente da República, o que o expõe a pressões, e o tribunal julga muitas causas sem relevância constitucional. O texto transforma o Supremo em corte só para temas da Constituição e muda a forma de nomeação. O autor cita que há mais de 68.000 processos em andamento no tribunal.",
+  "depende_de": "A emenda entra em vigor na data de sua publicação.",
+  "gerado_em": "2026-12-23T01:11:20Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

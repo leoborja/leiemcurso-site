@@ -1,0 +1,49 @@
+{
+ "id": 2666493,
+ "titulo": "Obriga o SUS a tirar da fila de espera, de forma automática, pedidos de pacientes que morreram",
+ "tldr": [
+  "Pedidos de consulta, exame ou cirurgia na fila passam a ser ligados ao CPF e cruzados com registros de óbito. Confirmada a morte, o pedido sai da fila e a vaga vai para o próximo.",
+  "Pacientes que esperam atendimento especializado no SUS, centrais de regulação, secretarias de saúde e o Ministério da Saúde.",
+  "Apresentado na Câmara em 16/12/2026; ainda não foi enviado às comissões."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T05:10:09Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2666493",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3217883",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 8.080, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "f9b78d45d583339f",
+ "hash_tramitacao": "0380a309cbb653d2",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "As filas da atenção especializada do SUS são organizadas por centrais de regulação de estados e municípios, que enviam os dados a um sistema público do Ministério da Saúde sobre tempo de espera.",
+  "na_pratica": [
+   "O Ministério da Saúde deve cruzar a fila com os cartórios e bases de óbito a cada 7 dias no máximo e publicar relatório a cada três meses.",
+   "A central de regulação deve checar óbito antes de cada agendamento e, confirmado, tirar o pedido em até 2 dias úteis, sem a família precisar pedir.",
+   "Fica proibido tirar alguém da fila por suposição de morte, falta de resposta ou só pelo nome; o registro é guardado para auditoria.",
+   "O sistema passa a mostrar quantas pessoas morreram na fila, por procedimento e região, só em números gerais."
+  ],
+  "hoje": "Estados e municípios devem registrar e enviar os dados da fila ao Ministério; quem não cumpre não tem novos credenciamentos ou aumentos de valores analisados.",
+  "segundo_o_autor": "Segundo a justificação, pedidos continuam ativos após a morte do paciente porque a baixa depende de iniciativa do operador. Para o autor, isso distorce o tempo de espera divulgado e prende vagas. Ele compara com o INSS, que cruza óbitos para cortar benefícios, e cita caso no Distrito Federal em que a família foi chamada para exame três meses após a morte da paciente.",
+  "depende_de": "O Poder Executivo tem 90 dias para regulamentar; a lei entra em vigor 120 dias depois de publicada.",
+  "gerado_em": "2026-12-22T05:10:09Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

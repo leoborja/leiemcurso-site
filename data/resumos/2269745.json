@@ -1,0 +1,47 @@
+{
+ "id": 2269745,
+ "titulo": "Cria programa que usa créditos de empresas com a União para garantir empréstimos de energia limpa",
+ "tldr": [
+  "Empresas com projetos de energia de baixo carbono podem depositar o que têm a receber da União em um fundo que garante empréstimos. Também podem negociar dívidas tributárias ligadas a investimentos.",
+  "Empresas com projetos sustentáveis aprovados, bancos que os financiam, o BNDES e estados e municípios que aderirem por convênio.",
+  "Virou a Lei 15.103 em 22/01/2025, com veto parcial. O Congresso derrubou o veto parcial em 17/06/2025, e o trecho foi promulgado."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-14T23:46:52Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2269745",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1961871",
+ "inteiro_teor": "cortado",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/L15103.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "ca86535fc89e6ba4",
+ "hash_tramitacao": "f733d3ff2b67a8d5",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Transição energética é a troca de fontes que emitem mais carbono por fontes mais limpas. O Fundo Verde, criado pela lei, reúne créditos que empresas têm a receber da União e é administrado pelo BNDES.",
+  "na_pratica": [
+   "Empresas com projeto aprovado podem pôr no Fundo Verde precatórios e créditos de tributos já reconhecidos pela Receita e recebem cotas que garantem empréstimos.",
+   "Se a empresa não pagar o empréstimo, o banco recebe as cotas e o crédito correspondente.",
+   "O BNDES administra o fundo e pode cobrar no máximo 1% ao ano sobre o valor dos ativos.",
+   "Empresas com projeto aprovado podem propor acordo individual para negociar dívidas tributárias com a União."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o país precisa de um planejamento em lei para passar a uma economia de baixo carbono e aproveitar oportunidades em energias renováveis. O autor afirma que o Brasil tem condições tropicais favoráveis e não deve esperar a transformação mundial. O projeto original criava uma Política Nacional da Transição Energética, e não o programa de garantias e negociação de dívidas que consta da lei.",
+  "depende_de": "Depende de decreto do Poder Executivo que indique os órgãos responsáveis e de regulamento com os critérios de aprovação dos projetos.",
+  "gerado_em": "2026-12-14T23:46:52Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

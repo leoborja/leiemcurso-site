@@ -1,0 +1,48 @@
+{
+ "id": 2425455,
+ "titulo": "Exclui da base da contribuição ao INSS o valor pago por intervalo de almoço não concedido",
+ "tldr": [
+  "O valor que a empresa paga ao empregado por não dar, ou dar só em parte, a pausa mínima para descanso e refeição deixa de entrar no cálculo da contribuição previdenciária.",
+  "Empregadores e empregados urbanos e rurais que recebem pagamento por intervalo de descanso suprimido.",
+  "Está na Comissão de Previdência, Assistência Social, Infância, Adolescência e Família da Câmara. O relator devolveu o projeto sem parecer em 11/07/2024, e a comissão aguarda a escolha de novo relator."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:14:59Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2425455",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2404858",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.212, de 1991",
+  "Decreto-Lei nº 5.452, de 1943"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "96d324f881250b3a",
+ "hash_tramitacao": "9dbc5ba80e031529",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A CLT obriga a empresa a dar uma pausa de no mínimo 1 hora para descanso ou refeição em jornadas de mais de 6 horas. Se a pausa não for dada, a empresa paga o tempo cortado com 50% a mais, e a lei trabalhista chama esse valor de indenização.",
+  "na_pratica": [
+   "Empresas deixam de recolher contribuição previdenciária sobre o valor pago pela pausa de descanso e refeição não concedida ou concedida só em parte.",
+   "Esse valor passa a constar da lista de pagamentos que a lei da Seguridade Social exclui do salário de contribuição, que é a base de cálculo da contribuição ao INSS."
+  ],
+  "hoje": "A CLT já diz que o pagamento pela pausa cortada tem natureza de indenização, mas a lei da Seguridade Social não inclui esse valor na lista de pagamentos que ficam fora da base da contribuição ao INSS.",
+  "segundo_o_autor": "Segundo a justificação, a reforma trabalhista de 2017 definiu esse pagamento como indenização, mas a Receita Federal decidiu em 2023 que ele deve pagar contribuição previdenciária. O autor afirma que esse entendimento contraria a lei e gera insegurança jurídica para os empregadores. Segundo ele, incluir o valor na lei da Seguridade Social acaba com a dúvida.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T15:14:59Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

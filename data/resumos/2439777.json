@@ -1,0 +1,47 @@
+{
+ "id": 2439777,
+ "titulo": "Muda regras de gestão, transparência e dívidas das Sociedades Anônimas do Futebol",
+ "tldr": [
+  "As SAFs, empresas criadas para administrar o futebol dos clubes, passam a ter conselheiros independentes, divulgar seus acionistas e repassar parte da receita e dos lucros ao clube para pagar dívidas antigas.",
+  "Clubes de futebol que criaram SAFs, as próprias SAFs, seus investidores e acionistas e os credores das dívidas antigas dos clubes.",
+  "Virou a Lei 15.427, de 03/06/2026, com vetos parciais, publicada em 08/06/2026. Antes, foi aprovada no Plenário da Câmara em 13/05/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-14T22:51:28Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2439777",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2435462",
+ "inteiro_teor": "completo",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/L15427.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "0eaa352e25428f38",
+ "hash_tramitacao": "0409a73c47caa836",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Sociedade Anônima do Futebol (SAF) é uma empresa que assume a atividade de futebol profissional de um clube e pode receber investidores. O clube original continua responsável pelas dívidas anteriores à criação da SAF.",
+  "na_pratica": [
+   "A SAF deve ter ao menos um membro independente no conselho de administração e outro no conselho fiscal, conforme conceito da Comissão de Valores Mobiliários.",
+   "A SAF deve divulgar sua composição acionária, com nome, quantidade de ações e percentual de cada acionista, além das atas de reuniões.",
+   "O clube paga as dívidas antigas com 20% das receitas mensais da SAF, no caso previsto, e 50% dos dividendos e outros valores que recebe dela.",
+   "A SAF que não criar em 12 meses o programa educacional em convênio com escola pública perde o regime de tributação específico do futebol."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a experiência com as SAFs e as primeiras decisões judiciais mostraram dúvidas na lei. O autor afirma que os ajustes dão mais segurança aos contratos, atraem investimentos e protegem clubes, atletas e jovens em formação. Ele cita a criação de conselhos com membros independentes e a distribuição mínima de 25% do lucro aos acionistas para garantir repasses aos clubes.",
+  "depende_de": "Entra em vigor na data de publicação; o Ministério da Fazenda deve regulamentar a perda do regime de tributação para a SAF sem programa educacional.",
+  "gerado_em": "2026-12-14T22:51:28Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

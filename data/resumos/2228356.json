@@ -1,0 +1,50 @@
+{
+ "id": 2228356,
+ "titulo": "Garante FGTS, aviso prévio e seguro-desemprego a empregado doméstico quando o patrão morre",
+ "tldr": [
+  "A morte do empregador passa a encerrar o contrato do trabalhador doméstico, que recebe aviso prévio indenizado, saca a indenização depositada e tem acesso ao seguro-desemprego. Se a família mantiver o trabalho, o contrato continua.",
+  "Empregados domésticos e as famílias que os contratam.",
+  "Aprovado nas comissões da Câmara, foi enviado ao Senado em 08/05/2025, onde aguarda análise."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:02:24Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2228356",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1830361",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei Complementar nº 150, de 2015",
+  "Lei nº 8.009, de 1990",
+  "Lei nº 8.213, de 1991"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "f483c3ab4de75397",
+ "hash_tramitacao": "dd3d8e93d38f772f",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O empregador doméstico deposita todo mês 3,2% do salário para pagar a indenização ao trabalhador demitido sem justa causa. A lei dos domésticos regula esse contrato.",
+  "na_pratica": [
+   "O trabalhador doméstico cujo patrão morrer passa a ter direito à indenização acumulada nos depósitos mensais de 3,2%.",
+   "Esse trabalhador recebe aviso prévio indenizado e pode pedir o seguro-desemprego.",
+   "Se outra pessoa da família continuar com o serviço, ela vira o novo empregador e deve atualizar a Carteira de Trabalho e o cadastro do empregado."
+  ],
+  "hoje": "Hoje, os depósitos de 3,2% pagam a indenização só em demissão sem justa causa ou por culpa do empregador.",
+  "segundo_o_autor": "Segundo a justificação, a lei dos domésticos não trata da morte do empregador, e o trabalhador fica sem sacar o FGTS e sem seguro-desemprego. O autor afirma que o projeto corrige isso ao prever o fim do contrato nesse caso e liberar os valores já depositados. Ele diz que a mudança não traz prejuízo aos empregadores.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-23T00:02:23Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

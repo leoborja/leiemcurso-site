@@ -1,0 +1,48 @@
+{
+ "id": 2485868,
+ "titulo": "Libera o FGTS de quem optou pelo saque-aniversário e foi demitido desde 2020",
+ "tldr": [
+  "Trabalhadores no saque-aniversário com contrato extinto ou suspenso entre 1º/01/2020 e a entrada em vigor da medida puderam sacar o saldo da conta ligada a esse contrato.",
+  "Trabalhadores no saque-aniversário com contrato extinto ou suspenso entre 1º/01/2020 e a entrada em vigor da medida, em casos como demissão sem justa causa.",
+  "Perdeu a validade em 23/06/2025 sem ser votada pela comissão mista."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T01:34:40Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2485868",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2868073",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.036, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "b19667d53a0fa07d",
+ "hash_tramitacao": "e5404a29718d76ba",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O FGTS é uma conta individual com depósitos feitos pelo empregador. No saque-aniversário, o trabalhador saca parte do saldo todo ano, mas não pode sacar o saldo ao ser demitido.",
+  "na_pratica": [
+   "Quem tem conta cadastrada recebe até R$ 3.000,00 em 6 de março de 2025 e o restante em 17 de junho de 2025.",
+   "Quem não tem conta cadastrada recebe pela Caixa, conforme calendário do banco.",
+   "Quem usou o saque-aniversário como garantia de empréstimo mantém essas garantias bloqueadas."
+  ],
+  "hoje": "A lei do FGTS permite sacar a conta em casos como demissão sem justa causa, fim da empresa e aposentadoria.",
+  "segundo_o_autor": "Segundo a exposição de motivos, o saque-aniversário impede o trabalhador demitido de sacar o saldo, e muitos não sabiam disso. A medida libera esse dinheiro. O governo cita que cerca de 12,1 milhões de trabalhadores foram demitidos sem acesso ao FGTS e afirma que não há impacto no orçamento da União.",
+  "depende_de": "Entrou em vigor na publicação; os pagamentos seguem as datas do texto e o calendário da Caixa.",
+  "gerado_em": "2026-12-23T01:34:40Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

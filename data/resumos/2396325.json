@@ -1,0 +1,49 @@
+{
+ "id": 2396325,
+ "titulo": "Muda a regra do pousio nas leis da Mata Atlântica e do Código Florestal",
+ "tldr": [
+  "As duas leis passam a ter a mesma regra: a terra agrícola pode ficar em descanso por até 10 anos ou até a vegetação chegar ao estágio médio de regeneração.",
+  "Produtores rurais que deixam a terra em descanso e os órgãos ambientais.",
+  "A Comissão de Agricultura aprovou o parecer em 03/09/2025. Desde 08/09/2025 está na Comissão de Meio Ambiente, aguardando a escolha de relator."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T14:49:15Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2396325",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2345475",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 11.428, de 2006",
+  "Lei nº 12.651, de 2012"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "650a0dc9049e926c",
+ "hash_tramitacao": "f7ad6a7cd393b5ab",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Pousio é deixar a terra sem plantação, pasto ou floresta plantada por um tempo para o solo recuperar a fertilidade. A Lei da Mata Atlântica e o Código Florestal definem quanto tempo isso pode durar.",
+  "na_pratica": [
+   "Produtores rurais podem deixar a terra em descanso por até 10 anos.",
+   "O descanso também acaba quando a vegetação que nasce no terreno chega ao estágio médio de regeneração.",
+   "A Lei da Mata Atlântica e o Código Florestal passam a usar a mesma definição."
+  ],
+  "hoje": "A Lei da Mata Atlântica define o pousio como interrupção do uso do solo por até 10 anos, sem outro critério.",
+  "segundo_o_autor": "Segundo a justificação, as leis ambientais usam definições diferentes para o pousio: 10 anos na Lei da Mata Atlântica e 5 anos no Código Florestal. O autor afirma que unificar a regra e incluir o estágio da vegetação como limite traz mais segurança. Segundo ele, clima, tipo de solo e relevo mudam o tempo que cada terra leva para se recuperar.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T14:49:15Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "id": 2559757,
+ "titulo": "Exclui o desconto obtido por empresas ao renegociar dívidas da cobrança de PIS e Cofins",
+ "tldr": [
+  "O valor que a empresa deixa de pagar ao renegociar uma dívida não entra no cálculo do PIS/Pasep e da Cofins. No Imposto de Renda e na CSLL, esse ganho deixa de seguir o limite de 30% de redução do lucro.",
+  "Empresas que renegociam dívidas, exceto com empresas do mesmo grupo ou com seus sócios, controladores ou administradores.",
+  "Aguarda a escolha de relator na Comissão de Finanças e Tributação da Câmara desde 28/10/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T14:38:57Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2559757",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2997169",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.981, de 1995"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "7f28fb177a8b706b",
+ "hash_tramitacao": "0bdcdcda44b3540b",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "PIS/Pasep e Cofins são contribuições federais pagas pelas empresas sobre a receita. Imposto de Renda e CSLL são cobrados sobre o lucro.",
+  "na_pratica": [
+   "Empresas que conseguem desconto numa renegociação de dívida não somam esse valor à receita usada para calcular PIS/Pasep e Cofins.",
+   "No cálculo do Imposto de Renda e da CSLL, o ganho com a redução da dívida deixa de ficar sujeito ao limite de 30% de redução do lucro.",
+   "A regra não vale para dívidas com empresas controladoras, controladas ou coligadas, nem com sócios, controladores ou administradores da devedora."
+  ],
+  "hoje": "Na apuração do Imposto de Renda e da CSLL, o lucro ajustado pode ser reduzido em no máximo trinta por cento pela compensação de prejuízos anteriores.",
+  "segundo_o_autor": "Segundo a justificação, a Fazenda Nacional cobra PIS e Cofins sobre o perdão de dívidas, o que o autor considera interpretação equivocada. Ele cita reportagem sobre uma metalúrgica que ganhou na Justiça Federal o direito de não pagar esses tributos sobre dívidas bancárias perdoadas. Segundo ele, o desconto não é dinheiro novo entrando na empresa, e a lei daria segurança sem depender de ações judiciais.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T14:38:57Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

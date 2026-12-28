@@ -1,0 +1,50 @@
+{
+ "id": 2597355,
+ "titulo": "Aumenta para 10% a taxa sobre minérios metálicos e reduz para 3,5% se forem industrializados no Brasil",
+ "tldr": [
+  "A compensação paga por mineradoras sobre metais como ferro, cobre, lítio e terras raras sobe para 10%, mas cai para 3,5% quando o minério vai para indústria no país que agregue ao menos 50% ao valor.",
+  "Mineradoras de substâncias metálicas, indústrias que usam esses minérios e estados e municípios que recebem a compensação.",
+  "Aguarda parecer na Comissão de Minas e Energia da Câmara; o prazo de emendas terminou em 24/03/2026 sem emendas."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T05:56:20Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2597355",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3068834",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.001, de 1990",
+  "Lei nº 7.677, de 1988"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "428295f940f5e23d",
+ "hash_tramitacao": "44c1c954764069da",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A CFEM é uma compensação que as mineradoras pagam pela exploração de minérios, que pertencem à União. O dinheiro é dividido entre a agência reguladora da mineração, órgãos de pesquisa e ambiente, estados e municípios produtores ou afetados.",
+  "na_pratica": [
+   "Mineradoras passam a pagar 10% sobre metálicos como ferro, cobre e lítio, exceto ouro e alguns grupos de metais, e 3,5% se o minério for industrializado no Brasil com agregação mínima de 50%.",
+   "O cálculo passa a usar um preço de referência fixado pela Agência Nacional de Mineração, com base em cotações de bolsas ou agências, ou o preço corrente.",
+   "Passam a ser 1% materiais de construção, rochas ornamentais e águas minerais; 2% ouro, diamante e demais substâncias; e 3% sal-gema.",
+   "Do dinheiro da taxa de 10%, 65% seguem nova divisão: 40% a estados produtores, 30% a municípios produtores e 15% a municípios afetados, entre outros."
+  ],
+  "hoje": "As alíquotas seguem uma tabela anexa à lei, com limite de 4%, e incidem sobre a receita da venda menos tributos, ou sobre preço de parâmetro da Receita Federal nas exportações.",
+  "segundo_o_autor": "Segundo a justificação, as alíquotas atuais, de 1% a 3,5%, são menores que os royalties do petróleo, de 10% a 15%. Os autores afirmam que a taxa maior para minério exportado bruto e a menor para o industrializado no país incentivam a indústria nacional. Eles citam o Chile, que adotou regras para processar lítio localmente, e a demanda por minerais para carros elétricos e energia limpa.",
+  "depende_de": "Entra em vigor na publicação; a regra da agregação de 50% e a metodologia do preço de referência dependem de regulamento e decreto.",
+  "gerado_em": "2026-12-22T05:56:20Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

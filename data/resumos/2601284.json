@@ -1,0 +1,50 @@
+{
+ "id": 2601284,
+ "titulo": "Proíbe usar dados pessoais e algoritmos para cobrar preços diferentes de cada consumidor",
+ "tldr": [
+  "Fornecedores ficam proibidos de definir preço individual com base em dados, perfil ou urgência do consumidor. Nas vendas digitais, devem informar se usam preço dinâmico e com quais critérios.",
+  "Fornecedores de produtos e serviços, em especial os que vendem por meios digitais, e os consumidores.",
+  "Tramita junto com o PL 494/2021 na Comissão de Defesa do Consumidor da Câmara, que devolveu o tema ao relator em 18/03/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T06:05:36Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2601284",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3079575",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.078, de 1990",
+  "Lei nº 13.709, de 2018"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "26d4a8c4be7f6867",
+ "hash_tramitacao": "bb4a27356f86f731",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Código de Defesa do Consumidor lista práticas abusivas proibidas aos fornecedores, como exigir vantagem excessiva ou elevar preço sem justa causa.",
+  "na_pratica": [
+   "Fornecedores ficam proibidos de usar histórico de navegação, localização, aparelho ou perfil do cliente para cobrar preços diferentes de consumidores em situação igual.",
+   "Fica proibido usar algoritmos para estimar o máximo que o cliente pagaria ou subir preços ao detectar urgência ou fragilidade emocional.",
+   "Nas vendas digitais, o fornecedor deve informar se há preço dinâmico, seus critérios e se usa dados pessoais; o consumidor pode pedir revisão humana do preço.",
+   "Variação por oferta e demanda, época ou estoque continua permitida se os critérios forem públicos e iguais para todos no mesmo tempo e lugar."
+  ],
+  "hoje": "A lei já proíbe aproveitar-se da fraqueza do consumidor, exigir vantagem excessiva e elevar preços sem justa causa, mas não trata de preços definidos por dados ou algoritmos.",
+  "segundo_o_autor": "Segundo a justificação, a coleta e o cruzamento de dados permitem estimar renda, urgência e vulnerabilidade de cada pessoa e cobrar o máximo que ela suportaria. O autor afirma que o texto não proíbe o preço dinâmico comum, só o uso de perfil individual de forma invisível. Ele diz que a proposta se alinha à Lei Geral de Proteção de Dados.",
+  "depende_de": "Entra em vigor 180 dias após a publicação; quem descumprir fica sujeito às sanções já previstas no Código de Defesa do Consumidor.",
+  "gerado_em": "2026-12-22T06:05:36Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

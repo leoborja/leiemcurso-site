@@ -1,0 +1,48 @@
+{
+ "id": 2357580,
+ "titulo": "Obriga a fatura do cartão de crédito a mostrar o CNPJ e o endereço da loja de cada compra",
+ "tldr": [
+  "Além do nome da loja, a fatura passa a trazer o CNPJ, o endereço e outros dados que ajudem o cliente a reconhecer a compra. Dificultar o acesso a essas informações passa a ser proibido.",
+  "Bancos e administradoras de cartão de crédito e os clientes que usam cartão.",
+  "Tramita junto com o PL 1635/2021 na Comissão de Defesa do Consumidor da Câmara. O relator foi designado de novo em 10/03/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T06:48:27Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2357580",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2261034",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.078, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "acae41066d1b714b",
+ "hash_tramitacao": "d43f759100fbaf8e",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Código de Defesa do Consumidor tem uma lista de condutas proibidas para quem fornece crédito, incluindo as administradoras de cartão. O projeto acrescenta itens a essa lista.",
+  "na_pratica": [
+   "As administradoras de cartão passam a ter de mostrar na fatura o CNPJ e o endereço do estabelecimento de cada compra, além do nome.",
+   "A fatura também deve trazer outras informações que ajudem o cliente a confirmar se a compra é verdadeira.",
+   "Fica proibido impedir ou dificultar que o cliente obtenha dados sobre a loja de uma compra feita com cartão."
+  ],
+  "hoje": "A lei já proíbe cobrar valor contestado pelo cliente antes de resolver a disputa e dificultar o bloqueio ou o reembolso em caso de fraude. Não exige CNPJ nem endereço na fatura.",
+  "segundo_o_autor": "Segundo a justificação, as fraudes com cartão de crédito são cada vez mais frequentes. A fatura mostra só a data, o valor, as parcelas e parte do nome da loja, que pode ser diferente do nome oficial da empresa. Com os novos dados, o cliente conseguiria reconhecer as compras. O autor cita relatório do Banco Central segundo o qual, em 2021, quase 40% da população já usava cartão de crédito.",
+  "depende_de": "Entra em vigor 30 dias depois de publicada.",
+  "gerado_em": "2026-12-22T06:48:27Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

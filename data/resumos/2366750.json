@@ -1,0 +1,50 @@
+{
+ "id": 2366750,
+ "titulo": "Cria nova lei do piso dos professores da rede pública, com valor maior nas redes com mais dinheiro por aluno",
+ "tldr": [
+  "Substitui a lei atual do piso. O reajuste anual passa a seguir o crescimento do valor mínimo por aluno do Fundeb, e redes com mais recursos por aluno passam a ter de pagar acima do piso, na mesma proporção.",
+  "Professores e profissionais de apoio pedagógico das escolas públicas de educação básica, aposentados e pensionistas da carreira, e redes municipais, estaduais e do Distrito Federal.",
+  "Tramita junto com o PL 5458/2020 na Comissão de Administração e Serviço Público da Câmara. Último andamento em 11/06/2025, com designação de relatoria."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T06:40:10Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2366750",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2282477",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 14.113, de 2020",
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "f3c7639ddfa2e24e",
+ "hash_tramitacao": "208e501390f47392",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O piso do magistério é o menor salário inicial que redes públicas podem pagar a professores de nível médio por até 40 horas semanais. O Fundeb, fundo da educação básica, calcula quanto cada rede tem para gastar por aluno; a União complementa as redes que ficam abaixo de um valor mínimo nacional.",
+  "na_pratica": [
+   "O piso fica em R$ 4.420,55 mensais para 40 horas semanais e é reajustado todo janeiro, a partir de 2024.",
+   "Redes cujo valor por aluno supera o mínimo nacional em certo percentual devem pagar o piso acrescido desse mesmo percentual, com transição de 1º de janeiro de 2025 a 1º de janeiro de 2027.",
+   "Essas redes devem refazer seus planos de carreira até 31 de dezembro de 2026; quem já ganha acima do novo valor mantém o que recebe.",
+   "A União passa a dar apoio técnico às redes para planejar carreiras e aplicar os recursos."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a lei atual do piso cita a antiga lei do Fundeb, já revogada, o que gerou dúvida sobre se o reajuste ainda tem base legal. O autor propõe fixar o reajuste em lei usando o valor mínimo por aluno do novo Fundeb. Ele afirma que redes com mais dinheiro pagam só o piso e devem fazer esforço proporcional ao das mais pobres. Segundo ele, não há aumento de gastos, só readequação dos recursos da educação.",
+  "depende_de": "Entra em vigor na publicação; a transição para as redes com mais recursos segue regulamento, que o texto não detalha.",
+  "gerado_em": "2026-12-22T06:40:10Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,51 @@
+{
+ "id": 2362478,
+ "titulo": "Cria regra fiscal com limite de gastos federais e punições se a meta de resultado não for cumprida",
+ "tldr": [
+  "Fixa limites de gastos para cada Poder da União a partir de 2024 e uma margem de 0,25 ponto do PIB para a meta de resultado das contas. Se a margem não for atingida, ficam proibidos reajustes, concursos e novos benefícios fiscais.",
+  "União, seus três Poderes, Ministério Público da União, Defensoria Pública da União, servidores e militares federais e o Distrito Federal.",
+  "Tramita junto com o PLP 25/2022, com prioridade, para votação no Plenário da Câmara. Último andamento em 04/07/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:59:19Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2362478",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2273274",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei Complementar nº 101, de 2000",
+  "Lei nº 14.535, de 2023",
+  "Lei nº 14.436, de 2022"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "2a6e8bf506e31c74",
+ "hash_tramitacao": "4920956219b794d4",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A regra fiscal define quanto o governo federal pode gastar e qual saldo deve buscar entre receitas e despesas, sem contar os juros da dívida. A Constituição exige uma lei complementar sobre o tema.",
+  "na_pratica": [
+   "O Executivo, o Judiciário, o Legislativo, o Ministério Público da União e a Defensoria Pública da União passam a ter limite próprio de gastos a cada ano, a partir de 2024.",
+   "A meta anual de resultado das contas federais ganha margem de 0,25 ponto percentual do PIB para mais ou para menos.",
+   "Se o resultado ficar abaixo da margem, ficam proibidos reajustes salariais, novos cargos, concursos (exceto reposição), novas despesas obrigatórias e novos benefícios tributários até a apuração seguinte.",
+   "O repasse anual ao fundo que paga segurança, saúde e educação do Distrito Federal passa a crescer, a partir de 2025, pelo limite de gastos do Executivo."
+  ],
+  "hoje": "A lei do fundo do Distrito Federal prevê repasse anual corrigido pela variação da receita corrente líquida da União.",
+  "segundo_o_autor": "Segundo a justificação, a proposta de regra fiscal do Poder Executivo gera dúvidas sobre a capacidade de estabilizar a dívida e deixa brechas. Os autores mantêm a base do texto, mas retiram exceções ao limite de gastos, como o dinheiro para capitalizar estatais, para pisos de categorias e para despesas da Justiça Eleitoral. Eles também afirmam que o gestor deve continuar obrigado a cortar gastos e a responder se não buscar a meta.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T15:59:19Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

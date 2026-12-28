@@ -1,0 +1,49 @@
+{
+ "id": 2420127,
+ "titulo": "Define fórmula para o TSE recalcular a cada eleição quantos deputados federais cada estado elege",
+ "tldr": [
+  "O Tribunal Superior Eleitoral passa a recalcular as vagas de deputado federal por estado com base na população do IBGE do ano anterior à eleição, seguindo uma conta fixada em lei.",
+  "Estados, Distrito Federal, partidos políticos, Tribunal Superior Eleitoral e tribunais regionais eleitorais.",
+  "Tramita com prioridade junto com o PLP 156/2012, que aguarda votação no Plenário da Câmara. Último andamento em 25/03/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:29:55Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2420127",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2393193",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei Complementar nº 78, de 1993",
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "15db831a46345f33",
+ "hash_tramitacao": "636907ed5b404cd2",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Câmara tem 513 deputados federais, divididos entre os estados conforme a população. A Constituição manda que cada estado tenha de 8 a 70 deputados e que uma lei complementar defina essa divisão.",
+  "na_pratica": [
+   "O TSE divide a população do país pelas 513 cadeiras e depois a de cada estado por esse resultado; as vagas que sobram vão para as maiores frações.",
+   "O cálculo respeita o mínimo de 8 e o máximo de 70 deputados por estado e pelo Distrito Federal.",
+   "Se o TSE não atualizar o número ou usar dados não oficiais, o presidente do tribunal comete crime de responsabilidade."
+  ],
+  "hoje": "A lei limita a Câmara a 513 deputados, proporcionais à população, com dados do IBGE do ano anterior à eleição, mas não diz como fazer a conta. O TSE só informa as vagas aos tribunais regionais e partidos.",
+  "segundo_o_autor": "Segundo a justificação, o TSE refez a divisão de vagas para 2014 com base no Censo 2010, mas o Supremo anulou a medida por entender que só a lei pode definir o critério. O autor afirma que, conforme o próprio julgamento, basta a lei fixar a fórmula para o TSE fazer as contas. Assim, segundo ele, cada estado teria representação de acordo com a população atualizada.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-22T15:29:55Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "id": 2473389,
+ "titulo": "Cria travas a benefícios fiscais e a gastos com pessoal quando a União tem déficit",
+ "tldr": [
+  "Com déficit nas contas federais ou, a partir do orçamento de 2027, queda nos gastos livres, fica proibido promulgar leis de benefício tributário e, até 2030, prever alta real acima do mínimo na folha de pessoal. Sobras de cinco fundos podem pagar dívida.",
+  "União, Poderes e órgãos autônomos federais, servidores, empresas com benefícios tributários e cinco fundos federais, entre eles os das Forças Armadas.",
+  "Virou a Lei Complementar 211, sancionada com veto parcial em 30/12/2024. A Câmara aprovou o texto em 17/12/2024 por 318 votos a 149."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-14T23:55:47Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2473389",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2829571",
+ "inteiro_teor": "completo",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/leis/lcp/Lcp211.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "55ad20b538cd2c07",
+ "hash_tramitacao": "0f4878749a5ad291",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O arcabouço fiscal é a lei de 2023 que limita quanto o gasto federal pode crescer a cada ano, ligado à arrecadação, e fixa metas para as contas do governo.",
+  "na_pratica": [
+   "Fica proibido promulgar lei que crie, amplie ou prorrogue benefício tributário no ano seguinte a um déficit primário, até haver superávit, e, a partir do orçamento de 2027, também quando os gastos livres caírem.",
+   "Nessas mesmas situações, até 2030, o orçamento não pode prever alta real da despesa com pessoal de cada Poder acima do índice mínimo do arcabouço, salvo decisão judicial.",
+   "Novos benefícios da seguridade social passam a crescer só dentro do limite de alta de gasto do arcabouço.",
+   "Entre 2025 e 2030, a sobra de cinco fundos, como o de Defesa de Direitos Difusos e os do Exército, Aeronáutica e Marinha, pode pagar dívida."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o texto ajusta o ritmo do gasto obrigatório ao arcabouço fiscal, que limita a alta real da despesa a 70% da alta da receita. O autor afirma que os gatilhos dão resiliência à regra fiscal e reduzem incertezas que afetam a economia. Segundo ele, isso abre espaço para investimentos públicos. O projeto original incluía mais fundos e permitia bloquear até 15% das emendas parlamentares.",
+  "depende_de": "Entra em vigor na publicação; o Poder Executivo pode deixar de aplicar as travas ligadas ao déficit em calamidade pública reconhecida pelo Congresso.",
+  "gerado_em": "2026-12-14T23:55:47Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

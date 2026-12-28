@@ -1,0 +1,50 @@
+{
+ "id": 2600991,
+ "titulo": "Endurece regras para benefícios de presos e proíbe prisão domiciliar automática sem casa de albergado",
+ "tldr": [
+  "Falta grave do preso passa a zerar a contagem para os benefícios que dependem de tempo de pena. Sem casa de albergado, o regime aberto deixa de virar prisão domiciliar automática, e cresce o uso de tornozeleira.",
+  "Pessoas condenadas cumprindo pena, juízes de execução penal, presídios e vítimas de crimes.",
+  "Aguarda parecer na Comissão de Segurança Pública da Câmara, que designou relator em 30/04/2026. Depois vai à Comissão de Constituição e Justiça e ao Plenário."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:30:57Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2600991",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3078759",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Decreto-Lei nº 2.848, de 1940",
+  "Lei nº 7.210, de 1984"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "7aa884c861ca72df",
+ "hash_tramitacao": "d3fcbbd680453c09",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O regime aberto é a fase da pena em que o condenado trabalha fora e dorme numa casa de albergado. Benefícios como saída temporária e liberdade condicional são decididos pelo juiz.",
+  "na_pratica": [
+   "Presos que cometem falta grave têm a contagem de tempo reiniciada para liberdade condicional, trabalho externo, saída temporária e outros benefícios que dependem de tempo de pena.",
+   "Condenados por crime violento ou sexual ficam proibidos de ir para prisão domiciliar, salvo situação humanitária excepcional.",
+   "Sem casa de albergado, o regime aberto deve ser cumprido em unidade prisional separada ou local parecido.",
+   "Condenados por crime violento ou sexual só têm saída temporária ou trabalho externo com laudo de psicólogo e assistente social, decisão do juiz e tornozeleira."
+  ],
+  "hoje": "A liberdade condicional exige não ter cometido falta grave nos últimos 12 meses. O trabalho externo exige ter cumprido um sexto da pena e é revogado se o preso for punido por falta grave.",
+  "segundo_o_autor": "Segundo a justificação, os tribunais entendem que a falta grave só reinicia o prazo para mudança de regime, por falta de regra expressa para os demais benefícios. O autor afirma que a falta de casa de albergado leva à prisão domiciliar automática. Ele cita o caso de um condenado em prisão domiciliar que matou a enteada em Planaltina (DF), em 17/1/2026.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T04:30:57Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

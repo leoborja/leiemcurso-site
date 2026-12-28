@@ -1,0 +1,44 @@
+{
+ "id": 2582473,
+ "titulo": "Proíbe aumento automático de imposto de pequenas empresas só por troca de código de atividade",
+ "tldr": [
+  "Empresas do Simples Nacional e do lucro presumido não podem ter alíquota maior ou ser jogadas para faixa mais cara só por mudar ou incluir código de atividade no cadastro, salvo em casos que o texto lista.",
+  "Empresas do Simples Nacional, do lucro presumido e de regimes especiais para microempresas e empresas de pequeno porte.",
+  "Aguarda parecer na Comissão de Indústria, Comércio e Serviços da Câmara. O prazo de emendas terminou em 03/06/2026 sem nenhuma apresentada."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T07:14:15Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2582473",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3041044",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "c09bf696a970c17e",
+ "hash_tramitacao": "2e2a7e438149e1af",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A CNAE é a lista oficial de códigos que identificam a atividade de uma empresa. No Simples Nacional, regime de imposto simplificado para pequenos negócios, a atividade declarada define em qual tabela de alíquotas a empresa entra.",
+  "na_pratica": [
+   "Empresas do Simples Nacional não podem ter alíquota aumentada nem ir para tabela mais cara apenas por incluir ou trocar um código de atividade.",
+   "O aumento só vale se ocorrerem juntos: mudança real da atividade, aumento previsto em lei para a nova atividade e troca de regime determinada por lei ou regulamento.",
+   "Mudança real da atividade é a que altera a cadeia produtiva, os insumos ou o perfil de risco do serviço em relação ao que a empresa fazia antes."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a simples inclusão de um código de atividade pode elevar muito o imposto de pequenas empresas, como escritórios de arquitetura que passam a oferecer decoração. O autor afirma que a regra impede aumentos automáticos quando não há mudança real da atividade. O autor cita que a alíquota efetiva pode subir em até 50%, segundo contadores e consultorias. Ele diz que a situação estimula a informalidade e a divisão de empresas em vários CNPJs.",
+  "depende_de": "Entra em vigor na data da publicação, sem exigir regulamentação.",
+  "gerado_em": "2026-12-22T07:14:15Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

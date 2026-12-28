@@ -1,0 +1,49 @@
+{
+ "id": 2350537,
+ "titulo": "Permite deduzir gastos com remédios receitados no Imposto de Renda da pessoa física",
+ "tldr": [
+  "Quem compra medicamentos com receita médica pode abater esse gasto do valor sobre o qual o Imposto de Renda é calculado, como já ocorre com consultas e exames.",
+  "Contribuintes do Imposto de Renda da pessoa física que compram medicamentos com receita.",
+  "Tramita junto com o PL 10349/2018 na Comissão de Finanças e Tributação da Câmara. O último andamento é de 13/03/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T06:39:22Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2350537",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2240750",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.250, de 1995",
+  "Lei Complementar nº 101, de 2000"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "ede28a9af602f23a",
+ "hash_tramitacao": "0385c48a6f1b9446",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Imposto de Renda da pessoa física é calculado sobre a renda do ano menos algumas despesas que a lei permite abater, as chamadas deduções. Gastos com saúde entram nessa lista.",
+  "na_pratica": [
+   "Contribuintes passam a poder abater do Imposto de Renda os gastos com medicamentos.",
+   "Quem quiser abater o gasto com remédios precisa ter receita médica e nota fiscal em nome do paciente.",
+   "O Poder Executivo deve calcular quanto deixará de arrecadar e incluir esse valor no demonstrativo que acompanha a proposta de orçamento anual."
+  ],
+  "hoje": "A lei permite abater pagamentos a médicos, dentistas, psicólogos, hospitais, exames, aparelhos ortopédicos e próteses, mas medicamentos não estão na lista.",
+  "segundo_o_autor": "Segundo a justificação, a lei já permite abater integralmente despesas médicas, e os remédios receitados fazem parte do mesmo gasto com saúde. A exigência de receita e nota fiscal garante que só remédios receitados e comprados pelo contribuinte sejam abatidos. O autor afirma ainda que a medida pode gerar economia ao SUS, que deixaria de fornecer remédios a quem decidir comprá-los.",
+  "depende_de": "Entra em vigor na publicação; o Poder Executivo deve estimar a perda de arrecadação e incluí-la no demonstrativo do orçamento anual.",
+  "gerado_em": "2026-12-22T06:39:22Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

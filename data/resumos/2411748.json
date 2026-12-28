@@ -1,0 +1,48 @@
+{
+ "id": 2411748,
+ "titulo": "Torna opcional para os estados o limite menor de faturamento para cobrar ICMS no Simples",
+ "tldr": [
+  "Os estados passam a escolher se aplicam um limite de faturamento menor para cobrar o ICMS dentro do Simples Nacional: até R$ 1.800.000,00 ou R$ 3.600.000,00 por ano, conforme o peso do estado na economia.",
+  "Estados, Distrito Federal e micro e pequenas empresas do Simples Nacional.",
+  "Aprovado pela Comissão de Indústria, Comércio e Serviços em 16/04/2024. Aguarda a escolha de relator na Comissão de Finanças e Tributação desde 20/03/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T07:39:55Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2411748",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2372924",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei Complementar nº 123, de 2006"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "7567d619eed589c1",
+ "hash_tramitacao": "78494ba9251c9146",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Simples Nacional é um regime que junta vários impostos de micro e pequenas empresas numa guia só. O ICMS é o imposto estadual sobre circulação de mercadorias.",
+  "na_pratica": [
+   "Estados com até 1% do PIB nacional podem optar por cobrar o ICMS no Simples só de empresas com receita anual de até R$ 1.800.000,00.",
+   "Estados com mais de 1% do PIB podem optar pelo limite de até R$ 3.600.000,00 de receita anual.",
+   "O texto revoga dois trechos da lei do Simples sem dizer qual é a regra que eles trazem."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, os estados hoje são obrigados a adotar um sublimite de R$ 3.600.000,00, o que dificulta o crescimento das pequenas empresas. O autor propõe que cada estado escolha entre esse valor e o limite total do Simples, de R$ 4,8 milhões. Ele afirma que, quando a empresa passa do sublimite, tem de pagar ICMS e ISS fora do Simples, o que complica a vida de empresas e fiscos.",
+  "depende_de": "Entra em vigor na data de publicação; cada estado decide se adota o limite.",
+  "gerado_em": "2026-12-22T07:39:55Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

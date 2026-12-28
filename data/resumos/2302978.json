@@ -1,0 +1,47 @@
+{
+ "id": 2302978,
+ "titulo": "Inclui na recuperação judicial as dívidas garantidas por cessão fiduciária de títulos de crédito",
+ "tldr": [
+  "Dívidas com garantia em recebíveis da empresa, a chamada trava bancária, passam a entrar expressamente no processo de recuperação judicial, com as demais dívidas.",
+  "Empresas em recuperação judicial e bancos e outros credores com garantia em títulos de crédito.",
+  "Aguarda parecer na Comissão de Indústria, Comércio e Serviços da Câmara, que designou novo relator em 21/05/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:59:41Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2302978",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2089901",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 11.101, de 2005"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "afb5501285bbe461",
+ "hash_tramitacao": "075c47d21e0fcc7c",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A recuperação judicial é o processo na Justiça em que uma empresa em crise renegocia as dívidas com os credores para evitar a falência. Na cessão fiduciária de títulos, a empresa entrega ao banco, como garantia, o direito de receber valores de clientes.",
+  "na_pratica": [
+   "Bancos com garantia em recebíveis da empresa passam a ter esse crédito incluído no plano de recuperação judicial.",
+   "A regra vale também para dívidas ainda não vencidas na data do pedido de recuperação."
+  ],
+  "hoje": "Estão na recuperação judicial todas as dívidas existentes no pedido, mas ficam fora credores que são donos fiduciários de bens, como máquinas e imóveis. A lei não cita a cessão de títulos de crédito.",
+  "segundo_o_autor": "Segundo a justificação, há dúvida sobre se as dívidas garantidas por cessão de títulos entram ou não na recuperação judicial. O autor afirma que essa garantia é diferente da propriedade fiduciária de bens, que a lei exclui. Ele reproduz artigo de jornal segundo o qual liberar a trava bancária ajuda a empresa a sair da crise e manter empregos.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-23T00:59:41Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

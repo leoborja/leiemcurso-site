@@ -1,0 +1,47 @@
+{
+ "id": 2125189,
+ "titulo": "Cria regras para pesquisas com seres humanos e um sistema nacional de ética para aprová-las",
+ "tldr": [
+  "Pesquisas com pessoas passam a seguir regras em lei sobre consentimento, aprovação por comitês de ética conforme o risco, indenização por danos e remédio gratuito após o estudo.",
+  "Pesquisadores, patrocinadores, instituições públicas e privadas que fazem pesquisa com pessoas, comitês de ética e participantes dos estudos.",
+  "Virou a Lei 14.874 em 28/05/2024, com veto parcial. O Congresso derrubou o veto parcial em 17/06/2025, e o trecho foi promulgado."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-14T23:46:52Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2125189",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1793270",
+ "inteiro_teor": "cortado",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/L14874.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "30899072db306e7b",
+ "hash_tramitacao": "4bfc2edd75f8f4c3",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Comitês de Ética em Pesquisa são colegiados ligados às instituições que avaliam se um estudo protege os direitos e a segurança dos participantes. Uma instância nacional credencia esses comitês.",
+  "na_pratica": [
+   "Participantes devem assinar termo de consentimento livre e esclarecido e têm direito a indenização e atendimento de saúde por danos da pesquisa.",
+   "Ao fim de um ensaio clínico, cada participante é avaliado para saber se continua recebendo o tratamento experimental, fornecido de graça.",
+   "Pesquisadores devem comunicar ao comitê de ética os eventos adversos graves e enviar relatório anual sobre o andamento do estudo.",
+   "Quem conduz pesquisa fora das regras comete infração ética e, em certos casos, infração sanitária."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a revisão ética das pesquisas se baseava em normas abaixo da lei, de validade jurídica questionada, e era lenta e burocrática. O autor cita que o tempo médio para aprovar uma pesquisa clínica no Brasil é de um ano. Segundo ele, uma lei com regras claras protege os participantes e facilita a vinda de novos estudos ao país. O projeto original tratava só de pesquisa clínica, e a lei vale para pesquisas com seres humanos em todas as áreas.",
+  "depende_de": "Entra em vigor 90 dias após a publicação e depende de regulamento do Poder Executivo para o sistema nacional de ética.",
+  "gerado_em": "2026-12-14T23:46:52Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

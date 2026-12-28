@@ -1,0 +1,51 @@
+{
+ "id": 2486136,
+ "titulo": "Cria parcelamento com desconto de dívidas com o INSS de autônomos, MEIs e contribuintes facultativos",
+ "tldr": [
+  "Quem contribui por conta própria ao INSS pode parcelar dívidas em até 60 vezes, com redução de 90% das multas, 100% dos juros e 75% dos encargos, pedindo adesão em até seis meses.",
+  "Contribuintes individuais, microempreendedores individuais e segurados facultativos do INSS com contribuições em atraso.",
+  "Aguarda parecer na Comissão de Previdência, Assistência Social, Infância, Adolescência e Família; o prazo de emendas terminou em 01/09/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T05:13:58Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2486136",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2864179",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.212, de 1991",
+  "Lei nº 8.213, de 1991",
+  "Lei Complementar nº 101, de 2000"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "a998ed84365e2b93",
+ "hash_tramitacao": "0acf83cce92164ea",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Autônomos, MEIs e segurados facultativos, como donas de casa e estudantes, pagam por conta própria a contribuição ao INSS. As dívidas são cobradas pela Receita Federal, pela Procuradoria da Fazenda e pelo INSS.",
+  "na_pratica": [
+   "Autônomos e MEIs que aderirem confessam a dívida e devem manter em dia as contribuições futuras; parcela mínima de R$ 100,00.",
+   "Quem deixar de pagar 3 parcelas seguidas ou 6 alternadas é excluído, após aviso com prazo de 30 dias para quitar, e pode recorrer em 10 dias.",
+   "O tempo de contribuição do parcelamento só conta para aposentadoria e outros benefícios depois de quitadas todas as parcelas.",
+   "Segurados facultativos só podem incluir períodos após sua inscrição e, se excluídos, não têm a dívida cobrada de uma vez."
+  ],
+  "hoje": "Para a carência dos benefícios, autônomos e facultativos só contam contribuições a partir da primeira paga em dia; as pagas com atraso de meses anteriores não contam.",
+  "segundo_o_autor": "Segundo a justificação, vários parcelamentos especiais já beneficiaram grandes empresas, mas pessoas físicas com dívidas com o INSS ficam sem amparo. O autor afirma que o desconto em multas e juros ajuda autônomos com renda sazonal e facultativos de baixa renda a regularizar a situação. Ele diz ainda que o programa pode aumentar a arrecadação.",
+  "depende_de": "Os descontos só valem se o Poder Executivo estimar a perda de arrecadação e incluí-la no orçamento; Receita, Procuradoria e INSS devem editar as regras de execução.",
+  "gerado_em": "2026-12-22T05:13:58Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

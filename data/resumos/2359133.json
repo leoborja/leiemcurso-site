@@ -1,0 +1,51 @@
+{
+ "id": 2359133,
+ "titulo": "Muda a cobrança do imposto de renda sobre investimentos no exterior e a tabela mensal do imposto",
+ "tldr": [
+  "Rendimentos de pessoas que moram no Brasil em aplicações, empresas controladas e trusts no exterior passam a ser tributados na declaração anual, com alíquotas de 0%, 15% e 22,5%. A tabela mensal do imposto também muda.",
+  "Pessoas físicas residentes no Brasil com investimentos ou empresas no exterior e contribuintes do imposto de renda.",
+  "Perdeu a validade em 27/08/2023 sem ser votada pelo Congresso. Em 31/10/2023 a Câmara recebeu o aviso do fim do prazo para regras sobre seus efeitos."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T01:36:09Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2359133",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2479832",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 9.250, de 1995",
+  "Lei nº 11.482, de 2007",
+  "Lei nº 8.981, de 1995"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "671b304d41ae545d",
+ "hash_tramitacao": "a8f264cb545e05fd",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Trust é um contrato em que alguém entrega bens a outra pessoa para administrar em favor de terceiros. Offshore é uma empresa no exterior usada por pessoas daqui para investir.",
+  "na_pratica": [
+   "A partir de 1º de janeiro de 2024, quem mora no Brasil declara à parte os rendimentos de aplicações no exterior, sem deduções.",
+   "Até R$ 6.000,00 por ano não paga imposto; de R$ 6.000,00 a R$ 50.000,00 paga 15%; acima de R$ 50.000,00, paga 22,5%.",
+   "Lucros de empresas controladas no exterior em certos casos, como países com tributação favorecida, são tributados em 31 de dezembro de cada ano, mesmo sem distribuição.",
+   "O contribuinte pode usar desconto simplificado mensal de 25% do limite da faixa isenta, no lugar das deduções."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a exposição de motivos, empresas no exterior controladas por pessoas daqui podem guardar lucros por anos sem pagar imposto no Brasil. O Poder Executivo afirma que isso cria vantagem sobre quem investe no país e concentra renda. Ele cita que pessoas físicas têm ativos no exterior acima de USD 200 bilhões.",
+  "depende_de": "A medida entrou em vigor em 1º de maio de 2023; as regras sobre investimentos no exterior valem para rendimentos a partir de 1º de janeiro de 2024.",
+  "gerado_em": "2026-12-23T01:36:09Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

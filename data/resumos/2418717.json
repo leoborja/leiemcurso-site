@@ -1,0 +1,45 @@
+{
+ "id": 2418717,
+ "titulo": "Muda o cálculo dos indicadores de falta de energia e obriga distribuidoras a informar prazo de religação",
+ "tldr": [
+  "A qualidade das distribuidoras passa a ser medida pela média entre indicadores com e sem descontos de ocorrências. Elas terão de informar o prazo previsto para a volta da energia e usar redes isoladas perto de áreas de proteção ambiental.",
+  "Distribuidoras de energia elétrica, a Agência Nacional de Energia Elétrica e os consumidores de energia.",
+  "Aguarda parecer na Comissão de Defesa do Consumidor. O relator deu parecer favorável em 28/10/2026, e o projeto foi devolvido a ele em 03/12/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T03:51:10Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2418717",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2389752",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "db5d1b1970d8cef9",
+ "hash_tramitacao": "3f938f1ed50e0aa1",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "As distribuidoras de energia atuam por concessão federal e são fiscalizadas pela Aneel. Os contratos medem a duração e a frequência das quedas de energia, mas permitem descontar certas ocorrências, os chamados expurgos.",
+  "na_pratica": [
+   "As distribuidoras passam a ser avaliadas pela média entre os indicadores de quedas de energia calculados com e sem os descontos de ocorrências.",
+   "A Aneel deve fiscalizar todo ano esses descontos e usar a pesquisa anual de satisfação do consumidor no planejamento das distribuidoras.",
+   "Distribuidoras devem informar o prazo estimado de religação a quem as procurar e avisar por SMS ou aplicativo quem pedir.",
+   "Em novas redes e manutenções a até 500 metros de áreas de proteção ambiental, a distribuidora deve usar cabos isolados ou semi-isolados."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, os indicadores dos contratos descontam ocorrências e ficam melhores do que a qualidade percebida pelos clientes. O autor afirma que usar a média com e sem descontos corrige essa diferença e que saber o prazo de religação ajuda a evitar prejuízos. Ele cita que um centro de reabilitação no Rio registrou 80 casos de animais silvestres eletrocutados em 2022.",
+  "depende_de": "Depende de regras da Aneel sobre incentivo na tarifa, metas de informação e repasse à tarifa do custo das redes isoladas; vale na publicação.",
+  "gerado_em": "2026-12-22T03:51:09Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

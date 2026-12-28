@@ -1,0 +1,43 @@
+{
+ "id": 2373364,
+ "titulo": "Redistribui as vagas de deputado federal por estado com base no Censo 2022, a partir de 2027",
+ "tldr": [
+  "A partir de 2027, o número de deputados de cada estado mudaria conforme a população do Censo 2022, mantido o total, e seria atualizado antes de cada eleição.",
+  "Estados, Distrito Federal e eleitores, que teriam bancadas maiores ou menores na Câmara.",
+  "Retirado pelo autor em 01/08/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T16:35:03Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2373364",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2298977",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "b9c9d42076dfb1e4",
+ "hash_tramitacao": "505921769dcaf84f",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Cada estado elege um número de deputados federais conforme sua população, entre 8 e 70 por estado, e esse número é fixado por lei complementar.",
+  "na_pratica": [
+   "Estados passam a ter novas bancadas: São Paulo com 70, Minas Gerais com 54, Rio de Janeiro com 42, e dez estados e o DF com 8.",
+   "A divisão das vagas é revista no ano anterior a cada eleição, com dados de população do IBGE."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a divisão das vagas não é atualizada desde 1993, e o Supremo decidiu que só lei complementar pode refazê-la. O texto aplica os dados do Censo 2022, mantendo 513 deputados. O autor descreve o cálculo: divide a população pelo número de vagas e reparte as sobras pela maior média.",
+  "depende_de": "Entra em vigor na data de publicação e vale para a legislatura que começa em 2027.",
+  "gerado_em": "2026-12-22T16:35:03Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "id": 2644654,
+ "titulo": "Cria programa que financia projetos municipais para crianças com transtornos do neurodesenvolvimento",
+ "tldr": [
+  "Cria o Programa Neuroinfância, que financia projetos gratuitos de municípios para triagem, avaliação, acompanhamento e orientação de famílias. O texto também cria incentivo fiscal para doações e mexe em regras do imposto de renda.",
+  "Crianças e adolescentes com transtornos do neurodesenvolvimento ou em avaliação, suas famílias, municípios que aderirem e entidades sem fins lucrativos.",
+  "Aguarda a escolha de relator na Comissão de Saúde da Câmara, onde chegou em 25/11/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:32:14Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2644654",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3175146",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 13.019, de 2014",
+  "Lei nº 9.532, de 1997"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "7f28c38fdae84526",
+ "hash_tramitacao": "9f44ce56642a4c27",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Transtornos do neurodesenvolvimento são condições que surgem na infância e afetam linguagem, aprendizagem, atenção ou interação social, como as classificadas assim na lista oficial de doenças usada pelo SUS.",
+  "na_pratica": [
+   "Municípios que aderirem ao programa recebem recursos em conta bancária própria de cada projeto e repassam o dinheiro a entidades sem fins lucrativos cadastradas.",
+   "Crianças sem diagnóstico fechado também podem ser acolhidas, triadas, avaliadas e encaminhadas pelo programa.",
+   "Entidades ficam proibidas de prometer cura, emitir laudos em massa sem avaliação individual, cobrar da família ou receber duas vezes pelo mesmo atendimento.",
+   "Pessoas e empresas podem fazer doações com incentivo fiscal para os projetos, e o texto revoga um limite atual de dedução no imposto de renda."
+  ],
+  "hoje": "A lei em vigor limita a soma de três tipos de dedução do imposto de renda, previstos em outra lei, a seis por cento do imposto devido. O projeto revoga esse limite.",
+  "segundo_o_autor": "",
+  "depende_de": "O texto lista fontes possíveis do dinheiro, como doações com incentivo fiscal, orçamentos públicos e fundos da criança; o trecho disponível não traz a data de vigência.",
+  "gerado_em": "2026-12-23T00:32:14Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

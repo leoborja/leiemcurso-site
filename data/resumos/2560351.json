@@ -1,0 +1,48 @@
+{
+ "id": 2560351,
+ "titulo": "Permite ao juiz liberar o FGTS do devedor de pensão alimentícia antes de mandar prendê-lo",
+ "tldr": [
+  "Antes de decretar a prisão por pensão não paga, o juiz pode mandar sacar o saldo do FGTS do devedor, só até o valor da dívida, quando outras medidas não deram resultado.",
+  "Quem deve pensão alimentícia e tem saldo no FGTS, e quem tem direito a receber essa pensão.",
+  "Tramita junto com o PL 2751/2025 e foi recebido pela Comissão de Trabalho da Câmara em 10/11/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T14:38:57Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2560351",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2998696",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.105, de 2015"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "1e7a7135ed0b85ed",
+ "hash_tramitacao": "8e30078a5d9097b0",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O FGTS é uma conta em nome do trabalhador com carteira assinada, abastecida por depósitos do empregador. A lei do fundo protege esse saldo contra penhora.",
+  "na_pratica": [
+   "O juiz pode, em caráter excepcional e depois de esgotar outras medidas, mandar sacar o FGTS do devedor de pensão antes de decretar sua prisão.",
+   "O saque fica limitado ao valor já definido da pensão em atraso.",
+   "A proteção que impede a penhora do saldo do FGTS deixa de valer nesse caso."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o devedor pode ser preso mesmo tendo FGTS suficiente para pagar a dívida, e a prisão pode levar à perda do emprego. O autor afirma que o saque garante o pagamento a quem precisa e evita a prisão. Ele diz que juízes já adotam a medida, mas sem previsão clara em lei.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T14:38:57Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

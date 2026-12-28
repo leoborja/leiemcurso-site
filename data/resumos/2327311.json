@@ -1,0 +1,49 @@
+{
+ "id": 2327311,
+ "titulo": "Obriga carros elétricos novos e estações de recarga abertas ao público a seguir um padrão nacional de conexão",
+ "tldr": [
+  "Veículos elétricos novos vendidos no Brasil terão de vir com cabo de recarga no padrão nacional. Estações de recarga que não sejam só de uso privado terão de ter ao menos um ponto de conexão nesse padrão.",
+  "Fabricantes e vendedores de automóveis, caminhonetes e utilitários elétricos, donos de estações de recarga não privadas e motoristas desses veículos.",
+  "Aguarda parecer na Comissão de Defesa do Consumidor da Câmara. Um pedido de audiência pública sobre o tema foi aprovado na comissão em 09/08/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:53:53Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2327311",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2185432",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.503, de 1997"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "af2756fd5768393a",
+ "hash_tramitacao": "84aca4bc0d21df9d",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Carros elétricos são recarregados em estações ligadas por cabo e tomada. Segundo o autor, cada fabricante usa um tipo de plugue diferente.",
+  "na_pratica": [
+   "Fabricantes e vendedores de automóveis, caminhonetes, camionetas e utilitários elétricos novos terão 180 dias para incluir um cabo no padrão nacional.",
+   "Novas estações de recarga que não sejam só de uso privado terão de ter, a partir de 180 dias, ao menos um ponto de conexão no padrão nacional.",
+   "Estações já existentes que não sejam só de uso privado terão até um ano para ter ao menos um ponto de conexão nesse padrão.",
+   "O texto não proíbe os outros tipos de conexão."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, os fabricantes usam plugues diferentes, como Tipo 1, Tipo 2, GB/T e CHAdeMO, e o motorista pode chegar a uma estação pública sem conseguir recarregar. O autor afirma que um padrão nacional obrigatório resolve isso. Ele diz que preferiu não proibir os outros padrões para não prejudicar quem já comprou veículos com conexões diferentes.",
+  "depende_de": "O padrão nacional será definido em regulamento. A lei vale a partir da publicação, com prazos de 180 dias e de um ano para cumprir as regras.",
+  "gerado_em": "2026-12-22T15:53:53Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

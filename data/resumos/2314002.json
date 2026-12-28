@@ -1,0 +1,49 @@
+{
+ "id": 2314002,
+ "titulo": "Permite que táxis dispensem o taxímetro quando o preço da corrida for definido por aplicativo",
+ "tldr": [
+  "Passageiro e taxista podem combinar usar um aplicativo para definir o preço, sem taxímetro, desde que respeitadas as tarifas da prefeitura. O táxi sem taxímetro só pode atender por aplicativo.",
+  "Taxistas, passageiros de táxi, aplicativos de corrida e prefeituras de municípios com mais de 50 mil habitantes.",
+  "Aguarda parecer na Comissão de Defesa do Consumidor da Câmara; foi retirado de pauta em 03/09/2025 e devolvido ao relator em 04/09/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T01:19:31Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2314002",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2131563",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 12.468, de 2011",
+  "Lei nº 12.587, de 2012"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "06e34cb566603f2d",
+ "hash_tramitacao": "db9518261d6d6320",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O taxímetro é o aparelho que calcula o preço da corrida de táxi. As prefeituras organizam e fiscalizam o serviço de táxi e fixam o valor máximo das tarifas.",
+  "na_pratica": [
+   "Taxistas e passageiros passam a poder combinar o uso de aplicativo para definir o preço, no lugar do taxímetro.",
+   "Os aplicativos usados nessas corridas devem cobrar as tarifas fixadas pela prefeitura.",
+   "O taxista pode deixar de instalar o taxímetro, mas aí só pode atender corridas com preço definido por aplicativo."
+  ],
+  "hoje": "Em municípios com mais de 50.000 habitantes, o táxi é obrigado a usar taxímetro, verificado a cada 2 anos pelo órgão de metrologia.",
+  "segundo_o_autor": "Segundo a justificação, a maior parte das corridas de táxi já é pedida por aplicativos, e os passageiros preferem essa forma. O autor afirma que, quando os dois lados concordam, o preço pode ser definido pelo aplicativo. Segundo ele, quem preferir o modo tradicional continua com o taxímetro.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-23T01:19:31Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "id": 2574765,
+ "titulo": "Obriga armas das forças de segurança a ter chip de rastreamento e cria banco nacional de monitoramento",
+ "tldr": [
+  "Todas as armas de órgãos de segurança pública teriam rastreador eletrônico, ligado a um banco nacional que emitiria alertas em caso de furto, extravio ou uso indevido.",
+  "Órgãos de segurança pública e seus agentes.",
+  "Arquivado em 27/05/2026, após a Comissão de Segurança Pública aprovar parecer pela rejeição em 12/05/2026, sem recurso."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T16:15:05Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2574765",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3027130",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 10.826, de 2003"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "bddfad5f1c6bc2c8",
+ "hash_tramitacao": "c0c718b8db104266",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Estatuto do Desarmamento criou o Sinarm, cadastro nacional de armas mantido pela Polícia Federal, que registra armas, donos, portes, furtos e apreensões.",
+  "na_pratica": [
+   "Órgãos de segurança pública passam a ter de instalar em todas as suas armas chip por radiofrequência ou tecnologia similar.",
+   "Um banco nacional guarda os dados dos rastreadores e emite alertas imediatos em desvios, furtos ou extravios.",
+   "Os dados são compartilhados com órgãos de segurança e da Justiça para investigações."
+  ],
+  "hoje": "O Sinarm cadastra armas e registra ocorrências como furto e extravio, sem prever rastreamento em tempo real.",
+  "segundo_o_autor": "Segundo a justificação, falta monitoramento em tempo real das armas, o que dificulta recuperar as roubadas ou desviadas. O rastreamento daria aos órgãos a localização das armas do seu estoque. O autor espera menos desvios e furtos.",
+  "depende_de": "O Poder Executivo deve regulamentar padrões técnicos e proteção de dados em até cento e oitenta dias; o texto não indica a fonte dos recursos.",
+  "gerado_em": "2026-12-22T16:15:05Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

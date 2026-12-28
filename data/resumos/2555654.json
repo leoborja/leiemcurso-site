@@ -1,0 +1,49 @@
+{
+ "id": 2555654,
+ "titulo": "Define regras para o uso de inteligência artificial pelas polícias e órgãos de segurança pública",
+ "tldr": [
+  "Reconhecimento facial, câmeras inteligentes, drones e outras ferramentas de inteligência artificial na segurança pública passam a ter de cumprir taxas mínimas de acerto, auditorias anuais e revisão humana.",
+  "Órgãos de segurança pública da União, estados, Distrito Federal e municípios e fornecedores dessas tecnologias.",
+  "Pronto para votação na Comissão de Segurança Pública da Câmara, com parecer favorável apresentado em 16/11/2026. A Comissão de Ciência e Tecnologia aprovou em 12/08/2026. Tramita com outro projeto apensado."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:39:08Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2555654",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2990573",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 13.756, de 2018"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "6119508f59b5f019",
+ "hash_tramitacao": "cd04d29c4d392033",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Sistema Único de Segurança Pública reúne as polícias e demais órgãos de segurança do país. O Fundo Nacional de Segurança Pública repassa dinheiro federal a estados e municípios para essa área.",
+  "na_pratica": [
+   "Reconhecimento facial e biométrico deve acertar ao menos 95%, e as demais tecnologias, 90%, salvo exceções justificadas e autorizadas pela União.",
+   "A diferença de erro entre grupos étnicos, de gênero ou idade não pode passar de 5%; quem descumprir deve suspender o uso, sob pena de responder administrativa, civil e penalmente.",
+   "Os órgãos devem fazer auditoria independente ao menos uma vez por ano e, se houver viés, apresentar plano de correção em até 90 dias.",
+   "Estados e órgãos que não cumprirem a lei deixam de receber novos repasses do Fundo Nacional de Segurança Pública."
+  ],
+  "hoje": "Hoje o repasse do fundo exige, entre outros pontos, conselho e fundo estadual de segurança, plano de segurança, envio de dados ao governo federal e plano contra a violência contra a mulher.",
+  "segundo_o_autor": "Segundo a justificação, polícias já testam reconhecimento facial, drones e predição criminal sem regras claras, o que cria insegurança jurídica e risco a direitos. O autor afirma que taxas mínimas de acerto, auditoria e revisão humana evitam erros que atingem mais as minorias. Ele argumenta que ligar o cumprimento da lei ao dinheiro do fundo federal leva estados e municípios a adotar as mesmas regras.",
+  "depende_de": "Entra em vigor 180 dias após a publicação; o Poder Executivo deve regulamentar critérios técnicos, auditorias e fiscalização.",
+  "gerado_em": "2026-12-23T00:39:08Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

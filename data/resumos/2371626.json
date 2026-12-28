@@ -1,0 +1,49 @@
+{
+ "id": 2371626,
+ "titulo": "Muda a divisão do Fundo de Participação dos Municípios para repartir 10% pela área de cada cidade",
+ "tldr": [
+  "Dos recursos do fundo destinados às cidades que não são capitais, 10% passariam a ser divididos conforme o tamanho do território de cada uma, usando dados do IBGE.",
+  "Municípios que não são capitais de estado, que recebem dinheiro do Fundo de Participação dos Municípios.",
+  "Foi devolvida ao autor pela Mesa da Câmara em 21/09/2023, publicada no Diário da Câmara em 23/09/2023, e não tramita."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T01:39:47Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2371626",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2293859",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 5.172, de 1966",
+  "Lei Complementar nº 91, de 1997"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "e04df58d3f8aa660",
+ "hash_tramitacao": "8c1967efc0cec8d8",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Fundo de Participação dos Municípios repassa às prefeituras parte do dinheiro de impostos federais. Pela lei, 10% vai para as capitais e 90% para os demais municípios.",
+  "na_pratica": [
+   "Municípios que não são capitais passam a dividir 10% da parcela deles proporcionalmente à área territorial de cada um.",
+   "Essa divisão não tira dos municípios as parcelas que já recebem pela regra atual baseada no número de habitantes nem a reserva prevista em decreto-lei de 1981.",
+   "O IBGE fornece as informações geográficas usadas no cálculo da área."
+  ],
+  "hoje": "A parcela dos municípios que não são capitais é dividida por um coeficiente definido conforme o número de habitantes, com base em dados de população do IBGE.",
+  "segundo_o_autor": "Segundo a justificação, no Norte há poucos municípios espalhados por áreas muito extensas, o que torna mais caro prestar serviços públicos do que no Sul e Sudeste, mais povoados. O autor afirma que a partilha hoje se baseia só na população. Segundo ele, reservar 10% para divisão pela área territorial reduz esse problema.",
+  "depende_de": "Entra em vigor na publicação, mas só produz efeitos a partir de 1º de janeiro do ano de orçamento seguinte.",
+  "gerado_em": "2026-12-23T01:39:47Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

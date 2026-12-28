@@ -1,0 +1,44 @@
+{
+ "id": 2430744,
+ "titulo": "Manda o Ministério da Saúde planejar o uso de inteligência artificial e trocar o número do SUS pelo CPF",
+ "tldr": [
+  "O Ministério da Saúde deve fazer um plano para usar inteligência artificial na gestão de dados do SUS, com o CPF como número único no lugar do número do cartão SUS.",
+  "Ministério da Saúde e usuários do SUS, em especial pessoas com doenças crônicas e raras.",
+  "Está pronto para votação na Comissão de Saúde da Câmara. A relatora deu parecer favorável com texto alternativo em 08/05/2025; não houve emendas até 28/05/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T07:01:01Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2430744",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2416098",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "568270cf800bd11e",
+ "hash_tramitacao": "b4b37a06576539e1",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O número do cartão SUS identifica os usuários do sistema público de saúde. Uma lei de 2023 tornou o CPF o número único de identificação do cidadão.",
+  "na_pratica": [
+   "O Ministério da Saúde, pela sua secretaria de informação e saúde digital, deve elaborar um plano de uso de inteligência artificial nos dados do SUS.",
+   "As ferramentas devem ligar ao CPF o histórico de pessoas com doenças crônicas e raras.",
+   "A base de dados deve eliminar o número SUS e usar o CPF como número único, e o plano deve fixar um prazo de implantação."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o cadastro do SUS tem mais registros do que habitantes, não conversa com outras bases do governo e contraria a lei do CPF como número único. O autor cita que o ministério tem 340 milhões de cadastros ativos. Ele sugere um leilão para contratar a ferramenta, com consórcios de empresas estrangeiras e nacionais.",
+  "depende_de": "O próprio plano do ministério deve definir o prazo de implantação; o texto não indica a fonte dos recursos.",
+  "gerado_em": "2026-12-22T07:01:01Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

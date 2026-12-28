@@ -1,0 +1,46 @@
+{
+ "id": 1202300358,
+ "titulo": "Define a estrutura das secretarias e órgãos do governo de Minas Gerais",
+ "tldr": [
+  "A lei organiza o Poder Executivo estadual: lista secretarias, órgãos centrais e comitês que assessoram o governador, define competências de cada um e altera várias leis estaduais.",
+  "Secretarias, órgãos e entidades do governo de Minas Gerais e seus servidores.",
+  "Virou a Lei 24.313, sancionada pelo Governador em 28/04/2023. Foi aprovada no Plenário em 2º turno em 19/04/2023, na forma de um texto substitutivo, com um artigo rejeitado."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T01:20:56Z",
+ "revisado": false,
+ "url_fonte": "https://www.almg.gov.br/projetos-de-lei/PL/358/2023",
+ "url_inteiro_teor": "https://www.almg.gov.br/atividade-parlamentar/projetos-de-lei/texto/?tipo=PL&num=358&ano=2023",
+ "inteiro_teor": "cortado",
+ "texto_final": "https://www.almg.gov.br/legislacao-mineira/texto/LEI/24313/2023/",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "e703ddda0ebc9db8",
+ "hash_tramitacao": "330628e7213554a0",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A estrutura orgânica é o desenho do governo estadual: quais secretarias e órgãos existem, o que cada um faz e a quem responde. A organização interna de cada órgão é detalhada depois em decreto do Governador.",
+  "na_pratica": [
+   "Secretaria-Geral, Planejamento, Fazenda, Governo, Comunicação, Casa Civil, Infraestrutura, Advocacia-Geral, Controladoria e Ouvidoria atuam como órgãos centrais, que fazem normas para os demais.",
+   "O governador passa a ser assessorado por três comitês: de coordenação do governo, de orçamento e finanças e de governança das empresas estatais.",
+   "A Secretaria de Planejamento e Gestão coordena a organização interna dos órgãos, que é fixada em decreto.",
+   "Cada secretaria passa a ter um cargo de secretário e um de secretário adjunto."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "",
+  "depende_de": "Entra em vigor na publicação; a organização interna dos órgãos e os comitês de governança dependem de decreto do Poder Executivo.",
+  "gerado_em": "2026-12-15T01:20:56Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "id": 2500301,
+ "titulo": "Obriga aplicativos de entrega a mostrar quanto do preço vai para produto, entrega, taxa e impostos",
+ "tldr": [
+  "Antes de confirmar o pedido, o app deve mostrar separados o valor do produto, a taxa de entrega, a comissão da plataforma, os tributos e outras taxas.",
+  "Empresas que operam aplicativos e sites de compra e entrega de produtos e serviços, e os consumidores que usam esses serviços.",
+  "Está pronta para votação na Comissão de Defesa do Consumidor da Câmara, com parecer pela aprovação com texto alternativo; tem dois projetos apensados. Prazo de emendas aberto em 11/12/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T03:30:13Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2500301",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2891806",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.078, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "41bf0861a46ccfb1",
+ "hash_tramitacao": "dde8a74e22fb7dd2",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Plataformas de entrega intermediam pedidos entre consumidores, lojas e entregadores. O Código de Defesa do Consumidor define como fornecedor quem vende produtos ou presta serviços no mercado.",
+  "na_pratica": [
+   "As plataformas devem exibir o detalhamento do preço na tela imediatamente anterior à confirmação do pedido e do pagamento.",
+   "O detalhamento inclui o valor repassado à loja, a taxa de entrega, a comissão da plataforma e os tributos federais, estaduais e municipais.",
+   "A empresa que descumprir fica sujeita às punições do Código de Defesa do Consumidor."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o consumidor costuma ver só o valor total, sem saber quanto vai para o produto, para o entregador e para a plataforma. O autor afirma que o detalhamento antes do pagamento garante o direito à informação previsto no Código de Defesa do Consumidor. Ele diz que isso ajuda a comparar preços e a perceber taxas altas.",
+  "depende_de": "As empresas têm 90 dias, a partir da publicação, para adaptar sistemas e telas.",
+  "gerado_em": "2026-12-22T03:30:13Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

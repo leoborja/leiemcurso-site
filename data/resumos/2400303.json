@@ -1,0 +1,49 @@
+{
+ "id": 2400303,
+ "titulo": "Muda a divisão das despesas de condomínio para que cada unidade pague na mesma proporção",
+ "tldr": [
+  "O valor do condomínio deixa de seguir o tamanho de cada unidade e passa a ser dividido na mesma proporção entre todos. Quem usa sozinho uma área comum continua pagando por ela.",
+  "Proprietários de apartamentos, salas e lojas em condomínios residenciais, comerciais e mistos.",
+  "Tramita junto com outro projeto na Comissão de Desenvolvimento Urbano da Câmara, que designou relator em 08/04/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T07:30:04Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2400303",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2353335",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 4.591, de 1964",
+  "Lei nº 10.406, de 2002"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "2cbfc20e885c1721",
+ "hash_tramitacao": "61f67334934510e8",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Num condomínio, cada dono paga uma parte das despesas comuns. Cada unidade tem uma \"fração ideal\", sua parcela do terreno e das áreas comuns, que hoje serve de base para essa conta.",
+  "na_pratica": [
+   "Condôminos passam a contribuir para as despesas na mesma proporção dos demais, seja qual for o tamanho da unidade.",
+   "Despesas de áreas comuns usadas só por um ou alguns condôminos continuam a cargo de quem as usa.",
+   "A regra vale tanto na lei de condomínios de 1964 quanto no Código Civil."
+  ],
+  "hoje": "Pela lei de condomínios de 1964, salvo regra diferente na convenção, a cota de cada unidade corresponde à sua fração ideal do terreno.",
+  "segundo_o_autor": "Segundo a justificação, dividir as despesas pelo tamanho supõe que imóveis maiores têm mais moradores e usam mais as áreas comuns, o que o autor diz não estar comprovado. Ele afirma que as famílias hoje são menores. Em prédios comerciais, cita que consultórios pequenos podem receber mais visitantes e usar mais elevadores que salas grandes.",
+  "depende_de": "Entra em vigor um ano após a publicação.",
+  "gerado_em": "2026-12-22T07:30:04Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

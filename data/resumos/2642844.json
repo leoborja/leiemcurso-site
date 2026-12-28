@@ -1,0 +1,49 @@
+{
+ "id": 2642844,
+ "titulo": "Obriga bancos e empresas de pagamento a monitorar operações fora do padrão do cliente",
+ "tldr": [
+  "Bancos e instituições de pagamento passam a ter de identificar transações suspeitas ou fora do perfil do cliente e podem suspendê-las até confirmar. Não ter esse controle, quando ele poderia barrar a fraude, passa a ser defeito do serviço.",
+  "Bancos, instituições de pagamento e demais instituições autorizadas pelo Banco Central, e seus clientes.",
+  "Tramita junto com o PL 1831/2026 na Comissão de Defesa do Consumidor da Câmara, onde chegou em 27/11/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:09:31Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2642844",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3170757",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.078, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "cf55d689b67b2fe4",
+ "hash_tramitacao": "a28362fa58589b66",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Código de Defesa do Consumidor define direitos de quem compra produtos e serviços, inclusive serviços bancários, e a responsabilidade das empresas por defeitos nesses serviços.",
+  "na_pratica": [
+   "Instituições financeiras devem monitorar valor, frequência, sequência, local e histórico das operações para detectar as que fogem do padrão do cliente.",
+   "Diante de operação suspeita, a instituição deve adotar medidas como autenticação extra e pode suspendê-la pelo tempo necessário para checar.",
+   "A vulnerabilidade do cliente, como idade ou pouco uso de canais digitais, pode ser considerada na análise de risco.",
+   "Falta ou falha desses controles, quando poderiam barrar a fraude, passa a ser defeito do serviço pelo qual a instituição responde."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a digitalização aumentou golpes que geram movimentações muito diferentes do histórico do cliente. O autor afirma que a Justiça já reconhece o dever dos bancos de barrar essas operações, e o texto põe isso em lei sem criar responsabilidade automática por toda fraude. Ele cita decisão do Superior Tribunal de Justiça que deu peso à condição de pessoa idosa do cliente.",
+  "depende_de": "Entra em vigor noventa dias depois de publicada; o uso de dados pessoais deve seguir a Lei Geral de Proteção de Dados.",
+  "gerado_em": "2026-12-22T04:09:31Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

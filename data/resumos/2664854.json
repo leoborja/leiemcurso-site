@@ -1,0 +1,50 @@
+{
+ "id": 2664854,
+ "titulo": "Define quanto a pena-base aumenta para cada circunstância desfavorável ao réu, inclusive em crimes de drogas",
+ "tldr": [
+  "O juiz passará a aumentar a pena inicial em 1/7 da diferença entre pena mínima e máxima por circunstância desfavorável, ou 1/9 nos crimes de drogas, podendo usar outra fração com justificativa.",
+  "Réus em processos criminais e juízes que calculam penas, com regra própria para crimes de drogas.",
+  "Apresentado em 14/12/2026 na Câmara, aguarda despacho da Mesa Diretora para seguir às comissões."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T05:10:09Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664854",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3215404",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Decreto-Lei nº 2.848, de 1940",
+  "Lei nº 11.343, de 2006"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "56ebe27c20e918b8",
+ "hash_tramitacao": "621fbe345c63a519",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Ao condenar, o juiz calcula a pena em etapas. Na primeira, fixa a pena-base dentro dos limites mínimo e máximo do crime, considerando fatores como culpa, antecedentes, motivos e consequências do crime.",
+  "na_pratica": [
+   "Juízes passam a somar à pena-base 1/7 da diferença entre as penas mínima e máxima do crime para cada circunstância desfavorável ao réu.",
+   "O juiz pode usar fração maior ou menor se justificar com dados do caso, mas fica proibido calcular o aumento sobre a pena mínima.",
+   "Nos crimes de drogas, natureza e quantidade da droga contam separadamente, e cada fator desfavorável soma 1/9 da diferença entre as penas.",
+   "Pequena quantidade de droga não impede aumentar a pena quando a substância tiver alto potencial de dano."
+  ],
+  "hoje": "O juiz fixa a pena dentro dos limites considerando culpa, antecedentes, conduta, personalidade, motivos, circunstâncias, consequências e comportamento da vítima, mas a lei não diz quanto cada fator aumenta.",
+  "segundo_o_autor": "Segundo a justificação, a lei não fixa o aumento por circunstância, e o Superior Tribunal de Justiça adotou o cálculo mais favorável ao réu, o que impede chegar à pena máxima. O autor afirma que a fração de 1/7 sobre o intervalo permite percorrer toda a escala de pena. Ele cita que, no homicídio simples, o critério atual leva a pena-base máxima a 13 anos, contra 20 anos pela proposta.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T05:10:09Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

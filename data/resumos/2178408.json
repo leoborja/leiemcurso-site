@@ -1,0 +1,47 @@
+{
+ "id": 2178408,
+ "titulo": "Permite cooperativas de seguros e regula a proteção veicular por associações sob fiscalização da Susep",
+ "tldr": [
+  "Cooperativas podem operar seguros e a proteção patrimonial mutualista, como a proteção veicular por associações, passa a ser regulada e fiscalizada pela Susep, com regras para regularizar quem já atua.",
+  "Associações de proteção veicular e seus associados, cooperativas de seguros, seguradoras e a Susep.",
+  "Virou a Lei Complementar 213 em 15/01/2025, com veto parcial. O Congresso comunicou a análise do veto à Câmara em 30/06/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-14T23:46:52Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2178408",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1392850",
+ "inteiro_teor": "cortado",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/leis/lcp/Lcp213.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "94c42a25b0e09caa",
+ "hash_tramitacao": "7cc6d3154e566416",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Susep, Superintendência de Seguros Privados, fiscaliza seguradoras. Na proteção patrimonial mutualista, membros de uma associação dividem entre si os prejuízos de riscos como roubo ou batida de veículos.",
+  "na_pratica": [
+   "Seguros só podem ser oferecidos por sociedades anônimas ou cooperativas autorizadas pela Susep.",
+   "A proteção mutualista passa a ser administrada só por empresa autorizada, com patrimônio de cada grupo separado do dela.",
+   "Associações que já oferecem proteção veicular sem autorização ganham regras para se regularizar.",
+   "A Susep pode firmar termo de compromisso com investigados e suspender o processo de punição."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, associações e cooperativas vendiam proteção veicular como se fossem seguradoras, sem autorização e sem pagar tributos do setor. O autor afirma que mesmo multadas elas fechavam e reabriam com outro nome. Ele defende regras mais firmes de fiscalização. O projeto original mudava apenas regras sobre quem pode operar seguros e as atribuições da Susep.",
+  "depende_de": "As regras das cooperativas e da proteção mutualista dependem do Conselho Nacional de Seguros Privados; parte vale 1 ano e outra 4 anos após a publicação.",
+  "gerado_em": "2026-12-14T23:46:52Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

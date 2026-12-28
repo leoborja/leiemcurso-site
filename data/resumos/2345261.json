@@ -1,0 +1,45 @@
+{
+ "id": 2345261,
+ "titulo": "Define regras para o uso de reconhecimento facial automatizado pelas polícias",
+ "tldr": [
+  "As polícias podem usar reconhecimento facial em investigações e na busca de desaparecidos, mas toda identificação deve ser confirmada por um agente, e locais com captura de imagens para reconhecimento facial precisam ter placas.",
+  "Forças de segurança pública, institutos de identificação e pessoas filmadas em locais com reconhecimento facial.",
+  "Aprovado na Comissão de Segurança Pública em 01/08/2023; aguarda novo relator na Comissão de Constituição e Justiça desde 12/09/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T01:10:08Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2345261",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2228103",
+ "inteiro_teor": "cortado",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "4960cfb2f30fbc2a",
+ "hash_tramitacao": "353de772ebb4e601",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Reconhecimento facial é a identificação automática de uma pessoa por programa de computador que compara a imagem do rosto com imagens guardadas em bancos de dados.",
+  "na_pratica": [
+   "As polícias podem usar equipamentos públicos próprios ou imagens de terceiros para reconhecimento facial, conforme regulamentação.",
+   "Locais com captura de imagens para reconhecimento facial devem ter placas informativas visíveis.",
+   "A polícia não pode restringir a liberdade de alguém com base no sistema sem confirmação de revisor ou perito papiloscopista especialista em identificação facial.",
+   "Os dados podem ser compartilhados com órgãos de segurança de outros entes da Federação, especialmente do Sistema Único de Segurança Pública."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a tecnologia precisa de regras para ser bem usada e preservar direitos. O autor afirma que o sistema só seleciona rostos parecidos e que é preciso um examinador humano para confirmar a identidade. Ele cita que a lista gerada costuma ter de 20 a 50 pessoas.",
+  "depende_de": "Entra em vigor na publicação; o uso de imagens de terceiros depende de regulamentação.",
+  "gerado_em": "2026-12-23T01:10:08Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

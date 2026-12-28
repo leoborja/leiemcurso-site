@@ -1,0 +1,47 @@
+{
+ "id": 2523657,
+ "titulo": "Muda o cálculo da renda familiar para concessão do BPC a mais de um idoso ou pessoa com deficiência",
+ "tldr": [
+  "Ao avaliar o BPC de outro membro da família, desconta-se um salário mínimo de cada benefício ou aposentadoria recebida por idoso acima de 65 anos ou pessoa com deficiência, em vez de excluir só benefícios de até esse valor.",
+  "Famílias de baixa renda com mais de uma pessoa idosa ou com deficiência que pedem o BPC, e o INSS.",
+  "Tramita junto com o PL 4318/2023; o conjunto teve relator designado na Comissão de Defesa dos Direitos das Pessoas com Deficiência em 27/10/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T14:39:18Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2523657",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2931839",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.742, de 1993"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "24b28acf99ff6326",
+ "hash_tramitacao": "da6c9fd5c4faa976",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O BPC é um benefício assistencial federal de um salário mínimo por mês para idosos de 65 anos ou mais e pessoas com deficiência que não conseguem se manter nem ser mantidos pela família.",
+  "na_pratica": [
+   "Ao calcular a renda da família para um novo pedido de BPC, desconta-se 1 salário mínimo de cada benefício recebido por idoso acima de 65 anos ou pessoa com deficiência.",
+   "Uma aposentadoria acima de um salário mínimo passa a contar na renda só pelo valor que ultrapassa esse desconto."
+  ],
+  "hoje": "Tem direito ao BPC quem vive em família com renda por pessoa de até 1/4 do salário mínimo; a lei já exclui alguns benefícios dessa conta, sem que a fonte mostre quais.",
+  "segundo_o_autor": "Segundo a justificação, a regra atual exclui da conta só benefícios de até um salário mínimo, o que cria distorções. O autor compara uma família de dois idosos que consegue o segundo BPC com outra de três pessoas, mais pobre por pessoa, que não consegue porque a aposentadoria é de 1,2 salário mínimo. Segundo ele, descontar um salário mínimo de cada benefício cria um corte contínuo e corrige isso.",
+  "depende_de": "O texto entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-22T14:39:18Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

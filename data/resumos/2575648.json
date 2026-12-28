@@ -1,0 +1,49 @@
+{
+ "id": 2575648,
+ "titulo": "Cria prontuário digital único e sistema de troca de dados entre planos de saúde",
+ "tldr": [
+  "O cliente de plano de saúde passa a ter um prontuário digital ligado ao CPF e pode trocar de operadora sem nova carência após 12 meses, levando automaticamente seu histórico.",
+  "Clientes de planos de saúde, operadoras e a Agência Nacional de Saúde Suplementar.",
+  "Aguarda parecer da relatoria na Comissão de Ciência, Tecnologia e Inovação da Câmara. O prazo para emendas terminou em 25/02/2026 sem nenhuma apresentada."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T06:59:36Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2575648",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3028710",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.656"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "60f34c96830dac54",
+ "hash_tramitacao": "6a5844569eb1cc67",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A saúde suplementar é o setor dos planos de saúde privados, regulado pela Agência Nacional de Saúde Suplementar (ANS). Os clientes pagam as operadoras, que cobrem consultas, exames e internações conforme o contrato.",
+  "na_pratica": [
+   "Cada cliente passa a ter um prontuário digital com exames, consultas e negativas, acessível só a ele, com acessos e mudanças registrados por blockchain.",
+   "A ANS passa a gerir um sistema nacional que integra em tempo real dados de operadoras, prestadores e clientes.",
+   "Operadoras têm 24 meses para integrar seus sistemas, sob as penalidades da lei dos planos de saúde.",
+   "Quem tem 12 meses no plano e está em dia pode migrar a qualquer momento para plano compatível de outra operadora sem nova carência."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o setor sofre com falta de troca de dados entre operadoras, exames repetidos, negativas indevidas e muitos processos. O autor afirma que o prontuário único e o sistema da ANS dão ao cliente controle do seu histórico e ampliam a fiscalização. Ele cita estimativas do Banco Mundial e da OMS de que até 20% dos gastos em saúde podem ser economizados com sistemas digitais integrados.",
+  "depende_de": "Entra em vigor 360 dias após publicada; o Poder Executivo deve regulamentar em até 180 dias os padrões técnicos e de segurança.",
+  "gerado_em": "2026-12-22T06:59:36Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

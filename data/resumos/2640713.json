@@ -1,0 +1,49 @@
+{
+ "id": 2640713,
+ "titulo": "Obriga órgãos públicos a avaliar software livre antes de comprar programas de computador",
+ "tldr": [
+  "Órgãos públicos devem estudar o uso de software livre antes de contratar tecnologia e justificar a escolha de programa fechado. Programas feitos para o poder público e pagos integralmente com dinheiro público terão licença livre, com exceções.",
+  "Órgãos e entidades da administração pública direta, autarquias e fundações da União, estados, Distrito Federal e municípios, e fornecedores de software.",
+  "Aguarda designação de relator na Comissão de Ciência, Tecnologia e Inovação da Câmara, onde chegou em 09/11/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T02:56:02Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2640713",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3164467",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 14.133, de 2021"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "b04645a0657fd98e",
+ "hash_tramitacao": "3621b6a64116fc41",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Software livre ou de código aberto é o programa cujo código pode ser consultado, copiado e modificado. A Lei de Licitações (Lei 14.133, de 2021) define como os órgãos públicos compram bens e serviços, inclusive programas de computador.",
+  "na_pratica": [
+   "Órgãos públicos devem avaliar o uso de software livre no estudo técnico feito antes de contratar tecnologia.",
+   "Quem escolher programa fechado deve justificar com custo total, despesas de migração e risco de ficar preso a um fornecedor.",
+   "Programas feitos para o poder público e pagos integralmente com dinheiro público devem ter licença livre, salvo casos de sigilo, segurança, dados pessoais ou segredo comercial.",
+   "O Poder Executivo federal pode criar um Repositório Público Nacional de códigos; a adesão de estados e municípios é voluntária."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a compra em massa de licenças fechadas gera gastos recorrentes, dependência de fornecedores e dificulta auditar sistemas públicos. O autor afirma que avaliar o código aberto e usar o custo total como critério permite reaproveitar soluções pagas com dinheiro público. Ele diz que o texto preserva a autonomia de estados e municípios e protege dados sigilosos e segredos industriais.",
+  "depende_de": "Entra em vigor 180 dias após a publicação; o repositório depende de regulamentação do Poder Executivo federal.",
+  "gerado_em": "2026-12-23T02:56:02Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

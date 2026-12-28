@@ -1,0 +1,45 @@
+{
+ "id": 2428366,
+ "titulo": "Proíbe manter consumidor em cadastros internos de restrição de crédito depois de quitar a dívida",
+ "tldr": [
+  "Empresas e bancos ficam proibidos de manter em listas internas o consumidor que já pagou a dívida, mesmo com desconto, para negar crédito. Quem gere cadastros de devedores paga multa por manter nome de quem já quitou.",
+  "Consumidores que quitaram dívidas, bancos, lojas e demais fornecedores, e empresas que gerem cadastros de devedores.",
+  "Tramita junto com outro projeto mais antigo e está na Comissão de Constituição e Justiça e de Cidadania da Câmara desde 25/04/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:23:17Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2428366",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2410831",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "e718808f04f387f4",
+ "hash_tramitacao": "9948af50f656b4bd",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Cadastros restritivos são listas de devedores usadas para negar crédito. Podem ser externos, como SPC e Serasa, ou internos, mantidos pela própria empresa.",
+  "na_pratica": [
+   "Fornecedores ficam proibidos de manter o consumidor em lista interna que impeça crédito depois que ele quitar a dívida, mesmo com desconto.",
+   "No ato da quitação, o fornecedor deve declarar a exclusão do nome do consumidor de qualquer cadastro interno.",
+   "Gestores de cadastros ficam proibidos de manter quem quitou, de repassar seu histórico e de manter lista negra; a multa é de R$ 5.000,00 por ano de restrição indevida.",
+   "Avisado com prova da quitação, o gestor do cadastro tem até 5 dias úteis para corrigir o registro; manter o nome passa a ser cobrança vexatória."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, bancos oferecem descontos para quitar dívidas, tiram o nome do consumidor do SPC e da Serasa, mas mantêm uma restrição interna que impede novo crédito. A autora afirma que essa restrição pune o consumidor sem prazo e se espalha entre bancos do mesmo grupo. Ela defende que quem tem nome limpo e renda compatível deve receber o crédito oferecido e cita o programa Desenrola como caso a fiscalizar.",
+  "depende_de": "Entra em vigor 180 dias após a publicação.",
+  "gerado_em": "2026-12-22T15:23:17Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

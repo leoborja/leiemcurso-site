@@ -1,0 +1,51 @@
+{
+ "id": 2552509,
+ "titulo": "Exige biometria facial para ativar chip pré-pago e bloqueio de aplicativos ligados a números desativados",
+ "tldr": [
+  "Para ativar um chip pré-pago, a operadora teria de confirmar a identidade do cliente por biometria facial ou meio tão seguro quanto ela. Aplicativos que usam o número de celular teriam de suspender contas ligadas a números desativados.",
+  "Operadoras de celular, clientes de linhas pré-pagas, aplicativos que usam o número de telefone para identificar o usuário e o Poder Público.",
+  "Arquivado. Tramitava junto com outro projeto e foi considerado prejudicado em 28/10/2025, quando o Plenário da Câmara aprovou um texto substituto a esse outro projeto."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T16:19:07Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2552509",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2985105",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.472, de 1997",
+  "Lei nº 10.703, de 2003",
+  "Lei nº 12.965, de 2014"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "264b0e5f3c808aec",
+ "hash_tramitacao": "52bd31543126bbfb",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "As operadoras de linhas pré-pagas, aquelas com recarga de crédito, são obrigadas por lei a manter um cadastro dos clientes.",
+  "na_pratica": [
+   "As operadoras teriam de conferir os documentos e o endereço de quem ativa uma linha pré-paga.",
+   "As operadoras teriam de informar ao Poder Público quais números estão em uso e quais foram desativados.",
+   "O Poder Público manteria uma lista atualizada desses números.",
+   "Aplicativos que usam o número para identificar o usuário teriam de consultar essa lista e suspender o acesso ligado a números desativados."
+  ],
+  "hoje": "As operadoras de pré-pago devem manter cadastro com nome, endereço e número de documento ou CPF do cliente. A lei não exige conferência por biometria.",
+  "segundo_o_autor": "Segundo a justificação, cadastros de linhas com identidade falsa são o começo de muitos golpes. O autor cita que cerca de seis milhões de linhas são desativadas por mês e que as contas em aplicativos ligadas a elas muitas vezes continuam ativas. Segundo ele, isso deixa estranhos acessarem conversas e códigos bancários. A biometria e a suspensão dessas contas resolveriam isso.",
+  "depende_de": "Entraria em vigor 180 dias depois de publicada. Os detalhes da verificação e da lista de números dependeriam de regulamentação.",
+  "gerado_em": "2026-12-22T16:19:07Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

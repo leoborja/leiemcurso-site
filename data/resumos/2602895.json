@@ -1,0 +1,48 @@
+{
+ "id": 2602895,
+ "titulo": "Obriga contratos de planos e assinaturas a permitir cancelamento por e-mail",
+ "tldr": [
+  "Contratos de assinatura ou plano feitos em modelo padrão passam a ter de prever que o consumidor pode pedir o cancelamento por e-mail, e a empresa deve registrar o pedido na hora.",
+  "Consumidores e empresas que vendem serviços por assinatura ou plano com contrato padrão.",
+  "Tramita junto com o PL 1517/2025 na Comissão de Defesa do Consumidor da Câmara, onde chegou em 19/03/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T06:05:36Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2602895",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3082949",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.078, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "497e472db9b2afad",
+ "hash_tramitacao": "d73fe11671b6eead",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Contrato de adesão é aquele com cláusulas definidas pela empresa, que o consumidor só aceita sem poder negociar, como assinaturas de streaming, academias ou telefonia.",
+  "na_pratica": [
+   "Empresas de planos e assinaturas passam a ter de incluir no contrato cláusula que aceite o pedido de cancelamento enviado por e-mail.",
+   "A empresa deve registrar imediatamente o pedido recebido por e-mail.",
+   "A empresa deve adotar meios para confirmar a identidade de quem pede o cancelamento."
+  ],
+  "hoje": "O Código de Defesa do Consumidor define o contrato de adesão e exige letra legível e destaque para cláusulas que limitam direitos, sem tratar do canal de cancelamento.",
+  "segundo_o_autor": "Segundo a justificação, consumidores enfrentam atendimento automático, transferências entre setores e exigência de cancelar só por telefone. O texto torna obrigatório aceitar o pedido por e-mail. O autor afirma que isso cria um registro formal do pedido, com segurança para consumidor e empresa.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-22T06:05:36Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

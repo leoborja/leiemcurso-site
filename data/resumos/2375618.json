@@ -1,0 +1,49 @@
+{
+ "id": 2375618,
+ "titulo": "Muda quando a venda de bens por quem deve impostos passa a ser considerada fraude",
+ "tldr": [
+  "A venda de bens por devedor de impostos só seria presumida fraude quando a dívida já estiver sendo cobrada na Justiça, e o comprador de boa-fé com certidão negativa ficaria protegido.",
+  "Devedores de tributos, compradores de bens como imóveis e os fiscos da União, estados e municípios.",
+  "Aguarda designação de relator na Comissão de Finanças e Tributação da Câmara desde 27/09/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:44:31Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2375618",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2305804",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 5.172, de 1966"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "37255429d14ffc4d",
+ "hash_tramitacao": "2e70f52095bfd941",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Quando alguém deixa de pagar um tributo, o governo pode registrar o débito na dívida ativa, uma lista oficial de devedores, e depois cobrá-lo, inclusive na Justiça, com penhora de bens.",
+  "na_pratica": [
+   "A venda de bens por quem deve tributos passa a ser presumida fraude só se a dívida inscrita já estiver em fase de cobrança judicial.",
+   "Quem compra o bem pagando por ele e de boa-fé fica protegido se tiver obtido a certidão negativa de débitos do vendedor.",
+   "A presunção de fraude deixa de valer 5 anos depois da venda do bem.",
+   "Não há fraude se o devedor tiver guardado bens ou rendas suficientes para pagar toda a dívida em cobrança."
+  ],
+  "hoje": "A lei presume fraudulenta a venda de bens por devedor desde que a dívida esteja inscrita na dívida ativa, salvo se ele reservou bens suficientes para pagá-la.",
+  "segundo_o_autor": "Segundo a justificação, desde 2005 a fraude é presumida a partir da simples inscrição na dívida ativa, e o Superior Tribunal de Justiça considera irrelevante a boa-fé do comprador. O autor descreve o caso de quem compra um imóvel após pesquisar e anos depois o perde por dívida de um antigo dono. Ele propõe voltar a presumir fraude só na fase de cobrança e lembra que o fisco tem outros meios de cobrar, como cadastros de inadimplentes.",
+  "depende_de": "Entra em vigor um ano após a publicação.",
+  "gerado_em": "2026-12-22T15:44:31Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

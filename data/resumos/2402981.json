@@ -1,0 +1,45 @@
+{
+ "id": 2402981,
+ "titulo": "Permite impor tornozeleira eletrônica ao agressor junto com medida protetiva da Lei Maria da Penha",
+ "tldr": [
+  "O juiz pode somar à medida protetiva o monitoramento eletrônico do agressor, e a vítima recebe um aparelho que avisa se ele se aproxima.",
+  "Agressores em casos de violência doméstica e familiar, mulheres vítimas e juízes.",
+  "Virou a Lei 15.125, sancionada em 24/04/2025. A Câmara aprovou o texto em Plenário em 06/12/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T00:30:31Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2402981",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2357744",
+ "inteiro_teor": "completo",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/L15125.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "00bbc9111dfd0b86",
+ "hash_tramitacao": "12cc84efeaf0206d",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Medidas protetivas de urgência são ordens do juiz para proteger a mulher vítima de violência doméstica, como afastar o agressor de casa ou proibi-lo de se aproximar dela.",
+  "na_pratica": [
+   "O juiz pode determinar, junto com a medida protetiva, que o agressor seja monitorado por equipamento eletrônico.",
+   "A vítima recebe um dispositivo de segurança que emite alerta quando o agressor monitorado se aproxima."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o objetivo é impedir que o agressor persiga a vítima de violência doméstica. O autor cita pesquisa do Conselho Nacional de Justiça segundo a qual juízes, equipes e vítimas apontam a medida protetiva como ponto central da Lei Maria da Penha, mas com aplicação desigual. A ementa original falava em aprimorar a aplicação da medida protetiva.",
+  "depende_de": "A lei entrou em vigor na data de publicação; o texto não indica a fonte dos recursos para os equipamentos.",
+  "gerado_em": "2026-12-15T00:30:31Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "id": 2567313,
+ "titulo": "Cria sistema nacional de rastreamento digital de bebidas para evitar adulterações",
+ "tldr": [
+  "Cada bebida teria selo fiscal com código único, a produção seria medida por sensores nas fábricas e o consumidor ganharia aplicativo gratuito para checar se a bebida é autêntica.",
+  "Fabricantes de bebidas, bares, mercados e distribuidoras, consumidores maiores de 18 anos, Ministério da Agricultura, Receita Federal, Anvisa e vigilâncias sanitárias.",
+  "Arquivada em 28/10/2025. Tramitava junto ao PL 2.307/2007 e ficou prejudicada quando o Plenário da Câmara aprovou um texto substituto desse projeto."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T16:15:05Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2567313",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3012841",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "cf02f514225bf286",
+ "hash_tramitacao": "a7d9dead2e35cbbb",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O sistema seria operado em conjunto pelo Ministério da Agricultura, que autoriza e fiscaliza a produção de bebidas, pela Receita Federal e pela Anvisa, agência federal de vigilância sanitária.",
+  "na_pratica": [
+   "Fábricas de bebidas teriam sensores e contadores invioláveis nas linhas de envase, com dados enviados em tempo real à Receita Federal ou a outro órgão definido em regulamento.",
+   "A Receita Federal deveria criar selo ou etiqueta com código único para rastrear cada bebida até o consumo.",
+   "A Anvisa coordenaria o recolhimento nacional de lotes adulterados e emitiria alertas ao público e aos serviços de saúde.",
+   "Os órgãos que não se adequassem em 180 dias ficariam sujeitos à fiscalização do Ministério Público Federal, e seus gestores poderiam ser responsabilizados."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, casos de intoxicação por metanol causaram perda de visão, internações e mortes. A autora afirma que o sistema dá a cada garrafa uma história verificável e permite localizar e retirar lotes suspeitos com rapidez. Ela argumenta que o aplicativo reduz a diferença de informação entre quem vende e quem compra. Segundo ela, a proposta transforma respostas de crise em política permanente.",
+  "depende_de": "O Poder Executivo deveria regulamentar a lei em 90 dias e os órgãos teriam 180 dias para se adequar; o texto não indica a fonte dos recursos.",
+  "gerado_em": "2026-12-22T16:15:05Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

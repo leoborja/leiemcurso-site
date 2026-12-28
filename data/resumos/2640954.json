@@ -1,0 +1,48 @@
+{
+ "id": 2640954,
+ "titulo": "Proíbe inserir comandos ocultos em documentos de processos para manipular inteligência artificial",
+ "tldr": [
+  "Esconder em petições, arquivos ou metadados instruções que tentem enganar sistemas de inteligência artificial usados pela Justiça passa a ser ato atentatório à dignidade da Justiça, punido pelo juiz.",
+  "Partes, advogados e todos que participam de processos judiciais.",
+  "Aguarda escolha de relator na Comissão de Constituição e Justiça e de Cidadania da Câmara desde 13/11/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:39:08Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2640954",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3164721",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.105, de 2015"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "655da355fca86f6b",
+ "hash_tramitacao": "339191f5b75d977b",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Código de Processo Civil lista deveres de quem participa de um processo. Descumprir alguns deles é \"ato atentatório à dignidade da Justiça\", punido pelo juiz.",
+  "na_pratica": [
+   "Partes e advogados passam a ter o dever de não colocar em documentos do processo comandos ou \"engenharia de prompt\" para manipular inteligência artificial da Justiça.",
+   "Quem violar esse dever comete ato atentatório à dignidade da Justiça e fica sujeito às punições do Código.",
+   "A punição processual não impede responsabilização civil, penal, administrativa ou disciplinar."
+  ],
+  "hoje": "Hoje, descumprir decisões judiciais ou alterar ilegalmente o bem em disputa já é ato atentatório, com multa de até vinte por cento do valor da causa. Advogados respondem no seu órgão de classe.",
+  "segundo_o_autor": "Segundo a justificação, o uso de inteligência artificial nos tribunais abriu espaço para técnicas como \"prompt injection\", que induzem respostas ou escondem conteúdo. O autor afirma que isso fere a lealdade e a boa-fé no processo e pede previsão expressa na lei. Ele diz que o texto atinge só condutas intencionais e não restringe o uso legítimo de ferramentas.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-23T00:39:08Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

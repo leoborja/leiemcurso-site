@@ -1,0 +1,49 @@
+{
+ "id": 2572619,
+ "titulo": "Proíbe clínicas e médicos da rede do plano de saúde de cobrar à parte por serviço já coberto",
+ "tldr": [
+  "Quem atende pelo plano não pode cobrar do paciente por consulta, exame ou procedimento coberto. Se cobrar, o plano devolve o valor na hora e desconta do prestador.",
+  "Usuários de planos de saúde, operadoras de planos e clínicas, hospitais e profissionais credenciados.",
+  "Aguarda parecer na Comissão de Saúde da Câmara. O prazo para emendas terminou em 09/12/2025 sem nenhuma apresentada."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T14:29:59Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2572619",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3023209",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.656, de 1998"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "2838c35cf4b3a096",
+ "hash_tramitacao": "30fe5b3e96fbbf29",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Planos de saúde são vendidos por operadoras privadas e fiscalizados pela ANS, a agência federal do setor. O usuário é atendido por clínicas e profissionais credenciados, e a ANS mantém uma lista de procedimentos que os planos devem cobrir.",
+  "na_pratica": [
+   "Clínicas e profissionais credenciados ficam proibidos de cobrar do paciente por procedimento coberto pela lei, pela lista da ANS ou pelo contrato.",
+   "A operadora que souber da cobrança deve garantir o atendimento sem custo, devolver na hora o que foi pago e descontar o valor do prestador.",
+   "Contratos com prestadores devem prever multa, devolução em dobro ao paciente e descredenciamento em caso de repetição.",
+   "Em cirurgia com médico fora da rede, o plano não paga os honorários dele, exceto quando lei, contrato ou regra da ANS obrigam a cobrir fora da rede ou reembolsar."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, pacientes em todo o país pagam valores altos em clínicas conveniadas, sobretudo por avaliações neuropsicológicas, mesmo com cobertura obrigatória. O autor afirma que regras claras de devolução imediata e desconto do prestador fecham essas brechas. Ele diz que isso evita interrupção de tratamentos e atraso em diagnósticos, em especial na saúde mental.",
+  "depende_de": "Entra em vigor cento e vinte dias após a publicação; as punições à operadora seguem as regras da ANS.",
+  "gerado_em": "2026-12-22T14:29:59Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

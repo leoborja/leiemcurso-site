@@ -1,0 +1,51 @@
+{
+ "id": 2641577,
+ "titulo": "Obriga lojas a mostrar preços sem impostos e passa ao trabalhador o recolhimento de tributos do salário",
+ "tldr": [
+  "Lojas passam a exibir o preço sem impostos, somados só no caixa. O empregador paga o salário bruto sem reter IR e repassa as contribuições ao INSS e o FGTS, que o trabalhador recolhe até o dia 20 do mês seguinte.",
+  "Consumidores, estabelecimentos comerciais, empregadores e trabalhadores com carteira assinada ou avulsos.",
+  "Aguarda parecer na Comissão de Defesa do Consumidor da Câmara; o prazo de emendas terminou em 04/12/2026 sem emendas."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:23:03Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2641577",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3165991",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 12.741, de 2012",
+  "Lei nº 8.078, de 1990",
+  "Lei nº 10.962, de 2004"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "ce49d4482503a55b",
+ "hash_tramitacao": "f08a6c3614ee4b93",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O texto trata de dois temas: como os preços são mostrados ao consumidor e quem recolhe os tributos ligados ao salário, como a contribuição ao INSS, o FGTS (poupança do trabalhador) e o Imposto de Renda.",
+  "na_pratica": [
+   "Lojas, inclusive na internet, devem mostrar nas etiquetas o preço sem impostos; quem descumprir responde pelas penas do Código de Defesa do Consumidor.",
+   "Empresas deixam de descontar o INSS do salário, pagam o valor bruto e repassam ao trabalhador as contribuições que hoje elas mesmas pagam.",
+   "Trabalhadores passam a depositar o FGTS de 8% e pagar INSS e Imposto de Renda até o dia 20 do mês seguinte, arcando com multas por atraso.",
+   "Na demissão sem justa causa, a indenização calculada sobre os depósitos do FGTS é paga direto ao trabalhador, sem ir para a conta do fundo."
+  ],
+  "hoje": "A lei atual manda informar o valor aproximado dos impostos de cada venda, que pode ser calculado por instituição de pesquisa econômica. O preço à vista deve ser exibido em etiquetas ou na embalagem.",
+  "segundo_o_autor": "Segundo a justificação, os impostos ficam escondidos no preço e o aviso na nota fiscal só aparece depois da compra. O autor afirma que mostrar o preço sem tributo e passar o recolhimento ao trabalhador deixa a carga tributária visível. Ele diz que a medida não elimina tributos nem direitos trabalhistas e cita a regra da Constituição que pede esclarecer o consumidor sobre impostos.",
+  "depende_de": "Entra em vigor 90 dias após a publicação.",
+  "gerado_em": "2026-12-23T00:23:03Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

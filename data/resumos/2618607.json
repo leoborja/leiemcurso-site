@@ -1,0 +1,49 @@
+{
+ "id": 2618607,
+ "titulo": "Proíbe cobrar esgoto pelo volume de água gasto e limita a tarifa conforme o serviço prestado",
+ "tldr": [
+  "A conta de esgoto passa a depender do serviço de fato prestado e não pode ser calculada só pelo consumo de água. Sem rede ou ligação, a cobrança é zero; com serviço completo, vai até 50% da tarifa de água.",
+  "Consumidores de água e esgoto, empresas e órgãos que prestam o serviço de saneamento e agências reguladoras.",
+  "Aguarda parecer na Comissão de Desenvolvimento Urbano da Câmara. Em 28/10/2026 recebeu outro projeto para tramitar junto (o PL 3504/2026)."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:56:56Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2618607",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3118496",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 11.445, de 2007"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "13438a2d06087f03",
+ "hash_tramitacao": "fec50e68b3074ff8",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Lei do Saneamento Básico define o esgotamento sanitário como a coleta, o transporte, o tratamento e o destino final dos esgotos, desde a ligação do imóvel até a devolução ao meio ambiente.",
+  "na_pratica": [
+   "Prestadoras passam a ter de medir o esgoto ou usar uma estimativa técnica pública validada pela agência reguladora.",
+   "O teto da tarifa de esgoto é 20% da de água só com coleta, 40% com coleta e transporte sem tratamento completo e 50% com o serviço completo.",
+   "Quem cobrar indevidamente devolve o valor em dobro, paga multa e fica ao menos 12 meses sem reajuste, mesmo sem prova de culpa.",
+   "As contas devem mostrar os serviços prestados, as etapas do esgoto feitas e como a tarifa foi calculada."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, em vários lugares a tarifa de esgoto é cobrada supondo que todo volume de água vira esgoto, mesmo sem coleta ou tratamento completos. O autor afirma que limitar a cobrança às etapas prestadas e exigir medição corrige isso. Ele cita disputas na Justiça, inclusive no Superior Tribunal de Justiça, como sinal da falta de regra clara.",
+  "depende_de": "Contratos de concessão e outros instrumentos de saneamento têm até 24 meses para se adaptar; a lei vale a partir da publicação.",
+  "gerado_em": "2026-12-22T04:56:56Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

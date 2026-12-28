@@ -1,0 +1,50 @@
+{
+ "id": 2628648,
+ "titulo": "Define regras para pessoas importarem remédios sem registro no Brasil para uso próprio",
+ "tldr": [
+  "Cria três regimes de importação conforme o risco do remédio, com limites de até 90 dias de tratamento em alguns casos e exige receita e documentos de origem. A venda do produto fica proibida.",
+  "Pacientes que importam remédios sem registro na Anvisa e a própria Anvisa.",
+  "Tramita junto com outro projeto (apensado) na Comissão de Saúde da Câmara; outro projeto foi juntado a ele em 30/11/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:09:31Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2628648",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3138725",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 9.784",
+  "Lei nº 13.848"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "7658e1cdb5c144b8",
+ "hash_tramitacao": "3139774e0d73afb9",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Anvisa é a agência federal que registra e fiscaliza medicamentos. O texto trata de remédios registrados no país de origem, mas não no Brasil, trazidos só para tratamento pessoal.",
+  "na_pratica": [
+   "Remédios comuns podem ser importados com receita, documento, comprovante de compra e rastreio, até 90 dias de tratamento.",
+   "Remédios com retenção de receita seguem limite de 90 dias; antibióticos, de 30 dias, e os de uso só hospitalar ficam proibidos.",
+   "Remédios controlados dependem de autorização prévia da Anvisa; substâncias proibidas, falsificados e vencidos não podem entrar.",
+   "A Anvisa deve pedir documentos extras em até 5 dias úteis e, em regra, não pode repetir exigências já atendidas."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a Anvisa já admite por norma própria a importação para uso próprio, mas faltam regras em lei, o que gera insegurança para pacientes. O autor afirma que o texto separa a importação pessoal da comercial e cria regimes conforme o risco. Segundo ele, a proposta não equivale a registro nem enfraquece a fiscalização.",
+  "depende_de": "Entra em vigor na publicação; o Poder Executivo deve regulamentar em 90 dias.",
+  "gerado_em": "2026-12-22T04:09:31Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

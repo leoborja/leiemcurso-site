@@ -1,0 +1,45 @@
+{
+ "id": 2594557,
+ "titulo": "Obriga sistemas digitais de saúde públicos e privados a trocar dados dos pacientes entre si",
+ "tldr": [
+  "Sistemas de hospitais, clínicas, laboratórios e planos de saúde terão de se comunicar em padrão nacional, e o paciente ganha acesso gratuito e portabilidade dos seus dados de saúde.",
+  "Pacientes, SUS, planos de saúde, hospitais, clínicas, laboratórios e demais prestadores privados de saúde.",
+  "Tramita junto com o PL 3719/2025 na Comissão de Ciência, Tecnologia e Inovação da Câmara, com relator designado em 19/03/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T06:05:36Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2594557",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3063978",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "5b12655933298bee",
+ "hash_tramitacao": "26a6b8845c0badb3",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Interoperabilidade é a capacidade de sistemas diferentes trocarem dados. O texto usa a Rede Nacional de Dados em Saúde, do Ministério da Saúde, para reunir informações dos pacientes no país todo.",
+  "na_pratica": [
+   "Sistemas de saúde do SUS, dos planos e de prestadores privados devem seguir padrões de troca de dados definidos pelo Ministério da Saúde.",
+   "Sistemas já em uso têm 24 meses para se adaptar, contados da regulamentação.",
+   "Pacientes passam a ter acesso gratuito aos seus dados e podem levá-los de um prestador a outro; é proibido uso discriminatório ou comercial não autorizado.",
+   "Quem descumprir pode levar advertência, multa, suspensão de contratos com o SUS ou, em reincidência grave, cassação da autorização de funcionamento."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a falta de comunicação entre sistemas de saúde leva a exames repetidos e perda de informações dos pacientes. O autor afirma que a obrigação legal, com fiscalização, dá força à rede nacional de dados que hoje não é obrigatória. Ele cita Estônia, Dinamarca e Austrália como países que integraram os dados clínicos.",
+  "depende_de": "O Ministério da Saúde deve definir os padrões técnicos em 180 dias; as despesas saem do orçamento próprio, nos limites das leis orçamentárias.",
+  "gerado_em": "2026-12-22T06:05:36Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

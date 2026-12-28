@@ -1,0 +1,50 @@
+{
+ "id": 2363321,
+ "titulo": "Permite atualizar o valor de imóveis na declaração do imposto de renda pagando 2% sobre a diferença",
+ "tldr": [
+  "Pessoas físicas poderiam informar à Receita um valor atualizado para seus imóveis e pagar imposto de renda de 2% sobre a valorização. Esse imposto encerraria a cobrança sobre essa parte do ganho.",
+  "Pessoas físicas que moram no Brasil e declaram imóveis no imposto de renda, inclusive inventariantes de heranças.",
+  "Arquivada. Em 29/10/2025, o Plenário da Câmara aprovou outro projeto sobre o tema e este, que tramitava junto com outros, foi considerado prejudicado."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T16:15:47Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2363321",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2274878",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 7.713, de 1988",
+  "Lei nº 11.196, de 2005"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "6319c4ef1c64ab2e",
+ "hash_tramitacao": "c7fd58c972b8ee93",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Na declaração do imposto de renda, o imóvel aparece pelo valor de compra. Quando ele é vendido, a pessoa paga imposto sobre o ganho de capital, que é a diferença entre esse custo de compra e o preço de venda.",
+  "na_pratica": [
+   "Donos de imóveis comprados até o fim do ano anterior à lei podem avisar à Receita o novo valor do imóvel em até cinco meses após a publicação.",
+   "Quem optar paga imposto de renda de 2% sobre a diferença entre o valor novo e o custo de compra, e não há outro imposto sobre esse valor.",
+   "Imóveis já vendidos antes da opção ficam de fora; nos imóveis rurais, só o valor da terra nua pode ser atualizado.",
+   "A data da opção passa a contar como nova data de compra no cálculo dos descontos de imposto quando o imóvel for vendido."
+  ],
+  "hoje": "Na venda de imóvel, o imposto incide sobre o ganho em relação ao custo de compra. Há descontos que dependem do ano em que o imóvel foi comprado.",
+  "segundo_o_autor": "Segundo a justificação, calcular o ganho pelo preço antigo do imóvel faz cobrar imposto sobre o que é só perda de valor do dinheiro com o tempo. O autor afirma que isso também dificulta comprovar patrimônio para obter crédito. Ele diz esperar que a taxa de 2% leve muitas pessoas a atualizar seus imóveis e aumente a arrecadação.",
+  "depende_de": "Depende de a Receita Federal definir os procedimentos. O texto não diz quando entraria em vigor.",
+  "gerado_em": "2026-12-22T16:15:47Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

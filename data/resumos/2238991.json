@@ -1,0 +1,48 @@
+{
+ "id": 2238991,
+ "titulo": "Exige lei estadual para reajustar preços de cartórios e proíbe delegar o reajuste ao Judiciário",
+ "tldr": [
+  "O reajuste anual das taxas cobradas pelos cartórios terá de ser definido por lei dos estados e do Distrito Federal, sem que a tarefa possa ser passada ao Poder Judiciário.",
+  "Cartórios, usuários de serviços cartoriais, assembleias legislativas e Tribunais de Justiça.",
+  "Pronto para votação na Comissão de Constituição e Justiça e de Cidadania; foi retirado de pauta em 01/09/2026 pela ausência do relator."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:50:56Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2238991",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1865563",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 10.169, de 2000",
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "5e357a6c676bc067",
+ "hash_tramitacao": "ae5c4cfacf1ccd8a",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Emolumentos são os valores pagos pelos serviços de cartórios, como registros e autenticações. Os cartórios são privados, atuam por delegação do poder público, e cada estado fixa esses valores seguindo normas gerais federais.",
+  "na_pratica": [
+   "Estados e Distrito Federal passam a ter de aprovar lei para reajustar os valores cobrados pelos cartórios.",
+   "Fica proibido que a lei estadual transfira ao Poder Judiciário a decisão sobre o reajuste."
+  ],
+  "hoje": "A lei federal permite reajustar os emolumentos publicando as tabelas até o último dia do ano, sem dizer quem define o reajuste.",
+  "segundo_o_autor": "Segundo a justificação, muitas leis estaduais deixam o reajuste anual dos preços dos cartórios a cargo do Corregedor-Geral da Justiça. O autor considera isso impróprio, porque tira a tarefa do Legislativo e a passa ao Judiciário. O texto proíbe expressamente essa prática.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-23T00:50:56Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

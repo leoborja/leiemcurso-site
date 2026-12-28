@@ -1,0 +1,49 @@
+{
+ "id": 2579774,
+ "titulo": "Obriga empresas de energia e água a indenizar consumidor por falta de serviço acima de 4 horas",
+ "tldr": [
+  "Quando a luz ou a água faltarem por mais de 4 horas seguidas sem justificativa técnica comunicada, a empresa terá de dar crédito automático ao consumidor e pagar multa. Também haverá multa diária se um reparo pedido não for feito em 24 horas.",
+  "Empresas que fornecem energia elétrica e água por concessão ou permissão e os consumidores desses serviços.",
+  "Tramita junto com outro projeto, ao qual foi apensado, na Comissão de Administração e Serviço Público da Câmara. Último andamento em 08/07/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T06:11:52Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2579774",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3035810",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.078"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "624096a152238dcd",
+ "hash_tramitacao": "521be880bfa81faf",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Energia elétrica e água são serviços públicos prestados por empresas com contrato de concessão ou permissão. O Código de Defesa do Consumidor já obriga essas empresas a fornecer serviço contínuo. Pelo projeto, a ANEEL e a ANA fiscalizariam as novas regras.",
+  "na_pratica": [
+   "As empresas devem avisar o consumidor de cortes programados com pelo menos 48 horas de antecedência.",
+   "Se a falta passar de 4 horas sem justificativa, o consumidor recebe crédito proporcional ao tempo sem serviço e ao seu consumo médio mensal.",
+   "A empresa paga multa de até 5% do faturamento mensal da unidade afetada, destinada a um fundo de defesa do consumidor, e deve enviar relatório à agência em 72 horas.",
+   "As empresas devem manter um site público com o histórico de interrupções, os prazos de religação e as compensações pagas."
+  ],
+  "hoje": "O Código de Defesa do Consumidor obriga as empresas a fornecer serviços essenciais de forma contínua e a reparar os danos se não o fizerem, mas não prevê crédito automático nem multa por tempo de falta.",
+  "segundo_o_autor": "Segundo a justificação, cortes de luz e água sem aviso e demora para religar viraram rotina em várias regiões. O autor afirma que, embora a lei exija serviço contínuo, não há punição automática. Segundo ele, a multa ligada ao tempo sem serviço evita processos na Justiça e leva as empresas a investir em manutenção. Ele cita dado da ANA de que 17% das redes urbanas de abastecimento enfrentam interrupções superiores a 24 horas.",
+  "depende_de": "O Poder Executivo tem 90 dias para definir como as multas e os créditos serão calculados. A lei entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T06:11:52Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

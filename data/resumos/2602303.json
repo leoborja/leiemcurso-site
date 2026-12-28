@@ -1,0 +1,50 @@
+{
+ "id": 2602303,
+ "titulo": "Define que legendas políticas só respondem por dívidas de campanha que assumirem ou ajudarem a contratar",
+ "tldr": [
+  "A legenda deixa de responder automaticamente por contratos feitos por candidatos. Dívidas de campanha repassadas a diretórios estaduais ou municipais passam a exigir indicação da fonte do dinheiro para pagá-las.",
+  "Legendas políticas e seus diretórios nacionais, estaduais e municipais, candidatos e fornecedores de campanhas eleitorais.",
+  "Aguarda a escolha de relator na Comissão de Constituição e Justiça e de Cidadania da Câmara desde 18/03/2026. Tramita com prioridade e depois vai ao Plenário."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T14:11:47Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2602303",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3081344",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.504, de 1997",
+  "Lei nº 9.096, de 1995"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "2341c3be534aa044",
+ "hash_tramitacao": "bfa5be3da67ae763",
+ "tentativa": 4,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Em eleições, candidatos e legendas políticas contratam gastos de campanha. A lei eleitoral diz que essas despesas ficam sob responsabilidade das legendas ou dos candidatos.",
+  "na_pratica": [
+   "Legendas só respondem por dívida de campanha se a assumirem de forma expressa e formal, participarem diretamente da contratação ou houver previsão em instrumento jurídico válido.",
+   "Contrato feito só pelo candidato ou pela empresa da campanha não gera, sozinho, dívida para a legenda, salvo se ela autorizar.",
+   "Dívida não paga até a prestação de contas pode ser assumida por outro diretório, por decisão do diretório nacional, com aval do credor e cronograma de pagamento.",
+   "Se o diretório nacional repassar a dívida a um diretório local sem garantir o dinheiro indicado para pagá-la, ele mesmo passa a ter de pagar."
+  ],
+  "hoje": "A lei diz que as despesas de campanha ficam sob responsabilidade das legendas ou candidatos. Se a dívida é assumida por decisão do diretório nacional, o diretório da região responde junto com o candidato.",
+  "segundo_o_autor": "Segundo a justificação, tribunais vêm cobrando de diretórios estaduais e municipais dívidas feitas só por candidatos, sem ciência ou concordância da legenda. O autor afirma que o texto exige que a legenda assuma a dívida de forma expressa para ser cobrada. Ele diz que a mudança alinha a lei a uma resolução do Tribunal Superior Eleitoral que já exige indicar a fonte do dinheiro ao assumir dívidas de campanha.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T14:11:47Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

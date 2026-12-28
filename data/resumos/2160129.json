@@ -1,0 +1,49 @@
+{
+ "id": 2160129,
+ "titulo": "Obriga bancos a receber boleto de qualquer emissor e por qualquer canal, mesmo depois do vencimento",
+ "tldr": [
+  "Bancos do sistema de pagamentos passam a ter de aceitar o pagamento de boletos de qualquer instituição, em agências, caixas eletrônicos, celular e internet, também após a data de vencimento.",
+  "Instituições financeiras do sistema de pagamentos e quem paga boletos.",
+  "Veio do Senado e aguarda parecer na Comissão de Constituição e Justiça da Câmara, que designou de novo o mesmo relator em 05/04/2023. Depois vai ao Plenário."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:10:13Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2160129",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1617250",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 10.214, de 2001",
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "94b15eb45aa9f97e",
+ "hash_tramitacao": "b5ce31d754bf8c91",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O sistema de pagamentos brasileiro reúne as entidades e procedimentos que transferem dinheiro e liquidam pagamentos, com sistemas autorizados pelo Banco Central ou pela Comissão de Valores Mobiliários.",
+  "na_pratica": [
+   "Instituições financeiras do sistema de pagamentos devem receber boletos emitidos por qualquer outra instituição.",
+   "O pagamento deve ser aceito em todos os canais da rede bancária, como agências, terminais eletrônicos, celulares e internet.",
+   "A obrigação vale mesmo depois da data de vencimento do boleto."
+  ],
+  "hoje": "A lei atual define o que compõe o sistema de pagamentos e quais sistemas o integram, mas não traz regra sobre recebimento de boletos.",
+  "segundo_o_autor": "",
+  "depende_de": "Entra em vigor 180 dias depois de publicada.",
+  "gerado_em": "2026-12-23T00:10:13Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "id": 2641695,
+ "titulo": "Define regras para a polícia obter dados de localização de celulares e contas com autorização judicial",
+ "tldr": [
+  "Dados de localização guardados por operadoras e empresas de internet só poderão ser usados em investigações com ordem do juiz, em crimes punidos com reclusão. A pesquisa de todos os aparelhos numa área terá etapas e descarte de dados sem relação com o caso.",
+  "Polícia, Ministério Público, juízes, operadoras de telefonia, provedores de internet e usuários desses serviços.",
+  "Recebido em 04/11/2026 pela Comissão de Segurança Pública e Combate ao Crime Organizado da Câmara, aguardando escolha de relator."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:44:44Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2641695",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3166979",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Decreto-Lei nº 3.689, de 1941"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "3080de371e42a7e1",
+ "hash_tramitacao": "aef2f8b18edc3310",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Operadoras de telefonia e empresas de internet guardam registros que ligam um celular ou uma conta a um lugar e horário. O projeto inclui no Código de Processo Penal, lei que rege investigações e processos criminais, regras para o uso desses registros.",
+  "na_pratica": [
+   "A polícia ou o Ministério Público deve pedir ao juiz e mostrar indícios de crime punido com reclusão para obter os registros.",
+   "Na pesquisa reversa, que parte de uma área e um horário, a empresa entrega primeiro dados sem nome; só os aparelhos selecionados por critérios objetivos têm o titular identificado.",
+   "Os dados ficam em sigilo e só servem ao caso que motivou o pedido, salvo nova autorização do juiz; os que não interessam são descartados com registro no processo.",
+   "A autorização não dá acesso a mensagens, fotos, gravações ou documentos; quem usar os dados fora das regras responde penal, civil e administrativamente."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o uso de dados de localização em investigações é cada vez mais frequente, mas a lei não fixa requisitos nem limites. O texto cria parâmetros objetivos e uma salvaguarda extra para a pesquisa reversa, que pode atingir pessoas sem ligação com o crime. O autor afirma que a técnica já é aceita pelos tribunais e que a lei traz segurança jurídica.",
+  "depende_de": "Entra em vigor 90 dias depois de publicada.",
+  "gerado_em": "2026-12-23T00:44:44Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

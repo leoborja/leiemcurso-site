@@ -1,0 +1,47 @@
+{
+ "id": 2431834,
+ "titulo": "Proíbe empresas de usar algoritmos de preço que acompanhem o mercado em prejuízo do consumidor",
+ "tldr": [
+  "Inclui no Código de Defesa do Consumidor como prática abusiva o uso automatizado de práticas que acompanham o mercado e prejudicam o consumidor, e define colusão artificial.",
+  "Empresas que usam algoritmos ou inteligência artificial para definir preços e os consumidores.",
+  "Tramita junto com o PL 494/2021 na Comissão de Defesa do Consumidor da Câmara; em 19/06/2024 recebeu outro projeto apensado."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:23:17Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2431834",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2418447",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.078, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "a8733f3711885043",
+ "hash_tramitacao": "5d48c526a6dbfdc7",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Colusão é quando empresas concorrentes combinam preços. O projeto trata da versão feita por programas de computador que ajustam preços sozinhos, sem conversa direta entre as empresas.",
+  "na_pratica": [
+   "Fornecedores ficam proibidos de promover, permitir ou aplicar, de forma automatizada, práticas que acompanham mudanças do mercado em prejuízo do consumidor.",
+   "O texto define colusão artificial como o uso de algoritmos de IA por empresas para definir preços ou agir contra a concorrência sem se comunicar diretamente."
+  ],
+  "hoje": "O Código de Defesa do Consumidor já proíbe práticas abusivas como aumentar preço sem justa causa ou exigir vantagem excessiva, mas a lista não cita algoritmos de preço.",
+  "segundo_o_autor": "Segundo a justificação, empresas podem usar inteligência artificial para ajustar preços de forma coordenada, sem contato direto, o que eleva preços e reduz opções. O autor afirma que não há regra específica no Brasil sobre algoritmos de preço e que o projeto cria esse marco. Ele cita um caso de cartel de autoescolas e despachantes julgado pelo órgão federal de defesa da concorrência em 2016.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T15:23:17Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

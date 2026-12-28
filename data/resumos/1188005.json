@@ -1,0 +1,47 @@
+{
+ "id": 1188005,
+ "titulo": "Permite multar excesso de velocidade pelo cálculo da velocidade média em um trecho",
+ "tldr": [
+  "Além da fiscalização em ponto fixo, passa a ser possível multar motoristas por excesso de velocidade calculando a velocidade média entre o início e o fim de um trecho da via.",
+  "Motoristas e órgãos de trânsito responsáveis pela fiscalização de velocidade.",
+  "Tramita em conjunto com o PL 608/2015 na Câmara, com relatoria designada em 04/03/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T02:55:47Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=1188005",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1314414",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.503"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "4a060f9d988f19d3",
+ "hash_tramitacao": "2ca1e56687ee38f5",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "",
+  "na_pratica": [
+   "A infração de excesso de velocidade passa a poder ser comprovada também pelo cálculo da velocidade média, dividindo a distância percorrida pelo tempo gasto no trecho.",
+   "Quando a infração for apurada por velocidade média, o local da infração passa a ser considerado o ponto final do trecho controlado."
+  ],
+  "hoje": "Hoje a lei define a infração de excesso de velocidade pela velocidade medida por instrumento no local, sem prever o cálculo por trecho.",
+  "segundo_o_autor": "Segundo a justificação, o excesso de velocidade aumenta o risco e a gravidade de acidentes de trânsito, e reduções mesmo pequenas na velocidade média reduzem acidentes e mortes. O autor afirma que o cálculo da velocidade média amplia a fiscalização ao monitorar o trecho, não só um ponto, e cita a experiência italiana, na qual o sistema Safety Tutor teria reduzido 51% das fatalidades nos primeiros 12 meses de uso.",
+  "depende_de": "O texto entra em vigor na data de publicação e não indica outra condição para valer.",
+  "gerado_em": "2026-12-08T02:55:47Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

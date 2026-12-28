@@ -1,0 +1,50 @@
+{
+ "id": 2649050,
+ "titulo": "Aumenta para 12% o crédito de imposto sobre estoques de remédios na transição da reforma tributária",
+ "tldr": [
+  "Quem tiver remédios em estoque na troca de PIS e Cofins pela CBS passa a ter crédito de 12% do valor do estoque, igual ao imposto pago na fábrica, inclusive em revendas entre distribuidores.",
+  "Distribuidoras, farmácias e outras empresas que mantêm estoques de medicamentos com tributação concentrada na fábrica ou importação.",
+  "Apresentado em 27/10/2026, aguarda despacho do presidente da Câmara para ser enviado às comissões. Será votado pelo Plenário."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T01:46:17Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2649050",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3186494",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei Complementar nº 214, de 2025",
+  "Lei nº 10.147, de 2000"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "f1cbb8aa3d47e12c",
+ "hash_tramitacao": "ce18360bce9ddef2",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A reforma tributária troca PIS e Cofins pela CBS, novo tributo federal. Em vários remédios, PIS e Cofins são cobrados de uma vez só na fábrica ou importação, a 2,1% e 9,9%; quem revende já recebe o produto com esse imposto embutido.",
+  "na_pratica": [
+   "Empresas com esses remédios em estoque passam a calcular o crédito da CBS aplicando 12% sobre o valor do estoque.",
+   "Revendedores que compraram de outro distribuidor também passam a ter direito ao crédito.",
+   "O prazo de 5 anos para usar o crédito deixa de valer para esses estoques.",
+   "A regra vale desde o início da transição, só para refazer esses créditos."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a lei da reforma dá crédito sobre os estoques de 1º de janeiro de 2027 menor que o imposto já pago, o que pode desestimular estoques e afetar o abastecimento. O autor cita impacto estimado em cerca de R$ 2,4 bilhões. Ele afirma que o crédito de 12% e o fim das restrições a revendas entre distribuidores e do prazo de 5 anos fazem o imposto já pago ser recuperado.",
+  "depende_de": "Entra em vigor na publicação, com efeitos desde o início da transição prevista na lei da reforma tributária.",
+  "gerado_em": "2026-12-15T01:46:17Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

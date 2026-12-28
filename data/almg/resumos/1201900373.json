@@ -1,0 +1,44 @@
+{
+ "id": 1201900373,
+ "titulo": "Autoriza o Estado a assumir dívidas de municípios com o banco de desenvolvimento mineiro",
+ "tldr": [
+  "O Estado fica autorizado, sem obrigação, a assumir dívidas de municípios com o BDMG. O valor seria descontado do que o Estado deve aos municípios em impostos não repassados, se o município concordar.",
+  "Municípios mineiros com empréstimos no BDMG e o Estado de Minas Gerais.",
+  "Aguarda parecer de 1º turno na Comissão de Constituição e Justiça, com nova relatoria desde 28/05/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T05:05:01Z",
+ "revisado": false,
+ "url_fonte": "https://www.almg.gov.br/projetos-de-lei/PL/373/2019",
+ "url_inteiro_teor": "https://www.almg.gov.br/atividade-parlamentar/projetos-de-lei/texto/?tipo=PL&num=373&ano=2019",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "198e1e1bfc6d721e",
+ "hash_tramitacao": "0257a7e61d5c7b1b",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Banco de Desenvolvimento de Minas Gerais (BDMG) é um banco controlado pelo Governo do Estado que empresta dinheiro, inclusive a municípios, para projetos de desenvolvimento.",
+  "na_pratica": [
+   "O Estado pode passar a pagar os empréstimos que municípios fizeram no BDMG.",
+   "O valor dos empréstimos em aberto é abatido da dívida do Estado com o município por impostos de anos anteriores não repassados, desde que esse dinheiro não tenha uso obrigatório definido.",
+   "O Estado só pode assumir a dívida se o município concordar."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a maioria dos municípios mineiros tem empréstimos em aberto no BDMG que pesam nas contas mensais. O autor afirma que, ao mesmo tempo, o Estado acumulou uma dívida milionária com os municípios por não repassar regularmente impostos como ICMS e IPVA. Segundo ele, a troca reduz essa dívida, sempre com a concordância de cada município.",
+  "depende_de": "Entra em vigor na publicação; a troca depende de decisão do Estado e da concordância de cada município.",
+  "gerado_em": "2026-12-22T05:05:01Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

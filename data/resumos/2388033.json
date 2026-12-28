@@ -1,0 +1,49 @@
+{
+ "id": 2388033,
+ "titulo": "Muda o cálculo das vagas de deputados por estado para a média dos três últimos Censos",
+ "tldr": [
+  "A divisão das vagas de deputado federal entre estados passa a usar a média dos três últimos Censos do IBGE, a partir de 2026, excluindo o Censo de 2022 e os feitos em anos de calamidade.",
+  "Estados e Distrito Federal, eleitores, partidos e a Justiça Eleitoral.",
+  "Tramita junto com o PLP 156/2012, com prioridade e sujeito ao Plenário da Câmara. Último andamento em 27/09/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:43:14Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2388033",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2328800",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei Complementar nº 78, de 1993",
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "49d020b8489f01bf",
+ "hash_tramitacao": "35dcfe251ea69137",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Constituição manda dividir as vagas de deputado federal entre os estados conforme a população, com no mínimo oito e no máximo setenta por estado. Uma lei complementar define o total e como fazer a conta.",
+  "na_pratica": [
+   "O número de deputados por estado passa a ser calculado pela média dos três últimos Censos consecutivos do IBGE.",
+   "O Censo de 2022 e os de anos com emergência de saúde ou calamidade nacional ficam fora da conta.",
+   "O Tribunal Superior Eleitoral continua informando aos tribunais regionais e partidos, no ano anterior à eleição, quantas vagas cada estado terá."
+  ],
+  "hoje": "A lei fixa um teto para o total de deputados, e a divisão entre estados usa a atualização da população feita pelo IBGE no ano anterior às eleições.",
+  "segundo_o_autor": "Segundo a justificação, usar só a atualização mais recente pode mudar muito o número de deputados de cada estado de uma eleição para outra. O autor afirma que a média de três Censos suaviza essas variações e dá estabilidade. Ele defende excluir o Censo de 2022 por causa da pandemia de Covid-19.",
+  "depende_de": "Entra em vigor na publicação e vale a partir das eleições de 2026.",
+  "gerado_em": "2026-12-22T15:43:14Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

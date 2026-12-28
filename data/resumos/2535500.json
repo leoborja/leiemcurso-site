@@ -1,0 +1,51 @@
+{
+ "id": 2535500,
+ "titulo": "Muda os limites máximos do IOF e restringe aumentos anuais feitos por decreto",
+ "tldr": [
+  "Cada tipo de IOF ganha um teto próprio, e o governo só pode subir as alíquotas por decreto até um percentual por ano. Alíquotas zeradas só podem voltar até metade do maior valor dos cinco anos anteriores.",
+  "Quem toma crédito, compra moeda estrangeira, contrata seguros, investe ou opera com ouro, e o Poder Executivo.",
+  "Aprovado na Comissão de Desenvolvimento Econômico em 20/05/2026. Aguarda relator na Comissão de Finanças e Tributação desde 25/05/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T07:32:10Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2535500",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2955557",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.894, de 1994",
+  "Lei nº 9.718, de 1998",
+  "Lei nº 7.766, de 1989"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "07408613363ef88c",
+ "hash_tramitacao": "c3124b2c97582f07",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O IOF é um imposto federal cobrado sobre empréstimos, câmbio, seguros, investimentos e ouro. A Constituição deixa o Poder Executivo alterar suas alíquotas por decreto, dentro de limites fixados em lei.",
+  "na_pratica": [
+   "O IOF sobre crédito fica limitado a 0,0041% ao dia, mais adicional de até 0,38%; o de câmbio, a 0,38%, com exceções de até 6% e 1,10%.",
+   "O IOF sobre seguros fica limitado a 7,38% do prêmio, e o sobre ouro, a 1% do preço de compra.",
+   "O governo só pode elevar por decreto, a cada ano, até 7% da alíquota do crédito, 10% da do câmbio e 2,5% das demais, sobre a vigente em 1º de janeiro.",
+   "Saem da lei as regras que fixam hoje alíquotas de 25% para câmbio e seguros e de 1% para ouro."
+  ],
+  "hoje": "A lei fixa teto geral de 1,5% ao dia para crédito e investimentos, 25% para câmbio, seguros e derivativos, e o Executivo pode mudar alíquotas sem limite anual de aumento.",
+  "segundo_o_autor": "Segundo a justificação, os tetos atuais estão defasados e o governo tem usado decretos para subir o IOF de repente com fins de arrecadação. Os autores afirmam que isso afeta crédito, remessas e seguros e dificulta o planejamento de empresas e pessoas. Segundo eles, os limites anuais trazem previsibilidade, e aumentos maiores em casos excepcionais podem ser feitos por lei específica.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-22T07:32:10Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

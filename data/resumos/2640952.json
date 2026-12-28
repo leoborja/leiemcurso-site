@@ -1,0 +1,49 @@
+{
+ "id": 2640952,
+ "titulo": "Cria crime de esconder comandos ou dados falsos em petições para enganar a inteligência artificial da Justiça",
+ "tldr": [
+  "Passa a ser crime, com pena de 1 a 4 anos de prisão e multa, esconder instruções ou dados falsos em petições para enganar sistemas de inteligência artificial usados por tribunais e órgãos da Justiça.",
+  "Advogados, partes em processos, servidores, peritos e quem cria ou vende ferramentas para esse tipo de fraude.",
+  "Aguarda a escolha de relator na Comissão de Constituição e Justiça da Câmara desde 13/11/2026. Depois vai ao Plenário."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:36:35Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2640952",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3164719",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Decreto-Lei nº 2.848, de 1940"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "4a31f7778e08a2ea",
+ "hash_tramitacao": "44aeeb11a74feb96",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Tribunais, Ministério Público e Defensoria usam sistemas de inteligência artificial para ler, separar e analisar documentos de processos. O texto trata de fraudes que tentam enganar esses sistemas.",
+  "na_pratica": [
+   "Quem inserir ou esconder dados falsos, comandos ou códigos em documentos de processo para enganar a inteligência artificial da Justiça pode pegar de 1 a 4 anos de reclusão e multa.",
+   "Quem criar, vender ou fornecer ferramenta feita para esse tipo de fraude recebe a mesma pena.",
+   "A pena aumenta de um terço até a metade se a fraude levar a decisão judicial ou for cometida por advogado, servidor ou membro do Ministério Público com acesso privilegiado.",
+   "O profissional que, por negligência, deixar de revisar conteúdo automatizado e causar erro no processo pode ter detenção de 3 meses a 1 ano ou multa."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, surgiram fraudes chamadas de injeção de comandos, em que instruções invisíveis são escondidas em petições para enganar a inteligência artificial dos tribunais e omitir decisões contrárias. O autor afirma que o novo crime descreve essa conduta com precisão e alcança quem age de fora do sistema. Ele diz que a versão por negligência pune quem não revisa conteúdo gerado por máquina.",
+  "depende_de": "Entra em vigor 90 dias depois de publicada.",
+  "gerado_em": "2026-12-23T00:36:35Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "id": 2438088,
+ "titulo": "Obriga rótulos de alimentos a ter duas datas de validade, uma de qualidade e outra de segurança",
+ "tldr": [
+  "Os rótulos passam a mostrar uma data até quando o alimento mantém a qualidade comercial e outra até quando é seguro para consumo. A doação fica permitida após a primeira data, mas proibida após a segunda.",
+  "Fabricantes e vendedores de alimentos, doadores e entidades que recebem doações de comida.",
+  "Pronto para votação na Comissão de Defesa do Consumidor da Câmara. Em 03/11/2026 a relatoria apresentou parecer pela rejeição."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:56:56Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2438088",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2432670",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "7cff2e17657273c7",
+ "hash_tramitacao": "8c0e6c029364766c",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "As regras básicas sobre alimentos no Brasil, incluindo a rotulagem, estão num decreto-lei de 1969.",
+  "na_pratica": [
+   "Fabricantes passam a ter de colocar no rótulo duas datas: uma ligada à qualidade comercial e outra ao limite de segurança para consumo.",
+   "Doadores podem doar alimentos depois de vencida a data de qualidade, desde que a data de segurança não tenha passado.",
+   "Fica proibido doar alimento depois de vencida a data de segurança."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a doação de alimentos é dificultada por regras sobre data de validade, enquanto a insegurança alimentar atinge um quarto da população. O autor afirma que separar a data de qualidade da data de segurança evita o descarte de comida ainda segura. Ele se baseia em sugestão de um atlas internacional sobre doação de alimentos e cita o metano gerado por comida em aterros.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T04:56:56Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

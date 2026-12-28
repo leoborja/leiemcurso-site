@@ -1,0 +1,49 @@
+{
+ "id": 2414856,
+ "titulo": "Cria no SUS um subsistema de atendimento a pessoas com doenças raras, financiado pela União",
+ "tldr": [
+  "O SUS passa a ter rede nacional de serviços e laboratórios para doenças raras, com compra centralizada de remédios pelo Ministério da Saúde e casos de notificação obrigatória.",
+  "Pessoas com doenças raras, médicos que as tratam, o Ministério da Saúde e as secretarias de saúde de estados e municípios.",
+  "Pronto para votação na Comissão de Finanças e Tributação, onde a relatoria apresentou parecer com emendas em 29/09/2025. Último andamento em 07/10/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T07:28:09Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2414856",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2378567",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 8.080, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "47ea935eaa557b4f",
+ "hash_tramitacao": "ced4b3f015cb5ebc",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O SUS é regido pela Lei 8.080, de 1990, que divide tarefas entre União, estados e municípios. O projeto define doença rara como a que atinge até 65 pessoas em cada 100.000 e tem origem genética ou autoimune.",
+  "na_pratica": [
+   "O Ministério da Saúde deve criar e coordenar uma rede nacional de serviços especializados e de laboratórios para exames genéticos de doenças raras.",
+   "A União passa a pagar, com recursos próprios, remédios, dietas especiais e serviços para doenças raras, comprados de forma centralizada.",
+   "Todo caso de doença rara passa a ser de notificação obrigatória, e esses dados são tratados como informação pessoal sensível.",
+   "No caso de doenças raras, o médico que receitar remédio não autorizado ou em pesquisa, ou agir com fraude ou conflito de interesse, responde pelos danos ao SUS."
+  ],
+  "hoje": "A lei do SUS fala em igualdade da assistência e em uso da epidemiologia para definir prioridades; o projeto troca por igualdade no acesso e por equidade aplicada à epidemiologia.",
+  "segundo_o_autor": "Segundo a justificação, uma subcomissão da Câmara concluiu que o modelo atual não consegue atender todos os brasileiros com doença rara. O autor cita que são 13 milhões de pessoas. Ele afirma que o SUS prioriza doenças comuns e que médicos têm pouca formação em genética, o que atrasa diagnósticos. O subsistema próprio, segundo ele, organiza esse atendimento.",
+  "depende_de": "Entra em vigor 180 dias depois de publicado; o texto diz que a União financia o subsistema com recursos próprios.",
+  "gerado_em": "2026-12-22T07:28:09Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "id": 2311496,
+ "titulo": "Fixa prazos para o INSS analisar pedidos de aposentadoria, auxílio e pensão e prevê pagamento provisório",
+ "tldr": [
+  "O INSS passa a ter de 30 a 60 dias úteis para analisar cada tipo de pedido. Se o prazo acabar sem resposta, o benefício é concedido de forma provisória até a decisão final.",
+  "Quem pede aposentadoria, auxílio-doença, salário-maternidade ou pensão por morte ao INSS, e o próprio INSS.",
+  "Aprovado nas comissões da Câmara e enviado ao Senado em 23/06/2025, onde aguarda análise."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:02:24Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2311496",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2121288",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.213, de 1991"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "e3a42ca53e3aaca6",
+ "hash_tramitacao": "56ea94d7cb116204",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O INSS administra os benefícios da Previdência Social, pagos a quem contribui, como aposentadorias, auxílio-doença e pensão por morte. Alguns benefícios dependem de exame médico feito pela Previdência.",
+  "na_pratica": [
+   "O INSS deve analisar em até 60 dias úteis os pedidos de aposentadoria por invalidez, aposentadoria especial e auxílio-doença.",
+   "O INSS deve analisar em até 30 dias úteis os pedidos de aposentadoria por idade e por tempo de serviço, salário-maternidade e pensão por morte.",
+   "Esgotado o prazo, o segurado recebe o benefício provisório; nas aposentadorias, no valor de 1 salário mínimo, até a decisão final."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, há atraso no atendimento do INSS, com pedidos simples acumulados. O autor cita que em dezembro de 2020 havia \"1.760.368 de requerimentos\" na fila. Ele afirma que o pagamento provisório dá resposta ao segurado quando o prazo não é cumprido, e que os prazos maiores valem para casos com perícia.",
+  "depende_de": "Entra em vigor 180 dias após a publicação; o texto não indica a fonte dos recursos para os pagamentos provisórios.",
+  "gerado_em": "2026-12-23T00:02:23Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

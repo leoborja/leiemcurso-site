@@ -1,0 +1,50 @@
+{
+ "id": 2629595,
+ "titulo": "Restringe o uso de sirenes e giroflex a viaturas listadas e cria crimes para uso e venda irregulares",
+ "tldr": [
+  "Só polícias, Forças Armadas, bombeiros, SAMU, defesa civil, veículos de altas autoridades e outros veículos com autorização formal poderão usar sirene e luz de emergência. Uso ou venda irregular vira crime.",
+  "Órgãos de segurança e saúde, empresas de escolta privada, fabricantes, lojas e instaladores desses equipamentos e motoristas em geral.",
+  "Aguarda parecer na Comissão de Segurança Pública e Combate ao Crime Organizado da Câmara, que designou relator em 06/08/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T05:44:18Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2629595",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3140729",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 7.102, de 1983",
+  "Lei nº 9.503, de 1997"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "7c698bf2c1d9c5e1",
+ "hash_tramitacao": "5999effbd859ec0c",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Giroflex, sirenes e luzes de emergência são equipamentos que pedem passagem no trânsito. O texto os define como qualquer aparelho no veículo que emita luz intermitente ou som de alerta diferente do uso civil comum.",
+  "na_pratica": [
+   "Outros veículos só podem usar os dispositivos com ato do Ministério da Justiça ou de secretaria estadual, publicado em diário oficial, com placa, finalidade e revisão ao menos a cada doze meses.",
+   "Carros de escolta privada devem exibir 'ESCOLTA PRIVADA' nas laterais e traseira e usar só luz âmbar, sem azul, vermelho ou sirene parecida com a policial.",
+   "A autorização de escolta privada é dada pela Polícia Federal, vale doze meses e é revogada se a identificação exigida não for cumprida.",
+   "Veículos autorizados entram num cadastro nacional gerido pela Secretaria Nacional de Trânsito; o veículo usado em crime pode ser confiscado pela Justiça."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, carros particulares, escoltas informais e até criminosos usam giroflex e sirenes para intimidar, furar trânsito ou se passar por policiais. O autor afirma que a lei atual define mal o veículo de emergência e só prevê multa de trânsito. Ele propõe lista fechada de veículos, identificação da escolta privada e controle da venda, comparando com o controle de armas de fogo.",
+  "depende_de": "O Poder Executivo deve regulamentar em noventa dias; a lei entra em vigor cento e oitenta dias após publicada.",
+  "gerado_em": "2026-12-22T05:44:18Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

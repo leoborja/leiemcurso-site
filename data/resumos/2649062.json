@@ -1,0 +1,50 @@
+{
+ "id": 2649062,
+ "titulo": "Muda eleição de deputados e vereadores para sistema misto, com metade das vagas aos mais votados",
+ "tldr": [
+  "Metade das vagas de deputados e vereadores vai direto aos candidatos mais votados. A outra metade é dividida entre as legendas pelos votos restantes, com exigências mínimas de votação.",
+  "Candidatos a deputado federal, estadual, distrital e vereador, legendas, federações e eleitores.",
+  "Apresentado em 27/10/2026, aguarda autorização do despacho na Câmara para ser enviado às comissões."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T01:46:17Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2649062",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3186512",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.504, de 1997",
+  "Lei nº 4.737, de 1965"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "47a64f8362ca86d6",
+ "hash_tramitacao": "927193d5c3aa797b",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Hoje deputados e vereadores são eleitos pelo sistema proporcional, em que os votos de cada legenda definem quantas cadeiras ela ganha. O projeto mistura esse modelo com a eleição direta dos mais votados.",
+  "na_pratica": [
+   "Metade das vagas, mais uma se o número for ímpar, fica com os candidatos mais votados no estado ou município; em empate, ganha o mais velho.",
+   "Só disputam as demais vagas legendas com ao menos 80% do quociente eleitoral calculado nos votos restantes, e candidatos com ao menos 10% dele.",
+   "Nas listas de candidatos, a cada três posições seguidas uma deve ser de sexo diferente.",
+   "Suplente que se desfiliar perde a suplência na hora."
+  ],
+  "hoje": "Cada legenda lança candidatos até o número de vagas mais um, com no mínimo 30% e no máximo 70% de cada sexo.",
+  "segundo_o_autor": "Segundo a justificação, o sistema atual permite que candidatos muito votados elejam outros com votação baixa. O autor afirma que reservar metade das vagas aos mais votados resolve isso, enquanto a outra metade mantém a divisão entre legendas e preserva minorias. Ele destaca que o eleitor segue votando no candidato, sem lista preordenada.",
+  "depende_de": "Entra em vigor na publicação, mas não vale para eleições que ocorram até um ano depois.",
+  "gerado_em": "2026-12-15T01:46:17Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

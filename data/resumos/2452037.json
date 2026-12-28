@@ -1,0 +1,47 @@
+{
+ "id": 2452037,
+ "titulo": "Cria regras de compras públicas mais rápidas em calamidades e ajuda a afetados pelas chuvas do RS",
+ "tldr": [
+  "Em calamidades, governos podem comprar e contratar sem licitação, com prazos menores e menos papelada. A lei também autoriza ajuda financeira a quem tomou empréstimo e teve perdas nas chuvas de 2024 no RS.",
+  "União, estados, Distrito Federal e municípios em calamidade, seus fornecedores e devedores de empréstimos com perdas nas chuvas de abril e maio de 2024 no RS.",
+  "A Câmara aprovou o texto em 29/08/2024 e as mudanças do Senado em 18/09/2024. Virou a Lei 14.981 em 20/09/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-14T23:59:50Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2452037",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2463165",
+ "inteiro_teor": "cortado",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/L14981.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "0603658e87c8649d",
+ "hash_tramitacao": "4445924bf15e5791",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Licitação é a disputa que órgãos públicos fazem antes de comprar ou contratar, regida pela Lei de Licitações. A lei cria exceções para calamidades declaradas por governadores ou pelo governo federal.",
+  "na_pratica": [
+   "Órgãos em calamidade podem contratar sem licitação e prorrogar contratos por até 12 meses além do limite normal.",
+   "Contratos verbais de até R$ 100.000,00 passam a ser permitidos em urgência e devem ser formalizados em até 15 dias.",
+   "Compras e contratações feitas com base na lei devem ser divulgadas em até 60 dias.",
+   "O governo federal pode dar ajuda de até R$ 3.000.000.000,00 a devedores com perdas nas chuvas de 2024 no RS."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a Lei de Licitações foi pensada para tempos normais e só tem uma forma de contratação direta em calamidade, com limites como prazo improrrogável de um ano. O autor afirma que manter em lei as regras da medida provisória editada para o RS permite resposta rápida em outras calamidades. Ele compara com a pandemia de covid-19, quando foi preciso lei específica. O projeto original tratava só das compras públicas; ajuda a devedores e regras de crédito foram incluídas depois.",
+  "depende_de": "Vale na publicação, mas cada uso exige decreto de calamidade e ato do governo autorizando as medidas; no RS, vale pelo prazo do decreto do Congresso.",
+  "gerado_em": "2026-12-14T23:59:50Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "id": 2293380,
+ "titulo": "Permite registrar veículo de herança direto no nome de quem o comprou durante ou após o inventário",
+ "tldr": [
+  "Durante o inventário, o veículo pode ser registrado direto no nome do comprador com autorização do juiz. No inventário em cartório, isso vale se a partilha autorizar e a transferência for feita em até noventa dias.",
+  "Herdeiros, compradores de veículos de pessoas falecidas e os Detrans.",
+  "Aprovado na Comissão de Viação e Transportes em 16/08/2023. Aguarda relator na Comissão de Constituição e Justiça desde 17/08/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:49:54Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2293380",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2053720",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.503, de 1997",
+  "Lei nº 13.105"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "3fb6c2f7be7fcf08",
+ "hash_tramitacao": "c49a124a6bd10fe6",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O inventário é o processo que divide os bens de quem morreu. É feito na Justiça se há testamento ou herdeiro incapaz, ou em cartório se todos são capazes e concordam. O Certificado de Registro de Veículo é o documento de propriedade do carro.",
+  "na_pratica": [
+   "Durante um inventário, o Detran pode emitir o novo registro direto no nome do comprador, se houver autorização (alvará) do juiz.",
+   "Após inventário em cartório, o veículo pode ir direto para o comprador se a certidão de partilha autorizar a venda expressamente.",
+   "Nesse caso de inventário em cartório, a transferência deve ser feita em até noventa dias depois do fim do inventário."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, os inventários costumam demorar, e veículos perdem valor rápido. O autor afirma que os Detrans exigem transferir o carro primeiro ao herdeiro e só depois ao comprador, por interpretação própria, não por regra do Código. Ele cita o portal do Detran de São Paulo, que impede a transferência direta mesmo com autorização na partilha.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-22T15:49:54Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

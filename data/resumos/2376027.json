@@ -1,0 +1,47 @@
+{
+ "id": 2376027,
+ "titulo": "Proíbe cobrar bandeira tarifária em estados que geram mais energia renovável do que consomem",
+ "tldr": [
+  "Consumidores de estados cujo consumo anual de energia seja menor que a geração de fontes renováveis deixam de pagar o valor extra das bandeiras tarifárias na conta de luz.",
+  "Consumidores de energia elétrica e distribuidoras nos estados que geram mais energia renovável do que consomem.",
+  "Aguarda parecer na Comissão de Defesa do Consumidor da Câmara, que designou novo relator em 28/04/2026; tem um projeto apensado."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:57:53Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2376027",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2306995",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 10.848, de 2004"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "d63a275e79aad74f",
+ "hash_tramitacao": "8cab6b897e330ba4",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "As bandeiras tarifárias são um acréscimo na conta de luz que sinaliza quando gerar energia está mais caro, como nas bandeiras amarela e vermelha. A Aneel, agência federal do setor, regula o sistema.",
+  "na_pratica": [
+   "As distribuidoras ficam proibidas de cobrar valores de bandeira tarifária de consumidores em estados que, no ano, consomem menos do que geram com fontes renováveis.",
+   "A Aneel deve definir as regras para verificar quais estados se enquadram."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, as bandeiras repassam ao consumidor o custo da geração por regiões, sem considerar a situação de cada estado. O autor afirma que, se um estado produz energia renovável suficiente para seu consumo, seus moradores não deveriam pagar pelo aumento de custo em outros locais. Ele reconhece que o sistema evita juros por cobrança atrasada.",
+  "depende_de": "Entra em vigor sessenta dias após a publicação e depende de regulamentação da Aneel.",
+  "gerado_em": "2026-12-23T00:57:53Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

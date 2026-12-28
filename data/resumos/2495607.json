@@ -1,0 +1,49 @@
+{
+ "id": 2495607,
+ "titulo": "Cria colegiado de juízes para decidir sobre envio e permanência de presos em presídios federais",
+ "tldr": [
+  "Um grupo de juízes corregedores, e não um único juiz, passa a decidir quem entra e quem fica nos presídios federais de segurança máxima. O texto também muda prazos, recursos e quem pode pedir a transferência.",
+  "Presos enviados a presídios federais de segurança máxima, juízes federais corregedores, Justiça estadual, Ministério Público e Defensoria Pública da União.",
+  "Enviado pelo Superior Tribunal de Justiça e apresentado em 08/04/2025, aguarda despacho do presidente da Câmara."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T02:23:16Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2495607",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2882721",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 11.671"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "2145b880cb831683",
+ "hash_tramitacao": "d46e32b905616028",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Os presídios federais de segurança máxima recebem presos enviados pelos estados por decisão judicial, por tempo determinado. A justificação diz que são cinco e abrigam, em geral, líderes de facções.",
+  "na_pratica": [
+   "Um colegiado presidido pelo Corregedor-Geral da Justiça Federal decide por maioria, sem divulgar os nomes dos juízes nem votos divergentes.",
+   "Polícias, Ministério Público, o próprio preso e a secretaria nacional de políticas penais podem pedir a transferência.",
+   "O preso fica até 3 anos, com renovação possível; a defesa tem 5 dias para responder e o colegiado, 10 dias para decidir.",
+   "Da decisão cabe recurso ao Superior Tribunal de Justiça em 5 dias; no recurso contra a renovação, o preso continua no presídio federal até o julgamento."
+  ],
+  "hoje": "Hoje um juiz federal decide sozinho sobre a entrada do preso, e a renovação depende de pedido do juiz de origem. Se a renovação é negada, o juiz de origem pode levar o conflito ao tribunal.",
+  "segundo_o_autor": "Segundo a justificação, um juiz decidindo sozinho fica exposto a ameaças de facções criminosas. O autor afirma que um colegiado nacional tira a identificação pessoal das decisões e padroniza os procedimentos. Ele diz ainda que as etapas atuais são burocráticas e atrasam as decisões.",
+  "depende_de": "Entra em vigor 90 dias após a publicação; a distribuição dos processos será regulamentada pelo Conselho da Justiça Federal.",
+  "gerado_em": "2026-12-15T02:23:16Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

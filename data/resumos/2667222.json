@@ -1,0 +1,45 @@
+{
+ "id": 2667222,
+ "titulo": "Permite que o consumidor ofereça sua dívida a vários bancos ao mesmo tempo para receber propostas de troca",
+ "tldr": [
+  "Pessoas físicas poderão autorizar que uma dívida seja apresentada a instituições interessadas. Elas enviam propostas padronizadas para assumir ou quitar o débito, e o devedor escolhe se aceita alguma.",
+  "Pessoas físicas com empréstimos e financiamentos, bancos e demais instituições autorizadas pelo Banco Central.",
+  "Apresentado na Câmara em 17/12/2026. Aguarda a Mesa Diretora enviá-lo às comissões."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T05:01:37Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667222",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3219060",
+ "inteiro_teor": "cortado",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "f8dd12051ab0e9d6",
+ "hash_tramitacao": "1a060dd81a6e0e1a",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Portabilidade de crédito é a transferência de uma dívida de um banco para outro com condições melhores. O Open Finance é o sistema regulado pelo Banco Central em que o cliente autoriza o compartilhamento de seus dados financeiros entre instituições.",
+  "na_pratica": [
+   "As propostas devem informar juros, custo efetivo total, prestação, prazo, valor total a pagar e a economia ou o acréscimo em relação à dívida atual.",
+   "O banco atual pode concorrer, e nenhuma instituição é obrigada a participar ou a conceder crédito. Se não houver propostas, a dívida segue igual.",
+   "As instituições ficam proibidas de usar os dados da chamada para publicidade ou venda de outros produtos, e a autorização acaba quando a chamada termina.",
+   "O Banco Central deve publicar um cronograma em até 90 dias, com implantação nas modalidades elegíveis em no máximo 24 meses."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, hoje o consumidor endividado precisa procurar sozinho quem ofereça condições melhores, o que reduz seu poder de negociação. O autor afirma que, com a chamada, as instituições passam a competir pela dívida usando a estrutura do Open Finance, sem criar sistema novo. Ele argumenta que prestação menor não significa dívida mais barata, porque alongar o prazo pode aumentar o total pago.",
+  "depende_de": "Entra em vigor 180 dias após a publicação. Depende de regras do Banco Central e do cronograma que ele deve divulgar em até 90 dias.",
+  "gerado_em": "2026-12-22T05:01:37Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "id": 2406422,
+ "titulo": "Cria política nacional de enfrentamento da infecção por HPV, com vacinação, exames e tratamento",
+ "tldr": [
+  "A lei lista ações contra o HPV: vacina, exames como colposcopia, citologia, biópsia e testes moleculares, e tratamento em casa ou ambulatório. Parceiros de pessoas infectadas recebem acompanhamento clínico.",
+  "Pessoas com HPV e seus parceiros, a população em geral e os serviços públicos de saúde.",
+  "Virou a Lei 15.174 em 22/07/2025, com veto parcial. A Câmara aprovou o texto em 11/02/2025 e o Senado o enviou à sanção."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-14T23:46:52Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2406422",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2363991",
+ "inteiro_teor": "completo",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/L15174.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "ad98a186cd41dc0d",
+ "hash_tramitacao": "6bd3a5d45a963e50",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O HPV, papilomavírus humano, é um vírus. A lei manda divulgar a possibilidade de prevenir a infecção e os cânceres de colo de útero e de pênis.",
+  "na_pratica": [
+   "Os serviços de saúde devem oferecer vacinação, exames físicos, colposcopia, citologia, biópsia e testes moleculares, conforme as normas.",
+   "Pessoas com HPV têm tratamento local em casa ou em ambulatório, e seus parceiros, acompanhamento clínico.",
+   "O poder público deve divulgar a prevenção, estimular a notificação de casos e apoiar pesquisas sobre o HPV."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o exame Papanicolau usado no SUS não reduziu por décadas os casos e mortes por câncer de colo do útero. O autor defende trocar esse exame pelo teste molecular de DNA do HPV, recomendado pela OMS, segundo ele. Ele cita que 60% dos casos são diagnosticados em estágio avançado. O projeto original tratava só do teste molecular PCR.",
+  "depende_de": "Entra em vigor 90 dias após a publicação, e as ações seguem normas regulamentadoras.",
+  "gerado_em": "2026-12-14T23:46:52Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

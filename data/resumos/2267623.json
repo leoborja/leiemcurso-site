@@ -1,0 +1,47 @@
+{
+ "id": 2267623,
+ "titulo": "Define como desempate para prefeito o total de votos para vereador da legenda do candidato",
+ "tldr": [
+  "Em empate na eleição para prefeito, vence o candidato cuja legenda ou coligação teve mais votos na eleição para vereador. Se não for possível aplicar esse critério, vence o mais velho.",
+  "Candidatos a prefeito, legendas e coligações nas eleições municipais e a Justiça Eleitoral.",
+  "Pronto para votação na Comissão de Constituição e Justiça, após parecer favorável com emenda apresentado em 27/05/2026. Depois segue para o Plenário."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:57:53Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2267623",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1953960",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 4.737, de 1965"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "e5ecd3e52352111b",
+ "hash_tramitacao": "f542e1bd00c71584",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Código Eleitoral é a lei que organiza as eleições no país. A eleição de prefeito é majoritária (vence quem tem mais votos) e a de vereador é proporcional (as vagas são divididas conforme os votos de cada legenda).",
+  "na_pratica": [
+   "Em caso de empate na eleição para prefeito, a Justiça Eleitoral passa a declarar eleito o candidato cuja legenda ou coligação somou mais votos para vereador.",
+   "Se esse critério não puder ser aplicado, é eleito o candidato mais idoso."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o Código Eleitoral só prevê desempate pela idade, numa regra feita para eleições proporcionais, usada por analogia em empates para prefeito. O autor afirma que favorecer quem tem mais apoio na eleição para vereador dá base política mais estável. Ele cita empates em duas cidades do Paraná, em 2020 e em 2012.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-23T00:57:53Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

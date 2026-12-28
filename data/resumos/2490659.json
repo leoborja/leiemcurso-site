@@ -1,0 +1,50 @@
+{
+ "id": 2490659,
+ "titulo": "Define regras para o uso de inteligência artificial em processos administrativos federais",
+ "tldr": [
+  "Órgãos federais só poderão usar inteligência artificial como apoio: a decisão e a responsabilidade ficam sempre com um servidor, e o cidadão deve ser informado quando a ferramenta pesou no ato que o afeta.",
+  "Órgãos e entidades da administração pública federal, seus servidores e cidadãos com processos nesses órgãos.",
+  "Aguarda parecer na Comissão de Ciência, Tecnologia e Inovação da Câmara. Em 05/08/2025 foi apresentado pedido para que tramite junto com o Projeto de Lei 2338/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T14:56:10Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2490659",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2874393",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.784, de 1999",
+  "Lei nº 8.112, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "3c1cb6c25c30856c",
+ "hash_tramitacao": "82bb11b3d4e0ee67",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Lei 9.784, de 1999, traz as regras básicas dos processos administrativos federais, como pedidos, recursos e punições analisados por órgãos públicos. Ela garante ao cidadão direitos como defesa e recurso.",
+  "na_pratica": [
+   "Servidores ficam proibidos de deixar a decisão para a inteligência artificial; quem decide e responde pelo ato é o servidor competente.",
+   "Antes de adotar um sistema que afete direitos, o órgão deve avaliar impactos, documentar o sistema e testar se ele discrimina.",
+   "O cidadão pode pedir explicação sobre como a ferramenta influiu na decisão; só copiar a sugestão da máquina não vale como justificativa do ato.",
+   "O servidor que descumprir as regras pode sofrer as punições do estatuto dos servidores federais."
+  ],
+  "hoje": "A lei já exige que os atos administrativos indiquem os fatos e as razões jurídicas da decisão e garante defesa e recurso, mas não trata de inteligência artificial.",
+  "segundo_o_autor": "Segundo a justificação, o Estado pode usar dados pessoais para alimentar sistemas que geram decisões automáticas, com risco de discriminação e violação de privacidade. O autor afirma que o texto garante que a decisão final fique com um servidor \"de carne e osso\". Segundo ele, falhas e ilegalidades não podem ser atribuídas só à máquina, e a responsabilidade deve recair sobre uma pessoa.",
+  "depende_de": "Entra em vigor 180 dias após a publicação; a Autoridade Nacional de Proteção de Dados e outros reguladores podem editar normas técnicas complementares.",
+  "gerado_em": "2026-12-22T14:56:10Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

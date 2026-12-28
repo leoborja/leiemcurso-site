@@ -1,0 +1,47 @@
+{
+ "id": 2358922,
+ "titulo": "Permite usar o saldo de previdência privada, seguro de pessoas e capitalização como garantia de empréstimo",
+ "tldr": [
+  "Quem tem previdência aberta, seguro de pessoas, Fapi ou título de capitalização pode dar como garantia de empréstimo o valor que poderia sacar. Se a dívida vencer sem pagamento, o banco saca esse valor.",
+  "Clientes de previdência privada aberta, seguros de pessoas, Fapi e capitalização, bancos, seguradoras e empresas que administram esses produtos.",
+  "Virou a Lei 14.652, sancionada em 23/08/2023. A Câmara aprovou o texto em 13/06/2023, por 318 votos a 31."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T00:23:45Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2358922",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2265680",
+ "inteiro_teor": "completo",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/L14652.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "86ac45229a324727",
+ "hash_tramitacao": "f6ad3452bd607367",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Previdência complementar aberta, Fapi (fundo de aposentadoria individual) e títulos de capitalização são aplicações em que a pessoa junta dinheiro e pode sacá-lo, o chamado resgate. O Conselho Nacional de Seguros Privados e o Conselho Monetário Nacional regulam esses produtos.",
+  "na_pratica": [
+   "O valor dado em garantia não pode ser sacado até o empréstimo ser pago, salvo troca de garantia em acordo, nem transferido para outro plano sem o aval do banco.",
+   "O prazo do empréstimo não pode passar do fim do período de acumulação ou da vigência do plano, do fundo ou do título.",
+   "Seguradoras e administradoras não podem criar obstáculos, mesmo quando o empréstimo é dado por um banco de outro grupo.",
+   "A garantia exige um contrato próprio, assinado pelo cliente, pelo banco e pela empresa responsável pelo plano."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a exposição de motivos, prever essa garantia em lei facilita o acesso ao crédito e reduz o risco de calote, o que estimularia juros mais baixos. Quem precisa de dinheiro rápido poderia pegar um empréstimo em vez de sacar a reserva em condições piores. Nos planos de previdência, isso evitaria pagar imposto de renda mais alto pelo saque antecipado, já que a alíquota cai com o tempo de aplicação.",
+  "depende_de": "Entra em vigor na publicação. A regulamentação cabe ao Conselho Nacional de Seguros Privados e ao Conselho Monetário Nacional.",
+  "gerado_em": "2026-12-15T00:23:45Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

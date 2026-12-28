@@ -1,0 +1,46 @@
+{
+ "id": 2635476,
+ "titulo": "Aumenta o limite de faturamento do MEI e perdoa dívidas de MEIs com a União",
+ "tldr": [
+  "O teto de receita anual do MEI passa a R$ 110.000,00 em 2027 e a R$ 140.000,00 a partir de 2028. Dívidas de MEIs com a União até 13/10/2026 ligadas à contribuição mensal são perdoadas.",
+  "Microempreendedores individuais (MEIs), inclusive os que atuam na área rural, e órgãos públicos que fazem licitações.",
+  "Virou a Lei Complementar 238, de 21/10/2026, depois de aprovada no Plenário da Câmara em 14/10/2026 por 461 votos a 4."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-14T22:36:29Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2635476",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3153934",
+ "inteiro_teor": "completo",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/leis/lcp/Lcp238.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "f37f783017fdd4ce",
+ "hash_tramitacao": "92df2423c1b8e899",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O MEI é o microempreendedor individual, que paga um valor fixo mensal pelo Simples Nacional, regime simplificado de tributos para pequenos negócios.",
+  "na_pratica": [
+   "MEIs com dívida da contribuição ao INSS até 13/10/2026 têm o débito perdoado, mas devem pagar em dia as contribuições dos 6 meses seguintes ou perdem o perdão.",
+   "Para dar baixa na dívida, o MEI precisa pedir e desistir de ações judiciais sobre esses débitos, sem pagar honorários por isso.",
+   "O MEI pode ter até 2 empregados que ganhem salário mínimo ou piso da categoria.",
+   "Órgãos públicos podem fazer licitações só para MEIs em compras de até metade do valor em que a lei de licitações dispensa licitação."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "",
+  "depende_de": "Os novos tetos dependem de a perda de arrecadação constar no orçamento de 2027 a 2029; o perdão de dívidas depende de ato da Procuradoria-Geral da Fazenda Nacional.",
+  "gerado_em": "2026-12-14T22:36:29Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

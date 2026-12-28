@@ -1,0 +1,48 @@
+{
+ "id": 2384904,
+ "titulo": "Muda a regra que impede juiz de julgar causa de cliente do escritório de parente advogado",
+ "tldr": [
+  "O juiz só fica impedido se souber, ou devesse saber, que a parte é cliente do escritório em que o parente é sócio ou toma decisões, com o vínculo comprovado.",
+  "Juízes, partes de processos civis e escritórios de advocacia com sócios parentes de magistrados.",
+  "Tramita junto com o PL 1809/2022 na Comissão de Constituição e Justiça da Câmara. Último andamento em 06/11/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:48:09Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2384904",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2322238",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.105, de 2015"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "c45d67bb3af49e36",
+ "hash_tramitacao": "ab43033dc70ce0dc",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Código de Processo Civil lista situações em que o juiz está impedido de atuar num processo, como quando um parente está envolvido. Uma delas trata de partes que são clientes do escritório de advocacia de parentes do juiz.",
+  "na_pratica": [
+   "Juízes passam a ficar impedidos só quando sabem, ou deveriam razoavelmente saber, que a parte é cliente do escritório do parente.",
+   "O impedimento vale apenas se o cônjuge, companheiro ou parente até o terceiro grau for sócio ou tiver poder de decisão no escritório.",
+   "O vínculo entre a parte e o escritório precisa ser comprovado, e fica assegurada a cooperação de todos no processo para identificá-lo."
+  ],
+  "hoje": "A lei impede o juiz de atuar quando a parte é cliente do escritório do cônjuge, companheiro ou parente até o terceiro grau, mesmo que defendida por advogado de outro escritório.",
+  "segundo_o_autor": "Segundo a justificação, o Supremo Tribunal Federal declarou essa regra inconstitucional na ação ADI 5953, em parte porque o juiz dependia de informação de terceiros para saber do impedimento. O autor afirma que a nova redação ajusta a regra aos votos do julgamento, exigindo conhecimento do juiz e limitando o caso a sócios ou a quem decide no escritório. Ele argumenta que assim se evita presumir má-fé e se reduz o uso do impedimento para tirar um juiz da causa.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-22T04:48:09Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

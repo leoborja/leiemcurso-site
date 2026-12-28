@@ -1,0 +1,49 @@
+{
+ "id": 2665156,
+ "titulo": "Muda a divisão da taxa da ART paga por engenheiros entre a Mútua e os conselhos regionais",
+ "tldr": [
+  "A Mútua só recebe a parte da taxa da ART quando o profissional responsável for associado a ela. Se não for, esse valor fica com o conselho regional de engenharia do local.",
+  "Engenheiros, agrônomos e demais profissionais do sistema Confea/Crea, a Mútua e os conselhos regionais e federal.",
+  "Apresentado na Câmara em 14/12/2026; ainda não foi enviado às comissões."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T05:10:09Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665156",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3216037",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 5.194, de 1966"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "b41ed783d1f5bfa5",
+ "hash_tramitacao": "d72245ab8ab69016",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A ART, ou Anotação de Responsabilidade Técnica, é um registro obrigatório que identifica o profissional responsável por obras e serviços de engenharia. A taxa paga é dividida entre os conselhos regionais (Crea) e a Mútua, entidade de assistência aos profissionais.",
+  "na_pratica": [
+   "A Mútua passa a receber um quinto da taxa da ART só quando o profissional responsável estiver inscrito como associado na data do registro.",
+   "Se o profissional não for associado, esse um quinto vai para o Crea do estado onde a ART foi registrada.",
+   "Não ser associado da Mútua não pode impedir o registro da ART nem aumentar o valor da taxa.",
+   "O Conselho Federal não conta esse valor extra dos Creas ao calcular a parte de quinze por cento que recebe da arrecadação deles."
+  ],
+  "hoje": "Um quinto da taxa de toda ART vai para a Mútua, e os outros quatro quintos ficam com o conselho regional.",
+  "segundo_o_autor": "Segundo a justificação, a ART é um instrumento obrigatório de responsabilidade técnica, enquanto a Mútua é uma entidade de adesão voluntária. O autor afirma que o financiamento deve acompanhar essa adesão, deixando no conselho regional a parte das ARTs de quem não é associado. Ele diz que o projeto não extingue a Mútua, não retira benefícios de associados e não aumenta o valor da ART.",
+  "depende_de": "Entra em vigor na publicação; o Confea e os Creas têm prazo fixado no texto para adaptar sistemas de registro e de divisão das receitas.",
+  "gerado_em": "2026-12-22T05:10:09Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

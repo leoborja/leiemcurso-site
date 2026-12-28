@@ -1,0 +1,50 @@
+{
+ "id": 2416353,
+ "titulo": "Permite descontar do Imposto de Renda doações a fundos patrimoniais e isenta esses fundos de tributos",
+ "tldr": [
+  "Pessoas físicas podem abater doações a fundos patrimoniais até 5% do imposto devido; empresas, até 2% do lucro operacional. Os fundos e seus gestores ficam livres da Cofins e de outros tributos federais.",
+  "Pessoas e empresas que doam a fundos patrimoniais e as organizações que administram esses fundos.",
+  "Aguarda parecer na Comissão de Finanças e Tributação da Câmara. O prazo de emendas terminou sem emendas; último andamento em 08/05/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:23:14Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2416353",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2381662",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 13.800",
+  "Lei nº 11.053"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "68da7c9af4afb901",
+ "hash_tramitacao": "da2ab2019be4c3a8",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Fundos patrimoniais recebem doações privadas, investem esse dinheiro e usam os rendimentos em causas como educação, saúde, cultura e ciência. São geridos por organizações privadas sem fins lucrativos.",
+  "na_pratica": [
+   "Pessoas físicas que declaram pelo modelo completo podem abater do Imposto de Renda doações a fundos patrimoniais, até 5% do imposto devido, feitas até o prazo da declaração.",
+   "Empresas podem deduzir essas doações, junto com outras a entidades sem fins lucrativos, até 2% do lucro operacional.",
+   "As organizações gestoras ficam isentas da Cofins e pagam PIS sobre a folha de salários; rendimentos de aplicações do fundo ficam sem retenção de imposto.",
+   "Quem recebe a doação deve emitir recibo e movimentar o dinheiro em conta bancária específica."
+  ],
+  "hoje": "A lei dos fundos patrimoniais lista as doações que podem recebê-las, mas não prevê desconto no Imposto de Renda para quem doa.",
+  "segundo_o_autor": "Segundo a justificação, a lei dos fundos patrimoniais foi aprovada com vetos aos incentivos fiscais para doações. A autora afirma que recuperar esses incentivos e retirar tributos dos fundos levará mais dinheiro privado a causas de interesse público. Ela propõe compensar a perda de arrecadação cancelando um benefício fiscal das associações de poupança e empréstimo.",
+  "depende_de": "Entra em vigor na publicação; para compensar a perda de arrecadação, o texto revoga um benefício fiscal das associações de poupança e empréstimo.",
+  "gerado_em": "2026-12-22T15:23:13Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

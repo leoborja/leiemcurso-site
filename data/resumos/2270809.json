@@ -1,0 +1,48 @@
+{
+ "id": 2270809,
+ "titulo": "Cria banco nacional de reconhecimento facial e digital de crianças e adolescentes para buscar desaparecidos",
+ "tldr": [
+  "Órgãos de identificação poderiam captar rosto e digitais de crianças e adolescentes ao emitir a identidade. Em caso de desaparecimento, os dados iriam para o Cadastro Nacional de Pessoas Desaparecidas.",
+  "Crianças e adolescentes que tiram carteira de identidade, órgãos de identificação e órgãos de segurança pública.",
+  "Tramita junto com outro projeto (apensado) e está na Comissão de Constituição e Justiça da Câmara desde 25/10/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:46:42Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2270809",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1966599",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.812, de 2019"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "2997afce63420a51",
+ "hash_tramitacao": "ec78bf955aa03a3b",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Cadastro Nacional de Pessoas Desaparecidas reúne dados públicos e sigilosos sobre desaparecidos, inseridos pelas autoridades de segurança. Ele é coordenado pelo órgão competente, em cooperação com os estados.",
+  "na_pratica": [
+   "Órgãos de identificação podem captar imagens do rosto e as digitais de crianças e adolescentes ao emitir a identidade ou a segunda via.",
+   "O sistema deve permitir comparar imagens com projeção de envelhecimento da pessoa e incluir bases de dados já existentes.",
+   "Se a pessoa desaparecer, seus dados devem ser levados imediatamente para o Cadastro Nacional de Pessoas Desaparecidas."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a lei de busca de desaparecidos não trata do reconhecimento facial, já usado em outros países, como em aeroportos. O autor cita que o Brasil registra, em média, 50 mil casos de desaparecimento de crianças e adolescentes por ano. Ele afirma que a captação é opcional para os estados, que podem aderir aos poucos conforme tiverem a tecnologia.",
+  "depende_de": "Entra em vigor na data de publicação; a captação dos dados é opcional para os órgãos de identificação.",
+  "gerado_em": "2026-12-22T15:46:42Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

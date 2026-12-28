@@ -1,0 +1,50 @@
+{
+ "id": 2602199,
+ "titulo": "Define regras para o Brasil obter e manter reconhecimento estrangeiro de sua proteção de dados",
+ "tldr": [
+  "A Autoridade Nacional de Proteção de Dados passa a conduzir, com prazos, pedidos de reconhecimento de que outro país protege dados como o Brasil, com revisão a cada 5 anos e regras mais simples de envio de dados para alguns setores.",
+  "Empresas que enviam dados pessoais para o exterior, a Autoridade Nacional de Proteção de Dados e órgãos do governo federal.",
+  "Aguarda designação de relator na Comissão de Relações Exteriores e de Defesa Nacional da Câmara desde 19/03/2026. Depois vai a Finanças e Tributação e Constituição e Justiça."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T06:05:36Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2602199",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3081150",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 13.709, de 2018",
+  "Lei nº 12.527, de 2011"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "aea3af65a54cca01",
+ "hash_tramitacao": "a0a0dd1e6fc1b5e3",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Lei Geral de Proteção de Dados regula o uso de dados pessoais no Brasil. A Autoridade Nacional de Proteção de Dados (ANPD) é o órgão federal que fiscaliza a lei e aplica sanções.",
+  "na_pratica": [
+   "A ANPD deve analisar pedidos de reconhecimento em até 90 dias na fase inicial e decidir em até 180 dias, com prorrogação de mais 90 dias se justificada.",
+   "Cada reconhecimento é revisto a cada 5 anos e pode ser suspenso se o outro país reduzir a proteção de dados.",
+   "A ANPD pode criar regras simplificadas de envio de dados ao exterior para setores como tecnologia, fintechs e farmacêuticas, com auditoria de entidades credenciadas.",
+   "Atividades de segurança pública, defesa, inteligência e investigação penal ficam fora dessas avaliações."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, obter o reconhecimento de outros países, como a União Europeia e o Reino Unido, exige um procedimento previsível e alinhado a exigências internacionais. O autor afirma que regras com prazos, revisão periódica e certificações por setor reduzem custos de envio de dados ao exterior e dão segurança ao comércio digital e à pesquisa. Segundo ele, o texto preserva o controle do Estado sobre segurança pública e defesa.",
+  "depende_de": "Entra em vigor 90 dias após a publicação; a ANPD tem até 180 dias para editar a regulamentação inicial.",
+  "gerado_em": "2026-12-22T06:05:36Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

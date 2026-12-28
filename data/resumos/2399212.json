@@ -1,0 +1,47 @@
+{
+ "id": 2399212,
+ "titulo": "Obriga correção anual pela inflação dos valores por aluno repassados para a merenda escolar",
+ "tldr": [
+  "Os valores por aluno do programa federal de merenda escolar passam a ser corrigidos todo mês de janeiro pela inflação dos 12 meses anteriores, medida pelo IPCA.",
+  "União, estados, Distrito Federal, municípios e escolas da educação básica que recebem recursos da merenda.",
+  "Tramita junto com o PL 2160/2021, ao qual foi apensado em 30/10/2023, e foi recebido pela Comissão de Educação da Câmara em 06/11/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:46:42Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2399212",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2350255",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 11.947"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "5f002f80f8a5482d",
+ "hash_tramitacao": "74a5ae092aa29971",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Programa Nacional de Alimentação Escolar repassa dinheiro federal a estados e municípios para a merenda das escolas públicas. O Conselho Deliberativo do FNDE, órgão federal da educação, define os valores por aluno.",
+  "na_pratica": [
+   "O valor por aluno da merenda passa a ser reajustado todo janeiro pela inflação acumulada nos 12 meses anteriores.",
+   "O índice usado é o IPCA ou outro que venha a substituí-lo."
+  ],
+  "hoje": "Hoje o Conselho Deliberativo do FNDE define os critérios e os valores por aluno, sem regra na lei para reajuste periódico.",
+  "segundo_o_autor": "Segundo a justificação, os valores por aluno ficaram quase sete anos sem reajuste. O autor afirma que isso pesa no orçamento de estados e municípios e tira dinheiro de outras despesas das redes de ensino. Ele diz que houve atualização em 2023, mas que ela precisa ser anual.",
+  "depende_de": "Entra em vigor na data da publicação; o texto não indica a fonte dos recursos para os reajustes.",
+  "gerado_em": "2026-12-22T15:46:42Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

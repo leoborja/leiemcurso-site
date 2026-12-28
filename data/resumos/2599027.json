@@ -1,0 +1,50 @@
+{
+ "id": 2599027,
+ "titulo": "Obriga bancos a informar cada tarifa antes de cobrar e a obter confirmação expressa do cliente",
+ "tldr": [
+  "Bancos só podem cobrar tarifa depois de informar valor, cálculo e alternativas gratuitas, e com o cliente confirmando. Cobrança sem esse aviso fica anulada, com devolução em dobro.",
+  "Clientes de bancos e de outras instituições autorizadas pelo Banco Central, e essas próprias instituições.",
+  "Tramita junto com o PL 3661/2025 na Comissão de Defesa do Consumidor da Câmara. Último andamento em 30/11/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:09:31Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2599027",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3071675",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 4.595, de 1964",
+  "Lei nº 8.078, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "8e63e193f8d01315",
+ "hash_tramitacao": "ed7ed545e0b101de",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Bancos e outras instituições financeiras são autorizados a funcionar e regulados pelo Banco Central. O Código de Defesa do Consumidor define quem é consumidor e lista práticas proibidas aos fornecedores.",
+  "na_pratica": [
+   "Bancos passam a ter de informar, por escrito ou meio eletrônico escolhido pelo cliente, o serviço, o valor total da tarifa, a forma de cálculo e os canais de reclamação.",
+   "Clientes devem ser avisados de opções gratuitas ou mais baratas, quando houver.",
+   "Quem cobrar tarifa sem o aviso prévio tem a cobrança anulada e devolve o valor em dobro.",
+   "O banco é quem deve provar, com documentos, que o cliente recebeu a informação."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, persistem cobranças automáticas, ocultas ou pouco claras em pacotes, serviços digitais e seguros, com informação genérica em contratos extensos. O autor afirma que exigir aviso específico e confirmação expressa acaba com a cobrança por aceitação presumida. Ele cita dados de Procons, Senacon e Banco Central que colocam tarifas indevidas entre os principais motivos de reclamação.",
+  "depende_de": "Entra em vigor na publicação; o Banco Central deve regulamentar os procedimentos em 180 dias.",
+  "gerado_em": "2026-12-22T04:09:31Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

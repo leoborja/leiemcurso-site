@@ -1,0 +1,50 @@
+{
+ "id": 2667833,
+ "titulo": "Cria programa que junta registro de nascimento, CPF, identidade e cadastros de saúde e assistência",
+ "tldr": [
+  "Ao registrar o bebê, o cartório passa a gerar a certidão com CPF, o pedido de identidade e o cartão do SUS, e pode fazer o pré-cadastro no Cadastro Único a pedido dos pais, sem novas taxas.",
+  "Recém-nascidos e suas famílias, cartórios de registro civil, maternidades e órgãos públicos da União, estados e municípios.",
+  "Apresentado na Câmara dos Deputados em 21/12/2026; ainda não foi enviado às comissões."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:50:20Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667833",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3220208",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.709, de 2018",
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "fb209b3eb7770b6a",
+ "hash_tramitacao": "6c5fe373595a6601",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O registro de nascimento é feito em cartório, a partir da Declaração de Nascido Vivo emitida pela maternidade. O Cadastro Único é a base do governo federal para programas sociais, e o Cartão Nacional de Saúde identifica a pessoa no SUS.",
+  "na_pratica": [
+   "Cartórios, inclusive unidades dentro de maternidades, passam a emitir a certidão já com CPF e o pré-cadastro da Carteira de Identidade Nacional.",
+   "No mesmo ato, o bebê é inscrito no cartão do SUS e na rede nacional de dados de saúde, para acompanhar vacinas.",
+   "Os pais podem recusar os cadastros de saúde e do Cadastro Único sem perder a certidão e o CPF.",
+   "Fica proibido repassar os dados a empresas com fins lucrativos, sob pena de punição de servidores e cartórios."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, as famílias precisam ir a cartórios, unidades do SUS, postos de identificação e centros de assistência social, o que atrasa vacinas e benefícios e leva a falta de registro. O autor afirma que integrar os sistemas a partir da declaração da maternidade resolve isso. Ele diz que o texto protege os dados das crianças com criptografia e auditoria.",
+  "depende_de": "Entra em vigor 180 dias depois de publicada e depende de regulamentação do Poder Executivo; os custos saem do orçamento de cada órgão, com estimativa de impacto se houver despesa nova.",
+  "gerado_em": "2026-12-22T04:50:20Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

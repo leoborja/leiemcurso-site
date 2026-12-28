@@ -1,0 +1,48 @@
+{
+ "id": 2647296,
+ "titulo": "Cria certidão online e gratuita que mostra condenações por violência contra a mulher",
+ "tldr": [
+  "Qualquer pessoa poderá pedir pela internet, com login no portal do governo federal, uma certidão sobre alguém que mostra se ele consta no cadastro nacional de condenados por violência contra a mulher.",
+  "Pessoas que queiram consultar antecedentes de alguém e o Poder Executivo federal, que emite a certidão.",
+  "Chegou à Comissão de Segurança Pública e Combate ao Crime Organizado da Câmara em 02/12/2026 e aguarda a escolha de relator. Depois passa por outras três comissões."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-08T18:13:30Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2647296",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3182623",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 15.409, de 2026"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "59f3d7d22c52e4c2",
+ "hash_tramitacao": "eebdc8a9ef5d743b",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Cadastro Nacional de Pessoas Condenadas por Violência contra a Mulher reúne dados de condenados de forma definitiva por crimes como feminicídio e estupro. Ele é gerido pelo Poder Executivo federal.",
+  "na_pratica": [
+   "O governo federal deve emitir a certidão de graça, apenas em formato eletrônico, imediatamente ou em até 24 horas.",
+   "A certidão terá assinatura eletrônica e um código para conferir se é verdadeira, sem revelar o nome da vítima.",
+   "Se o sistema sair do ar, o prazo fica suspenso e o solicitante deve ser avisado."
+  ],
+  "hoje": "A lei do cadastro prevê o compartilhamento de dados entre os órgãos de segurança federais e estaduais, mas não prevê a emissão de certidão.",
+  "segundo_o_autor": "Segundo a justificação, consultar o cadastro pode exigir navegar por várias bases ou depender de atendimento administrativo. O autor afirma que a certidão online dá um resultado que pode ser conferido, com prazo definido e sem expor a vítima. Segundo ele, suspender o prazo quando o sistema falha evita uma obrigação impossível para o governo.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-08T18:13:30Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,51 @@
+{
+ "id": 2652528,
+ "titulo": "Permite a pessoa física importar remédio sem registro no Brasil para uso próprio, com regras e limites",
+ "tldr": [
+  "A importação de remédio sem registro na Anvisa para uso próprio passa a ter regras em lei, com receita, quando o remédio exigir, aprovação por agência estrangeira e três regimes conforme o risco. No mais simples, o limite é 90 dias de tratamento.",
+  "Pacientes que importam remédios para si ou por quem respondem legalmente, médicos que prescrevem e a Anvisa.",
+  "Apresentado em 10/11/2026, aguarda chancela e publicação do despacho na Câmara dos Deputados."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T01:36:57Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2652528",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3193179",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 6.360, de 1976",
+  "Lei nº 9.784, de 1999",
+  "Lei nº 13.848, de 2019"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "a00a62648e051fa0",
+ "hash_tramitacao": "21eb2a800dacce3b",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Pela lei sanitária, nenhum remédio, inclusive importado, pode ser vendido ou entregue ao consumo no Brasil antes de registrado, hoje pela Anvisa, agência federal que avalia segurança e eficácia.",
+  "na_pratica": [
+   "Pessoas físicas podem importar remédio sem registro com receita, quando o remédio exigir, aprovação por agência sanitária estrangeira, compra em fornecedor regular e quantidade compatível com o tratamento.",
+   "No regime simplificado, ficam de fora remédios controlados, biológicos e terapias gênicas, e o limite é de 90 dias de tratamento.",
+   "A importação não equivale a registro, não autoriza venda no país e não inclui o remédio no SUS.",
+   "Revenda, remédios manipulados no exterior e substâncias proibidas no Brasil ficam fora da regra."
+  ],
+  "hoje": "A lei proíbe que qualquer remédio, inclusive importado, seja vendido ou entregue ao consumo antes de registrado no Ministério da Saúde.",
+  "segundo_o_autor": "Segundo a justificação, a importação individual já ocorre na prática, mas é regida só por normas infralegais esparsas, o que gera insegurança para pacientes e médicos. O autor afirma que a lei separa o uso próprio do comércio e cria regimes pelo grau de risco. Ele diz que o texto vale sem depender de regulamento, para que a demora não interrompa tratamentos.",
+  "depende_de": "Entra em vigor na data da publicação; um regulamento trata de aspectos técnicos, sem poder criar prazos de retenção maiores que os da lei.",
+  "gerado_em": "2026-12-15T01:36:56Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

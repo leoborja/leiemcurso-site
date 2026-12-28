@@ -1,0 +1,45 @@
+{
+ "id": 2641071,
+ "titulo": "Cria política nacional para estimular cópias e recuperação de dados críticos de serviços essenciais",
+ "tldr": [
+  "Estabelece diretrizes que estimulam cópias de segurança e recuperação de desastres para dados de áreas como energia, saúde e pagamentos, sem obrigar a guardá-los só no Brasil.",
+  "Órgãos públicos e empresas de serviços essenciais, como energia, telecomunicações, saúde, água, transportes e sistema financeiro.",
+  "Tramita em conjunto com o PL 4218/2025 e está na Comissão de Comunicação da Câmara desde 18/11/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:38:00Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2641071",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3164881",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "b81210419bfce7c6",
+ "hash_tramitacao": "28f39461eac8d01b",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Dados críticos são informações cuja perda ou indisponibilidade pode afetar serviços essenciais, a economia ou a segurança nacional. O projeto cria uma política federal de orientação sobre onde e como esses dados ficam protegidos.",
+  "na_pratica": [
+   "Dados de pagamentos, energia, telecomunicações, saúde, água, transportes e defesa podem ser classificados como críticos.",
+   "O poder público deve estimular estudos para identificar falhas na guarda e na recuperação desses dados.",
+   "O texto não obriga guardar dados só em território nacional nem restringe o uso de computação em nuvem.",
+   "A política deve estimular data centers, nuvem e tecnologias de recuperação de desastres no país."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, serviços essenciais dependem cada vez mais de dados, e ataques ou falhas podem paralisá-los. A política daria diretrizes de cópia, recuperação e continuidade sem impor armazenamento obrigatório no Brasil. O autor cita estudo da IBM com custo médio de US$ 4,88 milhões por violação de dados em 2024.",
+  "depende_de": "Entra em vigor na publicação; a aplicação depende do dinheiro disponível nos órgãos e de regulamento para definir outras infraestruturas críticas.",
+  "gerado_em": "2026-12-23T00:38:00Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

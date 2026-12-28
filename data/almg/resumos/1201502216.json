@@ -1,0 +1,45 @@
+{
+ "id": 1201502216,
+ "titulo": "Define punições para bares e restaurantes que descumprirem a lei sobre venda de produtos por peso",
+ "tldr": [
+  "Quem descumprir a lei estadual de 2011 sobre produtos com preço por peso no cardápio passa a estar sujeito às punições do Código de Defesa do Consumidor.",
+  "Restaurantes, bares e similares que vendem produtos com preço por peso e os clientes deles em Minas Gerais.",
+  "Virou a Lei 25.033, sancionada em 26/11/2024. Foi aprovada na forma de substitutivo, votado em 2º turno no Plenário em 30/10/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T01:04:40Z",
+ "revisado": false,
+ "url_fonte": "https://www.almg.gov.br/projetos-de-lei/PL/2216/2015",
+ "url_inteiro_teor": "https://www.almg.gov.br/atividade-parlamentar/projetos-de-lei/texto/?tipo=PL&num=2216&ano=2015",
+ "inteiro_teor": "completo",
+ "texto_final": "https://www.almg.gov.br/legislacao-mineira/texto/LEI/25033/2024/",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "e9287fd301cd5e3b",
+ "hash_tramitacao": "8bb8a7fa0d049dfe",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Uma lei estadual de 2011 trata da venda, por restaurantes, bares e similares, de produtos que têm o preço definido por peso no cardápio.",
+  "na_pratica": [
+   "Restaurantes, bares e similares que descumprirem a lei de 2011 ficam sujeitos às sanções previstas no Código de Defesa do Consumidor.",
+   "As punições aplicáveis são as que esse código federal, de 1990, prevê em dois artigos específicos para infrações às normas de consumo."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, é comum restaurantes venderem carnes e outros alimentos por quilo, e o cliente precisa ter certeza de que recebe o peso pelo qual paga. O autor apoia a proposta nas normas de defesa do consumidor. O projeto original obrigava o estabelecimento a levar à mesa uma balança para pesar o produto.",
+  "depende_de": "A lei entrou em vigor na data da publicação.",
+  "gerado_em": "2026-12-15T01:04:40Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

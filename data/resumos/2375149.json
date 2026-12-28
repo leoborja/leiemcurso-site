@@ -1,0 +1,48 @@
+{
+ "id": 2375149,
+ "titulo": "Cria cadastro nacional na internet de pessoas e empresas com dívida ativa com o poder público",
+ "tldr": [
+  "Um banco de dados federal na internet reúne quem tem dívida ativa com a União, estados, Distrito Federal e municípios, e passa a emitir certidões sobre essas dívidas.",
+  "Pessoas e empresas com dívida ativa, União, estados, Distrito Federal, municípios e quem compra bens ou imóveis.",
+  "Aguarda designação de relator na Comissão de Finanças e Tributação da Câmara desde 15/08/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:53:53Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2375149",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2304173",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 5.172, de 1966"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "22a0a0fe352074e4",
+ "hash_tramitacao": "bdb3e472335a10c8",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Dívida ativa é o registro oficial de dívidas não pagas com o poder público, como impostos atrasados. Pela lei, a venda de bens por devedor com dívida tributária inscrita é presumida como fraude.",
+  "na_pratica": [
+   "União, estados, Distrito Federal e municípios passam a ter de incluir no banco nacional quem tem dívida ativa com eles.",
+   "O banco fica em site da União e é gerido por um conselho com representantes dos entes federados.",
+   "As certidões devem informar a natureza da dívida, o ente que fez a inclusão e o prazo de validade."
+  ],
+  "hoje": "Hoje a lei presume fraude na venda ou oneração de bens por quem tem dívida tributária inscrita, salvo se o devedor reservou bens suficientes para pagá-la.",
+  "segundo_o_autor": "Segundo a justificação, quem compra um imóvel não consegue consultar a dívida ativa de todos os municípios e estados do país. O autor cita decisão do Superior Tribunal de Justiça em que um comprador perdeu um imóvel em Santa Catarina por dívida do antigo dono com município do Rio Grande do Sul. Segundo ele, um cadastro centralizado reduz esse risco.",
+  "depende_de": "Entra em vigor 180 dias após a publicação e depende de regulamento sobre gestão, prazos de inclusão, consultas e certidões.",
+  "gerado_em": "2026-12-22T15:53:53Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

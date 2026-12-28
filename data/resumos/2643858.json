@@ -1,0 +1,49 @@
+{
+ "id": 2643858,
+ "titulo": "Cria limite próprio de gasto com pessoal de 2% da receita para Defensorias Públicas estaduais",
+ "tldr": [
+  "As Defensorias estaduais e do DF ganham teto próprio de despesa com pessoal de 2% da receita corrente líquida, e o teto total dos estados sobe de 60% para 62%.",
+  "Defensorias Públicas dos estados e do Distrito Federal e os governos estaduais e do DF.",
+  "Apresentado em 14/08/2026, aguarda despacho do Presidente da Câmara dos Deputados para seguir às comissões."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T01:46:17Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2643858",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3172669",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei Complementar nº 101, de 2000",
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "81782f52297f3255",
+ "hash_tramitacao": "03c8e34899620fd1",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Lei de Responsabilidade Fiscal limita quanto cada governo e cada Poder pode gastar com pessoal, em percentuais da receita corrente líquida. A Defensoria Pública presta assistência jurídica gratuita.",
+  "na_pratica": [
+   "As Defensorias estaduais e do DF passam a ter teto de gasto com pessoal de 2% da receita corrente líquida do estado.",
+   "Defensorias que gastam menos chegam aos 2% aos poucos, reduzindo a diferença em pelo menos um quinto por ano.",
+   "As Defensorias passam a ter de cortar gastos quando a arrecadação cai e a prestar contas como os demais Poderes e o Ministério Público."
+  ],
+  "hoje": "O teto de gasto com pessoal dos estados é de 60% da receita corrente líquida, com 49% para o Executivo, 6% para o Judiciário, 3% para o Legislativo e 2% para o Ministério Público.",
+  "segundo_o_autor": "Segundo a justificação, a Constituição deu autonomia às Defensorias depois da lei fiscal de 2000, mas elas seguem dentro do limite do Executivo. O autor afirma que subir o teto total para 62% evita cortar a fatia de 49% do Executivo. Ele cita que proposta parecida foi aprovada no Congresso e vetada em 2012.",
+  "depende_de": "Entra em vigor na publicação; estados e DF têm 180 dias para adaptar suas Defensorias.",
+  "gerado_em": "2026-12-15T01:46:17Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

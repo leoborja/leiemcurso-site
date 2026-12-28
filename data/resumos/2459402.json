@@ -1,0 +1,47 @@
+{
+ "id": 2459402,
+ "titulo": "Muda o reajuste de benefícios do INSS para usar o mais vantajoso entre INPC, IPCA e IGP-M",
+ "tldr": [
+  "O reajuste anual dos benefícios do INSS deixa de seguir só o INPC e passa a usar o índice de inflação mais vantajoso para o beneficiário entre INPC, IPCA e IGP-M.",
+  "Aposentados, pensionistas e demais beneficiários do INSS.",
+  "Tramita junto (apensado) ao PL 2527/2021, com prioridade, sujeito a votação no Plenário. Em 22/12/2025, o PL 5653/2025 foi apensado a ele."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T14:22:03Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2459402",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2480125",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.213, de 1991"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "860cae216472b4ae",
+ "hash_tramitacao": "da767e4735c919ff",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Regime Geral de Previdência Social, pago pelo INSS, garante aposentadorias e outros benefícios a quem contribui. INPC, IPCA e IGP-M são índices que medem a inflação.",
+  "na_pratica": [
+   "O INSS passa a reajustar os benefícios uma vez por ano, na data do reajuste do salário mínimo, pelo índice mais vantajoso entre INPC, IPCA e IGP-M.",
+   "O reajuste continua proporcional ao tempo desde o início do benefício ou desde o último reajuste."
+  ],
+  "hoje": "Hoje os benefícios são reajustados todo ano, na data do reajuste do salário mínimo, apenas pelo INPC, índice calculado pelo IBGE.",
+  "segundo_o_autor": "Segundo a justificação, o INPC é hoje a referência para o reajuste, mas outros índices podem ser mais vantajosos em momentos econômicos atípicos. O autor afirma que aplicar o melhor dos três índices preserva o poder de compra dos beneficiários. Ele diz que a mudança atende milhões de pessoas que dependem da Previdência.",
+  "depende_de": "Entra em vigor na publicação; o texto não indica a fonte dos recursos para o reajuste maior.",
+  "gerado_em": "2026-12-22T14:22:03Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

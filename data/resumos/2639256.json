@@ -1,0 +1,45 @@
+{
+ "id": 2639256,
+ "titulo": "Cria acordo em que o SUS paga remédios para doenças raras conforme o resultado do tratamento",
+ "tldr": [
+  "O Ministério da Saúde passa a poder comprar remédios caros para doenças raras com pagamento ligado aos resultados nos pacientes, com modelos como reembolso condicionado e teto de gasto.",
+  "Pacientes com doenças raras e ultrarraras atendidos pelo SUS, o Ministério da Saúde e fabricantes desses remédios.",
+  "Aguarda parecer na Comissão de Saúde da Câmara; o prazo de emendas terminou em 28/10/2026 sem emendas. Uma audiência pública sobre o tema foi aprovada em 12/08/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:49:31Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2639256",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3161890",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "6c2611ad914b6611",
+ "hash_tramitacao": "3b5671a299d201f5",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Medicamentos órfãos são remédios feitos para doenças raras (até sessenta e cinco pessoas em cada cem mil habitantes) ou ultrarraras. Pelo texto, os acordos de compra são feitos pela União, por meio do Ministério da Saúde.",
+  "na_pratica": [
+   "A União, pelo Ministério da Saúde, pode fechar acordos com fabricantes em que o valor e a continuidade do pagamento dependem de resultados do tratamento definidos antes.",
+   "Os acordos podem prever pagamento por desempenho, reembolso condicionado, preço por resultado ou limite máximo de gasto.",
+   "Cada acordo depende de uma avaliação técnica prévia do remédio, que deve levar em conta a falta de estudos clínicos amplos em doenças raras.",
+   "O governo deve divulgar periodicamente os resultados, os valores e o impacto no orçamento, salvo dados protegidos por sigilo comercial."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o SUS paga por volume e assume sozinho o risco de remédios caros cuja eficácia é incerta, e os gastos com ações judiciais para obtê-los crescem. O autor afirma que ligar o pagamento ao resultado divide esse risco com o fabricante. Ele cita países como Reino Unido, Itália e França e um primeiro acordo desse tipo firmado no SUS para atrofia muscular espinhal tipo 1.",
+  "depende_de": "Depende de regulamentação pelo Poder Executivo federal, que definirá procedimentos e critérios; a lei entra em vigor na publicação.",
+  "gerado_em": "2026-12-23T00:49:31Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

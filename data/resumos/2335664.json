@@ -1,0 +1,50 @@
+{
+ "id": 2335664,
+ "titulo": "Cria regras para contratos de médicos que prestam serviço sem vínculo de emprego",
+ "tldr": [
+  "Contratos com médicos prestadores de serviço passam a ter de prever serviço, prazo, valor, carga horária com adicional mínimo de 50% e intervalo. A lei também garante 30 dias de afastamento anual remunerado e proteção à gestante.",
+  "Médicos contratados como prestadores de serviço, empresas que intermedeiam esse trabalho e hospitais e órgãos públicos ou privados que os contratam.",
+  "Aguarda parecer na Comissão de Saúde da Câmara, que designou novo relator em 16/05/2025. O relator anterior deu parecer pela rejeição em 07/05/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T01:21:45Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2335664",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2210054",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Decreto-Lei nº 5.452, de 1943",
+  "Lei nº 14.133, de 2021"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "e5fa6c343078cefe",
+ "hash_tramitacao": "512ffc910a55d634",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Muitos médicos trabalham sem carteira assinada, como pessoa física ou empresa contratada por hospitais e órgãos públicos, às vezes por meio de empresas intermediárias. O texto não vale para relações que configurem emprego pela CLT nem para contratos direto entre médico e paciente.",
+  "na_pratica": [
+   "Quem contrata médicos deve firmar contrato com serviço, local, prazo, valor, reajuste, carga horária máxima e intervalo de 30 minutos a duas horas em jornadas acima de seis horas.",
+   "O médico ganha direito a afastar-se 30 dias por ano sem perder a remuneração, podendo dividir em até três períodos de no mínimo 5 dias.",
+   "Quem contrata responde pelo pagamento se a intermediária não pagar, e responde junto com a intermediária, mesmo sem culpa, se não fiscalizar o contrato.",
+   "A médica grávida tem o contrato mantido e tem direito a ser afastada de atividades insalubres durante a gestação e a amamentação."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, médicos são submetidos a contratos impostos, sem poder negociar, e ficam sem férias, 13º salário, FGTS e verbas de rescisão. O autor afirma que as leis de terceirização tratam a medicina como qualquer profissão. Segundo ele, uma lei específica equilibra a relação entre o médico e quem contrata seus serviços.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-23T01:21:45Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

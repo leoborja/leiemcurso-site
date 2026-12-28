@@ -1,0 +1,47 @@
+{
+ "id": 1202503830,
+ "titulo": "Proíbe municípios de criar exigências extras para repassar dinheiro de emendas parlamentares estaduais",
+ "tldr": [
+  "Municípios que intermediam emendas estaduais obrigatórias não podem pedir documentos ou condições fora do ato que autoriza o repasse e têm 20 dias úteis para repassar o dinheiro ao beneficiário.",
+  "Municípios mineiros, entidades beneficiárias de emendas parlamentares estaduais, como hospitais filantrópicos e associações.",
+  "Virou a Lei 26.081/2026, sancionada em 27/11/2026 e publicada em 28/11/2026. O texto aprovado foi um substitutivo com uma emenda de Plenário."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T00:23:24Z",
+ "revisado": false,
+ "url_fonte": "https://www.almg.gov.br/projetos-de-lei/PL/3830/2025",
+ "url_inteiro_teor": "https://www.almg.gov.br/atividade-parlamentar/projetos-de-lei/texto/?tipo=PL&num=3830&ano=2025",
+ "inteiro_teor": "completo",
+ "texto_final": "https://www.almg.gov.br/legislacao-mineira/texto/LEI/26081/2026/",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "487e00154068a846",
+ "hash_tramitacao": "be1340cc851be5a7",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Emendas parlamentares são partes do orçamento estadual que os deputados indicam para destinos definidos. Algumas têm execução obrigatória e chegam ao beneficiário por meio de um município, na chamada transferência com finalidade definida.",
+  "na_pratica": [
+   "Municípios ficam proibidos de exigir dos beneficiários documentos ou condições não previstos no ato que autoriza o repasse.",
+   "Municípios não podem atrasar ou travar a execução sem impedimento técnico registrado no sistema estadual de gestão de convênios.",
+   "O município deve repassar o dinheiro ao beneficiário em 20 dias úteis e, se for executar ele mesmo, iniciar as providências em 30 dias úteis.",
+   "Responsáveis que descumprirem ficam sujeitos à tomada de contas especial, com sanções, além de punições penais, civis e administrativas."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, alguns municípios e fundos, sobretudo na saúde, criam exigências fora das normas para atrasar ou impedir repasses de emendas. O autor afirma que vedar essas exigências protege hospitais filantrópicos e entidades sociais. Ele diz que tais condutas podem configurar improbidade administrativa e crime de responsabilidade.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-15T00:23:24Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

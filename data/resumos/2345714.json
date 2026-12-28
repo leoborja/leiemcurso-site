@@ -1,0 +1,47 @@
+{
+ "id": 2345714,
+ "titulo": "Permite usar regras do Código de Processo Civil em processos penais quando faltar norma específica",
+ "tldr": [
+  "Quando a lei penal não tiver regra para uma situação do processo, o juiz poderá aplicar as regras do Código de Processo Civil, como já ocorre em processos eleitorais, trabalhistas e administrativos.",
+  "Juízes, advogados, Ministério Público e pessoas que respondem ou acompanham processos criminais.",
+  "Aprovado em caráter final na Comissão de Constituição e Justiça da Câmara em 22/08/2023, foi enviado ao Senado em 01/11/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:09:11Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2345714",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2230994",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.105, de 2015"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "f1948e210f539087",
+ "hash_tramitacao": "b0b1d1df2a383fdd",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Código de Processo Civil define o passo a passo dos processos na Justiça comum. Os processos criminais seguem outro código, o Código de Processo Penal.",
+  "na_pratica": [
+   "Juízes de processos criminais passam a poder usar as regras do Código de Processo Civil quando faltar norma própria.",
+   "As regras do Código de Processo Civil servem para completar lacunas do processo penal."
+  ],
+  "hoje": "O Código de Processo Civil diz que suas regras valem para completar processos eleitorais, trabalhistas e administrativos sem regra própria, e não cita o processo penal.",
+  "segundo_o_autor": "Segundo a justificação, o projeto reapresenta proposta arquivada no Senado. O autor afirma que regras do processo civil já são usadas com frequência para cobrir lacunas do processo penal, como a suspeição do juiz por motivo íntimo. Segundo ele, prever isso expressamente evita interpretações contrárias, desde que a regra seja compatível com o processo penal.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-23T00:09:11Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

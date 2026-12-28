@@ -1,0 +1,47 @@
+{
+ "id": 2457468,
+ "titulo": "Transfere ao antigo dono multas de trânsito lançadas no sistema depois da venda do veículo",
+ "tldr": [
+  "Multas por infrações do antigo dono que só aparecem no sistema nacional depois da transferência deixam de ficar ligadas ao carro e ao novo dono e passam para o registro de quem cometeu a infração.",
+  "Quem compra ou vende veículos e os órgãos de trânsito estaduais e do Distrito Federal.",
+  "Aprovado nas comissões da Câmara, foi enviado ao Senado em 18/03/2026, onde aguarda análise."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:02:24Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2457468",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2474800",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.503, de 1997"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "07737060ca3ca13d",
+ "hash_tramitacao": "4989c4ab81196d75",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Renainf é o registro nacional de infrações de trânsito, onde as multas são lançadas. A transferência de um veículo vendido é registrada no órgão de trânsito do estado ou do Distrito Federal.",
+  "na_pratica": [
+   "Multas do antigo dono lançadas no Renainf após a transferência registrada deixam de ficar vinculadas ao veículo.",
+   "O novo proprietário deixa de responder por essas multas, que passam ao prontuário de quem cometeu a infração."
+  ],
+  "hoje": "Hoje o Código de Trânsito divide a responsabilidade entre condutor e proprietário, e o dono responde se não indicar o condutor em 30 dias, sem regra própria para multas lançadas após a venda.",
+  "segundo_o_autor": "Segundo a justificação, o órgão de trânsito pode levar até 360 dias para lançar uma multa, e o carro pode ser vendido antes disso. O novo dono descobre a multa depois, ao licenciar ou revender, e o antigo dono às vezes recusa pagar. O autor afirma que a regra resolve isso ao deixar a multa com o real infrator.",
+  "depende_de": "Entra em vigor 360 dias depois de publicada.",
+  "gerado_em": "2026-12-23T00:02:23Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

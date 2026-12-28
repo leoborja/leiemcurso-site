@@ -1,0 +1,48 @@
+{
+ "id": 2372070,
+ "titulo": "Define número máximo de deputados federais e regras para dividir as vagas entre os estados",
+ "tldr": [
+  "A Câmara teria um teto de deputados, divididos conforme a população medida pelo IBGE no ano anterior à eleição, com mínimo de oito por estado e setenta para o mais populoso.",
+  "Estados, Distrito Federal, eleitores, partidos e Tribunais Regionais Eleitorais.",
+  "Retirado pelo autor em 06/07/2023, três dias após ser apresentado."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T16:33:16Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2372070",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2295123",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "bdba3db7b6224fa6",
+ "hash_tramitacao": "5df65d864be3c451",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Constituição manda que uma lei complementar fixe o total de deputados federais e quantos cada estado elege, conforme a população.",
+  "na_pratica": [
+   "O número de deputados federais fica limitado a um teto fixado no texto, com base em dados de população do IBGE do ano anterior à eleição.",
+   "Nenhum estado pode ter menos de oito deputados federais, e o estado mais populoso terá setenta.",
+   "A Câmara dos Deputados deve informar aos Tribunais Regionais Eleitorais e aos partidos o número de vagas em disputa."
+  ],
+  "hoje": "A Constituição exige ajuste das vagas no ano anterior às eleições, conforme a população, com no mínimo oito e no máximo setenta deputados por estado.",
+  "segundo_o_autor": "Segundo a justificação, o texto cumpre a regra da Constituição que pede lei complementar sobre o tema. O autor afirma que o projeto garante a atualização do número de deputados por estado com dados do IBGE do ano anterior às eleições.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-22T16:33:16Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

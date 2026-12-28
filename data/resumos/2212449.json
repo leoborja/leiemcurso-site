@@ -1,0 +1,49 @@
+{
+ "id": 2212449,
+ "titulo": "Permite desconto para quitar antes do prazo dívidas do Fies e do Minha Casa Minha Vida",
+ "tldr": [
+  "Quem está em dia com o Fies pode ter até 30% da dívida abatida ao quitar antes do prazo. No Minha Casa Minha Vida, o banco fica autorizado a dar desconto para quitação antecipada.",
+  "Estudantes com financiamento do Fies e famílias com financiamento do Minha Casa Minha Vida que estão com as parcelas em dia.",
+  "A Comissão de Educação aprovou parecer favorável, com texto alternativo, em 23/08/2023. Aguarda relator na Comissão de Finanças e Tributação."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:49:54Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2212449",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1780617",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 10.260, de 2001",
+  "Lei nº 11.977, de 2019"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "a4e9ac2ad0114d3f",
+ "hash_tramitacao": "21042216f708e0b6",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Fies é um fundo federal ligado ao Ministério da Educação que financia cursos superiores pagos. O Minha Casa Minha Vida é um programa federal de financiamento de moradia para famílias de baixa renda.",
+  "na_pratica": [
+   "Estudantes em dia com o Fies podem ter até 30% do saldo da dívida abatido ao quitar tudo antes, não importa quando assinaram o contrato.",
+   "Bancos que financiam o Minha Casa Minha Vida ficam autorizados a dar desconto a quem está em dia e quitar a dívida antecipadamente.",
+   "O desconto no Minha Casa Minha Vida segue regulamento do Poder Executivo, conforme a faixa de renda da família."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, os dois programas ampliam o acesso à moradia e ao ensino superior. O autor afirma que um incentivo ao pagamento antecipado reduz atrasos e evita que a dívida cresça a ponto de a pessoa perder a casa ou o financiamento. Segundo ele, a medida favorece quem paga em dia e devolve dinheiro aos cofres públicos.",
+  "depende_de": "O desconto do Minha Casa Minha Vida depende de regulamento do Poder Executivo; a lei entra em vigor na publicação.",
+  "gerado_em": "2026-12-22T15:49:54Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

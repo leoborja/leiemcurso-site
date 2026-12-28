@@ -1,0 +1,46 @@
+{
+ "id": 2566553,
+ "titulo": "Define quando se verifica a idade mínima de candidatos e exige panfletos em Braille em eleições majoritárias",
+ "tldr": [
+  "A idade mínima para concorrer é verificada na posse, para cargos do Executivo, ou em outras datas para o Legislativo. Candidatos a cargos majoritários que distribuem folhetos devem oferecer parte em Braille.",
+  "Candidatos, partidos, eleitores cegos ou com baixa visão e a Justiça Eleitoral.",
+  "Virou a Lei 15.230, sancionada em 02/10/2025, no mesmo dia da aprovação no Plenário da Câmara."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-14T23:35:52Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2566553",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3011251",
+ "inteiro_teor": "completo",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/L15230.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "c1ef15c6f10f86fa",
+ "hash_tramitacao": "15059e63e3e1e59b",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Constituição fixa idades mínimas para disputar cada cargo. A Lei das Eleições regula registro de candidaturas e propaganda eleitoral.",
+  "na_pratica": [
+   "Para presidente, governador e prefeito, a idade mínima é verificada na data da posse.",
+   "Para vereador, conta a data limite do pedido de registro; para deputados e senadores, a posse presumida, até 90 dias após a eleição da Mesa Diretora.",
+   "Candidatos a cargos majoritários que distribuem folhetos devem oferecer uma parte em Braille, em proporção definida pelo Tribunal Superior Eleitoral."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a convenção da ONU sobre pessoas com deficiência proíbe discriminação e garante participação plena na sociedade. O autor afirma que panfletos em Braille permitem a pessoas com deficiência visual conhecer as propostas dos candidatos.",
+  "depende_de": "Entra em vigor na publicação; a proporção de panfletos em Braille depende de resolução do Tribunal Superior Eleitoral.",
+  "gerado_em": "2026-12-14T23:35:52Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

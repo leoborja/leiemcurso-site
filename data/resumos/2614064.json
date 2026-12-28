@@ -1,0 +1,45 @@
+{
+ "id": 2614064,
+ "titulo": "Cria programa para reduzir desperdício de remédios, insumos e exames no SUS",
+ "tldr": [
+  "O SUS passa a ter controle informatizado de estoque e validade de remédios, pode transferir remédios entre unidades, deve confirmar exames antes da data e publicar relatórios sobre perdas.",
+  "Unidades e gestores do SUS, profissionais de saúde, pacientes e o Conselho Nacional de Saúde.",
+  "Aguarda parecer do relator na Comissão de Saúde. O prazo para emendas terminou em 11/12/2026 sem emendas."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:22:47Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2614064",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3109684",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "e97be505ef8b2bd0",
+ "hash_tramitacao": "3b83753187d776bc",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "",
+  "na_pratica": [
+   "O Poder Executivo deve criar controle informatizado de estoque, validade e entrega de remédios nas unidades do SUS.",
+   "Unidades de saúde podem transferir remédios entre si quando houver risco de vencimento ou pouca procura.",
+   "Unidades devem confirmar exames com o paciente antes; faltas sem justificativa podem mudar a prioridade de novos agendamentos.",
+   "Relatórios sobre remédios vencidos, faltas em exames e custos do desperdício devem ir a portal de transparência e ao Conselho Nacional de Saúde."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, remédios vencidos, falhas de logística, faltas em exames e exames repetidos causam perdas ao SUS, enquanto falta acesso a parte da população. O autor cita visita da Câmara a um almoxarifado do Ministério da Saúde que concluiu que desde 2019 foram descartados insumos de cerca de R$ 2,2 bilhões. Ele afirma que sistemas integrados e redistribuição de remédios reduzem essas perdas.",
+  "depende_de": "O Poder Executivo deve regulamentar em 180 dias; os gastos saem do orçamento já previsto, que pode ser aumentado se necessário.",
+  "gerado_em": "2026-12-23T00:22:47Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "id": 338659,
+ "titulo": "Cria título de eleitor em cartão magnético com senha e permite votar em qualquer seção do país",
+ "tldr": [
+  "Quem tiver o título em cartão com senha pode votar em qualquer seção com urna eletrônica, apresentando também documento com foto. Quem foi mesário nas três últimas eleições não poderá ser nomeado de novo.",
+  "Eleitores, mesários e presidentes de mesa receptora de votos, e a Justiça Eleitoral.",
+  "Tramita junto com o PL 169/2003, que ainda será votado pelo Plenário. O último andamento é de 18/03/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T04:33:05Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=338659",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=430709",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.504",
+  "Lei nº 4.737, de 1965"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "00ffd8ae7e8dd5d1",
+ "hash_tramitacao": "25302f7991e457ec",
+ "tentativa": 4,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A mesa receptora é o grupo de eleitores convocados pela Justiça Eleitoral para trabalhar na seção no dia da eleição. O Tribunal Superior Eleitoral organiza as eleições e emite o título de eleitor.",
+  "na_pratica": [
+   "O título de eleitor passa a ser emitido como cartão magnético, com senha pessoal que o eleitor pode trocar no cartório eleitoral.",
+   "O eleitor com esse cartão e documento com foto pode votar em qualquer seção com urna eletrônica; os dados são conferidos online na base do TSE.",
+   "Fica proibido nomear como presidente de mesa ou mesário quem já exerceu a função nas três últimas eleições.",
+   "O TSE deve definir o que fazer quando a urna falha e como justifica o voto quem chega a uma seção sem urna funcionando."
+  ],
+  "hoje": "Nas seções com urna eletrônica, só pode votar quem está na lista de eleitores daquela seção. A lei proíbe nomear menores de dezoito anos como mesários.",
+  "segundo_o_autor": "Segundo a justificação, o cartão leva adiante a informatização das eleições e permite votar fora da cidade onde o eleitor está registrado. A conferência do título seria feita com senha, online, como os bancos fazem no acesso às contas. O autor afirma que isso acabaria com a necessidade de justificar a falta de voto. Segundo ele, chamar sempre os mesmos mesários os deixa mais expostos à pressão de quem quer fraudar a eleição.",
+  "depende_de": "O TSE deve publicar instruções, inclusive de segurança dos dados, e adaptar as urnas. O texto não marca prazo para trocar os títulos.",
+  "gerado_em": "2026-12-23T04:33:05Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

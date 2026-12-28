@@ -1,0 +1,50 @@
+{
+ "id": 2349786,
+ "titulo": "Muda as regras do imposto sobre terras rurais e o critério de tamanho dos imóveis livres do tributo",
+ "tldr": [
+  "Pequenas propriedades rurais livres do imposto passam a ser as de até quatro módulos fiscais, e a tabela de alíquotas do ITR é substituída por uma nova.",
+  "Proprietários de imóveis rurais que pagam o ITR, em especial pequenos produtores e agricultores familiares.",
+  "Está na Comissão de Agricultura da Câmara; em 02/12/2026 foi retirado de pauta e devolvido ao relator para reexame."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:00:14Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2349786",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2238878",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.393, de 1996",
+  "Lei nº 11.326, de 2006"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "bada2ba2fd6498bb",
+ "hash_tramitacao": "339e4d5f2d2ac20c",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O ITR é o imposto federal cobrado todo ano de quem é dono ou possui imóvel fora da zona urbana. O valor depende do tamanho da área e do quanto a terra é usada. Módulo fiscal é uma medida de área que varia por município.",
+  "na_pratica": [
+   "Imóveis de até quatro módulos fiscais explorados pelo dono, só ou com a família, e que não tenha outro imóvel, ficam fora da cobrança do ITR.",
+   "O dono de vários imóveis cuja soma fique dentro desse limite pode ter isenção, se explorar a terra só ou com a família.",
+   "Imóveis sem área aproveitável depois dos descontos previstos na lei passam a ser declarados isentos.",
+   "A nova tabela fixa alíquotas de 0,01% a 5%, conforme o tamanho do imóvel e o grau de uso da terra."
+  ],
+  "hoje": "Hoje a pequena gleba livre do imposto tem até 100 hectares na Amazônia Ocidental e no Pantanal, até 50 hectares no Polígono das Secas e na Amazônia Oriental, e até 30 hectares no resto do país.",
+  "segundo_o_autor": "Segundo a justificação, falta um critério técnico para definir pequena gleba rural e o valor da terra usado no cálculo é pouco atualizado. O autor afirma que muitos produtores consideram o imposto alto em relação à renda da propriedade. Segundo ele, o produtor não deve pagar mais porque não conseguiu vender a produção ou sofreu perdas fora do seu controle.",
+  "depende_de": "O texto não traz data de vigência nem indica como será compensada a perda de arrecadação.",
+  "gerado_em": "2026-12-22T04:00:14Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "id": 2353511,
+ "titulo": "Permite protestar em cartório decisão judicial definitiva sem esperar o prazo de pagamento voluntário",
+ "tldr": [
+  "O credor com decisão judicial definitiva e de valor já calculado poderá levá-la a protesto em cartório logo, sem esperar o prazo dado ao devedor para pagar por conta própria.",
+  "Credores e devedores em processos civis com decisão definitiva de cobrança, e cartórios de protesto.",
+  "Aprovado na Câmara, com redação final aprovada pela Comissão de Constituição e Justiça em 06/05/2025. Enviado ao Senado em 23/05/2025, onde aguarda análise."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:03:27Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2353511",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2249852",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.105, de 2015"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "ffedf762e96ba3f5",
+ "hash_tramitacao": "54ece4b6eb709030",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Protesto é o registro em cartório de uma dívida não paga, que a torna pública e pode sujar o nome do devedor. Uma decisão judicial que não admite mais recurso pode ser protestada pelo credor.",
+  "na_pratica": [
+   "O credor passa a poder protestar a decisão definitiva assim que ela tiver valor certo, sem aguardar o prazo de pagamento voluntário.",
+   "A certidão da decisão, entregue em 3 dias, deixa de ter de informar a data em que terminou o prazo para pagamento voluntário."
+  ],
+  "hoje": "A decisão judicial definitiva só pode ser protestada depois de vencido o prazo para o devedor pagar voluntariamente, e a certidão deve indicar a data desse vencimento.",
+  "segundo_o_autor": "Segundo a justificação, para protestar hoje o credor precisa iniciar a fase de cobrança no processo e esperar 15 dias da intimação do devedor, o que gera custas e honorários. O autor afirma que, com a mudança, basta a decisão ser definitiva e ter valor certo. Segundo ele, se o devedor pagar após o protesto, a cobrança judicial nem precisa seguir.",
+  "depende_de": "Entra em vigor na data da publicação, sem depender de regulamentação.",
+  "gerado_em": "2026-12-23T00:03:27Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

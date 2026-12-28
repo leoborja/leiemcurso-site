@@ -1,0 +1,50 @@
+{
+ "id": 2653940,
+ "titulo": "Amplia a devolução dos novos impostos sobre consumo a famílias com renda até o dobro da média nacional",
+ "tldr": [
+  "O cashback da CBS e do IBS deixa de valer só para famílias do CadÚnico com renda de até meio salário mínimo por pessoa e passa a alcançar quem ganha menos que o dobro da renda média por pessoa medida pelo IBGE.",
+  "Famílias com renda por pessoa abaixo do dobro da média nacional, a União, estados, municípios e o Comitê Gestor do IBS.",
+  "Apresentado na Câmara em 13/11/2026, será votado no Plenário. Aguarda despacho da Presidência da Câmara."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T05:10:09Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2653940",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3195943",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei Complementar nº 214, de 2025",
+  "Lei nº 5.172, de 1966"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "a34a9f61ece6046e",
+ "hash_tramitacao": "bf92aeedb169d5cf",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A CBS (federal) e o IBS (de estados e municípios) são os novos impostos sobre consumo da reforma tributária. A lei prevê devolver parte deles a famílias de baixa renda, o chamado cashback: a CBS é devolvida pela União, e o IBS, por estados e municípios.",
+  "na_pratica": [
+   "Famílias com renda por pessoa até a média nacional recebem de volta 100% da CBS e do IBS pagos no consumo.",
+   "Acima da média, a devolução cai aos poucos até zero quando a renda por pessoa chega ao dobro da média.",
+   "É criado um cadastro nacional complementar ao CadÚnico, e quem não está no CadÚnico ou não declara imposto de renda também pode se habilitar.",
+   "Quem receber valor indevido por informação falsa deve devolver com correção pela taxa Selic."
+  ],
+  "hoje": "A devolução vale para famílias do CadÚnico com renda de até meio salário mínimo por pessoa: em regra 20% da CBS e do IBS, e 100% da CBS em gás de botijão, luz, água, esgoto e telefone.",
+  "segundo_o_autor": "Segundo a justificação, o imposto sobre consumo pode pesar proporcionalmente mais na renda das famílias mais pobres. O autor afirma que a devolução direciona o benefício à condição econômica de quem consome, sem depender só da classificação de cada produto. O autor cita um custo estimado de R$ 22,68 bilhões anuais, em cenário preliminar sujeito a validação.",
+  "depende_de": "Só produz efeito a partir de data fixada em lei, após estudo de impacto e medidas no orçamento; plano de implantação em até 180 dias. Entra em vigor noventa dias após publicada.",
+  "gerado_em": "2026-12-22T05:10:09Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

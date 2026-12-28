@@ -1,0 +1,51 @@
+{
+ "id": 2640637,
+ "titulo": "Define regras nacionais para integrar e padronizar dados estatísticos, geográficos e administrativos públicos",
+ "tldr": [
+  "Órgãos federais passam a seguir princípios e padrões técnicos comuns para compartilhar dados entre si, com regras de segurança e proteção de dados pessoais. Estados e municípios podem aderir de forma voluntária.",
+  "Órgãos e entidades da administração pública federal; estados, Distrito Federal e municípios que aderirem por acordo.",
+  "Tramita junto com outro projeto (apensado), na Comissão de Ciência, Tecnologia e Inovação da Câmara, que designou relator em 10/11/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:43:49Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2640637",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3164391",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 13.709, de 2018",
+  "Lei nº 12.527, de 2011",
+  "Lei nº 5.534, de 1968"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "34286f8e914faf20",
+ "hash_tramitacao": "ba2b62dd9a81bd60",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Órgãos públicos produzem dados estatísticos (como os do IBGE), geográficos (mapas e localização) e administrativos (cadastros). O texto trata de como esses dados são combinados e trocados entre órgãos, sob a Lei Geral de Proteção de Dados e a Lei de Acesso à Informação.",
+  "na_pratica": [
+   "Órgãos federais devem compartilhar só os dados estritamente necessários, com controle de acesso, registro de quem consulta e auditoria.",
+   "O Poder Executivo federal pode fixar padrões técnicos nacionais, com preferência por padrões abertos.",
+   "Fica proibido usar dados colhidos para estatística em fiscalização ou punição de pessoas específicas.",
+   "Órgãos federais têm 24 meses, após a regulamentação, para adaptar seus sistemas."
+  ],
+  "hoje": "A lei atual já diz que informações dadas ao IBGE são sigilosas, só servem para estatística e não podem ser prova em processo administrativo, fiscal ou judicial.",
+  "segundo_o_autor": "Segundo a justificação, os dados públicos estão espalhados em sistemas que não conversam entre si, o que aumenta custos e atrapalha o planejamento de políticas. O autor afirma que diretrizes comuns permitem trocar dados com segurança, respeitando a autonomia de estados e municípios por meio de adesão voluntária. Ele cita decisões do Supremo que exigem finalidade e salvaguardas no compartilhamento de dados.",
+  "depende_de": "Entra em vigor 180 dias após a publicação; o Poder Executivo deve regulamentar em 180 dias, e os gastos devem seguir as regras orçamentárias e fiscais.",
+  "gerado_em": "2026-12-23T00:43:49Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

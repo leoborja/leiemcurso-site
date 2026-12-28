@@ -1,0 +1,49 @@
+{
+ "id": 2371592,
+ "titulo": "Reduz juros sobre multas tributárias perdoadas em parcelamentos e impede que o desconto seja tributado",
+ "tldr": [
+  "Quando uma multa de imposto é reduzida ou perdoada em parcelamento ou acordo com o fisco, os juros cobrados sobre ela caem na mesma proporção. O desconto não conta como receita para cobrança de tributos.",
+  "Pessoas e empresas que aderiram a parcelamentos ou acordos de dívidas com o fisco, inclusive programas como Refis e os do Simples Nacional.",
+  "Aguarda escolha de relator na Comissão de Finanças e Tributação da Câmara desde 26/09/2023. Depois passa pela Comissão de Constituição e Justiça e vai ao Plenário."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:44:31Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2371592",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2293711",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 5.172, de 1966",
+  "Lei nº 8.212, de 1991"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "400866f900c7c61f",
+ "hash_tramitacao": "aed4ed575341badc",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Código Tributário Nacional reúne as regras gerais de impostos. Parcelamento é a divisão de uma dívida com o fisco em prestações; transação é um acordo para quitá-la, às vezes com desconto em multas e juros.",
+  "na_pratica": [
+   "Contribuintes com multa perdoada no todo ou em parte em parcelamento ou acordo passam a ter os juros sobre essa multa reduzidos na mesma proporção.",
+   "O valor dos juros cortados não entra no cálculo do Imposto de Renda, da CSLL, do PIS/Pasep e da Cofins.",
+   "A regra vale como interpretação da lei, o que permite aplicá-la a casos passados, e alcança programas listados no texto, como Refis, Paes, Pert e Relp."
+  ],
+  "hoje": "O código diz que, salvo lei em contrário, parcelar uma dívida tributária não afasta a cobrança de juros e multas. Uma lei interpretativa pode valer para fatos passados.",
+  "segundo_o_autor": "Segundo a justificação, se a multa deixa de existir por anistia, os juros que incidiam sobre ela também devem deixar de existir. O autor afirma que o tema tem decisões divergentes no Superior Tribunal de Justiça e propõe uma regra interpretativa sobre esses juros. Ele também propõe mudar o código para que o perdão de multas e juros em parcelamento não seja tratado como receita tributável.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T15:44:31Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

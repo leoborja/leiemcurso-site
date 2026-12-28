@@ -1,0 +1,50 @@
+{
+ "id": 2440620,
+ "titulo": "Muda regras de energia no Amazonas para troca de controle da distribuidora e contratos de usinas a gás",
+ "tldr": [
+  "Permite transferir o controle da distribuidora em crise por valor simbólico, com alívios pagos por uma conta do setor elétrico; permite converter, a critério das vendedoras, contratos de usinas a gás em energia de reserva.",
+  "A distribuidora de energia do Amazonas, usinas a gás de Manaus, a Aneel, a Câmara de Comercialização de Energia Elétrica e consumidores de energia.",
+  "Perdeu a validade em 10/10/2024 sem ser votada pela comissão mista do Congresso. Em 11/12/2024 a Câmara recebeu o aviso do fim do prazo para o decreto legislativo."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T01:34:40Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2440620",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2451164",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 12.111, de 2009",
+  "Lei nº 12.783, de 2013"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "7b4b4c228ceb4b15",
+ "hash_tramitacao": "17afdbe22b40089d",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Conta de Consumo de Combustíveis é um fundo do setor elétrico que paga parte do custo de gerar energia nos Sistemas Isolados, áreas como boa parte do Amazonas que não estão ligadas à rede nacional. A Aneel, agência reguladora do setor, fiscaliza as distribuidoras.",
+  "na_pratica": [
+   "Se a Aneel reconhecer que a distribuidora não consegue mais prestar o serviço, um novo dono poderia assumir por valor simbólico, mostrando capacidade técnica e aporte de capital.",
+   "O novo contrato poderia ter, por até três ciclos de tarifa, alívios em metas de eficiência e perdas de energia, cobertos pela Conta de Consumo de Combustíveis.",
+   "Usinas a gás poderiam, se quisessem, trocar contratos com a distribuidora por contratos de energia de reserva; a Aneel teria quarenta e cinco dias para publicar as minutas.",
+   "Os alívios que estavam para vencer seriam adiados por 120 dias ou até a troca de controle, e o limite do reembolso ao nível eficiente de perdas seria revogado."
+  ],
+  "hoje": "A lei limita a quantidade de energia reembolsada nos Sistemas Isolados ao nível eficiente de perdas definido pela Aneel.",
+  "segundo_o_autor": "Segundo a exposição de motivos, a distribuidora do Amazonas enfrenta dificuldades financeiras e logo perderia alívios do contrato. A troca de controle por valor simbólico, com novo capital, devolveria o equilíbrio com menor efeito na tarifa, sem enriquecer o atual dono. O Ministério de Minas e Energia afirma ainda que o critério de perdas da Região Norte é mais alto que no resto do país e prejudica consumidores da região.",
+  "depende_de": "Entrava em vigor na publicação; dependia de atos da Aneel, como as minutas dos contratos em quarenta e cinco dias, e de decisão da agência sobre os planos de troca de controle.",
+  "gerado_em": "2026-12-23T01:34:40Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

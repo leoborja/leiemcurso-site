@@ -1,0 +1,50 @@
+{
+ "id": 2347116,
+ "titulo": "Define exigências para o aborto legal em caso de estupro, como comunicar o crime à polícia",
+ "tldr": [
+  "Para fazer o aborto permitido em caso de estupro, o serviço de saúde teria de registrar o relato, avisar a polícia e guardar provas do crime para entregar a ela.",
+  "Gestantes vítimas de estupro e serviços de saúde que realizam o aborto previsto em lei.",
+  "Retirado pelo autor: o pedido foi aceito pela Mesa da Câmara em 24/04/2023, e a retirada foi publicada em 26/04/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T16:33:16Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2347116",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2233011",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.080, de 1990",
+  "Decreto-Lei nº 2.848, de 1940",
+  "Lei nº 10.778, de 2003"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "eecd0ee3a3894411",
+ "hash_tramitacao": "c7baf524b1c2e814",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Código Penal não pune o aborto feito por médico quando a gravidez resulta de estupro e há consentimento da gestante. O texto altera a lei que organiza o SUS.",
+  "na_pratica": [
+   "Serviços de saúde devem emitir um relato detalhado assinado pela gestante e, se incapaz, também pelo representante legal, além de 2 profissionais de saúde.",
+   "O serviço deve comunicar o estupro à autoridade policial antes do aborto.",
+   "O serviço deve guardar possíveis provas do estupro e entregá-las de imediato à polícia ou aos peritos oficiais."
+  ],
+  "hoje": "O aborto em caso de estupro só exige consentimento da gestante ou do representante legal. Outra lei já obriga avisar a polícia em 24 horas sobre casos de violência contra a mulher atendidos na saúde.",
+  "segundo_o_autor": "Segundo a justificação, uma portaria de 2020 exigia comunicar o estupro à polícia, mas foi revogada em janeiro de 2023. O autor afirma que todo crime deve ser notificado para permitir investigar e prender o agressor. Ele argumenta que a lei já exige essa comunicação e que levá-la à lei do SUS reforça a regra.",
+  "depende_de": "Entraria em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T16:33:16Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

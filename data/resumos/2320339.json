@@ -1,0 +1,47 @@
+{
+ "id": 2320339,
+ "titulo": "Cria regras para atividades espaciais no Brasil, com licenças, fiscalização e registro de artefatos",
+ "tldr": [
+  "Lançamentos, satélites, turismo espacial e exploração de corpos celestes ligados ao Brasil passam a depender de licença e fiscalização da Agência Espacial Brasileira ou do Comando da Aeronáutica.",
+  "Empresas e órgãos públicos que fazem atividades espaciais, a Agência Espacial Brasileira e o Comando da Aeronáutica.",
+  "Virou a Lei 14.946 em 31/07/2024, com vetos parciais. O Congresso derrubou o veto parcial em 17/06/2025, e o trecho foi promulgado."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-14T23:46:52Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2320339",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2160326",
+ "inteiro_teor": "cortado",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/L14946.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "d6bcd537e02f40ce",
+ "hash_tramitacao": "02af4e682c865cf8",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Atividades espaciais incluem lançar foguetes, operar satélites e remover lixo espacial. A Agência Espacial Brasileira regula e fiscaliza as atividades civis, e o Comando da Aeronáutica, as de defesa.",
+  "na_pratica": [
+   "Operadores espaciais civis precisam de licença da Agência Espacial Brasileira e devem apresentar garantias ou seguros para obtê-la.",
+   "Operadores espaciais devem avisar a autoridade competente em até 24 horas sobre acidentes ou incidentes.",
+   "A agência deve criar, em até 180 dias, o Registro Espacial Brasileiro, onde os operadores registram seus artefatos.",
+   "A União pode explorar a infraestrutura e as atividades espaciais diretamente ou por terceiros, sem licitação."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o Brasil não tem uma lei geral sobre atividades espaciais, e muitas regras estão em normas abaixo da lei. O autor afirma que uma legislação abrangente atrairia atividades comerciais e favoreceria instalações como o Centro de Lançamento de Alcântara. O projeto original também criava em lei um sistema e uma política nacional do setor, um cadastro e uma rede de pesquisa, que não constam da lei.",
+  "depende_de": "Depende de regulamentos das autoridades espaciais, que devem ser atualizados em até 365 dias. A lei vale desde a publicação.",
+  "gerado_em": "2026-12-14T23:46:52Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

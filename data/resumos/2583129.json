@@ -1,0 +1,49 @@
+{
+ "id": 2583129,
+ "titulo": "Permite que profissionais de saúde assinem receitas, atestados e laudos com a conta Gov.br",
+ "tldr": [
+  "Médicos e outros profissionais de saúde poderão usar a assinatura eletrônica avançada, como a do Gov.br, em receitas de remédios controlados e atestados, sem precisar de certificado digital pago.",
+  "Profissionais de saúde, pacientes, farmácias e serviços que guardam prontuários digitais.",
+  "Na Comissão de Ciência, Tecnologia e Inovação, a relatoria deu parecer favorável com texto alternativo; o prazo para emendas terminou sem emendas em 10/12/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T03:41:12Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2583129",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3042865",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.787, de 2018",
+  "Lei nº 5.991, de 1973"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "c8c0301fdf7e3f8b",
+ "hash_tramitacao": "ae74733707a002fc",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A assinatura eletrônica avançada pode ser feita pela conta Gov.br. A qualificada usa certificado digital emitido pela ICP-Brasil, a infraestrutura oficial de certificação.",
+  "na_pratica": [
+   "Profissionais de saúde podem assinar atestados, prescrições, pedidos de exame e laudos com assinatura avançada, inclusive pelo Gov.br.",
+   "Receitas de remédios de controle especial e atestados digitais passam a valer com assinatura avançada ou qualificada.",
+   "Prontuários de pacientes digitalizados podem ser assinados com assinatura avançada ou qualificada, e não só com certificado da ICP-Brasil."
+  ],
+  "hoje": "Receitas de remédios controlados e atestados digitais exigem assinatura qualificada, e a digitalização de prontuários exige certificado da ICP-Brasil ou outro padrão aceito em lei.",
+  "segundo_o_autor": "Segundo a justificação, a lei ainda exige certificado digital da ICP-Brasil para alguns documentos de saúde, o que limita a digitalização dos serviços. O autor afirma que a assinatura do Gov.br, nos níveis prata e ouro, já oferece segurança e rastreabilidade. Segundo ele, aceitar essa assinatura reduz custos e burocracia.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T03:41:12Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

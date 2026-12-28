@@ -1,0 +1,47 @@
+{
+ "id": 2317981,
+ "titulo": "Prioriza a penhora do próprio imóvel na cobrança judicial de IPTU quando há dúvida sobre quem é o dono",
+ "tldr": [
+  "Na cobrança judicial de tributo sobre imóvel, se houver dúvida ou contestação sobre a propriedade, a Justiça deve penhorar primeiro o imóvel, e não o dinheiro de quem está no cadastro.",
+  "Quem aparece como dono de imóvel no cadastro da prefeitura sem ser mais o dono, os ocupantes do imóvel e os órgãos que cobram tributos imobiliários.",
+  "Aprovado na Comissão de Constituição e Justiça e de Cidadania da Câmara em 23/11/2023, sem ir ao Plenário, e enviado ao Senado em 08/02/2024, onde aguarda análise."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:10:13Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2317981",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2148606",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.105, de 2015"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "0620d2666a628d04",
+ "hash_tramitacao": "0495bdf06fda314e",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Penhora é a apreensão de bens de quem deve, ordenada pela Justiça para pagar a dívida. Na execução fiscal, o governo cobra na Justiça tributos não pagos, como o IPTU.",
+  "na_pratica": [
+   "Juízes passam a ter de priorizar a penhora do imóvel que gerou o tributo quando a propriedade estiver em dúvida ou for contestada.",
+   "Nesses casos, deixa de valer a prioridade da penhora em dinheiro para cobrar tributos sobre o imóvel."
+  ],
+  "hoje": "A penhora em dinheiro, inclusive em conta bancária, é a primeira da lista, e o juiz pode mudar a ordem dos demais bens conforme o caso. Imóveis vêm em quinto lugar.",
+  "segundo_o_autor": "Segundo a justificação, prefeituras cobram o IPTU de quem consta no cadastro, muitas vezes um antigo dono que vendeu o imóvel há anos e passa a ter contas bloqueadas. O autor afirma que penhorar o próprio imóvel obriga o ocupante real a se manifestar. Ele diz que hoje a dívida pode passar aos herdeiros do antigo dono.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-23T00:10:13Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

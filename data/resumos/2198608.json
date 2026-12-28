@@ -1,0 +1,45 @@
+{
+ "id": 2198608,
+ "titulo": "Institui prontuário eletrônico do paciente na rede pública de saúde",
+ "tldr": [
+  "Cria o prontuário eletrônico identificado pelo número do SUS do paciente, com uso de assinatura eletrônica para receitas, laudos e autorizações, e cria cadastro único de pacientes e profissionais.",
+  "Usuários da rede pública de saúde, profissionais de saúde e unidades de saúde públicas.",
+  "Tramita em conjunto com outro projeto no Plenário da Câmara, em regime de urgência, com último andamento em 04/12/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T01:26:25Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2198608",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1734541",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "74a99c34e7fb9d27",
+ "hash_tramitacao": "7fada5564e1b5430",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "",
+  "na_pratica": [
+   "Unidades da rede pública passam a exigir o número do SUS do paciente e abrir prontuário eletrônico, inclusive matriculando quem ainda não tem o número.",
+   "Resultados de exames, laudos, receitas e autorizações passam a poder ser enviados por meio eletrônico com assinatura eletrônica.",
+   "O Poder Executivo cria um cadastro único estadual de pacientes, profissionais e unidades de saúde, cada um com número nacional de identificação.",
+   "O prontuário eletrônico deve ser protegido por criptografia e sistema de segurança para preservar sigilo e privacidade."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o uso de tecnologia da informação contribui para melhorar a assistência ao paciente e reduzir erros, mas a adoção do prontuário eletrônico ainda é lenta. O autor argumenta que a entrada em vigor só no exercício seguinte evita o argumento de aumento de despesa, pois permite incluir o custo na proposta orçamentária.",
+  "depende_de": "Entra em vigor 180 dias após o início do primeiro exercício financeiro seguinte à publicação.",
+  "gerado_em": "2026-12-08T01:26:25Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

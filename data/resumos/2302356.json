@@ -1,0 +1,50 @@
+{
+ "id": 2302356,
+ "titulo": "Define regras para bicicletas elétricas e cicloelétricos e dá às prefeituras o poder de regular o uso",
+ "tldr": [
+  "Cria a figura do cicloelétrico, veículo elétrico de até 3 kW para trajetos curtos, com limites de velocidade e idade mínima de 16 anos. Inclui esses veículos nas multas de trânsito que protegem ciclistas.",
+  "Usuários de bicicletas elétricas e cicloelétricos, empresas de compartilhamento desses veículos, motoristas e prefeituras.",
+  "Tramita junto com o PL 3274/2019 e aguarda análise. O último andamento foi em 22/12/2025, quando outro projeto foi anexado a ele."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T01:09:18Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2302356",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2087787",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.503, de 1997",
+  "Lei nº 12.587, de 2012"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "3dc6bc55505c98f8",
+ "hash_tramitacao": "c9a18fedb9b21abf",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Micromobilidade é o deslocamento em distâncias curtas com veículos pequenos, como bicicletas e patinetes elétricos. As regras de trânsito estão no Código de Trânsito Brasileiro, e a Política Nacional de Mobilidade Urbana dá as diretrizes para o transporte nas cidades.",
+  "na_pratica": [
+   "Municípios e o Distrito Federal passam a regular e fiscalizar sozinhos o uso de cicloelétricos e os serviços de compartilhamento, com idade mínima de 16 anos.",
+   "Cicloelétricos acima de 0,5 kW devem ter cadastro municipal; se a prefeitura não criar o cadastro, eles são tratados como bicicletas.",
+   "Quem conduz cicloelétrico deve respeitar até 6 km/h em áreas de pedestres e até 25 km/h em ciclovias, e ter indicador de velocidade, campainha e luzes.",
+   "Quem conduz cicloelétrico levando passageiro ou carga que comprometa a segurança, sem luz à noite ou em vias acima de 50 km/h comete infração média, punida com multa."
+  ],
+  "hoje": "Hoje a Política Nacional de Mobilidade Urbana não define micromobilidade nem serviço de compartilhamento entre os conceitos que lista.",
+  "segundo_o_autor": "Segundo a justificação, os cicloelétricos são tratados como ciclomotores, o que impede seu uso em ciclovias e, na prática, também nas ruas, porque os órgãos de trânsito não estariam prontos para licenciá-los. O autor afirma que criar uma categoria própria dá segurança jurídica a usuários e empresas. Ele cita como vantagens a falta de poluição e a redução do trânsito de carros.",
+  "depende_de": "Entra em vigor na publicação; o cadastro dos veículos depende de cada município criá-lo.",
+  "gerado_em": "2026-12-23T01:09:18Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

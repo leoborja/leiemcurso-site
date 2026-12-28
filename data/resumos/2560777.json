@@ -1,0 +1,50 @@
+{
+ "id": 2560777,
+ "titulo": "Limita reajuste de planos de saúde de pessoas idosas à variação da renda média desse público e a no máximo 5%",
+ "tldr": [
+  "Planos de quem tem 60 anos ou mais só podem subir até a variação da renda média da pessoa idosa, com teto de 5% ou o índice da ANS, o que for menor. Fica proibido reajuste por faixa etária a partir dos 60 anos.",
+  "Pessoas com 60 anos ou mais que têm plano de saúde e as operadoras de planos individuais e coletivos.",
+  "Aguarda a escolha de relator na Comissão de Saúde da Câmara desde 28/10/2025. Depois passa pelas comissões de Defesa dos Direitos da Pessoa Idosa e de Constituição e Justiça."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T14:38:57Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2560777",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2999942",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.656, de 1998",
+  "Lei nº 10.741, de 2003"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "c69505ede6725881",
+ "hash_tramitacao": "cacfed8b6a4d7e89",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Planos de saúde são contratos privados pagos mensalmente pelo cliente a uma operadora. A Agência Nacional de Saúde Suplementar (ANS) regula e fiscaliza o setor.",
+  "na_pratica": [
+   "Operadoras não podem reajustar planos de clientes com 60 anos ou mais acima da variação da renda média da pessoa idosa, medida com dados do IBGE, Receita Federal e INSS.",
+   "O reajuste anual também não pode passar de 5% ou do índice autorizado pela ANS, valendo o menor.",
+   "A ANS deve manter um cadastro voluntário para acompanhar casos de pessoas idosas com reajustes abusivos ou cancelamento sem justificativa.",
+   "A operadora que descumprir paga multa de até R$ 1.000.000,00, devolve em dobro o que cobrou a mais e pode ter a venda de novos contratos suspensa."
+  ],
+  "hoje": "O Estatuto da Pessoa Idosa proíbe discriminar a pessoa idosa nos planos de saúde cobrando valores diferentes por causa da idade.",
+  "segundo_o_autor": "Segundo a justificação, os reajustes dos planos para pessoas idosas muitas vezes superam a inflação e a renda, que vem em grande parte de aposentadorias e pensões. O autor afirma que isso leva idosos a abandonar o plano quando mais precisam de cuidado médico. Segundo ele, ligar o reajuste à capacidade financeira do consumidor garante equilíbrio no contrato e acesso à saúde.",
+  "depende_de": "O Poder Executivo tem 120 dias para regulamentar e a ANS define os termos do teto; contratos em vigor têm 90 dias após a regulamentação para se adequar.",
+  "gerado_em": "2026-12-22T14:38:57Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

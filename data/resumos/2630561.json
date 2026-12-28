@@ -1,0 +1,49 @@
+{
+ "id": 2630561,
+ "titulo": "Limita os juros de empréstimos a pessoas físicas e MEI a duas vezes a taxa Selic",
+ "tldr": [
+  "Juros de cartão, cheque especial, empréstimo pessoal e financiamentos não poderão passar de duas vezes a Selic ao ano. Juros por atraso ficam em até 1% ao mês, e o custo total tem teto.",
+  "Bancos e empresas de crédito, consumidores pessoas físicas e microempreendedores individuais que tomam empréstimos.",
+  "Tramita com prioridade junto com outro projeto e depende de votação no Plenário da Câmara. Último andamento em 13/11/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:37:17Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2630561",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3143165",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.078"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "025c003900cec1fc",
+ "hash_tramitacao": "c991a9d7aa6f07e2",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Selic é a taxa básica de juros da economia, definida pelo Comitê de Política Monetária do Banco Central. Os bancos cobram dos clientes juros próprios, acima dela.",
+  "na_pratica": [
+   "Bancos não poderão cobrar juros anuais acima de duas vezes a Selic do dia da contratação, inclusive em renegociações; o teto muda sempre que a Selic mudar.",
+   "O custo total do empréstimo, somando juros, tarifas e seguros, não pode passar de uma vez e meia esse teto.",
+   "Quem cobrar acima do limite devolve em dobro o excesso e pode levar multa do Banco Central de até 0,5% da carteira de crédito ao consumidor por semestre.",
+   "Faturas de cartão devem mostrar a taxa do rotativo, o limite legal e quanto se pagará em 12 meses pagando só o mínimo."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, os juros cobrados das famílias ficam muito acima da Selic por concentração bancária e pouca concorrência, e o autor cita uma taxa de 747% ao ano no cartão parcelado. Ele afirma que hoje não há limite geral e que o controle é feito caso a caso na Justiça. Segundo ele, o teto ligado à Selic é simples e se ajusta à economia, e mais de 70 países têm limites parecidos.",
+  "depende_de": "Entra em vigor 90 dias após publicada; o Banco Central tem 60 dias para regulamentar, e contratos antigos têm 90 dias para se adaptar.",
+  "gerado_em": "2026-12-23T00:37:17Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

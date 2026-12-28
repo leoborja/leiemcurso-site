@@ -1,0 +1,47 @@
+{
+ "id": 2418649,
+ "titulo": "Garante aos benefícios do INSS acima do mínimo o mesmo reajuste do salário mínimo, com aumento real",
+ "tldr": [
+  "Aposentadorias e pensões do INSS acima do salário mínimo passam a ser corrigidas pelos mesmos índices do salário mínimo, incluindo o aumento acima da inflação, e não só pela inflação.",
+  "Aposentados, pensionistas e demais beneficiários do INSS que recebem mais que um salário mínimo.",
+  "Tramita junto com outro projeto (apensado), com prioridade, sujeito a votação no Plenário da Câmara. Em 13/03/2026 foi registrada a juntada de outro projeto."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T06:27:09Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2418649",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2389541",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.213, de 1991"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "f687a9a79fbc1aa6",
+ "hash_tramitacao": "bc62eeb886dd9197",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Regime Geral de Previdência Social é o sistema do INSS, que paga aposentadorias, pensões e outros benefícios aos trabalhadores que contribuem. A lei define como esses benefícios são reajustados a cada ano.",
+  "na_pratica": [
+   "O INSS passa a reajustar os benefícios, na data do reajuste do salário mínimo, pelo mesmo índice de inflação e pelo mesmo aumento real aplicados ao mínimo.",
+   "Deixa de valer a regra que manda descontar, no reajuste anual, o aumento que o benefício já teve por ter subido junto com o salário mínimo."
+  ],
+  "hoje": "Os benefícios são reajustados uma vez por ano só pela inflação medida pelo INPC, do IBGE. Quem teve aumento por causa da alta do salário mínimo tem esse ganho descontado no reajuste.",
+  "segundo_o_autor": "Segundo a justificação, benefícios acima do mínimo recebem só a correção pela inflação, enquanto o mínimo ganha também aumento real, e assim muitos acabam caindo para um salário mínimo após alguns anos. O autor cita que 12,3 milhões de benefícios estão acima do mínimo. Ele afirma que o projeto retoma a ideia de manter o valor em número de salários mínimos da concessão.",
+  "depende_de": "Entra em vigor na data da publicação; o texto não indica a fonte dos recursos para o reajuste maior.",
+  "gerado_em": "2026-12-22T06:27:09Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,51 @@
+{
+ "id": 2662695,
+ "titulo": "Proíbe emendas de comissão no orçamento e muda o cálculo do limite das emendas individuais",
+ "tldr": [
+  "Comissões do Congresso deixam de poder indicar gastos no orçamento federal. O limite das emendas individuais passa a partir do valor do orçamento de 2016, corrigido pela regra de limite de despesas.",
+  "Deputados, senadores, comissões do Congresso e o Poder Executivo federal, que executa o orçamento.",
+  "Apresentado na Câmara em 08/12/2026, ainda sem envio às comissões."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T01:25:38Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662695",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3211428",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei Complementar nº 210, de 2024",
+  "Constituição Federal",
+  "Lei Complementar nº 200, de 2023"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "ab03bc1881e1d4e6",
+ "hash_tramitacao": "80a3ec06f0c6e446",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Emendas parlamentares são indicações de deputados e senadores sobre onde aplicar parte do dinheiro do orçamento federal. Podem ser individuais, de bancadas estaduais ou de comissões do Congresso.",
+  "na_pratica": [
+   "Comissões permanentes da Câmara, do Senado e do Congresso ficam proibidas de apresentar e aprovar emendas ao orçamento anual.",
+   "O rito em que as comissões aprovam indicações dos líderes partidários após o orçamento ser publicado deixa de existir.",
+   "O limite das emendas individuais passa a ser o valor do orçamento de 2016, corrigido pela regra de crescimento do teto de gastos federal.",
+   "O limite das emendas de bancada estadual passa a ser o do ano anterior, corrigido pela mesma regra."
+  ],
+  "hoje": "A lei permite que comissões permanentes apresentem emendas para ações de interesse nacional ou regional, com ao menos 50% destinados à saúde.",
+  "segundo_o_autor": "Segundo a justificação, o aumento das emendas parlamentares fragmenta o orçamento e reduz a capacidade do Poder Executivo de planejar políticas públicas. Os autores afirmam que acabar com as emendas de comissão e mudar o cálculo das individuais devolve esse espaço. Eles citam uma redução estimada de R$ 22,7 bilhões nas emendas em 2026.",
+  "depende_de": "Entra em vigor na publicação, com efeitos a partir da elaboração da proposta de orçamento do ano seguinte.",
+  "gerado_em": "2026-12-15T01:25:38Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

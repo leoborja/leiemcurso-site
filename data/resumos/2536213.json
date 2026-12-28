@@ -1,0 +1,49 @@
+{
+ "id": 2536213,
+ "titulo": "Define regras nacionais para aplicar o teto salarial a servidores e políticos e limita verbas fora dele",
+ "tldr": [
+  "Todo pagamento público, inclusive bônus e atrasados pagos por decisão judicial, passa a contar para o teto salarial; só uma lista fechada de verbas, como diárias e auxílio-alimentação, fica de fora.",
+  "Servidores, militares, membros de Poder, políticos, empregados de estatais dependentes, aposentados e pensionistas da União, estados, Distrito Federal e municípios.",
+  "Tramita junto com o PL 3328/2025, ao qual foi apensado em 24/11/2025, na Comissão de Administração e Serviço Público da Câmara."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T14:30:05Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2536213",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2956726",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 10.887, de 2004"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "f621cec953389dce",
+ "hash_tramitacao": "b4eb6b744f1a7faf",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O teto é o valor máximo que um agente público pode receber por mês, fixado pela Constituição. Na União é o salário dos ministros do Supremo; nos estados e no DF varia por Poder (governador, deputados estaduais ou desembargadores); nos municípios é o do prefeito.",
+  "na_pratica": [
+   "Órgãos públicos passam a somar no teto todas as verbas pagas a cada pessoa, inclusive de mais de um vínculo, cortando o excesso primeiro na pensão e depois na aposentadoria.",
+   "Só ficam fora do teto verbas como terço de férias, diárias, auxílio-alimentação, auxílio-transporte e auxílio-moradia por mudança comprovada, se previstas em lei.",
+   "O Poder Executivo federal deve criar em 12 meses um Portal Nacional de Remunerações, e todos os Poderes têm 06 meses depois disso para enviar seus dados.",
+   "Os Tribunais de Contas passam a auditar o cumprimento do teto todo ano e devem avisar o Ministério Público quando houver desrespeito."
+  ],
+  "hoje": "Uma lei de 2004 manda União, estados, Distrito Federal e municípios criarem sistema integrado de dados sobre salários, aposentadorias e pensões para controlar o teto, na forma de regulamento.",
+  "segundo_o_autor": "Segundo a justificação, salários acima do teto, chamados de 'supersalários', geram desconfiança na administração pública e pesam nas contas públicas. O autor afirma que a regulamentação, inspirada em projeto enviado pelo Poder Executivo em 2015, reforça o controle e dá transparência aos pagamentos. Segundo ele, conter esses gastos libera recursos para saúde, educação e segurança, sem desvalorizar o funcionalismo.",
+  "depende_de": "Entra em vigor na publicação; o portal depende do Poder Executivo federal, e o cálculo do teto para pagamentos no exterior depende de regulamento.",
+  "gerado_em": "2026-12-22T14:30:05Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

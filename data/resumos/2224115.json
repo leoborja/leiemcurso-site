@@ -1,0 +1,49 @@
+{
+ "id": 2224115,
+ "titulo": "Transfere aos estados a fiscalização de pesos, medidas e qualidade de produtos, hoje feita pelo Inmetro",
+ "tldr": [
+  "O Inmetro passa a só regulamentar e supervisionar, e os estados e o Distrito Federal passam a executar a fiscalização, recebendo o dinheiro da taxa cobrada por esse serviço.",
+  "Inmetro, estados, Distrito Federal, entes conveniados e empresas que fabricam ou vendem produtos fiscalizados.",
+  "A Câmara aprovou em 15/12/2026, em regime de urgência, um substitutivo da Comissão de Finanças e Tributação. Foi enviado ao Senado em 16/12/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T23:57:35Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2224115",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1817521",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.933, de 1999"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "f08f61bd10f868e7",
+ "hash_tramitacao": "ac0c1716d16ca851",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Inmetro é a autarquia federal que regula e fiscaliza instrumentos de medição e a conformidade de produtos. Ele cobra a Taxa de Serviços Metrológicos de quem é fiscalizado.",
+  "na_pratica": [
+   "O Inmetro deixa de fiscalizar diretamente e passa a regulamentar e supervisionar o trabalho dos estados.",
+   "Estados e Distrito Federal executam a fiscalização, diretamente ou por convênio com outros entes, como municípios.",
+   "A taxa passa a ser repassada todo mês aos estados, conforme as fiscalizações feitas nos 12 meses anteriores, e só pode ser usada nessa área.",
+   "Processos administrativos em andamento com base na lei antiga continuam com o Inmetro."
+  ],
+  "hoje": "O Inmetro tem exclusividade na fiscalização de medições e executa as atividades, podendo delegá-las; a taxa é cobrada por ele e pelas entidades com delegação.",
+  "segundo_o_autor": "Segundo a justificação, o tamanho do país impede uma única autarquia de executar toda a fiscalização. O autor afirma que convênios diretos entre Inmetro e municípios geram conflitos com os estados. Segundo ele, deixar o Inmetro só com a regulação e os estados com a execução mantém a padronização.",
+  "depende_de": "O repasse da taxa depende de ato do governo federal; sem ele em um ano, aplica-se a divisão prevista na lei, e a transferência deve terminar em três anos.",
+  "gerado_em": "2026-12-22T23:57:35Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

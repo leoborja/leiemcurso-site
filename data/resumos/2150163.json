@@ -1,0 +1,50 @@
+{
+ "id": 2150163,
+ "titulo": "Permite que lojas ofereçam data e turno para agendar entregas e serviços",
+ "tldr": [
+  "Empresas que vendem com entrega podem oferecer datas e turnos para o cliente escolher. Se cobrarem pelo agendamento e não cumprirem, devolvem o valor extra, e o cliente pode cancelar a compra.",
+  "Consumidores e empresas que vendem produtos ou serviços com entrega, inclusive no comércio a distância.",
+  "Veio do Senado e está pronta para pauta na Comissão de Constituição e Justiça da Câmara. Foi retirada de pauta em votação de 23 a 19 em 28/05/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:09:33Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2150163",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1594004",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.078, de 1990",
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "846ca729f0e4f4b4",
+ "hash_tramitacao": "5f5b8075cf9d1d03",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Código de Defesa do Consumidor é a lei que fixa direitos de quem compra e deveres de quem vende produtos e serviços no país.",
+  "na_pratica": [
+   "Empresas que vendem com entrega podem oferecer, na compra, uma lista de datas e turnos disponíveis para o cliente escolher.",
+   "Se houver cobrança extra pelo agendamento, a empresa deve informar o valor no momento da compra.",
+   "A empresa deve entregar ao cliente um registro do pedido com seus dados, o produto, o endereço e a data e o turno escolhidos.",
+   "Quem não cumprir o agendamento devolve o valor extra, e o cliente pode cancelar a compra inteira, além de outras punições do Código."
+  ],
+  "hoje": "Se o fornecedor não cumpre o que ofereceu, o consumidor pode exigir o cumprimento, aceitar outro produto equivalente ou desfazer o contrato com devolução do valor pago.",
+  "segundo_o_autor": "",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-23T00:09:33Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

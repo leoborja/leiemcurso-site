@@ -1,0 +1,48 @@
+{
+ "id": 2453440,
+ "titulo": "Impede que decisão do STF anule sozinha sentença definitiva, inclusive em casos de impostos",
+ "tldr": [
+  "Decisões do STF sobre constitucionalidade deixam de derrubar automaticamente sentenças definitivas, mesmo em cobranças de impostos contínuas; seria preciso entrar com ação própria para anulá-las.",
+  "Contribuintes e empresas com sentenças definitivas sobre impostos, a Receita e os órgãos de cobrança, e o Judiciário.",
+  "Tramita junto com o PL 508/2023 na Comissão de Constituição e Justiça e de Cidadania. Em 08/07/2026 foi designada nova relatoria para o projeto principal."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T06:11:52Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2453440",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2465302",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.105, de 2015",
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "862ba7778b8b6e7f",
+ "hash_tramitacao": "454a93a39ce5f46c",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Uma decisão judicial definitiva, sem mais recurso, é chamada de coisa julgada. Para desfazê-la existe a ação rescisória, um processo próprio com prazo limitado.",
+  "na_pratica": [
+   "Contribuintes com sentença definitiva a favor mantêm seus efeitos mesmo se o STF decidir depois em sentido contrário.",
+   "Quem quiser derrubar essa sentença, inclusive o poder público, deve entrar com ação rescisória."
+  ],
+  "hoje": "O Código de Processo Civil proíbe rejulgar questão já decidida, salvo em relações contínuas quando mudam os fatos ou o direito, caso em que a parte pode pedir revisão.",
+  "segundo_o_autor": "Segundo a justificação, o STF decidiu que suas decisões em ação direta ou em repercussão geral interrompem automaticamente os efeitos de sentenças definitivas em relações tributárias contínuas. O autor afirma que isso fere a segurança jurídica e a confiança nas decisões judiciais. Segundo ele, desfazer a coisa julgada deve sempre exigir ação rescisória, dentro do prazo.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T06:11:52Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

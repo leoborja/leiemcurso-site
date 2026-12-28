@@ -1,0 +1,43 @@
+{
+ "id": 1202403060,
+ "titulo": "Obriga a Copasa a cobrar tarifa mínima onde não houver leitura dos hidrômetros",
+ "tldr": [
+  "Onde a Copasa não tiver leituristas, a conta passa a ser pela tarifa mínima, e fica proibido cobrar por estimativa baseada no consumo dos meses anteriores.",
+  "Consumidores atendidos pela Copasa em localidades sem leituristas e a própria Copasa.",
+  "Recebido no Plenário em 26/11/2024 e anexado a um projeto de 2015 sobre o mesmo tema, com o qual tramita em conjunto."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:47:08Z",
+ "revisado": false,
+ "url_fonte": "https://www.almg.gov.br/projetos-de-lei/PL/3060/2024",
+ "url_inteiro_teor": "https://www.almg.gov.br/atividade-parlamentar/projetos-de-lei/texto/?tipo=PL&num=3060&ano=2024",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "621352180ca7d5f4",
+ "hash_tramitacao": "b278a2076c33081c",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Copasa é a Companhia de Saneamento de Minas Gerais, que fornece água e esgoto. Leituristas são os funcionários que leem o hidrômetro para medir o consumo.",
+  "na_pratica": [
+   "A Copasa deve cobrar só a tarifa mínima nas localidades em que não tiver leituristas.",
+   "A Copasa fica proibida de cobrar nessas localidades por estimativa feita com o consumo dos meses anteriores."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T04:47:08Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

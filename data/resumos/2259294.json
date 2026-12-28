@@ -1,0 +1,49 @@
+{
+ "id": 2259294,
+ "titulo": "Cria programa que permite abater do Imposto de Renda doações para pesquisa e inovação no SUS",
+ "tldr": [
+  "Pessoas e empresas tributadas pelo lucro real poderão deduzir do Imposto de Renda doações e patrocínios a projetos de pesquisa no SUS aprovados pelo Ministério da Saúde, até 1% do imposto devido.",
+  "Contribuintes pessoas físicas, empresas tributadas pelo lucro real, entidades sem fins lucrativos, universidades e o Ministério da Saúde.",
+  "Aprovado com mudanças na Comissão de Ciência, Tecnologia e Inovação em 15/04/2026, aguarda relator na Comissão de Saúde da Câmara desde 16/04/2026, com quatro projetos apensados."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T01:06:13Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2259294",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1918959",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.250, de 1995"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "fbc02ca85d7c0474",
+ "hash_tramitacao": "d3539059cdec4eb3",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O programa, chamado Pronpec, seria bancado por imposto que o governo deixa de arrecadar. Recebem os recursos entidades sem fins lucrativos e universidades credenciadas, e o Ministério da Saúde aprova e acompanha os projetos.",
+  "na_pratica": [
+   "Pessoas físicas podem deduzir doações feitas de 2021 a 2026; empresas, de 2022 a 2027, sempre até 1% do imposto devido.",
+   "A doação pode ser em dinheiro, bens, empréstimo de imóveis ou equipamentos, consertos, remédios ou material hospitalar.",
+   "Os resultados devem ser publicados em revistas científicas, e a União fica dona das patentes na proporção do dinheiro aplicado.",
+   "A entidade que executar mal o projeto pode ficar até 3 anos impedida; em fraude, doador e entidade pagam multa de 2 vezes a vantagem obtida."
+  ],
+  "hoje": "A lei do Imposto de Renda já permite a pessoas físicas deduzir doações a dois programas do Ministério da Saúde: um de atenção ao câncer e outro de saúde da pessoa com deficiência.",
+  "segundo_o_autor": "Segundo a justificação, a Constituição dá ao SUS a tarefa de estimular a ciência, a tecnologia e a inovação. O autor afirma que o desconto no Imposto de Renda ajuda a espalhar pelo país a política do Ministério da Saúde para a área. Segundo ele, o conhecimento científico permite aos gestores lidar com a complexidade do setor de saúde.",
+  "depende_de": "O Poder Executivo fixa todo ano o teto total das deduções e regulamenta a aprovação dos projetos; a Receita Federal define o recibo.",
+  "gerado_em": "2026-12-23T01:06:13Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

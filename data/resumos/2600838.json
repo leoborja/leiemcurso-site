@@ -1,0 +1,47 @@
+{
+ "id": 2600838,
+ "titulo": "Cria regime de impostos reduzidos para datacenters que cumprirem exigências ambientais e de investimento",
+ "tldr": [
+  "Empresas habilitadas ao Redata têm benefícios fiscais na compra de equipamentos de datacenter. Em troca, devem usar energia renovável ou de baixa emissão, ofertar 10% da capacidade no Brasil e investir 2% em pesquisa.",
+  "Empresas que instalam ou ampliam datacenters no Brasil, seus fornecedores de equipamentos e a Receita Federal.",
+  "Virou a Lei 15.504/2026 em 15/09/2026. Foi aprovada na Câmara em 24/02/2026 e depois no Senado."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-14T22:36:29Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2600838",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3078531",
+ "inteiro_teor": "cortado",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/L15504.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "f8ec0a8d6d038e93",
+ "hash_tramitacao": "a6178b974bdd8601",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Datacenters são instalações que guardam e processam dados, incluindo nuvem e inteligência artificial. A Receita Federal habilita as empresas ao novo regime especial de tributação.",
+  "na_pratica": [
+   "Empresas habilitadas devem destinar pelo menos 10% da capacidade de processamento ao mercado interno.",
+   "Elas devem usar só energia renovável ou de baixa emissão e gastar no máximo 0,05 litro de água por kWh.",
+   "Elas devem investir 2% do valor dos equipamentos com benefício em pesquisa e inovação.",
+   "Multas do Estatuto Digital da Criança e do Adolescente vão por 5 anos ao fundo nacional para crianças."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o Brasil depende de serviços digitais do exterior e operar datacenters no país custa mais, sobretudo pelos impostos sobre equipamentos. O autor afirma que suspender tributos, em troca de contrapartidas, atrai esses investimentos. Ele cita que cerca de 60% das cargas digitais nacionais são processadas no exterior.",
+  "depende_de": "Os benefícios valem por 5 anos e dependem de regulamento; parte deles só produz efeitos até 31 de dezembro de 2026.",
+  "gerado_em": "2026-12-14T22:36:29Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

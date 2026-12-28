@@ -1,0 +1,47 @@
+{
+ "id": 2127578,
+ "titulo": "Permite a quem tem dívida do Fies pedir que a parcela fique limitada a 30% da renda familiar por pessoa",
+ "tldr": [
+  "Depois dos 18 meses de carência, quem está em dia com o Fies pode pedir a revisão das parcelas para que não passem de 30% da renda bruta familiar por pessoa.",
+  "Ex-estudantes que têm contrato com o Fies e não estão inadimplentes.",
+  "Aguarda parecer na Comissão de Educação da Câmara, tramitando junto com outros projetos. O último andamento foi em 20/04/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T16:06:15Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2127578",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1540096",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 10.260, de 2001"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "8d42945ac0e9dbff",
+ "hash_tramitacao": "db83c238629484cf",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Fies, Fundo de Financiamento Estudantil, é um programa federal que paga a faculdade privada do estudante, que depois devolve o valor em parcelas. As regras dos contratos ficam em uma lei de 2001.",
+  "na_pratica": [
+   "O ex-estudante que está em dia com o Fies pode pedir, depois de 18 meses de carência, a revisão do valor das parcelas da dívida.",
+   "Com a revisão, a parcela passa a ter como teto 30% da renda bruta da família dividida pelo número de pessoas."
+  ],
+  "hoje": "Pela lei atual, o contrato do Fies tem 18 meses de carência depois da formatura, e o estudante paga os juros nesse período.",
+  "segundo_o_autor": "Segundo a justificação, a inadimplência do Fies é alta: o autor cita que chegou a 49,8% dos contratos em fase de pagamento em 2016. Ele afirma que o recém-formado costuma ganhar menos do que o esperado, e as parcelas pesam demais na renda da família. Segundo o autor, a lei não permite renegociar o valor das parcelas, e o limite de 30% da renda por pessoa abriria essa possibilidade.",
+  "depende_de": "Entra em vigor na data da publicação. O pedido de revisão segue as regras do regulamento.",
+  "gerado_em": "2026-12-22T16:06:15Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

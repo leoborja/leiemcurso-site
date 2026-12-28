@@ -1,0 +1,47 @@
+{
+ "id": 2263390,
+ "titulo": "Isenta de tributos federais a doação de medicamentos a órgãos públicos e entidades de utilidade pública",
+ "tldr": [
+  "Doações de remédios a órgãos públicos e a entidades como organizações sociais e beneficentes ficam livres de PIS/Pasep, Cofins e IPI, se faltarem ao menos 6 meses para o vencimento.",
+  "Fabricantes e doadores de medicamentos, órgãos públicos de todas as esferas e entidades beneficentes e da sociedade civil certificadas.",
+  "Virou a Lei 15.279/2025 em 02/12/2025. A Câmara aprovou as mudanças do Senado em 03/11/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-14T23:31:11Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2263390",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1932403",
+ "inteiro_teor": "completo",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/L15279.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "804c395015665e09",
+ "hash_tramitacao": "927f42cffcb95970",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "PIS/Pasep, Cofins e IPI são tributos federais cobrados sobre a venda e a produção de bens, incluindo medicamentos.",
+  "na_pratica": [
+   "Quem doa remédios a órgãos públicos ou entidades de utilidade pública não paga PIS/Pasep, Cofins e IPI sobre a doação.",
+   "Os remédios doados devem ter pelo menos 6 meses de validade, e a entidade que recebe controla o prazo.",
+   "Quem recebe só pode usar os remédios sem fins lucrativos e em atividades assistenciais.",
+   "Doações diretas a pessoas físicas não têm a isenção."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a indústria incinera todos os anos milhares de toneladas de remédios ainda dentro da validade, enquanto pessoas morrem sem medicamento. A isenção incentiva os laboratórios a doar em vez de destruir. O autor diz ter debatido a proposta com a Cruz Vermelha. O projeto original previa doações só a entidades de utilidade pública classificadas pela Anvisa.",
+  "depende_de": "Entra em vigor na publicação; o Poder Executivo pode regulamentar, e o controle das doações segue o regulamento.",
+  "gerado_em": "2026-12-14T23:31:11Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

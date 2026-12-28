@@ -1,0 +1,49 @@
+{
+ "id": 2603683,
+ "titulo": "Cria regras para fiscalizar o patrimônio de políticos e altas autoridades",
+ "tldr": [
+  "Órgãos de fiscalização passam a monitorar autoridades por nível de risco, e o Ministério Público pode pedir à Justiça que a autoridade explique bens incompatíveis com sua renda.",
+  "Políticos eleitos, ministros, juízes de tribunais, dirigentes de partidos e sindicatos nacionais, seus familiares e colaboradores, e órgãos de fiscalização.",
+  "Recebeu parecer pela aprovação com mudanças na Comissão de Administração e Serviço Público e está pronto para votação lá desde 02/07/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T06:31:16Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2603683",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3085781",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 9.613, de 1998"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "a04a5f5001b0dcd2",
+ "hash_tramitacao": "977c57432f94cd5b",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Pessoas expostas politicamente são autoridades com poder sobre dinheiro e decisões públicas, como parlamentares, ministros e juízes de tribunais. O Coaf, órgão de inteligência financeira, já define regras sobre esse grupo.",
+  "na_pratica": [
+   "Receita, Coaf, controle interno e polícia devem ter protocolos para classificar o risco dessas autoridades e fazer auditorias periódicas.",
+   "O servidor que acessa dados sigilosos em suas funções só pode ser punido se houver prova de intenção e de desvio de finalidade ou divulgação indevida.",
+   "A autoridade notificada pela Justiça deve comprovar a origem lícita dos bens; o processo corre em segredo.",
+   "A condição de pessoa exposta politicamente dura 5 anos após o fim do cargo."
+  ],
+  "hoje": "Hoje o Coaf comunica às autoridades quando conclui que há crime de lavagem de dinheiro, indícios dele ou outro ilícito.",
+  "segundo_o_autor": "Segundo a justificação, autoridades com poder sobre orçamento e contratos têm risco maior de corrupção e lavagem de dinheiro. O autor afirma que servidores evitam fiscalizar autoridades por medo de retaliação. Segundo ele, o projeto dá segurança a quem fiscaliza e cria meio de exigir explicação sobre patrimônio suspeito. Ele se inspira em ordem semelhante do Reino Unido, criada em 2017.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-22T06:31:16Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

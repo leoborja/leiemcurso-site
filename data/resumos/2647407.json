@@ -1,0 +1,49 @@
+{
+ "id": 2647407,
+ "titulo": "Obriga operadoras a autenticar e bloquear chamadas e cria cadastro central de números telefônicos",
+ "tldr": [
+  "Operadoras passam a ter de autenticar ligações, bloquear as não autenticadas e mostrar nome e logotipo de empresas que ligam. Quem fizer chamadas em massa com muitas ligações curtas fica quinze dias sem poder ligar.",
+  "Operadoras de telefonia, empresas que fazem ligações em massa, a Anatel e os usuários de telefone.",
+  "Em vigor desde 13/10/2026, aguarda votação no Congresso. Em 09/12/2026 o prazo para deliberação foi prorrogado por 60 dias, até 22/3/2027."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:22:35Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2647407",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3183445",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.472, de 1997"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "de379bab108c04b8",
+ "hash_tramitacao": "b65e1e80fd2ad10a",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Anatel é a agência federal que regula e fiscaliza as telecomunicações. Os números de telefone são recursos públicos que ela distribui às operadoras, que os repassam a clientes.",
+  "na_pratica": [
+   "A operadora de origem autentica a chamada, a intermediária preserva a autenticação e a de destino confere antes de entregar; as não autenticadas são bloqueadas, salvo exceções da Anatel.",
+   "Ligações de empresas aparecem para quem recebe com o nome empresarial e o logotipo registrados numa base de dados central, paga pelas operadoras.",
+   "Quem fizer, no mesmo dia, mais de mil chamadas por linha ou dez mil no total, com 85% ou mais de chamadas curtas, tem as ligações bloqueadas por quinze dias.",
+   "Órgãos públicos e serviços de saúde, segurança pública e defesa civil ficam fora desse bloqueio; quem descumprir as regras sofre as sanções da Lei Geral de Telecomunicações."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "",
+  "depende_de": "A Anatel tem sessenta dias para regulamentar; o bloqueio de números irregulares e o limite por linha valem em trinta dias, e a autenticação e a base de dados, quando sair a regulamentação.",
+  "gerado_em": "2026-12-23T00:22:35Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

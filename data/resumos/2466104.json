@@ -1,0 +1,47 @@
+{
+ "id": 2466104,
+ "titulo": "Define regras para propor e executar emendas parlamentares ao orçamento federal",
+ "tldr": [
+  "Bancadas só financiam projetos e ações estruturantes ou prioritárias, com até 8 emendas, além de até 3 para concluir obras já iniciadas; comissões destinam ao menos 50% à saúde; e o crescimento das emendas passa a ter limite.",
+  "Deputados, senadores, bancadas estaduais e comissões do Congresso, ministérios que executam as emendas e estados e municípios que recebem os recursos.",
+  "Virou a Lei Complementar 210, sancionada em 25/11/2024 e publicada em 26/11/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-14T23:59:50Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2466104",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2800812",
+ "inteiro_teor": "cortado",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/leis/lcp/Lcp210.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "ae850de7ea6f9dc8",
+ "hash_tramitacao": "ba399e7decda524d",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Emendas parlamentares são indicações feitas por deputados, senadores, bancadas estaduais e comissões para destinar parte do orçamento federal a obras e ações. O dinheiro é da União e é executado pelos ministérios.",
+  "na_pratica": [
+   "Cada bancada estadual pode apresentar até 8 emendas, além de até 3 para concluir obras já iniciadas, só para projetos e ações estruturantes ou prioritárias do estado.",
+   "Comissões do Congresso devem destinar no mínimo 50% de suas emendas à saúde, e as indicações ficam registradas em ata publicada.",
+   "Quem recebe emendas individuais por transferência direta deve indicar conta bancária específica, e o Tribunal de Contas da União fiscaliza esse dinheiro.",
+   "O governo pode bloquear emendas até a mesma proporção aplicada às suas demais despesas livres, respeitando as prioridades do Legislativo."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, as regras sobre emendas estavam espalhadas em resoluções do Congresso, leis anuais e atos do Executivo, com termos considerados subjetivos. O texto, fruto de acordo entre Executivo e Legislativo, reúne as regras e define critérios objetivos. O autor afirma que isso melhora transparência, rastreabilidade e controle e alinha o crescimento das emendas às regras fiscais.",
+  "depende_de": "Entra em vigor na publicação; para o orçamento de 2025, os órgãos executores devem publicar critérios em até 30 dias após a promulgação.",
+  "gerado_em": "2026-12-14T23:59:50Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,51 @@
+{
+ "id": 2319195,
+ "titulo": "Cria regras para cooperativas em crise renegociarem dívidas dentro e fora da Justiça",
+ "tldr": [
+  "Cooperativas, que hoje não podem usar a recuperação judicial das empresas, ganham dois caminhos próprios para renegociar dívidas: um acordo com credores ou um processo na Justiça com plano de pagamento.",
+  "Cooperativas registradas na Organização das Cooperativas Brasileiras, seus cooperados e credores; cooperativas de crédito ficam de fora.",
+  "Aguarda parecer na Comissão de Desenvolvimento Econômico da Câmara. Em 23/04/2025 o relator pediu para refazer seu parecer, que propunha aprovar o texto com mudanças."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T01:25:00Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2319195",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2155120",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 11.101, de 2005",
+  "Lei nº 5.764, de 1971",
+  "Lei nº 5.172, de 1966"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "bb2c3e17a2c9e6e8",
+ "hash_tramitacao": "f8c8b07cb4506cfa",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Cooperativas são sociedades de pessoas que prestam serviços aos próprios associados. Pela lei em vigor, elas não estão sujeitas a falência, e a lei de recuperação judicial vale só para empresários e sociedades empresárias.",
+  "na_pratica": [
+   "A cooperativa precisa de aprovação de pelo menos 2/3 dos sócios presentes em assembleia para pedir a reorganização, salvo se o estatuto der esse poder à diretoria.",
+   "No processo judicial, ações e cobranças contra a cooperativa ficam suspensas por prazo fixado pelo juiz, de no mínimo 180 dias, e bens não podem ser penhorados por dívidas incluídas na reorganização.",
+   "Credores e cooperados podem montar fundos de investimento para financiar a cooperativa, com prioridade de recebimento na liquidação, abaixo só de dívidas trabalhistas e de acidente de trabalho.",
+   "Os prazos da lei passam a ser contados em dias úteis, e a lei que rege as cooperativas muda regras de liquidação e venda de bens."
+  ],
+  "hoje": "A lei das cooperativas diz que elas não estão sujeitas a falência. A lei de recuperação judicial e falência se aplica só ao empresário e à sociedade empresária.",
+  "segundo_o_autor": "Segundo a justificação, as cooperativas em crise não têm regras próprias para superar dificuldades e não podem usar a recuperação judicial das empresas. O autor afirma que o texto cria um procedimento específico que preserva as características do cooperativismo e dá estímulos à capitalização por meio de fundos. Ele diz também que dívidas com o fisco devem ter parcelamento ao menos igual ao das empresas.",
+  "depende_de": "Entra em vigor na publicação, com ressalva para compensações e acordos sobre dívidas tributárias anteriores.",
+  "gerado_em": "2026-12-23T01:25:00Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

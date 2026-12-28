@@ -1,0 +1,50 @@
+{
+ "id": 2435132,
+ "titulo": "Torna opcional o seguro que indeniza vítimas de acidentes de trânsito, que substituiu o DPVAT",
+ "tldr": [
+  "Donos de veículos deixam de ser obrigados a pagar o SPVAT. A cobrança junto com o IPVA ou o licenciamento só vale para quem escolher contratar o seguro.",
+  "Proprietários de veículos, vítimas de acidentes de trânsito, estados e o agente que administra o fundo do seguro.",
+  "A Comissão de Viação e Transportes aprovou parecer pela rejeição em 08/07/2026. Aguarda escolha de relator na Comissão de Finanças e Tributação, com outro projeto juntado."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T06:11:52Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2435132",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2426564",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.503, de 1997",
+  "Lei nº 8.212, de 1991"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "44182c19019360bc",
+ "hash_tramitacao": "1c8ec6d93853bcdf",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O SPVAT é o seguro que substituiu o DPVAT e indeniza vítimas de acidentes de trânsito. É pago pelos donos de veículos a um fundo, e parte do valor vai ao SUS para atender os acidentados.",
+  "na_pratica": [
+   "Donos de veículos passam a escolher se contratam o SPVAT, que deixa de ser obrigatório.",
+   "Estados só podem cobrar o seguro junto com o IPVA ou o licenciamento de quem manifestar interesse em contratar.",
+   "O repasse de até 40% do valor do seguro ao SUS passa a sair só dos seguros contratados por opção.",
+   "Até 5% da parte destinada à Seguridade Social continua indo a programas de prevenção de acidentes e à divulgação do seguro."
+  ],
+  "hoje": "Hoje o SPVAT é obrigatório para todos os donos de veículos, e até 40% do valor pago pode ir à Seguridade Social para o SUS custear o atendimento a vítimas de trânsito.",
+  "segundo_o_autor": "Segundo a justificação, o seguro obrigatório restringe a liberdade dos donos de veículos e cobra o mesmo valor de todos, independentemente da renda. O autor afirma que torná-lo opcional alivia famílias de baixa renda e estimula a concorrência entre seguradoras. Ele cita a Nova Zelândia, onde, segundo ele, o seguro de veículos não é obrigatório.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T06:11:52Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

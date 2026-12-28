@@ -1,0 +1,43 @@
+{
+ "id": 2364114,
+ "titulo": "Exige confirmação do candidato para validar nota fiscal emitida em nome dele na campanha",
+ "tldr": [
+  "Uma nota fiscal emitida em nome de candidato só valerá para a prestação de contas da campanha se o próprio candidato aceitar ou confirmar eletronicamente.",
+  "Candidatos, fornecedores de campanhas eleitorais e a Justiça Eleitoral.",
+  "Aguarda a escolha de relator na Comissão de Constituição e Justiça da Câmara desde 04/07/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:49:54Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2364114",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2276338",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "c0f98eb30f7f46c4",
+ "hash_tramitacao": "3743f7d0763c4549",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Todo candidato deve prestar contas à Justiça Eleitoral do dinheiro que recebe e gasta na campanha. O candidato e a pessoa que ele indica para cuidar das finanças respondem juntos pela veracidade dessas contas.",
+  "na_pratica": [
+   "Fornecedores que emitirem nota fiscal para candidato precisam do aceite ou da confirmação eletrônica dele para a nota ser válida.",
+   "Nota emitida em nome do candidato que ele não aceitar ou confirmar não é considerada válida."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, é comum usarem os dados públicos dos candidatos para emitir notas fiscais em nome deles sem nenhum contrato. O autor afirma que a Justiça Eleitoral, ao analisar as contas, trata essas notas como serviço ou compra realizada. Segundo ele, exigir o aceite do candidato o protege desse prejuízo.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T15:49:54Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

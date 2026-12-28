@@ -1,0 +1,49 @@
+{
+ "id": 2498552,
+ "titulo": "Proíbe leiloar carro financiado com mais da metade paga antes de tentar renegociar a dívida",
+ "tldr": [
+  "O banco só pode levar a leilão um veículo financiado com mais de 50% pago depois de tentar negociar e, se houver processo, depois de uma audiência de conciliação. Sem provar que ofereceu alternativas, o leilão é anulado.",
+  "Quem financia veículos com o próprio carro como garantia e os bancos e financeiras que concedem esse crédito.",
+  "Aguarda parecer na Comissão de Defesa do Consumidor da Câmara. O prazo para emendas terminou em 01/10/2025 sem nenhuma emenda."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T07:35:54Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2498552",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2888717",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 4.728, de 1965"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "a7c92c0ae8bca262",
+ "hash_tramitacao": "900ee7932e3c6023",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Na alienação fiduciária, o veículo financiado fica em nome do banco como garantia até a dívida ser quitada. Se o cliente não paga, o banco pode pedir na Justiça a apreensão do bem e vendê-lo.",
+  "na_pratica": [
+   "O banco não pode leiloar o veículo com mais de 50% do financiamento pago sem antes esgotar as tentativas de acordo fora da Justiça.",
+   "Se houver processo de apreensão, o leilão só pode ocorrer depois de uma audiência de conciliação.",
+   "O banco deve provar por documentos que ofereceu formas de renegociar; se não provar, o leilão é anulado.",
+   "O banco não pode exigir o pagamento de todo o restante da dívida para devolver o carro, salvo se o devedor recusar o acordo ou a conciliação falhar."
+  ],
+  "hoje": "A lei define o que o contrato deve conter e permite ao banco, em alguns casos de atraso, vender o bem sem leilão, mas não prevê negociação obrigatória antes do leilão.",
+  "segundo_o_autor": "Segundo a justificação, clientes que já pagaram mais da metade do financiamento têm o carro apreendido e leiloado após atrasar poucas parcelas. O autor afirma que os bancos exigem todo o saldo de uma vez para devolver o veículo. Ele cita um exemplo de carro de R$ 100.000,00 leiloado por R$ 40.000,00.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T07:35:54Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

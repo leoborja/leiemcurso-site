@@ -1,0 +1,48 @@
+{
+ "id": 2631323,
+ "titulo": "Extingue o fator previdenciário no cálculo das aposentadorias do INSS",
+ "tldr": [
+  "As aposentadorias por tempo de contribuição e programada passam a ser calculadas pela média dos salários de contribuição, sem redutor ligado à idade, à expectativa de vida ou ao tempo de contribuição.",
+  "Segurados do INSS que vão se aposentar por tempo de contribuição ou pela aposentadoria programada, e o próprio INSS.",
+  "Aguarda a designação de relator na Comissão de Previdência, Assistência Social, Infância, Adolescência e Família da Câmara desde 19/08/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:50:56Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2631323",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3144415",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.213, de 1991"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "d42997ce6e031114",
+ "hash_tramitacao": "dc6025b3e53aa7e3",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O fator previdenciário é uma fórmula da lei de benefícios do INSS que multiplica a média salarial do segurado e muda o valor da aposentadoria conforme idade, expectativa de vida e tempo de contribuição.",
+  "na_pratica": [
+   "O INSS deixa de aplicar o fator previdenciário no cálculo das aposentadorias.",
+   "O valor passa a sair da média simples dos salários de contribuição, respeitadas as regras de transição.",
+   "Quem já tem direito adquirido pode escolher a regra mais vantajosa ao pedir o benefício."
+  ],
+  "hoje": "Pela lei em vigor, certas aposentadorias são calculadas pela média dos maiores salários de oitenta por cento do período de contribuição, multiplicada pelo fator previdenciário.",
+  "segundo_o_autor": "Segundo a justificação, o fator previdenciário reduziu o valor das aposentadorias e prejudicou quem começou a trabalhar cedo e os segurados de menor renda. A autora cita reduções muitas vezes superiores a 40%. Segundo ela, acabar com o redutor faz o benefício refletir melhor o que foi pago, sem mudar as regras de transição nem quem tem direito.",
+  "depende_de": "O Poder Executivo deve regulamentar em 90 dias para ajustar os sistemas do INSS; o texto não indica a fonte dos recursos.",
+  "gerado_em": "2026-12-23T00:50:56Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

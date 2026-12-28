@@ -1,0 +1,49 @@
+{
+ "id": 2170714,
+ "titulo": "Divide entre a União e estados ou municípios o dinheiro que planos de saúde devolvem ao SUS",
+ "tldr": [
+  "O valor que as operadoras pagam ao SUS pelo atendimento de seus clientes passa a ir 20% para o fundo federal e 80% para o fundo de saúde do local do atendimento.",
+  "Operadoras de planos de saúde, a Agência Nacional de Saúde Suplementar, o Fundo Nacional de Saúde e os fundos de saúde de estados e municípios.",
+  "Veio do Senado e tramita na Câmara em regime de urgência, apensada ao PL 7419/2006. O último andamento foi uma nova apensação, em 31/03/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:02:38Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2170714",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1648415",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.656, de 1998",
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "91b1c18909efb79c",
+ "hash_tramitacao": "905d52114dcba1ec",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Quando um cliente de plano de saúde é atendido na rede do SUS, a operadora deve devolver o custo ao SUS. A Agência Nacional de Saúde Suplementar define os valores e cobra, e o dinheiro vai ao Fundo Nacional de Saúde.",
+  "na_pratica": [
+   "As operadoras passam a pagar 20% do ressarcimento ao Fundo Nacional de Saúde e 80% ao fundo de saúde do estado ou município do hospital que atendeu.",
+   "Estados e municípios que assinarem convênio para fiscalizar e cobrar recebem todo o valor, incluindo juros e multa por atraso, direto no seu fundo.",
+   "Quem assinar o convênio assume as tarefas hoje da agência: informar os procedimentos, notificar a cobrança, cobrar juros e multa e levar dívidas à cobrança judicial."
+  ],
+  "hoje": "Todo o ressarcimento vai ao Fundo Nacional de Saúde. A operadora tem 15 dias após a notificação para pagar; no atraso há juros de 1% ao mês e multa de 10%.",
+  "segundo_o_autor": "",
+  "depende_de": "Entra em vigor na publicação; a cobrança local depende de convênio entre o estado ou município e o responsável pela cobrança.",
+  "gerado_em": "2026-12-23T00:02:38Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

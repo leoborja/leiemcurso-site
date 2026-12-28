@@ -1,0 +1,50 @@
+{
+ "id": 2454493,
+ "titulo": "Isenta de imposto de renda os prêmios pagos a empregados por desempenho acima do esperado",
+ "tldr": [
+  "Prêmios dados pelo patrão a empregados por desempenho acima do esperado deixam de ter imposto de renda retido e não entram no cálculo do imposto anual do trabalhador.",
+  "Empregados que recebem prêmios por desempenho e as empresas que os pagam.",
+  "Aprovado na Comissão de Trabalho em 11/06/2025; aguarda relator na Comissão de Finanças e Tributação desde 13/06/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T06:40:10Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2454493",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2468186",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Decreto-Lei nº 5.452, de 1943",
+  "Lei nº 8.212, de 1991",
+  "Lei Complementar nº 101, de 2000"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "f26b64f530593eb8",
+ "hash_tramitacao": "5d3ea01a5e71a377",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A CLT chama de prêmio o valor, bem ou serviço que o empregador dá por vontade própria a empregados com desempenho acima do esperado. Esses prêmios não contam como salário.",
+  "na_pratica": [
+   "Empresas deixam de descontar imposto de renda na fonte sobre esses prêmios.",
+   "O trabalhador não precisa somar o prêmio à renda tributável na declaração.",
+   "O Poder Executivo deve calcular quanto deixa de arrecadar e incluir esse valor no orçamento."
+  ],
+  "hoje": "Pela CLT, prêmios não integram a remuneração e não geram encargos trabalhistas nem contribuição previdenciária; as fontes não mostram regra que os livre do imposto de renda.",
+  "segundo_o_autor": "Segundo a justificação, se os prêmios já não geram encargos trabalhistas nem contribuição ao INSS, o imposto de renda também não deveria incidir. O autor afirma que a isenção torna o prêmio um incentivo maior à produtividade. Ele compara com regras que já reduzem o imposto de caminhoneiros autônomos e da participação nos lucros.",
+  "depende_de": "Só vale no ano seguinte à inclusão, pelo Poder Executivo, da estimativa da perda de arrecadação no projeto de orçamento.",
+  "gerado_em": "2026-12-22T06:40:10Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

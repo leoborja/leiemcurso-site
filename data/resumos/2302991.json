@@ -1,0 +1,48 @@
+{
+ "id": 2302991,
+ "titulo": "Permite adiar por até 10 anos o abatimento do ágio de compra de empresas no imposto",
+ "tldr": [
+  "Empresa que incorpora outra comprada com ágio poderá escolher começar o abatimento desse valor no lucro tributável em até 10 anos; depois de iniciado, ele segue sem interrupção, no máximo 1/60 por mês.",
+  "Empresas tributadas pelo lucro real que compraram participação em outra com ágio e depois a incorporaram, fundiram ou cindiram.",
+  "Aguarda parecer na Comissão de Indústria, Comércio e Serviços, que designou novo relator em 21/05/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:57:53Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2302991",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2089933",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 12.973, de 2014",
+  "Decreto-Lei nº 1.598, de 1977"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "b46b5d3eee268f09",
+ "hash_tramitacao": "52d4f43179caac6c",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Ágio por rentabilidade futura (goodwill) é o valor pago acima do patrimônio de uma empresa comprada, na expectativa de lucros futuros. A lei permite descontá-lo do lucro real, base do Imposto de Renda das empresas.",
+  "na_pratica": [
+   "Empresas que absorvem outra comprada com ágio poderão adiar por até 10 anos, após a incorporação, fusão ou cisão, o início do desconto do ágio no lucro tributável.",
+   "Depois de começar, a empresa deve fazer o desconto todo mês, de forma constante, até no máximo 1/60 do valor por mês."
+  ],
+  "hoje": "A lei permite descontar o ágio do lucro tributável dos períodos seguintes à incorporação, à razão máxima de 1/60 por mês, sem prever adiamento do início.",
+  "segundo_o_autor": "Segundo a justificação, a lei não diz quando o desconto do ágio deve começar, e a Receita Federal entendeu em 2019 que ele deve ser imediato após a incorporação. O texto permite escolher o início em até 10 anos, desde que depois seja contínuo. O autor também troca uma expressão da lei para deixar claro que o adiamento é permitido.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-23T00:57:53Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

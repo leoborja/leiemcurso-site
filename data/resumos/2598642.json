@@ -1,0 +1,50 @@
+{
+ "id": 2598642,
+ "titulo": "Obriga toda unidade de saúde que entrega ou aplica remédios a ter farmacêutico responsável",
+ "tldr": [
+  "Hospitais, postos e clínicas que entregam, fracionam, manipulam ou aplicam remédios teriam de ter farmacêutico, que confere cada receita antes de liberar o medicamento.",
+  "Unidades de saúde públicas e privadas de qualquer porte, farmacêuticos, médicos que prescrevem e pacientes.",
+  "Aguarda a escolha de relator na Comissão de Saúde da Câmara, onde chegou em 23/02/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T07:08:13Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2598642",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3070878",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.021, de 2014",
+  "Lei nº 5.991, de 1973"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "344089c29ae4ce3c",
+ "hash_tramitacao": "bebc452786eb7167",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A assistência farmacêutica é o conjunto de ações ligadas ao uso de remédios, como a entrega ao paciente e a orientação. A lei exige farmacêutico responsável nas farmácias.",
+  "na_pratica": [
+   "Unidades de saúde que lidam com remédios devem ter farmacêutico inscrito no conselho, de qualquer porte ou localização.",
+   "O farmacêutico deve conferir dose, via, interações e dados do paciente e, se houver dúvida, falar com quem receitou antes de liberar o remédio.",
+   "Unidades que funcionam 24 horas devem ter farmacêutico durante todo o horário dos setores de medicamentos.",
+   "Quem descumprir comete infração sanitária grave e fica sujeito às punições da lei de infrações sanitárias."
+  ],
+  "hoje": "A lei exige farmacêutico responsável só em farmácias e drogarias, presente em todo o horário; na falta dele, o órgão sanitário pode licenciar a farmácia sob responsabilidade de prático ou oficial de farmácia.",
+  "segundo_o_autor": "Segundo a justificação, a lei de 1973 permite dispensários de remédios sem farmacêutico, e uma súmula de tribunal dispensa hospitais com até 50 leitos dessa exigência. O autor afirma que o risco de erro com remédios não depende do tamanho do hospital. Ele cita estudos internacionais com redução superior a 70% nos erros em pediatria com a dupla checagem da receita.",
+  "depende_de": "Vale na publicação, mas as unidades de saúde têm 2 anos para se adequar.",
+  "gerado_em": "2026-12-22T07:08:12Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

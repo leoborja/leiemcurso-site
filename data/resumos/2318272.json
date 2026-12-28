@@ -1,0 +1,48 @@
+{
+ "id": 2318272,
+ "titulo": "Define que prazos de pagamento de impostos só vencem em dia útil e proíbe antecipar o vencimento",
+ "tldr": [
+  "Se o vencimento de um tributo cair em fim de semana ou feriado da cidade, do estado ou do país onde vive o contribuinte, ele passa para o dia útil seguinte, nunca para o anterior.",
+  "Todos os contribuintes e a União, os estados e os municípios que cobram tributos.",
+  "Aprovado na Comissão de Finanças e Tributação em 24/04/2024, aguarda novo relator na Comissão de Constituição e Justiça desde 10/02/2026. Depois vai ao Plenário."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T01:09:18Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2318272",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2150270",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 5.172, de 1966"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "cbe447824efc37f1",
+ "hash_tramitacao": "4a57be7b74362bf6",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Código Tributário Nacional traz as regras gerais de impostos e taxas para União, estados e municípios. Cada governo fixa em suas leis os prazos de pagamento dos seus tributos.",
+  "na_pratica": [
+   "Contribuintes passam a ter prazos que só começam ou vencem em dia útil, contando feriados federais, estaduais e municipais do lugar onde estão registrados.",
+   "Os governos ficam proibidos de antecipar o vencimento para o dia útil anterior a feriado ou fim de semana.",
+   "Tributos que hoje vencem no último dia útil de um período passam a vencer no primeiro dia útil seguinte."
+  ],
+  "hoje": "A lei atual diz apenas que, se as regras do tributo forem omissas, o pagamento é feito na repartição do domicílio do contribuinte.",
+  "segundo_o_autor": "Segundo a justificação, os tributos são pagos nos bancos, e feriados municipais ou estaduais têm sido contados como dias úteis para tributos federais e estaduais, gerando multas e juros. O autor afirma que alguns governos antecipam o vencimento para antes do feriado, encurtando o prazo. Ele lista tributos federais, como imposto de renda retido e PIS e Cofins, que vencem antes quando o prazo cai em feriado.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-23T01:09:18Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

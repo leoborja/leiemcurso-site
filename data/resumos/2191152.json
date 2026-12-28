@@ -1,0 +1,50 @@
+{
+ "id": 2191152,
+ "titulo": "Garante o abono salarial a empregados domésticos e cria contribuição do patrão ao PIS/Pasep",
+ "tldr": [
+  "Empregados domésticos passam a ter direito ao abono salarial anual. Para isso, o empregador doméstico passa a recolher 1% sobre o salário ao PIS/Pasep, junto com as demais guias mensais.",
+  "Empregados domésticos e seus empregadores.",
+  "Aguarda a escolha de relator na Comissão de Trabalho da Câmara. Último andamento em 07/07/2023, quando outro projeto foi anexado a ele."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:49:54Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2191152",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1707731",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei Complementar nº 150, de 2015",
+  "Lei nº 7.998, de 1990",
+  "Lei nº 8.009, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "837a55996bd64cb2",
+ "hash_tramitacao": "1e8365ce71ea888f",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O abono salarial é um pagamento anual de até um salário mínimo para quem ganha até dois salários mínimos médios. Hoje ele vale só para quem trabalha para patrões que contribuem para o PIS/Pasep.",
+  "na_pratica": [
+   "Empregados domésticos passam a ter direito ao abono salarial anual, com as mesmas exigências dos demais trabalhadores.",
+   "O empregador doméstico passa a pagar 1% da remuneração do empregado ao PIS/Pasep, no mesmo documento mensal do Simples Doméstico.",
+   "O empregador doméstico que atrasar essa contribuição paga os encargos previstos na legislação do imposto de renda."
+  ],
+  "hoje": "Hoje a guia mensal do Simples Doméstico inclui INSS, seguro contra acidentes, FGTS, multa rescisória e imposto de renda, mas não o PIS/Pasep. Por isso o doméstico não cumpre a exigência para o abono.",
+  "segundo_o_autor": "Segundo a justificação, desde a Emenda Constitucional 72, de 2013, os domésticos têm os mesmos direitos dos demais trabalhadores, com uma exceção: o abono salarial. O autor afirma que isso ocorre porque o empregador doméstico não contribui para o PIS/Pasep. Segundo ele, criar essa contribuição, com o mesmo percentual de outras regras, elimina a barreira.",
+  "depende_de": "A cobrança de 1% ao PIS/Pasep só começa 120 dias depois da publicação da lei.",
+  "gerado_em": "2026-12-22T15:49:54Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

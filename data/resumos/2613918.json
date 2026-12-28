@@ -1,0 +1,49 @@
+{
+ "id": 2613918,
+ "titulo": "Reduz o reajuste anual de planos de saúde conforme o volume de reclamações contra a operadora",
+ "tldr": [
+  "A parte do reajuste que repõe a inflação passa a sofrer um desconto que cresce com as reclamações dos clientes, podendo chegar a zero. A ANS também passa a controlar reajustes de planos coletivos.",
+  "Operadoras de planos de saúde, clientes de planos individuais, familiares e coletivos e a ANS.",
+  "Aguarda escolha de relator na Comissão de Saúde da Câmara, onde chegou em 19/05/2026. Depois passa por Defesa do Consumidor e Constituição e Justiça."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T07:40:31Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2613918",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3109424",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.656, de 1998"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "c8ced6b0ce765c4c",
+ "hash_tramitacao": "a206e2d05f52a72d",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A ANS, Agência Nacional de Saúde Suplementar, é o órgão federal que regula os planos de saúde privados e divulga o percentual de reajuste dos planos individuais e familiares.",
+  "na_pratica": [
+   "A ANS deve criar um indicador padrão de reclamações, com método transparente e resultados públicos e comparáveis entre operadoras.",
+   "Operadoras com mais reclamações têm um corte maior na parte do reajuste que repõe a inflação; o corte pode zerar essa parte.",
+   "A ANS passa a poder fixar limites, exigir autorização prévia ou fiscalizar depois os reajustes dos planos coletivos.",
+   "Ao divulgar o reajuste dos planos individuais, a ANS deve mostrar em destaque o percentual do desconto e os indicadores usados."
+  ],
+  "hoje": "A lei atual não traz as regras de reajuste por qualidade nem o controle de reajustes dos planos coletivos que o projeto acrescenta.",
+  "segundo_o_autor": "Segundo a justificação, o cálculo atual do reajuste repõe custos das operadoras, mas não leva em conta a qualidade percebida pelos clientes. O desconto incide só sobre a parte ligada à inflação, para não afetar o dinheiro de procedimentos médicos e incentivar melhor atendimento. O autor cita que 89% dos usuários estariam insatisfeitos ou parcialmente insatisfeitos, segundo pesquisa do Procon-SP, e diz que os planos coletivos têm reajustes livres.",
+  "depende_de": "A ANS deve regulamentar em 90 dias, após consulta pública, definindo método, faixas de desempenho e percentuais; a lei vale na publicação.",
+  "gerado_em": "2026-12-22T07:40:31Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

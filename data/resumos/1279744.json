@@ -1,0 +1,49 @@
+{
+ "id": 1279744,
+ "titulo": "Inclui estados no planejamento de UTIs e urgências do SUS e permite UTI sob responsável de outra unidade",
+ "tldr": [
+  "Os estados passam a ajudar municípios a planejar e pagar UTIs, urgências e o atendimento móvel. Por 3 anos, UTIs podem funcionar sob responsabilidade de especialista que atua em outra unidade.",
+  "Secretarias estaduais de saúde, municípios, hospitais e médicos especialistas em terapia intensiva.",
+  "Veio do Senado. Está pronta para votação na Comissão de Saúde da Câmara, mas foi retirada de pauta a pedido em 17/06/2025 e de novo em 02/07/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:08:54Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=1279744",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1336993",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.080, de 1990",
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "3ef84c6d156aebb1",
+ "hash_tramitacao": "db3ab3c89daa4d5d",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O SUS é dividido entre União, estados e municípios, e a Lei Orgânica da Saúde lista o que cabe a cada um. UTIs são áreas de hospital destinadas a tratamento intensivo.",
+  "na_pratica": [
+   "A direção estadual do SUS deve colaborar com os municípios no planejamento, financiamento e organização de UTIs, urgências e atendimento móvel.",
+   "Os estados devem identificar e ajustar a oferta de leitos e outros recursos conforme a demanda.",
+   "Por 3 anos, hospitais podem ter UTI tutelada, cuja responsabilidade técnica é de especialista em medicina intensiva que atua em outra unidade ou município."
+  ],
+  "hoje": "Hoje a lei já manda o estado apoiar técnica e financeiramente os municípios e gerir serviços de alta complexidade, sem citar UTIs, urgências e atendimento móvel.",
+  "segundo_o_autor": "",
+  "depende_de": "Entra em vigor na data da publicação; a permissão para UTI tutelada vale por 3 anos.",
+  "gerado_em": "2026-12-23T00:08:54Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

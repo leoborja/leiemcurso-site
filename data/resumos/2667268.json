@@ -1,0 +1,45 @@
+{
+ "id": 2667268,
+ "titulo": "Obriga empresas a explicar sistemas automáticos de gestão e garante revisão humana de decisões",
+ "tldr": [
+  "Empregados geridos por algoritmos ou inteligência artificial passam a ter direito de saber os critérios usados, pedir explicação e obter revisão por uma pessoa. Demissão ou punição só com base no sistema fica proibida.",
+  "Empregados com carteira assinada, inclusive terceirizados, empregadores e fornecedores de sistemas de gestão.",
+  "Apresentado na Câmara dos Deputados em 17/12/2026; ainda não foi enviado às comissões."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T05:01:37Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667268",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3219129",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "9e8eddc447e55709",
+ "hash_tramitacao": "978d875cbd83fc4d",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Sistemas automatizados de gestão são programas que distribuem tarefas, definem metas, avaliam desempenho ou influenciam salários e demissões. A Lei Geral de Proteção de Dados (LGPD) já trata do uso de dados pessoais.",
+  "na_pratica": [
+   "Empregadores devem informar antes da implantação quais dados, critérios e efeitos o sistema usa, e quem supervisiona.",
+   "O empregado pode pedir seus dados e explicação de decisão desfavorável, com resposta gratuita em até 15 dias corridos.",
+   "Fica proibido usar dados de saúde ou estado emocional para pontuar produtividade ou punir.",
+   "Quem descumprir paga multa de R$ 2.000,00 a R$ 50.000,00 por infração, em dobro na reincidência."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, quando os critérios dos sistemas são desconhecidos, o empregado pode ser cobrado por resultados que não entende e ter dificuldade de apontar erros. O texto exige transparência e revisão por pessoa com poder de mudar a decisão. O autor afirma que a LGPD já permite pedir revisão de decisões só automáticas, mas que o projeto alcança também decisões apenas influenciadas por sistemas.",
+  "depende_de": "Entra em vigor 180 dias depois de publicada e vale também para sistemas já em uso nessa data.",
+  "gerado_em": "2026-12-22T05:01:37Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

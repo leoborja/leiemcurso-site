@@ -1,0 +1,51 @@
+{
+ "id": 2667899,
+ "titulo": "Define regras de sigilo e de acesso ao histórico de buscas feitas na internet",
+ "tldr": [
+  "Termos pesquisados, históricos e dados de buscas ficam sob sigilo e só podem ser acessados com ordem judicial delimitada. Esses dados não podem ser a prova principal em processos.",
+  "Usuários de buscadores, empresas de busca na internet, polícia, Ministério Público, defesa e Justiça.",
+  "Apresentado na Câmara em 21/12/2026, ainda sem envio às comissões."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:50:20Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667899",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3220288",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.709, de 2018",
+  "Lei nº 12.965, de 2014",
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "5c4e1653ae0920a0",
+ "hash_tramitacao": "d8d16cba9370a3b9",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Provedores de busca são as empresas que oferecem pesquisa de conteúdo na internet e guardam o que cada usuário procura, com data, hora e endereço IP, número que identifica o aparelho conectado.",
+  "na_pratica": [
+   "Autoridades, Ministério Público ou defesa só acessam dados de busca com ordem judicial que limite termos, período e medidas de segurança.",
+   "Dados de busca servem só como pista na investigação; como prova extra, exigem perícia e outras provas.",
+   "O próprio usuário pode apresentar seu histórico para se defender.",
+   "As empresas de busca devem apagar ou anonimizar os dados ao fim do prazo, sob fiscalização da Autoridade Nacional de Proteção de Dados."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, faltam regras sobre o acesso a históricos de pesquisa em investigações, e esses registros revelam hábitos, crenças e vulnerabilidades. O texto exige ordem judicial e limita o uso como prova. O autor afirma que o tema chegou ao Supremo Tribunal Federal na discussão sobre quebra de sigilo para identificar usuários por palavras-chave.",
+  "depende_de": "Entra em vigor 90 dias após a publicação.",
+  "gerado_em": "2026-12-22T04:50:20Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

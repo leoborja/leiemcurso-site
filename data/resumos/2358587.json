@@ -1,0 +1,48 @@
+{
+ "id": 2358587,
+ "titulo": "Reduz a base de cálculo do imposto de renda e da CSLL de clínicas odontológicas",
+ "tldr": [
+  "Clínicas odontológicas organizadas como empresa e que sigam a Anvisa passam a pagar Imposto de Renda sobre 8% da receita e CSLL sobre 12%, como os hospitais.",
+  "Clínicas odontológicas organizadas como sociedade empresária e a Receita Federal.",
+  "Aprovado com mudanças na Comissão de Saúde em 07/05/2025; desde 08/05/2025 aguarda relator na Comissão de Finanças e Tributação. Tem o PL 5325/2023 apensado."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T07:11:17Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2358587",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2264365",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.249, de 1995"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "225fb05c3097dbad",
+ "hash_tramitacao": "85a46340ee7da5eb",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "No lucro presumido, a empresa paga Imposto de Renda e CSLL, contribuição sobre o lucro, sobre um percentual fixo da receita. Serviços em geral usam 32%; hospitais, percentuais menores.",
+  "na_pratica": [
+   "Clínicas odontológicas passam a calcular o Imposto de Renda sobre 8% da receita bruta mensal, e não mais sobre 32%.",
+   "A base da CSLL dessas clínicas passa a ser de 12% da receita, segundo a ementa.",
+   "O benefício vale só para clínicas organizadas como sociedade empresária que sigam as normas da Anvisa."
+  ],
+  "hoje": "Só serviços hospitalares, de diagnóstico e de análises clínicas ficam fora do percentual de 32%; clínicas odontológicas não estão nessa lista.",
+  "segundo_o_autor": "Segundo a justificação, a Receita entende que clínicas odontológicas não prestam serviço hospitalar e as tributa sobre 32% da receita, e não sobre 8% e 12%. O autor afirma que essas clínicas também prestam serviços de saúde à população. Por isso, segundo ele, devem ser incluídas na mesma regra dos hospitais.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T07:11:17Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "id": 2282719,
+ "titulo": "Permite crédito de PIS/Cofins na compra de sucata e isenta a venda desses materiais",
+ "tldr": [
+  "Empresas que usam sucata de plástico, papel, vidro e metais como matéria-prima podem abater PIS/Cofins nessas compras. A venda desses materiais a elas fica isenta dessas contribuições.",
+  "Empresas do lucro real que usam sucata como matéria-prima e quem vende esses resíduos a elas.",
+  "Virou a Lei 15.394, sancionada em 22/04/2026. O projeto saiu da Câmara para o Senado em 16/10/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-14T22:51:28Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2282719",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2010328",
+ "inteiro_teor": "completo",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/L15394.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "a28c6eb06604bf5f",
+ "hash_tramitacao": "c055098c27e2cd1e",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "PIS/Pasep e Cofins são contribuições federais pagas pelas empresas sobre o faturamento. No lucro real, a empresa pode descontar créditos de certas compras do valor que deve.",
+  "na_pratica": [
+   "Empresas do lucro real que compram restos e aparas de plástico, papel, vidro, ferro, aço, cobre, alumínio e outros metais para produzir podem gerar crédito de PIS/Cofins.",
+   "O crédito vale só para compras de empresas sediadas no Brasil e, se não for usado no mês, pode ser usado nos meses seguintes.",
+   "Quem vende esses resíduos a empresas do lucro real fica isento de PIS/Cofins sobre essa venda.",
+   "O crédito vale mesmo quando a empresa compradora recolhe essas contribuições por substituição tributária."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-14T22:51:28Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

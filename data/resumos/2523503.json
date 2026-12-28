@@ -1,0 +1,49 @@
+{
+ "id": 2523503,
+ "titulo": "Obriga cartórios a aceitar certidões com menos de um ano cujos dados não mudaram",
+ "tldr": [
+  "Cartórios passam a ter de aceitar certidões emitidas há menos de um ano sem alteração posterior. A checagem pode ser feita por código eletrônico; se não houver checagem gratuita, o usuário pode declarar que nada mudou.",
+  "Cartórios de notas e de registro e as pessoas que usam certidões para fazer escrituras e registros.",
+  "Tramita apensada a outro projeto, de 2020, e está na Comissão de Constituição e Justiça e de Cidadania da Câmara desde 04/09/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T02:56:02Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2523503",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2931633",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.935, de 1994",
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "d5a512c678bbe6a4",
+ "hash_tramitacao": "03103c6a964450f3",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Certidões, como as de nascimento e casamento, são cópias oficiais dos registros. Os cartórios exercem o serviço de forma privada, por delegação do Poder Público, e cobram taxas dos usuários.",
+  "na_pratica": [
+   "Cartórios devem aceitar certidão emitida há menos de 1 ano se os dados não tiverem mudado depois da emissão.",
+   "A validade pode ser checada por código verificador eletrônico, e o usuário pode pagar taxa pela manutenção desse sistema.",
+   "Sem sistema gratuito de checagem, o usuário pode declarar que a certidão não mudou e responde civil e penalmente se agir de má-fé."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, cartórios exigem certidões emitidas há menos de noventa dias mesmo quando os dados não mudam, como em casamentos longos. O autor afirma que isso gera custo e burocracia aos usuários. Ele propõe um prazo uniforme ligado à falta de alteração no registro, com remuneração dos cartórios pelo serviço.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-23T02:56:02Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

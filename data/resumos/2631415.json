@@ -1,0 +1,45 @@
+{
+ "id": 2631415,
+ "titulo": "Cria em lei programa de desconto em dívidas rurais de agricultores familiares quando o preço cai",
+ "tldr": [
+  "Quando o preço de mercado ficar abaixo de um preço de garantia, o agricultor familiar com crédito rural do Pronaf recebe desconto na dívida igual à diferença. Um comitê gestor define a metodologia e propõe preços ao Conselho Monetário Nacional.",
+  "Agricultores familiares com financiamentos do Pronaf, bancos que operam o crédito rural, a Conab e o Conselho Monetário Nacional.",
+  "Aguarda parecer na Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural da Câmara; o prazo de emendas terminou em 10/12/2026 sem emendas."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:22:35Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2631415",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3144599",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "7aa84ff3b7998f6f",
+ "hash_tramitacao": "c01bd17df3ca23eb",
+ "tentativa": 4,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Pronaf é o programa federal de crédito rural para agricultores familiares. Segundo o autor, o programa de garantia de preços já existe e é hoje regulamentado por decreto do Poder Executivo de 2006.",
+  "na_pratica": [
+   "Agricultores do Pronaf recebem desconto no saldo da dívida quando o preço de mercado fica abaixo do preço de garantia, calculado pelo custo de produção, com variação de até 10%.",
+   "O preço de garantia não pode ser menor que o preço mínimo fixado todo ano pelo governo federal.",
+   "Um Comitê Gestor, com representantes da agricultura familiar, propõe produtos, preços e limites, inclusive um valor mínimo de desconto por hectare.",
+   "Se faltar dinheiro, têm prioridade agricultores de menor renda, regiões mais vulneráveis e alimentos básicos."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o programa se apoia principalmente em decreto, e uma lei daria mais estabilidade a ele. O autor afirma que o desconto hoje não leva em conta a área plantada, e o texto permite fixar um valor mínimo por hectare. Ele cita que o teto vigente de R$ 5.000,00 por CPF não cobre sequer 10% do custo de um hectare de culturas como a cebola em Santa Catarina.",
+  "depende_de": "Depende de regulamento e de regras do Conselho Monetário Nacional; o desconto fica condicionado ao dinheiro disponível no orçamento federal.",
+  "gerado_em": "2026-12-23T00:22:35Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

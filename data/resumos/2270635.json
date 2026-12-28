@@ -1,0 +1,50 @@
+{
+ "id": 2270635,
+ "titulo": "Cria novo auxílio emergencial de R$ 500 por mês até 31 de dezembro de 2021",
+ "tldr": [
+  "Pagaria R$ 500 mensais a adultos sem emprego formal e de baixa renda, com cota dupla para mães chefes de família, bancados por imposto sobre lucros e dividendos e corte de benefícios fiscais.",
+  "Trabalhadores maiores de 18 anos sem emprego formal e de baixa renda, mães que sustentam a família sozinhas, acionistas de empresas e o Banco Central.",
+  "O presidente da Comissão de Previdência e Assistência Social declarou o projeto prejudicado, por perda de oportunidade, em 14/11/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T01:31:19Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2270635",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1965588",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 10.925, de 2004",
+  "Lei nº 13.820, de 2019"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "8a4bd5a2b7d74a8d",
+ "hash_tramitacao": "2eb736f2cefca8cc",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O auxílio emergencial foi um pagamento federal criado em 2020 para famílias de baixa renda durante a pandemia de Covid-19. O projeto propõe uma nova versão, paga pela União.",
+  "na_pratica": [
+   "Adultos sem emprego formal nem benefício do INSS, com renda familiar até meio salário-mínimo por pessoa ou até 3 salários no total, receberiam R$ 500 por mês.",
+   "No máximo 2 pessoas da mesma família receberiam, e a mulher que sustenta sozinha a família receberia 2 cotas.",
+   "Lucros e dividendos pagos por empresas passariam a pagar imposto de renda, e queijos e carnes nobres perderiam a isenção de PIS e Cofins.",
+   "Os benefícios fiscais concedidos pela União seriam cortados em 10%."
+  ],
+  "hoje": "O lucro do Banco Central com reservas em moeda estrangeira vai todo para uma reserva própria; e a isenção de PIS e Cofins vale para vários queijos, como parmesão e provolone, e para carnes em geral.",
+  "segundo_o_autor": "Segundo a justificação, o fim do auxílio em 31/12/2020 fez a pobreza extrema crescer no início de 2021. O autor propõe recriar o benefício e aponta como pagá-lo: imposto sobre dividendos, fim da isenção para alimentos de luxo, uso de metade do lucro cambial do Banco Central e corte de benefícios fiscais. Ele cita dados da FGV Social com quase 27 milhões de pessoas na pobreza extrema.",
+  "depende_de": "O Poder Executivo teria 30 dias para regulamentar; o dinheiro viria das novas receitas de impostos e do lucro do Banco Central.",
+  "gerado_em": "2026-12-23T01:31:19Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

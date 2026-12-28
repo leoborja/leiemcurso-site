@@ -1,0 +1,49 @@
+{
+ "id": 2583438,
+ "titulo": "Cria um sistema nacional de dados sobre as cidades, coordenado pela União, no Estatuto da Cidade",
+ "tldr": [
+  "A União passa a ter de criar e manter uma base pública e gratuita com mapas e dados urbanos enviados por estados e municípios, como zoneamento, áreas de risco e redes de saneamento.",
+  "União, estados, Distrito Federal e municípios.",
+  "Aprovado na Comissão de Desenvolvimento Urbano da Câmara em 11/11/2026; desde 13/11/2026 aguarda relator na Comissão de Constituição e Justiça."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:39:08Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2583438",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3043664",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 10.257, de 2001"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "544832404f0d7de3",
+ "hash_tramitacao": "7aabd24a9df5c5fb",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Estatuto da Cidade é a lei federal que dá as regras gerais da política urbana, como plano diretor, IPTU e uso do solo, e define as tarefas da União nessa área.",
+  "na_pratica": [
+   "A União passa a coordenar um sistema com dados georreferenciados (ligados a mapas) sobre o território urbano.",
+   "Estados, Distrito Federal e municípios fornecem as informações, respeitando a proteção de dados.",
+   "Os dados incluem perímetros urbanos, zoneamento, infraestrutura, áreas de risco, áreas verdes e zonas de interesse social.",
+   "As bases devem ficar em plataforma pública e de acesso gratuito."
+  ],
+  "hoje": "A lei dá à União tarefas como legislar sobre normas gerais de urbanismo e criar planos nacionais de ordenação do território, mas não lista entre elas manter bases de dados urbanas.",
+  "segundo_o_autor": "Segundo a justificação, as informações sobre drenagem, zoneamento, saneamento e áreas de risco estão espalhadas, o que dificulta o planejamento e a prevenção de desastres. O autor afirma que o compartilhamento de dados padronizados entre União, estados e municípios fortalece o planejamento e a prevenção de desastres, respeitando a lei de proteção de dados.",
+  "depende_de": "Depende de regulamentação que defina regras técnicas, frequência de atualização e formas de cooperação entre os governos.",
+  "gerado_em": "2026-12-23T00:39:08Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

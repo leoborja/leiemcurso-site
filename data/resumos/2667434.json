@@ -1,0 +1,51 @@
+{
+ "id": 2667434,
+ "titulo": "Cria marco legal das tecnologias quânticas e regras de transição para criptografia pós-quântica",
+ "tldr": [
+  "Cria uma política nacional de tecnologias quânticas e regras para a inteligência artificial que usa computação quântica. Fixa prazos para órgãos e empresas de infraestrutura crítica trocarem sua criptografia e muda o Código do Consumidor e a lei de dados pessoais.",
+  "Órgãos públicos e empresas que operam infraestrutura crítica, inclusive do sistema financeiro e de pagamentos, e fornecedores de inteligência artificial quântica.",
+  "Apresentado na Câmara dos Deputados em 17/12/2026; ainda não foi distribuído às comissões."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T05:01:37Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667434",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3219455",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 8.078, de 1990",
+  "Lei nº 13.709, de 2018",
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "e3b0c44298fc1c14",
+ "hash_tramitacao": "f25b7c0fd95b3d9f",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Criptografia é a técnica que embaralha dados para protegê-los. O texto define criptografia pós-quântica como algoritmos que rodam em computadores comuns e resistem a ataques feitos com computadores quânticos, máquinas que usam propriedades da física quântica.",
+  "na_pratica": [
+   "Entidades críticas, como órgãos públicos e empresas de infraestrutura crítica definida em regulamento, devem cumprir prazos para trocar sua criptografia.",
+   "O texto trata as tecnologias quânticas como segurança nacional, mas proíbe usar isso para restringir pesquisa ou uso civil além do previsto em lei.",
+   "O Conselho Monetário Nacional e o Banco Central mantêm suas competências sobre o sistema financeiro e de pagamentos.",
+   "Bens e tecnologias quânticos de uso civil e militar ficam sujeitos às regras de controle de exportação de bens sensíveis."
+  ],
+  "hoje": "Hoje o Código do Consumidor faz o fornecedor de serviços responder por defeitos mesmo sem culpa, e a lei de dados pessoais exige medidas de segurança para proteger esses dados.",
+  "segundo_o_autor": "Segundo a justificação, Estados Unidos, União Europeia e outros países passaram a tratar a computação quântica como questão de segurança e fixaram prazos para trocar a criptografia. O autor afirma que o Brasil não tem lei sobre o tema, nem prazo para a transição, nem parâmetro para avaliar quem se prepara para o risco. Segundo ele, o projeto preenche essas lacunas sem criar burocracia extra.",
+  "depende_de": "Entra em vigor 180 dias após publicada; um regulamento definirá a aplicação da lei, inclusive quais são as infraestruturas críticas.",
+  "gerado_em": "2026-12-22T05:01:37Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

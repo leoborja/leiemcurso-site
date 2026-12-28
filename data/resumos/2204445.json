@@ -1,0 +1,47 @@
+{
+ "id": 2204445,
+ "titulo": "Limita a 20% do faturamento mensal a penhora de empresas em dívidas trabalhistas",
+ "tldr": [
+  "Quando a Justiça do Trabalho penhorar o faturamento de uma empresa, o bloqueio fica limitado a 20% do valor mensal, descontada a folha de pagamento. A empresa passa a obter certidão trabalhista com efeito de negativa a partir dessa penhora.",
+  "Empresas com dívidas na Justiça do Trabalho e trabalhadores que cobram esses valores na Justiça.",
+  "Aprovada na Câmara, com recurso rejeitado no Plenário em 03/11/2026 e texto final aprovado em 08/12/2026. Enviada ao Senado em 16/12/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T23:56:17Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2204445",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1751360",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Decreto-Lei nº 5.452, de 1943"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "47058b182a19f8fe",
+ "hash_tramitacao": "19adde30a7e5ed6c",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A penhora é o bloqueio de bens ou valores do devedor para pagar uma dívida cobrada na Justiça. A Certidão Negativa de Débitos Trabalhistas é o documento gratuito que mostra que a empresa não deve na Justiça do Trabalho.",
+  "na_pratica": [
+   "Juízes do Trabalho que penhorarem o faturamento de uma empresa só podem bloquear até 20% do valor mensal, já descontada a folha de pagamento.",
+   "Empresas com penhora de parte do faturamento determinada pelo juiz passam a ter direito à certidão positiva com os mesmos efeitos da certidão negativa."
+  ],
+  "hoje": "A certidão positiva com efeito de negativa só sai quando a dívida está garantida por penhora suficiente ou suspensa. A CLT não fixa limite para penhora de faturamento.",
+  "segundo_o_autor": "Segundo a justificação, a lei processual trata a penhora do faturamento como um dos últimos recursos, mas nas execuções trabalhistas ocorrem bloqueios de percentuais altos que comprometem o funcionamento da empresa e ameaçam empregos. O limite permitiria pagar o trabalhador sem pôr a empresa em risco. O autor afirma que a certidão permitiria à empresa disputar licitações, faturar mais e quitar a dívida mais rápido.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T23:56:17Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

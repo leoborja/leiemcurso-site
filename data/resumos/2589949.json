@@ -1,0 +1,48 @@
+{
+ "id": 2589949,
+ "titulo": "Corrige todo ano pela inflação o valor da redução do imposto de renda de pessoas físicas",
+ "tldr": [
+  "A partir de 1º de janeiro de 2027, o desconto no imposto de renda mensal e anual passa a ser atualizado todo ano pelo IPCA, índice oficial de inflação. Se o governo não publicar o reajuste até o fim de janeiro, ele vale automaticamente.",
+  "Pessoas físicas que pagam imposto de renda e têm direito à redução do imposto, além da Receita e do Poder Executivo.",
+  "Aguarda designação de relator na Comissão de Finanças e Tributação da Câmara. Outros projetos tramitam junto com ele, o último anexado em 08/06/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T07:14:15Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2589949",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3055867",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.250, de 1995"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "2cfa45654b724531",
+ "hash_tramitacao": "4333de897ccf179d",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O imposto de renda da pessoa física é cobrado sobre salários e outros rendimentos. A lei prevê uma redução do imposto devido, calculada por mês e por ano, e o texto trata do valor dessa redução.",
+  "na_pratica": [
+   "O Poder Executivo deve publicar até o último dia útil de janeiro de cada ano o valor da redução corrigido pela inflação dos 12 meses anteriores.",
+   "Contribuintes passam a ter a redução atualizada pelo IPCA, ou pelo índice que vier a substituí-lo, a partir de 1º de janeiro de 2027.",
+   "Se o ato do governo não sair no prazo, a redução é corrigida automaticamente pelo IPCA divulgado pelo IBGE."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a redução criada há pouco zera o imposto de quem ganha até R$ 5.000,00 por mês e o diminui para rendas até R$ 7.350,00, mas a inflação faz o benefício alcançar cada vez menos gente. A correção anual pelo IPCA evita que aumentos de salário que só repõem a inflação tirem esse direito. O autor afirma que a medida não é renúncia fiscal, porque só atualiza valores, e que estimula o consumo.",
+  "depende_de": "Entra em vigor na publicação; a correção começa em 1º de janeiro de 2027 e depende de ato anual do Poder Executivo, que é dispensado se não sair no prazo.",
+  "gerado_em": "2026-12-22T07:14:15Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

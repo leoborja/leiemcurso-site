@@ -1,0 +1,45 @@
+{
+ "id": 2519695,
+ "titulo": "Permite usar dinheiro parado do fundo federal de ciência em mais empréstimos a empresas até 2028",
+ "tldr": [
+  "Até o fim de 2028, dinheiro extra do orçamento vindo de sobras de anos anteriores do FNDCT pode ir para empréstimos sem seguir uma regra da lei sobre divisão dos recursos. Cooperativas também podem acessar o fundo.",
+  "Empresas e cooperativas que pedem crédito para inovação e o governo federal, que gere o FNDCT.",
+  "Virou a Lei 15.184, sancionada em 04/08/2025. O Plenário da Câmara aprovou o texto em 14/07/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-14T23:40:26Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2519695",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2924012",
+ "inteiro_teor": "completo",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/L15184.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "824e6b8e9e783665",
+ "hash_tramitacao": "95b86ee384f86362",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O FNDCT é um fundo federal que financia pesquisa e inovação. Segundo o autor, recebe receitas de setores como petróleo, energia e infraestrutura e aplica o dinheiro em repasses a fundo perdido e em empréstimos.",
+  "na_pratica": [
+   "Até o fim de 2028, verbas extras com dinheiro que sobrou de anos anteriores do FNDCT podem ir para empréstimos sem obedecer a uma regra da lei de divisão dos recursos, que o texto não descreve.",
+   "Cooperativas que cumprem os demais requisitos da lei passam a poder pedir recursos do FNDCT."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a lei limita a 50% a parte do fundo destinada a empréstimos, e a desvinculação de receitas da União acaba reduzindo também os empréstimos. A mudança libera dinheiro parado do fundo para crédito sem afetar os repasses a fundo perdido. O autor cita que cerca de R$ 20 bilhões ficariam parados sem a mudança.",
+  "depende_de": "Entra em vigor na data de publicação; a exceção vale até o fim do ano orçamentário de 2028.",
+  "gerado_em": "2026-12-14T23:40:26Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "id": 2554740,
+ "titulo": "Proíbe contas que misturam dinheiro de clientes sem identificação e cria multa para quem descumprir",
+ "tldr": [
+  "Instituições sujeitas à lei de lavagem de dinheiro passam a ter de identificar cada cliente e cada operação, e ficam proibidas de usar contas que juntem recursos de vários clientes sem identificação.",
+  "Bancos, instituições de pagamento, casas de câmbio e outras empresas obrigadas a seguir as regras contra lavagem de dinheiro.",
+  "Aguarda parecer na Comissão de Segurança Pública e Combate ao Crime Organizado; prazo de emendas encerrado em 09/02/2026. Tem três projetos apensados."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T14:11:52Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2554740",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2988643",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.613, de 1998",
+  "Lei nº 13.506, de 2017"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "c0c929e4ddbfc2b0",
+ "hash_tramitacao": "137ba63c281851c2",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A lei de lavagem de dinheiro obriga instituições financeiras e outras empresas a registrar e informar operações. O Banco Central pode punir as instituições que supervisiona por infrações administrativas.",
+  "na_pratica": [
+   "As instituições devem guardar registros que identifiquem cada cliente, o beneficiário final e o valor de cada transferência ou câmbio.",
+   "Fica proibido manter ou oferecer contas que juntem dinheiro de vários clientes sob um único registro sem identificação de cada um.",
+   "Movimentar valores sem identificar o cliente vira infração no Banco Central, com multa de 50% a 100% do valor da operação.",
+   "Dificultar a identificação do cliente passa a ser tratado como infração grave."
+  ],
+  "hoje": "Hoje as infrações graves punidas pelo Banco Central incluem dificultar o conhecimento da situação financeira da instituição, mas a lei não cita a identificação individual de clientes.",
+  "segundo_o_autor": "Segundo a justificação, organizações criminosas usam arranjos financeiros sem identificação clara de quem recebe o dinheiro. O autor afirma que proibir contas que misturam recursos sem rastreio fecha essas brechas sem atingir modelos que mantêm a separação interna. Ele cita uma operação da Polícia Federal de 28 de agosto de 2025.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T14:11:52Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

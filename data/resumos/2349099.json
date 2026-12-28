@@ -1,0 +1,48 @@
+{
+ "id": 2349099,
+ "titulo": "Cria o Programa Renda Básica Energética (Rebe)",
+ "tldr": [
+  "Cria o programa e altera três leis do setor elétrico. No texto original, famílias de baixa renda receberiam painéis solares e poderiam vender a energia que sobrar.",
+  "Famílias de baixa renda do Cadastro Único ou com beneficiário do BPC e distribuidoras de energia.",
+  "Aprovado pelo Plenário da Câmara em 07/05/2024, na forma de um texto substituto. Foi enviado ao Senado em 15/05/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:09:33Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2349099",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2236558",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 14.300, de 2022"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "85cc5cdf04ed2896",
+ "hash_tramitacao": "babf1394a5a662df",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Tarifa Social de Energia Elétrica é um desconto na conta de luz para famílias de baixa renda. Uma lei de 2022 criou um programa de energia renovável social para financiar painéis solares para esse público.",
+  "na_pratica": [
+   "No texto original, casas de famílias do Cadastro Único ou com beneficiário do BPC receberiam painéis solares, quando a instalação fosse possível.",
+   "No texto original, os painéis seriam pagos pelo Programa de Energia Renovável Social.",
+   "No texto original, famílias com painéis instalados deixariam de ter o desconto da tarifa social e poderiam vender a energia que não usarem."
+  ],
+  "hoje": "Hoje os créditos da energia gerada e não consumida valem por 60 meses para abater a conta e depois expiram, sem compensação ao consumidor.",
+  "segundo_o_autor": "Segundo a justificação, o desconto da tarifa social não basta para as famílias de baixa renda pagarem a conta de luz. O autor propõe painéis solares pagos pelo programa de energia renovável social. Ele cita estimativa de associação do setor de que a energia solar nessas casas pouparia R$ 817 milhões em 25 anos.",
+  "depende_de": "No texto original, o custeio de cada instalação e a venda da energia que sobrar dependem de regulamento.",
+  "gerado_em": "2026-12-23T00:09:33Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

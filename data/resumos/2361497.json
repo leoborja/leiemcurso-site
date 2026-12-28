@@ -1,0 +1,44 @@
+{
+ "id": 2361497,
+ "titulo": "Define valor mínimo anual no orçamento para o programa federal de compra de alimentos",
+ "tldr": [
+  "O orçamento do Programa de Aquisição de Alimentos não poderá ser menor que o do ano anterior corrigido pela inflação e pelo crescimento da economia, e o programa recebe 1% dos dividendos de estatais pagos à União.",
+  "O Programa de Aquisição de Alimentos, agricultores familiares e pessoas atendidas pelo programa, e o governo federal.",
+  "Aguarda novo relator na Comissão de Finanças e Tributação desde 20/03/2025, sem parecer votado."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T07:39:55Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2361497",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2270758",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "86a3e6263f36fcb8",
+ "hash_tramitacao": "b4c9a067bf89b733",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Programa de Aquisição de Alimentos é um programa federal recriado por medida provisória em 2023. Segundo o autor, ele compra alimentos de agricultores familiares e os destina a pessoas em insegurança alimentar.",
+  "na_pratica": [
+   "O Poder Executivo deve prever no projeto de orçamento pelo menos o valor do ano anterior, corrigido pelo IPCA e somado ao crescimento do PIB.",
+   "A União passa a destinar ao programa 1% dos dividendos que recebe de estatais e empresas em que tem participação.",
+   "Os dividendos são a parte do lucro que essas empresas pagam aos sócios, entre eles a União."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o programa foi interrompido e não tinha garantia de verba. O autor afirma que um piso corrigido pela inflação e pelo PIB, mais uma parte dos dividendos, dá estabilidade ao programa. Ele cita que foram anunciados R$ 500 milhões para 2023, sem garantia para os anos seguintes.",
+  "depende_de": "Entra em vigor na publicação; o dinheiro vem do orçamento federal e de 1% dos dividendos recebidos pela União.",
+  "gerado_em": "2026-12-22T07:39:55Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

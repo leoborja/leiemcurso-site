@@ -1,0 +1,47 @@
+{
+ "id": 2188961,
+ "titulo": "Muda o cálculo do repasse do Fundo de Participação dos Municípios para a média de 48 meses",
+ "tldr": [
+  "O valor repassado às prefeituras pelo fundo passa a ser calculado pela média do que a União arrecadou com os impostos que o abastecem nos 48 meses anteriores, e não pela arrecadação de cada período.",
+  "Os municípios que recebem o Fundo de Participação dos Municípios e a União.",
+  "Está na Comissão de Constituição e Justiça da Câmara, que aguarda novo relator desde 10/02/2026. Tramita junto com outra proposta de emenda à Constituição."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T01:03:25Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2188961",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1699506",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "e27c084e13117bac",
+ "hash_tramitacao": "6cdf013a6a576392",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Fundo de Participação dos Municípios recebe parte do que a União arrecada com o Imposto de Renda e o IPI, o imposto sobre produtos industrializados. Esse dinheiro é dividido entre as prefeituras.",
+  "na_pratica": [
+   "A União passa a calcular cada repasse do fundo pela média da arrecadação desses impostos nos quarenta e oito meses anteriores.",
+   "Os municípios deixam de receber valores que acompanham a arrecadação de cada período."
+  ],
+  "hoje": "A Constituição manda a União entregar ao fundo uma parte da arrecadação do Imposto de Renda e do IPI, sem prever cálculo por média de vários meses.",
+  "segundo_o_autor": "Segundo a justificação, a maioria dos municípios depende das transferências da União, e o valor do fundo varia junto com a arrecadação federal. Isso dificultaria o planejamento e a gestão do caixa das prefeituras. O autor afirma que a média de 48 meses diminui essas variações sem que a União ou os municípios ganhem ou percam dinheiro.",
+  "depende_de": "Entra em vigor no ano orçamentário seguinte ao da publicação.",
+  "gerado_em": "2026-12-23T01:03:25Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

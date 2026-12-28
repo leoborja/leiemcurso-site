@@ -1,0 +1,48 @@
+{
+ "id": 2602624,
+ "titulo": "Muda as regras para definir quando o lance em leilão judicial é baixo demais",
+ "tldr": [
+  "Lance abaixo de 50% da avaliação passa a ser presumido baixo demais, mas o juiz pode aceitá-lo considerando estado do bem, tempo da avaliação e leilões frustrados. Quem contestar deve provar a diferença do valor de mercado.",
+  "Pessoas cujos bens vão a leilão em processos judiciais, credores, compradores em leilões e juízes.",
+  "Tramita junto com o PL 2485/2024 na Comissão de Constituição e Justiça e de Cidadania da Câmara, onde chegou em 19/03/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T06:05:36Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2602624",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3082064",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.105, de 2015"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "30a5169a331d1c6c",
+ "hash_tramitacao": "c92d13b53b47f263",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Em processos de cobrança, o juiz pode mandar leiloar bens do devedor. O Código de Processo Civil proíbe aceitar \"preço vil\", lance tão baixo que prejudica o devedor.",
+  "na_pratica": [
+   "Juízes devem considerar o tempo desde a avaliação, a conservação do bem, dívidas ligadas a ele, a facilidade de venda e leilões anteriores sem comprador.",
+   "O juiz pode aceitar lance abaixo de 50% da avaliação se justificar a decisão.",
+   "Quem pedir a anulação do leilão por preço baixo deve apresentar dados objetivos sobre o valor de mercado, e não só um percentual."
+  ],
+  "hoje": "É preço vil o lance abaixo do mínimo fixado pelo juiz no edital; sem mínimo fixado, o lance abaixo de 50% do valor da avaliação.",
+  "segundo_o_autor": "Segundo a justificação, a lei não traz parâmetros para flexibilizar o preço vil, e os tribunais usam percentuais variados em torno de 50%. O texto cria uma presunção que o juiz pode afastar com fundamentos. O autor afirma que a falta de critério gera contestações de leilões, demora e menos interessados em participar.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-22T06:05:36Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

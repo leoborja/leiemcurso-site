@@ -1,0 +1,45 @@
+{
+ "id": 622594,
+ "titulo": "Cria convênio nacional que paga rede privada de saúde para atender usuários do SUS",
+ "tldr": [
+  "Cria um cartão e um sistema que paga hospitais, clínicas, laboratórios e farmácias privadas pelo valor médio pago pelos convênios privados, com dinheiro extra no orçamento federal.",
+  "Usuários do SUS, rede privada de saúde e o Ministério da Saúde.",
+  "Tramita em conjunto com outro projeto no Plenário da Câmara, em regime de urgência, com último andamento em 04/12/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T01:26:25Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=622594",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1277271",
+ "inteiro_teor": "cortado",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "5eae176d8d4507ed",
+ "hash_tramitacao": "c0ecf2d08ba1eff3",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O SUS é financiado pelo orçamento público; segundo a justificação, existe uma rede privada de saúde já estruturada, com hospitais, clínicas e convênios próprios.",
+  "na_pratica": [
+   "Hospitais, clínicas, laboratórios, consultórios e farmácias privadas passam a atender usuários do SUS pelo novo cartão, recebendo o valor médio pago pelos convênios privados.",
+   "O orçamento da União deve destinar quarenta bilhões de reais adicionais ao Ministério da Saúde para custear o convênio, financiados por uma contribuição social específica.",
+   "Farmácias ficam obrigadas a ter auxiliar de enfermagem e a oferecer serviços como aferição de pressão, curativos e aplicação de injeções.",
+   "O cartão é distribuído primeiro a beneficiários do Bolsa Família e da Previdência, com universalização em até quatro anos, sem carência."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a saúde pública enfrenta superlotação de hospitais e longa espera por atendimento, enquanto existe uma rede privada de saúde já estruturada. O autor afirma que um convênio federal usando essa estrutura privada resolveria o problema sem o alto custo de expandir a rede pública. Ele cita que o SUS financia hoje 63,1% das internações e os planos de saúde 24,6%, com o objetivo de ampliar essa participação em 20%.",
+  "depende_de": "O texto prevê que o orçamento da União destine quarenta bilhões de reais ao Ministério da Saúde, financiados por contribuição social específica depositada em conta própria do cartão.",
+  "gerado_em": "2026-12-08T01:26:25Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

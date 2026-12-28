@@ -1,0 +1,48 @@
+{
+ "id": 2361113,
+ "titulo": "Proíbe empresas com sócio em comum de disputar a mesma licitação",
+ "tldr": [
+  "Propostas de empresas que tenham sócio ou acionista em comum passam a ser desclassificadas, e o cadastro nacional de fornecedores deve trazer CPF e CNPJ dos sócios.",
+  "Empresas que participam de licitações e órgãos públicos da União, estados, Distrito Federal e municípios.",
+  "Aprovado com mudanças na Comissão de Finanças e Tributação em 16/10/2024. Está na Comissão de Constituição e Justiça e de Cidadania, sem relator, com outro projeto apensado."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T07:30:04Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2361113",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2270106",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 14.133, de 2021"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "1869e7f03540edc2",
+ "hash_tramitacao": "679f11fc5885820f",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Licitação é a disputa que órgãos públicos fazem para comprar ou contratar. A lei de licitações criou um cadastro único nacional de fornecedores, usado em todo o país.",
+  "na_pratica": [
+   "Órgãos públicos passam a desclassificar propostas de empresas com sócio ou acionista em comum, exceto companhias com ações negociadas na bolsa.",
+   "O órgão deve consultar o cadastro de sócios de todas as propostas, e não só da mais bem classificada.",
+   "O cadastro nacional de fornecedores passa a registrar todos os sócios das empresas, com CPF e CNPJ, exceto companhias com ações negociadas na bolsa."
+  ],
+  "hoje": "A lei já desclassifica propostas com falhas sem conserto, fora do edital ou com preço impossível de cumprir, e permite checar só a proposta mais bem classificada.",
+  "segundo_o_autor": "Segundo a justificação, sócios usam várias empresas para disputar a mesma licitação, o que reduz a competição e as chances de proposta vantajosa. O autor afirma que incluir os sócios no cadastro e cruzar os dados permite barrar essas propostas. Ele espera reduzir o risco de fraude em licitações.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T07:30:04Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

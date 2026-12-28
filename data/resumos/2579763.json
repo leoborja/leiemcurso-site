@@ -1,0 +1,44 @@
+{
+ "id": 2579763,
+ "titulo": "Cria multa a comprador de veículo que não faz a transferência em 30 dias, paga ao antigo dono",
+ "tldr": [
+  "O comprador que não transferir o carro em 30 dias paga ao vendedor 5% do valor venal, fica impedido de registrar outros veículos e responde por multas e dívidas. Quem comunicou a venda fica livre delas.",
+  "Compradores e vendedores de veículos, bancos, leiloeiros, concessionárias e plataformas digitais de venda de veículos.",
+  "Aguarda parecer na Comissão de Viação e Transportes da Câmara; prazo de emendas encerrado em 22/04/2026 com uma emenda. O PL 318/2026 tramita junto."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:50:12Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2579763",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3035781",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "7f327f8eb727aa9a",
+ "hash_tramitacao": "93517bfe6da67328",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Quando um veículo é vendido, o comprador deve registrar a mudança de dono no Detran. O vendedor pode comunicar a venda ao órgão de trânsito.",
+  "na_pratica": [
+   "O comprador que não transferir em 30 dias da assinatura do documento paga ao vendedor multa de 5% do valor venal do veículo.",
+   "Esse comprador fica sem poder registrar novos veículos em seu nome até regularizar e responde por multas, impostos e danos após a venda.",
+   "Bancos, leiloeiros, concessionárias e plataformas devem comunicar a venda ao trânsito em até 5 dias úteis, sob multa de até R$ 50.000,00 por caso."
+  ],
+  "hoje": "O Código de Trânsito já dá ao comprador 30 dias para transferir o veículo, mas, segundo o autor, não há sanção civil direta a quem não cumpre.",
+  "segundo_o_autor": "Segundo a justificação, vendedores seguem recebendo multas, IPVA e pontos na carteira porque o comprador não transfere o carro. O autor cita que mais de 1,3 milhão de comunicações de venda por ano não resultam em transferência. Ele menciona decisão da Justiça de Limeira (SP) que indenizou um vendedor e afirma que a multa automática e o bloqueio levam o comprador a registrar.",
+  "depende_de": "O Poder Executivo deve regulamentar em 90 dias as regras técnicas para aplicar as multas e as comunicações automáticas.",
+  "gerado_em": "2026-12-22T04:50:12Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

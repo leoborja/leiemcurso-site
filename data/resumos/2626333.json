@@ -1,0 +1,49 @@
+{
+ "id": 2626333,
+ "titulo": "Cria política para o SUS fornecer remédios injetáveis contra obesidade a pacientes com indicação médica",
+ "tldr": [
+  "O SUS passa a ter regras para oferecer remédios injetáveis contra obesidade, como os do tipo GLP-1, a pacientes com obesidade ou sobrepeso com doenças associadas, com receita, relatório e acompanhamento. Fica proibido o uso estético.",
+  "Pacientes do SUS com obesidade ou sobrepeso com doenças associadas, médicos e gestores do SUS.",
+  "Tramita junto com o PL 445/2026 na Comissão de Saúde da Câmara, onde foi recebido em 07/07/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T06:21:21Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2626333",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3133244",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.080, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "185a991797ee9128",
+ "hash_tramitacao": "6c71fa69496a0060",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Os remédios que o SUS oferece seguem protocolos clínicos, e a inclusão de novos medicamentos passa pela Conitec, comissão do Ministério da Saúde que avalia tecnologias para o SUS.",
+  "na_pratica": [
+   "Pacientes com obesidade grau II ou III, ou com obesidade grau I ou sobrepeso e doenças como diabetes ou hipertensão, podem ter acesso ao remédio, conforme protocolo do SUS.",
+   "O paciente precisa de receita, relatório clínico, termo de consentimento assinado e reavaliações periódicas, além de acompanhamento com nutrição e atividade física.",
+   "O tratamento é suspenso ou reavaliado se não houver resposta mínima, se surgir efeito adverso relevante ou se o paciente faltar sem justificativa às avaliações.",
+   "O poder público deve publicar todo ano um relatório com número de atendidos, remédios fornecidos, resultados e custos."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o tratamento da obesidade no SUS se apoia em dieta, exercício e cirurgia bariátrica, e o protocolo atual não inclui remédios. O texto cria critérios rígidos de acesso, com receita, acompanhamento e suspensão quando não há resposta. O autor cita que a Conitec reconheceu a eficácia da semaglutida, mas recomendou não incorporá-la por causa do custo.",
+  "depende_de": "Entra em vigor 180 dias após publicada; os gastos dependem de estimativa de impacto e de previsão no orçamento anual, e a inclusão de remédios passa pela Conitec.",
+  "gerado_em": "2026-12-22T06:21:21Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

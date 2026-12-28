@@ -1,0 +1,50 @@
+{
+ "id": 2611531,
+ "titulo": "Cria portal público com dados de atendimento das clínicas e hospitais do programa Agora Tem Especialistas",
+ "tldr": [
+  "O Ministério da Saúde passa a publicar na internet, todo mês, quantos atendimentos cada estabelecimento credenciado ao programa fez, quais especialidades oferece e onde fica, além de indicadores de desempenho.",
+  "Ministério da Saúde e hospitais e clínicas credenciados ao programa Agora Tem Especialistas.",
+  "Aguarda designação de relator na Comissão de Saúde da Câmara, onde chegou em 04/05/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:21:38Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2611531",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3103511",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 12.527, de 2011",
+  "Lei nº 13.709, de 2018"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "9d7912ce67b775ee",
+ "hash_tramitacao": "9e898b79b2f80f65",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Programa Agora Tem Especialistas, criado pela Lei 15.233, de 2025, credencia estabelecimentos de saúde. Segundo o autor, ele reduz filas de atendimento especializado do SUS com parcerias, credenciamento e mutirões.",
+  "na_pratica": [
+   "O Ministério da Saúde deve manter no gov.br um painel com nome, CNPJ, cidade, especialidades e atendimentos mensais de cada estabelecimento credenciado.",
+   "Os dados devem sair em formatos abertos (JSON e CSV), com histórico desde o início do programa.",
+   "Os estabelecimentos com melhores indicadores podem receber incentivos e reconhecimento público, conforme regulamento.",
+   "Fica proibido divulgar dados pessoais de pacientes e profissionais de saúde."
+  ],
+  "hoje": "A Lei de Acesso à Informação já obriga órgãos públicos a divulgar na internet dados para acompanhar seus programas, em formatos abertos e legíveis por máquina.",
+  "segundo_o_autor": "Segundo a justificação, o programa já tem bom nível de transparência, mas há bastante espaço para ampliá-la. O autor afirma que publicar os dados de cada estabelecimento permite a conselhos, Congresso e pacientes ver se os serviços chegam às suas regiões. Ele compara com sistemas do Reino Unido e dos Estados Unidos e diz que a divulgação estimula a disputa por melhores resultados.",
+  "depende_de": "O painel deve funcionar em até 90 dias após a publicação; os incentivos dependem de regulamento. O texto não indica a fonte dos recursos.",
+  "gerado_em": "2026-12-22T04:21:38Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

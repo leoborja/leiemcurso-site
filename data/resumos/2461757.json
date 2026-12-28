@@ -1,0 +1,49 @@
+{
+ "id": 2461757,
+ "titulo": "Permite que agente de trânsito recolha o registrador de velocidade após acidente e muda regras do trânsito",
+ "tldr": [
+  "Agentes ou policiais poderão recolher o registro de velocidade se o perito não for ao local. Também vale multa por velocidade média, animais não reclamados em 30 dias poderão ser doados ou leiloados e mudam as definições de motor-casa e trailer.",
+  "Agentes de trânsito, policiais, motoristas de veículos com registrador de velocidade, donos de animais recolhidos nas vias e donos de trailers e motor-casas.",
+  "Aprovado na Comissão de Meio Ambiente em 01/10/2025, aguarda parecer na Comissão de Viação e Transportes. Em 14/04/2026 houve pedido para juntá-lo a outro projeto sobre o Código de Trânsito."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T05:16:32Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2461757",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2483712",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.503, de 1997"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "bba61cf62b1c97c2",
+ "hash_tramitacao": "f3367d17aabb1143",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O cronotacógrafo é um aparelho instalado em veículos como caminhões e ônibus que grava velocidade, distância e tempo ao volante. O Código de Trânsito Brasileiro regula seu uso e também o recolhimento de animais soltos nas vias.",
+  "na_pratica": [
+   "Agentes de trânsito e policiais passam a poder recolher o disco, a fita ou o aparelho e levá-lo à polícia quando o perito oficial não puder ir ao local do acidente.",
+   "Motoristas passam a poder ser multados por excesso de velocidade medida de forma instantânea ou pela velocidade média, com equipamento na via ou no veículo.",
+   "O órgão que recolher um animal não reclamado pelo dono em 30 dias poderá doá-lo ou leiloá-lo.",
+   "Trailer e motor-casa passam a ser definidos como veículos com móveis e utensílios fixos, usados para alojamento, escritório ou comércio."
+  ],
+  "hoje": "Em acidente com vítima, só o perito oficial pode retirar o disco ou a unidade que guarda o registro de velocidade e tempo do veículo.",
+  "segundo_o_autor": "Segundo a justificação, em muitos lugares a perícia oficial não consegue ir aos acidentes e os registros do cronotacógrafo se perdem. O autor afirma que deixar agentes e policiais recolherem o aparelho preserva a prova. Ele diz ainda que manter animais apreendidos em currais custa caro e que a doação após 30 dias acelera a destinação, e que a definição atual de trailer cita 'camionete', palavra que não existe no glossário do Código.",
+  "depende_de": "A medição de velocidade e a destinação dos animais dependem de regras do Conselho Nacional de Trânsito; a lei vale na publicação.",
+  "gerado_em": "2026-12-22T05:16:32Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

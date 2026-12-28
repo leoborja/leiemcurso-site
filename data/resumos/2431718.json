@@ -1,0 +1,48 @@
+{
+ "id": 2431718,
+ "titulo": "Tira do limite de gastos com pessoal de estados e municípios parte da folha paga com dinheiro do Fundeb",
+ "tldr": [
+  "Salários pagos com recursos do Fundeb deixam de contar no teto de gasto com pessoal, até a parcela mínima que a Constituição reserva a esses salários. Esse valor também sai da receita usada no cálculo.",
+  "Estados, Distrito Federal, municípios e os profissionais da educação básica pagos com o Fundeb.",
+  "Tramita junto com o PLP 458/2017. Foi recebido pela Comissão de Constituição e Justiça e de Cidadania da Câmara em 13/05/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:21:40Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2431718",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2417995",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei Complementar nº 101, de 2000",
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "e59556633430863a",
+ "hash_tramitacao": "032eccf680e1e253",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Fundeb é um fundo criado em cada estado e no Distrito Federal com parte dos impostos estaduais e municipais, completado pela União. O dinheiro é dividido entre o estado e seus municípios conforme o número de alunos da educação básica.",
+  "na_pratica": [
+   "Estados, DF e municípios deixam de somar ao gasto com pessoal os salários pagos com o Fundeb, até a parcela mínima que a Constituição reserva para esse pagamento.",
+   "Na mesma medida, os recursos do Fundeb deixam de ser somados à receita usada como base para calcular o teto de gasto com pessoal."
+  ],
+  "hoje": "A Lei de Responsabilidade Fiscal limita o gasto com pessoal a 60% da receita corrente líquida em estados e municípios. Ficam de fora só itens como indenizações por demissão e parte das aposentadorias.",
+  "segundo_o_autor": "Segundo a justificação, a lei exige que ao menos 70% do Fundeb pague profissionais da educação, o que pesa na folha de estados e municípios. A exclusão desse valor do cálculo, junto com o ajuste na receita, permitiria investir na educação sem descumprir as regras fiscais. O autor afirma que os entes não devem ser penalizados por priorizar o pagamento desses profissionais.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T15:21:40Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

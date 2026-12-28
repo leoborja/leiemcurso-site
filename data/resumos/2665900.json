@@ -1,0 +1,51 @@
+{
+ "id": 2665900,
+ "titulo": "Cria incentivo fiscal e plano nacional para redes de fibra óptica que levam dados entre regiões",
+ "tldr": [
+  "Empresas que instalam rotas de fibra em trechos considerados críticos ganham redução de impostos e taxas e acesso a financiamento, em troca de vender capacidade a outras empresas.",
+  "Empresas de telecomunicações, a Anatel, a Receita Federal, concessionárias de rodovias e quem faz obras perto dessas redes.",
+  "Apresentado na Câmara em 15/12/2026; ainda não foi enviado às comissões."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T05:10:09Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665900",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3217180",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 11.488, de 2007",
+  "Lei Complementar nº 101, de 2000",
+  "Lei nº 13.116, de 2015"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "76443133ca6a93c1",
+ "hash_tramitacao": "b8ad535d9cd2a789",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "As redes de transporte de dados são cabos que ligam cidades e regiões, por onde passa o tráfego da internet antes de chegar ao usuário. O texto cria um plano federal para mapear os trechos críticos.",
+  "na_pratica": [
+   "Empresas habilitadas podem ter suspenso o imposto de importação sobre equipamentos e entram no regime que reduz tributos de obras de infraestrutura.",
+   "O Poder Executivo deve fazer um plano que aponte trechos sem rota alternativa, como capitais servidas por uma só fibra.",
+   "Quem recebe o incentivo deve oferecer capacidade a terceiros em condições iguais e avisar a Anatel sobre rompimentos.",
+   "O texto prevê regras contra rompimentos causados por obras de terceiros e prazo para decidir sobre uso de faixas de rodovias."
+  ],
+  "hoje": "O regime especial de redução de tributos para obras de infraestrutura vale para transportes, portos, energia, saneamento, irrigação e mineração.",
+  "segundo_o_autor": "Segundo a justificação, as rotas de dados são concentradas e um rompimento pode isolar cidades. O autor cita dado da Anatel de que 29,3% dos municípios com backhaul de fibra óptica dependem de uma única prestadora. Ele afirma que o investimento privado prefere áreas de retorno rápido e que o incentivo com contrapartidas e prazo de cinco anos estimula rotas alternativas.",
+  "depende_de": "Depende de regulamentação do Poder Executivo; os incentivos valem por 5 anos a partir dela e seguem as regras de renúncia de receita.",
+  "gerado_em": "2026-12-22T05:10:09Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,51 @@
+{
+ "id": 2366765,
+ "titulo": "Obriga os estados a publicar todo ano dados sobre investigações de homicídios e outros crimes letais",
+ "tldr": [
+  "Estados terão de divulgar todo ano ocorrências, inquéritos, estrutura e tempo das investigações de crimes violentos com morte. Quem não enviar dados ao sistema nacional deixa de receber verba federal de segurança.",
+  "Governos estaduais, polícias e órgãos de perícia, o Ministério da Justiça e Segurança Pública e demais entes que integram o sistema nacional de dados de segurança.",
+  "Aprovado no Senado, está na Comissão de Segurança Pública da Câmara. O relator deixou a comissão em 27/11/2026, e o projeto aguarda novo relator."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "justificacao_senado",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T23:56:17Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2366765",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2282547",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.675, de 2018",
+  "Lei nº 12.527, de 2011"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "b89060f9f773d9b8",
+ "hash_tramitacao": "6699567647423c41",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Sinesp é o sistema nacional que reúne dados de segurança pública, prisões, armas e drogas. Todos os entes federados fazem parte dele e devem fornecer e atualizar as informações.",
+  "na_pratica": [
+   "Os estados devem publicar todo ano número de ocorrências por local, crime, idade, gênero e raça das vítimas, além de inquéritos abertos, resolvidos e arquivados.",
+   "Os estados também devem informar delegacias, laboratórios, policiais, peritos e a duração média das investigações.",
+   "O Ministério da Justiça publica todo ano a lista de quem não enviou dados; esses entes ficam sem verba e parcerias federais de segurança até regularizar.",
+   "A União publica até 30 de junho de cada ano um relatório com os dados dos estados do ano anterior."
+  ],
+  "hoje": "Hoje quem deixa de enviar dados ao Sinesp pode ficar sem verbas federais de segurança, mas a punição não é obrigatória. A lei não exige dos estados publicação anual sobre investigações de crimes letais.",
+  "segundo_o_autor": "Segundo a justificação, o país tem números altos de homicídios, mas não se sabe quantos são investigados e esclarecidos. O autor cita que só 11 das 27 unidades da federação deram dados suficientes para calcular a taxa de elucidação numa pesquisa de 2020. Segundo ele, sem dados comparáveis não dá para avaliar políticas nem fixar metas de combate ao crime.",
+  "depende_de": "Entra em vigor 90 dias após a publicação; o Ministério da Justiça deve padronizar os dados, e a punição segue regulamento.",
+  "gerado_em": "2026-12-22T23:56:17Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

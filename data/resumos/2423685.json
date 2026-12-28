@@ -1,0 +1,49 @@
+{
+ "id": 2423685,
+ "titulo": "Cria sistema digital único de filas do SUS e permite contratar prestadores de forma temporária",
+ "tldr": [
+  "O paciente do SUS passa a poder ver sua posição na fila de consultas, exames e cirurgias. Governos podem credenciar prestadores de forma simplificada quando houver espera acumulada.",
+  "Usuários do SUS, gestores de saúde da União, estados e municípios e prestadores públicos e privados credenciados ou conveniados.",
+  "Está pronta para votação na Comissão de Saúde, com parecer pela aprovação com texto alternativo; foi retirada de pauta pela última vez em 11/12/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:07:07Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2423685",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2400767",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.080, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "bf233d79ece8ab86",
+ "hash_tramitacao": "d9666a0e2dc31857",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Lei 8.080, de 1990, é a lei que organiza o SUS e regula as ações e serviços de saúde em todo o país, públicos ou privados.",
+  "na_pratica": [
+   "União, estados e municípios passam a ter de participar de um sistema digital único de regulação, alimentado diariamente por gestores e prestadores.",
+   "O usuário do SUS pode consultar sua posição na fila e deve ser avisado quando o atendimento for marcado.",
+   "Atendimento fora da ordem da fila deve ser registrado no sistema com justificativa.",
+   "Os governos podem credenciar prestadores temporariamente quando faltar o serviço na região ou a espera passar do prazo dos órgãos reguladores."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, faltam informações atualizadas sobre oferta e procura de consultas, exames, cirurgias e internações no SUS, o que gera atrasos e desigualdade no acesso. O autor afirma que um sistema digital de monitoramento ajuda a reduzir filas e a decidir onde investir. Ele diz que o credenciamento temporário teve bons resultados onde já foi aplicado.",
+  "depende_de": "Entra em vigor na data de publicação; níveis de acesso à auditoria do sistema ficam para regulamento.",
+  "gerado_em": "2026-12-22T15:07:07Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

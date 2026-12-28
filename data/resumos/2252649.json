@@ -1,0 +1,47 @@
+{
+ "id": 2252649,
+ "titulo": "Cria as debêntures de infraestrutura, títulos de dívida de empresas para financiar obras prioritárias",
+ "tldr": [
+  "Empresas de infraestrutura podem emitir até 31/12/2030 um novo tipo de título de dívida para financiar projetos prioritários, com imposto de renda retido sobre os rendimentos e regras contra compra por pessoas ligadas.",
+  "Concessionárias e empresas de projetos de infraestrutura e inovação, mineradoras de minerais críticos, investidores e fundos de investimento.",
+  "Virou a Lei 14.801, sancionada em 09/01/2024 e publicada em 10/01/2024, após o Plenário da Câmara votar emendas do Senado em 13/12/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T00:16:27Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2252649",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1893730",
+ "inteiro_teor": "cortado",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/L14801.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "e664c68d309a3029",
+ "hash_tramitacao": "1d2227bbe36141c8",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Debêntures são títulos de dívida que empresas vendem a investidores para levantar dinheiro, pagando juros. A lei cria um tipo voltado a projetos de infraestrutura e altera as regras das debêntures incentivadas e de fundos do setor.",
+  "na_pratica": [
+   "Concessionárias e empresas de projetos, organizadas como sociedades por ações, podem emitir as debêntures de infraestrutura até 31 de dezembro de 2030.",
+   "O dinheiro captado deve ir para projetos de infraestrutura ou de pesquisa e inovação considerados prioritários em regulamento do Poder Executivo.",
+   "Investidores no exterior pagam 15% de imposto de renda sobre os rendimentos, ou 25% se estiverem em paraísos fiscais; fundos isentos pagam 10%.",
+   "Pessoas ligadas ao emissor não podem comprar os títulos; quem descumprir paga multa de 20% do valor das debêntures e dos rendimentos."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a pandemia de Covid-19 aumentou os desafios ao investimento em infraestrutura, especialmente na saúde. O autor propõe um novo título com incentivo fiscal dado à empresa emissora, e não ao investidor, para atrair fundos de pensão e seguradoras que já não pagam imposto. Segundo ele, isso evita um duplo benefício fiscal. O projeto original previa que a empresa emissora pudesse descontar do lucro tributável 30% dos juros pagos, ou 50% em projetos sustentáveis.",
+  "depende_de": "Depende de regulamento do Poder Executivo, previsto para 30 dias após a publicação; a mudança no prazo das debêntures incentivadas só vale em data posterior fixada na lei.",
+  "gerado_em": "2026-12-15T00:16:27Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "id": 2372735,
+ "titulo": "Define regras para regiões de saúde do SUS e cria fundo para contratos entre governos",
+ "tldr": [
+  "Estados passam a coordenar regiões de saúde formadas por municípios vizinhos, com contratos que fixam deveres, metas e verbas de cada governo. Cria um fundo federal para custear esses contratos.",
+  "União, estados e municípios que integram o SUS e os usuários do sistema público de saúde.",
+  "Arquivado em 11/06/2024, após rejeição nas comissões. Tramitava junto (apensado) a outro projeto."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T16:25:34Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2372735",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2296982",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.080, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "a3d7f4f8c1460307",
+ "hash_tramitacao": "eaac8586f6a49210",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O SUS é o sistema público de saúde, mantido por União, estados e municípios. A lei manda organizar seus serviços por regiões, para que cidades vizinhas dividam o atendimento.",
+  "na_pratica": [
+   "Estados passam a definir as regiões de saúde, com participação dos municípios; podem existir regiões entre estados e em fronteiras.",
+   "Cada governo deve assinar um contrato com metas, serviços, investimentos, verbas, prazos e sanções na região.",
+   "Emendas parlamentares de saúde para esses governos devem seguir o que está no contrato.",
+   "É criado um fundo com dinheiro federal, doações e outras fontes, proibido de pagar dívidas ou gastos fora desses contratos."
+  ],
+  "hoje": "A lei já manda organizar o SUS de forma regional e por níveis de complexidade, mas não detalha quem define as regiões nem como os governos dividem responsabilidades.",
+  "segundo_o_autor": "Segundo a justificação, a regionalização prevista na Constituição não está implementada, e pacientes precisam ir às capitais para tratamentos complexos. O autor afirma que o contrato entre governos e o fundo próprio tornam a regionalização concreta. Ele cita relatório de uma subcomissão da Câmara de 2019 que aponta a regionalização como resposta à fragmentação do sistema.",
+  "depende_de": "Os contratos e o termo de correção seguem regulamento; o fundo recebe dinheiro do orçamento da União, doações e outras fontes.",
+  "gerado_em": "2026-12-22T16:25:34Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

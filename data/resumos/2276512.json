@@ -1,0 +1,48 @@
+{
+ "id": 2276512,
+ "titulo": "Obriga planos de saúde a liberar tratamento de câncer em até 7 dias, ou 48 horas em caso de metástase",
+ "tldr": [
+  "Os planos de saúde teriam até 7 dias corridos para liberar o tratamento de câncer pedido pelo médico, e 48 horas se houver metástase. A recusa teria de identificar o médico auditor.",
+  "Operadoras de planos de saúde e pacientes com câncer que usam planos privados.",
+  "Aguarda parecer na Comissão de Defesa do Consumidor da Câmara, que fez audiência pública em 09/08/2023; o último andamento, uma apensação, é de 25/10/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:46:42Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2276512",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1985006",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.656"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "c825fe7c85244aab",
+ "hash_tramitacao": "d5d2a9b609212d84",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Os planos de saúde privados são regidos por uma lei de 1998 e fiscalizados pela ANS, agência federal do setor. \"Neoplasia maligna\" é o nome técnico do câncer; metástase é quando ele se espalha para outros órgãos.",
+  "na_pratica": [
+   "Operadoras de planos de saúde passam a ter até 7 dias corridos, após o pedido do médico, para disponibilizar tratamento de câncer, cirúrgico ou não.",
+   "Se o paciente tiver metástase, o prazo para disponibilizar o tratamento cai para 48 horas.",
+   "Se o procedimento for recusado, a justificativa do médico auditor enviada ao paciente deve trazer o nome completo, a especialidade e o registro no conselho de medicina."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, pacientes de planos com diagnóstico de câncer enfrentam demora para cirurgia, radioterapia e remédios de alto custo. O autor afirma que, quanto mais cedo começa o tratamento, maiores as chances de cura. Ele compara com a lei que dá ao SUS até 60 dias para o primeiro tratamento e diz que esse prazo pode ser longo demais em alguns casos.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-22T15:46:42Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

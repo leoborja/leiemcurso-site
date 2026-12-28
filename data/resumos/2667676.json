@@ -1,0 +1,49 @@
+{
+ "id": 2667676,
+ "titulo": "Cria regime temporário para transferir do BRB depósitos judiciais e valores de precatórios a uma empresa do DF",
+ "tldr": [
+  "Depósitos judiciais e verbas para pagar dívidas judiciais guardados no Banco de Brasília podem passar a uma empresa pública do DF, com pagamento pela Caixa, conforme acordo homologado pelo STF.",
+  "Banco de Brasília, Distrito Federal, tribunais de justiça com valores no banco, Caixa Econômica Federal e pessoas com dinheiro depositado em processos.",
+  "Medida provisória publicada em 19/12/2026, já em vigor. Prazo para emendas no Congresso Nacional vai até 04/02/2027."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:38:57Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667676",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3219978",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei Complementar nº 151, de 2015"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "7801575c6a7a2266",
+ "hash_tramitacao": "dca95e7ebb7022b4",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Depósitos judiciais são valores deixados em banco durante processos até a decisão final. Precatórios e requisições de pequeno valor são dívidas do poder público reconhecidas pela Justiça. O Banco de Brasília (BRB) é controlado pelo Distrito Federal.",
+  "na_pratica": [
+   "O BRB pode transferir a uma empresa pública do DF as obrigações com depósitos judiciais, entregando em troca os ativos previstos no acordo do STF.",
+   "Um comitê com representantes do Conselho Nacional de Justiça, da Caixa e do governo do DF passa a administrar a empresa, sem remuneração.",
+   "Os tribunais que aderirem devem fazer novos contratos com a Caixa para guardar depósitos, por no mínimo quinze anos.",
+   "O saldo transferido rende o maior valor entre a poupança e a correção prevista no processo, até o saque."
+  ],
+  "hoje": "A lei atual exige que depósitos judiciais em processos de que estados, DF ou municípios participem fiquem em banco oficial federal, estadual ou distrital.",
+  "segundo_o_autor": "",
+  "depende_de": "Vale desde a publicação, mas a adesão é opcional e exige que BRB, governo do DF e tribunais aceitem o acordo; a União não dá garantia nem assume dívidas.",
+  "gerado_em": "2026-12-22T04:38:57Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

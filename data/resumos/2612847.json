@@ -1,0 +1,51 @@
+{
+ "id": 2612847,
+ "titulo": "Exige rótulo e consentimento para uso de voz e imagem criadas por inteligência artificial na política",
+ "tldr": [
+  "No período eleitoral definido em lei, fica proibido usar rosto ou voz de outra pessoa gerados por IA em propaganda sem autorização documentada. Esse conteúdo deve trazer o aviso \"GERADO ARTIFICIALMENTE\" e dados de autoria e financiamento.",
+  "Candidatos, campanhas eleitorais, quem financia propaganda, redes sociais e serviços que hospedam conteúdo, além das pessoas retratadas e seus herdeiros.",
+  "Aguarda a escolha de relator na Comissão de Comunicação da Câmara desde 03/06/2026. Tramita com prioridade e depois vai ao Plenário."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T07:14:15Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2612847",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3106979",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 8.429, de 1992",
+  "Lei nº 9.504, de 1997",
+  "Lei nº 4.737, de 1965"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "e87a33ee37c42352",
+ "hash_tramitacao": "9f9974fda9a4bfc9",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Deepfakes são vídeos, áudios ou imagens feitos com inteligência artificial que imitam o rosto ou a voz de uma pessoa real. A Justiça Eleitoral (TSE e tribunais regionais) fiscaliza a propaganda nas eleições.",
+  "na_pratica": [
+   "Campanhas ficam proibidas de usar, no período eleitoral definido em lei, imagem ou voz de terceiros geradas por IA sem consentimento documentado, específico quanto à peça, finalidade, prazo e meio.",
+   "Uso de imagem ou voz de menores de idade em conteúdo desse tipo exige autorização dos responsáveis legais.",
+   "Quem financia a peça, a rede social e o serviço de hospedagem respondem juntos pelo aviso \"GERADO ARTIFICIALMENTE\" e pelos dados de origem, como data de criação e responsável.",
+   "Conteúdo sem esses avisos vira propaganda eleitoral irregular: a Justiça Eleitoral pode mandar retirá-lo e multar os responsáveis pela campanha."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o uso de deepfakes com figuras públicas cresceu, e as regras do TSE valem só no período eleitoral e por resolução, sem lei estável. O autor afirma que uma lei com consentimento, rótulo e dados de rastreio dá às autoridades as provas de que precisam para agir. Ele cita estudo segundo o qual, em 2024, em 25% dos casos os juízes nem reconheceram o conteúdo como material eleitoral.",
+  "depende_de": "As multas seguem limites legais já existentes; a gradação e a proporcionalidade das sanções ficam para regulamento dos órgãos competentes.",
+  "gerado_em": "2026-12-22T07:14:15Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

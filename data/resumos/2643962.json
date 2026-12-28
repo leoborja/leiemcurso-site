@@ -1,0 +1,44 @@
+{
+ "id": 2643962,
+ "titulo": "Cria site público que reúne dados das emendas parlamentares destinadas à saúde",
+ "tldr": [
+  "A União passa a manter um sistema único e aberto mostrando quanto cada emenda de saúde destinou, para onde foi o dinheiro, para quê e em que fase está a execução e a prestação de contas.",
+  "A União, estados, Distrito Federal e municípios que recebem emendas para a saúde, além de parlamentares autores das emendas.",
+  "Chegou à Comissão de Saúde da Câmara em 23/11/2026 e aguarda relator, depois de ser separado, em 16/11/2026, de outro projeto que virou projeto de lei complementar."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:39:08Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2643962",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3173081",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "00cde7631fc5e8a8",
+ "hash_tramitacao": "98c99ce5280323b5",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Emendas parlamentares são indicações de deputados e senadores para destinar parte do dinheiro do orçamento federal. Na saúde, esse dinheiro vai para ações do SUS em estados e municípios.",
+  "na_pratica": [
+   "A União deve publicar, em formato aberto, autor, ano, valores reservados e pagos, local, instituição e finalidade de cada emenda de saúde.",
+   "Cada emenda recebe um identificador único para ser acompanhada da indicação até a entrega da obra, do bem ou serviço.",
+   "O sistema deve dar prioridade aos dados já existentes nos sistemas oficiais, em parceria com estados e municípios, seguindo a lei de proteção de dados."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, os dados das emendas de saúde estão espalhados em vários sistemas, o que dificulta acompanhar o dinheiro. O texto junta essas informações num só lugar, sem criar novas regras de execução nem burocracia para estados e municípios. O autor cita auditoria federal que apontou pedidos de devolução de cerca de R$ 26 milhões.",
+  "depende_de": "Vale a partir da publicação, e o Poder Executivo deve regulamentar a lei no prazo de cento e oitenta dias.",
+  "gerado_em": "2026-12-23T00:39:08Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

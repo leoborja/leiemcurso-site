@@ -1,0 +1,48 @@
+{
+ "id": 2482296,
+ "titulo": "Muda as multas de trânsito para um percentual do valor do veículo",
+ "tldr": [
+  "As multas deixariam de ter valor fixo e passariam a ser de 0,1% a 0,35% do valor de mercado do veículo, conforme a gravidade da infração. Quem tem multa ainda não paga poderia pagar a nova regra se ela fosse mais barata.",
+  "Motoristas e donos de veículos multados e o Contran, o conselho nacional que regulamenta o trânsito.",
+  "Retirado pelo autor em 27/02/2025, antes de ser analisado pela Comissão de Viação e Transportes."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T16:24:53Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482296",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2849879",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.503, de 1997"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "5f63905b4ce3bfeb",
+ "hash_tramitacao": "8122f4588a94ee26",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Código de Trânsito Brasileiro divide as infrações em quatro níveis (leve, média, grave e gravíssima), e cada nível tem um valor de multa.",
+  "na_pratica": [
+   "Quem cometesse infração gravíssima pagaria 0,35% do valor do veículo; grave, 0,2%; média, 0,15%; e leve, 0,1%.",
+   "O Contran definiria como calcular o valor de mercado do veículo, com atualização anual.",
+   "Quem tivesse multa aplicada e ainda não paga quando a lei começasse a valer pagaria pela nova regra, se ela fosse mais barata."
+  ],
+  "hoje": "Hoje os valores são fixos: R$ 293,47 para infração gravíssima, R$ 195,23 para grave, R$ 130,16 para média e R$ 88,38 para leve.",
+  "segundo_o_autor": "Segundo a justificação, a multa de valor fixo pesa muito no bolso de quem tem carro barato e quase nada para donos de carros de luxo. Ligar a multa ao valor do carro tornaria a punição proporcional à condição de cada um. O autor cita que, em 2024, o Brasil registrou \"pelo menos 50 mortes em acidentes envolvendo carros de luxo\".",
+  "depende_de": "Entraria em vigor 180 dias depois de publicada. O Poder Executivo teria 90 dias para regulamentar.",
+  "gerado_em": "2026-12-22T16:24:53Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

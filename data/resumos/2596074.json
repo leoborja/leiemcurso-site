@@ -1,0 +1,45 @@
+{
+ "id": 2596074,
+ "titulo": "Cria cadastro público de empresas com muitas reclamações de consumidores não resolvidas",
+ "tldr": [
+  "Empresas com mais de 20% de reclamações repetidas sem solução em doze meses ou mais entram numa lista pública com ranking nacional, atualizada a cada trimestre.",
+  "Empresas e fornecedores com reclamações em Procons e no consumidor.gov.br, consumidores e a Secretaria Nacional do Consumidor.",
+  "Aguarda parecer na Comissão de Defesa do Consumidor da Câmara; o prazo de emendas terminou em 25/03/2026 com 2 emendas."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T05:47:14Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2596074",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3066313",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "47b69c09cd2a192a",
+ "hash_tramitacao": "c3554a7453ab4f51",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O cadastro ficaria com a Secretaria Nacional do Consumidor, do Ministério da Justiça, usando dados dos Procons e do portal consumidor.gov.br.",
+  "na_pratica": [
+   "Empresas com reincidência acima de 20% de reclamações não resolvidas, em doze meses ou mais, passam a constar do cadastro.",
+   "Qualquer pessoa pode consultar de graça nome, CNPJ, setor, número de reclamações, percentual resolvido e posição no ranking.",
+   "A empresa é avisada antes e tem quinze dias para se defender ou provar que resolveu as pendências.",
+   "A empresa pode sair do cadastro se provar correção, redução significativa das reclamações e reparação dos consumidores."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, as reclamações nos Procons cresceram e algumas empresas acumulam queixas parecidas sem solução. O autor afirma que falta um sistema nacional público e que o cadastro ajuda o consumidor a escolher. Ele espera que a exposição pública leve as empresas a melhorar o atendimento.",
+  "depende_de": "O Poder Executivo deve regulamentar em 90 dias; entra em vigor na publicação.",
+  "gerado_em": "2026-12-22T05:47:14Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

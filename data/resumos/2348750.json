@@ -1,0 +1,50 @@
+{
+ "id": 2348750,
+ "titulo": "Corrige a tabela do Imposto de Renda pelo IPCA, cria a tributação familiar e taxa lucros e dividendos",
+ "tldr": [
+  "Aumenta a faixa de isenção e as deduções do Imposto de Renda das pessoas físicas e passa a corrigi-las todo ano pela inflação. Também permite à família somar e dividir sua renda para calcular o imposto.",
+  "Contribuintes do Imposto de Renda, aposentados com mais de 65 anos, famílias com dependentes e sócios e acionistas que recebem lucros de empresas.",
+  "Arquivado. Ficou prejudicado em 29/10/2025, quando o Plenário da Câmara aprovou outro projeto ao qual tramitava junto (apensado)."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T16:15:47Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2348750",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2235264",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 9.250, de 1995",
+  "Lei nº 9.249, de 1995"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "d809540311e28931",
+ "hash_tramitacao": "c5f529e64f837cfa",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Imposto de Renda da pessoa física é cobrado por faixas de renda. Quem ganha até um certo valor por mês não paga, e algumas despesas, como dependentes e escola, podem ser descontadas da renda antes do cálculo.",
+  "na_pratica": [
+   "Quem ganha até R$ 2.894,43 por mês fica isento, e as demais faixas da tabela mensal também sobem.",
+   "Os valores da tabela passam a ser corrigidos todo 1º de janeiro pela inflação medida pelo IPCA do ano anterior.",
+   "Famílias com dependentes podem optar por um regime em que a renda de todos é somada e dividida por um coeficiente familiar.",
+   "Lucros e dividendos pagos por empresas passam a ser tributados na fonte, e acaba o tratamento favorecido aos juros pagos a sócios sobre o capital investido."
+  ],
+  "hoje": "Hoje cada dependente permite descontar R$ 189,59 por mês, valor em vigor desde abril de 2015. O projeto sobe esse valor para R$ 288,21.",
+  "segundo_o_autor": "Segundo a justificação, manter a tabela sem correção por mais de sete anos aumentou de forma indireta o imposto das pessoas físicas. O autor propõe corrigi-la pela inflação acumulada desde 2015 e criar a tributação familiar, com teto de R$ 250,00 mensais de redução por dependente. Ele afirma que a perda de arrecadação da tributação familiar é coberta pela taxação de dividendos.",
+  "depende_de": "Entra em vigor na publicação. A tributação familiar e a de dividendos valem a partir do ano seguinte, e a tributação familiar depende de regulamentação do Poder Executivo.",
+  "gerado_em": "2026-12-22T16:15:47Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

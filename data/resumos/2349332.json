@@ -1,0 +1,51 @@
+{
+ "id": 2349332,
+ "titulo": "Cria programa para reformar e equipar unidades de saúde com doações abatidas do imposto de renda",
+ "tldr": [
+  "Pessoas e empresas poderão doar para obras e equipamentos de postos de saúde e hospitais públicos municipais e descontar o valor do imposto de renda, até 5% (pessoas) e 3% (empresas).",
+  "Contribuintes pessoas físicas, empresas no lucro real, municípios e suas unidades de saúde, e o Ministério da Saúde.",
+  "Aprovado na Comissão de Saúde em 31/10/2023. Aguarda designação de relator na Comissão de Finanças e Tributação da Câmara."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:44:31Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2349332",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2237398",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.250, de 1995",
+  "Lei nº 9.532, de 1997",
+  "Lei nº 9.249, de 1995"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "df48a8f42c654f71",
+ "hash_tramitacao": "9f42268224fd8eca",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O programa, chamado Pronabec, recebe doações de pessoas e empresas para obras e equipamentos da rede municipal do SUS. Quem doa desconta o valor do imposto de renda, e o Ministério da Saúde acompanha as obras.",
+  "na_pratica": [
+   "Pessoas físicas que fazem a declaração completa podem descontar doações até 5% do imposto devido, dentro de um teto de 8% somado a outras doações.",
+   "Empresas no lucro real podem descontar doações até 3% do imposto devido, com teto de 6% somado a outras deduções.",
+   "Doador que descumprir as regras paga o imposto devido com acréscimos; em caso de fraude, multa de 2 vezes a vantagem obtida.",
+   "O Ministério da Saúde avalia as obras todo ano e pode excluir do programa por até 12 meses o município com obra mal feita ou parada."
+  ],
+  "hoje": "Hoje a pessoa física já pode descontar do imposto doações a fundos da criança e do idoso, projetos culturais e programas de saúde contra o câncer e para pessoas com deficiência.",
+  "segundo_o_autor": "Segundo a justificação, os serviços de saúde municipais precisam de dinheiro para obras, equipamentos e unidades móveis. O autor propõe o desconto no imposto de renda como forma de atrair doações. Ele afirma que o programa beneficiaria a população de baixa renda.",
+  "depende_de": "O desconto vale a partir do ano seguinte à publicação (ou do 4º mês, se publicada no fim do ano), por 5 anos, e depende de instruções da Receita Federal.",
+  "gerado_em": "2026-12-22T15:44:31Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

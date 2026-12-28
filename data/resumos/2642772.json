@@ -1,0 +1,49 @@
+{
+ "id": 2642772,
+ "titulo": "Cria política nacional para o paciente do SUS consultar sua posição na fila de exames e cirurgias",
+ "tldr": [
+  "O Ministério da Saúde deve manter uma plataforma nacional com dados das filas de regulação do SUS, e o usuário passa a poder ver sua posição, prioridade e tempo estimado de espera.",
+  "Usuários do SUS, Ministério da Saúde e gestores estaduais e municipais de saúde.",
+  "Tramita junto com outro projeto (apensado) na Comissão de Saúde da Câmara, onde foi recebido em 30/11/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:09:31Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2642772",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3170600",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.080, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "cd26449e4e2efbfa",
+ "hash_tramitacao": "8d434e016c0aeeac",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "As filas de regulação do SUS organizam quem espera por consultas com especialistas, exames, internações e cirurgias, conforme a prioridade de cada caso. São geridas pela União, estados e municípios.",
+  "na_pratica": [
+   "Usuários do SUS passam a ter direito de saber sua posição na fila, a data do pedido, a prioridade e o tempo estimado de atendimento.",
+   "O Ministério da Saúde deve criar plataforma pública com dados anônimos das filas e publicar a cada três meses um painel com indicadores.",
+   "Gestores do SUS devem atualizar os dados em até 48 horas e respondem pela veracidade das informações.",
+   "O paciente deve ser avisado por meio eletrônico quando houver mudança relevante no seu pedido, quando for possível."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, milhões de pessoas esperam atendimento sem saber sua posição na fila nem o tempo de espera, o que gera insegurança e processos na Justiça. O autor afirma que uma regra nacional uniformiza a transparência entre regiões, com proteção de dados. Ele cita como exemplo a Lei nº 17.745, de 2023, do Estado de São Paulo.",
+  "depende_de": "Entra em vigor 180 dias após a publicação e deve ser regulamentado pelo Poder Executivo em 180 dias.",
+  "gerado_em": "2026-12-22T04:09:31Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

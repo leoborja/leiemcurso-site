@@ -1,0 +1,48 @@
+{
+ "id": 2490196,
+ "titulo": "Manda cobrar pedágio eletrônico atrasado junto com o IPVA e sem multa se pago no prazo",
+ "tldr": [
+  "Pedágio não pago no sistema sem cancela passa a ser cobrado junto com IPVA e licenciamento; quem pagar em 30 dias após ser avisado não leva multa nem pontos na CNH.",
+  "Motoristas e donos de veículos que passam por pedágios sem cancela, concessionárias de rodovias e órgãos estaduais de trânsito.",
+  "Aguarda parecer na Comissão de Viação e Transportes, com relator designado em 10/06/2026. Os PLs 111/2026 e 915/2026 foram apensados a ele."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T07:02:46Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2490196",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2873520",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 14.157, de 2021"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "61a200617aa464a9",
+ "hash_tramitacao": "f5027005852e93fa",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O free flow é o pedágio sem cancela: câmeras identificam o veículo e a tarifa é paga depois. As concessionárias recebem o valor, e o Poder Executivo regulamenta o sistema.",
+  "na_pratica": [
+   "O dono do veículo deve ser notificado e ter pelo menos 30 dias para pagar antes de a dívida ir ao sistema do estado.",
+   "O documento de licenciamento do veículo só é emitido após o pagamento dos pedágios atrasados.",
+   "Os estados repassam o valor arrecadado à concessionária ou órgão responsável, conforme regra do governo federal."
+  ],
+  "hoje": "Deixar de pagar o pedágio sem cancela na forma prevista é infração grave de trânsito, punida com multa.",
+  "segundo_o_autor": "Segundo a justificação, quem não paga um pedágio de cerca de R$10,00 no prazo leva multa e pontos na CNH, muitas vezes por falha no aplicativo ou esquecimento. A cobrança junto ao IPVA garantiria o pagamento sem punição desproporcional. O autor afirma que a mudança não estimula a falta de pagamento.",
+  "depende_de": "O Poder Executivo federal deve regulamentar, com os estados, o repasse dos valores e a integração entre os sistemas de pedágio e de cobrança.",
+  "gerado_em": "2026-12-22T07:02:46Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

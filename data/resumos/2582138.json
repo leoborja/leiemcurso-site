@@ -1,0 +1,49 @@
+{
+ "id": 2582138,
+ "titulo": "Proíbe reajuste de plano de saúde por idade após 60 anos e para doentes isentos do Imposto de Renda",
+ "tldr": [
+  "Planos de saúde não podem aumentar a mensalidade por mudança de faixa etária de quem tem mais de 60 anos, mesmo em contratos antigos, nem reajustar a de quem tem doenças que dão isenção de Imposto de Renda.",
+  "Clientes de planos de saúde com mais de 60 anos ou com doenças listadas na lei do Imposto de Renda, e as operadoras.",
+  "Tramita em conjunto com o PL 4410/2019, em regime de urgência e sujeito ao Plenário da Câmara; último andamento em 02/02/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T14:22:03Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2582138",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3040381",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.656, de 1998",
+  "Lei nº 7.713, de 1988"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "b93a51259cc20bde",
+ "hash_tramitacao": "0c27e7cf3d046595",
+ "tentativa": 4,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Os planos de saúde privados são pagos por mensalidades dos clientes e fiscalizados pela Agência Nacional de Saúde Suplementar (ANS). A lei permite aumentos por faixa de idade quando previstos no contrato.",
+  "na_pratica": [
+   "Operadoras ficam proibidas de aumentar a mensalidade por mudança de faixa etária para quem tem mais de 60 anos, inclusive em contratos anteriores ao Estatuto do Idoso.",
+   "Operadoras ficam proibidas de reajustar a mensalidade de clientes com doenças que dão isenção de Imposto de Renda.",
+   "Operadoras que descumprirem ficam sujeitas a sanções administrativas, civis e criminais previstas em lei."
+  ],
+  "hoje": "A Lei dos Planos de Saúde veda o aumento por idade a maiores de 60 anos com mais de 10 anos no plano.",
+  "segundo_o_autor": "Segundo a justificação, pessoas com doenças como câncer e HIV já têm altos gastos com tratamento, e reajustar seus planos seria punir o doente pela doença. O autor afirma que esses reajustes anulariam o efeito da isenção de Imposto de Renda. Ele diz que a regra sobre idosos incorpora à lei decisão do STF que considerou inconstitucional o reajuste por idade a idosos.",
+  "depende_de": "Entra em vigor na publicação, com regulamentação do Poder Executivo em 120 dias, observadas as competências da ANS.",
+  "gerado_em": "2026-12-22T14:22:03Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

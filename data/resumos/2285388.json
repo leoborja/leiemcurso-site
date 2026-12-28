@@ -1,0 +1,48 @@
+{
+ "id": 2285388,
+ "titulo": "Condiciona repasses do SUS ao envio bimestral de dados dos atendimentos com nome e CPF dos pacientes",
+ "tldr": [
+  "Estados, Distrito Federal e municípios só recebem os repasses automáticos do SUS se enviarem a cada dois meses ao Ministério da Saúde dados de consultas, exames e remédios receitados, com data, nome e CPF do paciente.",
+  "Secretarias de saúde de estados, Distrito Federal e municípios, o Ministério da Saúde e os usuários do SUS.",
+  "Pronta para votação na Comissão de Saúde da Câmara, com parecer do relator pela aprovação com substitutivo; prazo de emendas encerrado em 19/12/2024. Tramita com um projeto apensado."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T01:27:57Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2285388",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2021222",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.080, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "0c3cdb7745058c43",
+ "hash_tramitacao": "07ff91b562103c5d",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O SUS repassa dinheiro federal de forma regular e automática a estados, Distrito Federal e municípios, com valores definidos por critérios como perfil da população, rede de saúde e desempenho anterior.",
+  "na_pratica": [
+   "Gestores de saúde estaduais e municipais passam a ter de enviar ao Ministério da Saúde, a cada dois meses, dados detalhados dos serviços prestados.",
+   "Os dados incluem consultas, exames e medicamentos receitados, inclusive os obtidos por ordem judicial, com data, nome e CPF do paciente.",
+   "O repasse automático do SUS fica condicionado a esse envio."
+  ],
+  "hoje": "Os repasses são automáticos e calculados por critérios como perfil demográfico e epidemiológico, rede de saúde, desempenho anterior e gasto local com saúde.",
+  "segundo_o_autor": "Segundo a justificação, a mudança melhora as informações sobre gastos com saúde pública. O cruzamento dos dados permitiria evitar exames, consultas e remédios repetidos. Com isso, segundo o autor, o dinheiro do SUS seria mais bem usado e a oferta de serviços cresceria.",
+  "depende_de": "",
+  "gerado_em": "2026-12-23T01:27:57Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

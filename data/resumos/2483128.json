@@ -1,0 +1,48 @@
+{
+ "id": 2483128,
+ "titulo": "Proíbe a venda de dados pessoais sensíveis, como a imagem da íris",
+ "tldr": [
+  "Fica proibido pagar ou dar vantagem em troca de dados sensíveis. O repasse depende de consentimento específico para cada finalidade, salvo nas exceções já previstas na LGPD, e pode ser revogado.",
+  "Empresas e pessoas que coletam ou repassam dados sensíveis e os cidadãos donos desses dados.",
+  "Tramita junto com outro projeto (apensado) na Comissão de Constituição e Justiça da Câmara, que designou relatora para o projeto principal em 03/04/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T07:30:04Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2483128",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2852118",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.709, de 2018"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "f21dc34fd4389abd",
+ "hash_tramitacao": "1badeda103bfdb83",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Lei Geral de Proteção de Dados (LGPD) regula como empresas e governos usam informações pessoais. Dados sensíveis são os mais delicados, como biometria, saúde e religião.",
+  "na_pratica": [
+   "Empresas ficam proibidas de comprar dados sensíveis, inclusive a biometria da íris, com dinheiro ou qualquer outra vantagem econômica.",
+   "Quem repassar esses dados precisa de consentimento do titular, salvo nas exceções que a LGPD já prevê.",
+   "O titular passa a dar consentimento separado para cada uso e pode retirá-lo e consultar todos os seus dados."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, uma empresa tem pago brasileiros, em criptomoedas ou reais, para coletar imagens da íris. O autor diz que a Autoridade Nacional de Proteção de Dados viu riscos ao consentimento e que a proibição expressa permitiria agir mais rápido. Ele cita que mais de 400 mil brasileiros já forneceram os dados e que a Espanha proibiu a prática.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T07:30:04Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

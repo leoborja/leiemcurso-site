@@ -1,0 +1,49 @@
+{
+ "id": 2600648,
+ "titulo": "Obriga intermediadores de pagamento online a mostrar dados do vendedor antes da compra",
+ "tldr": [
+  "Antes de confirmar um pagamento em compra pela internet, o consumidor verá nome, CPF ou CNPJ, telefone e endereço do vendedor. As empresas de pagamento guardam registros da transação por cinco anos.",
+  "Bancos e instituições de pagamento que intermediam compras online, vendedores e consumidores.",
+  "A Comissão de Comunicação aprovou parecer com texto alternativo em 25/11/2026. Aguarda relator na Comissão de Defesa do Consumidor desde 30/11/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:30:09Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2600648",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3078173",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.078, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "a8f574d347625c57",
+ "hash_tramitacao": "713f0f7cbd4dc956",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Código de Defesa do Consumidor, de 1990, reúne as regras de proteção a quem compra produtos ou serviços como destinatário final.",
+  "na_pratica": [
+   "Instituições financeiras e de pagamento devem oferecer meios para o consumidor checar a autenticidade da transação antes de pagar.",
+   "O consumidor deve ver, de forma clara e antes de confirmar, nome ou razão social, CPF ou CNPJ, telefone, endereço físico e e-mail do vendedor.",
+   "Fica proibido esconder ou dificultar a visualização desses dados.",
+   "As intermediadoras devem guardar por no mínimo cinco anos a origem, o destino e o histórico de aprovação de cada pagamento."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a lei não traz regras específicas para validação prévia em pagamentos digitais, o que deixa brechas para fraudes e dificulta identificar o vendedor. O autor afirma que mostrar os dados antes do pagamento permite decisões informadas e rastrear operações em disputas. Ele diz se inspirar em diretrizes da OCDE e em normas da União Europeia.",
+  "depende_de": "Entra em vigor 180 dias após a publicação e depende de regulamentação dos mecanismos de validação.",
+  "gerado_em": "2026-12-23T00:30:09Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

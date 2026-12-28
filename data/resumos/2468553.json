@@ -1,0 +1,48 @@
+{
+ "id": 2468553,
+ "titulo": "Permite certidão negativa de débitos para empresa com impostos ainda não vencidos",
+ "tldr": [
+  "Ter impostos declarados que ainda vão vencer deixa de impedir a certidão negativa. A certidão positiva com efeito de negativa fica só para dívidas com bem penhorado ou com cobrança suspensa.",
+  "Empresas e outros contribuintes que pedem certidão de regularidade fiscal e os órgãos que a emitem, como a Receita Federal.",
+  "Aguarda escolha de relator na Comissão de Finanças e Tributação da Câmara desde 13/03/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:07:07Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2468553",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2819698",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 5.172, de 1966"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "bcefe7615fb41b7e",
+ "hash_tramitacao": "b3eb2af506f691fd",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A certidão negativa de débitos comprova que o contribuinte não deve impostos. Quando há débitos em situações específicas, sai uma certidão positiva com efeito de negativa, que tem a mesma validade.",
+  "na_pratica": [
+   "Contribuintes com impostos declarados mas ainda não vencidos passam a poder receber a certidão negativa.",
+   "A certidão positiva com efeito de negativa continua para quem tem dívida em cobrança na Justiça com bem penhorado.",
+   "Ela também continua para quem tem cobrança suspensa, por exemplo por decisão judicial."
+  ],
+  "hoje": "Hoje, quem tem débitos ainda não vencidos recebe certidão positiva com efeito de negativa, o mesmo tratamento de quem tem dívida com penhora ou com cobrança suspensa.",
+  "segundo_o_autor": "Segundo a justificação, empresas em dia que declaram impostos com vencimento futuro recebem certidão positiva em vez de negativa. O autor afirma que a mudança corrige essa distorção. Ele diz que empresas são barradas ou questionadas em concorrências privadas e acabam antecipando pagamentos, o que desorganiza o caixa.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-22T15:07:07Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

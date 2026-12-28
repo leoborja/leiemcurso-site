@@ -1,0 +1,50 @@
+{
+ "id": 2485876,
+ "titulo": "Cria mandato fixo de 4 anos para presidente e diretores do IBGE, com aprovação pelo Senado",
+ "tldr": [
+  "O presidente e os diretores do IBGE passam a ter mandato de 4 anos, com nomes aprovados pelo Senado, e só podem ser exonerados em casos previstos, como pedido próprio, doença incapacitante ou condenação.",
+  "Presidente e diretores do IBGE, o Presidente da República e o Senado Federal.",
+  "Aguarda parecer na Comissão de Ciência, Tecnologia e Inovação da Câmara. Em 23/04/2026 recebeu outro projeto apensado, o PL 1198/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:50:12Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2485876",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2863083",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 5.878, de 1973",
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "5145b72acb086205",
+ "hash_tramitacao": "915027d34f76b7d2",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O IBGE é a fundação pública federal que produz as estatísticas oficiais do país, como censos e indicadores econômicos e sociais. Hoje fica sob supervisão do Ministério do Planejamento.",
+  "na_pratica": [
+   "O Senado passa a aprovar os nomes do presidente e dos diretores do IBGE indicados pelo Presidente da República.",
+   "O mandato dura 4 anos e começa em 1º de janeiro do terceiro ano do mandato do Presidente da República, com uma recondução permitida.",
+   "A diretoria fica limitada a quatro diretores, e o diretor técnico deve ser servidor de carreira do IBGE.",
+   "A exoneração só pode ocorrer a pedido, por doença incapacitante, por condenação por improbidade ou crime, ou em outros casos fixados em lei."
+  ],
+  "hoje": "O presidente do IBGE é nomeado pelo Presidente da República, sem mandato fixo nem aprovação do Senado, e o estatuto pode criar outras diretorias.",
+  "segundo_o_autor": "Segundo a justificação, o IBGE produz os dados oficiais do país e precisa atuar com independência para manter a credibilidade. O autor afirma que mandato fixo, fora do ciclo presidencial, e limites à exoneração reduzem a interferência política. Ele compara com agências reguladoras, universidades e o Banco Central.",
+  "depende_de": "Entra em vigor na publicação; o Poder Executivo deve ajustar o estatuto do IBGE por decreto em 90 dias.",
+  "gerado_em": "2026-12-22T04:50:12Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

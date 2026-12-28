@@ -1,0 +1,48 @@
+{
+ "id": 2358148,
+ "titulo": "Passa ao INSS a tarefa de fazer a prova de vida com dados de outros órgãos",
+ "tldr": [
+  "O INSS passa a confirmar que o beneficiário está vivo cruzando registros como voto, vacina ou documentos. O beneficiário só precisa agir se não houver dados, e o pagamento só é bloqueado após esgotar todos os meios.",
+  "Quem recebe benefícios do INSS, o próprio INSS e os bancos que pagam os benefícios.",
+  "Tramita junto com o PL 2696/2021 e chegou à Comissão de Constituição e Justiça da Câmara em 05/12/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:06:13Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2358148",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2263241",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.212, de 1991"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "122dfdc9fe7e1918",
+ "hash_tramitacao": "fa24c6b4a1325723",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A prova de vida é a confirmação anual de que quem recebe aposentadoria, pensão ou outro benefício do INSS continua vivo, usada para evitar pagamentos indevidos.",
+  "na_pratica": [
+   "O INSS deve fazer a prova de vida todo ano usando registros de órgãos públicos e privados, como votação, vacinação, empréstimo consignado e declaração de Imposto de Renda.",
+   "Se faltarem registros, o INSS notifica o beneficiário, que faz a prova de preferência por meio eletrônico com biometria ou no banco.",
+   "O INSS só pode bloquear o pagamento depois de frustrados todos os meios, e deve liberá-lo automaticamente quando a prova de vida for feita."
+  ],
+  "hoje": "A lei exige que o próprio beneficiário faça a comprovação de vida todo ano, no mês do aniversário, de preferência por meio eletrônico com biometria.",
+  "segundo_o_autor": "Segundo a justificação, ir todo ano a uma agência é difícil para idosos, pessoas com mobilidade limitada e moradores de áreas remotas. O autor baseia o texto numa portaria do INSS de 2022 que já aceita outros registros como prova de vida. Ele afirma que esse modelo se mostrou seguro e evita deslocamentos dos segurados.",
+  "depende_de": "Entra em vigor na data da publicação; o nível de certificação dos aplicativos aceitos depende de regulamento.",
+  "gerado_em": "2026-12-22T15:06:13Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

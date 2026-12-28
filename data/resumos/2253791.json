@@ -1,0 +1,48 @@
+{
+ "id": 2253791,
+ "titulo": "Reduz imposto do Simples Nacional para pequenas empresas que criarem empregos",
+ "tldr": [
+  "Micro e pequenas empresas do Simples Nacional que abrirem 3 ou mais vagas em um trimestre pagam alíquota menor nos 6 meses seguintes, com redução de 8% a 20% conforme o número de vagas.",
+  "Microempresas e empresas de pequeno porte que pagam impostos pelo Simples Nacional.",
+  "Teve parecer votado na Comissão de Desenvolvimento Econômico em 20/09/2023 e parecer pela rejeição aprovado na Comissão de Indústria, Comércio e Serviços em 11/06/2024. Aguarda relator na Comissão de Finanças desde 27/06/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T01:31:20Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2253791",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1897927",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei Complementar nº 123, de 2006"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "ba99f4683f3a3a47",
+ "hash_tramitacao": "e861ac6e5293e92c",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Simples Nacional é o regime em que micro e pequenas empresas pagam vários impostos federais, estaduais e municipais numa guia única mensal, com alíquota calculada por tabelas da lei.",
+  "na_pratica": [
+   "Empresas que criarem de 3 a 5 vagas no trimestre têm redução de 8% na alíquota; de 6 a 10, de 12%; de 10 a 50, de 16%; acima de 50, de 20%.",
+   "Empresas que criarem até 2 vagas no trimestre não têm redução.",
+   "A redução vale nos 6 meses seguintes ao trimestre em que os empregos foram criados."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o objetivo é estimular a manutenção e a criação de empregos com menos imposto para micro e pequenas empresas. A autora afirma que, quanto mais vagas a empresa abrir, menor deve ser a tributação. Ela cita a crise econômica ligada à pandemia e diz que a medida ajuda as pequenas empresas a sobreviver.",
+  "depende_de": "Entra em vigor na data da publicação; o texto não indica como compensar a perda de arrecadação.",
+  "gerado_em": "2026-12-23T01:31:19Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

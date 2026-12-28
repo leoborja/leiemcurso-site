@@ -1,0 +1,49 @@
+{
+ "id": 2352212,
+ "titulo": "Permite a empresas de mel usar créditos acumulados de PIS e Cofins em outros tributos ou em dinheiro",
+ "tldr": [
+  "Empresas e cooperativas de mel natural poderão usar créditos de PIS/Cofins acumulados para abater outros tributos federais ou pedir devolução em dinheiro. Os créditos antigos são liberados por ano de origem.",
+  "Empresas e cooperativas que produzem e vendem mel natural, a Receita Federal e cooperativas que recebem arroz de cooperados.",
+  "Tramita junto com outro projeto (apensado) e está na Comissão de Finanças e Tributação da Câmara desde 23/08/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:52:25Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2352212",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2246531",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 10.925, de 2004",
+  "Lei nº 11.051, de 2004"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "ab48b2a4976c67a5",
+ "hash_tramitacao": "d448499280489701",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "PIS/Pasep e Cofins são contribuições federais cobradas sobre o faturamento das empresas. A lei dá a empresas do agronegócio um crédito presumido, um desconto calculado sobre o que compram, que hoje só abate essas mesmas contribuições.",
+  "na_pratica": [
+   "Empresas de mel podem usar o saldo desse desconto para pagar outros tributos federais cobrados pela Receita Federal ou pedir o valor de volta em dinheiro.",
+   "O saldo acumulado até a lei é liberado por ano de origem: o de 2017 na publicação, o de 2018 em 2023, e assim até o de 2021 em diante, liberado a partir de 1º de janeiro de 2026.",
+   "Cooperativas que recebem arroz de cooperados deixam de ter o limite que hoje prende esse desconto ao valor das contribuições devidas nas vendas internas."
+  ],
+  "hoje": "O desconto sobre produtos recebidos de cooperados fica limitado, nas vendas no Brasil, ao PIS e à Cofins devidos no período. Só o leite in natura recebido por cooperativa escapa desse limite.",
+  "segundo_o_autor": "Segundo a justificação, empresas que só vendem mel não conseguem usar o desconto, porque exportação não paga PIS e Cofins e o crédito fica parado. O texto resolve isso ao permitir abater outros tributos ou receber em dinheiro, como já ocorre, diz ele, com os laticínios. O autor cita uma estimativa de R$ 1.171.016.311,50 em cinco anos, paga de forma diluída pela União.",
+  "depende_de": "Entra em vigor na publicação; compensação e devolução seguem a legislação já existente sobre o tema.",
+  "gerado_em": "2026-12-22T15:52:25Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

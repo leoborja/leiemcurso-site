@@ -1,0 +1,50 @@
+{
+ "id": 2084221,
+ "titulo": "Reduz prazos em que o segurado do INSS mantém direitos sem contribuir",
+ "tldr": [
+  "Diminui o tempo em que a pessoa continua coberta pelo INSS sem pagar: presos, isolados por doença e contribuintes facultativos passam a ter três meses. Desempregados deixam de somar prazos extras até chegar a mais de 24 meses.",
+  "Segurados do INSS sem contribuir, como desempregados, presos libertados, pessoas isoladas por doença e contribuintes facultativos.",
+  "Aguarda parecer na Comissão de Previdência, Assistência Social, Infância, Adolescência e Família da Câmara; o prazo de emendas terminou em 19/05/2026 sem emendas. Tramita com outros dois projetos."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:56:57Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2084221",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1456977",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.213, de 1991",
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "ed9194bf97953764",
+ "hash_tramitacao": "c5745c46cf7f1ab1",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O \"período de graça\" é o tempo em que a pessoa continua com direito a benefícios do INSS, como auxílio-doença e pensão por morte para a família, mesmo sem pagar as contribuições mensais.",
+  "na_pratica": [
+   "Presos e pessoas isoladas por doença contagiosa passam a manter a cobertura por três meses após saírem dessa situação, em vez de doze.",
+   "Contribuintes facultativos, que pagam por conta própria sem ter trabalho registrado, passam a ter três meses de cobertura após parar de pagar, em vez de seis.",
+   "O desempregado com registro no órgão do trabalho passa a ter até 24 meses de cobertura, sem o acréscimo de mais doze meses que hoje pode levar a 36.",
+   "Só mantém a cobertura sem prazo quem recebe benefício que substitui o salário."
+  ],
+  "hoje": "Presos e isolados por doença mantêm a cobertura por 12 meses, facultativos por 6. O prazo geral de 12 meses vai a 24 com mais de 120 contribuições, e o desempregado ganha mais 12. O auxílio-acidente não garante cobertura sem prazo.",
+  "segundo_o_autor": "Segundo a justificação, a Previdência tem dificuldade de manter o equilíbrio das contas, e os prazos de cobertura sem pagamento são desiguais e geram decisões judiciais divergentes. O autor propõe padronizar em três meses, como já vale para quem sai do serviço militar. Ele afirma que, pela regra atual, o facultativo pode pagar uma vez a cada seis meses e manter a cobertura o ano inteiro.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-23T00:56:57Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

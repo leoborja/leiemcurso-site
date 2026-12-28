@@ -1,0 +1,48 @@
+{
+ "id": 2659905,
+ "titulo": "Aumenta o limite de faturamento para empresas optarem pelo lucro presumido no Imposto de Renda",
+ "tldr": [
+  "Empresas com receita anual de até R$ 157.560.000,00 poderão optar pelo lucro presumido, forma simplificada de calcular o imposto. Acima disso, ficam obrigadas ao lucro real.",
+  "Empresas cuja receita bruta anual fica entre os limites atual e proposto.",
+  "Apresentado em 25/11/2026, aguarda o despacho inicial na Câmara. Em 30/11/2026 foi apresentado pedido para tramitar com prioridade (urgência)."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T01:25:38Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2659905",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3205082",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.718, de 1998"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "6f5209987dc1b430",
+ "hash_tramitacao": "974de0d2322922e0",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "No lucro presumido, o Imposto de Renda da empresa é calculado sobre um lucro estimado a partir da receita; no lucro real, sobre o lucro apurado na contabilidade. A lei limita quem pode usar o primeiro.",
+  "na_pratica": [
+   "Empresas com receita no ano anterior de até R$ 157.560.000,00 passam a poder escolher o lucro presumido.",
+   "Para empresas com menos de 12 meses de atividade, o limite passa a R$ 13.130.000,00 por mês de atividade.",
+   "Empresas acima desses valores continuam obrigadas a apurar o imposto pelo lucro real."
+  ],
+  "hoje": "O limite para optar pelo lucro presumido é de R$ 78.000.000,00 por ano, ou R$ 6.500.000,00 por mês de atividade quando a empresa funcionou menos de 12 meses.",
+  "segundo_o_autor": "Segundo a justificação, os limites estão sem atualização desde 2013 e a inflação pode tirar do regime empresas que não cresceram de fato. O autor afirma que, corrigido pelo IPCA até outubro de 2026, o limite de R$ 78 milhões corresponderia a cerca de R$ 158 milhões. Segundo ele, as demais condições do regime ficam mantidas.",
+  "depende_de": "Entra em vigor em 1º de janeiro do ano seguinte ao da publicação.",
+  "gerado_em": "2026-12-15T01:25:38Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

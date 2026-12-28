@@ -1,0 +1,50 @@
+{
+ "id": 2203744,
+ "titulo": "Permite reaproveitar dados de estudos ambientais anteriores no licenciamento de obras na mesma região",
+ "tldr": [
+  "Dados de diagnóstico de estudos de impacto ambiental passam a integrar o sistema nacional de informações ambientais e podem ser usados no licenciamento de outros empreendimentos da mesma região.",
+  "Empresas que pedem licenciamento ambiental e os órgãos ambientais que concedem as licenças.",
+  "Aprovado na Comissão de Constituição e Justiça da Câmara em 11/12/2024, com redação final em 06/05/2025. Devolvido ao Senado em 23/05/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "justificacao_senado",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T23:56:47Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2203744",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1748712",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 6.938, de 1981",
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "6f24d8502e9c6c96",
+ "hash_tramitacao": "cc66897b0f84ce91",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O licenciamento ambiental é a autorização prévia exigida para obras e atividades que podem poluir. O estudo de impacto ambiental avalia os efeitos do projeto e é exigido nos casos de maior risco.",
+  "na_pratica": [
+   "Informações de estudos de impacto já feitos podem ser usadas em novos licenciamentos na mesma região.",
+   "O reaproveitamento só vale se a coleta dos dados for adequada em método, amostragem e época do levantamento.",
+   "O órgão ambiental responsável deve justificar o uso das informações reaproveitadas."
+  ],
+  "hoje": "Hoje a lei exige licenciamento prévio para atividades que usam recursos ambientais e podem poluir, e manda publicar os pedidos de licença.",
+  "segundo_o_autor": "Segundo a justificação, o estudo de impacto é caro, leva meses e é refeito a cada pedido, mesmo em áreas já estudadas. O autor afirma que usar dados anteriores adequados reduz custo e tempo do licenciamento. Ele acrescenta que isso forma um banco de dados para acompanhar a evolução de cada área.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T23:56:47Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

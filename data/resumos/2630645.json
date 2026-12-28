@@ -1,0 +1,47 @@
+{
+ "id": 2630645,
+ "titulo": "Limita a lotes com construção o desconto por uso do imóvel na devolução ao comprador que desiste",
+ "tldr": [
+  "Quando o comprador de lote desfaz o contrato por culpa dele, o loteador só pode descontar a taxa pelo uso do imóvel, de até 0,75% do contrato, se o lote tiver construção.",
+  "Compradores de lotes em loteamentos que desfazem o contrato e as empresas loteadoras.",
+  "Aguarda a escolha de relator na Comissão de Desenvolvimento Urbano da Câmara, onde chegou em 27/07/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T05:44:18Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2630645",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3143345",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 6.766, de 1979"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "43537432c15ba792",
+ "hash_tramitacao": "387907dde6e1388b",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Lei de Loteamentos define o que o loteador deve devolver quando o comprador desfaz a compra de um lote por culpa dele, e quais valores pode descontar, como multa, impostos e corretagem.",
+  "na_pratica": [
+   "Loteadores deixam de poder descontar a taxa de uso do imóvel na devolução de lotes sem construção.",
+   "Em lotes com construção, o desconto continua limitado a 0,75% do valor atualizado do contrato, contado da entrega da posse até a devolução."
+  ],
+  "hoje": "O loteador pode descontar até 0,75% do valor atualizado do contrato pelo uso do imóvel, em qualquer lote, com ou sem construção.",
+  "segundo_o_autor": "Segundo a justificação, a Lei dos Distratos, de 2018, levou o Superior Tribunal de Justiça a aceitar a cobrança da taxa de uso também em terrenos vazios. O autor afirma que essa taxa compensa o que o loteador deixaria de ganhar com o bem, e que sem construção a cobrança gera ganho sem causa. Segundo ele, o texto afasta a cobrança mesmo se prevista em contrato.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T05:44:18Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

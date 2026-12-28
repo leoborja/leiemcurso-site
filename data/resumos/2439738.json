@@ -1,0 +1,49 @@
+{
+ "id": 2439738,
+ "titulo": "Impede que empresas sejam excluídas do Refis por não entregar dados de suas dívidas no prazo",
+ "tldr": [
+  "Empresas no Refis que não entregarem no prazo as informações para somar suas dívidas não serão excluídas; o governo calcula a dívida com seus próprios registros, e quem já foi excluído por isso pode voltar.",
+  "Empresas que aderiram ou tentaram aderir ao Refis e a Receita Federal.",
+  "Aprovado com mudanças na Comissão de Indústria, Comércio e Serviços em 10/12/2024; aguarda relator na Comissão de Finanças e Tributação desde 16/12/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:07:07Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2439738",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2435364",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.964, de 2000"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "881622734ddbffc8",
+ "hash_tramitacao": "68fc88df390a96b1",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Refis é um programa federal de parcelamento de dívidas de empresas com tributos federais e com o INSS, administrado por um comitê com Receita Federal e Procuradoria da Fazenda. As parcelas são calculadas sobre a receita da empresa.",
+  "na_pratica": [
+   "Empresas que não apresentarem as informações no prazo do Poder Executivo continuam no programa e não têm a adesão cancelada.",
+   "Nesse caso, o governo soma a dívida com base nos registros que já possui.",
+   "A empresa pode corrigir esse cálculo a qualquer momento, entregando os dados.",
+   "O Poder Executivo deve aceitar de volta as empresas excluídas ou com adesão cancelada por esse motivo."
+  ],
+  "hoje": "A lei lista hipóteses de exclusão, como atrasar parcelas por três meses seguidos; a exclusão torna toda a dívida cobrável de imediato e aciona as garantias.",
+  "segundo_o_autor": "Segundo a justificação, empresas vêm sendo excluídas do Refis por falta de entrega de informações, motivo que o autor considera sem base legal. Segundo ele, a dívida pode ser calculada com os dados da Receita e corrigida depois. O autor cita decisão da Justiça Federal da 1ª Região que considerou a exclusão sem respaldo em lei.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-22T15:07:07Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

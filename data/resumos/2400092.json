@@ -1,0 +1,48 @@
+{
+ "id": 2400092,
+ "titulo": "Limita a diferença entre juros cobrados e pagos por bancos federais à média internacional",
+ "tldr": [
+  "Bancos comerciais controlados pela União não poderão ter spread acima da média internacional, calculada por eles mesmos e divulgada a cada seis meses em seus sites.",
+  "Bancos comerciais e múltiplos controlados pela União e seus clientes que tomam empréstimos.",
+  "Aguarda parecer na Comissão de Finanças e Tributação da Câmara. O prazo para emendas terminou em 23/05/2024 sem nenhuma emenda."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:21:40Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2400092",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2352854",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 4.595, de 1964"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "42685f4e5b4f177e",
+ "hash_tramitacao": "b4fa804cc29d43b2",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Spread bancário é a diferença entre o que o banco cobra de quem pega empréstimo e o que ele paga a quem deposita dinheiro. As regras do crédito no país são definidas pelo Conselho Monetário Nacional.",
+  "na_pratica": [
+   "Bancos comerciais controlados pela União ficam proibidos de praticar spread acima da média internacional.",
+   "Esses bancos devem calcular a média internacional e publicar a análise a cada seis meses em seus sites.",
+   "O Banco Central define a metodologia de cálculo do spread, que compara o custo total médio dos empréstimos com o custo médio de captação do banco."
+  ],
+  "hoje": "A lei permite ao Conselho Monetário Nacional limitar, quando achar necessário, os juros e tarifas dos bancos, com taxas favorecidas para alguns financiamentos rurais.",
+  "segundo_o_autor": "Segundo a justificação, o Brasil está há anos entre os países com maiores spreads do mundo, conforme dados do Banco Mundial. O autor afirma que, se os bancos públicos existem para promover o desenvolvimento, devem ser usados para ampliar a oferta e reduzir o custo do crédito. Ele argumenta que crédito mais barato tira do papel projetos que geram empregos e tributos.",
+  "depende_de": "Entra em vigor noventa dias após a publicação; o cálculo do spread segue metodologia definida pelo Banco Central.",
+  "gerado_em": "2026-12-22T15:21:40Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

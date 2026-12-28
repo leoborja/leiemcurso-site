@@ -1,0 +1,45 @@
+{
+ "id": 2343384,
+ "titulo": "Muda a taxa do Inmetro do código 237 e cria um novo serviço na tabela de taxas",
+ "tldr": [
+  "Altera os valores da taxa do Inmetro do código 237 e inclui na tabela um novo serviço metrológico, o código 240.",
+  "Quem paga taxas de serviços metrológicos ao Inmetro e o próprio Inmetro.",
+  "Virou a Lei 14.565 em 04/05/2023. A Câmara aprovou a medida provisória com mudanças em 28/03/2023, e o texto foi à sanção."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T00:23:45Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2343384",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2479806",
+ "inteiro_teor": "completo",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/L14565.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "1807cfee55d524f4",
+ "hash_tramitacao": "53e799c2a8ced274",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Inmetro, órgão federal de medidas e qualidade, cobra taxas por serviços de metrologia, como conferir se instrumentos de medição estão corretos. Os valores ficam numa tabela anexa a uma lei de 2010.",
+  "na_pratica": [
+   "Quem usa o serviço do código 237 paga o novo valor a partir de 3 dias após a publicação da medida provisória, de 14/12/2022.",
+   "Um novo serviço metrológico, o código 240, entra na tabela de taxas do Inmetro a partir do primeiro dia do quarto mês após a publicação da medida provisória."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a exposição de motivos, a taxa de verificação do cronotacógrafo, aparelho que registra velocidade e tempo de veículos, subiu em 2020 por determinação do Tribunal de Contas da União, sem aumento dos custos do serviço. O texto propunha baixar o valor de R$ 207,34 para R$ 90,09, atendendo a pedidos de transportadores e caminhoneiros. O Poder Executivo afirma que parte do trabalho já é feita por postos autorizados, o que reduziu os custos do Inmetro.",
+  "depende_de": "Os efeitos têm datas próprias: 3 dias após a medida provisória para o código 237 e o quarto mês seguinte para o novo serviço.",
+  "gerado_em": "2026-12-15T00:23:45Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

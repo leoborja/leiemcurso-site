@@ -1,0 +1,45 @@
+{
+ "id": 2335680,
+ "titulo": "Cria regras de segurança para aplicativos de banco em celulares",
+ "tldr": [
+  "Aplicativos de banco devem pedir senha ou biometria antes de abrir, avisar sobre redes wi-fi públicas e permitir bloqueio a partir de outro aparelho. Bancos devolvem valores de fraudes causadas por falha de segurança do aplicativo.",
+  "Bancos, a Federação Brasileira de Bancos e clientes que usam aplicativos bancários no celular.",
+  "Pronto para votação na Comissão de Defesa do Consumidor, onde a relatoria apresentou parecer pela aprovação com texto alternativo em 13/05/2026. Tem outro projeto apensado."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:55:56Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2335680",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2210083",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "9facd1dbe6e3722a",
+ "hash_tramitacao": "3bd13ab04077dddb",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "",
+  "na_pratica": [
+   "Aplicativos de consulta ou movimentação bancária devem exigir senha ou biometria do celular antes de mostrar a tela inicial.",
+   "Os aplicativos devem avisar o usuário e pedir concordância quando o celular estiver em wi-fi público ou de baixa segurança.",
+   "A Federação Brasileira de Bancos deve manter um número único para quem teve o celular furtado bloquear os aplicativos de todos os bancos conveniados.",
+   "O banco responde sozinho pela devolução de valores movimentados por terceiros que aproveitaram falha de segurança comprovada do aplicativo."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o uso de celulares para serviços bancários aumentou os riscos de golpes, e idosos e pessoas com menos instrução são as vítimas mais frequentes. O autor afirma que os bancos raramente ressarcem os clientes sem longas disputas na Justiça. Ele cita pesquisa segundo a qual \"apenas 29% costumam mudar suas senhas\".",
+  "depende_de": "Entra em vigor 180 dias depois de publicada.",
+  "gerado_em": "2026-12-23T00:55:56Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

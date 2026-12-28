@@ -1,0 +1,49 @@
+{
+ "id": 2347060,
+ "titulo": "Permite pagar plano de saúde com desconto direto no salário, aposentadoria ou pensão",
+ "tldr": [
+  "Servidores, trabalhadores com carteira assinada, aposentados e pensionistas do INSS poderão pagar plano de saúde com desconto em folha. A mensalidade não pode passar do menor valor cobrado pela operadora para a mesma idade.",
+  "Servidores civis e militares, trabalhadores CLT, aposentados e pensionistas do INSS, operadoras de planos de saúde e empregadores.",
+  "Aguarda escolha de relator na Comissão de Trabalho desde 30/03/2023. Depois passa por outras quatro comissões, incluindo a de Saúde."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T16:08:49Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2347060",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2232674",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.656, de 1998",
+  "Lei nº 8.213, de 1991"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "75dea98892aa7459",
+ "hash_tramitacao": "2421194722cc57b3",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Os planos de saúde privados são vendidos por operadoras e fiscalizados pela Agência Nacional de Saúde Suplementar (ANS). O cliente paga a mensalidade.",
+  "na_pratica": [
+   "As operadoras precisam se cadastrar no órgão que paga o cliente e apresentar o contrato assinado para pedir o desconto.",
+   "Para trabalhadores CLT, a operadora precisa antes de um acordo com o empregador.",
+   "O INSS passa a poder descontar mensalidades de plano de saúde dos benefícios."
+  ],
+  "hoje": "Hoje o INSS só pode descontar dos benefícios itens como contribuições, imposto de renda, pensão alimentícia, valores pagos a mais e empréstimos consignados.",
+  "segundo_o_autor": "Segundo a justificação, os planos ficaram caros e muitos aposentados perdem o plano ao se aposentar. O autor compara com o empréstimo consignado: o desconto em folha quase elimina o calote e, segundo ele, permite mensalidades menores. Ele espera também estimular o mercado de planos de saúde.",
+  "depende_de": "Depende de regulamento conjunto da ANS e do INSS sobre o credenciamento; entra em vigor na publicação.",
+  "gerado_em": "2026-12-22T16:08:49Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

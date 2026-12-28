@@ -1,0 +1,48 @@
+{
+ "id": 2346882,
+ "titulo": "Proíbe usar dados incompletos do censo para mudar a divisão do Fundo de Participação dos Municípios",
+ "tldr": [
+  "Os índices de cada município no fundo só mudam com o resultado final do censo e passam a valer no ano seguinte. Municípios que perderam população mantêm os índices de 2022, e a queda fica limitada a 10% ao ano.",
+  "Municípios, sobretudo os que tiveram redução de população no censo.",
+  "Tramita junto com o PLP 160/2022 (apensado), sujeito à votação no Plenário da Câmara. Último andamento em 10/05/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:57:34Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2346882",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2232326",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei Complementar nº 91, de 1997"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "ca7bb50f531b04df",
+ "hash_tramitacao": "2fbf19ef559d4943",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Fundo de Participação dos Municípios (FPM) é dinheiro federal repartido entre as prefeituras. A fatia de cada uma, fora as capitais, depende de um índice ligado ao número de habitantes medido pelo IBGE.",
+  "na_pratica": [
+   "Fica proibido alterar os índices do FPM com base em estimativas inacabadas ou resultados preliminares do censo.",
+   "Qualquer mudança nos índices só passa a valer a partir de 1º de janeiro do ano seguinte.",
+   "Municípios com índice menor mantêm os de 2022 até o resultado final de novo censo; a partir de 2024, a queda é de no máximo 10% ao ano."
+  ],
+  "hoje": "A lei mantém os índices de 2018 para municípios cuja redução venha da estimativa anual do IBGE, até a atualização por novo censo.",
+  "segundo_o_autor": "Segundo a justificação, usar resultados inacabados do censo de 2022 reduziria a verba de muitas prefeituras. O autor cita dados de que 863 Municípios podem perder até R$ 3 bilhões. Segundo ele, exigir o censo completo e dar transição gradual traz previsibilidade, sobretudo aos municípios com menos de 50 mil habitantes.",
+  "depende_de": "Entra em vigor na publicação; a redução gradual dos índices a partir de 2024 depende de decreto do Presidente da República.",
+  "gerado_em": "2026-12-22T15:57:34Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

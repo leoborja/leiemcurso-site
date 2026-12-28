@@ -1,0 +1,50 @@
+{
+ "id": 2572246,
+ "titulo": "Muda regras sobre transferência da autorização para explorar serviço de táxi",
+ "tldr": [
+  "Reescreve as regras da lei dos taxistas sobre transferência da autorização, interrupção do serviço e herança, e acrescenta que cabe ao poder público que concede a autorização fiscalizar o serviço.",
+  "Taxistas que têm autorização para explorar o serviço, suas famílias e as prefeituras que concedem e fiscalizam essas autorizações.",
+  "Aprovado no Senado, está em revisão na Câmara. Em 16/12/2026 foi distribuído às comissões de Viação e Transportes, de Finanças e Tributação e de Constituição e Justiça."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "justificacao_senado",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T23:56:27Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2572246",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3022608",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 12.468, de 2011"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "ce849d781da48347",
+ "hash_tramitacao": "4cfdea5f55ff2b4f",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A outorga de táxi é a autorização dada pelo poder público, em geral a prefeitura, para que um taxista explore o serviço. A lei federal dos taxistas reconhece a profissão e trata da cessão dessa autorização.",
+  "na_pratica": [
+   "O taxista segue podendo passar a autorização a outra pessoa, que assume nas mesmas condições pelo prazo restante, se cumprir os requisitos da legislação específica.",
+   "Quem deixar o serviço parado sem justificativa continua sujeito a multa, perda da autorização e 3 anos sem poder obter outra.",
+   "Na morte do taxista, cônjuge, companheiro ou filhos mantêm até 1 ano para pedir a autorização ou indicar alguém.",
+   "O poder público que concede a autorização passa a ter a tarefa expressa de fiscalizar a prestação do serviço."
+  ],
+  "hoje": "A lei em vigor já traz regras quase iguais sobre cessão, perda da autorização e prazo de 1 ano para a família. O projeto reescreve esse texto e diz que cabe ao poder público que concede a autorização fiscalizar o serviço.",
+  "segundo_o_autor": "Segundo a justificação, o Supremo Tribunal Federal derrubou a regra que permitia transferir licenças de táxi entre vivos e por herança, com efeito a partir de 04/04/2025. O autor afirma que muitos municípios anunciaram que deixariam de autorizar transferências a partir dessa data, mesmo com leis locais em vigor. Segundo ele, a nova regra protege famílias que dependem do táxi como renda e patrimônio e evita ações na Justiça.",
+  "depende_de": "Entra em vigor na data da publicação; a transferência depende dos requisitos da legislação específica.",
+  "gerado_em": "2026-12-22T23:56:27Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "id": 2456554,
+ "titulo": "Permite à Fazenda mudar imposto de compras do exterior e obriga sites a informar dados e repassar tributos",
+ "tldr": [
+  "O ministro da Fazenda pode alterar o imposto sobre remédios importados para uso próprio e diferenciar alíquotas de compras pela internet. Sites de compras devem informar dados à Receita e repassar tributos cobrados do comprador.",
+  "Consumidores que compram no exterior pela internet, empresas de comércio eletrônico, importadores de veículos e montadoras do Programa Mover.",
+  "Virou a Lei 15.071/2024 em 23/12/2024, com veto parcial. O Congresso comunicou a análise do veto em 30/06/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-14T23:46:52Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2456554",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2472711",
+ "inteiro_teor": "completo",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/L15071.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "b4b0adf4fec8ce96",
+ "hash_tramitacao": "e65d935b30672c82",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A tributação simplificada é o regime de imposto de importação aplicado a encomendas internacionais, como compras em sites estrangeiros. O Programa Mover é um programa federal de incentivo ao setor de veículos.",
+  "na_pratica": [
+   "O ministro da Fazenda pode mudar o imposto sobre remédios importados por pessoa física para uso próprio, sem os pisos de 20% e 60% e sem limite de valor.",
+   "O ministro pode alterar as alíquotas das compras internacionais, respeitando os mínimos de 20% e 60%, para diferenciar envio postal ou adesão a programa de conformidade da Receita.",
+   "Sites de comércio eletrônico devem informar dados da importação antes da chegada da encomenda e repassar os tributos cobrados do comprador.",
+   "Consumidores podem ter o imposto devolvido quando desistem da compra e o produto volta ao exterior, conforme regra da Receita Federal."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a lei do Mover fixou impostos mínimos de 20% e 60% sobre encomendas internacionais, e isso atingiria remédios importados por pessoas sem recursos. O autor afirma que a mudança deixa o ministro da Fazenda ajustar essas alíquotas e diferenciar empresas que aderem a programa da Receita. Ele defende adiar a cobrança para 1º de agosto de 2024, para os sistemas serem adaptados.",
+  "depende_de": "Entra em vigor na publicação; a devolução do imposto depende de regra da Receita Federal e as mudanças de alíquota, de ato do ministro da Fazenda.",
+  "gerado_em": "2026-12-14T23:46:52Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

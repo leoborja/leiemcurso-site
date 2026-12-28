@@ -1,0 +1,49 @@
+{
+ "id": 2634680,
+ "titulo": "Cria sistema nacional para troca padronizada de dados sobre ativos financeiros e garantias",
+ "tldr": [
+  "Cria o Open Asset Brasil, um conjunto de regras comuns para que registradoras, custodiantes e instituições financeiras troquem dados sobre títulos, recebíveis e garantias de forma segura e rastreável, sem criar um órgão central de registro.",
+  "Entidades de registro, custódia e liquidação do mercado financeiro, bancos, instituições de pagamento e prestadores de tecnologia autorizados ou supervisionados pelos reguladores.",
+  "Aguarda parecer na Comissão de Desenvolvimento Econômico da Câmara. Uma nova relatora foi designada em 25/11/2026, depois que a anterior renunciou."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:30:09Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2634680",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3151439",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 13.709, de 2018"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "50b0066b9635aca2",
+ "hash_tramitacao": "ab739291d42933f5",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Ativos e direitos creditórios são títulos, contratos e recebíveis que dão direito a receber dinheiro no futuro. Gravames são garantias ou bloqueios sobre esses bens. O texto deixa a supervisão com os reguladores que já atuam no setor.",
+  "na_pratica": [
+   "O sistema permite que participantes troquem dados e eventos dos ativos, como emissão, transferência e baixa de garantias, em padrões comuns e auditáveis.",
+   "Quando houver dados pessoais, o compartilhamento deve seguir a Lei Geral de Proteção de Dados.",
+   "Os participantes devem adotar medidas de segurança cibernética e comunicar incidentes relevantes.",
+   "O Poder Executivo e os reguladores têm 180 dias para definir governança, padrões de dados, certificação e um cronograma por tipo de ativo."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, as informações sobre ativos e garantias estão espalhadas entre várias entidades, o que encarece operações e dificulta confirmar quem é o dono e se há garantias sobre o bem. O autor afirma que padrões comuns de troca de dados reduzem essas barreiras sem criar uma estrutura estatal única. Ele argumenta que isso amplia a concorrência no crédito, porque estruturas fechadas podem transformar o controle das informações em vantagem competitiva.",
+  "depende_de": "Entra em vigor na publicação, mas depende de atos do Poder Executivo e dos reguladores, a serem editados em até 180 dias. Os participantes terão prazos escalonados para se adaptar.",
+  "gerado_em": "2026-12-23T00:30:09Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

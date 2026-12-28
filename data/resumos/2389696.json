@@ -1,0 +1,48 @@
+{
+ "id": 2389696,
+ "titulo": "Define que o intervalo de refeição no trabalho noturno é calculado pela hora de 60 minutos",
+ "tldr": [
+  "Para saber se o trabalhador tem direito ao intervalo de 1 hora, conta-se a jornada em horas de 60 minutos, sem usar a hora noturna reduzida.",
+  "Trabalhadores que atuam à noite e seus empregadores.",
+  "Tramita apensado ao PL 4071/2023. Foi recebido pela Comissão de Trabalho da Câmara em 04/10/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:46:42Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2389696",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2331809",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Decreto-Lei nº 5.452"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "2b379e10d939956a",
+ "hash_tramitacao": "c24ecf66831d1448",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A CLT considera a hora noturna mais curta que a normal; segundo o autor, ela equivale hoje a 52 minutos e 30 segundos, entre 22h e 5h. Isso faz a jornada noturna contar mais horas do que o tempo real.",
+  "na_pratica": [
+   "Empregadores passam a calcular a duração da jornada, para fins de intervalo, só pelas horas reais de 60 minutos.",
+   "Quem trabalha até 6 horas reais à noite fica sem direito ao intervalo de 1 hora, mesmo que a hora reduzida leve a conta acima de 6 horas.",
+   "A hora noturna reduzida continua valendo para outros efeitos."
+  ],
+  "hoje": "A CLT exige intervalo de no mínimo 1 hora em trabalho contínuo acima de 6 horas, e de 15 minutos quando passa de 4 horas, sem dizer como contar a hora noturna.",
+  "segundo_o_autor": "Segundo a justificação, a hora noturna reduzida faz um turno de 6 horas reais parecer maior e, em tese, obrigar ao intervalo de 1 hora. O autor afirma que o desgaste do trabalhador não aumenta, pois ele segue trabalhando 6 horas. Ele diz que decisões judiciais conflitantes sobre o tema geram insegurança, e que a regra esclarece a questão.",
+  "depende_de": "",
+  "gerado_em": "2026-12-22T15:46:42Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

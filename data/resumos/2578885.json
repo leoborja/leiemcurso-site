@@ -1,0 +1,48 @@
+{
+ "id": 2578885,
+ "titulo": "Permite usar o FGTS para pagar dívida de pensão alimentícia por ordem judicial",
+ "tldr": [
+  "Quando quem deve pensão alimentícia não paga, o juiz pode mandar a Caixa liberar dinheiro do FGTS do devedor para quitar a dívida, usando só o valor suficiente para isso.",
+  "Pessoas que recebem pensão alimentícia, trabalhadores devedores de pensão com saldo no FGTS, a Caixa e a Justiça.",
+  "Tramita junto com o PL 2751/2025 na Comissão de Trabalho da Câmara; último andamento em 02/02/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T14:20:17Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2578885",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3034094",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "9ed1caa0e0541cbf",
+ "hash_tramitacao": "5a6a0d51712b9754",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O FGTS é um fundo formado por depósitos mensais do empregador em conta em nome do trabalhador, administrado pela Caixa. A pensão alimentícia é o valor que alguém deve pagar para o sustento de outra pessoa, como um filho.",
+  "na_pratica": [
+   "O juiz pode mandar a Caixa liberar o FGTS do devedor de pensão fixada pela Justiça ou em documento com força de cobrança.",
+   "A liberação exige decisão definitiva sobre a dívida, ordem judicial específica e ausência de outro meio para garantir o sustento de quem recebe.",
+   "O dinheiro vai direto para conta judicial ou para o representante do beneficiário, e o restante do saldo deve ser preservado sempre que possível."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o FGTS em regra não pode ser penhorado, mas o Superior Tribunal de Justiça já admitiu o uso para pagar pensão alimentícia. O texto transforma esse entendimento em lei para evitar disputas judiciais. O autor cita dado atribuído ao CNJ de que cerca de 35% das execuções de alimentos sofrem atrasos ou inadimplência parcial.",
+  "depende_de": "O Poder Executivo deve regulamentar em 90 dias os procedimentos entre a Justiça e a Caixa; a lei vale a partir da publicação.",
+  "gerado_em": "2026-12-22T14:20:17Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

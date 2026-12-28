@@ -1,0 +1,50 @@
+{
+ "id": 2660090,
+ "titulo": "Garante ao usuário de redes sociais o direito de escolher entre feed por algoritmo e feed só de quem ele segue",
+ "tldr": [
+  "Plataformas com recomendação personalizada passam a ter de oferecer três tipos de feed, incluindo um só com contas seguidas em ordem cronológica, e não podem induzir nem punir a escolha.",
+  "Usuários e empresas de redes sociais e aplicativos que recomendam conteúdo, e a Agência Nacional de Proteção de Dados.",
+  "Apresentado em 26/11/2026, aguarda a chancela e a publicação do despacho da Presidência da Câmara."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T01:36:57Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660090",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3205581",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 12.965, de 2014",
+  "Lei nº 13.709, de 2018"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "edc4ea640af17633",
+ "hash_tramitacao": "a145fde6489f34fa",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Redes sociais usam algoritmos, sistemas automáticos que escolhem e ordenam o que cada pessoa vê com base em seus dados e hábitos. O texto inclui essa regra no Marco Civil da Internet, a lei que define direitos e deveres no uso da internet no Brasil.",
+  "na_pratica": [
+   "Plataformas devem oferecer feed personalizado, feed só de contas seguidas e feed dessas contas em ordem cronológica, e perguntar a escolha no primeiro acesso.",
+   "Até o usuário escolher, vale o feed de contas seguidas, sem uso de perfil pessoal para ordenar; a escolha pode ser mudada a qualquer momento e não pode ser alterada pela empresa.",
+   "Empresas ficam proibidas de cobrar a mais, piorar o serviço ou insistir de forma abusiva para quem recusar a recomendação personalizada.",
+   "A Agência Nacional de Proteção de Dados fiscaliza, e o descumprimento gera sanções, divulgadas publicamente."
+  ],
+  "hoje": "O Marco Civil já garante ao usuário privacidade, informações claras sobre uso de seus dados e consentimento expresso para coleta, mas não trata da escolha do tipo de feed.",
+  "segundo_o_autor": "Segundo a justificação, usuários desconhecem os critérios que definem o que veem, e os algoritmos atendem a interesses comerciais como engajamento e publicidade. O autor afirma que o texto não proíbe a recomendação, mas garante que ela dependa de escolha livre e reversível. Ele cita como referência uma proposta australiana e uma regra da União Europeia que exige alternativa sem perfil pessoal.",
+  "depende_de": "A agência tem 180 dias para regulamentar; as empresas têm mais 180 dias depois disso para se adaptar, e a lei entra em vigor 180 dias após publicada.",
+  "gerado_em": "2026-12-15T01:36:56Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

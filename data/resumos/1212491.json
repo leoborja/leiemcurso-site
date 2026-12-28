@@ -1,0 +1,48 @@
+{
+ "id": 1212491,
+ "titulo": "Permite pedir recontagem física e digital dos votos de eleições até 48 horas após o resultado",
+ "tldr": [
+  "A direção nacional de uma legenda política pode pedir recontagem dos votos de qualquer eleição em até 48 horas após o resultado oficial. A recontagem deve ser feita em meio físico e digital.",
+  "Legendas políticas, a Justiça Eleitoral e as eleições federais, estaduais, distritais e municipais.",
+  "A Comissão de Constituição e Justiça aprovou o parecer em 11/12/2024, por 31 votos a 20. O projeto está pronto para votação no Plenário da Câmara."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:16:04Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=1212491",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1321880",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.504, de 1997"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "50e9a233fc7ac4be",
+ "hash_tramitacao": "476915b8431510a7",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Lei das Eleições define que votação e apuração são feitas por urna eletrônica, que grava cada voto em registro digital com assinatura digital. A Justiça Eleitoral organiza e conduz as eleições.",
+  "na_pratica": [
+   "A direção nacional de legenda política pode pedir recontagem dos votos em até 48 horas após a divulgação oficial do resultado final.",
+   "A Justiça Eleitoral deve fazer a recontagem por meio físico e digital, seja qual for a tecnologia usada.",
+   "As urnas eletrônicas devem impedir que erro ou alteração não detectada no programa mude o resultado sem que se perceba."
+  ],
+  "hoje": "Hoje a lei prevê votação e apuração por sistema eletrônico, com registro digital de cada voto assinado digitalmente, sem citar recontagem física.",
+  "segundo_o_autor": "Segundo a justificação, o sistema de urnas usado grava o voto só em meio digital e não permite recontagem física, o que reduz a transparência. O autor defende que a recontagem física eliminaria dúvidas sobre a lisura das eleições e propõe adotar o princípio de que um erro no programa não pode mudar o resultado sem ser detectado. Ele afirma que esse tipo de sistema deixou de ser usado em países como Holanda e Alemanha.",
+  "depende_de": "A Justiça Eleitoral tem 6 anos, contados da publicação, para se adequar às novas regras.",
+  "gerado_em": "2026-12-23T00:16:03Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "id": 2545835,
+ "titulo": "Fixa prazos para análise e instalação de CPIs e cria punições para quem não os cumprir",
+ "tldr": [
+  "A Mesa passa a ter quinze dias úteis para analisar o pedido de CPI; se não o fizer, a comissão é instalada automaticamente. No Senado, líderes e membros da Mesa que descumprirem podem perder o mandato.",
+  "Deputados, senadores, Mesas Diretoras e líderes da Câmara e do Senado.",
+  "Está na Comissão de Constituição e Justiça da Câmara, aguardando parecer do relator. O prazo para emendas terminou em 02/12/2026 sem emendas."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:00:14Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2545835",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2975078",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 1.579, de 1952"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "1a316858d22e03d1",
+ "hash_tramitacao": "989fa2380228ff6c",
+ "tentativa": 4,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A CPI, ou comissão parlamentar de inquérito, é um grupo de parlamentares com poderes de investigação de juiz para apurar um fato específico por prazo certo. Sua criação depende do pedido de um terço dos deputados ou senadores.",
+  "na_pratica": [
+   "A Mesa Diretora deve analisar o pedido de CPI em quinze dias úteis, por ordem de chegada; se não o fizer, a CPI é instalada sem despacho do presidente.",
+   "Líderes devem indicar os membros em cinco dias; se não indicarem, entra o parlamentar da mesma legenda com mais legislaturas; em caso de empate, o mais velho.",
+   "No Senado, membros da Mesa e líderes que descumprirem esses prazos cometem quebra de decoro, com suspensão do mandato por no mínimo sessenta dias ou perda do mandato.",
+   "As regras valem também para pedidos de CPI já protocolados antes da lei."
+  ],
+  "hoje": "A lei das CPIs diz que elas têm poderes de investigação de juiz e dependem do pedido de um terço dos parlamentares, mas não fixa prazo para a Mesa analisar o pedido nem para indicar membros.",
+  "segundo_o_autor": "Segundo a justificação, a instalação de CPIs costuma demorar por falta de despacho do presidente da Casa ou por omissão de líderes em indicar membros. O autor afirma que fixar prazos e punições reduz a margem de decisão política da Mesa. Ele diz que a mudança põe em lei o entendimento do Supremo Tribunal Federal de que instalar CPI é dever quando os requisitos são cumpridos.",
+  "depende_de": "Entra em vigor na publicação; até haver norma interna, o processo por quebra de decoro segue a resolução do Conselho de Ética do Senado.",
+  "gerado_em": "2026-12-22T04:00:14Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

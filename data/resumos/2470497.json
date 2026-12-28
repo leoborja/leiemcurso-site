@@ -1,0 +1,51 @@
+{
+ "id": 2470497,
+ "titulo": "Cria títulos de investimento para financiar pequenas e médias empresas, com isenção de impostos",
+ "tldr": [
+  "Cria dois títulos, CRM e LCM, ligados a créditos de empresas com receita anual de até R$ 500.000.000,00. Pessoas físicas que investem neles ficam isentas de imposto de renda, e as operações têm IOF zero.",
+  "Pequenas e médias empresas, bancos, empresas securitizadoras e investidores pessoas físicas.",
+  "Aprovado com alterações na Comissão de Indústria, Comércio e Serviços em 28/10/2025. Está na Comissão de Finanças e Tributação; pedido para tramitar com prioridade foi apresentado em 16/07/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T06:02:33Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2470497",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2823651",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 14.430, de 2022",
+  "Lei nº 6.404, de 1976",
+  "Lei nº 11.033, de 2004"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "0e091b46c48dfb32",
+ "hash_tramitacao": "fcfb6e9c8d31ffa3",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Securitização é transformar dívidas a receber de empresas em títulos vendidos a investidores. Já existem títulos assim, isentos de imposto, para o setor imobiliário e o agronegócio.",
+  "na_pratica": [
+   "Empresas securitizadoras podem emitir CRM, títulos baseados em créditos a receber de empresas com receita anual de até R$ 500.000.000,00.",
+   "Bancos podem emitir LCM, títulos baseados em empréstimos a essas empresas, desde que estejam com pagamentos em dia.",
+   "Pessoas físicas ficam isentas de imposto de renda sobre o rendimento desses títulos, e as operações têm IOF zero.",
+   "Ofertas de CRM ficam dispensadas de agente fiduciário, que representa os investidores, e podem ser registradas em blockchain."
+  ],
+  "hoje": "Hoje, em ofertas públicas de títulos de securitização, é obrigatório nomear um agente fiduciário, banco ou entidade autorizada pelo Banco Central, para representar os investidores.",
+  "segundo_o_autor": "Segundo a justificação, pequenas e médias empresas têm dificuldade de obter crédito nos bancos. O autor afirma que os novos títulos, isentos de imposto, atraem investidores para financiar essas empresas sem gasto do governo. Ele compara com os títulos do setor imobiliário e do agronegócio e cita que o crédito por eles supera R$ 1.000.000.000.000,00.",
+  "depende_de": "Entra em vigor na data de publicação; o texto cria isenções de impostos e não indica como compensar a perda de arrecadação.",
+  "gerado_em": "2026-12-22T06:02:33Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

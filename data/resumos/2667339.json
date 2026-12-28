@@ -1,0 +1,49 @@
+{
+ "id": 2667339,
+ "titulo": "Define regras para uso de inteligência artificial na fiscalização ambiental e proíbe multa só por máquina",
+ "tldr": [
+  "Órgãos ambientais podem usar inteligência artificial para achar indícios de infração, mas a autuação e a punição exigem análise fundamentada de um agente público, e o autuado pode contestar o resultado.",
+  "Órgãos de fiscalização ambiental e pessoas e empresas investigadas ou autuadas por infrações ambientais.",
+  "Apresentado na Câmara dos Deputados em 17/12/2026; ainda não foi enviado às comissões."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T05:01:37Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667339",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3219227",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.605, de 1998"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "67caf1ff7342794b",
+ "hash_tramitacao": "485fdb6b06ba17ef",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Lei de Crimes Ambientais prevê crimes e infrações administrativas contra o meio ambiente, como desmatamento, que são apurados por órgãos ambientais e podem gerar multas e outras punições.",
+  "na_pratica": [
+   "Órgãos ambientais devem avaliar o sistema, registrar a origem dos dados, ter supervisão humana e corrigir erros e distorções.",
+   "Se a inteligência artificial embasar uma multa, o processo deve trazer o sistema e a versão usados, as provas e a análise do agente.",
+   "O autuado tem acesso aos elementos para entender e contestar o resultado, na defesa ou no recurso.",
+   "A análise pode ser feita por imagens de satélite e documentos, sem exigência geral de vistoria presencial."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a fiscalização cobre áreas extensas e de difícil acesso, e dados desatualizados ou erros de classificação podem prejudicar a apuração. O autor cita apoio de R$ 147,6 milhões do Fundo Amazônia ao projeto SIM-Biomas, que amplia o uso de inteligência artificial. Ele afirma que as regras dão concretude ao direito de defesa e melhoram a qualidade das provas.",
+  "depende_de": "Entra em vigor 180 dias após publicada; vale também para sistemas comprados de terceiros, cujos contratos devem permitir auditoria.",
+  "gerado_em": "2026-12-22T05:01:37Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

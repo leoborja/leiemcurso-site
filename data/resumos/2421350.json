@@ -1,0 +1,43 @@
+{
+ "id": 2421350,
+ "titulo": "Proíbe bloquear dinheiro em mais de uma conta do devedor ao mesmo tempo em cobranças judiciais",
+ "tldr": [
+  "A penhora de dinheiro em banco passa a atingir só uma conta do devedor. O juiz deve mandar desfazer, em 24 horas, bloqueio acima do valor devido.",
+  "Devedores cobrados na Justiça, credores, juízes e bancos.",
+  "Tramita junto com outro projeto (apensado) na CFT, comissão da Câmara, desde 26/03/2024. Depende de votação no Plenário."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:29:32Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2421350",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2395837",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "91c5d4d64141b77a",
+ "hash_tramitacao": "bc5075bbad7db363",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Na execução, fase do processo em que se cobra uma dívida, o juiz pode mandar bloquear dinheiro do devedor em bancos para garantir o pagamento. O pedido segue por um sistema eletrônico do Judiciário ligado às instituições financeiras.",
+  "na_pratica": [
+   "Bloqueios judiciais de dinheiro em depósito ou aplicação passam a poder atingir apenas uma conta do devedor.",
+   "O juiz deve, por conta própria, mandar cancelar em 24 horas qualquer bloqueio além do devido, e o banco tem as mesmas 24 horas para cumprir."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o sistema eletrônico de bloqueio manda a ordem a vários bancos, que agem sem se comunicar, e a soma bloqueada pode passar do valor da dívida. Limitar a penhora a uma conta evitaria esse excesso. O autor afirma que a mudança obrigaria o Banco Central a ajustar os procedimentos eletrônicos.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-22T15:29:32Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

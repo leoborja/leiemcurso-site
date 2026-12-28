@@ -1,0 +1,50 @@
+{
+ "id": 2485839,
+ "titulo": "Dá desconto na conta de luz a famílias do CadÚnico com paciente que usa aparelho elétrico em casa",
+ "tldr": [
+  "Famílias do CadÚnico com alguém que depende de aparelho elétrico para tratamento teriam a tarifa social sem limite de renda, com desconto de 65%, 40% ou 10% conforme a faixa de consumo até 500 kWh.",
+  "Famílias inscritas no CadÚnico com morador que usa aparelhos médicos elétricos, distribuidoras de energia e a Conta de Desenvolvimento Energético.",
+  "Arquivado em 24/03/2026 após ser rejeitado na Comissão de Minas e Energia da Câmara, que aprovou parecer em 04/03/2026. Não houve recurso."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T16:15:05Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2485839",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2862445",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 10.438, de 2002",
+  "Lei nº 12.212, de 2010"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "ce9af127dd4080c3",
+ "hash_tramitacao": "fee8c92e0863de66",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Tarifa Social de Energia Elétrica dá desconto na conta de luz a famílias de baixa renda. O desconto é pago pela Conta de Desenvolvimento Energético (CDE), fundo do setor elétrico.",
+  "na_pratica": [
+   "Famílias do CadÚnico com paciente que usa aparelho elétrico contínuo passam a ter a tarifa social sem exigência de renda.",
+   "O desconto é de 65% até 60 kWh por mês, 40% de 60 a 200 kWh e 10% de 200 a 500 kWh.",
+   "A família deve comprovar o uso contínuo dos aparelhos, com prazo determinado, conforme regulamento.",
+   "A CDE passa a ter de pagar esses descontos."
+  ],
+  "hoje": "A lei já dá a tarifa social a famílias do CadÚnico com paciente nessa situação, mas só se a renda mensal for de até 3 salários mínimos.",
+  "segundo_o_autor": "Segundo a justificação, pacientes que fazem oxigenoterapia, ventilação mecânica, diálise ou usam aparelhos para apneia em casa gastam mais energia. O autor afirma que o desconto reduz esse custo e garante o tratamento em casa. Ele diz que o limite de 500 kWh e a comprovação com prazo preservam a sustentabilidade da tarifa social.",
+  "depende_de": "Entraria em vigor na publicação, mas a comprovação e o custeio dependem de regulamento; os descontos seriam pagos pela CDE.",
+  "gerado_em": "2026-12-22T16:15:05Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

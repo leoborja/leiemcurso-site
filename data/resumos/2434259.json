@@ -1,0 +1,51 @@
+{
+ "id": 2434259,
+ "titulo": "Cria pagamento único de R$ 5.100,00 para famílias desalojadas ou desabrigadas pelas chuvas no RS",
+ "tldr": [
+  "Cada família que teve de deixar a casa em município gaúcho em calamidade ou emergência receberia uma parcela de R$ 5.100,00, mesmo que já recebesse outros benefícios.",
+  "Famílias desalojadas ou desabrigadas em municípios do Rio Grande do Sul com calamidade ou emergência reconhecida pelo governo federal.",
+  "Perdeu a validade em 11/09/2024 sem votação no Congresso. O fim do prazo para regular seus efeitos foi comunicado em 19/11/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T01:40:28Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2434259",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2425768",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 12.608, de 2012",
+  "Lei nº 10.779, de 2003",
+  "Lei nº 14.601, de 2023"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "f54539123126dc1c",
+ "hash_tramitacao": "dafa9f2ff61f68bc",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Pela lei de defesa civil, desabrigado é quem teve de deixar a casa e precisa de abrigo público; desalojado é quem saiu de casa mas não necessariamente precisa de abrigo. O apoio seria pago pela União, com verba do Ministério da Integração.",
+  "na_pratica": [
+   "As prefeituras enviariam a lista de famílias, e o responsável familiar faria autodeclaração com comprovante de endereço.",
+   "O pagamento sairia pela Caixa, de preferência para a mulher, sem descontos para cobrir dívidas ou saldo negativo.",
+   "O valor não contaria como renda para o Cadastro Único, o Bolsa Família, o BPC e o seguro-defeso do pescador.",
+   "Quem desse informação falsa teria de devolver o dinheiro à União, além de responder na Justiça."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a exposição de motivos, o Rio Grande do Sul enfrentou chuvas, inundações e vendavais que deixaram mortos, desabrigados e prejuízos. O pagamento único por família reduziria as perdas de centenas de milhares de pessoas, segundo dados da Defesa Civil citados pelo Poder Executivo.",
+  "depende_de": "Dependeria de previsão no orçamento do Ministério da Integração e do Desenvolvimento Regional.",
+  "gerado_em": "2026-12-23T01:40:28Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

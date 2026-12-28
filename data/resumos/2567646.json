@@ -1,0 +1,49 @@
+{
+ "id": 2567646,
+ "titulo": "Exclui o ICMS e o ICMS-ST da base de cálculo do PIS e da Cofins pagos por empresas",
+ "tldr": [
+  "O ICMS que a empresa paga e o cobrado antecipadamente por substituição tributária deixam de contar para calcular PIS e Cofins. Sem valor na nota, usa-se a alíquota do estado. A regra alcança fatos anteriores.",
+  "Empresas que pagam PIS e Cofins no regime não cumulativo, em especial as que compram mercadorias com ICMS cobrado antecipadamente, e a Receita Federal.",
+  "Aguarda escolha de relator na Comissão de Finanças e Tributação da Câmara desde 10/11/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T14:31:05Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2567646",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3013670",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 10.637, de 2002",
+  "Lei nº 10.833, de 2003"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "2a2959cfdaad3728",
+ "hash_tramitacao": "61f9b2c4e64da334",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "PIS e Cofins são contribuições federais cobradas sobre as receitas das empresas. O ICMS é o imposto estadual sobre mercadorias; na substituição tributária (ICMS-ST), uma empresa da cadeia recolhe antecipadamente o imposto das etapas seguintes.",
+  "na_pratica": [
+   "Empresas deixam de incluir na conta do PIS e da Cofins o ICMS próprio e o ICMS-ST destacados na nota fiscal.",
+   "Quando a nota não mostra o ICMS, a empresa desconta o valor obtido aplicando a alíquota interna da mercadoria sobre a base da nota.",
+   "A regra vale para operações futuras e também para fatos anteriores à lei."
+  ],
+  "hoje": "A lei lista receitas que não entram na conta do PIS e da Cofins, como vendas canceladas e descontos, mas não cita o ICMS próprio nem o ICMS-ST.",
+  "segundo_o_autor": "Segundo a justificação, o STF e o STJ já decidiram que o ICMS e o ICMS-ST não entram na conta do PIS e da Cofins. O autor afirma que muitas notas não mostram o ICMS-ST, o que impede empresas de usar esse direito. Segundo ele, o cálculo pela alíquota interna resolve isso, e a volta ao passado se justifica por não ser benefício fiscal novo, mas adaptação às decisões dos tribunais.",
+  "depende_de": "Entra em vigor na data da publicação e se aplica também a fatos anteriores; o texto não trata do efeito na arrecadação.",
+  "gerado_em": "2026-12-22T14:31:05Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

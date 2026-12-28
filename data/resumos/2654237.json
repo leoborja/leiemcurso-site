@@ -1,0 +1,45 @@
+{
+ "id": 2654237,
+ "titulo": "Cria regras de transparência e revisão de limites para emendas parlamentares da saúde",
+ "tldr": [
+  "O Ministério da Saúde passa a ter de publicar os limites que barram o uso de emendas na saúde e a decidir pedidos de revisão em 20 dias, prorrogáveis uma vez. Emenda bloqueada pode ser redirecionada sem perder o dinheiro.",
+  "Ministério da Saúde, Fundo Nacional de Saúde, parlamentares autores de emendas, municípios, Distrito Federal e distritos de saúde indígena.",
+  "Apresentado em 16/11/2026 e renumerado como projeto de lei complementar em 17/11/2026; aguarda despacho do presidente da Câmara."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T01:36:57Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2654237",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3196737",
+ "inteiro_teor": "cortado",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "4874585f9cf8fe05",
+ "hash_tramitacao": "a28233513846be11",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Emendas parlamentares são partes do orçamento federal cujo destino é indicado por deputados e senadores. Na saúde, o dinheiro sai do Fundo Nacional de Saúde, gerido pelo Ministério da Saúde, para estados e municípios.",
+  "na_pratica": [
+   "O Ministério da Saúde deve manter painel público com os limites por município, o método de cálculo e o saldo disponível.",
+   "Limite não publicado no painel não pode ser usado para recusar proposta ou declarar impedimento.",
+   "Autores de emenda e gestores locais podem pedir revisão do limite; o órgão decide em 20 dias, prorrogáveis uma vez.",
+   "O autor da emenda bloqueada tem direito de mudar o destino, com ao menos duas alternativas indicadas pelo ministério, quando houver."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, limites fixados por portarias do Ministério da Saúde travam emendas mesmo onde há necessidade comprovada. O autor afirma que falta um processo com prazos e motivação individual. Ele cita Roraima e a saúde indígena no território Yanomami, onde, segundo ele, a demora pode significar perda de recursos.",
+  "depende_de": "Entra em vigor na publicação; o Poder Executivo deve regulamentar o painel, o pedido de revisão e o redirecionamento das emendas.",
+  "gerado_em": "2026-12-15T01:36:56Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

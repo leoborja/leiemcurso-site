@@ -1,0 +1,50 @@
+{
+ "id": 2433159,
+ "titulo": "Transfere ao trabalhador a tarefa de recolher o próprio FGTS e a contribuição ao INSS",
+ "tldr": [
+  "O patrão passa a pagar ao empregado os 8% do FGTS, e o próprio trabalhador deposita o valor. A contribuição do empregado ao INSS também deixa de ser descontada e recolhida pela empresa.",
+  "Empregados, empregados domésticos, trabalhadores avulsos, empresas e empregadores domésticos.",
+  "Pronto para votação na Comissão de Finanças e Tributação da Câmara, com parecer do relator pela rejeição. Foi retirado de pauta em 17/12/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T14:21:30Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2433159",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2422791",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.212, de 1991",
+  "Lei nº 8.036, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "d0b50a6dae997638",
+ "hash_tramitacao": "ab5fd78d02b552da",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O FGTS é uma poupança obrigatória do trabalhador, formada por depósitos mensais de 8% do salário, que só pode ser sacada em situações previstas em lei. A contribuição ao INSS financia a previdência.",
+  "na_pratica": [
+   "Empregadores passam a ter de entregar ao empregado os 8% do FGTS até o quinto dia útil do mês.",
+   "O empregado deve depositar o FGTS até o dia 20, ou pedir ao patrão, de forma definitiva, que faça o depósito.",
+   "Empregados, domésticos e avulsos passam a pagar sua contribuição ao INSS por conta própria, até o dia 15 do mês seguinte.",
+   "O texto revoga o § 1º do art. 7º da Lei 7.713/1988, que trata do Imposto de Renda; segundo a justificação, trata do imposto do empregado."
+  ],
+  "hoje": "O patrão deposita o FGTS até o dia 20 de cada mês. A empresa desconta a contribuição do empregado ao INSS do salário e a recolhe até o dia 20 do mês seguinte.",
+  "segundo_o_autor": "Segundo a justificação, a lei obriga todo patrão a recolher valores devidos pelo empregado, sem distinguir empresas grandes e pequenas. O autor afirma que isso expõe o empregador a punições por falhas no manejo de dinheiro alheio. Ele propõe que o trabalhador, como beneficiário, recolha FGTS, INSS e Imposto de Renda. Segundo ele, a mudança não altera bases nem alíquotas.",
+  "depende_de": "Entra em vigor 90 dias após a publicação; o Poder Executivo pode criar regras para um recolhimento unificado.",
+  "gerado_em": "2026-12-22T14:21:30Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

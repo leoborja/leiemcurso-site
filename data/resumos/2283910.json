@@ -1,0 +1,49 @@
+{
+ "id": 2283910,
+ "titulo": "Obriga o SUS a manter plataforma digital única com histórico de saúde",
+ "tldr": [
+  "Cria plataforma nacional com histórico de saúde dos pacientes, atendidos em serviços públicos e privados, com sigilo das informações e opção do paciente de restringir o compartilhamento.",
+  "Pacientes do SUS, estabelecimentos de saúde públicos e privados, e profissionais de saúde.",
+  "O projeto veio do Senado e tramita junto (apensado) com o PL 5875/2013. A urgência aprovada em 02/12/2026 vale também para ele. Uma relatora foi designada no Plenário em 04/12/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T18:43:51Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2283910",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2015491",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.787, de 2018",
+  "Lei nº 8.080, de 1990",
+  "Lei nº 13.709, de 2018"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "235909ec8ab2e4bf",
+ "hash_tramitacao": "a2880fd040fd3df4",
+ "entenda": {
+  "contexto": "A lei sobre prontuários hoje trata da digitalização e da guarda de documentos, mas não cria uma plataforma nacional única de histórico de saúde.",
+  "na_pratica": [
+   "O SUS deve manter plataforma digital única com histórico de saúde dos pacientes, de uso obrigatório por estabelecimentos públicos e privados.",
+   "O paciente pode optar por não compartilhar seu histórico ou restringir o acesso a profissionais específicos, exceto em casos de urgência.",
+   "As informações devem ser guardadas por no mínimo 20 anos, e o acesso é registrado com data, hora e CPF do profissional.",
+   "Municípios, estados e o Distrito Federal que não alimentarem a plataforma podem ter bloqueada a transferência de recursos federais de saúde."
+  ],
+  "hoje": "A lei em vigor sobre prontuários trata da digitalização e da guarda de documentos por 20 anos, mas não exige uma plataforma nacional única de histórico de saúde.",
+  "segundo_o_autor": "",
+  "depende_de": "Entra em vigor 720 dias após a publicação.",
+  "gerado_em": "2026-12-08T00:58:49Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

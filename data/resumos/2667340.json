@@ -1,0 +1,49 @@
+{
+ "id": 2667340,
+ "titulo": "Obriga órgãos federais a manter controle sobre os sistemas de inteligência artificial que usam",
+ "tldr": [
+  "Órgãos federais passam a ter de garantir que conseguem auditar, corrigir, suspender e trocar sistemas de inteligência artificial, recuperar seus dados e limitar o uso desses dados pelo fornecedor.",
+  "Órgãos dos Três Poderes federais, autarquias, fundações e estatais federais que prestam serviço público, e empresas que fornecem inteligência artificial a eles.",
+  "Apresentado na Câmara dos Deputados em 17/12/2026; ainda não foi enviado às comissões."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T05:01:37Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667340",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3219228",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 14.129, de 2021"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "ae52e252c1006545",
+ "hash_tramitacao": "59e4e3fb883198f7",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A lei federal sobre transformação digital da administração pública vale para órgãos federais dos Três Poderes, Tribunal de Contas da União, Ministério Público da União e estatais federais que prestam serviço público.",
+  "na_pratica": [
+   "Órgãos federais devem ter acesso à documentação técnica e poder supervisionar, corrigir e suspender o sistema de inteligência artificial.",
+   "Contratos devem prever regras de troca de fornecedor, recuperação dos dados e limites ao uso dos dados pelo fornecedor, inclusive para treinar modelos.",
+   "Quando indispensável, o contrato deve garantir acesso ao código-fonte ou aos parâmetros do modelo, com justificativa técnica.",
+   "Os órgãos têm 180 dias após a lei valer para aprovar plano de adequação dos sistemas já em uso."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a inteligência artificial passa a integrar atividades do Estado, que precisa manter o controle sobre ela. O autor cita que o Plano Brasileiro de Inteligência Artificial prevê R$ 23 bilhões em investimentos entre 2024 e 2028. Ele afirma que a autonomia depende de contratos, documentação, infraestrutura e profissionais, e por isso o texto prevê capacidade técnica própria ou compartilhada e planos de transição.",
+  "depende_de": "Entra em vigor 180 dias após publicada; contratos em vigor são respeitados, e novas contratações e prorrogações devem seguir as regras.",
+  "gerado_em": "2026-12-22T05:01:37Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

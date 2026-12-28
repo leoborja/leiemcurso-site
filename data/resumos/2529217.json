@@ -1,0 +1,49 @@
+{
+ "id": 2529217,
+ "titulo": "Cria sistema nacional que reúne dados públicos para análise de risco de crédito e seguro rural",
+ "tldr": [
+  "Dados de 13 cadastros públicos, como o de imóveis rurais e o ambiental, passam a ser reunidos numa plataforma única para bancos e seguradoras avaliarem pedidos de crédito e seguro rural.",
+  "Produtores rurais, bancos, cooperativas de crédito, seguradoras, Ministério da Agricultura e Banco Central.",
+  "Aprovado com mudanças na Comissão de Agricultura em 06/05/2026. Tramita com urgência aprovada pelo Plenário em 19/05/2026; aguarda relator na Comissão de Constituição e Justiça."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T07:32:10Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2529217",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2944581",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.709, de 2018"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "c914a280b2d0fdb9",
+ "hash_tramitacao": "c50e384330066fe0",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O crédito rural financia a produção agropecuária, e a Cédula de Produto Rural é um título em que o produtor promete entregar produção ou pagar. Bancos e seguradoras analisam o risco antes de emprestar ou segurar.",
+  "na_pratica": [
+   "O Ministério da Agricultura passa a gerir o sistema, com o Banco Central e outros órgãos federais.",
+   "Só bancos, seguradoras, cooperativas de crédito e entidades autorizadas que operam com crédito e seguro rural podem acessar os dados, e só para análise de risco.",
+   "Fica proibido vender os dados, usá-los para outro fim ou repassá-los a terceiros não autorizados.",
+   "Os dados pessoais seguem a Lei Geral de Proteção de Dados, e os donos dos dados podem pedir acesso, correção ou exclusão."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, as informações sobre produtores estão espalhadas em vários cadastros do governo, o que encarece e atrasa a análise de crédito e seguro. O autor afirma que unir essas bases permite avaliar melhor o risco, reduzir calotes e oferecer condições melhores. Segundo ele, pequenos e médios produtores com dificuldade de comprovar informações teriam o acesso ao crédito facilitado.",
+  "depende_de": "Entra em vigor na publicação; o Poder Executivo tem 180 dias para regulamentar regras de operação, segurança e responsabilidades.",
+  "gerado_em": "2026-12-22T07:32:10Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

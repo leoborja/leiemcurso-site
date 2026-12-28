@@ -1,0 +1,44 @@
+{
+ "id": 2632245,
+ "titulo": "Cria regras para programas de pontos e milhas e para a venda de pontos a terceiros",
+ "tldr": [
+  "Programas de pontos que não oferecerem troca oficial por dinheiro não poderão impedir o cliente de vender seus pontos. Só poderão restringir a venda os que oferecerem essa troca por meio de uma empresa independente.",
+  "Clientes de programas de fidelidade, empresas que administram esses programas, companhias aéreas e empresas que compram e vendem milhas.",
+  "Aprovado pelo Plenário da Câmara em 13/08/2026, depois de aprovada a urgência. Foi enviado ao Senado em 31/08/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:03:36Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2632245",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3146386",
+ "inteiro_teor": "cortado",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "ec5c57ec6b24b126",
+ "hash_tramitacao": "f36e7c7642f68eb3",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Programas de fidelidade são sistemas em que o cliente junta pontos ou milhas ao comprar e depois troca por produtos, passagens ou descontos. Eles são criados e administrados pelas próprias empresas.",
+  "na_pratica": [
+   "Programas com troca oficial por dinheiro, feita por empresa sem ligação com eles, podem proibir a venda de pontos, limitar beneficiários e bloquear contas quando houver indício de fraude.",
+   "Programas sem essa troca oficial ficam sujeitos a outras regras, que estão em trecho omitido nas fontes.",
+   "O operador da troca por dinheiro é considerado inexistente se tiver qualquer ligação com companhias aéreas ou com o programa."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, as empresas vendem pontos ao cliente, mas limitam beneficiários, proíbem a revenda e bloqueiam contas. O autor afirma que vincular o poder de restringir à oferta de troca por dinheiro resolve esse impasse. Ele também critica a exigência de biometria facial para emitir passagens e cita 299,7 milhões de cadastros em programas no quarto trimestre de 2025.",
+  "depende_de": "Entra em vigor 12 meses depois de publicada.",
+  "gerado_em": "2026-12-23T00:03:36Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

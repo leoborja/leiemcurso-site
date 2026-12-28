@@ -1,0 +1,51 @@
+{
+ "id": 2574299,
+ "titulo": "Cria programa que paga vaga em creche privada para criança de baixa renda sem vaga pública",
+ "tldr": [
+  "Crianças de baixa renda até 3 anos e 11 meses sem vaga na creche pública ganham vaga gratuita ou com desconto em creche privada, que em troca deixa de pagar alguns tributos federais.",
+  "Famílias com renda por pessoa de até 3 salários-mínimos, creches privadas que aderirem, Ministério da Educação e Receita Federal.",
+  "Aguarda parecer na Comissão de Educação da Câmara. Em 07/12/2026 recebeu o PL 5571/2026 anexado; também tramita com o PL 5413/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T03:51:10Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2574299",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3026463",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 10.637, de 2002",
+  "Lei nº 12.351, de 2010",
+  "Lei nº 10.833, de 2003"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "7c62308f86e04a16",
+ "hash_tramitacao": "38b87dbe7ebb5fd3",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Procreche seria coordenado pelo Ministério da Educação com o FNDE, fundo federal da educação. Segundo o autor, segue o modelo do Prouni, que troca bolsas em faculdades privadas por isenção de impostos.",
+  "na_pratica": [
+   "Famílias com renda por pessoa de até 1,5 salário-mínimo têm vaga integral; de 1,5 a 3 salários-mínimos, desconto de até 50%, se não houver vaga pública.",
+   "Creches que aderirem não podem cobrar taxas ou material dos bolsistas e deixam de pagar IRPJ, CSLL, PIS e Cofins sobre a receita de educação infantil.",
+   "Para ter a isenção, a creche dá 1 bolsa integral a cada 10 pagantes ou bolsas que somem ao menos 8,5% da receita anual.",
+   "Têm prioridade crianças acolhidas, com deficiência e filhas de mães-solo."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, faltam vagas em creches públicas e a meta de 50% do Plano Nacional de Educação não foi atingida. O texto usa a estrutura do Prouni, com bolsas em creches privadas em troca de isenção de tributos. O autor cita que em 2023 apenas 38,7% das crianças de 0 a 3 anos frequentavam creche. Ele afirma que mais vagas ajudam mães a trabalhar.",
+  "depende_de": "Regulamentação em 180 dias e efeitos no ano seguinte à publicação; segundo o autor, a perda de tributos é compensada com dinheiro que sobrou do Fundo Social.",
+  "gerado_em": "2026-12-22T03:51:09Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

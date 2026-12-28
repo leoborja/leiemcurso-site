@@ -1,0 +1,47 @@
+{
+ "id": 2391935,
+ "titulo": "Permite quitar tributos federais em atraso sem multas e com desconto total dos juros de mora",
+ "tldr": [
+  "Quem confessar tributos federais ainda não cobrados pode pagá-los sem multas de mora e de ofício e sem juros de mora, com 50% à vista e o resto em até 48 parcelas.",
+  "Pessoas e empresas com tributos administrados pela Receita Federal; débitos do Simples Nacional ficam de fora.",
+  "Virou a Lei 14.740, sancionada em 29/11/2023. A Câmara aprovou o texto em 08/11/2023 por 369 votos a 5."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T00:16:27Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2391935",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2337334",
+ "inteiro_teor": "completo",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/L14740.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "b88ffc005e3d5968",
+ "hash_tramitacao": "ae57f7eb52b9f6ff",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Receita Federal administra os tributos federais, como impostos e contribuições. A autorregularização permite ao contribuinte admitir e pagar uma dívida antes de a Receita cobrá-la formalmente.",
+  "na_pratica": [
+   "O contribuinte tem até 90 dias após a regulamentação para aderir, confessando os tributos e corrigindo suas declarações.",
+   "Quem aderir paga ao menos 50% à vista e o restante em até 48 parcelas mensais corrigidas pela Selic, sem multas e sem juros de mora.",
+   "Empresas podem usar créditos de prejuízo fiscal, limitados a 50% da dívida, e precatórios, que são dívidas judiciais do governo, para pagar a parte à vista.",
+   "Os débitos incluídos no programa não impedem a emissão de certidão de regularidade fiscal enquanto ele estiver em vigor."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, um programa parecido criado por medida provisória em 2023, com adesão até 30 de abril, teve pouca procura. O autor propõe ampliar o alcance e os incentivos, com parcelamento e uso de precatórios e créditos de prejuízo fiscal. Ele espera reduzir as dívidas em cobrança e aumentar a arrecadação. O projeto original previa até 60 parcelas e adesão até 31 de dezembro de 2023.",
+  "depende_de": "O prazo de adesão só começa a contar com a regulamentação; a forma de calcular os créditos de prejuízo fiscal também depende de regulamento.",
+  "gerado_em": "2026-12-15T00:16:27Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

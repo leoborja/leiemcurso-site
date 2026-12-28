@@ -1,0 +1,45 @@
+{
+ "id": 2621569,
+ "titulo": "Cria sistema de alerta no celular quando agressor com tornozeleira se aproxima da vítima",
+ "tldr": [
+  "Vítimas com medida protetiva poderão receber alerta no celular quando o agressor monitorado se aproximar, com possibilidade de acionar a polícia na hora e registro da violação como prova.",
+  "Vítimas de violência doméstica com medida protetiva, agressores com tornozeleira, juízes, forças de segurança e estados e municípios conveniados.",
+  "Aguarda parecer na Comissão de Segurança Pública e Combate ao Crime Organizado da Câmara; o prazo de emendas terminou em 11/11/2026 sem emendas."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:43:49Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2621569",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3123428",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "7fae041097e92967",
+ "hash_tramitacao": "94f0dd381c5be8fe",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Medidas protetivas são ordens judiciais da Lei Maria da Penha, como manter distância da vítima. Alguns agressores são monitorados por tornozeleira eletrônica.",
+  "na_pratica": [
+   "A vítima recebe alerta automático no celular quando o agressor monitorado se aproxima indevidamente.",
+   "O sistema deve permitir acionar as forças de segurança na hora, com envio da localização, e integrar dados com o 190.",
+   "O juiz pode determinar o uso do sistema, e o Poder Público pode fornecer celular à vítima de baixa renda.",
+   "O alerta registrado no sistema passa a ser indício relevante para caracterizar flagrante de descumprimento da medida."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, há um intervalo entre o descumprimento da medida protetiva e a ação do Estado, e a vítima não sabe do risco imediato. O sistema avisaria a vítima e a polícia ao mesmo tempo, segundo o autor. Ele afirma que a medida tem baixo custo por usar a estrutura de monitoramento eletrônico que já existe.",
+  "depende_de": "O Poder Executivo pode criar e regulamentar o sistema, com convênios com estados e municípios; as despesas saem de verba própria do orçamento.",
+  "gerado_em": "2026-12-23T00:43:49Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

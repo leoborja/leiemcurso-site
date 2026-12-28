@@ -1,0 +1,45 @@
+{
+ "id": 2600296,
+ "titulo": "Limita saques em dinheiro vivo a R$ 100.000,00 por mês e obriga bancos a avisar o COAF",
+ "tldr": [
+  "Saques em espécie acima de R$ 100.000,00 em 30 dias exigem autorização do banco após análise. Para empresas com contratos públicos ou verba federal, o limite cai para R$ 50.000,00.",
+  "Pessoas e empresas que sacam dinheiro vivo, em especial as que recebem recursos públicos federais, e bancos.",
+  "Chegou à Comissão de Finanças e Tributação da Câmara em 03/03/2026 e aguarda a escolha de relator."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T06:48:27Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2600296",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3077522",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "5f1569c0d8d5fe00",
+ "hash_tramitacao": "b15612706517b607",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O COAF, Conselho de Controle de Atividades Financeiras, é o órgão federal que recebe avisos de operações suspeitas de lavagem de dinheiro. O Banco Central regula e fiscaliza os bancos.",
+  "na_pratica": [
+   "Bancos devem identificar quem se beneficia do dinheiro, checar se o saque combina com a renda do cliente e se ele tem ligação com contratos públicos.",
+   "Bancos devem avisar o COAF sobre saques acima do limite, divididos para fugir dele ou feitos por quem tem contrato público, sem informar o cliente.",
+   "Empresas ligadas a verba federal só sacam acima de R$ 50.000,00 se provarem a finalidade do dinheiro.",
+   "Bancos que descumprirem ficam sujeitos às punições administrativas já previstas em lei."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, saques grandes em dinheiro vivo dificultam rastrear recursos públicos e facilitam desvios e lavagem de dinheiro. O autor afirma que limites, análise dos bancos e aviso automático ao COAF fecham essas brechas sem proibir o uso de dinheiro vivo. Ele cita operações da Polícia Federal que acharam saques milionários agendados por sócios de empresas pagas com emendas parlamentares.",
+  "depende_de": "Entra em vigor 180 dias após a publicação; o Banco Central deve regulamentar em 90 dias e pode ajustar os limites.",
+  "gerado_em": "2026-12-22T06:48:27Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

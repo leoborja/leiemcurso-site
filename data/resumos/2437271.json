@@ -1,0 +1,50 @@
+{
+ "id": 2437271,
+ "titulo": "Cria programa nacional para remover veículos abandonados nas ruas e destiná-los à reciclagem",
+ "tldr": [
+  "Define prazos para considerar um veículo abandonado e autoriza órgãos de trânsito a removê-lo e cobrar o custo do dono. Carros não retirados do depósito poderão ir para a reciclagem em vez de leilão.",
+  "Donos de veículos, órgãos de trânsito, cooperativas de catadores, além de fabricantes, importadores e vendedores de veículos.",
+  "Aprovado com mudanças na Comissão de Desenvolvimento Urbano em 22/10/2025. Aguarda parecer na Comissão de Viação e Transportes; o prazo de emendas terminou em 05/03/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T06:48:27Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2437271",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2431174",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.503, de 1997",
+  "Lei nº 12.305, de 2010"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "d942af831f954d0f",
+ "hash_tramitacao": "7bc5f29e5f6ec9bf",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Código de Trânsito permite que órgãos de trânsito removam veículos abandonados ou acidentados para depósitos. Se o dono não buscar o carro em sessenta dias, ele é avaliado e vai a leilão.",
+  "na_pratica": [
+   "Um veículo fica caracterizado como abandonado após 30 dias parado no mesmo local, ou 48 horas se tiver sinais claros de acidente ou abandono.",
+   "O poder público pode entregar os veículos recolhidos a cooperativas de catadores e recicladores, sendo proibido queimar as peças para gerar energia.",
+   "Multas aplicadas a donos de veículos abandonados podem ir para fundos de gestão de resíduos ou de ações climáticas.",
+   "Fabricantes, importadores e vendedores de veículos e peças passam a ter de recolher e dar destino a esses produtos depois do uso."
+  ],
+  "hoje": "Hoje o veículo não reclamado em sessenta dias vai a leilão. A obrigação de recolher produtos após o uso vale para itens como pneus, pilhas, óleos, lâmpadas e eletrônicos, mas não para veículos.",
+  "segundo_o_autor": "Segundo a justificação, veículos abandonados trazem riscos à segurança, vazam fluidos tóxicos, viram focos do mosquito da dengue e ocupam vagas. A autora cita que cerca de 40% da frota estaria fora de circulação. Segundo ela, a política de resíduos sólidos dá base para responsabilizar fabricantes, e as peças têm valor para cooperativas de reciclagem.",
+  "depende_de": "O Poder Executivo deve regulamentar a lei em 90 dias; ela entra em vigor na publicação.",
+  "gerado_em": "2026-12-22T06:48:27Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

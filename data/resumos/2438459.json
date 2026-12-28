@@ -1,0 +1,46 @@
+{
+ "id": 2438459,
+ "titulo": "Cria o comitê gestor do IBS e define regras gerais do imposto sobre herança e doação",
+ "tldr": [
+  "Estados, Distrito Federal e municípios passam a administrar juntos, por um comitê gestor, o IBS, imposto sobre consumo da reforma tributária. A lei também regula os recursos de contribuintes, a divisão do dinheiro arrecadado e o ITCMD.",
+  "Estados, Distrito Federal, municípios, seus fiscos e procuradorias, empresas que pagam o IBS e quem recebe herança ou doação.",
+  "Virou a Lei Complementar 227, sancionada com vetos parciais em 13/01/2026 e publicada no Diário Oficial em 14/01/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-14T23:03:33Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2438459",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2433204",
+ "inteiro_teor": "cortado",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/leis/lcp/Lcp227.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "c2925d6f281c3392",
+ "hash_tramitacao": "1153a55b2c1cb25a",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O IBS é o Imposto sobre Bens e Serviços criado pela reforma tributária, administrado em conjunto por estados, Distrito Federal e municípios. O ITCMD é o imposto cobrado sobre heranças e doações.",
+  "na_pratica": [
+   "O Comitê Gestor do IBS, com sede no Distrito Federal e sem subordinação a outro órgão, edita regulamento único do imposto, arrecada e reparte o dinheiro entre estados, DF e municípios.",
+   "O comitê julga os recursos de contribuintes contra cobranças do IBS, em processo administrativo feito por sistema eletrônico.",
+   "Os fiscos de estados, DF e municípios fiscalizam e cobram o IBS, com atuação coordenada pelo comitê.",
+   "Empresas com saldo de crédito de ICMS homologado podem transferi-lo a empresas do mesmo grupo ou a terceiros, para compensação."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "",
+  "depende_de": "Vale desde a publicação, mas alguns trechos só produzem efeito a partir de 1º de janeiro de 2027 ou da eleição do presidente do comitê.",
+  "gerado_em": "2026-12-14T23:03:33Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

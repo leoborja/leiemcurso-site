@@ -1,0 +1,49 @@
+{
+ "id": 2603495,
+ "titulo": "Obriga o SUS a manter plataforma digital com histórico de saúde de pacientes da rede pública e privada",
+ "tldr": [
+  "O Ministério da Saúde passa a manter um sistema que reúne o histórico de saúde de quem é atendido em hospitais e clínicas públicos e privados, sem uso pelos planos de saúde para negar cobertura.",
+  "Pacientes, estabelecimentos de saúde públicos e privados, planos de saúde, a Agência Nacional de Saúde Suplementar e o Ministério da Saúde.",
+  "Tramita junto com o PL 3719/2025 e foi recebido por comissão da Câmara em 25/03/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T05:47:14Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2603495",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3085286",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.080, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "26b780bf0d6a7e36",
+ "hash_tramitacao": "78a5c39236c72cdc",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Lei Orgânica da Saúde lista as tarefas da direção nacional do SUS, exercida pelo Ministério da Saúde; o texto acrescenta uma tarefa a essa lista.",
+  "na_pratica": [
+   "O Ministério da Saúde deve manter a plataforma ligando os sistemas de todos os pontos de atendimento, públicos e privados.",
+   "A Agência Nacional de Saúde Suplementar participa da definição das regras para os dados da rede privada.",
+   "Profissionais, serviços de saúde e autoridade sanitária podem usar os dados sem consentimento do paciente quando for indispensável para cuidar dele.",
+   "Planos de saúde ficam proibidos de usar a plataforma para apontar doença preexistente, impor carência ou cobrar a mais."
+  ],
+  "hoje": "A lei dá ao comando nacional do SUS tarefas como coordenar a vigilância sanitária e regular a relação com serviços privados, mas não inclui manter um histórico digital de pacientes.",
+  "segundo_o_autor": "Segundo a justificação, exames, diagnósticos e receitas ficam espalhados em vários sistemas, o que leva a exames repetidos e atraso no tratamento. O autor afirma que a plataforma única permite continuidade do cuidado entre rede pública e privada. Ele diz que a proibição de uso pelos planos evita que os dados sirvam para restringir direitos.",
+  "depende_de": "Entra em vigor na publicação; o texto não indica a fonte dos recursos para a plataforma.",
+  "gerado_em": "2026-12-22T05:47:14Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

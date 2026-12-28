@@ -1,0 +1,49 @@
+{
+ "id": 2299600,
+ "titulo": "Garante a qualquer pessoa a consulta pela internet de dados básicos de processos judiciais",
+ "tldr": [
+  "Sistemas eletrônicos dos tribunais passam a mostrar a qualquer pessoa, sem cadastro, dados básicos dos processos, com pesquisa por nome, CPF ou advogado. Há limites para vítimas e para processos criminais encerrados.",
+  "Tribunais e conselhos do Judiciário, partes de processos, advogados e qualquer pessoa que consulte processos.",
+  "Relatoria na Comissão de Constituição e Justiça e de Cidadania deu parecer pela aprovação com texto alternativo. Está pronta para votação na comissão desde 31/08/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:46:42Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2299600",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2076907",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 11.419, de 2006"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "1241e64f467070fb",
+ "hash_tramitacao": "0b9d79748c4226ab",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Lei 11.419, de 2006, regula o processo judicial eletrônico: o envio de petições e a tramitação de ações pela internet, com assinatura eletrônica e cadastro prévio no Judiciário.",
+  "na_pratica": [
+   "Qualquer pessoa pode consultar número, assunto, partes, advogados, andamento e decisões de processos sem cadastro nem justificativa, exceto os que correm em sigilo.",
+   "A pesquisa pode ser feita por número do processo, nome ou CPF/CNPJ das partes e nome ou registro na OAB do advogado.",
+   "Nomes de vítimas ficam fora dos dados de processos criminais; após absolvição ou fim da pena, a pesquisa só vale pelo número do processo.",
+   "Cópias digitais de documentos passam a ter marca d'água que identifica quem as baixou."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a Constituição garante que os julgamentos são públicos, mas desde a Lei Geral de Proteção de Dados o tema vem sendo tratado só por atos do Conselho Nacional de Justiça e dos tribunais. O autor afirma que falta uma lei específica para proteger direitos dos cidadãos e prerrogativas dos advogados. Segundo ele, o texto concilia proteção de dados pessoais e publicidade dos processos.",
+  "depende_de": "Entra em vigor na publicação; tribunais e conselhos têm 180 dias para se adaptar.",
+  "gerado_em": "2026-12-22T15:46:42Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

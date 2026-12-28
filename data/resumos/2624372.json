@@ -1,0 +1,45 @@
+{
+ "id": 2624372,
+ "titulo": "Define prazos para operadoras cortarem linhas por falta de pagamento e reutilizarem números",
+ "tldr": [
+  "Operadoras só podem cortar a linha em etapas, com aviso, e só podem repassar o número a outra pessoa após 1 ano, no pós-pago e no fixo, ou 90 dias, no pré-pago.",
+  "Clientes de telefonia celular e fixa e as operadoras.",
+  "Tramita junto com o PL 3182/2025 na Comissão de Comunicação da Câmara, onde foi apensado em 03/07/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T06:21:21Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2624372",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3128727",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "57222532a8623f26",
+ "hash_tramitacao": "574f1f48c1e9fd51",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Quando uma linha é cancelada, a operadora pode depois entregar o mesmo número a outro cliente, o que se chama reciclagem de linha. A Anatel é a agência federal que regula as telecomunicações.",
+  "na_pratica": [
+   "Operadoras podem reduzir o serviço 15 dias após notificar a dívida, cortar totalmente 30 dias depois e cancelar o contrato após mais 30 dias.",
+   "Operadoras só podem negativar o cliente depois de cancelar o contrato e enviar comprovante em até 7 dias.",
+   "Se o cliente pagar antes do cancelamento, a operadora deve religar a linha em 24 horas.",
+   "A Anatel regulamenta, fiscaliza e pune a operadora que descumprir."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, operadoras repassam números inativos quase de imediato, e o novo dono recebe ligações e cobranças do antigo. O autor relata casos de golpistas que assumem o WhatsApp do dono anterior com linhas recém-canceladas. Prazos mínimos, segundo ele, reduziriam esses transtornos.",
+  "depende_de": "Entra em vigor na publicação; a Anatel deve regulamentar por resolução.",
+  "gerado_em": "2026-12-22T06:21:21Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

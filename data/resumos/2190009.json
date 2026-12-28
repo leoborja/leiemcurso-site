@@ -1,0 +1,50 @@
+{
+ "id": 2190009,
+ "titulo": "Muda as regras do Simples Nacional e cria um sistema nacional de crédito para micro e pequenas empresas",
+ "tldr": [
+  "Aumenta os limites de faturamento das microempresas para R$ 480.000,00 e das pequenas empresas para R$ 5.400.000,00, cria um sistema nacional de fomento e altera regras de crédito, alvarás e compras públicas.",
+  "Microempresas, empresas de pequeno porte, cooperativas, bancos e agências de fomento, a Receita Federal, estados e municípios.",
+  "Aguarda parecer na Comissão de Finanças e Tributação, que designou novo relator em 03/12/2025. Tem projetos apensados."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T01:10:08Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2190009",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1702325",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei Complementar nº 123, de 2006",
+  "Lei nº 13.483, de 2017"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "ee199d4c0fd5d71f",
+ "hash_tramitacao": "1650ef01ab6b2b22",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Simples Nacional é um regime que junta vários impostos federais, estaduais e municipais em uma só cobrança, com regras mais simples para microempresas e empresas de pequeno porte. A administração é feita em conjunto por União, estados e municípios.",
+  "na_pratica": [
+   "Microempresas passam a ser as que faturam até R$ 480.000,00 por ano, e pequenas empresas as que faturam até R$ 5.400.000,00.",
+   "Municípios devem emitir o alvará de funcionamento logo após o registro, exceto para atividades de alto risco.",
+   "O tratamento diferenciado das pequenas empresas, inclusive o tributário, deixa de ser tratado como perda de arrecadação pela Lei de Responsabilidade Fiscal.",
+   "Cooperativas passam a poder ter parte desse tratamento, e é criado um sistema nacional de fomento ao crédito para pequenos negócios."
+  ],
+  "hoje": "Hoje a lei considera microempresa a que fatura até R$ 360.000,00 por ano.",
+  "segundo_o_autor": "Segundo a justificação, o projeto saiu de uma comissão especial que discutia mudanças na lei das micro e pequenas empresas. Como o texto ficou grande, foi dividido, e este traz pontos como o fim do subteto do Simples e a entrada do transporte de turismo no regime. O autor afirma que o tratamento diferenciado não é renúncia fiscal, porque decorre da própria Constituição.",
+  "depende_de": "Entra em vigor na publicação, mas parte dos efeitos depende de uma medida do Poder Executivo prevista no próprio texto, que aparece cortado.",
+  "gerado_em": "2026-12-23T01:10:08Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

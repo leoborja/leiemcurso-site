@@ -1,0 +1,47 @@
+{
+ "id": 2441612,
+ "titulo": "Obriga as placas de veículos a mostrar o município, o estado e a bandeira estadual",
+ "tldr": [
+  "Além da bandeira nacional, as placas passam a ter de mostrar o município e o estado onde o veículo foi registrado, com a bandeira do estado.",
+  "Donos de veículos e os órgãos de trânsito que fazem o emplacamento.",
+  "Aguarda despacho do presidente da Câmara. Outro projeto foi apensado a ele, e em 14/04/2026 foi apresentado pedido para juntá-lo a outra proposta sobre o Código de Trânsito."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T01:34:40Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2441612",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2439429",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.503, de 1997"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "ee8803e559ebce3e",
+ "hash_tramitacao": "20eea9c8bb1d1541",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Código de Trânsito Brasileiro exige placas na frente e atrás dos veículos. O modelo das placas é definido pelo Contran, o Conselho Nacional de Trânsito.",
+  "na_pratica": [
+   "As placas de veículos passam a ter de mostrar o município e o estado de registro do veículo.",
+   "As placas também devem trazer a bandeira do estado e a bandeira nacional."
+  ],
+  "hoje": "A lei exige placas na frente e atrás do veículo, no modelo definido pelo Contran, sem dizer que elas devem mostrar a cidade ou o estado.",
+  "segundo_o_autor": "Segundo a justificação, desde 2018 as placas no padrão Mercosul mostram só a bandeira do país, e a cidade e o estado só aparecem em consulta por aplicativo. O autor afirma que colocar esses dados na placa ajuda a polícia a identificar logo de onde vem o veículo, inclusive veículos roubados. Ele dá o exemplo de moradores do interior, que antes avisavam a polícia quando viam um carro suspeito com placa de outra cidade.",
+  "depende_de": "Entra em vigor 365 dias depois da publicação.",
+  "gerado_em": "2026-12-23T01:34:40Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

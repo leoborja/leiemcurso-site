@@ -1,0 +1,48 @@
+{
+ "id": 2566343,
+ "titulo": "Cria prontuário eletrônico único nacional no SUS, identificado pelo CPF",
+ "tldr": [
+  "Os registros de saúde de cada paciente, com informações, sinais e imagens dos atendimentos, passam a ficar num prontuário eletrônico nacional único do SUS, ligado ao CPF.",
+  "Usuários do SUS, unidades e profissionais de saúde e os órgãos que administram o SUS.",
+  "Tramita junto com o PL 4365/2025 na Comissão de Ciência, Tecnologia e Inovação da Câmara. Em 10/06/2026 recebeu outro projeto apensado."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T07:02:46Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2566343",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3010883",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.080, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "5afb5b62436f998c",
+ "hash_tramitacao": "90abcacfa5a6a8cc",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O prontuário é o registro de saúde do paciente, com exames, diagnósticos e tratamentos. A lei do SUS já prevê um sistema público de dados de saúde.",
+  "na_pratica": [
+   "O SUS passa a ter de implantar um prontuário eletrônico individual único para todo o país.",
+   "Cada prontuário é identificado pelo número do CPF do paciente.",
+   "O prontuário reúne informações, sinais e imagens dos atendimentos de saúde."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, os registros de saúde estão espalhados em sistemas municipais, estaduais e federais que não se comunicam. O autor afirma que isso faz pacientes repetirem exames e contarem seu passado médico várias vezes. Segundo ele, o prazo de 36 meses respeita as diferenças técnicas entre estados e municípios.",
+  "depende_de": "A implantação deve ocorrer em até 36 meses após a publicação; o texto não indica a fonte dos recursos.",
+  "gerado_em": "2026-12-22T07:02:46Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

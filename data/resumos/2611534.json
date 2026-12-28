@@ -1,0 +1,50 @@
+{
+ "id": 2611534,
+ "titulo": "Exige auditoria antes de hospitais usarem créditos do programa Agora Tem Especialistas para quitar tributos",
+ "tldr": [
+  "Hospitais só poderão abater tributos federais com créditos do programa depois de auditoria dos atendimentos declarados, feita em até 60 dias. Valores com divergência terão de ser pagos em 30 dias.",
+  "Hospitais e clínicas privadas que aderem ao programa, o Ministério da Saúde, o Tribunal de Contas da União e a Receita Federal.",
+  "Aguarda designação de relator na Comissão de Saúde da Câmara, onde chegou em 29/04/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:30:57Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2611534",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3103515",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 15.233, de 2025",
+  "Lei nº 5.172, de 1966"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "b26d59babccbbbc2",
+ "hash_tramitacao": "e1bfc47792c8aa4c",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O programa Agora Tem Especialistas permite que hospitais privados atendam pacientes do SUS e recebam em troca créditos para abater tributos federais, com limite anual de R$ 2.000.000.000,00.",
+  "na_pratica": [
+   "Hospitais passam a depender de auditoria independente sobre os atendimentos antes de usar os créditos para quitar tributos.",
+   "A auditoria deve terminar em 60 dias; sem resposta nesse prazo, o abatimento é considerado válido.",
+   "Se a auditoria achar diferença, o hospital tem 30 dias para pagar ou contestar no departamento de auditoria do SUS; sem pagamento nem contestação, a dívida vai para a dívida ativa da União.",
+   "Os relatórios de auditoria devem ser publicados no Portal da Transparência, por estabelecimento e por estado."
+  ],
+  "hoje": "Os créditos apurados a cada mês podem ser usados para abater tributos federais, primeiro dívidas negociadas e depois outros tributos, sem exigência de auditoria prévia dos atendimentos.",
+  "segundo_o_autor": "Segundo a justificação, o programa envolve renúncia fiscal de até R$ 2 bilhões por ano e precisa de controle forte. O autor afirma que, sem verificação independente, pode haver créditos sem atendimento real correspondente. Segundo ele, a auditoria prévia e a publicação dos relatórios garantem que cada crédito corresponda a atendimento prestado no SUS.",
+  "depende_de": "O Ministério da Saúde e o Tribunal de Contas da União devem regulamentar o credenciamento dos auditores; até lá, a auditoria não é exigida.",
+  "gerado_em": "2026-12-22T04:30:57Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "id": 2318936,
+ "titulo": "Muda regra de preferência em cruzamentos sem sinalização no trânsito",
+ "tldr": [
+  "Em cruzamentos sem sinalização entre vias com o mesmo número de faixas, os condutores passam a ter de parar totalmente antes do cruzamento, tendo preferência quem chegar primeiro à via.",
+  "Condutores de veículos em geral.",
+  "A Comissão de Viação e Transportes aprovou em 02/12/2026 parecer pela rejeição do projeto. Aguarda encaminhamento; o último andamento é de 07/12/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T18:43:51Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2318936",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2153535",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "49e9eefabb0114af",
+ "hash_tramitacao": "f05d99c90661fc59",
+ "entenda": {
+  "contexto": "O Código de Trânsito Brasileiro define regras de preferência para cruzamentos sem sinalização, hoje baseadas em qual via tem mais faixas ou em qual veículo está à direita.",
+  "na_pratica": [
+   "Em cruzamentos sem sinalização entre vias com número diferente de faixas, tem preferência quem trafega pela via com mais faixas.",
+   "Em cruzamentos sem sinalização entre vias com o mesmo número de faixas, os condutores passam a ter de parar totalmente fora da área do cruzamento.",
+   "Nesses casos de mesmo número de faixas, a preferência passa a ser de quem chegar primeiro à região do cruzamento, e não mais de quem está à direita."
+  ],
+  "hoje": "A lei em vigor dá preferência, em cruzamentos sem sinalização, ao veículo que vem pela direita; o projeto substitui essa regra geral por critérios de número de faixas e ordem de chegada.",
+  "segundo_o_autor": "Segundo a justificação, a regra atual de preferência pela direita gera confusão prática e contraria decisões da jurisprudência majoritária do Superior Tribunal de Justiça, que já aplicaria entendimento diferente. O autor afirma que a nova regra, mais objetiva, reduz avaliações equivocadas dos condutores e cita estimativa própria de redução à metade das colisões em cruzamentos sem sinalização.",
+  "depende_de": "O texto diz que entra em vigor 90 dias após a publicação.",
+  "gerado_em": "2026-12-08T01:56:12Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

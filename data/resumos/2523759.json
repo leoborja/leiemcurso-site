@@ -1,0 +1,45 @@
+{
+ "id": 2523759,
+ "titulo": "Cria regras contra a discriminação racial em sistemas automatizados de decisão, com auditorias e multas",
+ "tldr": [
+  "Quem usa algoritmos ou inteligência artificial em áreas como crédito, contratação, segurança e benefícios sociais passa a ter de fazer auditorias anuais contra viés racial e oferecer revisão humana das decisões.",
+  "Empresas, organizações sem fins lucrativos e órgãos públicos que desenvolvem ou usam sistemas automatizados de decisão em áreas sensíveis.",
+  "Aguarda parecer na Comissão de Ciência, Tecnologia e Inovação da Câmara, que designou nova relatora em 17/12/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T14:21:30Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2523759",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2932317",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "e26fee3f60541b9b",
+ "hash_tramitacao": "23f1f0d7a18f239c",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O texto chama de racismo algorítmico a discriminação racial produzida por sistemas que decidem de forma automática, como reconhecimento facial, análise de crédito ou seleção de currículos.",
+  "na_pratica": [
+   "Organizações que usam esses sistemas em áreas sensíveis devem explicar as decisões em linguagem clara e publicar auditorias independentes anuais.",
+   "Pessoas afetadas ganham direito a pedir, de graça, revisão humana de decisões automáticas que atinjam seus direitos fundamentais.",
+   "Quem descumprir fica sujeito a advertência, suspensão do sistema e multa de R$ 50.000,00 a R$ 10.000.000,00.",
+   "A autoridade de proteção de dados fiscaliza, com apoio do Ministério Público Federal, da Defensoria Pública da União e da sociedade civil."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, algoritmos reproduzem desigualdades raciais em reconhecimento facial, policiamento, crédito e recrutamento. O autor cita estudo segundo o qual o reconhecimento facial erra com pessoas negras até 100 vezes mais do que com brancos. Ele afirma que a Lei Geral de Proteção de Dados prevê revisão de decisões automatizadas, mas não trata do viés racial nos dados. O autor compara a proposta com a lei de inteligência artificial da União Europeia.",
+  "depende_de": "Entra em vigor 180 dias após a publicação; a autoridade de proteção de dados tem 120 dias para regulamentar auditorias e certificação de auditores.",
+  "gerado_em": "2026-12-22T14:21:30Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

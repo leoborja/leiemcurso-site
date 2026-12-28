@@ -1,0 +1,44 @@
+{
+ "id": 2421738,
+ "titulo": "Obriga o sistema prisional a avisar vítimas e policiais quando um condenado for solto",
+ "tldr": [
+  "Vítimas e os agentes que fizeram a prisão passam a ser avisados quando o condenado obtiver liberdade provisória ou saída temporária, ou terminar a pena. Os dados usados só podem servir para esse aviso.",
+  "Vítimas de crimes, policiais e agentes de segurança, condenados e órgãos que administram o sistema penal.",
+  "Aprovado na Comissão de Segurança Pública em 18/06/2024. Na Comissão de Constituição e Justiça, está sem relator desde 02/12/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T14:31:05Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2421738",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2396643",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "38f1bce5b5e5af7b",
+ "hash_tramitacao": "703217c40698f68a",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Lei Geral de Proteção de Dados (LGPD) define como órgãos públicos e empresas podem coletar e usar dados pessoais.",
+  "na_pratica": [
+   "Os órgãos que administram presídios devem avisar a vítima e os agentes que efetuaram a prisão quando o condenado ganhar liberdade provisória ou saída temporária.",
+   "O aviso também é obrigatório quando o condenado terminar de cumprir a pena.",
+   "Os dados pessoais usados no aviso seguem a LGPD e não podem ser usados para outra finalidade."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a lei brasileira não protege as vítimas no período em que seus agressores são soltos. O autor afirma que o aviso permite que elas tomem precauções e reduz o risco de sofrerem novo crime. Ele argumenta que seguir a LGPD limita a exposição de dados sensíveis e que a medida melhora a cooperação entre presídios e polícias.",
+  "depende_de": "Depende de regulamento que defina as medidas de segurança dos dados e os procedimentos de proteção às vítimas.",
+  "gerado_em": "2026-12-22T14:31:05Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

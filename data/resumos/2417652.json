@@ -1,0 +1,49 @@
+{
+ "id": 2417652,
+ "titulo": "Inclui o botão automático de chamada de emergência entre os itens obrigatórios dos veículos",
+ "tldr": [
+  "Carros novos passam a ter de sair de fábrica com aparelho que chama socorro sozinho em caso de acidente, ligado ao Corpo de Bombeiros, com prazos definidos pelo Contran.",
+  "Fabricantes, importadores e montadoras de carros, ônibus, micro-ônibus e caminhões, compradores de veículos novos e os Corpos de Bombeiros.",
+  "Aguarda parecer na Comissão de Viação e Transportes da Câmara, que designou novo relator em 25/11/2026. Há pedido de 14/04/2026 para juntá-lo a outro projeto."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:19:21Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2417652",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2386293",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.503, de 1997"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "4d17257b7cce7deb",
+ "hash_tramitacao": "80cac15917055eff",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O eCall é um dispositivo do veículo que, em caso de acidente, faz uma chamada automática de emergência. O Contran, conselho federal de trânsito, define as especificações dos equipamentos obrigatórios.",
+  "na_pratica": [
+   "Novos projetos de automóveis devem ter o eCall a partir do primeiro ano depois de o Contran definir as regras técnicas; os demais carros zero quilômetro, a partir do quinto ano.",
+   "O acionamento do aparelho deve ir direto para o atendimento dos Corpos de Bombeiros dos estados.",
+   "Micro-ônibus, ônibus e caminhões novos também devem ter o eCall, conforme cronograma do Contran.",
+   "Veículos feitos para exportação ficam fora da exigência."
+  ],
+  "hoje": "Hoje a lista de equipamentos obrigatórios inclui cinto, encosto de cabeça, air bag frontal e luzes diurnas, entre outros, mas não o eCall. O air bag já segue o mesmo esquema de prazos escalonados.",
+  "segundo_o_autor": "Segundo a justificação, o Brasil não cumpriu a meta da ONU de reduzir mortes no trânsito. O autor cita pesquisa do Ipea com 392 mil mortes entre 2010 e 2019. Ele afirma que a chamada automática, já obrigatória na União Europeia desde 2018, acelera o resgate, e que a ligação direta com os bombeiros evita atrasos de centrais das montadoras.",
+  "depende_de": "Entra em vigor noventa dias após a publicação, mas a exigência só começa depois de o Contran definir especificações técnicas e cronograma.",
+  "gerado_em": "2026-12-22T04:19:21Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

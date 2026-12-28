@@ -1,0 +1,50 @@
+{
+ "id": 2636054,
+ "titulo": "Cria programa nacional para acelerar a chegada de novas tecnologias de saúde ao SUS nas regiões",
+ "tldr": [
+  "Cria um programa com comitê gestor e fundo próprio para escolher tecnologias de saúde prioritárias e acelerar sua adoção pelo SUS. Estados e municípios recebem apoio, e os resultados ficam num painel público por região.",
+  "Ministério da Saúde, Anvisa, a comissão que decide o que o SUS oferece, estados, municípios, empresas contratadas e usuários do SUS.",
+  "Aguarda a escolha de relator na Comissão de Saúde da Câmara desde 04/09/2026. Depois passa pelas comissões de Finanças e Tributação e de Constituição e Justiça."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:52:27Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2636054",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3154785",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 9.782, de 1999",
+  "Lei nº 14.133, de 2021"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "4190e5cce9b1877b",
+ "hash_tramitacao": "d92d85dff61b6c76",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "No SUS, a decisão de incluir um remédio, exame ou procedimento cabe ao Ministério da Saúde, com apoio de uma comissão nacional criada para analisar essas tecnologias. A Anvisa é a agência federal que autoriza esses produtos.",
+  "na_pratica": [
+   "Um comitê com representantes do Ministério da Saúde, da Anvisa, de estados, municípios e da sociedade civil passa a escolher as tecnologias prioritárias.",
+   "O texto cria um fundo de apoio à inovação em saúde dentro do programa, e o comitê recomenda como usar esse dinheiro.",
+   "Estados e municípios podem receber apoio técnico e financeiro para adotar as tecnologias escolhidas.",
+   "Um painel público ligado ao DATASUS, o sistema de dados do SUS, passa a mostrar o andamento do programa por região."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a lei atual fixa prazos para a análise de tecnologias, mas não prevê caminhos regionais nem acelerados. O autor cita um estudo segundo o qual o prazo para disponibilizar tecnologias já incorporadas foi ultrapassado em 74% dos casos. Segundo ele, a demora leva pacientes a recorrer à Justiça para conseguir tratamentos, e o programa reduz essas desigualdades entre as regiões.",
+  "depende_de": "Precisa de regulamentação conjunta do Ministério da Saúde, da comissão do SUS e da Anvisa em 120 dias. Os repasses só valem se houver verba específica no orçamento.",
+  "gerado_em": "2026-12-23T00:52:27Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

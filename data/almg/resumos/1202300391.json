@@ -1,0 +1,45 @@
+{
+ "id": 1202300391,
+ "titulo": "Cria a Nota Fiscal de Serviços Eletrônica em Minas Gerais e obriga prestadores de serviço a emiti-la",
+ "tldr": [
+  "Prestadores de serviço inscritos no Estado passariam a emitir nota fiscal de serviço só em formato digital, com assinatura eletrônica. Bancos, autônomos com ISS fixo e MEI que atende pessoa física ficam dispensados.",
+  "Prestadores de serviço em Minas Gerais, inclusive micro e pequenas empresas do Simples Nacional, e quem contrata serviços.",
+  "Aguarda parecer de 1º turno na Comissão de Constituição e Justiça; a relatoria foi redistribuída em 04/05/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T03:27:11Z",
+ "revisado": false,
+ "url_fonte": "https://www.almg.gov.br/projetos-de-lei/PL/391/2023",
+ "url_inteiro_teor": "https://www.almg.gov.br/atividade-parlamentar/projetos-de-lei/texto/?tipo=PL&num=391&ano=2023",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "66bb881cf5fa6af6",
+ "hash_tramitacao": "8067440ba940b797",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A nota fiscal de serviço registra a prestação de um serviço e o imposto sobre ele, o ISS. O texto prevê emissão e guarda em sistema do Estado ou do Governo Federal.",
+  "na_pratica": [
+   "Prestadores de serviço passariam a ter de emitir nota eletrônica para todos os serviços prestados.",
+   "A nota deve trazer dados de quem presta e de quem contrata, descrição do serviço, valor e ISS.",
+   "O acesso ao sistema seria por cadastro na internet e senha ou certificado digital.",
+   "Não haveria cobrança de taxa pela emissão feita no próprio estabelecimento do prestador."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a medida só troca a nota em papel pelo sistema informatizado. O autor afirma que isso melhora o controle do fisco, reduz a sonegação e aumenta a arrecadação. Para as empresas, ele aponta redução de custos com papel, impressão, envio e armazenamento.",
+  "depende_de": "A lei só produz efeito após regulamentação; para micro e pequenas empresas, a obrigação começa em data fixada por decreto.",
+  "gerado_em": "2026-12-15T03:27:11Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

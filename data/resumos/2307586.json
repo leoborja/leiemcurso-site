@@ -1,0 +1,48 @@
+{
+ "id": 2307586,
+ "titulo": "Retira o ICMS e o ISS do cálculo do PIS/Pasep e da Cofins pagos pelas empresas",
+ "tldr": [
+  "Empresas deixam de incluir o ICMS e o ISS que devem na base usada para calcular o PIS/Pasep e a Cofins, e o ICMS pago nas compras sai do cálculo dos créditos.",
+  "Empresas que pagam PIS/Pasep e Cofins e recolhem ICMS ou ISS, e a Receita Federal.",
+  "Aguarda designação de relator na Comissão de Finanças e Tributação; tramita de forma conclusiva nas comissões (CFT e CCJC). Em 20/02/2024 recebeu o PL 160/2024 apensado."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:38:53Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2307586",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2107270",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.718, de 1998"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "d88c7ef118cfb52b",
+ "hash_tramitacao": "d47e3f49db8390e3",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "PIS/Pasep e Cofins são contribuições federais pagas pelas empresas sobre a receita, que financiam a seguridade social. ICMS é imposto estadual e ISS, municipal, cobrados sobre vendas e serviços.",
+  "na_pratica": [
+   "Empresas passam a descontar da receita o ICMS que devem, já abatidos os créditos do imposto, antes de calcular o PIS/Pasep e a Cofins.",
+   "Empresas também descontam o ISS devido antes de calcular as duas contribuições.",
+   "O ICMS pago na compra de bens e serviços deixa de contar no valor dos créditos que a empresa usa para abater PIS/Pasep e Cofins."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, cobrar PIS e Cofins sobre ICMS e ISS é cobrar tributo sobre tributo, que não é riqueza da empresa. O autor afirma que isso distorce o conceito de receita previsto na Constituição. Ele cita votos de ministras do Supremo Tribunal Federal sobre o conceito de receita e lembra que o ICMS já saiu do cálculo dessas contribuições na importação.",
+  "depende_de": "Entra em vigor no primeiro dia útil do mês seguinte à publicação.",
+  "gerado_em": "2026-12-22T15:38:53Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

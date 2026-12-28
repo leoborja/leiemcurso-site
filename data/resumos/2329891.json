@@ -1,0 +1,45 @@
+{
+ "id": 2329891,
+ "titulo": "Permite dividir as férias de médicos residentes em períodos de no mínimo 10 dias",
+ "tldr": [
+  "O médico residente pode pedir para dividir seu descanso anual em partes de pelo menos 10 dias, conforme regulamento.",
+  "Médicos residentes e, conforme regulamento, residentes de outras áreas da saúde.",
+  "Virou a Lei 15.400, sancionada em 05/05/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-14T22:51:28Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2329891",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2190373",
+ "inteiro_teor": "completo",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/L15400.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "bf5e9e6f72c380ec",
+ "hash_tramitacao": "37f35e0eb14b6804",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A residência médica é uma pós-graduação em que o médico se forma especialista trabalhando sob supervisão em hospitais e serviços de saúde.",
+  "na_pratica": [
+   "Médicos residentes podem pedir que o descanso anual seja dividido em períodos de no mínimo 10 dias.",
+   "O regulamento também deve tratar da divisão das férias nas demais residências da área da saúde."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a residência pode ocupar sessenta horas semanais, e a lei não permitia dividir as férias de trinta dias. O autor afirma que quase todas as categorias já têm esse direito e que adaptar as escalas não seria difícil. O projeto original tratava só dos médicos residentes.",
+  "depende_de": "Entra em vigor 180 dias após a publicação e depende de regulamento para definir as regras da divisão.",
+  "gerado_em": "2026-12-14T22:51:28Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

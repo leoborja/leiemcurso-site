@@ -1,0 +1,51 @@
+{
+ "id": 2644883,
+ "titulo": "Permite corrigir pela inflação o valor de compra de bens no cálculo do imposto sobre lucro na venda",
+ "tldr": [
+  "Na venda de imóveis, participações em empresas e outros bens, o valor pago na compra passa a ser corrigido pelo IPCA antes de calcular o imposto de renda sobre o lucro, que incide só sobre o ganho acima da inflação.",
+  "Pessoas físicas e empresas não tributadas pelo lucro real que vendem bens e direitos com lucro.",
+  "Aguarda designação de relator na Comissão de Finanças e Tributação da Câmara desde 30/11/2026; depois vai à Comissão de Constituição e Justiça."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:30:03Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2644883",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3175703",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 7.713, de 1988",
+  "Lei nº 9.249, de 1995",
+  "Lei nº 5.172, de 1966"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "2fd79f1b4c68af77",
+ "hash_tramitacao": "fe562cc03deb09ad",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Ganho de capital é o lucro na venda de um bem, como imóvel ou ações, calculado pela diferença entre o preço de venda e o de compra. Sobre esse lucro incide imposto de renda, cobrado pela Receita Federal.",
+  "na_pratica": [
+   "Quem vende um bem passa a corrigir o custo de compra pelo IPCA, do mês da compra até o mês anterior à venda, antes de calcular o imposto.",
+   "Gastos com reforma, construção e compras parceladas também são corrigidos desde o mês de cada pagamento.",
+   "Se o resultado corrigido for negativo, não há lucro tributável, mas a perda não pode ser descontada de outros ganhos.",
+   "O contribuinte escolhe, para cada bem, entre a correção pela inflação e os descontos de imóveis já previstos em lei."
+  ],
+  "hoje": "Para bens comprados depois de 1995, o custo de compra não recebe nenhuma correção monetária; os comprados antes só podem ser corrigidos até 31 de dezembro de 1995.",
+  "segundo_o_autor": "Segundo a justificação, o imposto hoje incide sobre valorização que é só inflação, e não sobre ganho real. O autor cita que o IPCA acumulado entre janeiro de 1996 e julho de 2026 é de 515,5%. Ele afirma que os descontos atuais para imóveis compensam a inflação só em parte e não valem para outros bens, e que a Constituição só permite tributar acréscimo de patrimônio.",
+  "depende_de": "A correção vale para vendas a partir de 1º de janeiro do ano seguinte ao da publicação; o regime de atualização a valor de mercado vale na publicação.",
+  "gerado_em": "2026-12-23T00:30:03Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

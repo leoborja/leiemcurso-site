@@ -1,0 +1,49 @@
+{
+ "id": 2423486,
+ "titulo": "Define os alimentos da cesta básica nacional que terão imposto zero",
+ "tldr": [
+  "Uma lista de alimentos, como carnes, leite, arroz, feijão, frutas, pães e café, fica com alíquota zero dos novos impostos sobre consumo e fica livre do imposto seletivo.",
+  "Consumidores, produtores, indústrias e comércio de alimentos.",
+  "Aguarda a escolha de relator na Comissão de Finanças e Tributação da Câmara desde 20/03/2025. A comissão aprovou em 15/05/2024 um pedido de audiência pública sobre o tema."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T07:39:55Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2423486",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2400190",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "1b90076854a244d1",
+ "hash_tramitacao": "067b2f3cd97e0346",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A reforma tributária de 2023 criou dois impostos sobre o consumo de bens e serviços, o IBS e a CBS, e previu uma Cesta Básica Nacional de Alimentos com imposto zero, cujos itens devem ser definidos por lei complementar.",
+  "na_pratica": [
+   "Vendas de alimentos da lista, como proteínas animais, laticínios, ovos, hortaliças, farinhas, massas, óleos e água mineral, passam a ter IBS e CBS zerados.",
+   "Empresas que vendem esses alimentos não precisam devolver créditos de imposto pagos nas etapas anteriores.",
+   "O imposto seletivo, cobrado sobre produtos específicos, não pode incidir sobre nenhum item da lista.",
+   "Até os novos impostos valerem, o Poder Executivo pode zerar o PIS e a Cofins desses alimentos."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a lista parte das cestas básicas já previstas em leis federais e estaduais, com pequenos ajustes, para manter a carga de impostos. O autor afirma que o texto respeita a diversidade regional da alimentação e inclui os itens da cesta básica definida em decreto federal de 2024. Ele defende ainda permitir ao governo reduzir já os tributos federais para ajudar a controlar o preço dos alimentos.",
+  "depende_de": "Entra em vigor na publicação; as regras finais de devolução de créditos dependem da lei complementar que criar o IBS e a CBS.",
+  "gerado_em": "2026-12-22T07:39:55Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

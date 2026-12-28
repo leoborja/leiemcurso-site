@@ -1,0 +1,49 @@
+{
+ "id": 2654795,
+ "titulo": "Define prazos máximos para planos de saúde pagarem médicos, clínicas, laboratórios e hospitais",
+ "tldr": [
+  "Planos de saúde passam a ter até 5 dias úteis ou 15 dias corridos para pagar cada cobrança, com regras para recusas de pagamento (glosas), contestação e multa por atraso.",
+  "Operadoras de planos de saúde e profissionais e estabelecimentos de saúde que atendem pelos planos.",
+  "Recebido pela Comissão de Saúde da Câmara em 07/12/2026; aguarda designação de relator."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-08T18:02:01Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2654795",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3197554",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.656, de 1998"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "b97d869aafefc3dc",
+ "hash_tramitacao": "aa3dd30ae941b4eb",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Planos de saúde pagam médicos, clínicas e hospitais pelos atendimentos aos clientes. A lei exige contrato escrito entre plano e prestador, e a ANS, agência federal, regula o setor. A glosa é a recusa do plano em pagar um item da conta.",
+  "na_pratica": [
+   "Planos passam a pagar em até 5 dias úteis cobranças eletrônicas regulares e em até 15 dias corridos as demais, contados do protocolo.",
+   "Planos devem apontar pendências de documentos em até 2 dias úteis e justificar cada glosa item por item, sem reter o resto da conta.",
+   "Prestadores têm 30 dias para contestar uma glosa, e o plano tem 10 dias úteis para decidir; sem resposta, o valor passa a ser devido.",
+   "Planos que atrasarem pagam correção, juros e multa de 2% ao prestador; a ANS divulga indicadores de pontualidade por operadora."
+  ],
+  "hoje": "A lei exige que o contrato entre plano e prestador traga os prazos e procedimentos de faturamento e pagamento, mas não fixa prazo máximo.",
+  "segundo_o_autor": "Segundo a justificação, clínicas e hospitais pagam equipes e materiais antes de receber, e calendários de faturamento, devolução de lotes inteiros e demora nas contestações ampliam a espera. O texto fixa limites para todas as operadoras e uma data verificável de início da contagem. O autor cita como referência uma convenção da França em que certas cobranças eletrônicas são pagas em até cinco dias úteis.",
+  "depende_de": "Entra em vigor cento e oitenta dias após a publicação e vale para cobranças feitas a partir daí; a ANS deve regulamentar a aplicação dos prazos.",
+  "gerado_em": "2026-12-08T18:02:01Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

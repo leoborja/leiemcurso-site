@@ -1,0 +1,49 @@
+{
+ "id": 2602249,
+ "titulo": "Cria contribuição de 5% sobre a receita de datacenters e proíbe incentivos fiscais ao setor",
+ "tldr": [
+  "Datacenters passam a pagar nova contribuição de 5% da receita bruta, mais PIS e Cofins e, se o datacenter for a atividade principal, mais CSLL. Benefícios fiscais federais ao setor são revogados.",
+  "Empresas que prestam serviços de datacenter, como armazenamento de dados, computação em nuvem e hospedagem de equipamentos.",
+  "Aguarda parecer na Comissão de Ciência, Tecnologia e Inovação, que designou relatora em 05/11/2026. Depois vai às comissões de Finanças e de Constituição e Justiça e ao Plenário."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:48:09Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2602249",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3081228",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "fa63454cbf36242d",
+ "hash_tramitacao": "a16ccad4c541f4e2",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Datacenters são estruturas físicas que guardam e processam dados, como serviços de nuvem e hospedagem. Uma CIDE é um tipo de contribuição que só a União pode criar para intervir em um setor da economia.",
+  "na_pratica": [
+   "Empresas de datacenter passam a pagar a CIDE-DataCenter, de 5% sobre a receita bruta mensal, sem isenção ou redução.",
+   "Empresas com mais de 50% da receita vinda de datacenter pagam 10 pontos percentuais a mais de CSLL, tributo sobre o lucro.",
+   "As receitas de datacenter passam a ter 1 ponto percentual a mais de PIS/Pasep e 1 ponto a mais de Cofins.",
+   "A União fica proibida de dar benefício fiscal ou financeiro para instalar, operar ou equipar datacenters, e os atuais são revogados."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o setor tem recebido propostas de desoneração que causariam perdas bilionárias de receita sem contrapartida. O autor afirma que as empresas são em maioria conglomerados internacionais, geram poucos empregos e pressionam a infraestrutura. Segundo ele, a nova contribuição e o aumento de tributos fazem o setor contribuir mais com o país.",
+  "depende_de": "A Receita Federal deve regulamentar em até 120 dias; a cobrança respeita os prazos que a Constituição exige antes de aumentar tributos.",
+  "gerado_em": "2026-12-22T04:48:09Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

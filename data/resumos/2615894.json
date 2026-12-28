@@ -1,0 +1,51 @@
+{
+ "id": 2615894,
+ "titulo": "Cria sistema federal que cruza bases de dados para detectar fraudes em benefícios sociais",
+ "tldr": [
+  "O governo passa a cruzar automaticamente dados como eSocial, CadÚnico e Receita Federal para dar nota de risco de fraude, podendo bloquear pagamentos e punir quem fraudar.",
+  "Beneficiários de Bolsa Família, BPC, INSS, seguro-desemprego, FIES e outros programas federais, e empresas envolvidas em fraudes.",
+  "Aguarda designação de relator na Comissão de Trabalho da Câmara. Em 10/11/2026 o PL 3556/2026 foi apensado a ele."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:38:53Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2615894",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3112927",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 14.601, de 2023",
+  "Lei nº 8.742, de 1993",
+  "Lei nº 13.709"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "e83c3b8981c9e35d",
+ "hash_tramitacao": "4b7a97afb340d639",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Programas como Bolsa Família, BPC e seguro-desemprego são pagos com o orçamento federal. Já existe uma rede federal de fiscalização do Bolsa Família e do CadÚnico, coordenada pelo ministério da assistência social.",
+  "na_pratica": [
+   "Um sistema federal passa a identificar rendas não declaradas e inconsistências cadastrais e atribui uma nota de risco de fraude em benefícios, na forma de regulamento.",
+   "O órgão do benefício pode bloquear o pagamento em caso de inconsistência grave; o beneficiário tem 30 dias para se defender após ser notificado.",
+   "Quem fraudar devolve os valores corrigidos e fica suspenso de programas do CadÚnico; empresas pagam multa de até 20 vezes o benefício.",
+   "Os fraudadores podem ficar proibidos de contratar com o poder público por até 5 anos."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, fraudes em programas sociais causam prejuízo aos cofres públicos e as bases de dados do governo são usadas de forma separada. O autor afirma que o cruzamento automático permite achar padrões suspeitos mais rápido. Ele diz que o texto garante defesa do beneficiário e respeito à lei de proteção de dados.",
+  "depende_de": "Entra em vigor 180 dias após a publicação; o dinheiro vem do orçamento federal, do FAT e de parte do valor recuperado com as fraudes.",
+  "gerado_em": "2026-12-22T04:38:53Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

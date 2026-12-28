@@ -1,0 +1,50 @@
+{
+ "id": 2661833,
+ "titulo": "Obriga desmanches e lojas de peças usadas a registrar veículos e peças em sistema ligado ao Renavam",
+ "tldr": [
+  "Oficinas, desmanches e lojas de peças usadas devem registrar online cada veículo e peça em vinte e quatro horas. Peças passam a exigir identificação de origem, e veículos roubados não podem ser desmontados.",
+  "Desmanches, oficinas que reformam veículos, lojas de peças usadas, órgãos de trânsito, polícia e compradores de peças.",
+  "Apresentado em 03/12/2026, aguarda despacho do presidente da Câmara dos Deputados."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T01:25:38Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2661833",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3209600",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.503, de 1997",
+  "Decreto-Lei nº 2.848, de 1940"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "7a555a954f355851",
+ "hash_tramitacao": "bcb3114a50f0503d",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Renavam é o registro nacional de veículos. O Código de Trânsito já obriga quem compra, vende, reforma ou desmonta veículos a manter livros de entrada e saída.",
+  "na_pratica": [
+   "Os estabelecimentos devem lançar em vinte e quatro horas entradas, saídas e compra e venda de peças, e o sistema alerta se o veículo tiver registro de roubo ou furto.",
+   "Achado veículo com restrição, o estabelecimento não pode desmontá-lo nem vendê-lo e deve avisar a polícia em vinte e quatro horas.",
+   "Toda peça usada vendida deve trazer o chassi ou Renavam do veículo de origem e nota fiscal; os registros ficam guardados por cinco anos.",
+   "Quem descumprir paga multa de R$ 10.000,00 a R$ 1.000.000,00 por veículo ou peça e pode ter a loja interditada ou o cadastro cassado."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o carro roubado é desmontado em horas e vira peças sem identificação vendidas como comércio comum. O autor afirma que o registro eletrônico e a origem nas peças permitem rastrear o veículo e retiram o lucro do roubo. Ele cita uma operação policial em São José de Ribamar, em 1º de dezembro de 2026, que achou três veículos roubados em desmanche.",
+  "depende_de": "Entra em vigor 180 dias após publicada; lojas em funcionamento têm vinte e quatro meses para se adequar, e o registro será regulado pelo Contran.",
+  "gerado_em": "2026-12-15T01:25:38Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

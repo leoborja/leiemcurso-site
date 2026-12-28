@@ -1,0 +1,50 @@
+{
+ "id": 2432687,
+ "titulo": "Obriga notas fiscais a informar quanto o Estado gasta com servidores em relação à arrecadação",
+ "tldr": [
+  "As notas fiscais passariam a trazer a arrecadação da União, o gasto com folha de pagamento dos governos e, em destaque, o percentual da arrecadação gasto com o funcionalismo. A lista de tributos mostrados também seria atualizada.",
+  "Empresas que emitem notas fiscais, consumidores e governos federal, estaduais e municipais.",
+  "Devolvido ao autor em 07/08/2024, porque já tramitava na Câmara outro projeto de teor idêntico do mesmo autor."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T16:25:34Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2432687",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2421229",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Constituição Federal",
+  "Lei nº 12.741"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "dc9d3bb4358e9fcf",
+ "hash_tramitacao": "66c95c7edbb065ad",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Uma lei de 2012 obriga os documentos fiscais de vendas ao consumidor a informar o valor aproximado dos tributos embutidos no preço. A reforma tributária de 2023 (Emenda Constitucional 132) criou novos tributos.",
+  "na_pratica": [
+   "Notas fiscais passam a informar o valor aproximado da arrecadação da União no ano anterior.",
+   "Notas fiscais passam a mostrar o gasto com folha de pagamento da União, do estado e do município, incluindo aposentados e pensionistas.",
+   "As notas devem trazer em destaque a frase: 'O Estado brasileiro gasta (percentual)% da sua arrecadação com o funcionalismo público'.",
+   "A lista de tributos informados ao consumidor passa a incluir o imposto sobre bens e serviços (IBS), o imposto de importação e a nova contribuição sobre bens e serviços."
+  ],
+  "hoje": "As notas devem informar o valor aproximado dos tributos no preço, como ICMS, ISS, IPI, IOF, PIS/Pasep, Cofins e Cide. O imposto de importação só aparece quando os insumos importados passam de 20% do preço.",
+  "segundo_o_autor": "Segundo a justificação, a lei de 2012 precisa ser adaptada à reforma tributária de 2023. O autor afirma que mostrar nas notas a arrecadação e o gasto com servidores dá transparência ao uso do dinheiro público. Segundo ele, a mensagem em destaque ajuda o cidadão a avaliar os gastos do Estado e incentiva o debate sobre as contas públicas.",
+  "depende_de": "Entra em vigor 180 dias depois de publicada.",
+  "gerado_em": "2026-12-22T16:25:34Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

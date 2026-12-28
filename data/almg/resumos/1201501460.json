@@ -1,0 +1,46 @@
+{
+ "id": 1201501460,
+ "titulo": "Obriga o Detran-MG a consultar banco de dados criminal antes de emitir ou renovar a carteira de motorista",
+ "tldr": [
+  "Antes de emitir ou renovar a CNH, o Detran-MG tem de consultar o banco estadual de identificação civil e criminal. Se houver mandado de prisão em aberto, o servidor deve chamar a polícia na hora.",
+  "Quem pede ou renova a CNH em Minas Gerais, servidores do Detran-MG e as Polícias Militar e Civil.",
+  "Virou a Lei 25.404, sancionada pelo Governador em 30/07/2025. Foi aprovada em 2º turno no Plenário em 02/07/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T00:43:05Z",
+ "revisado": false,
+ "url_fonte": "https://www.almg.gov.br/projetos-de-lei/PL/1460/2015",
+ "url_inteiro_teor": "https://www.almg.gov.br/atividade-parlamentar/projetos-de-lei/texto/?tipo=PL&num=1460&ano=2015",
+ "inteiro_teor": "completo",
+ "texto_final": "https://www.almg.gov.br/legislacao-mineira/texto/LEI/25404/2025/",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "27430aa25ed1cf99",
+ "hash_tramitacao": "b7bccf9e40b5b80b",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Carteira Nacional de Habilitação (CNH) é emitida em Minas pelo Departamento de Trânsito estadual, o Detran-MG. O banco estadual de identificação reúne dados civis e criminais das pessoas.",
+  "na_pratica": [
+   "O Detran-MG passa a consultar o banco estadual de dados civis e criminais antes de emitir ou renovar toda CNH.",
+   "O servidor que encontrar mandado de prisão não cumprido contra o requerente deve acionar a Polícia Militar ou a Polícia Civil imediatamente.",
+   "A polícia acionada deve providenciar o cumprimento imediato do mandado."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, um miliciano do Rio de Janeiro renovou a CNH mesmo com prisão preventiva decretada e só foi preso numa blitz. O autor afirma que a consulta prévia ao banco de dados, alimentado pela Polícia Civil, impede que isso ocorra em Minas. Ele cita a Constituição mineira, que manda integrar os sistemas de segurança pública.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-15T00:43:05Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

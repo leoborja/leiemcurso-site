@@ -1,0 +1,45 @@
+{
+ "id": 2601001,
+ "titulo": "Cria cadastro nacional que liga cada celular ao CPF do dono e torna lei o programa Celular Seguro",
+ "tldr": [
+  "Todo celular vendido no país, novo ou usado, passa a ser registrado em nome do dono, com histórico de vendas e consulta pública para saber se o aparelho tem registro de roubo ou furto.",
+  "Donos de celulares, fabricantes, importadores, lojas e sites de usados, operadoras de telefonia e polícias.",
+  "Aprovado na Comissão de Ciência, Tecnologia e Inovação em 13/05/2026; na comissão de segurança pública, o relator propôs nova versão, que recebeu uma emenda até 01/09/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T05:13:58Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2601001",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3078776",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "082d07203899bab6",
+ "hash_tramitacao": "297422df1804e4e2",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O IMEI é o número único de cada celular. O Celular Seguro é um programa do Ministério da Justiça, criado por portaria em 2023, para avisar roubo e bloquear aparelho, linha e apps de banco.",
+  "na_pratica": [
+   "Fabricantes e importadores devem registrar o celular novo no CPF ou CNPJ do primeiro comprador; donos atuais registram em prazo do regulamento.",
+   "Toda venda, doação ou troca de dono deve ser registrada, e lojas e sites de usados respondem por esse registro.",
+   "A polícia deve registrar o IMEI no cadastro de restrição após o boletim da vítima; operadoras avisam tentativas de habilitar linha nesses aparelhos.",
+   "Infratores podem levar advertência ou multa; lojas podem ter a licença suspensa ou cassada."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o centro do roubo de celulares é a revenda do aparelho roubado, e o aumento de penas de 2025 não basta. Rastrear o dono e o histórico de cada aparelho torna o celular roubado difícil de vender. A autora compara o cadastro ao registro nacional de veículos.",
+  "depende_de": "O Poder Executivo deve regulamentar em 180 dias, definindo o órgão gestor, o valor das multas e o prazo para registrar aparelhos já em uso.",
+  "gerado_em": "2026-12-22T05:13:58Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "id": 2612844,
+ "titulo": "Cria tarifa social de energia com limite de consumo com desconto que varia conforme a região",
+ "tldr": [
+  "O limite de consumo de energia com desconto para famílias de baixa renda passa a variar por região, conforme custo de vida, calor e furto de energia. A União e os estados compensam as distribuidoras.",
+  "Famílias de baixa renda inscritas no CadÚnico ou em programas sociais, distribuidoras de energia, a ANEEL, o Ministério de Minas e Energia, o IBGE e os estados.",
+  "Aguarda parecer na Comissão de Minas e Energia da Câmara. O prazo para emendas terminou em 25/11/2026 sem nenhuma emenda."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:30:09Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2612844",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3106976",
+ "inteiro_teor": "cortado",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "7f1cc971ddfc8950",
+ "hash_tramitacao": "ed6f41e7fffa780d",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A tarifa social dá desconto na conta de luz para famílias de baixa renda. O texto cria uma versão regional, administrada pelo Ministério de Minas e Energia e pela ANEEL, a agência que regula o setor elétrico.",
+  "na_pratica": [
+   "O Ministério de Minas e Energia e a ANEEL devem calcular todo ano um índice por região, com pesos iniciais de 45% para custo de vida, 35% para calor e 20% para furto, que podem ser revistos.",
+   "O limite de consumo com desconto de cada região sai da aplicação desse índice sobre uma base nacional, com teto máximo.",
+   "Parte da compensação às distribuidoras fica vinculada a medidores inteligentes, regularização de ligações e ações de segurança pública e assistência social.",
+   "Os órgãos responsáveis devem publicar relatórios anuais e dados abertos."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o limite nacional único de consumo com desconto prejudica famílias de regiões quentes e com energia mais cara. O autor cita que em Belém a tarifa chegou a R$ 0,938/kWh em 2025. Ele afirma que um limite regional evita dar desconto demais onde 80 kWh bastam e protege famílias do Norte e do Nordeste. Também argumenta que vincular recursos a medidores e regularização incentiva as distribuidoras a reduzir os furtos de energia.",
+  "depende_de": "Depende de ato conjunto do Ministério de Minas e Energia e da ANEEL. Os repasses federais exigem previsão no orçamento e devem seguir a Lei de Responsabilidade Fiscal.",
+  "gerado_em": "2026-12-23T00:30:09Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

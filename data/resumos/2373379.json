@@ -1,0 +1,47 @@
+{
+ "id": 2373379,
+ "titulo": "Muda a fórmula de reajuste anual do piso salarial dos professores da rede pública",
+ "tldr": [
+  "O reajuste do piso passa a seguir o crescimento dos recursos do Fundeb até janeiro de 2027. A partir de 2028, segue o crescimento do valor mínimo garantido por aluno das séries iniciais do ensino fundamental urbano.",
+  "Professores da educação básica pública e as redes de ensino de estados, Distrito Federal e municípios que pagam o piso.",
+  "Tramita junto com o PL 5458/2020 e com prioridade na Comissão de Administração e Serviço Público da Câmara, que designou relator em 11/06/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T06:40:10Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2373379",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2299013",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 11.738, de 2008"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "c7d96637d951772d",
+ "hash_tramitacao": "258612e2fa7ff950",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O piso salarial é o menor valor que um professor da rede pública de educação básica pode receber no país. O Ministro da Educação atualiza esse valor todo ano. O Fundeb é o fundo que reúne recursos de estados, municípios e da União para a educação básica.",
+  "na_pratica": [
+   "Até janeiro de 2027, o piso dos professores é reajustado pelo mesmo percentual de crescimento do total de recursos do Fundeb.",
+   "A partir de janeiro de 2028, o reajuste segue o crescimento do valor mínimo total por aluno das séries iniciais do ensino fundamental urbano, definido para todo o país."
+  ],
+  "hoje": "O reajuste soma a inflação medida pelo INPC do ano anterior e metade da média de crescimento real, nos 5 anos anteriores, da contribuição de estados e municípios ao Fundeb, com limites mínimo e máximo.",
+  "segundo_o_autor": "Segundo a justificação, a regra anterior se referia à antiga lei do Fundeb, que foi revogada, e isso gerou dúvida sobre a base legal do reajuste. O autor cita dado da Confederação Nacional dos Municípios: entre 2009 e 2023, a receita do Fundeb subiu 255,9% e o piso, 365,3%. Ele afirma que o valor mínimo por aluno reflete melhor o que as redes mais pobres conseguem pagar.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T06:40:10Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

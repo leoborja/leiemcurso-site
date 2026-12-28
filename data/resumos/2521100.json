@@ -1,0 +1,48 @@
+{
+ "id": 2521100,
+ "titulo": "Permite usar o FGTS do devedor para pagar pensão alimentícia por ordem judicial",
+ "tldr": [
+  "O juiz pode mandar bloquear ou penhorar o FGTS de quem deve pensão alimentícia, sem precisar da concordância do trabalhador, só no valor necessário para quitar a dívida.",
+  "Trabalhadores com FGTS que devem pensão alimentícia, filhos e outros credores de pensão, e a Justiça.",
+  "Aguarda designação de relator na Comissão de Trabalho desde 04/08/2025. Tem quatro projetos apensados, o último em 13/03/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T06:27:09Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2521100",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2928645",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.036, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "cf0d288f4040ebaf",
+ "hash_tramitacao": "d7453040586ee0bc",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O FGTS é uma conta em nome do trabalhador com carteira assinada, abastecida por depósitos mensais do empregador, que só pode ser sacada nos casos previstos em lei.",
+  "na_pratica": [
+   "A Justiça pode liberar o FGTS para pagar pensão reconhecida, inclusive por decisão provisória ou liminar.",
+   "O bloqueio não depende de autorização do trabalhador e deve se limitar ao valor da dívida.",
+   "O juiz deve, sempre que possível, preservar o emprego do devedor."
+  ],
+  "hoje": "A lei lista os casos em que o FGTS pode ser sacado, como demissão sem justa causa, aposentadoria e compra da casa própria.",
+  "segundo_o_autor": "Segundo a justificação, o Superior Tribunal de Justiça já admite penhorar o FGTS para pagar pensão, mesmo fora dos casos de saque da lei. O autor afirma que pôr isso na lei evita decisões divergentes em instâncias inferiores. Ele cita estudos do Conselho Nacional de Justiça segundo os quais a falta de pagamento de pensão é uma das principais causas de prisão civil.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T06:27:09Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

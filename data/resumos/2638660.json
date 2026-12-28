@@ -1,0 +1,49 @@
+{
+ "id": 2638660,
+ "titulo": "Autoriza o governo a criar programa nacional com crédito e uso do FGTS para instalar energia solar em casas",
+ "tldr": [
+  "Autoriza o governo a criar crédito para painéis solares, pago com a economia na conta de luz, e permite usar o FGTS nessa instalação. Também prevê condomínios solares comunitários e zera o IPI sobre os equipamentos.",
+  "Moradores donos de conta de luz residencial, sobretudo de baixa renda, agricultores familiares, distribuidoras de energia e bancos públicos.",
+  "Aguarda a escolha de relator na Comissão de Trabalho da Câmara desde 03/09/2026. Depois vai às comissões de Minas e Energia, Finanças e Constituição e Justiça."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:49:31Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2638660",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3160205",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "926d1e0918b09edf",
+ "hash_tramitacao": "ee121642788cf657",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Painéis solares em casa geram energia que vira desconto na conta de luz, segundo regras de uma lei de 2022 sobre geração própria de energia. O FGTS é a poupança do trabalhador formado por depósitos do empregador.",
+  "na_pratica": [
+   "Se o governo criar a linha de crédito, bancos públicos poderão emprestar em até 240 meses, sem fiador; famílias do CadÚnico com até 1 salário mínimo por pessoa têm juro zero.",
+   "A distribuidora de energia repassa ao banco a parcela do empréstimo antes de emitir a conta; quando a geração não cobre a parcela, a diferença vai para a dívida sem multa.",
+   "Trabalhadores poderão usar o FGTS para reduzir a dívida do financiamento solar.",
+   "Fabricantes e compradores de equipamentos solares residenciais têm o IPI zerado."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, instalar energia solar em casa custa caro e as linhas de crédito exigem garantias que famílias de baixa renda não têm. O autor afirma que o empréstimo se paga com a própria economia na conta de luz, sem desconto no salário nem fiador. Ele cita que um sistema custa \"entre quinze e trinta mil reais\". Também diz que o fundo do programa recebe dinheiro do orçamento, de pesquisa das distribuidoras e de emendas parlamentares.",
+  "depende_de": "O Poder Executivo deve regulamentar em 180 dias; a lei vale 180 dias após publicada, exceto FGTS e regras de energia, que valem na publicação, e a ação no orçamento, no ano seguinte.",
+  "gerado_em": "2026-12-23T00:49:31Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

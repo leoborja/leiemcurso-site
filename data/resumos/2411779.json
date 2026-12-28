@@ -1,0 +1,44 @@
+{
+ "id": 2411779,
+ "titulo": "Autoriza sistema que cruza passagens de ônibus interestaduais com mandados de prisão em aberto",
+ "tldr": [
+  "O Poder Executivo fica autorizado a criar um sistema que avisa a polícia, em tempo real, quando alguém com mandado de prisão em aberto compra passagem de ônibus interestadual.",
+  "Passageiros de ônibus interestaduais, empresas de transporte rodoviário interestadual e autoridades policiais.",
+  "Tramita junto com o PL 5694/2019, com prioridade, e foi publicado em 21/12/2023; será votado no Plenário da Câmara."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:38:53Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2411779",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2372973",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "66adaec772ff8e70",
+ "hash_tramitacao": "57b2d363011b3649",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Mandado de prisão em aberto é uma ordem judicial de prisão que ainda não foi cumprida.",
+  "na_pratica": [
+   "O sistema deve mandar alerta imediato à autoridade policial que emitiu o mandado quando o procurado compra passagem.",
+   "O alerta deve trazer local, data, horário, plataforma, empresa e destino do embarque.",
+   "A criação do sistema é uma autorização: o Poder Executivo pode, mas não é obrigado, a implantá-lo."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o transporte rodoviário tem menos barreiras de segurança e é usado por foragidos para fugir e cometer novos crimes. O autor afirma que cruzar as passagens com os mandados permitiria localizar essas pessoas. Ele cita um crime em Sorriso (MT) cometido por um homem que tinha dois mandados de prisão em aberto.",
+  "depende_de": "Entra em vigor na data de publicação, mas o sistema depende de o Poder Executivo decidir implantá-lo; o texto não indica a fonte dos recursos.",
+  "gerado_em": "2026-12-22T15:38:53Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

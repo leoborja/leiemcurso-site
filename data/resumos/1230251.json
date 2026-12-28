@@ -1,0 +1,49 @@
+{
+ "id": 1230251,
+ "titulo": "Cria por lei o sistema nacional de informações e monitoramento de desastres",
+ "tldr": [
+  "O sistema de dados sobre desastres passa a ser instituído pela lei, com dados abertos a qualquer cidadão. A União deve implantar, com estados e municípios, uma rede de coleta de dados do clima, rios e solo.",
+  "União, estados, Distrito Federal, municípios e órgãos de defesa civil; os dados ficam abertos a todos.",
+  "Aprovado na Comissão de Constituição e Justiça da Câmara, com redação final aprovada em 18/06/2024. Foi enviado ao Senado em 08/07/2024, onde tramita como PL 2781/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T23:57:35Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=1230251",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1330794",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 12.608, de 2012"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "3f799a3092dee0ea",
+ "hash_tramitacao": "3798eb95f21aa458",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Política Nacional de Proteção e Defesa Civil organiza a prevenção e a resposta a desastres. Ela é executada por um sistema que reúne União, estados e municípios, coordenado pela União.",
+  "na_pratica": [
+   "A União deve manter o banco de dados, alimentado também por estados, Distrito Federal e municípios.",
+   "O sistema deve reunir áreas vulneráveis, planos municipais de contingência e municípios em emergência ou calamidade.",
+   "Os dados devem ficar disponíveis a qualquer cidadão, a qualquer momento.",
+   "O sistema deve ser integrado ao sistema federal de informações sobre recursos hídricos."
+  ],
+  "hoje": "Um trecho da lei só autoriza criar o sistema informatizado de monitoramento de desastres, embora outro já atribua à União a tarefa de instituí-lo e mantê-lo.",
+  "segundo_o_autor": "Segundo a justificação, a lei de 2012 só autorizou o sistema de monitoramento, sem criá-lo de fato. O autor afirma que o monitoramento do clima, dos rios e do solo é um dos principais meios de prevenir desastres. Ele cita o tornado que atingiu Xanxerê e Ponte Serrada (SC) em 2015, quando o único radar do estado estaria quebrado.",
+  "depende_de": "Entra em vigor na data da publicação; o texto não indica a fonte dos recursos para a rede de coleta de dados.",
+  "gerado_em": "2026-12-22T23:57:35Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

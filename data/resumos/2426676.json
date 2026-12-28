@@ -1,0 +1,50 @@
+{
+ "id": 2426676,
+ "titulo": "Define regras dos novos tributos sobre consumo para manter a vantagem fiscal da Zona Franca de Manaus",
+ "tldr": [
+  "Cria crédito de CBS para compradores e de IBS para empresas da Zona Franca, e zera o IPI a partir de 1º de janeiro de 2027, salvo para produtos com mais de 2/3 da produção nacional na Zona Franca e sem uso industrial.",
+  "Empresas da Zona Franca de Manaus, compradores de seus produtos no resto do país e indústrias que pagam IPI.",
+  "Aguarda parecer na Comissão da Amazônia e dos Povos Originários e Tradicionais, com relatora designada em 12/12/2024. Há pedido para tramitar junto com o PLP 29/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T01:27:57Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2426676",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2406769",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Constituição Federal",
+  "Decreto-Lei nº 1.455, de 1967"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "fcef9953117f2a6b",
+ "hash_tramitacao": "84db2535ce6c710e",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Zona Franca de Manaus é uma área com incentivos fiscais garantidos pela Constituição. A reforma tributária cria o IBS e a CBS, novos tributos sobre consumo, no lugar de outros.",
+  "na_pratica": [
+   "Quem compra fora da Zona Franca produtos de empresas com projeto aprovado pela Suframa paga o IBS e a CBS; se o comprador não é contribuinte desses tributos, quem paga é a empresa da Zona Franca.",
+   "O comprador de fora ganha crédito de 1,99% da CBS, exceto se for optante do Simples ou se um regime específico de tributação proibir esse crédito.",
+   "Empresas da Zona Franca podem gerar crédito de IBS para compensar a perda de benefícios do ICMS, por fórmula fixada em regulamento.",
+   "O IPI só segue cobrado sobre produtos com mais de 2/3 da produção nacional na Zona Franca e sem uso industrial, em lista do Poder Executivo revista a cada 5 anos."
+  ],
+  "hoje": "Mercadorias estrangeiras importadas para a Zona Franca, ao saírem para o resto do país, pagam todos os impostos exigidos sobre importações.",
+  "segundo_o_autor": "Segundo a justificação, manter o IPI sobre produtos feitos na Zona Franca pode gerar desigualdades, porque setores com menos de 10% da produção lá pagariam imposto extra no resto do país. O autor afirma que o texto ajusta a Zona Franca à reforma tributária. Ele diz que a proposta foi construída em acordo, com concessões entre setores.",
+  "depende_de": "Entra em vigor na publicação; o cálculo do crédito de IBS depende de regulamento, e a lista de produtos com IPI, do Poder Executivo.",
+  "gerado_em": "2026-12-23T01:27:57Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

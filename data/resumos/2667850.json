@@ -1,0 +1,50 @@
+{
+ "id": 2667850,
+ "titulo": "Obriga o SUS a avisar pacientes quando chega o remédio que estava em falta para eles",
+ "tldr": [
+  "Gestores do SUS passam a ter de identificar pacientes com remédio pendente por falta de estoque e avisá-los quando ele chegar, com local e prazo de retirada. Também define critérios de prioridade quando o estoque não basta.",
+  "Pacientes autorizados a receber remédios pelo SUS e gestores de saúde da União, estados e municípios.",
+  "Apresentado na Câmara em 21/12/2026; ainda não foi enviado às comissões."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:50:20Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667850",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3220231",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.080, de 1990",
+  "Lei nº 13.709, de 2018"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "3ee8c8762390081a",
+ "hash_tramitacao": "d1ee82e7b603dbec",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A assistência farmacêutica é a parte do SUS que fornece remédios à população. A lei do SUS inclui essa entrega entre as ações do sistema, executadas por União, estados e municípios.",
+  "na_pratica": [
+   "O paciente com remédio pendente deve receber aviso, por canal acessível, com o nome do remédio, local, prazo e documentos para retirada.",
+   "O gestor pode oferecer agendamento da retirada e entrega em casa, quando o remédio e as condições permitirem.",
+   "Se o estoque não der para todos, a prioridade considera risco clínico, gravidade, continuidade do tratamento, tempo de espera e vulnerabilidade social.",
+   "Sistemas automáticos não podem, sozinhos, negar, suspender ou cancelar a entrega quando a decisão depender de avaliação clínica ou administrativa."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, pacientes autorizados ficam sem saber quando o remédio em falta volta ao estoque. O autor afirma que o texto usa sistemas já existentes do SUS para identificar esses pacientes e avisá-los, sem criar banco de dados paralelo. Ele espera reduzir deslocamentos desnecessários, sobretudo de quem faz tratamento contínuo ou mora em locais de difícil acesso.",
+  "depende_de": "Entra em vigor 180 dias após a publicação, depende de regulamento do Poder Executivo e de dinheiro no orçamento, com estimativa de impacto se houver gasto novo.",
+  "gerado_em": "2026-12-22T04:50:20Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

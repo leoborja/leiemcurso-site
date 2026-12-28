@@ -1,0 +1,49 @@
+{
+ "id": 2608421,
+ "titulo": "Obriga o Banco Central a considerar a dívida pública com o mesmo peso da inflação ao definir os juros",
+ "tldr": [
+  "Ao fixar a Selic, o Banco Central passa a ter de avaliar o efeito sobre a dívida pública e justificar cada decisão. O texto cria um conselho consultivo e metas para a dívida.",
+  "Banco Central, Copom, Ministério da Fazenda, Conselho Monetário Nacional e Tribunal de Contas da União.",
+  "Apresentado em 11/03/2026, aguarda despacho do Presidente da Câmara para seguir às comissões."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T02:04:22Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2608421",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3096188",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei Complementar nº 179, de 2021"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "5336073e8e8c170f",
+ "hash_tramitacao": "a67a5d2bbf6dc7ef",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Banco Central tem autonomia desde 2021 e define a Selic por meio do Copom. A Selic também corrige grande parte da dívida pública federal.",
+  "na_pratica": [
+   "O Copom deve publicar, a cada decisão de juros, estimativa do efeito sobre o custo da dívida no ano e nos dois seguintes.",
+   "O Banco Central fica proibido de justificar decisões só com expectativas de inflação, sem publicar os efeitos sobre a dívida.",
+   "Um novo conselho, presidido pelo chefe do Banco Central, emite pareceres não obrigatórios sobre as decisões do Copom.",
+   "O Banco Central deve ir às comissões de finanças da Câmara e do Senado pelo menos duas vezes por ano."
+  ],
+  "hoje": "A lei dá ao Banco Central o objetivo principal de manter os preços estáveis e, como objetivos secundários, cuidar do sistema financeiro, suavizar a atividade econômica e fomentar o emprego.",
+  "segundo_o_autor": "Segundo a justificação, ao subir os juros para conter a inflação o Banco Central encarece a dívida pública, o que pode alimentar novas altas. O autor afirma que exigir justificativa explícita dos efeitos fiscais traz transparência sem tirar a autonomia do banco. Ele compara com o banco central dos Estados Unidos, que tem dois objetivos de igual peso.",
+  "depende_de": "O Banco Central tem 180 dias para adaptar o Copom e publicar o primeiro relatório; o conselho deve ser instalado em 90 dias.",
+  "gerado_em": "2026-12-15T02:04:22Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

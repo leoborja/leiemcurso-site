@@ -1,0 +1,51 @@
+{
+ "id": 2220701,
+ "titulo": "Exige guia de transporte para o ouro e cria crimes para quem compra ou transporta minério sem documento",
+ "tldr": [
+  "O ouro levado do garimpo até o primeiro comprador passa a precisar de guia de transporte emitida pelo dono da permissão de lavra. Comprar, guardar ou transportar minério sem guia vira crime.",
+  "Garimpeiros, donos de permissão de lavra, compradores de ouro, transportadores e a Agência Nacional de Mineração.",
+  "Aguarda definição de encaminhamento na Câmara desde 24/04/2024, em regime de prioridade. Outros projetos tramitam juntos com ele."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:21:40Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2220701",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1808377",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 12.844, de 2013",
+  "Lei nº 7.766, de 1989",
+  "Lei nº 9.605, de 1998"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "7942234bbbc24c53",
+ "hash_tramitacao": "dbd4f6cefaaf70e8",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Permissão de Lavra Garimpeira é a autorização para extrair ouro em garimpo. A Lei 12.844, de 2013, regula a compra, a venda e o transporte desse ouro, e a Agência Nacional de Mineração fiscaliza a atividade.",
+  "na_pratica": [
+   "A guia de transporte deve informar a massa do ouro bruto, a origem e o destino, e perde a validade após a venda, com o número registrado na nota fiscal.",
+   "Quem compra mineral para comércio ou indústria sem exigir a guia do vendedor fica sujeito a detenção de seis meses a um ano e multa.",
+   "Quem comercializa produtos da União sem autorização legal fica sujeito a detenção de seis meses a três anos e multa, com aumento se o minério vier de unidade de conservação.",
+   "Fiscais ambientais e agentes das Capitanias dos Portos passam a poder fiscalizar e autuar esses crimes."
+  ],
+  "hoje": "Hoje, do garimpo ao primeiro comprador, basta em geral cópia do título de lavra; garimpeiros e outros terceiros precisam ainda de autorização do titular. Após a primeira venda, basta a nota fiscal.",
+  "segundo_o_autor": "Segundo a justificação, o garimpo ilegal de ouro na Amazônia contamina rios com mercúrio e invade terras indígenas. O autor afirma que basta portar cópia de uma permissão de lavra obtida com terceiros para transportar ouro ilegal. Para ele, controlar o transporte e a venda dificulta o comércio do ouro ilegal. O autor cita que Roraima, sem nenhuma lavra legal, teve o ouro como segundo maior produto de exportação.",
+  "depende_de": "A Agência Nacional de Mineração deve regulamentar a guia em 180 dias; as penas só valem depois que o regulamento for implementado, em até 1 ano.",
+  "gerado_em": "2026-12-22T15:21:40Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

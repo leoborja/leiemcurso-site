@@ -1,0 +1,48 @@
+{
+ "id": 2095029,
+ "titulo": "Recalcula a divisão do Fundo Partidário e do tempo de rádio e TV pelo tamanho atual das bancadas",
+ "tldr": [
+  "A divisão do dinheiro do Fundo Partidário e do horário gratuito de rádio e TV passa a seguir o tamanho de cada bancada na Câmara no dia da publicação da lei. A regra vale só até o fim da legislatura.",
+  "As legendas políticas e a Justiça Eleitoral, que divide os recursos.",
+  "Está na Comissão de Constituição e Justiça da Câmara, aguardando relator. O último relator devolveu o projeto sem parecer em 10/02/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T01:03:25Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2095029",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1485390",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.504, de 1997",
+  "Lei nº 9.096"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "2ab04166e6b0bf10",
+ "hash_tramitacao": "9500bef76f9eef28",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Fundo Partidário é dinheiro público que o Tribunal Superior Eleitoral divide entre as legendas. O horário eleitoral gratuito é transmitido por rádios e TVs antes das eleições, e o tempo também é dividido entre elas.",
+  "na_pratica": [
+   "As legendas passam a receber dinheiro do Fundo Partidário e tempo de propaganda conforme o número de deputados que têm na data da publicação da lei.",
+   "Ao fim da legislatura, voltam a valer as regras de divisão anteriores."
+  ],
+  "hoje": "A maior parte do Fundo Partidário é dividida conforme os votos que cada legenda teve na última eleição para deputado federal.",
+  "segundo_o_autor": "Segundo a justificação, as bancadas mudaram desde a eleição por causa da reforma política, da criação de novas siglas e de outros fatores. Para a autora, medir a força das legendas pelo resultado da eleição passada mostra uma situação que já não existe. Ela propõe recalcular a divisão com base no tamanho das bancadas na data da lei.",
+  "depende_de": "Entra em vigor na data da publicação e vale só até o fim da legislatura.",
+  "gerado_em": "2026-12-23T01:03:25Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "id": 2356267,
+ "titulo": "Proíbe delegar o poder de classificar informações federais como secretas ou ultrassecretas",
+ "tldr": [
+  "Só as autoridades listadas na Lei de Acesso à Informação poderão classificar dados como secretos ou ultrassecretos, sem repassar essa tarefa. Ministros terão 30 dias para confirmar sigilos ultrassecretos dados por comandantes militares e diplomatas.",
+  "Autoridades da administração pública federal e cidadãos que pedem informações ao governo federal.",
+  "Veio do Senado. Recebeu parecer pela aprovação na Comissão de Administração e Serviço Público em 10/06/2025 e está pronto para votação nessa comissão."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "justificacao_senado",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:09:33Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2356267",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2258683",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 12.527, de 2011"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "22c5c330a917e5b0",
+ "hash_tramitacao": "8293f0e6dead785c",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Lei de Acesso à Informação garante o acesso a dados públicos e define quem pode torná-los sigilosos. O grau ultrassecreto é dado por autoridades como presidente, ministros, comandantes militares e chefes de missões diplomáticas.",
+  "na_pratica": [
+   "Autoridades federais com poder de classificar dados como ultrassecretos ou secretos deixam de poder delegar essa tarefa a outros agentes.",
+   "Ministros passam a ter até 30 dias para confirmar o sigilo ultrassecreto dado pelos comandantes das Forças Armadas e pelos chefes de missões diplomáticas.",
+   "O texto também prevê confirmação em até 30 dias, pela autoridade que delegou, das informações classificadas por delegação."
+  ],
+  "hoje": "A lei permite delegar a classificação secreta e ultrassecreta a outro agente público, sem nova delegação. O prazo para ministros confirmarem o sigilo de militares e diplomatas fica para regulamento.",
+  "segundo_o_autor": "Segundo a justificação, um decreto de 2019 ampliou o número de pessoas no governo federal com poder de tornar documentos secretos ou ultrassecretos. O autor cita que 717 pessoas passariam a poder usar o grau mais alto de sigilo. Ele afirma que exigir confirmação em até 30 dias pela autoridade que delegou dá mais transparência à administração.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-23T00:09:33Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

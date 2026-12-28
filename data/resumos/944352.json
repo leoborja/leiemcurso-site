@@ -1,0 +1,45 @@
+{
+ "id": 944352,
+ "titulo": "Obriga secretarias estaduais de saúde a garantir dantrolene sódico em hospitais de referência",
+ "tldr": [
+  "Cada estado deve comprar o dantrolene sódico, remédio para a síndrome da hipertermia maligna, e deixá-lo em hospitais de referência por região, que avisam os demais hospitais.",
+  "Secretarias estaduais de saúde, hospitais públicos e privados e pacientes submetidos a anestesia geral.",
+  "Aguarda parecer na Comissão de Saúde da Câmara; o último andamento foi o fim do prazo para emendas, em 19/04/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T16:05:17Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=944352",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1296807",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "b75f6a6b39cedfc8",
+ "hash_tramitacao": "015fe48003efcfcf",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A síndrome da hipertermia maligna é uma reação que pode surgir durante anestesia geral. O dantrolene sódico é o remédio usado para tratá-la; pelo texto, as secretarias estaduais de saúde compram e distribuem o medicamento.",
+  "na_pratica": [
+   "Secretarias estaduais de saúde devem organizar a oferta do dantrolene sódico ou similar nas redes hospitalares públicas e privadas, por critérios regionais.",
+   "A divisão regional é feita ouvindo a comissão que reúne o estado e os municípios no SUS.",
+   "Hospitais de referência devem informar aos hospitais da região que têm o remédio e como obtê-lo, e avisar a secretaria quando faltar.",
+   "A secretaria estadual deve ser ressarcida quando o remédio for usado em internações fora do SUS."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, que reproduz um projeto de 1999, a síndrome é hereditária e muitos só a descobrem ao receber anestesia geral. O autor afirma que, sem o remédio aplicado com urgência, o paciente pode morrer, e que a maioria dos hospitais não o compra por ser caro. O texto cita que o remédio custa cerca de 500 dólares por ampola.",
+  "depende_de": "Entra em vigor na publicação; o texto põe a compra a cargo das secretarias estaduais, mas não indica a fonte dos recursos.",
+  "gerado_em": "2026-12-22T16:05:17Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

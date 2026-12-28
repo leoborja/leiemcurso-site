@@ -1,0 +1,49 @@
+{
+ "id": 2642493,
+ "titulo": "Obriga a empresa a pagar salário ao empregado que o INSS dá alta e o médico da empresa considera inapto",
+ "tldr": [
+  "Se o INSS encerrar o auxílio e o médico da empresa barrar a volta ao trabalho, a empresa paga o salário até nova perícia. O INSS ressarce a empresa se o benefício for concedido.",
+  "Trabalhadores com carteira que recebiam auxílio-doença ou aposentadoria por invalidez, seus empregadores e o INSS.",
+  "Aguarda designação de relator na Comissão de Previdência, Assistência Social, Infância, Adolescência e Família, onde chegou em 23/11/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:37:17Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2642493",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3169965",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.213, de 1991"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "684faea76c96a50f",
+ "hash_tramitacao": "71523ad556c5868a",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O auxílio-doença é pago pelo INSS ao trabalhador afastado por doença, depois de uma perícia médica. O impasse ocorre quando o INSS dá alta, mas o médico da empresa diz que a pessoa não pode voltar a trabalhar.",
+  "na_pratica": [
+   "Empregadores passam a ter de pagar o salário integral do empregado considerado inapto pelo médico da empresa até a nova perícia do INSS.",
+   "O INSS devolve à empresa o que ela pagou entre o 16º e o 60º dia de afastamento, se a nova perícia conceder o benefício, descontando das contribuições devidas.",
+   "Se a nova perícia demorar mais de 45 dias, o INSS paga o benefício do 46º ao 60º dia, salvo se o atraso for culpa só do trabalhador.",
+   "O trabalhador não pode ficar sem salário nem benefício durante todo o afastamento."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, existe o chamado limbo previdenciário: o trabalhador recebe alta do INSS, é barrado pela empresa e fica sem salário e sem benefício. O autor cita que o INSS fez mais de 9,3 milhões de perícias em 2025. Segundo ele, dividir a conta entre empresa e INSS, com ressarcimento automático, protege o trabalhador sem sobrecarregar a empresa e reduz processos na Justiça.",
+  "depende_de": "A forma de descontar o ressarcimento das contribuições da empresa depende de regulamentação pelo Poder Executivo; o restante vale na publicação.",
+  "gerado_em": "2026-12-23T00:37:17Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

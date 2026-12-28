@@ -1,0 +1,48 @@
+{
+ "id": 2474061,
+ "titulo": "Obriga recadastramento biométrico de eleitores em cidades com mais eleitores que habitantes",
+ "tldr": [
+  "Onde o número de eleitores for igual ou maior que a população medida pelo IBGE, a Justiça Eleitoral fará recadastramento com digitais e prova de residência no ano anterior às eleições municipais. Quem faltar terá o título suspenso.",
+  "Eleitores e Justiça Eleitoral de municípios em que o número de eleitores registrados é igual ou maior que o de habitantes.",
+  "Pronto para votação na Comissão de Constituição e Justiça e de Cidadania, onde o relator deu parecer pela aprovação com substitutivo em 09/12/2026. Depois vai ao Plenário."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T03:41:12Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2474061",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2830599",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.504, de 1997"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "f49af80d71b1037d",
+ "hash_tramitacao": "dac44852b5fcb4e3",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Lei das Eleições traz as regras gerais das eleições no país. A biometria é o registro das impressões digitais do eleitor, usado para identificá-lo na votação.",
+  "na_pratica": [
+   "A Justiça Eleitoral deve recadastrar os eleitores, com coleta de digitais e comprovação de domicílio, nos municípios com eleitores em número igual ou maior que o de habitantes.",
+   "O recadastramento ocorre no ano anterior às eleições municipais, com ampla divulgação e prazo definido pela Justiça Eleitoral.",
+   "O eleitor que não se recadastrar no prazo tem o título suspenso até regularizar a situação."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, há municípios com mais eleitores registrados do que habitantes, o que levanta dúvidas sobre o cadastro eleitoral. O autor cita Santa Tereza, no Rio Grande do Sul, com 1.800 eleitores para 1.531 habitantes. Ele afirma que digitais e prova de residência dificultam fraudes e garantem que só eleitores ligados à cidade votem.",
+  "depende_de": "Entra em vigor na publicação; o prazo do recadastramento é definido pela Justiça Eleitoral.",
+  "gerado_em": "2026-12-22T03:41:12Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

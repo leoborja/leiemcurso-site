@@ -1,0 +1,51 @@
+{
+ "id": 2605498,
+ "titulo": "Obriga operadoras de celular a entregar à defesa civil dados de localização de aparelhos em desastres",
+ "tldr": [
+  "Em desastre reconhecido, as operadoras de telefonia devem enviar em até 6 horas o código de identificação (IMEI) e a última localização dos celulares ativos na área atingida, sem precisar de ordem judicial.",
+  "Empresas de telecomunicações, a Anatel, órgãos de defesa civil, municípios e pessoas com celular em áreas atingidas por desastres.",
+  "Está pronta para votação na Comissão de Comunicação da Câmara, onde o relator deu parecer pela aprovação com texto alternativo. Foi retirada de pauta em 09/12/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T03:41:12Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2605498",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3090000",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 12.608, de 2012",
+  "Lei nº 9.472, de 1997",
+  "Lei nº 13.709, de 2018"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "a89cd6629c6d2ef3",
+ "hash_tramitacao": "dd3d0813342d1a02",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A defesa civil é o sistema público que previne e responde a desastres, definidos em lei como eventos naturais ou causados pelo homem que trazem danos humanos, materiais ou ambientais. A Anatel é a agência que regula as telecomunicações.",
+  "na_pratica": [
+   "Operadoras de telecomunicações passam a ter de entregar, em até 6 horas após pedido formal da Anatel ou da defesa civil, o IMEI e a última localização dos celulares ativos na área atingida.",
+   "Operadoras devem manter canais dedicados e equipes técnicas disponíveis o tempo todo para atender esses pedidos com urgência.",
+   "Os dados só podem ser usados para localizar, resgatar e proteger vítimas, e devem ficar em sigilo depois que a emergência acaba.",
+   "Municípios passam a ter de criar protocolos com o setor de telecomunicações para localizar pessoas desaparecidas ou soterradas."
+  ],
+  "hoje": "Hoje, o artigo alterado na Lei Geral de Telecomunicações trata só do compartilhamento de redes entre operadoras, e a lista de tarefas dos municípios na defesa civil não inclui acordos com operadoras sobre localização.",
+  "segundo_o_autor": "Segundo a justificação, em desastres a obtenção desses dados depende muitas vezes de trâmites ou ordens judiciais incompatíveis com a urgência. O autor afirma que o prazo de 6 horas cria um padrão nacional de resposta. Ele diz que as redes já registram a localização aproximada dos aparelhos e que a lei de proteção de dados permite usar dados sem consentimento para proteger a vida.",
+  "depende_de": "Entra em vigor na publicação; quem atrasar a entrega fica sujeito às punições previstas em lei, inclusive na legislação de telecomunicações.",
+  "gerado_em": "2026-12-22T03:41:12Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

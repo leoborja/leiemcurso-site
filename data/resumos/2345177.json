@@ -1,0 +1,48 @@
+{
+ "id": 2345177,
+ "titulo": "Fixa prazo de 30 dias para entregar exames de suspeita de câncer e obriga a informar prazos ao paciente",
+ "tldr": [
+  "O prazo para iniciar o tratamento do câncer no SUS passaria a contar mesmo sem o diagnóstico registrado no prontuário, e os resultados de exames de suspeita teriam de ser entregues em até 30 dias.",
+  "Pacientes com câncer ou suspeita da doença atendidos no SUS e os profissionais de saúde que os atendem.",
+  "Tramita apensado a outros projetos na Comissão de Finanças e Tributação; o conjunto voltou à relatora em 16/03/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T01:03:25Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2345177",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2227920",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 12.732, de 2012"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "d7fb318739b23bcf",
+ "hash_tramitacao": "7268d93338ae1c42",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Lei dos 60 Dias garante ao paciente com câncer o início do tratamento gratuito no SUS em até 60 dias após o diagnóstico em laudo, e exames de suspeita feitos em até 30 dias.",
+  "na_pratica": [
+   "A contagem dos 60 dias para o primeiro tratamento começa mesmo que o diagnóstico ainda não esteja registrado no prontuário.",
+   "Nos casos de suspeita de câncer, o resultado dos exames deve ser entregue ao paciente em até 30 dias.",
+   "Profissionais de saúde passam a ter de informar o paciente sobre os prazos para começar o tratamento e para fazer e receber exames."
+  ],
+  "hoje": "A lei já fixa 60 dias para o primeiro tratamento, contados do laudo, e 30 dias para fazer os exames de suspeita, mas não fixa prazo para entregar o resultado.",
+  "segundo_o_autor": "Segundo a justificação, o prazo de 60 dias é descumprido e os sistemas de registro do Ministério da Saúde apresentam falhas. O autor cita pesquisa segundo a qual 65,7% das mulheres com câncer de mama sem plano de saúde demoram mais de 60 dias para iniciar o tratamento. Ele afirma que o início do tratamento não pode depender do sistema e que há pacientes que esperam oito meses pelo resultado do exame.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-23T01:03:25Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

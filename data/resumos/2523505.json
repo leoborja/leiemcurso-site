@@ -1,0 +1,48 @@
+{
+ "id": 2523505,
+ "titulo": "Fixa prazo para o INSS concluir revisões de benefício e cria multa por atraso ou erro na análise",
+ "tldr": [
+  "O INSS passa a ter 30 dias para concluir uma revisão de benefício, ou 90 dias se o segurado trouxer novos elementos. Se atrasar ou negar por erro, paga multa ao segurado.",
+  "Segurados e beneficiários da Previdência Social que pedem revisão de benefício, e o INSS.",
+  "Pronta para votação na Comissão de Previdência, Assistência Social, Infância, Adolescência e Família, com parecer pela aprovação com mudanças; prazo de emendas encerrado em 28/10/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:56:56Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2523505",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2931635",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.213, de 1991"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "84a22a53a4a535cc",
+ "hash_tramitacao": "e9e2e83995381ae0",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A revisão é o pedido que o segurado faz para o INSS reexaminar um benefício negado, cortado ou calculado com valor errado. O pagamento dos benefícios sai da Previdência Social.",
+  "na_pratica": [
+   "O INSS deve concluir a revisão em até 30 dias sem documentos novos, ou em até 90 dias quando o segurado juntar fatos ou provas que não estavam na análise inicial.",
+   "Se aprovar a revisão fora do prazo, o INSS paga multa diária de 1% da renda mensal inicial ou da diferença apurada, por no máximo 180 dias.",
+   "Quando se constatar que o benefício foi negado por erro, o INSS paga ao segurado, além da multa, um valor igual à renda mensal inicial do benefício."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o processo de revisão é demorado e prejudica segurados doentes, idosos ou em licença-maternidade, que acabam recorrendo à Justiça. O autor afirma que os atrasos não trazem consequência para a Previdência e que a multa estimula a rapidez e repara o segurado sem processo judicial. Ele diz que o conceito de novos elementos já é usado em norma interna do INSS.",
+  "depende_de": "Entra em vigor na data da publicação; o texto não indica a fonte dos recursos para as multas.",
+  "gerado_em": "2026-12-22T04:56:56Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

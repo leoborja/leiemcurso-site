@@ -1,0 +1,45 @@
+{
+ "id": 2190073,
+ "titulo": "Cria regras para registro de institutos de pesquisa e para realização e divulgação de pesquisas eleitorais",
+ "tldr": [
+  "Institutos de pesquisa passam a ter de se registrar no Tribunal Superior Eleitoral e registrar cada pesquisa eleitoral com 5 dias de antecedência, com dados de custo, contratante e método. O texto prevê punições para fraude.",
+  "Institutos de pesquisa, estatísticos, contratantes de pesquisas, veículos que as divulgam, candidatos e a Justiça Eleitoral.",
+  "Aguarda novo relator na Comissão de Constituição e Justiça da Câmara; o anterior deixou a comissão em 31/01/2026. Último andamento em 13/03/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T01:03:25Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2190073",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1702582",
+ "inteiro_teor": "cortado",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "15281d22872c7d6b",
+ "hash_tramitacao": "35ac59fa17aee1db",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Pesquisas eleitorais medem a intenção de voto e a opinião dos eleitores sobre candidatos. Hoje elas são reguladas por alguns artigos da Lei das Eleições, que o projeto revoga e substitui por uma lei própria.",
+  "na_pratica": [
+   "Empresas só podem fazer pesquisa eleitoral se registradas no TSE como instituto, com estatístico responsável inscrito no Conselho Federal de Estatística.",
+   "Cada pesquisa deve ser registrada no TSE 5 dias antes, com contratante, valor, origem do dinheiro, amostra, margem de erro e questionário.",
+   "Os questionários devem listar todos os candidatos ao cargo, em ordem alfabética.",
+   "Em caso de fraude, o instituto perde o registro e ele e seu estatístico ficam impedidos por pelo menos 8 anos."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a Lei das Eleições já trata das pesquisas, mas as regras precisam ser mais claras e previsíveis. O autor afirma que o texto reconhece o papel das pesquisas no debate eleitoral e cria instrumentos para evitar seu uso para manipular o eleitor. Segundo ele, as regras incorporam práticas internacionais e devem aumentar a confiança nos institutos.",
+  "depende_de": "O TSE deve regulamentar a lei, que entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-23T01:03:25Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

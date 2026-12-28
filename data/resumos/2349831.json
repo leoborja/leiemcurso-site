@@ -1,0 +1,49 @@
+{
+ "id": 2349831,
+ "titulo": "Cria empréstimo com juros limitados para quitar dívidas de cartão, cheque especial e crédito pessoal",
+ "tldr": [
+  "Pessoas de baixa renda com dívidas atrasadas poderiam pegar um empréstimo único de até 20 salários mínimos, com juros até a Selic e sem IOF, para quitar essas dívidas, com garantia do FAT.",
+  "Pessoas com renda de até 2 salários mínimos e dívidas atrasadas há mais de 6 meses em bancos, além de bancos públicos e privados.",
+  "Arquivado em 05/09/2023, declarado prejudicado após o Plenário da Câmara aprovar o texto do projeto ao qual estava apensado."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T16:33:16Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2349831",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2239038",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 7.998, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "937915655e03d1f0",
+ "hash_tramitacao": "5fa27762ac5423a6",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O FAT (Fundo de Amparo ao Trabalhador) é um fundo federal ligado ao Ministério do Trabalho que paga o seguro-desemprego e o abono salarial e financia programas de qualificação e desenvolvimento.",
+  "na_pratica": [
+   "Pessoas com renda de até 2 salários mínimos e dívidas atrasadas há mais de 6 meses poderiam contratar, uma única vez, até 20 salários mínimos.",
+   "O empréstimo teria juros anuais não maiores que a Selic, sem IOF, e prazo de 36 a 72 meses.",
+   "Bancos públicos operariam o programa com dinheiro próprio, podendo fazer convênio com bancos privados; o FAT garantiria as operações.",
+   "Quem contratar continua obrigado a pagar as parcelas e pode ser cobrado por todas as formas legais."
+  ],
+  "hoje": "A lei do FAT destina o fundo ao seguro-desemprego, ao abono salarial e ao financiamento de educação profissional e desenvolvimento econômico; o projeto inclui o novo programa.",
+  "segundo_o_autor": "Segundo a justificação, a inadimplência cresce e o cartão de crédito, com juros altos, é o principal motivo das dívidas. O autor cita que o endividamento atinge 78% das famílias. Ele afirma que a lei de 2021 contra o superendividamento não criou meios de quitar dívidas e que o empréstimo com juros limitados à Selic, garantido pelo FAT, daria segurança aos bancos.",
+  "depende_de": "Ministérios da Fazenda e do Trabalho e o conselho do FAT devem definir as demais regras em até 180 dias; a garantia viria do FAT.",
+  "gerado_em": "2026-12-22T16:33:16Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

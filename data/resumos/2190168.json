@@ -1,0 +1,50 @@
+{
+ "id": 2190168,
+ "titulo": "Limita decisões individuais de ministros do STF que suspendem leis em caráter urgente",
+ "tldr": [
+  "Liminares em ações que questionam leis no STF passam a depender da maioria do tribunal. No recesso, na ação direta, só o presidente pode concedê-las, e fica proibida decisão individual contrária a decisão já tomada pelo plenário.",
+  "Ministros do Supremo Tribunal Federal e partes de ações que questionam leis no tribunal.",
+  "Pronto para votação na Comissão de Constituição e Justiça, com parecer favorável e substitutivo mantido em 25/11/2026; tramita junto com outros dois projetos."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:30:09Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2190168",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1702973",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.868",
+  "Lei nº 9.882, de 1999"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "daa1e45ab5a92a41",
+ "hash_tramitacao": "3aa7750c059598dc",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A ação direta de inconstitucionalidade e a arguição de descumprimento de preceito fundamental são ações no STF que questionam leis e atos do poder público. Nelas, o tribunal pode dar decisões urgentes e provisórias, chamadas liminares ou cautelares.",
+  "na_pratica": [
+   "Fora do recesso, a liminar em ação direta só pode ser dada pela maioria absoluta dos ministros.",
+   "No recesso, só o presidente do STF pode dar liminar em ação direta, em urgência excepcional e perigo de lesão grave; o plenário a analisa até a oitava sessão após a volta.",
+   "Na arguição, o relator só decide sozinho em extrema urgência e perigo de lesão grave, com fundamentação; no recesso, o presidente também pode dar liminar.",
+   "Fica proibida decisão individual em ação já decidida pelo plenário em sentido contrário, ou em outra ação sobre o mesmo tema já decidida em sentido contrário."
+  ],
+  "hoje": "Na arguição, o relator pode dar liminar sozinho em extrema urgência, perigo de lesão grave ou durante o recesso, sujeita a confirmação do plenário. Na ação direta, a regra da maioria absoluta não vale no recesso.",
+  "segundo_o_autor": "Segundo a justificação, o Judiciário tem tomado decisões que interferem em outros poderes e geram insegurança jurídica. O autor cita como exemplo uma liminar individual dada em 2018, no início do recesso, sobre prisão após segunda instância, contrária ao que o plenário havia decidido. Segundo ele, a regra atual permite que um relator espere o recesso para decidir sozinho, e o texto restringe isso.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-23T00:30:09Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

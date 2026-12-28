@@ -1,0 +1,44 @@
+{
+ "id": 2599294,
+ "titulo": "Obriga lojas a devolver no mesmo dia o dinheiro de compras canceladas pagas por Pix",
+ "tldr": [
+  "Quem vende e aceita cancelar uma compra paga por Pix deve devolver o valor integral no mesmo dia; se o cancelamento for após as 20h, até as 10h do dia útil seguinte.",
+  "Consumidores que pagam por Pix e fornecedores de bens e serviços, pessoas físicas ou empresas, que recebem por Pix.",
+  "Recebeu parecer pela aprovação na Comissão de Defesa do Consumidor em 24/07/2026 e está pronto para ser votado nessa comissão."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T05:44:18Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2599294",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3071966",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "c5009f1fbc34247b",
+ "hash_tramitacao": "0a83f6edbbda1494",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Pix é o sistema de pagamento instantâneo do Banco Central, que já tem em seu regulamento uma função própria para devolver valores.",
+  "na_pratica": [
+   "Fornecedores devem devolver o valor integral pela função de devolução do Pix no mesmo dia do cancelamento.",
+   "A devolução vai direto para a conta de origem, sem tarifa ou exigência ao consumidor, salvo comprovação mínima contra fraude.",
+   "Quem descumprir o prazo fica sujeito às penas do Código de Defesa do Consumidor, e o Banco Central pode punir as instituições do Pix."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a falta de prazo em lei faz consumidores esperarem dias ou semanas pela devolução de compras canceladas, o que contraria a lógica de um pagamento instantâneo. O autor afirma que um prazo único resolve isso e que a devolução tem custo baixo, por já existir no sistema. Ele espera menos reclamações no Procon e na Justiça.",
+  "depende_de": "Entra em vigor 90 dias depois de publicada.",
+  "gerado_em": "2026-12-22T05:44:18Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

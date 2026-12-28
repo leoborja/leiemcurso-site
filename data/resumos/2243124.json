@@ -1,0 +1,44 @@
+{
+ "id": 2243124,
+ "titulo": "Obriga a liberar na internet a consulta aos dados da própria habilitação e dos próprios veículos",
+ "tldr": [
+  "Motoristas passam a poder consultar pela internet os dados da sua carteira de habilitação, e donos de veículos, os dados dos carros que possuem.",
+  "Motoristas habilitados, proprietários de veículos e os órgãos de trânsito que mantêm os cadastros.",
+  "Virou a Lei nº 14.861, sancionada em 27/05/2024 e publicada em 28/05/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T00:16:27Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2243124",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1873519",
+ "inteiro_teor": "completo",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/L14861.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "3424db95b03fe447",
+ "hash_tramitacao": "905a6e04129287f5",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Renach é o cadastro nacional das carteiras de habilitação, e o Renavam é o cadastro nacional de veículos. Os dois fazem parte das regras do Código de Trânsito Brasileiro.",
+  "na_pratica": [
+   "O motorista habilitado passa a ter acesso, pela internet, aos dados da sua própria habilitação registrados no Renach.",
+   "O proprietário de veículo passa a ter acesso, pela internet, aos dados dos veículos registrados em seu nome no Renavam."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "",
+  "depende_de": "A regra entra em vigor 180 dias depois da publicação da lei.",
+  "gerado_em": "2026-12-15T00:16:27Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

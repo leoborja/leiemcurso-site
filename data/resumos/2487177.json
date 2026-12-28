@@ -1,0 +1,47 @@
+{
+ "id": 2487177,
+ "titulo": "Acaba com o valor máximo de financiamento do Fies para estudantes",
+ "tldr": [
+  "O órgão que administra o Fies deixa de poder fixar um limite máximo para o valor financiado. Só pode definir valores mínimos, conforme regras do Ministério da Educação.",
+  "Estudantes que usam o Fies, faculdades privadas cadastradas no programa e o Ministério da Educação.",
+  "Tramita junto com outra proposição na Comissão de Educação da Câmara, para onde foi enviado em 22/04/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T07:21:37Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2487177",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2867554",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 10.260, de 2001"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "dae325ea37de0397",
+ "hash_tramitacao": "af8f293f75b9dc52",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Fies é o programa federal que financia mensalidades de estudantes em faculdades privadas. A lei permite financiar até 100% das mensalidades, e as regras são aprovadas pelo comitê gestor do programa.",
+  "na_pratica": [
+   "O agente operador do Fies passa a poder fixar apenas valores mínimos de financiamento, e não mais valores máximos.",
+   "Estudantes de cursos com mensalidades altas deixam de ter o valor financiado limitado por um teto."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o teto do Fies impede estudantes de baixa renda de cursar Medicina, cujas mensalidades costumam passar do limite. O autor cita que o teto é de R$ 60 mil por semestre. Segundo ele, sem o teto esses estudantes poderiam financiar 100% do curso. Ele afirma que sobram muitas vagas do Fies a cada semestre e que, por isso, não haveria impacto no orçamento.",
+  "depende_de": "Entra em vigor na data da publicação; os valores mínimos dependem de regulamentação do Ministério da Educação.",
+  "gerado_em": "2026-12-22T07:21:37Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

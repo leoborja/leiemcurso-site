@@ -1,0 +1,48 @@
+{
+ "id": 2485228,
+ "titulo": "Cria multa de trânsito proporcional ao valor do carro para automóveis acima de R$ 250.000,00",
+ "tldr": [
+  "Donos de automóveis de valor acima de R$ 250.000,00 pagariam multa como percentual do valor do veículo, de 0,1% a 0,35% conforme a gravidade, em vez dos valores fixos.",
+  "Proprietários de automóveis de valor superior a R$ 250.000,00 e órgãos de trânsito; caminhões, ônibus e veículos de carga ficam de fora.",
+  "A Comissão de Viação e Transportes aprovou parecer pela rejeição em 17/06/2025. Sem recurso, o projeto foi arquivado em 09/07/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T16:27:58Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2485228",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2860262",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.503, de 1997"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "5f63905b4ce3bfeb",
+ "hash_tramitacao": "75e74ceee70e0bb7",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Código de Trânsito Brasileiro divide as infrações em leves, médias, graves e gravíssimas, cada uma com um valor de multa definido em lei.",
+  "na_pratica": [
+   "Donos de carros acima de R$ 250.000,00 pagam 0,35% do valor do veículo em infração gravíssima, 0,2% na grave, 0,15% na média e 0,1% na leve.",
+   "O Contran, conselho federal de trânsito, define como calcular o valor de mercado do veículo, com atualização anual.",
+   "Multas aplicadas e ainda não pagas até a nova lei valer seguem a nova regra se ela for mais vantajosa para o infrator."
+  ],
+  "hoje": "As multas têm valor fixo para todos os veículos: R$ 293,47 na gravíssima, R$ 195,23 na grave, R$ 130,16 na média e R$ 88,38 na leve.",
+  "segundo_o_autor": "Segundo a justificação, multas de valor fixo pesam muito para donos de carros baratos e pouco para donos de carros de luxo. O autor afirma que ligar a multa ao valor do veículo torna a punição proporcional à condição financeira. Ele cita que, em 2024, o Brasil registrou pelo menos 50 mortes em acidentes envolvendo carros de luxo.",
+  "depende_de": "Entra em vigor 180 dias após a publicação; o Poder Executivo tem 90 dias para regulamentar e o Contran define o valor de mercado.",
+  "gerado_em": "2026-12-22T16:27:58Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

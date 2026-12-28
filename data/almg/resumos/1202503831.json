@@ -1,0 +1,45 @@
+{
+ "id": 1202503831,
+ "titulo": "Permite pagar com PIX débitos de IPVA durante blitz de trânsito para evitar a remoção do veículo",
+ "tldr": [
+  "Quem for parado em fiscalização de trânsito com o veículo irregular só por dívida de tributos poderá pagar na hora por PIX e ter o carro liberado após a confirmação eletrônica.",
+  "Proprietários e condutores de veículos em Minas Gerais, agentes de trânsito e o Poder Executivo estadual.",
+  "Está na Comissão de Fiscalização Financeira e Orçamentária desde 10/03/2026, aguardando relator. Antes, a Comissão de Administração Pública aprovou parecer favorável na forma de um substitutivo (texto alternativo)."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T03:36:57Z",
+ "revisado": false,
+ "url_fonte": "https://www.almg.gov.br/projetos-de-lei/PL/3831/2025",
+ "url_inteiro_teor": "https://www.almg.gov.br/atividade-parlamentar/projetos-de-lei/texto/?tipo=PL&num=3831&ano=2025",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "dc04e4ff81479d7f",
+ "hash_tramitacao": "dc72557af38c9c87",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O IPVA é o imposto estadual cobrado todo ano dos donos de veículos. A lei do IPVA em Minas já permite quitar débitos do veículo no momento da abordagem para evitar que ele seja levado ao pátio.",
+  "na_pratica": [
+   "Condutores abordados podem pagar na hora, por PIX ou outro pagamento instantâneo, tributos e encargos ligados ao veículo.",
+   "O Poder Executivo deve oferecer um sistema digital, acessível aos agentes de trânsito, que emita guias e confirme o pagamento em tempo real.",
+   "O veículo é liberado após a confirmação, desde que não haja outra irregularidade que justifique remoção ou apreensão.",
+   "O agente público que causar remoção indevida, por falta do sistema ou por não conferir o comprovante, responde administrativa e civilmente e, quando cabível, penalmente."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a regra que permite quitar débitos na abordagem esbarra na demora da compensação bancária, que pode levar até três dias úteis. O autor afirma que o PIX liquida o pagamento na hora e que um sistema integrado dá às autoridades a confirmação imediata. Ele diz ainda que a medida reduz gastos do Estado com remoção e guarda de veículos em pátios.",
+  "depende_de": "O texto obriga o Poder Executivo a criar o sistema digital integrado, mas não indica prazo nem fonte dos recursos.",
+  "gerado_em": "2026-12-15T03:36:57Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

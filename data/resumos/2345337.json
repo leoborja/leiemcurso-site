@@ -1,0 +1,51 @@
+{
+ "id": 2345337,
+ "titulo": "Muda regras de impostos sobre o transporte de gás natural por gasodutos",
+ "tldr": [
+  "O transporte de gás natural por gasodutos deixa de pagar ISS, imposto municipal, e passa a ter regras próprias de ICMS, imposto estadual, incluindo onde e quando a cobrança ocorre. Biogás e biometano passam a ter o mesmo tratamento do gás natural.",
+  "Empresas de transporte e distribuição de gás canalizado, quem contrata esse transporte, estados e municípios.",
+  "Tramita com prioridade. Aguarda parecer na Comissão de Minas e Energia, que designou novo relator em 17/06/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T01:17:46Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2345337",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2228256",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 14.134, de 2021",
+  "Lei Complementar nº 116, de 2003",
+  "Lei Complementar nº 87, de 1996"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "7aea6085204b0b64",
+ "hash_tramitacao": "cbd985e1751f201a",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Nova Lei do Gás, de 2021, permite que a entrada e a saída do gás na rede de gasodutos sejam contratadas separadamente. O ICMS é cobrado pelos estados sobre mercadorias e transporte entre cidades; o ISS é cobrado pelos municípios sobre serviços.",
+  "na_pratica": [
+   "O transporte e a movimentação de gás natural por gasodutos passam a ficar fora da cobrança do ISS municipal.",
+   "Quando a entrada e a saída do gás ficam no mesmo estado, a operação passa a ser tratada como transporte entre cidades, sujeita ao ICMS.",
+   "O ICMS passa a ser devido no local do ponto de entrada previsto em contrato, mesmo que o gás físico percorra outro caminho, e a cobrança começa na injeção do gás.",
+   "Biogás, biometano e gases equivalentes que atendam às regras da ANP, agência do petróleo, passam a ter o mesmo tratamento do gás natural nesses impostos."
+  ],
+  "hoje": "O ISS hoje não incide sobre exportação de serviços, trabalho com vínculo de emprego e operações bancárias, sem menção ao gás. O ICMS incide sobre transporte entre estados e entre cidades, por qualquer via.",
+  "segundo_o_autor": "Segundo a justificação, a Nova Lei do Gás abriu o mercado, mas criou dúvidas sobre como tributar o transporte, porque o gás de vários donos se mistura nos dutos e o caminho físico não coincide com o contratual. O autor afirma que isso pode gerar disputas entre estados e municípios sobre quem cobra. Segundo ele, o texto define regras claras e reduz a incerteza, o que favorece a concorrência no setor.",
+  "depende_de": "Entra em vigor na publicação, mas a regra do ICMS para transporte dentro do mesmo estado só vale a partir do 1º dia do 4º mês seguinte.",
+  "gerado_em": "2026-12-23T01:17:46Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "id": 996988,
+ "titulo": "Cria programa federal que devolve ao consumidor parte do PIS ou da Cofins quando ele pede nota fiscal",
+ "tldr": [
+  "Quem pedir nota fiscal com CPF ou CNPJ recebe créditos de até 30% do PIS ou da Cofins pagos pela loja, para abater no Imposto de Renda; quem não paga IR pode receber em conta bancária.",
+  "Consumidores pessoas físicas e algumas empresas, comércios e prestadores de serviço contribuintes do PIS e da Cofins, e a Receita Federal.",
+  "Aprovado com substitutivo na Comissão de Indústria, Comércio e Serviços em 10/12/2024; aguarda relator na Comissão de Finanças e Tributação, com 2 projetos apensados."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T01:27:57Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=996988",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1309163",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 10.406, de 2002"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "97dbd6a684c05508",
+ "hash_tramitacao": "0fa76367080054a3",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "PIS e Cofins são contribuições federais pagas pelas empresas sobre suas vendas. O texto cria um programa nos moldes da Nota Fiscal Paulista, com créditos pagos pelo Tesouro Nacional e administrados pela Receita Federal.",
+  "na_pratica": [
+   "Quem compra com nota fiscal identificada ganha crédito de até 30% do PIS ou da Cofins recolhido pelo vendedor, para abater no Imposto de Renda.",
+   "Ficam fora compras de energia, combustíveis, comunicação, serviços bancários, de ambulantes, feirantes e produtores rurais, e compras de órgãos públicos.",
+   "Créditos não usados em dois anos são cancelados; só pessoas físicas podem transferi-los.",
+   "A loja que não identificar o comprador na nota, quando pedido, paga multa de R$ 100,00 por documento."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o texto se inspira na Nota Fiscal Paulista, do Estado e da Prefeitura de São Paulo. O autor afirma que o programa paulista elevou a arrecadação e reduziu a sonegação. Estendido ao país, ele conscientizaria a população a exigir nota fiscal.",
+  "depende_de": "Produz efeitos trinta dias após a regulamentação pelo Poder Executivo; os gastos saem do orçamento da União, em programa da Receita Federal.",
+  "gerado_em": "2026-12-23T01:27:57Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

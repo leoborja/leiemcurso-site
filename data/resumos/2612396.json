@@ -1,0 +1,51 @@
+{
+ "id": 2612396,
+ "titulo": "Cria regras de proteção de dados de crianças na internet e proíbe publicidade direcionada a elas",
+ "tldr": [
+  "Contas de menores, identificadas pela idade ou por sinal de idade, passam a ter configurações seguras e controles para os pais já ligados. Ficam proibidas a criação de perfis de comportamento de menores e a publicidade dirigida a eles.",
+  "Crianças, adolescentes e famílias, além de plataformas digitais, redes sociais, lojas de aplicativos e empresas estrangeiras que atuam no Brasil.",
+  "Aguarda parecer na Comissão de Defesa do Consumidor da Câmara, com outro projeto apensado (tramita junto). O prazo de emendas terminou em 30/06/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T06:42:03Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2612396",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3105611",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 8.069, de 1990",
+  "Lei nº 12.965, de 2014",
+  "Lei nº 13.709, de 2018"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "9f4dc565616f4075",
+ "hash_tramitacao": "368535bed17a28cf",
+ "tentativa": 4,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A ANPD, Autoridade Nacional de Proteção de Dados, é o órgão federal que fiscaliza o uso de dados pessoais. Pelo texto, ela fica encarregada de fiscalizar as plataformas, credenciar auditorias e fixar os padrões técnicos.",
+  "na_pratica": [
+   "Plataformas passam a ter de verificar a idade preferencialmente por um 'sinal de idade', que indica a faixa etária sem identificar a pessoa.",
+   "Empresas ficam proibidas de traçar perfis de comportamento de menores e de mostrar a eles publicidade baseada em seus dados.",
+   "Serviços que afetem menores devem fazer uma avaliação de riscos específica e passar por auditorias certificadas pela ANPD.",
+   "Quem descumprir fica sujeito a sanções da ANPD proporcionais ao tamanho da empresa."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, crianças e adolescentes estão expostos à coleta de dados, à publicidade baseada em perfis e a mecanismos que estimulam o uso compulsivo. O autor afirma que a proteção desde a concepção dos serviços e a verificação de idade sem identificação enfrentam esses riscos. Ele lembra que a ANPD virou agência e foi encarregada da proteção de menores no ambiente digital.",
+  "depende_de": "A ANPD tem até 180 dias para regulamentar. A lei vale na publicação, mas as empresas têm prazos de adaptação que o trecho disponível do texto não detalha.",
+  "gerado_em": "2026-12-22T06:42:03Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

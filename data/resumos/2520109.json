@@ -1,0 +1,49 @@
+{
+ "id": 2520109,
+ "titulo": "Define prazos por nível de risco para órgãos federais decidirem pedidos e efeitos da falta de resposta",
+ "tldr": [
+  "Órgãos federais terão 30, 60 ou 90 dias para decidir pedidos, conforme o risco. Sem resposta, o caso passa ao chefe; em atividades simples, o pedido pode ser aprovado automaticamente.",
+  "Cidadãos e empresas que fazem pedidos a órgãos e entidades da administração pública federal, e os servidores que decidem esses pedidos.",
+  "Aguarda nova designação de relatoria na Comissão de Administração e Serviço Público da Câmara, onde foi devolvido sem parecer em 26/05/2026. Outro projeto (PL 947/2026) tramita junto."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T07:32:10Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2520109",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2925691",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.784, de 1999"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "7a0e89088f3835fd",
+ "hash_tramitacao": "1da8c74767bc6985",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A lei do processo administrativo federal define como órgãos e entidades federais analisam e decidem pedidos de cidadãos e empresas, com prazos e direitos dos interessados.",
+  "na_pratica": [
+   "Órgãos federais passam a ter 30 dias para atividades de baixo risco, 60 para médio e 90 para alto, contados do protocolo, com uma prorrogação de até metade do prazo.",
+   "Se o prazo vencer sem decisão, a autoridade superior assume e tem 15, 30 ou 45 dias para decidir, conforme o risco.",
+   "Se a autoridade superior não decidir em 15 dias, em atividade de baixo risco, vinculada e padronizada, o interessado pode entregar Declaração de Conformidade, aprovada se não houver resposta em 10 dias úteis.",
+   "A aprovação automática não vale para saúde, meio ambiente, defesa, sistema financeiro e tributário, propriedade intelectual e gastos públicos."
+  ],
+  "hoje": "Hoje, concluída a análise do processo, o órgão federal tem até 30 dias para decidir, prorrogáveis por mais 30 com justificativa, sem prazos diferentes por risco.",
+  "segundo_o_autor": "Segundo a justificação, a demora da burocracia prejudica cidadãos, empresas e o Estado, e o autor cita que empresas gastam 1.501 horas anuais para cumprir obrigações tributárias. Ele afirma que prazos por risco, a passagem do caso ao chefe e a declaração de conformidade enfrentam a falta de resposta. O autor compara com regras da União Europeia, da Espanha e do México.",
+  "depende_de": "Entra em vigor 120 dias após a publicação, só para processos novos; o Poder Executivo deve classificar as atividades por risco e regulamentar a lei por decreto.",
+  "gerado_em": "2026-12-22T07:32:10Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

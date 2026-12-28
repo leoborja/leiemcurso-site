@@ -1,0 +1,49 @@
+{
+ "id": 2555663,
+ "titulo": "Cria regras gerais para desenvolver e usar inteligência artificial no Brasil, com direitos e proibições",
+ "tldr": [
+  "Quem cria, distribui ou usa IA passa a ter deveres de transparência e controle de riscos. Cidadãos ganham direito a explicação e revisão humana de decisões automáticas de alto impacto, e alguns usos ficam proibidos.",
+  "Órgãos públicos, empresas e pessoas que desenvolvem, distribuem ou usam IA com efeitos no Brasil, e quem é afetado por esses sistemas.",
+  "Tramita junto com o PL 2338/2023 no Plenário da Câmara, que aprovou urgência para esse projeto em 16/12/2026; relator designado em 17/12/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:38:57Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2555663",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2990583",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 12.527"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "a2f9076a9eff8418",
+ "hash_tramitacao": "c364be7fd33393ad",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Sistemas de inteligência artificial são programas que aprendem com dados e produzem previsões, recomendações, decisões ou conteúdos. O texto divide quem atua com eles em quem cria, quem distribui e quem usa.",
+  "na_pratica": [
+   "Pessoas afetadas por decisões automáticas de alto impacto passam a poder pedir explicação e revisão por um humano.",
+   "Agentes de IA devem, conforme o risco, fazer avaliação de impacto, guardar registros e comunicar incidentes de segurança ou discriminação.",
+   "Órgãos públicos devem manter painéis públicos com informações sobre os sistemas de IA que usam.",
+   "Nas compras públicas de soluções de IA, o texto traz regras próprias de contratação e abertura tecnológica."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a IA traz ganhos, mas pode ameaçar empregos, reforçar preconceitos e pôr em risco a democracia. O autor cita relatório segundo o qual mais de 95% dos deepfakes têm caráter pornográfico. Ele afirma que o texto cria regras claras sem frear a inovação, proíbe usos como manipulação de votos e pornografia não consentida e prevê preferência por software livre nas compras públicas.",
+  "depende_de": "Entra em vigor 90 dias após a publicação; os agentes têm 180 dias para se adequar, e vários pontos dependem de regulamento.",
+  "gerado_em": "2026-12-22T04:38:57Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

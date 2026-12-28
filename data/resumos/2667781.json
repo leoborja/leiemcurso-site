@@ -1,0 +1,49 @@
+{
+ "id": 2667781,
+ "titulo": "Proíbe o recolhimento automático dos novos impostos no pagamento em compras feitas por consumidores",
+ "tldr": [
+  "O split payment, em que o banco ou maquininha separa o imposto no momento do pagamento, deixa de valer em transações com consumidores. O imposto continua devido.",
+  "Consumidores, comerciantes e prestadores de serviço, instituições de pagamento, a Receita Federal e o Comitê Gestor do IBS.",
+  "Apresentado na Câmara em 21/12/2026; ainda não foi enviado às comissões."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T05:01:37Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667781",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3220137",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei Complementar nº 214, de 2025",
+  "Lei nº 8.078"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "a64371c4bfb21047",
+ "hash_tramitacao": "0f233aecc6c1b781",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O split payment, criado pela reforma tributária, faz o banco ou a empresa de pagamento separar o IBS e a CBS na hora da compra e enviá-los ao governo, antes de o dinheiro chegar ao vendedor.",
+  "na_pratica": [
+   "Transações em que uma das partes é consumidora, quem compra para uso próprio segundo o Código de Defesa do Consumidor, ficam fora do split payment.",
+   "A Receita e o Comitê Gestor do IBS não podem aplicar o modelo simplificado de separação do imposto nessas compras.",
+   "O imposto continua sendo pago, mas não é retido no momento do pagamento."
+  ],
+  "hoje": "A lei prevê que o split payment comece ao mesmo tempo nas vendas a quem não é contribuinte regular, como consumidores, nos principais meios de pagamento do varejo.",
+  "segundo_o_autor": "Segundo a justificação, com o split payment o vendedor perde o dinheiro do imposto que usava como capital de giro até o vencimento. O autor afirma que isso obriga a buscar crédito, eleva custos, sobretudo de pequenas empresas e do varejo, e pode aumentar preços. Ele diz que o projeto não cria isenção nem muda alíquota, só a forma de recolher.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T05:01:37Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

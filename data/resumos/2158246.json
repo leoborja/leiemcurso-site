@@ -1,0 +1,48 @@
+{
+ "id": 2158246,
+ "titulo": "Inclui todos os cargos da empresa no cálculo da cota para pessoas com deficiência",
+ "tldr": [
+  "A cota de 2% a 5% de vagas para pessoas com deficiência ou reabilitadas passa a ser calculada sobre todos os cargos e atividades da empresa, sem excluir funções.",
+  "Empresas com 100 ou mais empregados, pessoas com deficiência e trabalhadores reabilitados pela Previdência.",
+  "Tramita junto com outra proposição na Câmara. O último andamento foi em 05/04/2024, quando outro projeto foi juntado a ele."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:30:26Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2158246",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1613779",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.213, de 1991"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "c2e5cef58df8cf3e",
+ "hash_tramitacao": "24984afd1f614dff",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A lei da Previdência obriga empresas maiores a reservar parte das vagas para pessoas com deficiência e para reabilitados, que são trabalhadores readaptados pela Previdência após doença ou acidente. O Ministério do Trabalho fiscaliza.",
+  "na_pratica": [
+   "Empresas com 100 ou mais empregados passam a ter de calcular a cota sobre todos os seus cargos e atividades.",
+   "Empresas deixam de poder tirar da conta funções que consideram incompatíveis com pessoas com deficiência.",
+   "As faixas continuam: 2% até 200 empregados, 3% de 201 a 500, 4% de 501 a 1.000 e 5% acima disso."
+  ],
+  "hoje": "A lei manda preencher de 2% a 5% \"dos seus cargos\" com pessoas com deficiência ou reabilitadas, sem dizer expressamente se todos os cargos entram na conta.",
+  "segundo_o_autor": "Segundo a justificação, muitas empresas deixam cargos fora do cálculo da cota, alegando que não são adequados a pessoas com deficiência. O autor cita decisão do Tribunal Superior do Trabalho que proibiu excluir trabalhadores marítimos da conta, por a lei não prever exceções. Segundo ele, a lei deve deixar isso escrito, já que a Justiça pacificou o tema.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T15:30:26Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

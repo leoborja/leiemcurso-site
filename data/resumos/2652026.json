@@ -1,0 +1,48 @@
+{
+ "id": 2652026,
+ "titulo": "Aumenta de 8 para 11 o número de emendas de bancada estadual ao orçamento da União",
+ "tldr": [
+  "Cada bancada estadual poderá apresentar e aprovar até 11 emendas ao orçamento anual. Emendas executadas diretamente por órgãos federais deixam de contar nesse limite.",
+  "Bancadas de deputados e senadores de cada estado no Congresso Nacional.",
+  "Apresentado em 10/11/2026, aguarda despacho do presidente da Câmara para ser enviado às comissões."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T01:46:17Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2652026",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3192456",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei Complementar nº 210, de 2024"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "02508a50cfeabe93",
+ "hash_tramitacao": "385ae60b9d92f104",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Emendas de bancada são pedidos feitos em conjunto pelos deputados e senadores de um estado para incluir gastos no orçamento federal. As indicações são decididas pela bancada e registradas em ata.",
+  "na_pratica": [
+   "As bancadas estaduais passam a poder apresentar e aprovar até 11 emendas por ano ao orçamento.",
+   "Emendas cujo dinheiro seja todo gasto diretamente por órgão ou entidade federal deixam de contar no limite de 11.",
+   "Continua proibido dividir as emendas para atender pedidos individuais de cada parlamentar."
+  ],
+  "hoje": "Hoje, cada bancada pode apresentar e aprovar até 8 emendas; só ficam fora desse limite até 3 emendas para continuar obras já iniciadas.",
+  "segundo_o_autor": "Segundo a justificação, o limite de 8 emendas restringe as ações que mesmo as menores bancadas, com 8 deputados e 3 senadores, podem incluir. O autor afirma que 11 emendas, número igual ao dessas bancadas, permitem distribuir o dinheiro em mais ações. Ele diz que uma carteira mais variada reduz o efeito de bloqueios de verba em uma só obra.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-15T01:46:17Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

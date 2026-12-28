@@ -1,0 +1,44 @@
+{
+ "id": 2571393,
+ "titulo": "Obriga confirmação por biometria em pagamentos via Pix de R$ 1.000,00 ou mais",
+ "tldr": [
+  "Pix de R$ 1.000,00 ou mais só será concluído após o pagador confirmar a identidade por biometria. Banco Central e bancos podem exigir isso também em valores menores.",
+  "Usuários do Pix, bancos e instituições que oferecem o Pix e o Banco Central.",
+  "Tramita junto com o PL 771/2024, na CDC, desde 02/01/2026. Último andamento em 02/02/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T14:21:30Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2571393",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3021331",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "98f3ebebb594a469",
+ "hash_tramitacao": "3b494370c872a013",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Pix é o sistema de pagamentos instantâneos criado e regulado pelo Banco Central, oferecido aos clientes por bancos e outras instituições participantes.",
+  "na_pratica": [
+   "Quem fizer Pix de R$ 1.000,00 ou mais terá de confirmar a identidade por reconhecimento biométrico antes da transação.",
+   "O Banco Central define os requisitos técnicos das ferramentas de captura biométrica.",
+   "Banco Central e instituições do Pix podem baixar esse limite com base em critérios de risco."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a facilidade do Pix vem acompanhada de fraudes que exploram falhas na autenticação dos usuários. O autor afirma que a biometria nas operações maiores garante que o titular é quem autoriza o pagamento, sem atrapalhar as de menor valor. Ele diz que a medida reduz golpes por coação remota, furto de senhas e acesso indevido a celulares.",
+  "depende_de": "Entra em vigor 180 dias após a publicação; os requisitos da biometria são definidos pelo Banco Central.",
+  "gerado_em": "2026-12-22T14:21:30Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

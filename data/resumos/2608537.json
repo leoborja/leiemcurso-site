@@ -1,0 +1,47 @@
+{
+ "id": 2608537,
+ "titulo": "Proíbe inteligência artificial em decisões judiciais sobre crimes sexuais e contra crianças",
+ "tldr": [
+  "Decisão penal feita por sistema automático que substitua a análise do juiz passa a ser considerada sem fundamento. Em crimes sexuais e contra crianças, fica proibido usar IA para escrever a fundamentação.",
+  "Juízes e tribunais, réus e vítimas em processos criminais.",
+  "Aguarda parecer na Comissão de Ciência, Tecnologia e Inovação; o prazo de emendas terminou em 28/05/2026 sem nenhuma apresentada."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T07:23:25Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2608537",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3096436",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Decreto-Lei nº 3.689, de 1941"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "b3c8e19a9ed255a9",
+ "hash_tramitacao": "6c11309a3bc73db1",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Todo juiz precisa explicar os motivos de sua decisão; o Código de Processo Penal lista situações em que a decisão é considerada sem fundamento.",
+  "na_pratica": [
+   "Decisões penais elaboradas por sistemas automatizados ou IA que substituam a análise pessoal do juiz passam a ser consideradas não fundamentadas.",
+   "Em processos de crimes contra a dignidade sexual ou contra crianças e adolescentes, juízes ficam proibidos de usar IA para elaborar, redigir ou completar a fundamentação."
+  ],
+  "hoje": "A lei já considera sem fundamento decisões que só copiam a lei, usam motivos genéricos ou não enfrentam os argumentos das partes, mas não trata de inteligência artificial.",
+  "segundo_o_autor": "Segundo a justificação, explicar a decisão é garantia constitucional e exige análise pessoal do juiz. O autor cita que o Judiciário encerrou o ano com mais de 80 milhões de processos e admite a IA em tarefas de apoio. Para ele, a fundamentação deve ficar com o juiz, com proteção reforçada em casos de crimes sexuais e contra crianças.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T07:23:25Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

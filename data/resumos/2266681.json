@@ -1,0 +1,48 @@
+{
+ "id": 2266681,
+ "titulo": "Muda o reajuste anual de aposentadorias e pensões do INSS para usar o maior índice entre INPC e IGP-M",
+ "tldr": [
+  "O reajuste anual dos benefícios do INSS deixa de seguir só o INPC e passa a usar o maior valor entre o INPC e o IGP-M, medidos no ano anterior.",
+  "Aposentados, pensionistas e demais pessoas que recebem benefícios da Previdência Social.",
+  "Tramita junto com o PL 5768/2013, com outros projetos apensados, e será votado no Plenário da Câmara. Último andamento em 13/03/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T01:03:25Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2266681",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1949707",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.213, de 1991"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "7676d66841f79ef9",
+ "hash_tramitacao": "ff592233942db2ee",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Os benefícios do INSS, como aposentadorias e pensões, são corrigidos uma vez por ano, na mesma data do reajuste do salário mínimo. O INPC é um índice de preços medido pelo IBGE; o IGP-M é outro índice de preços, medido pela Fundação Getúlio Vargas.",
+  "na_pratica": [
+   "O INSS passa a comparar, a cada ano, o INPC e o IGP-M acumulados de 1º de janeiro a 31 de dezembro do ano anterior.",
+   "Os benefícios em manutenção passam a ser corrigidos pelo índice que tiver sido maior nesse período.",
+   "O reajuste continua sendo proporcional à data de início do benefício ou do último reajuste."
+  ],
+  "hoje": "Os benefícios são reajustados todo ano, na data do reajuste do salário mínimo, apenas pelo INPC medido pelo IBGE.",
+  "segundo_o_autor": "Segundo a justificação, o objetivo é recompor o poder de compra de quem recebe da Previdência. O autor afirma que o IGP-M reflete melhor as oscilações da economia e já é usado para reajustar aluguéis, energia, telefonia e planos de saúde. Segundo ele, não usá-lo nos benefícios gera desequilíbrio que prejudica quem depende da Previdência, e aplicar o índice mais favorável a cada ano resolve isso.",
+  "depende_de": "Entra em vigor na data da publicação; o texto não indica a fonte dos recursos para o reajuste maior.",
+  "gerado_em": "2026-12-23T01:03:25Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "id": 2196400,
+ "titulo": "Cria zona franca com isenção de impostos em municípios do Sertão do São Francisco",
+ "tldr": [
+  "Cria área de livre comércio em cidades de Pernambuco e da Bahia, com isenção de impostos federais sobre importação, exportação e produtos industrializados, por 50 anos, voltada a frutas, vinho e outras atividades locais.",
+  "Empresas instaladas em Petrolina, Juazeiro e outros municípios listados de Pernambuco e da Bahia, em especial dos setores de fruticultura e vinho.",
+  "Pronto para votação na Comissão de Integração Nacional e Desenvolvimento Regional, com parecer favorável. Retirado de pauta em 26/11/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T01:09:18Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2196400",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1727090",
+ "inteiro_teor": "cortado",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "cb64f6f1f65d15c5",
+ "hash_tramitacao": "a3ad3aa87197d40f",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Zona franca é uma área com regras de impostos especiais para atrair empresas. A do texto cobre municípios de Pernambuco e da Bahia, como Petrolina e Juazeiro, e seria organizada e administrada pelo Poder Executivo.",
+  "na_pratica": [
+   "Mercadorias estrangeiras que entram na zona ficam isentas do imposto de importação e do IPI.",
+   "Produtos que saem da zona para o exterior ficam isentos do imposto de exportação, e os produzidos ali, do IPI.",
+   "Empresas da zona pagam PIS e Cofins com alíquotas próprias, e algumas vendas ficam com alíquota zero.",
+   "A Receita Federal fiscaliza contrabando na zona, e o Poder Executivo fixa todo ano um limite para importações."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a região se tornou referência em frutas irrigadas e vinho, mas a carga de impostos trava seu crescimento. O autor afirma que isentar parte dos impostos da cadeia por 50 anos reduz esse peso. Ele cita que 98% das uvas de mesa exportadas pelo Brasil saem da região.",
+  "depende_de": "O Poder Executivo deve regulamentar a organização da zona e o Banco Central, as regras de câmbio; o texto não indica como compensar os impostos que deixam de ser cobrados.",
+  "gerado_em": "2026-12-23T01:09:18Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

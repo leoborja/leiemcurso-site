@@ -1,0 +1,49 @@
+{
+ "id": 2626607,
+ "titulo": "Cria crime de manipular inteligência artificial usada em processos e obriga órgãos públicos a se proteger",
+ "tldr": [
+  "Inserir comandos ocultos em documentos para enganar a inteligência artificial usada em processos judiciais passa a ser crime. Órgãos públicos passam a ter de adotar medidas de segurança contra esse tipo de ataque.",
+  "Advogados, partes em processos, magistrados, servidores e órgãos públicos que usam inteligência artificial em processos judiciais ou administrativos.",
+  "Aguarda a escolha de relator na Comissão de Ciência, Tecnologia e Inovação da Câmara desde 02/07/2026. Depois segue para a Comissão de Constituição e Justiça e para o Plenário."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T06:31:16Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2626607",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3133759",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Decreto-Lei nº 2.848, de 1940"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "efbdfbab339e5997",
+ "hash_tramitacao": "0c96c477d1068afd",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A injeção de prompt é a inserção de comandos escondidos, como texto invisível em uma petição, para alterar o que um sistema de inteligência artificial faz. Tribunais e órgãos públicos usam esses sistemas para triar, resumir e analisar documentos.",
+  "na_pratica": [
+   "Quem manipular inteligência artificial em processo judicial para obter vantagem ou influenciar resultado pode pegar de 1 a 4 anos de reclusão, mais multa.",
+   "A pena aumenta da metade se o autor tiver credencial de acesso aos sistemas do Judiciário, e dobra se o objetivo for afetar processo penal.",
+   "Órgãos públicos devem adotar medidas como filtragem de entradas, registro de auditoria, revisão humana em casos de maior risco e treinamento.",
+   "Órgãos que usaram inteligência artificial para analisar documentos de terceiros têm 2 anos para auditar esses processos e avisar as partes se acharem fraude."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o uso de inteligência artificial na Justiça abriu espaço para ataques que manipulam resultados e acessam dados restritos. O autor cita um caso em que advogadas puseram texto invisível numa petição para influenciar a inteligência artificial da Justiça do Trabalho. Ele afirma que, com a inteligência artificial, a fraude ganha uma escala maior do que a prevista no crime de fraude processual, e que isso justifica pena mais alta.",
+  "depende_de": "Entra em vigor na publicação; os tribunais e os Poderes Legislativo e Executivo devem editar normas sobre padrões técnicos, resposta a incidentes e responsabilização.",
+  "gerado_em": "2026-12-22T06:31:16Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

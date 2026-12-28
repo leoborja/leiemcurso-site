@@ -1,0 +1,47 @@
+{
+ "id": 2438468,
+ "titulo": "Revoga a votação mínima individual exigida para eleger candidatos em eleições proporcionais",
+ "tldr": [
+  "Deixa de valer a regra que exige do candidato votos iguais a pelo menos 10% do quociente eleitoral para ocupar uma vaga conquistada pela sua legenda.",
+  "Candidatos, legendas e eleitores em eleições proporcionais, como as de deputado.",
+  "Está na Comissão de Constituição e Justiça e de Cidadania, sem relator desde 19/03/2025. Tramita com prioridade e depois segue para votação em Plenário."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T07:39:55Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2438468",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2433224",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 4.737"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "e3666381e3903ac6",
+ "hash_tramitacao": "6c073efb502ba41d",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Nas eleições proporcionais, como as de deputado, as vagas são divididas entre as legendas pelo total de votos. O quociente eleitoral é o número de votos que corresponde a uma vaga.",
+  "na_pratica": [
+   "Candidatos deixam de precisar de votos iguais a 10% do quociente eleitoral para ficar com vaga da sua legenda.",
+   "O texto revoga o artigo inteiro e não diz como as vagas de cada legenda passam a ser preenchidas."
+  ],
+  "hoje": "Hoje só se elege o candidato com votos iguais a pelo menos 10% do quociente eleitoral, pela ordem de votação. Vagas não preenchidas por isso são redistribuídas por outra regra.",
+  "segundo_o_autor": "Segundo a justificação, a regra interfere na distribuição de vagas e na representatividade. O autor afirma que revogá-la facilita a entrada de novos candidatos e simplifica o sistema para o eleitor. Segundo ele, isso aumentaria a transparência e a participação.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T07:39:55Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

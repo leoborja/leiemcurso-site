@@ -1,0 +1,47 @@
+{
+ "id": 2500155,
+ "titulo": "Muda o cálculo da conta de água em condomínios com um só hidrômetro",
+ "tldr": [
+  "Em prédios com um único medidor, a conta de cada unidade é o consumo total dividido pelo número de unidades. Fica proibido cobrar de cada uma a tarifa mínima.",
+  "Moradores e comerciantes de condomínios com medidor único e as empresas de água e esgoto.",
+  "Aprovado com mudanças pelo Plenário da Câmara em 08/07/2026, em regime de urgência, foi enviado ao Senado em 17/07/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:03:27Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2500155",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2891402",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 11.445, de 2007"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "08c3e6228396930c",
+ "hash_tramitacao": "af1282bf84c2441f",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A tarifa de água e esgoto é cobrada pelas empresas de saneamento dos usuários. A lei nacional de saneamento define os fatores usados para montar a cobrança.",
+  "na_pratica": [
+   "Cada apartamento ou loja de prédio com medidor único paga pela divisão do consumo total do prédio entre as unidades.",
+   "Empresas de água ficam proibidas de cobrar desses prédios um consumo mínimo por unidade."
+  ],
+  "hoje": "A lei permite que a cobrança considere uma quantidade mínima de consumo, para garantir objetivos como saúde pública e atendimento de baixa renda.",
+  "segundo_o_autor": "Segundo a justificação, em 2024 o Superior Tribunal de Justiça passou a admitir a cobrança de tarifa mínima por unidade mesmo em prédios com um só hidrômetro. O autor afirma que isso pesa sobre famílias de menor renda e penaliza quem economiza água. Segundo ele, a mudança faz o morador pagar só pelo que consome.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-23T00:03:27Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

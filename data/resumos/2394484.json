@@ -1,0 +1,50 @@
+{
+ "id": 2394484,
+ "titulo": "Obriga o INSS a conceder benefício provisório com juros quando atrasar o primeiro pagamento",
+ "tldr": [
+  "Se o INSS não fizer o primeiro pagamento em até 45 dias após a entrega dos documentos, deve liberar o benefício de forma provisória, com juros, e o servidor responsável pela demora pode ser punido.",
+  "Segurados que pedem benefícios ao INSS e servidores e chefes de órgãos do INSS.",
+  "Tramita junto com o PL 1848/2023 na Comissão de Previdência, Assistência Social, Infância, Adolescência e Família; o parecer voltou à relatora para reexame em 24/04/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T07:21:37Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2394484",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2341846",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.213, de 1991",
+  "Lei nº 9.430, de 1996"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "412f33125817364c",
+ "hash_tramitacao": "649b26a110dcaf32",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O INSS é o órgão federal que paga aposentadorias, pensões e outros benefícios da Previdência Social a quem contribui.",
+  "na_pratica": [
+   "O INSS passa a ter de conceder o benefício de forma provisória se o primeiro pagamento não sair em até 45 dias após a entrega dos documentos.",
+   "O valor provisório vem com juros pela taxa Selic, a mesma usada para corrigir parcelas do imposto de renda de empresas.",
+   "Quem recebeu o benefício provisório não precisa devolver o dinheiro, salvo se ficar provada má-fé.",
+   "O servidor responsável pela demora, ou o chefe do órgão na falta dele, responde administrativamente."
+  ],
+  "hoje": "A lei já fixa 45 dias após a entrega dos documentos para o primeiro pagamento, mas não prevê consequência para o atraso.",
+  "segundo_o_autor": "Segundo a justificação, o descumprimento do prazo não traz consequência para a administração e o segurado pode esperar anos; alguns morrem sem receber o primeiro pagamento. O autor propõe punir o servidor responsável e liberar o benefício provisório com juros. Ele compara os juros com os que já se aplicam a segurados que complementam contribuições.",
+  "depende_de": "A concessão provisória segue a forma definida em regulamento; a lei entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T07:21:37Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

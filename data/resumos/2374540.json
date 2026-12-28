@@ -1,0 +1,50 @@
+{
+ "id": 2374540,
+ "titulo": "Cria uma lei única para o processo das ações que questionam leis diretamente no Supremo Tribunal Federal",
+ "tldr": [
+  "Reúne em uma só lei as regras das quatro ações que contestam leis no Supremo. Define quem pode propô-las, prazos, liminares e tipos de decisão, e amplia o uso da reclamação para fazer cumprir essas decisões.",
+  "Supremo Tribunal Federal e quem pode propor essas ações, como Presidente da República, governadores, partidos, Ordem dos Advogados do Brasil e entidades de classe nacionais.",
+  "Aprovado na Comissão de Constituição e Justiça da Câmara em 30/09/2025; o Plenário rejeitou recurso em 22/10/2025. Enviado ao Senado em 19/12/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:02:24Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374540",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2303044",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Constituição Federal",
+  "Lei nº 13.105, de 2015"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "8ae0ef723af1b719",
+ "hash_tramitacao": "037baa7308327011",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O controle concentrado é o julgamento, direto no Supremo, de se uma lei ou ato respeita a Constituição. São quatro tipos de ação, e só autoridades e entidades listadas na Constituição podem propô-las.",
+  "na_pratica": [
+   "As quatro ações passam a seguir uma só lei, e o Supremo pode trocar uma pela outra a qualquer tempo, sem possibilidade de recurso.",
+   "Quem propõe essas ações não paga custas, taxas nem honorários ao perder.",
+   "Nessas ações deixam de valer as regras do Código de Processo Civil que impedem o juiz de atuar por parentesco, amizade, interesse ou relação com as partes.",
+   "Confederações sindicais e entidades de classe precisam provar ligação do tema com seus objetivos, aprovação interna da ação e, quando houver, o interesse econômico do setor."
+  ],
+  "hoje": "Pelo Código de Processo Civil, o juiz fica impedido ou suspeito, entre outros casos, quando parente seu atua no processo ou quando é amigo íntimo, inimigo, credor ou devedor de uma das partes.",
+  "segundo_o_autor": "Segundo a justificação, o texto resulta de uma comissão de juristas criada na Câmara em 2020 para organizar as regras do processo constitucional. Hoje o tema está dividido em duas leis de 1999, e o autor afirma que a prática do Supremo avançou desde então. Segundo ele, o projeto reúne os procedimentos e atualiza a lei ao modo como o tribunal já decide.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-23T00:02:23Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

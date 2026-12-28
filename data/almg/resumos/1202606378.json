@@ -1,0 +1,45 @@
+{
+ "id": 1202606378,
+ "titulo": "Cria sistema público na internet para o paciente acompanhar sua posição na fila do SUS em Minas Gerais",
+ "tldr": [
+  "O Estado passa a ter de publicar as filas de consultas, exames e cirurgias eletivas sob sua gestão, sem nome dos pacientes, e permitir que cada um consulte sua posição e o tempo estimado de espera.",
+  "Usuários do SUS em filas geridas pelo Estado, prestadores contratados, municípios que aderirem e órgãos de controle.",
+  "Recebido no Plenário em 16/12/2026 e anexado ao PL 2833/2015, com o qual passa a tramitar em conjunto."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T03:30:41Z",
+ "revisado": false,
+ "url_fonte": "https://www.almg.gov.br/projetos-de-lei/PL/6378/2026",
+ "url_inteiro_teor": "https://www.almg.gov.br/atividade-parlamentar/projetos-de-lei/texto/?tipo=PL&num=6378&ano=2026",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "beeda9e2918f9dea",
+ "hash_tramitacao": "dc1d0bfb88e2a88e",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "As filas de espera do SUS reúnem pedidos de consultas com especialista, exames e cirurgias não urgentes. A ordem segue critérios clínicos do SUS, que o texto não altera.",
+  "na_pratica": [
+   "O Estado deve publicar as filas em site e aplicativo gratuitos, por código do pedido, com atualização no mínimo semanal.",
+   "O paciente pode consultar posição, histórico e agendamento pelo CPF ou Cartão do SUS, e também por telefone ou atendimento presencial.",
+   "Toda mudança na ordem da fila deve ser registrada com motivo, data e responsável, para auditoria.",
+   "Novos contratos com prestadores de saúde devem obrigá-los a fornecer as informações; o portal terá canal de denúncia de fura-fila."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o paciente não sabe sua posição nem quanto vai esperar, e o Estado não tem base que reúna as filas dos municípios. O autor afirma que a publicação das filas e o painel integrado tornam visível a ordem de atendimento e reduzem o favorecimento. Ele cita 473.939 pedidos pendentes de cirurgias eletivas em Minas, segundo dados de 2024.",
+  "depende_de": "Entra em vigor 180 dias após a publicação e depende de regulamentação pelo Poder Executivo; a adesão dos municípios é voluntária, por termo de cooperação.",
+  "gerado_em": "2026-12-22T03:30:41Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "id": 2348972,
+ "titulo": "Exige ação na Justiça para derrubar decisão definitiva que livrou contribuinte de pagar tributo",
+ "tldr": [
+  "Se o STF disser depois que um tributo é constitucional, quem já tinha decisão definitiva contra ele só perde esse direito se a decisão for anulada por ação rescisória, um processo próprio para isso.",
+  "Contribuintes com decisão judicial definitiva que os livrou de um tributo e os órgãos que cobram tributos, como a Receita Federal.",
+  "Aprovado na Câmara, depois que o Plenário rejeitou em 29/04/2026 um recurso contra a decisão das comissões. Enviado ao Senado em 12/06/2026, onde aguarda análise."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T23:56:47Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2348972",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2235963",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.105, de 2015",
+  "Lei nº 9.868, de 1999"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "4ca3bf245002557e",
+ "hash_tramitacao": "18b7f9329336da21",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Coisa julgada é a decisão da Justiça da qual não cabe mais recurso. A ação rescisória é o processo usado para tentar anular uma decisão assim, e o Código de Processo Civil lista os casos em que ela é permitida.",
+  "na_pratica": [
+   "Governos passam a poder pedir a anulação da decisão definitiva quando ela contrariar decisão do STF que considerou válida uma lei tributária.",
+   "O contribuinte com decisão definitiva a seu favor continua protegido até que a ação rescisória seja julgada.",
+   "As decisões do STF sobre constitucionalidade seguem valendo para todos, exceto quem tem decisão definitiva contrária a decisão que considerou válida uma lei tributária."
+  ],
+  "hoje": "A ação rescisória só cabe em casos como corrupção do juiz, prova falsa, erro de fato ou violação clara de norma. A lei diz que as decisões do STF sobre constitucionalidade valem para todos.",
+  "segundo_o_autor": "Segundo a justificação, o STF decidiu em 08/02/2023 que decisões definitivas em matéria tributária perdem efeito automaticamente quando a Corte julga depois em sentido contrário. O autor afirma que isso permite à Receita cobrar valores do passado e fere a segurança jurídica. Segundo ele, exigir ação rescisória obriga o governo a usar um processo judicial para desfazer uma decisão judicial e dá tempo ao contribuinte para se preparar.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T23:56:47Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

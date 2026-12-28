@@ -1,0 +1,49 @@
+{
+ "id": 2630696,
+ "titulo": "Permite ao juiz liberar tratamento urgente pelo SUS antes do parecer técnico do NATJUS",
+ "tldr": [
+  "Em ações que pedem remédio ou tratamento fora do SUS, a falta de parecer prévio do NATJUS não impede decisão urgente, se houver laudo médico. O parecer passa a ter prazo de até 72 horas depois.",
+  "Pacientes que entram na Justiça por remédios ou tratamentos não oferecidos pelo SUS, juízes e os Núcleos de Apoio Técnico do Judiciário.",
+  "Aguarda a escolha de relator na Comissão de Saúde da Câmara, onde chegou em 27/07/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T05:44:18Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2630696",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3143454",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.080, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "2a1239e29a41c6b5",
+ "hash_tramitacao": "3f11ec0d158b95f3",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Os NATJUS são núcleos de apoio técnico do Judiciário que dão parecer de saúde para ajudar o juiz a decidir pedidos de remédios e tratamentos, inclusive os que o SUS não oferece.",
+  "na_pratica": [
+   "O juiz pode pedir parecer do NATJUS ou de especialista, mas o parecer só orienta e não obriga a decisão.",
+   "Em casos de urgência, risco à vida ou dano permanente, o juiz pode conceder o tratamento com base em laudo médico detalhado, sem esperar o parecer.",
+   "Depois dessa decisão, o NATJUS tem até 72 horas para opinar; se atrasar, a decisão não é anulada automaticamente e pode ser revista.",
+   "Paciente, responsável ou médico podem juntar estudos e laudos para ajudar a análise."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, exigir o parecer técnico antes de qualquer decisão pode atrasar tratamentos urgentes e causar danos irreversíveis. A autora afirma que o texto mantém a consulta ao NATJUS, mas impede que a demora dele anule a decisão do juiz. Ela cita famílias de crianças com epilepsia refratária, autismo e doenças raras, inclusive em tratamentos com cannabis medicinal.",
+  "depende_de": "Entra em vigor 90 dias após a publicação.",
+  "gerado_em": "2026-12-22T05:44:18Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

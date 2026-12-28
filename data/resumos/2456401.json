@@ -1,0 +1,51 @@
+{
+ "id": 2456401,
+ "titulo": "Cria seguro-desemprego para agricultor familiar, seringueiro e extrativista com perdas por clima",
+ "tldr": [
+  "Esses trabalhadores passam a receber 1 salário-mínimo por mês quando comprovarem perdas causadas pelo clima em local com calamidade pública ou situação de emergência reconhecida pelo governo federal.",
+  "Agricultores familiares, seringueiros e extrativistas vegetais sem outra fonte de renda, o INSS e o Fundo de Amparo ao Trabalhador.",
+  "Tramita junto (apensado) com o PL 5131/2023. Foi recebido pela CPASF, comissão da Câmara, em 02/06/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T06:49:44Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2456401",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2472383",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 7.998, de 1990",
+  "Lei nº 10.835, de 2004",
+  "Lei nº 8.212, de 1991"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "e41b928e8027c817",
+ "hash_tramitacao": "70fd3daec8e70c1f",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O seguro-desemprego é pago pelo Fundo de Amparo ao Trabalhador (FAT) a quem perde o emprego. O agricultor familiar e o extrativista são, para a Previdência, segurados especiais: trabalham por conta própria com a família.",
+  "na_pratica": [
+   "Quem trabalha na atividade há mais de um ano e não tem outra renda pode pedir o benefício ao INSS, com inscrição no Cadastro Nacional da Agricultura Familiar feita há pelo menos 1 ano.",
+   "O benefício não pode ser somado a outros benefícios contínuos, exceto pensão por morte, auxílio-acidente e programas de transferência de renda.",
+   "O governo federal deve divulgar todo mês a lista de beneficiários, com nome, endereço e localidade.",
+   "Quem fornecer ou usar atestado falso perde o registro no cadastro por dois anos e, se for servidor, pode ser demitido."
+  ],
+  "hoje": "Pela lei atual, o seguro-desemprego é pago ao trabalhador demitido, por 3 a 5 meses, com duração definida pelo conselho que administra o FAT.",
+  "segundo_o_autor": "Segundo a justificação, secas, enchentes e outros eventos climáticos deixam famílias do campo sem renda. O autor afirma que um seguro temporário, restrito a quem não tem outra renda, dá sustento até a normalidade voltar. Ele diz que a lista pública de beneficiários e as punições para fraude garantem transparência.",
+  "depende_de": "Depende de regulamentação; o pagamento sai do Fundo de Amparo ao Trabalhador, e a lei vale a partir da publicação.",
+  "gerado_em": "2026-12-22T06:49:43Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

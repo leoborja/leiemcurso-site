@@ -1,0 +1,49 @@
+{
+ "id": 2612368,
+ "titulo": "Isenta quem gera energia solar em casa de pagar pelo uso da rede sobre a energia devolvida",
+ "tldr": [
+  "A cobrança gradual pelo uso da rede elétrica sobre a energia que o consumidor gera e injeta na rede acaba para todos, sem importar a data de instalação. Cobranças já feitas com base nas regras revogadas são anuladas.",
+  "Consumidores que geram a própria energia com fonte solar ou outra fonte renovável e as distribuidoras de energia.",
+  "Aguarda parecer na Comissão de Minas e Energia da Câmara. O prazo para emendas terminou em 29/04/2026, sem emendas apresentadas."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:30:57Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2612368",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3105510",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 14.300, de 2022"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "33257420fb547f37",
+ "hash_tramitacao": "baf39a3db15cb85f",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Na geração distribuída, o consumidor instala painéis solares ou outra fonte renovável, usa a energia e manda a sobra para a rede da distribuidora, ganhando créditos para abater na conta. As regras de tarifa são definidas pela Aneel, agência que regula o setor elétrico.",
+  "na_pratica": [
+   "Consumidores-geradores ficam isentos das tarifas de uso da rede de distribuição sobre a energia excedente que injetam na rede.",
+   "Fica revogada a regra de transição que aumentava aos poucos a cobrança sobre a energia compensada.",
+   "A conta passa a cobrar tarifas só sobre a diferença entre a energia consumida da rede e a injetada mais os créditos acumulados.",
+   "Fica proibida a criação de novas taxas ou encargos que pesem sobre a energia injetada; a Aneel deve divulgar a cada ano os benefícios dessa geração."
+  ],
+  "hoje": "Depois de um período de transição, quem gera a própria energia paga as tarifas não ligadas ao custo da energia sobre o que consome da rede, conforme regras da Aneel, com desconto dos benefícios que traz ao sistema.",
+  "segundo_o_autor": "Segundo a justificação, a lei de 2022 criou uma cobrança gradual pelo uso da rede para novos projetos solares, a chamada \"taxação do sol\". O autor afirma que a isenção ficou só para quem pediu conexão até janeiro de 2023, tratando de forma diferente consumidores em situação igual. Segundo ele, a cobrança gerou ações judiciais no Piauí, e revogar a transição dá tratamento igual a todos.",
+  "depende_de": "Entra em vigor na publicação e vale para cobranças passadas feitas com base nas regras revogadas.",
+  "gerado_em": "2026-12-22T04:30:57Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

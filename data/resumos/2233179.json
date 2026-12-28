@@ -1,0 +1,48 @@
+{
+ "id": 2233179,
+ "titulo": "Divide entre municípios a parte do ICMS gerada por criação de animais, peixes e florestas que cruza divisas",
+ "tldr": [
+  "Quando suinocultura, avicultura, aquicultura, silvicultura ou pecuária de corte ocupam mais de um município, metade do valor gerado conta para a cidade da indústria e metade é repartida conforme a produção entregue por cada cidade.",
+  "Municípios com essas atividades no território, estados que fazem o repasse do ICMS e produtores dessas cadeias.",
+  "Pronta para votação no Plenário da Câmara. Foi aprovada nas Comissões de Finanças e Tributação (03/12/2025) e de Constituição e Justiça (01/07/2026)."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:16:04Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2233179",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1844271",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei Complementar nº 63, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "626ec4cc8efe93bb",
+ "hash_tramitacao": "290684cb7ea34181",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O ICMS é o principal imposto dos estados, e 25% do que arrecadam vai para os municípios. A maior parte desse repasse segue o 'valor adicionado', a riqueza em mercadorias e serviços gerada em cada cidade.",
+  "na_pratica": [
+   "A cidade onde fica a sede industrial ou processadora recebe 50% do valor adicionado dessas atividades.",
+   "Os outros 50% são divididos entre os municípios conforme a quantidade ou o peso produzido e entregue à indústria, incluindo a cidade da sede.",
+   "A regra vale para suinocultura, avicultura, aquicultura, silvicultura e pecuária de corte."
+  ],
+  "hoje": "A lei manda repassar ao menos 65% da cota dos municípios conforme o valor adicionado em cada território. Não há regra específica para atividades que ocupam várias cidades.",
+  "segundo_o_autor": "Segundo a justificação, todo o resultado dessas atividades fica com o município sede, mesmo quando a produção ocorre em outros. O autor afirma que a divisão proporcional corrige isso e reduz disputas judiciais entre municípios. Ele acrescenta que esses índices também definem outras transferências, como royalties do petróleo.",
+  "depende_de": "Entra em vigor na publicação e deve seguir as regras de cada estado sobre o cálculo do valor adicionado.",
+  "gerado_em": "2026-12-23T00:16:03Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

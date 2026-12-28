@@ -1,0 +1,49 @@
+{
+ "id": 2598988,
+ "titulo": "Cria sistema nacional de uso de inteligência artificial para planejar e avaliar políticas públicas",
+ "tldr": [
+  "Governos federal, estaduais e municipais passam a contar com um sistema que cruza dados públicos com inteligência artificial para gerar alertas e previsões, acompanhado por um conselho de ética.",
+  "Órgãos públicos da União, estados, Distrito Federal e municípios e cidadãos cujos dados estão em bases do governo.",
+  "Aguarda parecer na Comissão de Ciência, Tecnologia e Inovação da Câmara; o prazo de emendas terminou em 07/04/2026 sem emendas."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T05:29:01Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2598988",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3071616",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.709, de 2018"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "6c8d0dc275561435",
+ "hash_tramitacao": "2b46240e977fbf20",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Inteligência artificial são programas que analisam grandes volumes de dados para achar padrões e fazer previsões. O projeto aplica isso a dados de governo, respeitando a Lei Geral de Proteção de Dados.",
+  "na_pratica": [
+   "A Casa Civil coordena o sistema, junto com os ministérios da Gestão e da Ciência e Tecnologia e o IBGE.",
+   "O sistema integra bases de dados públicas e envia alertas e relatórios de previsão sobre saúde, educação, segurança, emprego e meio ambiente.",
+   "Os algoritmos devem ser auditáveis e transparentes, numa plataforma de acesso controlado.",
+   "Um conselho consultivo, com governo, universidades e sociedade civil em partes iguais, acompanha o uso ético da tecnologia."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o país produz muitos dados públicos que ficam espalhados e pouco usados, o que impede o Estado de agir antes das crises. O autor afirma que o sistema permitiria prever surtos de doenças, evasão escolar e desastres naturais. Ele cita experiências de países como Estônia, Finlândia e Canadá.",
+  "depende_de": "Entra em vigor na publicação; o Poder Executivo tem 180 dias para regulamentar, e o texto não indica a fonte dos recursos.",
+  "gerado_em": "2026-12-22T05:29:01Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

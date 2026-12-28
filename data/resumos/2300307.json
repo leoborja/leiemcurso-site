@@ -1,0 +1,45 @@
+{
+ "id": 2300307,
+ "titulo": "Cria sistema eletrônico em que o fisco calcula os impostos e o contribuinte confere e paga",
+ "tldr": [
+  "Receita Federal, estados e municípios terão de implantar sistema de apuração mensal de ICMS, ISS, IPI, PIS, Cofins e Simples Nacional, que poderá vir pré-preenchida com base nas notas fiscais eletrônicas.",
+  "Empresas contribuintes, Receita Federal, estados, Distrito Federal e municípios.",
+  "Aprovado na Comissão de Finanças e Tributação em 16/08/2023, está pronto para pauta na Comissão de Constituição e Justiça, onde foi retirado de pauta em 13/12/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:36:20Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2300307",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2079502",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "d9e5c92f87a55158",
+ "hash_tramitacao": "131575d584fac2bd",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O texto cria o Sistema Eletrônico de Apuração Fiscal, que usa as notas fiscais eletrônicas para calcular impostos, com o contribuinte validando o cálculo e pagando as guias.",
+  "na_pratica": [
+   "Os fiscos federal, estaduais e municipais ficam obrigados a implantar o sistema, com envio mensal da apuração e das guias de pagamento.",
+   "Estados e municípios devem compartilhar com a Receita Federal os dados de notas fiscais eletrônicas de varejo e de serviços.",
+   "Municípios sem nota fiscal eletrônica de serviços ficam dispensados da apuração do ISS.",
+   "Entes que descumprirem as regras serão responsabilizados nos termos da legislação em vigor."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, as empresas carregam o peso de calcular os próprios impostos e arcar com erros de boa-fé, o que gera custos e disputas. O autor afirma que, com as notas fiscais eletrônicas, os fiscos já têm os dados para fazer o cálculo, faltando unificar as bases. O autor cita estudo segundo o qual o contencioso tributário alcançou 75% do PIB em 2019.",
+  "depende_de": "Vale 12 meses após a publicação para ICMS, ISS e compartilhamento de dados, e 18 meses para tributos federais e Simples; o Ministério da Economia define detalhes.",
+  "gerado_em": "2026-12-22T15:36:20Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

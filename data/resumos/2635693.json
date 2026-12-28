@@ -1,0 +1,49 @@
+{
+ "id": 2635693,
+ "titulo": "Permite ao SUS fornecer remédios do tipo GLP-1 fora da lista oficial em casos excepcionais",
+ "tldr": [
+  "O SUS poderá fornecer, em caso excepcional, remédios que imitam hormônios intestinais, como os análogos de GLP-1, para obesidade grau 3 e diabetes tipo 2, mesmo fora das listas oficiais, se o paciente cumprir requisitos.",
+  "Pacientes do SUS com obesidade grau 3 ou diabetes tipo 2 sem condições de pagar o remédio, médicos e serviços de saúde do SUS.",
+  "Tramita junto com o PL 5969/2025 na Comissão de Saúde da Câmara, onde foi recebido em 28/10/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T05:54:08Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2635693",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3154306",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.080, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "344df09af623d40e",
+ "hash_tramitacao": "2790a1e0ef09a8e1",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Os incretinomiméticos são remédios que imitam hormônios do intestino, controlando o açúcar no sangue e dando saciedade. O SUS entrega remédios a partir de listas de medicamentos definidas pelos gestores federal, estaduais e municipais.",
+  "na_pratica": [
+   "Pacientes podem receber o remédio se houver laudo mostrando que outros tratamentos falharam e que nenhum remédio das listas do SUS o substitui.",
+   "A eficácia deve ser comprovada apenas por estudos clínicos randomizados, revisões sistemáticas ou meta-análises, e o paciente deve provar que não pode pagar.",
+   "O médico do SUS faz o pedido por receita eletrônica certificada, numa plataforma nacional que reúne esses pedidos.",
+   "O serviço de saúde que receitou deve acompanhar o paciente e enviar relatórios periódicos sobre a evolução do tratamento."
+  ],
+  "hoje": "Hoje, quando não há protocolo clínico, o SUS entrega remédios com base nas listas definidas pelos gestores federal, estaduais e municipais.",
+  "segundo_o_autor": "Segundo a justificação, obesidade grau 3 e diabetes tipo 2 geram complicações como amputações e falência renal, e o alto custo desses remédios deixa sem acesso quem tem menos renda. O autor afirma que o texto não cria fornecimento geral de canetas emagrecedoras para fins estéticos, mas um mecanismo excepcional com critérios rígidos. Ele diz que a plataforma nacional e as receitas eletrônicas permitem fiscalizar os pedidos.",
+  "depende_de": "Entra em vigor 180 dias após a publicação; a plataforma e os relatórios dependem de regulamento. O texto não indica a fonte dos recursos.",
+  "gerado_em": "2026-12-22T05:54:08Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

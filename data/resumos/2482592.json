@@ -1,0 +1,48 @@
+{
+ "id": 2482592,
+ "titulo": "Aumenta de 30 para 90 dias o prazo para credores apresentarem plano alternativo na recuperação judicial",
+ "tldr": [
+  "Credores de empresa em recuperação judicial passam a ter até 90 dias, e não 30, para propor seu próprio plano de pagamento. Também deixa de ser exigido que o plano dos credores traga laudos e detalhes que hoje a lei pede.",
+  "Credores de empresas em recuperação judicial, as empresas devedoras e os administradores judiciais.",
+  "Aprovado com mudanças na Comissão de Indústria, Comércio e Serviços em 13/10/2026. Aguarda relator na Comissão de Constituição e Justiça da Câmara desde 15/10/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:49:31Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2482592",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2850323",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 11.101, de 2005"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "8143a1901f7802fb",
+ "hash_tramitacao": "cf8cf05256ae3527",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A recuperação judicial é o processo em que uma empresa endividada negocia, sob supervisão da Justiça, um plano para pagar os credores e evitar a falência. Os credores votam o plano em assembleia.",
+  "na_pratica": [
+   "Credores passam a ter até 90 dias para apresentar plano alternativo quando o plano da empresa é rejeitado na assembleia.",
+   "A proteção da empresa contra cobranças e penhoras só cai se os credores não apresentarem plano alternativo em até 90 dias após o fim da proteção.",
+   "O plano dos credores deixa de ter de detalhar os meios de recuperação e trazer laudos de viabilidade e de avaliação dos bens."
+  ],
+  "hoje": "Os credores têm 30 dias para apresentar plano alternativo, e esse plano precisa detalhar os meios de recuperação e trazer laudos de viabilidade econômica e de avaliação dos bens da empresa.",
+  "segundo_o_autor": "Segundo a justificação, que reproduz um artigo de jornal, as regras atuais dificultam que credores proponham um plano próprio. O autor afirma que 30 dias são pouco frente aos 60 dias da empresa e que os credores não têm acesso aos dados para fazer os laudos exigidos. Segundo ele, ampliar o prazo e retirar a exigência de laudos facilita a participação dos credores.",
+  "depende_de": "Entra em vigor 90 dias após a publicação.",
+  "gerado_em": "2026-12-23T00:49:31Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

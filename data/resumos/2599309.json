@@ -1,0 +1,49 @@
+{
+ "id": 2599309,
+ "titulo": "Obriga estados e municípios a publicar na internet as filas de cirurgias eletivas do SUS",
+ "tldr": [
+  "Gestores do SUS passam a ter de divulgar em site oficial a lista de espera de cirurgias não urgentes, com data de inscrição, prioridade, tempo médio de espera e hospital, atualizada no mínimo quinzenalmente.",
+  "Estados, Distrito Federal e municípios que administram filas de cirurgia no SUS e os pacientes que aguardam.",
+  "Aguarda análise na Comissão de Saúde da Câmara, onde chegou em 16/03/2026. Tramita junto com o PL 2759/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T06:16:41Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2599309",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3072081",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.080, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "257de44eb5646ad4",
+ "hash_tramitacao": "1fe75560fe83c7f6",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Cirurgias eletivas são as marcadas com antecedência, sem urgência. No SUS, os pacientes entram em filas controladas pelos sistemas de regulação das secretarias de saúde.",
+  "na_pratica": [
+   "Secretarias de saúde devem publicar a lista de inscritos, data de entrada, prioridade clínica, tempo médio de espera e unidade que fará a cirurgia.",
+   "Os dados que identificam os pacientes não podem ser expostos; é permitido usar códigos individuais.",
+   "As informações devem ser atualizadas no mínimo quinzenalmente.",
+   "A obrigação vale só para dados que já existem nos sistemas, sem exigir novos sistemas ou gastos."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, pacientes esperam muito tempo sem saber sua posição na fila nem os critérios de prioridade, o que abre espaço a tratamento desigual. O autor afirma que divulgar os dados por código, sem expor pacientes, permite o controle pelos conselhos de saúde. Ele diz que estados e municípios que já fazem isso reduziram fraudes.",
+  "depende_de": "Entra em vigor 180 dias após a publicação; o Executivo federal pode editar normas para padronizar as informações, sem criar gastos aos entes.",
+  "gerado_em": "2026-12-22T06:16:41Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

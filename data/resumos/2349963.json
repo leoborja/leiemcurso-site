@@ -1,0 +1,44 @@
+{
+ "id": 2349963,
+ "titulo": "Define como o banco comprova o atraso do devedor em financiamentos com bem dado em garantia",
+ "tldr": [
+  "O atraso passa a ser comprovado com notificação enviada ao endereço do contrato e efetivamente entregue, sem exigir que o próprio devedor assine o recibo.",
+  "Devedores e credores de financiamentos com alienação fiduciária, como os de veículos, e o Judiciário.",
+  "Está apensado a outro projeto desde 20/04/2023 e ainda não foi analisado nas comissões; a decisão final cabe ao Plenário. Último andamento em 25/04/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T16:05:17Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2349963",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2239348",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "97473067d9d728f3",
+ "hash_tramitacao": "7a9ff84fded9019b",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Na alienação fiduciária, o bem comprado fica em nome de quem emprestou o dinheiro até a dívida ser quitada; o devedor só usa o bem. Comprovar o atraso é exigido para o credor pedir na Justiça a busca e apreensão do bem.",
+  "na_pratica": [
+   "O devedor fica em atraso pelo simples vencimento do prazo de pagamento.",
+   "O credor pode comprovar o atraso com uma notificação enviada ao endereço que consta no contrato, desde que ela seja de fato entregue.",
+   "Um parente ou o porteiro pode assinar o aviso de recebimento; não é preciso a assinatura do próprio devedor."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o Superior Tribunal de Justiça divergiu sobre se basta enviar a notificação ou se é preciso que ela seja recebida. O autor afirma que cabe à lei definir isso, e não ao Judiciário. Ele propõe exigir a entrega no endereço do contrato, mesmo recebida por terceiro, e rejeita a tese de que o simples envio basta. Segundo ele, o devedor tem obrigação de manter o endereço atualizado com o credor.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T16:05:17Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

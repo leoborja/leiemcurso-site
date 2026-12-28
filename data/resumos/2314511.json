@@ -1,0 +1,50 @@
+{
+ "id": 2314511,
+ "titulo": "Torna públicos na internet os cadastros de posse e propriedade de terras rurais, com CPF parcial",
+ "tldr": [
+  "Dados de quatro cadastros de imóveis rurais passam a ficar abertos na internet, em formato que permite cruzamento, com o CPF parcialmente oculto.",
+  "Proprietários e posseiros de imóveis rurais e os órgãos públicos que mantêm os cadastros de terras.",
+  "Aguarda relator na Comissão de Constituição e Justiça desde 05/12/2025. A Comissão de Agricultura aprovou parecer pela rejeição em 26/11/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T01:11:20Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2314511",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2135082",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 12.651, de 2012",
+  "Lei nº 6.015, de 1973",
+  "Lei nº 4.947, de 1966"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "d71835c60223c51c",
+ "hash_tramitacao": "3254b016bf042435",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Cadastro Ambiental Rural é um registro público eletrônico obrigatório para todos os imóveis rurais, com dados ambientais de cada propriedade, usado no controle e no combate ao desmatamento.",
+  "na_pratica": [
+   "Todos passam a ter acesso à íntegra dos dados do Cadastro Ambiental Rural, incluindo CPF ou CNPJ de quem tem o imóvel.",
+   "Os dados desse cadastro, do certificado de cadastro de imóvel rural e do mapa georreferenciado dos imóveis ficam na internet, ocultando só os três primeiros e os dois últimos dígitos do CPF.",
+   "No Sistema Nacional de Cadastro Rural, a publicação oculta também o nome do dono."
+  ],
+  "hoje": "A lei cria o Cadastro Ambiental Rural como registro público obrigatório, mas não manda divulgar na internet a íntegra dos dados nem o CPF de quem tem o imóvel.",
+  "segundo_o_autor": "Segundo a justificação, a grilagem de terras usa dados falsos nos cadastros para dar aparência legal ao imóvel. Os autores afirmam que abrir os cadastros, com a identificação de donos e posseiros, permite cruzar dados e achar indícios de fraude. Eles citam relatório da Transparência Internacional que associa grilagem e corrupção.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-23T01:11:20Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

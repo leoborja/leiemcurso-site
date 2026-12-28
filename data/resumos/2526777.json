@@ -1,0 +1,45 @@
+{
+ "id": 2526777,
+ "titulo": "Cria sistema nacional para apostador bloquear o próprio acesso a sites de apostas",
+ "tldr": [
+  "Qualquer pessoa pode pedir bloqueio em todas as bets autorizadas por no mínimo 6 meses, sem cancelar antes. As empresas não podem deixá-la entrar, abrir conta nova ou mandar propaganda.",
+  "Apostadores e empresas autorizadas a explorar apostas de quota fixa no Brasil.",
+  "Aguarda parecer na Comissão de Defesa do Consumidor da Câmara. Outras propostas foram juntadas a ele, a última em 03/12/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T03:51:10Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2526777",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2937958",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "bd1d77c01853a1d1",
+ "hash_tramitacao": "d8f5c1461ac023b2",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Apostas de quota fixa são as bets, em que o apostador sabe antes quanto ganha se acertar. Uma lei de 2023 regula essas empresas, que precisam de autorização federal.",
+  "na_pratica": [
+   "Empresas de apostas devem manter na tela inicial um acesso visível ao pedido de autoexclusão ligado ao sistema nacional.",
+   "O apostador define o prazo do bloqueio, de no mínimo 6 meses, e não pode cancelá-lo antes.",
+   "Empresas ficam proibidas de deixar o autoexcluído entrar, abrir conta com o mesmo CPF ou e-mail e enviar publicidade a ele.",
+   "Os sites devem exibir alertas sobre tempo de uso e perdas acumuladas do apostador."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, uma portaria do Ministério da Fazenda já exige a autoexclusão, mas falta lei que a torne uniforme entre as plataformas. O autor afirma que um sistema nacional dá força a esse bloqueio contra o jogo compulsivo. Ele compara com o sistema britânico GAMSTOP, que bloqueia todas as plataformas licenciadas.",
+  "depende_de": "Entra em vigor 90 dias após a publicação; a gestão e o funcionamento do sistema dependem de regulamentação.",
+  "gerado_em": "2026-12-22T03:51:09Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

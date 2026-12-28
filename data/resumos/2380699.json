@@ -1,0 +1,50 @@
+{
+ "id": 2380699,
+ "titulo": "Permite que bancos usem repasses de crédito rural entre instituições como base para emitir LCA",
+ "tldr": [
+  "Bancos, inclusive o BNDES, poderão usar o dinheiro repassado a outra instituição para empréstimo rural como lastro de LCA, desde que os prazos coincidam e o crédito fique em garantia.",
+  "Instituições financeiras, bancos cooperativos e cooperativas de crédito que operam crédito rural, e o Conselho Monetário Nacional.",
+  "Aprovado nas comissões de Agricultura (06/12/2023) e de Finanças e Tributação (05/06/2024). Aguarda novo relator na Comissão de Constituição e Justiça desde 10/02/2026, com o PL 4253/2023 apensado."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T14:11:47Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2380699",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2314687",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 11.076, de 2004",
+  "Lei nº 4.829, de 1965"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "ca1c24d7cb2f0a3c",
+ "hash_tramitacao": "ee5792d31f2b0c04",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A LCA (Letra de Crédito do Agronegócio) é um título que bancos vendem a investidores para captar dinheiro. Ela precisa estar ligada a créditos de negócios do agro, e parte do que é captado deve ir para o crédito rural, conforme regras do Conselho Monetário Nacional.",
+  "na_pratica": [
+   "Bancos que repassam dinheiro a outra instituição para um empréstimo rural podem usar esse repasse como base para emitir LCA.",
+   "O repasse e o empréstimo rural devem vencer na mesma data, indicar que estão ligados e cada repasse deve servir a uma só operação.",
+   "O crédito do empréstimo rural deve ficar como garantia para o banco que repassou o dinheiro.",
+   "O Conselho Monetário Nacional poderá definir quando esses repasses contam para a parte da LCA que deve ir ao crédito rural."
+  ],
+  "hoje": "A lei exige que a LCA seja ligada a créditos de negócios entre produtores rurais, ou suas cooperativas, e terceiros, ligados à produção, venda ou industrialização de produtos agropecuários.",
+  "segundo_o_autor": "Segundo a justificação, o dinheiro de programas oficiais não basta para a demanda de crédito do agro, e o BNDES perdeu capacidade de financiamento. O autor afirma que hoje, salvo cooperativas, os repasses entre instituições não podem servir de base para LCA. Segundo ele, estender essa regra a todos os bancos amplia o crédito, inclusive para recuperar terras degradadas. O autor cita que \"31% do volume total de crédito de investimento\" do setor teve o BNDES como fonte.",
+  "depende_de": "Entra em vigor na publicação; o uso dos repasses no direcionamento ao crédito rural depende de regras do Conselho Monetário Nacional.",
+  "gerado_em": "2026-12-22T14:11:47Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

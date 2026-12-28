@@ -1,0 +1,45 @@
+{
+ "id": 2623140,
+ "titulo": "Cria política para integrar dados de órgãos públicos e dispensar o cidadão de repetir informações",
+ "tldr": [
+  "Órgãos públicos passam a trocar dados entre si por uma rede segura, e o cidadão não precisa entregar informação que o governo já tem. Ele poderá ver no Gov.br quem acessou seus dados.",
+  "Órgãos públicos de todos os poderes e níveis de governo e os cidadãos que usam serviços públicos.",
+  "Aguarda parecer do relator na Comissão de Ciência, Tecnologia e Inovação, com outro projeto apensado. O prazo de emendas terminou em 25/11/2026 sem emendas."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:19:21Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2623140",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3126160",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "084368d7849aa54a",
+ "hash_tramitacao": "7617e2946d37c9af",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Interoperabilidade é a capacidade de sistemas de órgãos diferentes trocarem dados de forma automática. O texto cria uma rede descentralizada em que cada órgão continua guardando seus próprios dados.",
+  "na_pratica": [
+   "Órgãos públicos não devem pedir ao cidadão informações que já estejam com qualquer órgão da administração.",
+   "Cidadãos passam a ter direito de saber, por portal no Gov.br, quais órgãos acessaram seus dados e com que finalidade.",
+   "Órgãos públicos não podem vender nem compartilhar dados pessoais fora de políticas públicas sem consentimento, sob as punições da LGPD.",
+   "Um Comitê Nacional de Interoperabilidade define padrões técnicos e audita o uso dos dados."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a Estônia oferece quase todos os serviços públicos pela internet porque os órgãos compartilham dados e o cidadão informa algo ao governo uma única vez. O autor afirma que aplicar esse princípio reduz a burocracia, pois o cidadão não precisa levar a um órgão documento emitido por outro. Segundo ele, a troca descentralizada permite auditar acessos e diminui o risco de vazamento em massa.",
+  "depende_de": "Entra em vigor na publicação; os órgãos têm 24 meses para se adequar, e a composição do comitê depende de regulamento. O texto não indica a fonte dos recursos.",
+  "gerado_em": "2026-12-22T04:19:21Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

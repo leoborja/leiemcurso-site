@@ -1,0 +1,43 @@
+{
+ "id": 2153687,
+ "titulo": "Cria cartão magnético para registrar vacinas dos usuários do SUS",
+ "tldr": [
+  "Cria um cartão magnético com as imunizações de cada usuário do SUS, com dados de identificação e detalhamento das vacinas recebidas.",
+  "Usuários do SUS e o gestor nacional do sistema.",
+  "Tramita em conjunto com outro projeto no Plenário da Câmara, em regime de urgência, com último andamento em 04/12/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T01:26:25Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2153687",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1604118",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "d9bff9d40d4d19a8",
+ "hash_tramitacao": "16b7fcff367b5b72",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Programa Nacional de Imunizações, do SUS, aplica vacinas à população; hoje o registro de vacinas é feito no cartão de vacina em papel.",
+  "na_pratica": [
+   "O gestor nacional do SUS passa a ter de disponibilizar os dados de imunização de cada usuário em cartão magnético.",
+   "O cartão deve conter dados de identificação do titular e o detalhamento das vacinas recebidas, conforme regulamento da autoridade sanitária."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o Programa Nacional de Imunizações é um sucesso da saúde pública, mas gera grande volume de informações sem tratamento adequado. O autor afirma que o cartão magnético substituirá o cartão de papel por um registro digital, facilitando o cadastro nacional das imunizações. Ele cita que em 2015 havia mais de 36 mil salas de vacinação no país, aplicando cerca de 300 mil imunobiológicos por ano.",
+  "depende_de": "Entra em vigor 180 dias após a publicação; o texto não indica a fonte dos recursos para implantar o cartão.",
+  "gerado_em": "2026-12-08T01:26:25Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

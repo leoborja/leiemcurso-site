@@ -1,0 +1,51 @@
+{
+ "id": 2288665,
+ "titulo": "Permite abater do Imposto de Renda doações para reformar escolas públicas abandonadas",
+ "tldr": [
+  "Pessoas podem deduzir até 5% e empresas do lucro real até 3% do imposto devido com doações a conselhos comunitários que terminem ou reformem escolas públicas paradas ou depredadas.",
+  "Contribuintes pessoas físicas, empresas do lucro real, conselhos comunitários de educação, secretarias de educação, o Ministério da Educação e a Receita Federal.",
+  "A Comissão de Educação aprovou em 09/12/2026 parecer pela rejeição. Foi recebido na Comissão de Finanças e Tributação em 10/12/2026 e aguarda relator."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:23:03Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2288665",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2035763",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 9.250, de 1995",
+  "Lei nº 9.532, de 1997",
+  "Lei nº 9.249, de 1995"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "b33bc079b8eb5728",
+ "hash_tramitacao": "2008c9eb90a66c11",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O programa seria feito por conselhos comunitários de educação: associações sem fins lucrativos reconhecidas pela secretaria de educação, que recebem doações para obras nas escolas.",
+  "na_pratica": [
+   "Conselhos precisam ter CNPJ, conselho fiscal e reconhecimento da secretaria de educação para receber as doações.",
+   "O Ministério da Educação avalia as obras todo ano e pode suspender por até 12 meses o conselho que fizer obra mal feita ou não fizer.",
+   "Doador que fraudar paga o imposto devido e multa de 2 vezes a vantagem obtida.",
+   "O imposto na fonte sobre juros pagos por empresas a sócios cai para 15,25%."
+  ],
+  "hoje": "Hoje o imposto retido na fonte sobre juros que empresas pagam aos sócios como remuneração do capital é de 17,5%.",
+  "segundo_o_autor": "Segundo a justificação, há muitas escolas públicas inacabadas ou abandonadas e falta de vagas. O autor cita que, conforme o MEC, há 8.904 obras federais abandonadas. Ele afirma que dar desconto no imposto atrai doações e compara com programas já existentes de apoio ao câncer e a pessoas com deficiência.",
+  "depende_de": "As regras de imposto valem no primeiro dia útil do ano seguinte, após 90 dias da publicação, por 5 anos, e dependem de instruções da Receita Federal.",
+  "gerado_em": "2026-12-23T00:23:03Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

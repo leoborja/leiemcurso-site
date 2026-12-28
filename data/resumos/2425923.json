@@ -1,0 +1,51 @@
+{
+ "id": 2425923,
+ "titulo": "Cria programa que permite deduzir do imposto de renda doações a cursos técnicos para alunos de baixa renda",
+ "tldr": [
+  "Pessoas e empresas poderão abater do imposto de renda, de 2025 a 2030, doações e patrocínios a instituições de ensino técnico aprovadas pelo Ministério da Educação.",
+  "Contribuintes pessoas físicas, empresas do lucro real, instituições de educação profissional e alunos com renda familiar por pessoa de até 1,5 salário mínimo.",
+  "Pronto para pauta na Comissão de Educação, com parecer favorável do relator; foi retirado de pauta por acordo em 18/11/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:29:16Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2425923",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2405677",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 12.715, de 2012",
+  "Lei nº 9.249, de 1995",
+  "Lei nº 9.250, de 1995"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "9818bc27604e13d8",
+ "hash_tramitacao": "01bb6477eb2d7d28",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O texto cria o Pronep, programa federal que capta doações para cursos técnicos. O dinheiro vem de pessoas e empresas, que abatem o valor do imposto de renda, e o Ministério da Educação aprova as instituições.",
+  "na_pratica": [
+   "Pessoas físicas podem abater doações e patrocínios do imposto devido na declaração anual, até 1% do imposto.",
+   "Empresas tributadas pelo lucro real podem abater até 1% do imposto devido em cada período, sem lançar o valor como despesa.",
+   "Os cursos apoiados devem estar no Catálogo Nacional de Cursos Técnicos, com vagas para alunos de renda familiar por pessoa de até 1,5 salário mínimo.",
+   "O Ministério da Educação avalia o uso do dinheiro todo ano e pode impedir por até 3 anos a instituição que executar mal os cursos."
+  ],
+  "hoje": "A lei já permite deduzir do imposto de renda doações a programas de apoio ao tratamento do câncer e à saúde da pessoa com deficiência, mas não à educação profissional.",
+  "segundo_o_autor": "Segundo a justificação, a educação profissional prepara para o mercado de trabalho e contribui para a inclusão social e a produtividade. O autor propõe incentivar sua oferta nos moldes da Lei de Incentivo à Cultura, com dedução no imposto de renda para quem doar.",
+  "depende_de": "O Poder Executivo fixa por ano o teto total das deduções e regulamenta a aprovação das instituições; a Receita Federal define os recibos.",
+  "gerado_em": "2026-12-22T04:29:16Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "id": 1202402722,
+ "titulo": "Cria uma plataforma online para ligar doadoras de leite materno a bancos de leite e mães em Minas Gerais",
+ "tldr": [
+  "O Estado passa a ter um Banco de Leite Humano Virtual, site que conecta doadoras, bancos de leite credenciados e mães que precisam de leite para seus bebês.",
+  "Mães que doam ou precisam de leite materno, bebês prematuros ou de baixo peso e bancos de leite de Minas Gerais.",
+  "A Comissão de Saúde aprovou parecer favorável, na forma de um substitutivo, em 28/05/2025. Aguarda relator na Comissão de Fiscalização Financeira e Orçamentária."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:17:00Z",
+ "revisado": false,
+ "url_fonte": "https://www.almg.gov.br/projetos-de-lei/PL/2722/2024",
+ "url_inteiro_teor": "https://www.almg.gov.br/atividade-parlamentar/projetos-de-lei/texto/?tipo=PL&num=2722&ano=2024",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "31293d8661b5f81f",
+ "hash_tramitacao": "3c31afffe701efb4",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Bancos de leite humano recolhem leite doado por mães e o repassam a bebês que precisam dele, como prematuros.",
+  "na_pratica": [
+   "A plataforma deve informar requisitos para doar e receber leite e manter em sigilo os dados das usuárias.",
+   "Usuárias têm direito a suporte e orientação de profissionais capacitados.",
+   "A plataforma deve ser integrada aos bancos de leite credenciados no estado para organizar a distribuição.",
+   "O Poder Executivo pode firmar parcerias com instituições públicas, privadas e ONGs para manter a plataforma."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o leite materno é vital para recém-nascidos, sobretudo prematuros ou com condições médicas especiais. O autor afirma que a plataforma amplia as doações e faz o leite chegar a quem precisa de forma rápida e segura. Ele cita parcerias com instituições como meio de garantir recursos.",
+  "depende_de": "Depende de regulamentação pelo Poder Executivo; o texto prevê parcerias, mas não indica a fonte dos recursos.",
+  "gerado_em": "2026-12-22T04:17:00Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

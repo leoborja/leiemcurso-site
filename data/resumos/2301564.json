@@ -1,0 +1,50 @@
+{
+ "id": 2301564,
+ "titulo": "Permite doar parte do Imposto de Renda a fundos da criança direto no desconto do salário",
+ "tldr": [
+  "O trabalhador pode pedir ao empregador que repasse todo mês parte do imposto retido no salário a um fundo da criança e do adolescente que ele escolher. O valor volta na restituição, até 6% do imposto devido.",
+  "Contribuintes pessoa física com imposto descontado em folha, empregadores públicos e privados e os fundos nacional, estaduais, distrital e municipais da criança e do adolescente.",
+  "Aprovado nas comissões da Câmara, foi enviado ao Senado em 03/07/2024 e aguarda análise lá; último andamento em 10/11/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:02:24Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2301564",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2084627",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 8.069",
+  "Lei nº 9.250"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "da7cdbebe62335a2",
+ "hash_tramitacao": "17644a6a224ad7c2",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Os Fundos dos Direitos da Criança e do Adolescente recebem doações de contribuintes, que podem descontar o valor do Imposto de Renda. Os conselhos de direitos da criança definem como o dinheiro é usado.",
+  "na_pratica": [
+   "O empregador ou o órgão público deve repassar ao fundo indicado, todo mês, o valor pedido pelo trabalhador, depois do desconto do imposto em folha.",
+   "O pedido para começar ou parar a doação vale a partir do mês seguinte, e o fundo emite recibo em nome do doador.",
+   "O contribuinte declara a doação no ano seguinte e recebe o valor de volta na restituição, corrigido, até o limite de 6% do imposto devido.",
+   "O empregador que descontar mais que o autorizado deve devolver a diferença em dez dias."
+  ],
+  "hoje": "A lei permite que pessoas físicas doem a esses fundos e deduzam o valor do imposto, até 6% do imposto apurado na declaração anual. Não prevê o repasse mensal pelo empregador.",
+  "segundo_o_autor": "Segundo a justificação, a Constituição e o Estatuto da Criança e do Adolescente dão prioridade absoluta aos recursos para crianças e adolescentes, e os fundos especiais garantem esse destino ao dinheiro. O autor lembra que a pessoa física já pode doar até 6% do imposto devido e afirma que o desconto em folha facilita essa doação, chamada por ele de doação incentivada, já que o valor é deduzido do imposto.",
+  "depende_de": "O texto não fixa prazo para entrar em vigor nem prevê regulamentação.",
+  "gerado_em": "2026-12-23T00:02:23Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

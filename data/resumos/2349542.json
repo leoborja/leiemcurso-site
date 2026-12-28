@@ -1,0 +1,51 @@
+{
+ "id": 2349542,
+ "titulo": "Exige ação rescisória para que decisões do STF desfaçam sentenças definitivas já obtidas",
+ "tldr": [
+  "Quem tem sentença definitiva a seu favor só perde esse direito por decisão do STF ou de julgamentos de casos repetitivos nos tribunais depois que a outra parte abrir e vencer um processo para anular a sentença.",
+  "Pessoas e empresas com sentenças definitivas a seu favor e o poder público.",
+  "Tramita junto com o PL 580/2023 na Comissão de Constituição e Justiça da Câmara; em 04/05/2026 foi designada relatoria da redação final do projeto principal."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:30:57Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2349542",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2238291",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.868, de 1999",
+  "Lei nº 9.882, de 1999",
+  "Lei nº 13.105, de 2015"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "71293c3a5bf2ff48",
+ "hash_tramitacao": "25930b522bdf5bff",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A coisa julgada é a decisão judicial da qual não cabe mais recurso. A ação rescisória é o processo usado para tentar anular essa decisão. O STF julga ações que dizem se uma lei é constitucional e casos com efeito para todos (repercussão geral).",
+  "na_pratica": [
+   "Decisões do STF sobre constitucionalidade de leis só passam a valer contra quem tem sentença definitiva depois de uma ação rescisória julgada.",
+   "A ação rescisória nesses casos deve ser aberta em até um ano após o julgamento do STF que motivou o pedido.",
+   "A mesma regra vale para julgamentos de casos repetitivos em tribunais, com prazo de um ano contado do fim desse julgamento.",
+   "As regras valem de forma retroativa a partir de 1º de janeiro de 2023."
+  ],
+  "hoje": "A ação rescisória pode ser proposta em até 2 anos depois da última decisão do processo. A lei não condiciona o efeito das decisões do STF sobre sentenças definitivas a essa ação.",
+  "segundo_o_autor": "Segundo a justificação, decisões recentes do STF nos Temas 885 e 881 da repercussão geral afetaram a garantia da coisa julgada, do ato jurídico perfeito e do direito adquirido. O autor afirma que a coisa julgada só pode ser relativizada após o julgamento de ação rescisória. Ele argumenta que essa exigência não fere a igualdade, apenas dá previsibilidade a quem teve sua situação definida pelo Judiciário.",
+  "depende_de": "Entra em vigor sem prazo indicado e vale retroativamente a partir de 1º de janeiro de 2023.",
+  "gerado_em": "2026-12-22T04:30:57Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

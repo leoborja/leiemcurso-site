@@ -1,0 +1,50 @@
+{
+ "id": 2231078,
+ "titulo": "Permite registrar em cartório a transferência de imóveis de usinas entre concessionárias de energia",
+ "tldr": [
+  "Cartórios de imóveis passam a registrar a transferência direta de bens ligados ao serviço de energia entre concessionárias, quando não voltam antes à União. Os impostos pagos nisso podem ser abatidos da compensação financeira paga pelo uso de água.",
+  "Concessionárias de geração, transmissão e distribuição de energia elétrica, cartórios de imóveis e municípios onde ficam as usinas.",
+  "Aprovado no Plenário da Câmara em 11/11/2025, na forma de um texto substitutivo, e enviado ao Senado em 17/11/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:02:38Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2231078",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1840025",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 12.783, de 2013",
+  "Lei nº 6.015, de 1973",
+  "Lei nº 8.001, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "89d53de296dbd724",
+ "hash_tramitacao": "f05bf946321c60e8",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Concessões de energia não prorrogadas podem ser leiloadas sem que os bens ligados ao serviço voltem antes à União; nesse caso a nova concessionária recebe os bens diretamente da antiga.",
+  "na_pratica": [
+   "Cartórios de imóveis passam a registrar a transferência direta, prevista no contrato de concessão, de imóveis de usinas e instalações de energia entre concessionárias.",
+   "Concessionárias podem abater os tributos pagos nessa transferência da compensação financeira que pagam pelo uso de recursos hídricos.",
+   "Esses valores são descontados da compensação repartida entre estados, municípios e órgãos federais."
+  ],
+  "hoje": "A Lei dos Registros Públicos lista os atos registrados no cartório de imóveis, e essa transferência não está na lista. A compensação financeira é dividida em 25% aos estados, 65% aos municípios e o resto à União e ao FNDCT.",
+  "segundo_o_autor": "Segundo a justificação, três leilões de hidrelétricas ocorreram sem a volta prévia dos bens à União, e as concessionárias ficaram com a obrigação de transferi-los. O autor afirma que a Lei dos Registros Públicos não prevê o registro desses atos, o que impede a transferência. Segundo ele, a mudança permite cumprir o contrato e faz incidir o imposto municipal sobre transmissão de imóveis, o ITBI, com receita para os municípios das usinas.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-23T00:02:38Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

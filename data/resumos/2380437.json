@@ -1,0 +1,51 @@
+{
+ "id": 2380437,
+ "titulo": "Muda a divisão do dinheiro da merenda escolar para favorecer redes mais pobres",
+ "tldr": [
+  "O repasse federal da merenda passa a somar um valor por aluno para todas as redes e uma parte extra para redes com mais alunos de famílias do CadÚnico e menos recursos por aluno.",
+  "Estados, Distrito Federal, municípios e alunos da educação básica pública, incluindo escolas indígenas e quilombolas.",
+  "Veio do Senado e tramita junto com outro projeto na Comissão de Educação da Câmara, desde 05/09/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "justificacao_senado",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:10:13Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2380437",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2314168",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 11.947, de 2009",
+  "Lei nº 14.113, de 2020"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "a12c61651d6ea8b1",
+ "hash_tramitacao": "31b69dd624c5c503",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Pnae é o programa federal da merenda escolar: o dinheiro sai do orçamento da União e é repassado pelo FNDE, órgão federal de educação. Estados, DF e municípios só podem usá-lo para comprar alimentos.",
+  "na_pratica": [
+   "Todas as redes públicas recebem por aluno matriculado, com valores diferentes por etapa, modalidade, jornada e localização da escola.",
+   "Redes com maior parte de alunos do CadÚnico e menor valor total por aluno passam a receber uma parcela maior.",
+   "Cada rede tem garantido, no mínimo, o mesmo volume e os mesmos valores por aluno do ano anterior à mudança.",
+   "O Conselho Deliberativo do FNDE edita as normas sobre os novos critérios."
+  ],
+  "hoje": "O valor repassado é calculado pelo número de alunos matriculados no censo escolar, e o Conselho Deliberativo do FNDE define os critérios e os valores por aluno.",
+  "segundo_o_autor": "Segundo a justificação, o repasse de um valor padrão por aluno ignora as diferenças entre as redes, e entes com menos recursos acabam pondo dinheiro próprio para servir a merenda. O texto passa a considerar a condição social dos alunos e a capacidade financeira de cada ente. O autor também cita a queda na execução do programa em anos de perda de emprego das famílias.",
+  "depende_de": "O critério de equidade deve ser aplicado em até 2 anos após a publicação, com normas do Conselho Deliberativo do FNDE e regulamento.",
+  "gerado_em": "2026-12-23T00:10:13Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

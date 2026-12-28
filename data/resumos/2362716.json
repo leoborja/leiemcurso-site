@@ -1,0 +1,47 @@
+{
+ "id": 2362716,
+ "titulo": "Cria programa federal que repassa dinheiro a estados e municípios para abrir vagas em tempo integral",
+ "tldr": [
+  "A União pode repassar dinheiro, conforme o orçamento, por nova matrícula de pelo menos 7 horas diárias ou 35 semanais, até a escola passar a receber pelo Fundeb.",
+  "Redes de ensino estaduais, municipais e do Distrito Federal e estudantes da educação básica, com prioridade aos mais vulneráveis.",
+  "Virou a Lei 14.640 em 31/07/2023, com vetos parciais, mantidos pelo Congresso segundo ofício recebido em 21/12/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T00:16:27Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2362716",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2273738",
+ "inteiro_teor": "completo",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/L14640.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "41ebff806806886e",
+ "hash_tramitacao": "9fce1a8fdca40e61",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Fundeb é o fundo que financia a educação básica pública. O programa é do Ministério da Educação, e o FNDE, órgão federal, faz os repasses às redes de ensino.",
+  "na_pratica": [
+   "Estados e municípios pactuam novas matrículas com o MEC e recebem o dinheiro em 2 parcelas, depositadas pelo FNDE sem necessidade de convênio.",
+   "A matrícula precisa aparecer no Censo Escolar seguinte; se não aparecer, a rede devolve o dinheiro recebido.",
+   "O valor anual por aluno vai de 25% até o valor integral do mínimo por aluno em tempo integral usado no Fundeb.",
+   "Estados têm até 31 de dezembro de 2026 para aplicar verba federal de internet nas escolas; o que sobrar volta à União até 31 de março de 2027."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a exposição de motivos, o Plano Nacional de Educação prevê ao menos 25% dos alunos em tempo integral, meta não alcançada por nenhuma região. O Poder Executivo cita que a fatia de matrículas integrais na rede pública caiu de 17,6% em 2014 para 15,1% em 2021. A proposta, segundo ele, cria repasse federal ligado às matrículas pactuadas com o MEC, somado a apoio técnico.",
+  "depende_de": "Depende de dinheiro no orçamento do MEC; os parâmetros de valor são definidos por ato do Ministro da Educação, e as regras de repasse, pelo conselho do FNDE.",
+  "gerado_em": "2026-12-15T00:16:27Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

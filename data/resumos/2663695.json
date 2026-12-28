@@ -1,0 +1,51 @@
+{
+ "id": 2663695,
+ "titulo": "Revoga medidas de ajuste fiscal de 2026 e reduz o corte linear em benefícios tributários",
+ "tldr": [
+  "Derruba regras recentes que limitaram repasses a estados e municípios, permitiram usar dinheiro do fundo de ciência para bolsas e limitaram um regime especial de impostos. Fixa em 10% o corte nos benefícios fiscais.",
+  "Empresas com benefícios fiscais, exportadores, estados e municípios, e projetos de pesquisa financiados pelo FNDCT.",
+  "Apresentado em 09/12/2026 na Câmara; aguarda despacho. Será votado pelo Plenário."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T05:10:09Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2663695",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3212981",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei Complementar nº 239, de 2026",
+  "Lei Complementar nº 200, de 2023",
+  "Lei Complementar nº 176, de 2020"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "4cc44d5c4e3d969f",
+ "hash_tramitacao": "e08141756fe4e601",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Em novembro de 2026, uma lei complementar adotou medidas para equilibrar as contas da União, como limitar repasses aos estados e cortar benefícios fiscais. O projeto desfaz parte dessas medidas.",
+  "na_pratica": [
+   "Estados e municípios voltam ao cronograma original de repasses da União previsto em lei de 2020, a partir do ano seguinte à publicação.",
+   "O orçamento deixa de poder usar dinheiro do FNDCT, fundo federal de pesquisa e inovação, para pagar bolsas de estudo e de pesquisa.",
+   "O corte nos benefícios fiscais fica em 10%: por exemplo, uma isenção vira imposto de 10% da alíquota normal.",
+   "Cai o teto de valor para o regime especial de impostos de projetos definidos por comitê do Poder Executivo."
+  ],
+  "hoje": "O repasse a estados e municípios está limitado a dois bilhões de reais por ano até 2030, com a diferença paga de 2028 a 2030. O orçamento pode destinar parte do FNDCT a bolsas.",
+  "segundo_o_autor": "Segundo a justificação, a proposta nasceu de pedido da federação das indústrias de Mato Grosso, com análise da confederação nacional da indústria. O autor afirma que a lei de 2026 transferiu custos demais ao setor produtivo, aos estados, à pesquisa e às exportações, citando a ampliação do corte de benefícios de 10% para 20%. Segundo ele, o objetivo não é afastar o controle das contas, mas mudar a forma do ajuste.",
+  "depende_de": "Vale na publicação; o que aumentar repasses ou gastos só vale no ano seguinte, e as mudanças em impostos respeitam os prazos da Constituição.",
+  "gerado_em": "2026-12-22T05:10:09Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

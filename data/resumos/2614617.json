@@ -1,0 +1,49 @@
+{
+ "id": 2614617,
+ "titulo": "Restringe o acesso a dados pessoais de partes e advogados em processos judiciais eletrônicos",
+ "tldr": [
+  "Dados pessoais de quem participa de processo eletrônico passam a ficar guardados de forma restrita. Nome e prenome continuam visíveis, ao menos em parte, e terceiros precisam pedir ao juiz para ver o resto.",
+  "Partes, advogados e outros participantes de processos judiciais eletrônicos, os tribunais e quem consulta processos.",
+  "Aguarda escolha de relator na Comissão de Constituição e Justiça e de Cidadania da Câmara desde 26/05/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T07:32:10Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2614617",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3110527",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 11.419, de 2006"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "bacfb221dab30d8b",
+ "hash_tramitacao": "64f215a9658fc907",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O processo judicial eletrônico é a tramitação digital de ações na Justiça, com petições e atos enviados pela internet, em processos civis, penais, trabalhistas e nos juizados especiais.",
+  "na_pratica": [
+   "Os tribunais devem armazenar e exibir de forma restrita e segura os dados pessoais das partes, advogados e demais participantes.",
+   "Partes, advogados e auxiliares da Justiça mantêm acesso completo aos dados do processo.",
+   "Quem não é parte só vê os dados restritos se pedir ao juiz, com justificativa e demonstrando interesse legítimo.",
+   "O tratamento desses dados deve seguir a Lei Geral de Proteção de Dados Pessoais."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a divulgação ampla de dados nos processos eletrônicos tem facilitado o golpe do falso advogado, em que criminosos usam informações dos sistemas judiciais para enganar as partes. O autor afirma que restringir dados não essenciais protege as pessoas sem acabar com a publicidade dos processos. Ele diz que os 180 dias dão tempo ao Judiciário para adaptar os sistemas.",
+  "depende_de": "Entra em vigor 180 dias após a publicação e depende de regulamento sobre a forma de restringir os dados.",
+  "gerado_em": "2026-12-22T07:32:10Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

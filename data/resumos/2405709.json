@@ -1,0 +1,47 @@
+{
+ "id": 2405709,
+ "titulo": "Muda a Lei de Licitações para facilitar convênios e permitir adesão de municípios a atas de outros",
+ "tldr": [
+  "Municípios podem aderir a atas de registro de preços de outros municípios, e empresas podem dar título de capitalização como garantia. Convênios com a União de até R$ 1.500.000,00 seguem regras simplificadas.",
+  "Prefeituras, estados, órgãos federais, empresas contratadas pelo poder público e entes que recebem dinheiro da União por convênio.",
+  "Virou a Lei 14.770 em 22/12/2023, com vetos parciais. O Congresso restabeleceu partes vetadas em 09/05/2024 e em 17/06/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-14T23:46:52Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2405709",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2362574",
+ "inteiro_teor": "completo",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/L14770.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "d1bf77fe2ff58d44",
+ "hash_tramitacao": "7874bdc17747752c",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Lei de Licitações define como o poder público compra e contrata. Convênios e contratos de repasse são acordos pelos quais a União transfere dinheiro a estados e municípios para obras e serviços.",
+  "na_pratica": [
+   "Órgãos municipais podem aderir como 'carona' à ata de registro de preços de outro município, desde que ela tenha vindo de licitação.",
+   "Empresas contratadas podem oferecer como garantia título de capitalização pago de uma só vez e resgatável pelo valor total.",
+   "Se, por fato imprevisível ou de força maior, o dinheiro de um convênio não bastar, é possível usar saldos e rendimentos, receber mais recursos ou reduzir metas.",
+   "Convênios com a União de até R$ 1.500.000,00 recebem o dinheiro em parcela única, e a execução é conferida por visita ao final."
+  ],
+  "hoje": "Antes, os órgãos só podiam aderir a atas federais, estaduais ou distritais. As garantias aceitas eram caução em dinheiro ou em títulos públicos, seguro-garantia e fiança bancária.",
+  "segundo_o_autor": "Segundo a justificação, a Lei de Licitações não permitia que municípios aderissem a atas de outros municípios, e normas abaixo da lei, como uma portaria de 2016, dificultavam mudanças nos convênios durante a execução. A autora afirma que permitir ajustes, uso de saldos e ampliação de metas evita obras não concluídas e devolução de recursos. O projeto original ainda proibia lances públicos sucessivos em licitações de grandes obras, o que não consta da lei.",
+  "depende_de": "Entra em vigor na publicação. O regime simplificado vale só para convênios assinados depois dela.",
+  "gerado_em": "2026-12-14T23:46:52Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

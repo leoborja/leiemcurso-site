@@ -1,0 +1,50 @@
+{
+ "id": 2667825,
+ "titulo": "Aumenta o desconto na dívida do Fies para médicos que permanecem em áreas carentes do SUS",
+ "tldr": [
+  "Médicos com Fies que atuam em áreas prioritárias ganham desconto extra na dívida conforme o tempo de permanência, de 0,25% ao mês após 12 meses até 20% do saldo após 36 meses.",
+  "Médicos com financiamento do Fies que trabalham em áreas prioritárias do SUS, o Ministério da Saúde e programas federais de formação em saúde.",
+  "Apresentado na Câmara dos Deputados em 21/12/2026; aguarda distribuição às comissões."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:50:20Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667825",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3220194",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 10.260, de 2001",
+  "Lei nº 8.080, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "025866dd207768cd",
+ "hash_tramitacao": "e2158e94b13cb695",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Fies é o programa federal de financiamento de faculdade privada, pago com dinheiro do orçamento do Ministério da Educação. Médicos que atuam em áreas carentes do SUS já podem ter parte da dívida abatida todo mês.",
+  "na_pratica": [
+   "Médicos com Fies em área prioritária ganham adicional de 0,25% do saldo devedor por mês após 12 meses seguidos, e de 0,50% a partir do 25º mês.",
+   "Quem completar 36 meses seguidos na área recebe desconto extra de até 20% do que ainda deve.",
+   "Mudar por vontade própria para área não prioritária interrompe a contagem; licença-maternidade, férias e doença não interrompem.",
+   "O Ministério da Saúde define e publica a lista de áreas prioritárias com critérios como número de médicos por habitante e isolamento."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, em locais remotos, rurais e de fronteira o problema não é só atrair médicos, mas mantê-los tempo suficiente para criar vínculo com a comunidade. O autor afirma que usar o tempo de permanência como critério aprimora o abatimento do Fies já existente, sem perdão automático de dívidas. Ele diz que reduzir a troca de profissionais melhora a continuidade do atendimento.",
+  "depende_de": "Entra em vigor 90 dias após publicada e depende do dinheiro previsto no orçamento e dos limites da legislação fiscal.",
+  "gerado_em": "2026-12-22T04:50:20Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

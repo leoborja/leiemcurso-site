@@ -1,0 +1,49 @@
+{
+ "id": 2423669,
+ "titulo": "Torna opcional a audiência de custódia e amplia os motivos para negar liberdade provisória",
+ "tldr": [
+  "A audiência de custódia deixaria de ser obrigatória e a prisão não seria mais anulada por falta dela. O juiz poderia negar liberdade a quem tem maus antecedentes ou processos em curso.",
+  "Pessoas presas em flagrante, juízes, Ministério Público, Defensoria, polícias e vítimas.",
+  "Arquivado: ficou prejudicado em 11/12/2024, quando o Plenário da Câmara aprovou o substitutivo do projeto principal ao qual estava apensado."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T16:25:34Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2423669",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2400746",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Decreto-Lei nº 3.689, de 1941"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "10da8bd75507a6dc",
+ "hash_tramitacao": "14d1d9f7285cdd32",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A audiência de custódia é o encontro do preso em flagrante com o juiz, o Ministério Público e a defesa, para decidir se a prisão é legal e se o preso fica detido ou é solto.",
+  "na_pratica": [
+   "O juiz passa a decidir sobre a prisão em até 24 horas após concluídos os trâmites da prisão, e só faz audiência se achar preciso.",
+   "Quando houver audiência, vítimas, testemunhas e policiais responsáveis pela prisão também podem participar.",
+   "A liberdade pode ser negada a quem já foi solto em outra custódia, tem maus antecedentes, atos infracionais ou processos em andamento.",
+   "Deixa de existir a regra que torna ilegal a prisão quando a audiência não é feita no prazo."
+  ],
+  "hoje": "Hoje a audiência é obrigatória em até 24 horas após a prisão. Se não for feita sem motivo aceitável, a prisão fica ilegal e deve ser relaxada.",
+  "segundo_o_autor": "Segundo a justificação, a audiência obrigatória traz pouca vantagem e deixa policiais em posição de acusados diante dos presos. O autor afirma que torná-la excepcional e ouvir vítimas e policiais corrige isso. Ele argumenta que a Constituição e os tratados exigem só que a prisão seja comunicada ao juiz, não uma audiência em 24 horas.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-22T16:25:34Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

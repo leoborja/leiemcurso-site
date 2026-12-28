@@ -1,0 +1,50 @@
+{
+ "id": 2521019,
+ "titulo": "Permite deduzir do Imposto de Renda a previdência privada paga para parentes até o terceiro grau",
+ "tldr": [
+  "Quem paga previdência privada ou Fapi em nome de parentes até o terceiro grau, como pais, avós, netos, tios, sobrinhos e sogros, poderá deduzir esse valor no Imposto de Renda, mesmo que não sejam seus dependentes.",
+  "Contribuintes do Imposto de Renda que pagam previdência privada para si, dependentes ou familiares.",
+  "Aguarda a escolha de relator na Comissão de Finanças e Tributação da Câmara desde 23/07/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T14:56:10Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2521019",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2928483",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.532, de 1997",
+  "Lei nº 9.250, de 1995",
+  "Lei nº 9.477, de 1997"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "1646433cb334f377",
+ "hash_tramitacao": "a204e8e7ba9f5d36",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A previdência complementar é uma aposentadoria privada paga à parte do INSS. Quem contribui pode abater esses valores da base do Imposto de Renda, e o imposto é cobrado depois, no resgate.",
+  "na_pratica": [
+   "Contribuintes passam a poder deduzir contribuições pagas em nome de familiares até o terceiro grau, consanguíneos ou por afinidade, como cunhados, genros, noras, padrastos e enteados.",
+   "A dedução também vale para contribuições ao Fapi, fundo de aposentadoria programada individual, pagas pelo próprio contribuinte.",
+   "O projeto revoga um trecho da lei sobre essas deduções, sem que o texto diga qual é a regra retirada."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, hoje só dá para deduzir a previdência paga a quem é dependente fiscal na declaração, o que exclui outros familiares e casos como o do pai que paga o plano de um filho declarado pelo cônjuge. O autor quer retirar a exigência de que dependentes a partir de 16 anos contribuam ao INSS e o teto de 12% da renda tributável. Ele argumenta que o dinheiro será tributado depois, no resgate.",
+  "depende_de": "O texto não traz prazo de vigência nem regulamentação.",
+  "gerado_em": "2026-12-22T14:56:10Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

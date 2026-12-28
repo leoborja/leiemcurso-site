@@ -1,0 +1,50 @@
+{
+ "id": 2454354,
+ "titulo": "Suspende multas do pedágio sem cancela e cria regras para instalar esse tipo de cobrança",
+ "tldr": [
+  "Multas já aplicadas por não pagar pedágio eletrônico ficam suspensas por 12 meses. Novas cobranças exigem sinalização, atendimento físico, aviso ao dono em até 72 horas e pagamento em bancos e lotéricas.",
+  "Motoristas e donos de veículos, concessionárias de rodovias e órgãos que administram vias com pedágio eletrônico.",
+  "Aguarda parecer na Comissão de Viação e Transportes da Câmara, que aprovou audiência pública em 15/04/2026. Outros projetos foram juntados a ele; último andamento em 08/06/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T07:14:15Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2454354",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2467747",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 9.503, de 1997",
+  "Lei nº 14.157, de 1997"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "691a493453449d7a",
+ "hash_tramitacao": "610062c85cf4d00b",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O pedágio de livre passagem (free flow) cobra pelo uso da via sem praça de pedágio, identificando o veículo automaticamente. Quem administra a cobrança é a concessionária ou o órgão público responsável pela via.",
+  "na_pratica": [
+   "Multas por não pagamento lavradas até a lei ficam suspensas por 12 meses; são canceladas se o pedágio for pago ou se o usuário não tiver sido avisado.",
+   "Concessionárias devem sinalizar a via, ter plano de comunicação e pontos de atendimento antes de começar a cobrar.",
+   "O dono do veículo deve ser avisado em até 72 horas e, na implantação, tem no mínimo 90 dias para pagar.",
+   "Quem denunciar clonagem do veículo, com boletim de ocorrência, não paga tarifa nem multa até o Contran criar meios de identificação."
+  ],
+  "hoje": "A lei do pedágio de livre passagem define o sistema e deixa sua regulamentação ao Poder Executivo, sem fixar requisitos para começar a cobrar.",
+  "segundo_o_autor": "Segundo a justificação, motoristas não são bem informados sobre o pedágio sem cancela e muitos não sabem que precisam pagar. O autor defende que regras mínimas de aviso e pagamento fiquem em lei, não só em resolução. Ele cita que, no trecho de testes da Rodovia Rio-Santos, foram aplicadas mais de 845 mil multas em um ano.",
+  "depende_de": "Entra em vigor na publicação; vários pontos dependem de regulamentação do Contran.",
+  "gerado_em": "2026-12-22T07:14:15Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

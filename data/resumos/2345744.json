@@ -1,0 +1,48 @@
+{
+ "id": 2345744,
+ "titulo": "Aumenta impostos sobre refrigerantes e outras bebidas com açúcar adicionado",
+ "tldr": [
+  "Fabricantes e importadores de bebidas açucaradas pagam PIS/Cofins até dois terços maiores e IPI mínimo de 10% ou 18%, conforme a quantidade de açúcar adicionado.",
+  "Fabricantes, importadores e vendedores de refrigerantes, chás, refrescos, energéticos e bebidas semelhantes.",
+  "Tramita junto com o PL 250/2019, de mesmo tema, e foi recebido pela Comissão de Saúde da Câmara em 15/03/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T16:06:15Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2345744",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2231141",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.097, de 2015"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "f658e9ba0cdabb40",
+ "hash_tramitacao": "af630c0df279bec8",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "PIS/Cofins são contribuições federais cobradas sobre o faturamento das empresas, e o IPI é o imposto federal sobre produtos industrializados. Quem paga são fabricantes, importadores e vendedores.",
+  "na_pratica": [
+   "Empresas que produzem ou importam bebidas com até 15 gramas de açúcar adicionado por 240 ml pagam PIS/Cofins um terço maior.",
+   "Bebidas com mais de 15 gramas de açúcar adicionado por 240 ml pagam PIS/Cofins dois terços maior.",
+   "O IPI dessas bebidas não pode ficar abaixo de 10%, para as com até 15 gramas de açúcar, ou de 18%, para as com mais."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o consumo excessivo de refrigerantes e bebidas açucaradas contribui para a obesidade, que a Organização Mundial da Saúde considera epidemia mundial. O autor propõe usar impostos para desestimular esse consumo. Ele cita que a OMS sugere encarecer essas bebidas em, no mínimo, 20% por meio de tributos específicos.",
+  "depende_de": "Entra em vigor na publicação, mas os aumentos só valem a partir de noventa dias depois dela.",
+  "gerado_em": "2026-12-22T16:06:15Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

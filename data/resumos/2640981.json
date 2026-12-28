@@ -1,0 +1,49 @@
+{
+ "id": 2640981,
+ "titulo": "Define regras para proteger imagem e dados biométricos das pessoas no uso de inteligência artificial",
+ "tldr": [
+  "Quem usa inteligência artificial terá de oferecer canal gratuito para a pessoa recusar o uso do seu rosto em treinamento ou publicidade, e dados de crianças e adolescentes exigirão autorização de um dos pais ou do responsável.",
+  "Pessoas cujas imagens e dados biométricos são usados e empresas e órgãos que usam sistemas de inteligência artificial.",
+  "Tramita junto com o PL 3093/2026 na Comissão de Ciência, Tecnologia e Inovação da Câmara, onde foi recebido em 16/11/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:37:17Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2640981",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3164748",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.709, de 2018"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "6703384c2cd8c18e",
+ "hash_tramitacao": "f15d87b6dce73d6a",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Dados biométricos são características do corpo ou do comportamento que identificam uma pessoa, como o formato do rosto. A Lei Geral de Proteção de Dados os trata como dados sensíveis, e a Autoridade Nacional de Proteção de Dados fiscaliza seu uso.",
+  "na_pratica": [
+   "Empresas que usam inteligência artificial não poderão usar dados biométricos alegando apenas interesse próprio; valem só as hipóteses da lei de dados, como consentimento da pessoa.",
+   "Quem tratar esses dados fora das regras fica sujeito a advertência, multa e outras sanções, aplicadas pela Autoridade Nacional de Proteção de Dados.",
+   "A pessoa pode pedir indenização por dano moral pelo uso indevido do rosto, sem precisar provar prejuízo material.",
+   "As regras não valem para uso jornalístico, artístico, acadêmico ou científico com dados anonimizados ou minimizados, de segurança pública ou investigação criminal."
+  ],
+  "hoje": "Hoje, dados sensíveis só podem ser usados com consentimento específico da pessoa ou em casos listados na lei, como cumprir obrigação legal, pesquisa ou prevenção a fraude.",
+  "segundo_o_autor": "Segundo a justificação, sistemas de inteligência artificial conseguem coletar e reproduzir rostos sem autorização, e faltam regras claras para isso. O autor afirma que essa lacuna expõe as pessoas a fraudes de identidade, montagens falsas e discriminação, com risco maior para crianças e adolescentes. Ele lembra que a proteção de dados virou direito constitucional em 2022.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-23T00:37:17Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

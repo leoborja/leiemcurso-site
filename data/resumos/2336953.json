@@ -1,0 +1,47 @@
+{
+ "id": 2336953,
+ "titulo": "Permite que estados dispensem a devolução de créditos de ICMS em insumos e produtos agropecuários",
+ "tldr": [
+  "Estados e o Distrito Federal podem deixar de exigir que empresas devolvam o crédito de ICMS de compras usadas em vendas de insumos e produtos agropecuários isentas ou não tributadas.",
+  "Produtores e vendedores de insumos e produtos agropecuários, estados e o Distrito Federal.",
+  "Aprovado na Comissão de Indústria, Comércio e Serviços em 30/09/2025. Na Comissão de Finanças e Tributação, foi devolvido ao relator em 16/11/2026; depois segue ao Plenário."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:37:17Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2336953",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2213405",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei Complementar nº 87, de 1996"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "8e9da60cc229da52",
+ "hash_tramitacao": "ec2a6f9830adecd3",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O ICMS é o imposto estadual sobre circulação de mercadorias. A empresa que paga ICMS na compra ganha um crédito para abater do imposto da venda; se a venda é isenta, a lei manda devolver (estornar) esse crédito.",
+  "na_pratica": [
+   "Estados e o Distrito Federal ficam autorizados a não exigir o estorno do crédito de ICMS em operações com insumos e produtos agropecuários.",
+   "Os estados devem definir, em acordo entre eles, quais produtos entram na regra, em até 90 dias após a publicação."
+  ],
+  "hoje": "A empresa precisa estornar o crédito de ICMS quando a mercadoria comprada sai depois sem imposto ou com isenção, ou é usada para fabricar um produto que sai sem imposto.",
+  "segundo_o_autor": "Segundo a justificação, desde 2004 os estados podiam dispensar esse estorno nos insumos agropecuários, mas um acordo entre estados de 2021 acabou com essa possibilidade a partir de 2022. O autor afirma que isso acumulou imposto na cadeia, encareceu os insumos e o preço final dos alimentos. O texto devolveria essa permissão por lei complementar.",
+  "depende_de": "Depende de os estados definirem, em convênio entre eles, quais insumos e produtos entram na regra, em até 90 dias da publicação.",
+  "gerado_em": "2026-12-23T00:37:17Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

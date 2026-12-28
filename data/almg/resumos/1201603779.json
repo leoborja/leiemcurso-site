@@ -1,0 +1,45 @@
+{
+ "id": 1201603779,
+ "titulo": "Cria o programa Tô Legal, que devolve parte do ICMS e dá desconto no IPVA a quem pede nota fiscal",
+ "tldr": [
+  "Quem pedir nota fiscal com CPF receberia créditos de até 30% do ICMS pago pela loja. Com cem notas, a pessoa teria até 15% de desconto no IPVA.",
+  "Consumidores pessoas físicas e estabelecimentos comerciais de Minas Gerais.",
+  "Arquivado em 28/05/2024, depois que terminou a tramitação do projeto ao qual estava anexado."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T16:44:16Z",
+ "revisado": false,
+ "url_fonte": "https://www.almg.gov.br/projetos-de-lei/PL/3779/2016",
+ "url_inteiro_teor": "https://www.almg.gov.br/atividade-parlamentar/projetos-de-lei/texto/?tipo=PL&num=3779&ano=2016",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "1a8b8275a5c219ee",
+ "hash_tramitacao": "899954d2ac31031e",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O ICMS é o imposto estadual sobre mercadorias e alguns serviços. O programa ficaria com a Secretaria de Estado de Fazenda e seria pago com créditos do Tesouro estadual.",
+  "na_pratica": [
+   "Consumidores que põem o CPF na nota recebem créditos de até 7,5% por nota, que podem ser depositados em conta bancária.",
+   "Quem juntar cem notas no ano e pagar o IPVA em dia ganha até 15% de desconto.",
+   "As lojas devem avisar o consumidor que ele pode pedir o CPF na nota e enviar os dados das vendas à Receita Estadual.",
+   "Os créditos vencem em cinco anos."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o programa incentiva o consumidor a exigir nota fiscal, o que aumenta a arrecadação e permite dar benefícios à população. O autor cita uma lei parecida aprovada em Tocantins.",
+  "depende_de": "Depende de regulamento do Poder Executivo, que define critérios e pode criar um conselho gestor; os créditos são contados na receita do ICMS.",
+  "gerado_em": "2026-12-22T16:44:16Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

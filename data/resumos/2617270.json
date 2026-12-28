@@ -1,0 +1,48 @@
+{
+ "id": 2617270,
+ "titulo": "Define que pedidos médicos de exames nos planos de saúde valem por até 180 dias",
+ "tldr": [
+  "Os pedidos de exames complementares cobertos por planos de saúde passam a valer por até 180 dias a partir da data em que o médico os emitiu.",
+  "Usuários de planos de saúde, médicos e operadoras de planos de saúde.",
+  "Aprovado no Senado, chegou à Câmara em 16/04/2026 e aguarda despacho do presidente da Câmara para começar a tramitar."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "justificacao_senado",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:02:38Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2617270",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3115564",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.656, de 1998"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "32211558610639c3",
+ "hash_tramitacao": "ef4466e4a2107700",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Exames complementares são os pedidos pelo médico para diagnosticar ou acompanhar uma doença. A Lei dos Planos de Saúde define o que os planos devem cobrir, sob fiscalização da Agência Nacional de Saúde Suplementar.",
+  "na_pratica": [
+   "Pacientes de planos de saúde passam a poder usar o pedido de exame por até 180 dias após a emissão.",
+   "Operadoras de planos de saúde ficam sujeitas a esse prazo ao autorizar os exames pedidos."
+  ],
+  "hoje": "A lei obriga planos com atendimento ambulatorial a cobrir exames pedidos pelo médico, mas não fixa prazo de validade do pedido.",
+  "segundo_o_autor": "Segundo a justificação, as operadoras aceitam pedidos de exame por trinta dias, o que obriga pacientes com doenças crônicas a pedir novas guias. O autor afirma que fixar 180 dias em lei federal resolve isso. Ele cita norma do conselho de medicina do Rio de Janeiro com o mesmo prazo, válida só naquele estado.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-23T00:02:38Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

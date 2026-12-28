@@ -1,0 +1,49 @@
+{
+ "id": 2354492,
+ "titulo": "Cria tarifa social de água e esgoto automática para famílias do CadÚnico",
+ "tldr": [
+  "Famílias do CadÚnico teriam pelo menos 50% de desconto nos primeiros 10 m³ de água, aplicado automaticamente; indígenas e quilombolas teriam 100%. O custo seria dividido entre os demais consumidores.",
+  "Famílias de baixa renda do CadÚnico, famílias indígenas e quilombolas, empresas de saneamento e os demais consumidores, que pagariam o rateio.",
+  "Arquivado em 28/02/2024: tramitava junto com o PL 9543/2018 e ficou prejudicado quando o Plenário da Câmara aprovou aquele projeto na forma de um texto substituto."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T16:33:40Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2354492",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2253315",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 11.445, de 2007"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "f57a274f8c87b53e",
+ "hash_tramitacao": "4d07a4f4d5711d0e",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A lei de saneamento básico define regras nacionais para água, esgoto e lixo. As empresas de saneamento cobram tarifa dos moradores, e o CadÚnico é o cadastro federal usado para identificar famílias de baixa renda.",
+  "na_pratica": [
+   "Famílias no CadÚnico passam a ter desconto de ao menos 50% em consumos até 10 m³, em uma única casa por família, sem precisar pedir.",
+   "Famílias indígenas e quilombolas do CadÚnico ficam isentas até 10 m³; quem mudar de endereço e não avisar a empresa perde o benefício.",
+   "Empresas de saneamento devem avisar as famílias do direito e, quando possível e se pedido, instalar medidor por família em prédios de baixa renda.",
+   "Se a prefeitura não cadastrar no CadÚnico em 90 dias moradores de baixa renda que pedirem, eles podem recorrer ao órgão responsável."
+  ],
+  "hoje": "A lei de saneamento diz apenas que podem ser adotados subsídios para usuários que não conseguem pagar o custo integral dos serviços.",
+  "segundo_o_autor": "Segundo a justificação, a lei permite subsídios há mais de quinze anos, mas quase nada foi feito. O autor cita levantamento segundo o qual só 20% da população de baixa renda com água tratada e esgoto tem a tarifa social. Ele afirma que a inclusão automática dos inscritos no CadÚnico torna o benefício nacional. Segundo ele, dividir o custo com famílias de melhor renda é uma política de justiça social.",
+  "depende_de": "Entra em vigor na publicação; o custo é dividido entre os demais consumidores, e a ANA regulamenta os casos de prédios sem medidor por família.",
+  "gerado_em": "2026-12-22T16:33:40Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

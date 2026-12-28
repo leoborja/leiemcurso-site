@@ -1,0 +1,51 @@
+{
+ "id": 2383267,
+ "titulo": "Muda a cobrança de Imposto de Renda sobre fundos de investimento e cria cobrança semestral nos fundos fechados",
+ "tldr": [
+  "Todos os fundos, inclusive os fechados, passam a ter Imposto de Renda descontado duas vezes por ano, em maio e novembro. Fundos de ações, de participações e de índice seguem uma regra própria.",
+  "Quem aplica em fundos de investimento no país e os administradores desses fundos.",
+  "Perdeu a validade em 04/02/2024 sem ser votada pelo Congresso. O fim do prazo foi comunicado em 01/03/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T01:40:28Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2383267",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2479845",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 11.033, de 2004",
+  "Lei nº 10.406, de 2002",
+  "Lei nº 11.053, de 2004"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "739b6aa7df77a4d6",
+ "hash_tramitacao": "e82438e3439af0cb",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Fundos de investimento juntam o dinheiro de vários cotistas, aplicado por um gestor. Segundo a exposição de motivos, o imposto não incide sobre a carteira do fundo, mas sobre o rendimento de cada cotista.",
+  "na_pratica": [
+   "Cotistas de fundos passam a ter Imposto de Renda descontado no último dia útil de maio e de novembro, ou antes, se houver resgate ou venda das cotas.",
+   "Na cobrança semestral, a alíquota é de quinze por cento, ou de vinte por cento nos fundos de curto prazo, com um complemento cobrado no resgate.",
+   "Fundos de ações, de participações e de índice de mercado que cumprirem os requisitos ficam fora da cobrança semestral.",
+   "Perdas no resgate só podem ser abatidas de ganhos em fundos do mesmo administrador e do mesmo regime de tributação."
+  ],
+  "hoje": "Pela lei atual, o imposto na fonte sobre aplicações vai de 22,5%, até 180 dias, a 15%, acima de 720 dias. Nos fundos de curto prazo, é de 22,5% até 6 meses e de 20% depois disso.",
+  "segundo_o_autor": "Segundo a exposição de motivos, os fundos fechados só pagam imposto na amortização, no resgate ou na venda das cotas, o que pode levar anos e lhes dá vantagem sobre os fundos abertos. O texto aplica a mesma regra a todos e reúne as normas em uma só lei. A exposição cita que os fundos fechados multimercado e de renda fixa com até 20 cotistas somam R$ 530,7 bilhões.",
+  "depende_de": "A Receita Federal regulamenta. A maior parte das regras vale a partir de 1º de janeiro de 2024; algumas regras de transição valem desde a publicação.",
+  "gerado_em": "2026-12-23T01:40:28Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

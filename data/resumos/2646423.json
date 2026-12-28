@@ -1,0 +1,49 @@
+{
+ "id": 2646423,
+ "titulo": "Obriga o governo a fixar requisitos técnicos mínimos para tornozeleiras e sistemas de monitoração eletrônica",
+ "tldr": [
+  "Um regulamento terá de definir precisão mínima da localização, intervalo de envio de dados, duração da bateria e margem de erro quando falta sinal de satélite. Órgãos públicos ficam proibidos de contratar equipamentos fora desses padrões.",
+  "Pessoas monitoradas eletronicamente, órgãos de gestão penitenciária e de segurança pública e empresas que fornecem o serviço.",
+  "Aguarda designação de relator na Comissão de Segurança Pública e Combate ao Crime Organizado da Câmara, onde chegou em 26/11/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:30:03Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2646423",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3180274",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 7.210, de 1984"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "fc7a37e5b711f219",
+ "hash_tramitacao": "68107940a6bef3b9",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A monitoração eletrônica, como a tornozeleira, acompanha à distância a localização de presos, investigados ou de quem é alvo de medida protetiva. A regra está na Lei de Execução Penal, e o serviço é contratado pelo poder público.",
+  "na_pratica": [
+   "O regulamento deve fixar a precisão mínima do aparelho, em metros, com sinal de satélite pleno.",
+   "O regulamento deve definir o tempo máximo entre envios da localização, com envios mais frequentes em emergência ou perto de áreas proibidas.",
+   "Devem ser fixadas a duração mínima da bateria, o tempo máximo de recarga e a margem de erro quando o aparelho usa localização alternativa.",
+   "Órgãos penitenciários e de segurança ficam proibidos de homologar aparelhos ou firmar contratos que não cumpram os requisitos."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, não há padrão técnico nacional em lei, e cada estado define os parâmetros no seu edital. O autor afirma que nenhuma norma fixa margem de erro quando o aparelho perde o sinal de satélite, e que bateria descarregada pode gerar alerta de fuga e até prisão. Segundo ele, o projeto cria um piso nacional ligado ao contrato, valendo para qualquer tipo de monitoração. O autor cita que havia 122.102 pessoas em prisão domiciliar com monitoramento no fim de 2024.",
+  "depende_de": "Depende de regulamento do Poder Executivo; entra em vigor 180 dias após publicada e vale para contratos e renovações feitos depois do regulamento.",
+  "gerado_em": "2026-12-23T00:30:03Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

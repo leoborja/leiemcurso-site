@@ -1,0 +1,45 @@
+{
+ "id": 2388447,
+ "titulo": "Cria plataforma eletrônica nacional para gerenciar em tempo real a fila de transplantes",
+ "tldr": [
+  "Inscrição, prioridade e distribuição de órgãos passam a ser feitas só por uma Plataforma Nacional de Transplantes. Hospitais que fazem transplantes devem atualizá-la em tempo real.",
+  "Pacientes na fila de transplante, doadores, hospitais que fazem transplantes e o Sistema Nacional de Transplantes.",
+  "Tramita em regime de urgência, junto com o PL 10733/2018, e será votado no Plenário da Câmara. O último andamento é de 19/09/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:43:14Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2388447",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2329680",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "e91d8c99404eb986",
+ "hash_tramitacao": "be4cda0a51959424",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Sistema Nacional de Transplantes é a estrutura pública que organiza a doação e a distribuição de órgãos no país, por meio de listas de espera por estado ou região.",
+  "na_pratica": [
+   "Hospitais autorizados a fazer transplantes passam a ter de se conectar à plataforma e atualizá-la em tempo real.",
+   "Inscrição, priorização e distribuição de órgãos passam a ocorrer só pela plataforma, administrada pela coordenação do sistema nacional.",
+   "A plataforma deve ser integrada às redes de saúde estaduais e municipais e usar algoritmos e inteligência artificial.",
+   "Os dados de doadores e receptores devem ser protegidos conforme a legislação em vigor."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, falhas e falta de atualização em tempo real atrasam os transplantes. O autor afirma que uma plataforma única centraliza as informações, dá transparência e reduz o tempo de espera. Ele diz ainda que algoritmos e inteligência artificial aproximam o país das práticas internacionais.",
+  "depende_de": "A Coordenação-Geral do Sistema Nacional de Transplantes deve regulamentar a plataforma em até 180 dias; o texto não indica a fonte dos recursos.",
+  "gerado_em": "2026-12-22T15:43:14Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

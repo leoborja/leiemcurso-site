@@ -1,0 +1,51 @@
+{
+ "id": 2333782,
+ "titulo": "Cria regras de rastreamento para compra, venda e transporte de ouro e prevê multas e prisão",
+ "tldr": [
+  "A compra de ouro passaria a exigir comprovação da origem mineral e ambiental, guia de transporte e nota fiscal eletrônica. Ouro sem documentos seria apreendido, com multa do dobro do valor.",
+  "Garimpeiros, mineradoras, instituições financeiras que compram ouro, transportadores, Banco Central e Agência Nacional de Mineração.",
+  "Tramita junto com o PL 5131/2019. Último andamento em 24/04/2024, quando outro projeto foi juntado e a matéria passou a tramitar com prioridade."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T02:56:02Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2333782",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2201616",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 7.766, de 1989",
+  "Lei nº 10.650",
+  "Lei nº 9.613"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "9fedeba029678595",
+ "hash_tramitacao": "78f723baa09cdff7",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O ouro vendido ao sistema financeiro é tratado por lei como ativo financeiro desde a extração. Instituições autorizadas pelo Banco Central fazem a compra, e a Agência Nacional de Mineração regula a atividade mineral.",
+  "na_pratica": [
+   "Instituições financeiras só podem comprar ouro com comprovação da origem mineral e ambiental, guia de transporte e nota fiscal eletrônica, e devem guardar os registros por 10 anos.",
+   "A primeira compra só pode ser feita com o titular da autorização de lavra ou garimpo, ou seu procurador por procuração pública.",
+   "Quem negociar ou transportar ouro sem a documentação fica sujeito a reclusão de 3 a 8 anos, com pena em dobro se usar documento falso.",
+   "Processos de mineração em Terras Indígenas e Unidades de Conservação devem ser cancelados em 120 dias."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o Brasil não tem mecanismos para atestar a origem do ouro e impedir que ouro ilegal entre no mercado formal. A autora afirma que isso estimula garimpos em Terras Indígenas, com contaminação por mercúrio, violência e desmatamento. Ela cita que cinco distribuidoras que compram ouro na Amazônia teriam 87% de operações duvidosas.",
+  "depende_de": "O Poder Executivo deve regulamentar a lei em 120 dias; os documentos seguem modelos definidos pela Agência Nacional de Mineração.",
+  "gerado_em": "2026-12-23T02:56:02Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

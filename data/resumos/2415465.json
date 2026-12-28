@@ -1,0 +1,51 @@
+{
+ "id": 2415465,
+ "titulo": "Cria regras para municípios contestarem dados do censo e obriga plano fiscal após queda de população",
+ "tldr": [
+  "Prefeituras poderiam criar comitês para checar o censo, pedir novas visitas do IBGE e censos locais pagos por elas. Municípios que perdessem população teriam de fazer plano de ajuste fiscal de dez anos.",
+  "Prefeituras, o IBGE, órgãos públicos e concessionárias de energia, água, telefonia e saneamento.",
+  "Retirado pelo autor em 27/02/2024, a pedido dele, por ser documento duplicado."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T16:33:16Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2415465",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2379961",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.709, de 2018",
+  "Lei nº 5.534",
+  "Lei nº 5.172"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "14a76c7f67128643",
+ "hash_tramitacao": "b621c9760b5db9ff",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O censo demográfico é a contagem da população feita pelo IBGE. Os dados oficiais de população servem para calcular quanto cada município recebe do Fundo de Participação dos Municípios, repasse federal revisado todo ano.",
+  "na_pratica": [
+   "Antes de encerrar o censo, o IBGE deveria avisar prefeituras com queda de população sobre os imóveis onde não conseguiu coletar dados.",
+   "As prefeituras teriam 30 dias para pedir novas visitas a esses imóveis, com presença de representante da prefeitura.",
+   "Concessionárias de energia e água teriam de informar quais desses imóveis têm consumo regular e mensal.",
+   "O prefeito que se recusar a aplicar o plano de ajuste fiscal ou a apresentar a justificativa aos vereadores cometeria crime de responsabilidade."
+  ],
+  "hoje": "Hoje a cota de cada município no Fundo de Participação é revista todo ano com base nos dados oficiais de população do IBGE.",
+  "segundo_o_autor": "",
+  "depende_de": "Entraria em vigor na publicação; o censo local pedido pela prefeitura teria de ser pago com recursos da própria prefeitura.",
+  "gerado_em": "2026-12-22T16:33:16Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

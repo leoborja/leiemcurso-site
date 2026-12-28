@@ -1,0 +1,49 @@
+{
+ "id": 2667804,
+ "titulo": "Obriga bancos a exibir alerta e pedir confirmação extra em Pix para destinatário com sinais de fraude",
+ "tldr": [
+  "Antes de concluir um Pix para conta, chave ou CPF/CNPJ marcado com risco de fraude, o app deve mostrar alerta visível e exigir uma segunda confirmação do pagador.",
+  "Usuários do Pix, bancos e instituições de pagamento que oferecem Pix e o Banco Central.",
+  "Apresentado em 21/12/2026 na Câmara; aguarda envio às comissões."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T05:01:37Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667804",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3220170",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 12.865, de 2013"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "f5646c3c4670299c",
+ "hash_tramitacao": "8f653506c3d68bb6",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Pix é o sistema de pagamento instantâneo regulado pelo Banco Central, oferecido por bancos e instituições de pagamento.",
+  "na_pratica": [
+   "Bancos devem avisar, logo antes da confirmação, que há risco de fraude, possível perda de dinheiro e que é preciso checar o destinatário.",
+   "O Pix só se conclui com nova confirmação do pagador, que não pode vir marcada automaticamente.",
+   "Uma simples contestação de transação não basta para acionar o alerta, e quem for marcado por engano pode pedir revisão por canal gratuito.",
+   "Bancos devem guardar registros do alerta e da confirmação, e o Banco Central divulga estatísticas e fiscaliza."
+  ],
+  "hoje": "A lei já obriga os arranjos de pagamento a seguir princípios de segurança e proteção dos usuários, com parâmetros do Banco Central, sem prever alerta específico antes do Pix.",
+  "segundo_o_autor": "Segundo a justificação, em muitos golpes a vítima é levada a fazer o Pix por pressão ou informação falsa. O autor afirma que um alerta no último momento, com confirmação extra, funciona como última barreira. Ele diz que o projeto complementa mecanismos existentes, como bloqueio cautelar e devolução especial, e protege contra marcações indevidas.",
+  "depende_de": "Entra em vigor 180 dias após publicada; depois do regulamento do Banco Central, bancos têm mais 180 dias para se adaptar.",
+  "gerado_em": "2026-12-22T05:01:37Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

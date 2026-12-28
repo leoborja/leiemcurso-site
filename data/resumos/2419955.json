@@ -1,0 +1,48 @@
+{
+ "id": 2419955,
+ "titulo": "Corrige todo ano pela inflação as faixas da tabela do Imposto de Renda",
+ "tldr": [
+  "A partir de 2025, as faixas da tabela mensal do Imposto de Renda de pessoas físicas passam a ser reajustadas automaticamente todo ano pelo IPCA dos 12 meses anteriores.",
+  "Pessoas físicas que pagam Imposto de Renda e a Receita Federal.",
+  "Tramita junto com outro projeto e foi recebido pela Comissão de Finanças e Tributação da Câmara em 13/03/2024. Aguarda relator e depende de votação no Plenário."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:29:32Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2419955",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2392774",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 11.482, de 2007"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "6e498656c7fd5516",
+ "hash_tramitacao": "c3d8b8c3c1ab8139",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A tabela progressiva do Imposto de Renda define faixas de renda mensal e a alíquota de cada uma: quem ganha até certo valor não paga, e as faixas acima pagam percentuais crescentes.",
+  "na_pratica": [
+   "As faixas de renda da tabela mensal passam a ser corrigidas uma vez por ano, sem depender de nova lei.",
+   "O índice de correção é o IPCA, medido pelo IBGE, acumulado nos 12 meses anteriores ao mês do reajuste.",
+   "A regra vale a partir do ano-calendário de 2025."
+  ],
+  "hoje": "A lei fixa uma tabela com valores para cada período, e novos valores dependem de alterações na própria lei.",
+  "segundo_o_autor": "Segundo a justificação, as faixas da tabela estão defasadas, o que faz contribuintes de menor renda pagarem alíquotas relativamente maiores. O autor afirma que a correção automática evita aumentos indiretos do imposto quando o poder público não atualiza a tabela. Ele diz que a correção só mantém o poder de compra e que o IPCA é o índice que melhor mede a inflação para a população.",
+  "depende_de": "Entra em vigor na data da publicação, com o reajuste valendo a partir do ano-calendário de 2025.",
+  "gerado_em": "2026-12-22T15:29:32Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

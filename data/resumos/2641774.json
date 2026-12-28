@@ -1,0 +1,49 @@
+{
+ "id": 2641774,
+ "titulo": "Permite que policiais citem réus em abordagens e cria registro nacional de mandados de citação",
+ "tldr": [
+  "Mandados de citação passam a ser registrados em banco do Conselho Nacional de Justiça, e qualquer policial pode avisar o réu do processo, inclusive por reconhecimento facial. Se o réu citado por edital sumir, o juiz deve antecipar as provas.",
+  "Réus em processos criminais ainda não avisados da acusação, policiais e agentes de segurança pública, juízes e o Conselho Nacional de Justiça.",
+  "Aguarda designação de relator na Comissão de Segurança Pública e Combate ao Crime Organizado da Câmara desde 26/11/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:32:14Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2641774",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3167840",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Decreto-Lei nº 3.689, de 1941"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "3b75cc4a5a8f8f52",
+ "hash_tramitacao": "61ee23f156be6f6b",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Citação é o ato que avisa oficialmente o réu de que responde a um processo. Sem ela, o processo penal não avança. Citação por edital é o aviso publicado quando o réu não é encontrado.",
+  "na_pratica": [
+   "Juízes devem registrar mandados de citação no banco de dados do Conselho Nacional de Justiça, como já ocorre com mandados de prisão.",
+   "Qualquer agente policial pode citar o réu, mesmo fora da área do juiz, e a citação vale por validação facial em aparelho portátil.",
+   "Sem aparelho ou sinal, ou se o réu recusar, ele é levado à delegacia; na recusa, lavra-se um auto assinado por 2 testemunhas.",
+   "Se o réu citado por edital não aparecer nem tiver advogado, o juiz passa a ser obrigado a colher as provas antecipadamente."
+  ],
+  "hoje": "O banco do Conselho Nacional de Justiça registra só mandados de prisão. Se o réu citado por edital não aparece, o juiz pode, mas não é obrigado, antecipar as provas urgentes.",
+  "segundo_o_autor": "Segundo a justificação, processos ficam parados por anos porque réus se escondem do oficial de justiça para não serem citados. O autor afirma que a citação em abordagens policiais de rotina reduz os processos suspensos. Ele diz que ouvir testemunhas logo evita que esqueçam detalhes durante a suspensão.",
+  "depende_de": "Entra em vigor na publicação; o Conselho Nacional de Justiça regulamenta o registro dos mandados.",
+  "gerado_em": "2026-12-23T00:32:14Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "id": 2301683,
+ "titulo": "Define que empate em julgamento penal de tribunal favorece o réu e permite habeas corpus sem pedido",
+ "tldr": [
+  "Em processos criminais julgados por grupos de juízes, o empate passa a valer a favor do acusado, mesmo com o colegiado incompleto. Qualquer juiz pode conceder habeas corpus sem pedido formal.",
+  "Pessoas processadas criminalmente, juízes e tribunais, incluindo o Supremo Tribunal Federal e o Superior Tribunal de Justiça.",
+  "Virou a Lei 14.836, sancionada em 08/04/2024. A Câmara rejeitou em 28/02/2024 a mudança feita pelo Senado."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T00:16:27Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2301683",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2085083",
+ "inteiro_teor": "completo",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/L14836.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "d54fa7fa061e8bff",
+ "hash_tramitacao": "777e52c29fbe3b34",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Habeas corpus é a ordem judicial que protege quem está preso ou ameaçado de prisão de forma ilegal. Nos tribunais, os casos são decididos por grupos de juízes, chamados colegiados.",
+  "na_pratica": [
+   "Tribunais que julgam casos criminais em grupo devem proclamar na hora a decisão mais favorável ao acusado quando houver empate.",
+   "O empate favorece o acusado mesmo se faltar juiz por vaga aberta, impedimento, suspeição ou ausência.",
+   "Qualquer juiz ou tribunal pode dar habeas corpus, individual ou coletivo, sem pedido, ao ver prisão ou ameaça ilegal num processo.",
+   "O habeas corpus pode ser concedido mesmo quando o recurso ou a ação em que o pedido veio não for aceito."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a lei já previa que o empate em julgamento de habeas corpus favorece o acusado, mas não havia regra para outros casos criminais. O autor afirma que, sem essa regra, empates podem acabar em decisões contra o réu ou na suspensão do julgamento. Ele apoia a mudança na presunção de inocência e cita decisões do Supremo que já aplicavam o empate a favor do acusado.",
+  "depende_de": "Entrou em vigor na data de publicação.",
+  "gerado_em": "2026-12-15T00:16:27Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

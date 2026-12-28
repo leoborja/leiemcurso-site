@@ -1,0 +1,47 @@
+{
+ "id": 2344909,
+ "titulo": "Extingue condições de títulos de terras da União emitidos até 2009 e muda regras de assentamentos",
+ "tldr": [
+  "Títulos de terra emitidos até 25/06/2009 ficam livres das cláusulas que permitiam ao governo retomá-los, se pagos, com até 15 módulos fiscais e inscritos no Cadastro Ambiental Rural.",
+  "Donos e ocupantes de terras tituladas pela União, herdeiros e compradores de boa-fé, assentados da reforma agrária e o Incra.",
+  "Virou a Lei 14.757, de 19/12/2023, com vetos. O Congresso derrubou partes do veto em 09/05/2024 e 12/06/2024, e elas foram promulgadas."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T00:16:27Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2344909",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2227422",
+ "inteiro_teor": "completo",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/L14757.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "9a4f5c96db73b644",
+ "hash_tramitacao": "f2f71966a30ebb8d",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Cláusulas resolutivas são condições nos títulos de terras públicas vendidas pela União: se não cumpridas, como pagar em dia, o título pode ser cancelado e a terra volta ao governo. O Incra cuida da reforma agrária e de parte desses títulos.",
+  "na_pratica": [
+   "Quem ocupa terra com contrato anterior a 25/06/2009 e pagamento pendente pode quitar a dívida e ter as cláusulas extintas; o Poder Executivo define prazos e condições.",
+   "O benefício é negado se houver trabalho análogo à escravidão na área, e a extinção das cláusulas não apaga infrações ambientais, trabalhistas e tributárias.",
+   "O Incra pode regularizar lote de assentamento ocupado sem autorização, se o assentamento tem mais de 2 anos e o ocupante explora a área há pelo menos 1 ano.",
+   "O limite de crédito por beneficiário previsto na Lei 13.465 passa a ser de até R$ 280.000,00, corrigido todo ano pelo menos pela inflação do IPCA."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, títulos dados na Amazônia nos anos 1970 estão sendo cancelados por condições não cumpridas há meio século, o que gera disputas na Justiça e invasões. O autor propõe extinguir essas condições e afirma que não se trata de doação, pois as terras foram vendidas e quase todas pagas; havendo dívida, a extinção depende da quitação. O projeto original valia para títulos anteriores a 10 de outubro de 1997 e não tratava de assentamentos.",
+  "depende_de": "Entra em vigor na publicação; as condições e prazos para quitar ou renegociar contratos dependem de ato do Poder Executivo.",
+  "gerado_em": "2026-12-15T00:16:27Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

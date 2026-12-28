@@ -1,0 +1,44 @@
+{
+ "id": 2607693,
+ "titulo": "Cria indicador oficial de beneficiários de programas de renda que não trabalham nem procuram emprego",
+ "tldr": [
+  "O governo federal passaria a calcular e divulgar quantas pessoas recebem benefícios como o Bolsa Família e estão fora da força de trabalho, com a mesma frequência da PNAD Contínua.",
+  "O Poder Executivo federal, órgãos de estatística e beneficiários de programas de transferência de renda inscritos no CadÚnico.",
+  "Retirado pelo autor em 07/07/2026, a pedido feito em 22/04/2026. A retirada foi publicada em 15/07/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T16:15:05Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2607693",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3094576",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "36c342101f8fd484",
+ "hash_tramitacao": "0f8020c5ff245564",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A PNAD Contínua é a pesquisa oficial que mede emprego no país. Estar \"fora da força de trabalho\" significa não trabalhar nem procurar emprego, ou procurar sem estar disponível para começar.",
+  "na_pratica": [
+   "O Poder Executivo federal deve produzir o indicador, cruzando beneficiários do CadÚnico com pessoas fora da força de trabalho.",
+   "O indicador segue a periodicidade e a abrangência da PNAD Contínua e não substitui outros índices oficiais.",
+   "O governo deve usar os resultados no planejamento e avaliação de políticas de emprego e assistência social."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, não existe dado oficial sobre quantos beneficiários de programas de renda não trabalham nem procuram emprego, o que gera interpretações erradas. O indicador daria esse número e serviria para avaliar políticas. O autor cita estudos segundo os quais a taxa de desemprego, \"hoje em 6%\", seria maior sem a expansão dos benefícios.",
+  "depende_de": "Entra em vigor na publicação; a metodologia fica a cargo do órgão competente do Poder Executivo federal.",
+  "gerado_em": "2026-12-22T16:15:05Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

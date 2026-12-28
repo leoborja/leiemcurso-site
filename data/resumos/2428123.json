@@ -1,0 +1,47 @@
+{
+ "id": 2428123,
+ "titulo": "Muda o início da contagem de prazos judiciais quando a citação ou intimação é eletrônica",
+ "tldr": [
+  "Nas citações e intimações eletrônicas, o prazo passa a começar no dia em que a pessoa consulta a comunicação, ou em que acaba o tempo para consultar, e não mais no dia útil seguinte.",
+  "Partes e advogados em processos cíveis e os tribunais.",
+  "Aguarda a escolha de relator na Comissão de Constituição e Justiça e de Cidadania da Câmara desde 25/04/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:23:17Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2428123",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2410078",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.105, de 2015"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "bb28e4aaf7c92ccd",
+ "hash_tramitacao": "41909353aabd47b7",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Citação é o aviso ao réu de que há um processo contra ele; intimação é o aviso de um ato do processo. A partir delas correm os prazos para cada parte agir.",
+  "na_pratica": [
+   "Nas comunicações eletrônicas, o dia de começo do prazo passa a ser o da consulta ou o fim do tempo para consultar.",
+   "As demais formas de citação e intimação, como pelo correio ou por oficial de justiça, não mudam."
+  ],
+  "hoje": "Na citação ou intimação eletrônica, o prazo começa no dia útil seguinte à consulta ou ao fim do tempo para consultar.",
+  "segundo_o_autor": "Segundo a justificação, somando a regra do começo do prazo à que exclui o primeiro dia da contagem, perde-se um dia a mais. O autor afirma que só o dia da consulta deveria ser excluído. Ele diz que a maioria dos sistemas dos tribunais estaduais já conta assim, seguindo a lei do processo eletrônico.",
+  "depende_de": "Entra em vigor trinta dias após a publicação.",
+  "gerado_em": "2026-12-22T15:23:17Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

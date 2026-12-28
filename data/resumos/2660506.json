@@ -1,0 +1,51 @@
+{
+ "id": 2660506,
+ "titulo": "Torna obrigatório o transporte público gratuito e com oferta de dia útil em dias de eleição",
+ "tldr": [
+  "Ônibus, metrô, trens e barcos urbanos e metropolitanos ficam gratuitos das 0h às 24h nas eleições, com oferta de dia útil das 6h às 19h. Quem viaja a outro estado para votar tem passagem grátis.",
+  "Eleitores, governos federal, estaduais e municipais, empresas de transporte coletivo e a Justiça Eleitoral.",
+  "Apresentado em 27/11/2026, aguarda despacho para ser distribuído às comissões da Câmara."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T01:36:57Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660506",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3206809",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 4.737, de 1965",
+  "Lei nº 8.429, de 1992",
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "938470c6b6b8d83a",
+ "hash_tramitacao": "4717d5992a9705ef",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "No Brasil o voto é obrigatório para maiores de 18 anos. O transporte coletivo é organizado por municípios, estados e União, que o operam diretamente ou por empresas concessionárias.",
+  "na_pratica": [
+   "Empresas e governos devem manter, das 6 às 19 horas do dia de eleição, frota e viagens não inferiores às de um dia útil, sem cobrar tarifa de ninguém.",
+   "Empresas de ônibus, trens e barcos interestaduais dão ida e volta grátis a quem vai votar em seu domicílio eleitoral, com pedido feito ao menos 5 dias antes.",
+   "Se o serviço parar ou for cobrado, o juiz eleitoral pode mandar restabelecê-lo com multa por hora e requisitar veículos públicos.",
+   "Fica proibido, no dia da eleição, fazer operações policiais de rotina que atrasem eleitores; a conduta vira crime eleitoral e improbidade."
+  ],
+  "hoje": "A lei eleitoral pune com 4 a 6 anos de prisão quem fornece transporte coletivo gratuito no dia da eleição para impedir, atrapalhar ou fraudar o voto.",
+  "segundo_o_autor": "Segundo a justificação, a tarifa no dia da eleição impede parte da população de votar, e o STF considerou em 2023 omissão inconstitucional a falta de transporte gratuito nas zonas urbanas nesses dias, pedindo uma lei ao Congresso. O texto exige oferta de dia útil para evitar que a frota seja reduzida. O autor cita que, no segundo turno de 2026 em Salvador, centenas de ônibus ficaram nas garagens, e por isso prevê medidas acionáveis no próprio dia.",
+  "depende_de": "Vale só para eleições que ocorram após um ano de vigência; o Poder Executivo regulamenta em 90 dias e os contratos devem ser ajustados em 180 dias.",
+  "gerado_em": "2026-12-15T01:36:56Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

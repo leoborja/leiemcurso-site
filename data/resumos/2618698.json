@@ -1,0 +1,51 @@
+{
+ "id": 2618698,
+ "titulo": "Define regras para identidade digital, uso de pseudônimos, robôs e conteúdo feito por IA na internet",
+ "tldr": [
+  "Cria a identificação sob custódia: o usuário pode usar pseudônimo em público, mas, em atividades de maior risco, sua identidade real fica guardada pelo provedor ou por outra instituição responsável e só é revelada com ordem judicial.",
+  "Usuários da internet, plataformas e provedores, perfis de órgãos públicos, empresas e partidos, operadores de robôs e de inteligência artificial, jornalistas e denunciantes.",
+  "Está na Comissão de Ciência, Tecnologia e Inovação da Câmara, aguardando novo relator após devolução sem parecer em 16/11/2026. Prazo de emendas encerrado em 24/11/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:19:21Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2618698",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3118683",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Constituição Federal",
+  "Lei nº 12.965, de 2014",
+  "Lei nº 13.709, de 2018"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "8140f4229ca0c063",
+ "hash_tramitacao": "481981060e755a2f",
+ "tentativa": 4,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Constituição garante a livre manifestação do pensamento, mas proíbe o anonimato. O texto dá atribuições à ANPD, autoridade federal de proteção de dados pessoais.",
+  "na_pratica": [
+   "Perfis de órgãos públicos, empresas, partidos e campanhas passam a ter de indicar sua natureza e quem responde por eles.",
+   "Robôs e conteúdos feitos por inteligência artificial em comunicações de risco devem ser identificados como artificiais.",
+   "O acesso aos dados de identidade guardados depende de ordem judicial, com proteção extra para fontes jornalísticas e denunciantes.",
+   "Conversas privadas e criptografadas ficam fora da lei, salvo uso comercial, eleitoral, automatizado ou coordenado para efeitos públicos."
+  ],
+  "hoje": "A Constituição proíbe o anonimato e protege o sigilo da fonte; o Marco Civil da Internet garante sigilo das comunicações, quebrado só por ordem judicial.",
+  "segundo_o_autor": "Segundo a justificação, a proibição constitucional do anonimato não pode significar expor publicamente a identidade de todo usuário. O autor afirma que guardar a identidade real sob custódia, acessível só por ordem judicial, permite responsabilizar sem expor. Ele diz que as exigências crescem com o risco da atividade e que o texto não cria censura, vigilância massiva nem identificação pública obrigatória de todos.",
+  "depende_de": "Entra em vigor 180 dias após publicada; perfis e sistemas existentes têm prazo de regulamento, de no máximo 360 dias, para se adaptar.",
+  "gerado_em": "2026-12-22T04:19:21Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

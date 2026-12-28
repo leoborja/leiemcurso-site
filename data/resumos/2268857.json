@@ -1,0 +1,49 @@
+{
+ "id": 2268857,
+ "titulo": "Define regras para fiscalizar o gasto mínimo com educação de estados e municípios e o sistema SIOPE",
+ "tldr": [
+  "Cria regras para conferir se estados, Distrito Federal e municípios aplicam o mínimo exigido em educação e define o que conta ou não como gasto com ensino. Também regula o SIOPE, sistema público de dados sobre orçamentos da educação.",
+  "Estados, Distrito Federal, municípios, tribunais de contas, o Ministério da Educação e o FNDE.",
+  "Aprovado nas comissões da Câmara sem ir ao Plenário, foi enviado ao Senado em 09/12/2026, onde aguarda análise."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T23:56:17Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2268857",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1960016",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Constituição Federal",
+  "Lei nº 14.113, de 2020"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "e83c8e6d370ae462",
+ "hash_tramitacao": "01d99e9810da9be5",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Constituição obriga estados e municípios a aplicar ao menos 25% da receita de impostos em educação. O SIOPE é um sistema público, gerido pelo FNDE, órgão federal da educação, que reúne os dados desses orçamentos.",
+  "na_pratica": [
+   "Estados, DF e municípios não podem contar como gasto com ensino merenda, uniformes, planos de saúde de profissionais da educação e despesas de anos anteriores; aposentadorias seguem fora.",
+   "O Ministério da Educação, pelo SIOPE, deve monitorar se os entes cumprem o gasto mínimo, e o FNDE mantém o sistema gratuito e atualizado.",
+   "Os tribunais de contas devem integrar seus sistemas de dados ao SIOPE em até 180 dias após a publicação."
+  ],
+  "hoje": "A Constituição exige que estados, Distrito Federal e municípios apliquem ao menos 25% da receita de impostos em ensino e diz que uma lei definirá a fiscalização desses gastos.",
+  "segundo_o_autor": "Segundo a justificação, a emenda constitucional de 2020 tornou o Fundeb permanente, aumentou a parte paga pela União e pediu uma lei para fiscalizar os gastos com educação. O autor afirma que o texto atende a esse pedido e fortalece o SIOPE. Segundo ele, isso dá mais transparência e permite distribuir os recursos de forma mais equitativa.",
+  "depende_de": "Entra em vigor na publicação; os tribunais de contas têm 180 dias para se integrar ao SIOPE.",
+  "gerado_em": "2026-12-22T23:56:17Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "id": 2434144,
+ "titulo": "Muda o cálculo do ICMS em compras do exterior para cobrar só sobre o valor do produto",
+ "tldr": [
+  "Na importação, o ICMS passa a incidir só sobre o valor declarado do bem, sem somar outros impostos. Em todas as operações, o próprio ICMS, frete, seguro e juros deixam de entrar no cálculo.",
+  "Quem compra produtos do exterior, contribuintes do ICMS em geral e os estados e o Distrito Federal, que cobram o imposto.",
+  "Está na Comissão de Finanças e Tributação, sem relator desde 07/04/2026. O relator anterior deu parecer favorável, com texto alternativo, em 01/10/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T05:37:15Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2434144",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2424365",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei Complementar nº 87, de 1996"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "4d62b319b54c37ae",
+ "hash_tramitacao": "bbd3dc48eceb7742",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O ICMS é o imposto estadual sobre circulação de mercadorias, cobrado pelos estados e pelo Distrito Federal também na chegada de produtos importados.",
+  "na_pratica": [
+   "Na importação, a base do ICMS passa a ser só o valor da mercadoria nos documentos de importação.",
+   "Impostos de importação, IPI, IOF, taxas e despesas aduaneiras deixam de entrar no cálculo do ICMS na importação.",
+   "Em todas as operações, o próprio ICMS, seguros, frete e juros deixam de compor a base de cálculo do imposto."
+  ],
+  "hoje": "Na importação, o ICMS é calculado sobre o valor do produto somado ao imposto de importação, IPI, IOF, outras taxas e despesas aduaneiras e ao próprio ICMS.",
+  "segundo_o_autor": "Segundo a justificação, compras de lojas estrangeiras fora do programa Remessa Conforme pagam ICMS calculado sobre outros impostos e sobre ele mesmo. O autor cita que o imposto de importação é de 60% e o ICMS de 17% incide sobre o total somado. Ele afirma que não quer extinguir impostos, só evitar cobrança desproporcional ao consumidor.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T05:37:15Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

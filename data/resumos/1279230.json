@@ -1,0 +1,49 @@
+{
+ "id": 1279230,
+ "titulo": "Permite ao devedor cobrado pelo governo na Justiça se defender sem antes dar bens em garantia",
+ "tldr": [
+  "Quem é cobrado na Justiça por dívida com o poder público pode apresentar defesa sem penhora ou depósito, em 30 dias a partir da citação. A defesa, em regra, não para a cobrança.",
+  "Pessoas e empresas cobradas judicialmente por dívidas com União, estados, Distrito Federal e municípios.",
+  "Tramita junto com o PL 5080/2009, sujeito à votação no Plenário da Câmara. Último andamento em 14/03/2023, quando outro projeto foi anexado a ele."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T16:05:17Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=1279230",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1335364",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 6.830, de 1980",
+  "Lei nº 13.105, de 2015"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "8ff9920045bd4540",
+ "hash_tramitacao": "e62e4285fd4bc59f",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A execução fiscal é o processo judicial que União, estados, Distrito Federal e municípios usam para cobrar dívidas inscritas em dívida ativa. Os embargos são a defesa formal do devedor nesse processo.",
+  "na_pratica": [
+   "O devedor pode apresentar embargos sem penhora, depósito ou fiança, em 30 dias contados da juntada do mandado de citação ao processo.",
+   "Os embargos não suspendem a cobrança; o juiz só pode suspendê-la a pedido, se houver risco de dano grave e a dívida estiver garantida.",
+   "Com mais de um devedor, o prazo de cada um conta da sua própria citação, salvo cônjuges, e não há prazo em dobro."
+  ],
+  "hoje": "O devedor só pode apresentar embargos depois de garantir a dívida, em 30 dias contados do depósito, da fiança bancária ou seguro garantia, ou da intimação da penhora.",
+  "segundo_o_autor": "Segundo a justificação, exigir penhora antes da defesa impede quem não tem bens de se defender e prolonga o processo sem análise do mérito. O autor afirma que o texto dá à cobrança fiscal o mesmo tratamento da cobrança civil, em que o prazo conta da citação desde uma lei de 2006. Segundo ele, isso concilia a cobrança rápida com a defesa do contribuinte.",
+  "depende_de": "Entra em vigor 90 dias depois de publicada.",
+  "gerado_em": "2026-12-22T16:05:17Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

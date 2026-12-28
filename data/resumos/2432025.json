@@ -1,0 +1,50 @@
+{
+ "id": 2432025,
+ "titulo": "Cria programa de crédito com juros menores para pequenos negócios de cidades do RS em calamidade",
+ "tldr": [
+  "Bancos federais passam a dar prioridade e juros menores a pequenos negócios de cidades em calamidade. Parte do Pronampe fica reservada ao RS, e a União pode pôr até R$ 20 bilhões a mais num fundo que garante empréstimos.",
+  "Microempreendedores individuais, microempresas e empresas de pequeno porte de municípios em calamidade, em especial no Rio Grande do Sul, e bancos públicos federais.",
+  "Aguarda despacho do presidente da Câmara dos Deputados, sem envio às comissões, desde a apresentação em 08/05/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T02:36:45Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2432025",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2419010",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.483, de 2017",
+  "Lei nº 13.999, de 2020"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "0b87ae5d333fb1ec",
+ "hash_tramitacao": "3326cbf038ef0eae",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Pronampe é um programa federal de empréstimos para micro e pequenas empresas. A TLP é a taxa de juros usada em financiamentos com dinheiro de fundos públicos, como o FAT, e é calculada por método do Conselho Monetário Nacional.",
+  "na_pratica": [
+   "Bancos federais devem oferecer linhas com juros reduzidas, garantias mais fáceis e capacitação a pequenos negócios de cidades em calamidade.",
+   "A TLP fica menor para financiamentos a pessoas e pequenos negócios dessas cidades, conforme método do Poder Executivo.",
+   "Pelo menos 25% do dinheiro do Pronampe vai para pequenas empresas de cidades gaúchas em calamidade, até um ano após o fim da calamidade.",
+   "A União pode aplicar até R$ 20 bilhões a mais no FGI, fundo que garante empréstimos, só para negócios dessas cidades gaúchas, até 31 de dezembro de 2025."
+  ],
+  "hoje": "A TLP segue método do Conselho Monetário Nacional, sem redução para quem está em cidades em calamidade. O Pronampe não reserva parte do dinheiro para nenhum estado.",
+  "segundo_o_autor": "Segundo a justificação, as enchentes atingiram todo o Rio Grande do Sul e o estado precisa de recuperação econômica. O autor propõe três medidas de crédito facilitado: o programa nos bancos federais, a reserva no Pronampe e o reforço no fundo garantidor. Ele espera que isso dê às famílias gaúchas meios de reconstruir casas e negócios.",
+  "depende_de": "As linhas de crédito e a redução dos juros dependem de ato do Poder Executivo. O governo deve enviar relatórios a cada três meses, o primeiro em até 120 dias.",
+  "gerado_em": "2026-12-15T02:36:45Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

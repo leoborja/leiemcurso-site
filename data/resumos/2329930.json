@@ -1,0 +1,51 @@
+{
+ "id": 2329930,
+ "titulo": "Muda a contagem de prazos judiciais quando o sistema eletrônico dos tribunais sai do ar",
+ "tldr": [
+  "Falhas do sistema eletrônico por mais de sessenta minutos num dia adiam o prazo que vence nesse dia; falhas de mais de quatro horas ou mais de um dia suspendem os prazos, que são devolvidos ao final.",
+  "Advogados, partes em processos e tribunais nas áreas cível, penal, trabalhista e nos juizados especiais.",
+  "Está na Comissão de Constituição e Justiça, que aguarda novo relator desde que o anterior deixou a comissão, em 23/04/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:59:41Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2329930",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2190460",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 11.419, de 2006",
+  "Lei nº 13.105, de 2015",
+  "Decreto-Lei nº 3.689, de 1941"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "2d2e8f4bf6a1e1dc",
+ "hash_tramitacao": "fe82970cf7262dd6",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Os processos judiciais tramitam em sistemas eletrônicos dos tribunais, onde advogados enviam documentos e recebem intimações dentro de prazos fixados por lei.",
+  "na_pratica": [
+   "Os prazos que vencem num dia com falha de mais de sessenta minutos, ou qualquer falha entre 23h e 24h, passam para o dia útil seguinte.",
+   "Falhas de mais de quatro horas num dia, ou de mais de um dia, suspendem os prazos, devolvidos em dias inteiros, de forma automática.",
+   "Os tribunais devem avisar paradas programadas com pelo menos 5 dias de antecedência e criar comissão com juízes e advogados indicados pela OAB.",
+   "Falhas no computador ou na internet do próprio usuário não contam como falha do sistema."
+  ],
+  "hoje": "Se o sistema do tribunal cair, o prazo passa para o primeiro dia útil após a solução, sem devolver dias perdidos. No processo penal, só impedimento do juiz, força maior ou obstáculo da outra parte param prazos.",
+  "segundo_o_autor": "Segundo a justificação, a pandemia expôs que uma falha técnica no sistema dos tribunais não devolve o prazo perdido. O autor cita uma pane de vários dias no Tribunal de Justiça do Rio de Janeiro que prejudicou advogados. Segundo ele, o texto suspende e devolve os prazos enquanto durar a falha. A proposta foi apresentada pela OAB do Rio de Janeiro.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-23T00:59:41Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "id": 2465241,
+ "titulo": "Cria política nacional contra perda e desperdício de alimentos e o Selo Doador de Alimentos",
+ "tldr": [
+  "Define regras para doar alimentos, cria um selo para doadores e limita a responsabilidade do doador por danos aos casos de intenção deliberada de causar dano.",
+  "Supermercados, restaurantes, produtores rurais, bancos de alimentos, entidades que recebem doações e quem consome os alimentos doados.",
+  "Virou a Lei 15.224, sancionada com vetos parciais em 30/09/2025, após aprovação no Plenário da Câmara em 10/09/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-14T23:35:52Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2465241",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2531966",
+ "inteiro_teor": "completo",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/L15224.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "86c5c1e282119b49",
+ "hash_tramitacao": "74ec6d28979ac9f4",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Bancos de alimentos recebem doações de empresas e do poder público e as distribuem de graça a entidades que repassam a comida a quem precisa. Na política criada, o governo federal fica autorizado a firmar parcerias com estados, municípios e entidades.",
+  "na_pratica": [
+   "Doadores podem doar alimentos dentro da validade, in natura ou preparados, desde que seguros e respeitadas as normas sanitárias; impróprios podem ir para compostagem ou energia.",
+   "Bancos de alimentos e entidades receptoras devem ter profissional habilitado que ateste a qualidade dos alimentos entregues.",
+   "Doadores e intermediários só respondem por danos causados pela comida doada se agirem com intenção, e a doação não é tratada como relação de consumo.",
+   "Empresas e produtores que doam podem receber do Poder Executivo o Selo Doador de Alimentos, válido por 2 anos, com nomes divulgados em site oficial."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, cerca de um terço da produção mundial de alimentos é perdida ou desperdiçada, com custos econômicos e ambientais. O autor cita a França, que proibiu supermercados de descartar alimentos e os obrigou a doar. O projeto original obrigava atacadistas e varejistas que não fossem micro ou pequenas empresas a doar alimentos, o que a lei publicada não prevê.",
+  "depende_de": "Vários pontos dependem de regulamento; os incentivos fiscais e de crédito dependem de disponibilidade no orçamento.",
+  "gerado_em": "2026-12-14T23:35:52Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

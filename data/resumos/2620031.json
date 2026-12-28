@@ -1,0 +1,49 @@
+{
+ "id": 2620031,
+ "titulo": "Aumenta de R$ 35 mil para R$ 70 mil o limite de isenção do imposto de renda na venda de bens",
+ "tldr": [
+  "Quem vender bens de até R$ 70.000,00 no mês não paga imposto de renda sobre o lucro. O limite passa a ser corrigido todo ano pelo IGP-M, índice de inflação da Fundação Getúlio Vargas.",
+  "Pessoas físicas que vendem bens e direitos de pequeno valor, como veículos, e a Receita Federal.",
+  "Aguarda a escolha de relator na Comissão de Finanças e Tributação da Câmara desde 16/06/2026. Depois vai à Comissão de Constituição e Justiça."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T06:51:03Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2620031",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3120717",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.250, de 1995",
+  "Lei nº 11.196, de 2005"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "fc5324912ebeabba",
+ "hash_tramitacao": "0458c35899555ee5",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Quando uma pessoa vende um bem por mais do que pagou, o lucro, chamado ganho de capital, paga imposto de renda. Vendas de pequeno valor são isentas até um teto fixado em lei.",
+  "na_pratica": [
+   "Pessoas físicas ficam isentas do imposto sobre o lucro na venda de bens cujo valor no mês seja de até R$ 70.000,00.",
+   "Para ações negociadas no mercado de balcão, o limite continua em R$ 20.000,00.",
+   "Os dois limites passam a ser corrigidos todo ano pelo IGP-M acumulado em 12 meses até novembro, e o Poder Executivo divulga os novos valores até o fim de dezembro."
+  ],
+  "hoje": "A isenção vale para vendas de até R$ 35.000,00 no mês, ou R$ 20.000,00 para ações do mercado de balcão, sem regra de correção automática.",
+  "segundo_o_autor": "Segundo a justificação, o teto de R$ 35.000,00 está sem correção desde 2005. O autor cita que o IGP-M subiu 259% no período, e diz que dobrar o valor ainda fica abaixo da inflação. Ele afirma que a correção automática evita cobrar imposto sobre ganhos apenas inflacionários, estimula o mercado de carros usados e não é renúncia de receita.",
+  "depende_de": "Entra em vigor na publicação, mas só produz efeitos a partir do primeiro dia do ano seguinte.",
+  "gerado_em": "2026-12-22T06:51:03Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

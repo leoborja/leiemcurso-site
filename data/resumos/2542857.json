@@ -1,0 +1,45 @@
+{
+ "id": 2542857,
+ "titulo": "Obriga celulares a virem com sistema antifurto federal impossível de remover sem a autorização do dono",
+ "tldr": [
+  "Fabricantes e importadores teriam de pôr nos celulares o sistema Sentinela Digital, que segue ativo mesmo após formatação e só é desativado com login Gov.br, biometria e código, além de bloquear o aparelho em caso de roubo.",
+  "Fabricantes, importadores e distribuidores de celulares, criadores de sistemas operacionais, bancos, operadoras, órgãos de segurança e usuários de celular.",
+  "Aguarda parecer da relatoria na Comissão de Segurança Pública e Combate ao Crime Organizado; o prazo de emendas terminou em 01/10/2025 sem nenhuma. Depois vai às comissões de Comunicação, Ciência e Tecnologia e Constituição e Justiça."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T07:35:54Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2542857",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2971182",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "b2dc760cadfe1964",
+ "hash_tramitacao": "4de1cd99db1acc5c",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O IMEI é o número que identifica cada celular, e a Anatel, agência que regula as telecomunicações, mantém uma lista desses números para bloquear aparelhos roubados. O texto cria um sistema nacional de proteção embutido no próprio aparelho.",
+  "na_pratica": [
+   "Fabricantes têm 180 dias para pôr o sistema nos modelos novos e 120 dias para atualizar os aparelhos em uso, quando for tecnicamente possível.",
+   "O sistema deve bloquear o celular roubado pela lista da Anatel, avisar os bancos para barrar transações e registrar cada bloqueio num registro que não pode ser alterado (blockchain).",
+   "Quem descumprir pode pagar multa de até R$ 20.000,00 por aparelho, ter lotes apreendidos e ter a homologação na Anatel suspensa.",
+   "A Anatel, o Ministério da Justiça, os Procons e as secretarias estaduais de segurança fiscalizam as regras."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o roubo de celulares alimenta um mercado paralelo e fraudes bancárias com dados dos aparelhos. O autor cita que o Brasil registrou 2,2 milhões de celulares furtados ou roubados em 2023. Segundo ele, um sistema gravado no chip do aparelho, que não pode ser desinstalado, resolveria isso. Ele compara com a Coreia do Sul e o Reino Unido, onde medidas parecidas teriam reduzido os furtos.",
+  "depende_de": "Entra em vigor 180 dias após publicada; o Poder Executivo deve regulamentar os requisitos técnicos em até 120 dias.",
+  "gerado_em": "2026-12-22T07:35:54Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

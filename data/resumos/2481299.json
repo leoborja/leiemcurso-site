@@ -1,0 +1,49 @@
+{
+ "id": 2481299,
+ "titulo": "Cria plataforma online para divulgar projetos da Lei Rouanet e receber doações de patrocinadores",
+ "tldr": [
+  "O Ministério da Cultura passa a manter um site com perfis dos projetos aprovados, doação online, acompanhamento da arrecadação e calculadora de incentivo fiscal.",
+  "Produtores culturais com projetos aprovados na Lei Rouanet, patrocinadores e doadores, e o Ministério da Cultura.",
+  "Aguarda parecer na Comissão de Cultura da Câmara. O prazo para emendas terminou em 05/05/2025, sem emendas."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T07:11:17Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2481299",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2845454",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.313, de 1991"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "1cd00e98419a6bcc",
+ "hash_tramitacao": "f931b2c1ba3011b3",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Lei Rouanet permite que pessoas e empresas doem ou patrocinem projetos culturais aprovados e descontem parte do valor do Imposto de Renda. O produtor do projeto precisa buscar esses apoiadores.",
+  "na_pratica": [
+   "O Ministério da Cultura passa a gerir a plataforma e pode fazer parcerias para desenvolvê-la.",
+   "Cada projeto aprovado ganha uma página com orçamento, prazos e responsável, com doação online e emissão de recibo.",
+   "Produtores culturais devem atualizar com regularidade quanto já arrecadaram na plataforma.",
+   "Quem patrocinar pela plataforma pode ter benefício fiscal maior, dentro do teto anual de desconto da Lei Rouanet."
+  ],
+  "hoje": "O desconto no Imposto de Renda por doação ou patrocínio é uma parte do valor dado, igual para qualquer canal, e o teto anual é fixado pelo Presidente da República.",
+  "segundo_o_autor": "Segundo a justificação, os projetos da Lei Rouanet têm dificuldade de ganhar visibilidade e chegar a patrocinadores. A autora afirma que a plataforma conecta projetos e apoiadores com transparência e suporte técnico. Ela cita estudo da FGV segundo o qual cada R$ 1 captado gerou em média R$ 1,59 a mais para a economia local.",
+  "depende_de": "Entra em vigor 1 ano após a publicação; o benefício fiscal maior depende de regulamento. O texto não indica a fonte dos recursos para a plataforma.",
+  "gerado_em": "2026-12-22T07:11:17Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

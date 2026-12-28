@@ -1,0 +1,49 @@
+{
+ "id": 2481704,
+ "titulo": "Cria banco de dados federal de estudos e projetos de obras públicas de engenharia",
+ "tldr": [
+  "Ministérios passam a ter de enviar a um banco de dados único, o Bancodocs, estudos, projetos, perícias e pareceres sobre obras e serviços de engenharia contratados pelo governo federal.",
+  "Ministérios e órgãos da administração pública federal que contratam obras e serviços de engenharia.",
+  "Tramita junto com o PL 4205/2020. Foi recebido pela comissão CASP da Câmara em 14/03/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T14:56:10Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2481704",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2846308",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 12.527, de 2011",
+  "Lei nº 13.709, de 2018"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "e24ad113bfaf9a6d",
+ "hash_tramitacao": "13f06e2ced7d6254",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Lei de Acesso à Informação obriga órgãos públicos a divulgar na internet, sem precisar de pedido, dados de interesse geral, como despesas, contratos e obras.",
+  "na_pratica": [
+   "Cada registro deve trazer o documento completo, o local estudado, um resumo, palavras-chave e, quando couber, coordenadas geográficas.",
+   "Os documentos registrados devem proteger dados pessoais, conforme a Lei Geral de Proteção de Dados.",
+   "O Poder Executivo fica responsável pela gestão do banco e pela segurança e acesso às informações."
+  ],
+  "hoje": "A lei já exige que órgãos divulguem na internet dados gerais para acompanhar programas, ações, projetos e obras.",
+  "segundo_o_autor": "Segundo a justificação, estudos feitos por uma secretaria muitas vezes não são aproveitados por outra, mesmo sobre a mesma área. O autor afirma que reunir os documentos em um só lugar permite reaproveitar estudos já pagos e acumular informação técnica sobre o território. Ele espera mais transparência e coordenação entre ministérios.",
+  "depende_de": "Entra em vigor na publicação, mas a gestão do banco depende de regulamentação pelo Poder Executivo; o texto não indica a fonte dos recursos.",
+  "gerado_em": "2026-12-22T14:56:10Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "id": 2568033,
+ "titulo": "Inclui a prisão domiciliar com tornozeleira no tempo descontado da pena final",
+ "tldr": [
+  "O tempo em prisão domiciliar com monitoramento eletrônico antes da condenação passa a ser descontado da pena e contado para definir o regime inicial. Também vale prisão cumprida em outro processo, em certos casos.",
+  "Pessoas processadas criminalmente que ficaram em prisão domiciliar com tornozeleira ou presas em outro processo, e juízes criminais.",
+  "Aguarda designação de relator na Comissão de Constituição e Justiça e de Cidadania, que recebeu o projeto em 24/11/2025. Depois vai ao Plenário."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T14:31:05Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2568033",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3014811",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Decreto-Lei nº 2.848, de 1940",
+  "Decreto-Lei nº 3.689, de 1941"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "956b153c97b0fc42",
+ "hash_tramitacao": "098a18e312f5802e",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Detração penal é o desconto, na pena final, do tempo que a pessoa já passou presa antes da condenação definitiva, para que não cumpra mais tempo do que a sentença determina.",
+  "na_pratica": [
+   "Condenados passam a ter descontado da pena o tempo em que ficaram em prisão domiciliar com monitoramento eletrônico.",
+   "Esse tempo também conta na hora de o juiz definir o regime inicial de cumprimento da pena, como fechado ou semiaberto.",
+   "O condenado pode descontar prisão cumprida em outro processo em que foi absolvido, se essa prisão ocorreu depois do crime pelo qual foi condenado."
+  ],
+  "hoje": "A lei desconta da pena o tempo de prisão provisória, de prisão administrativa e de internação, no Brasil ou no exterior, sem mencionar a prisão domiciliar com tornozeleira.",
+  "segundo_o_autor": "Segundo a justificação, a lei não trata expressamente da prisão domiciliar com tornozeleira nem da prisão em outro processo, o que gera disputas nos tribunais. O autor propõe pôr em lei o entendimento do Superior Tribunal de Justiça sobre os dois casos. Ele argumenta que as restrições da domiciliar com tornozeleira se parecem com o regime semiaberto e que não descontá-las faria a pessoa cumprir pena a mais.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-22T14:31:05Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

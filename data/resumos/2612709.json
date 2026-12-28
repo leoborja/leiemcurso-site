@@ -1,0 +1,45 @@
+{
+ "id": 2612709,
+ "titulo": "Define regras para a Receita classificar cosméticos com mais de uma função para fins de imposto",
+ "tldr": [
+  "A Receita passa a seguir critérios fixos e um dossiê do fabricante para decidir a função principal do cosmético, e não pode reclassificá-lo só com base em informações de varejo.",
+  "Fabricantes e importadores de cosméticos e a Receita Federal.",
+  "Aguarda designação de relator na Comissão de Saúde da Câmara desde 26/05/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T07:32:10Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2612709",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3106660",
+ "inteiro_teor": "cortado",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "2f35f73ba1447939",
+ "hash_tramitacao": "5cc4049354853615",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Cada produto recebe um código na nomenclatura do Mercosul, que define os impostos. Cosméticos com duas funções podem caber em mais de um código, e a Receita Federal decide qual vale.",
+  "na_pratica": [
+   "Fabricantes e importadores devem entregar um dossiê técnico com fórmula, modo de uso, rótulo e testes quando a Receita pedir.",
+   "A declaração técnica do fabricante passa a ser tida como verdadeira, e a Receita precisa de laudo, perícia ou documento técnico para contestá-la.",
+   "A Receita deve dar 30 dias, prorrogáveis por igual período, para completar um dossiê incompleto, indicando por escrito o que falta.",
+   "A Receita passa a pesar critérios fixos, como rótulo (35%) e fórmula (30%), para definir a função principal."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, há insegurança e disputas tributárias sobre a função principal desses produtos. Critérios fixos, dossiê padronizado e presunção de veracidade da declaração do fabricante dariam previsibilidade, segundo o autor. Ele afirma que isso evita reclassificações baseadas só em marketing e reduz processos repetidos.",
+  "depende_de": "A Receita Federal deve regulamentar formulários e padrões do dossiê; a lei entra em vigor na publicação e vale também para processos em curso.",
+  "gerado_em": "2026-12-22T07:32:10Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

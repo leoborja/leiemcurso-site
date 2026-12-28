@@ -1,0 +1,48 @@
+{
+ "id": 2385001,
+ "titulo": "Permite citar réus em processos judiciais por redes sociais e aplicativos de mensagem",
+ "tldr": [
+  "O aviso de que alguém está sendo processado poderá ser enviado por redes sociais e aplicativos de mensagem cadastrados no banco de dados da Justiça, além do e-mail.",
+  "Pessoas e empresas que são partes em processos civis, o Poder Judiciário e microempresas e pequenas empresas.",
+  "Tramita junto com o PL 1228/2022 na Comissão de Constituição e Justiça e de Cidadania da Câmara, que designou relator em 28/05/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T07:23:25Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2385001",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2322646",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.105, de 2015"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "e6888d4ee08d4bd2",
+ "hash_tramitacao": "911f9072e30e935e",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A citação é o aviso oficial de que há um processo contra alguém. Pelo Código de Processo Civil, ela deve ser feita de preferência por meio eletrônico, segundo regras do Conselho Nacional de Justiça.",
+  "na_pratica": [
+   "A Justiça passa a poder citar o réu pelas redes sociais ou aplicativos de mensagem que ele indicou no banco de dados do Judiciário.",
+   "Quem abre um processo deve informar, no pedido inicial, também as redes sociais e aplicativos de mensagem do autor e do réu.",
+   "Micro e pequenas empresas só ficam obrigadas a manter cadastro nos sistemas eletrônicos da Justiça se não tiverem e-mail, redes sociais ou aplicativos registrados na Redesim, o cadastro nacional de empresas."
+  ],
+  "hoje": "A citação eletrônica é feita apenas pelos e-mails indicados pela pessoa no banco de dados do Judiciário. O pedido inicial deve informar o e-mail das partes, mas não redes sociais.",
+  "segundo_o_autor": "Segundo a justificação, a citação eletrônica está limitada ao e-mail e não há base legal para usar aplicativos e redes sociais. O autor propõe incluí-los com as mesmas regras de confirmação do e-mail, para agilizar os processos. Ele cita que 99% dos brasileiros usam WhatsApp, segundo pesquisa de 2022.",
+  "depende_de": "A citação segue regulamento do Conselho Nacional de Justiça; o texto não fixa data de entrada em vigor.",
+  "gerado_em": "2026-12-22T07:23:25Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

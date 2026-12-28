@@ -1,0 +1,45 @@
+{
+ "id": 2477165,
+ "titulo": "Define regras para destinar bens e veículos apreendidos e abandonados em unidades de polícia",
+ "tldr": [
+  "Bens e veículos não retirados 90 dias após a notificação do dono, se não estiverem vinculados a processo judicial, ficam com o governo, que pode usá-los, leiloá-los ou destruí-los.",
+  "Donos de bens e veículos apreendidos, seguradoras, polícias civis, Polícia Federal e Polícia Rodoviária Federal.",
+  "Aguarda parecer na Comissão de Segurança Pública e Combate ao Crime Organizado da Câmara. O prazo de emendas terminou em 09/04/2025, com 4 emendas apresentadas."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T07:21:37Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2477165",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2836530",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "00ebdca8bf6f1d57",
+ "hash_tramitacao": "adcd4ce8323caa17",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Polícias apreendem ou recolhem bens e veículos em investigações e fiscalizações, e esses objetos ficam guardados nas unidades policiais até serem devolvidos aos donos.",
+  "na_pratica": [
+   "O dono é avisado, de preferência por meio eletrônico; se não for encontrado, o aviso sai no site oficial da polícia, com a descrição do bem e o nome dele.",
+   "Bens sem vínculo com processo judicial e não retirados em 90 dias após o aviso passam automaticamente para a União, o estado ou o Distrito Federal.",
+   "O governo pode usar o bem no serviço público ou leiloá-lo, e o dinheiro do leilão vai para o órgão que guardou o bem ou para um fundo de modernização.",
+   "Seguradoras que ficaram com o bem após indenizar o cliente têm 60 dias para retirá-lo; veículos sem uso possível devem ser destruídos seguindo normas sanitárias e ambientais."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, veículos e bens acumulados nas unidades policiais ocupam espaço e acumulam água, o que favorece mosquitos da dengue, zika e chikungunya. O autor afirma que esses objetos podem também liberar substâncias tóxicas no solo e na água. Segundo ele, o prazo para retirada e a perda do bem para o governo resolvem o acúmulo, e o dinheiro dos leilões ajuda a modernizar os órgãos.",
+  "depende_de": "Entra em vigor na publicação; o leilão segue regulamentação própria de cada polícia.",
+  "gerado_em": "2026-12-22T07:21:37Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,51 @@
+{
+ "id": 2420076,
+ "titulo": "Cria programa para renegociar dívidas de microempreendedores individuais com descontos e juros limitados",
+ "tldr": [
+  "MEIs com nome sujo até 31/12/2023 podem quitar dívidas com desconto, à vista ou por novo empréstimo com juros de até 1,3% ao mês em até 60 meses, que pode ter garantia de um fundo federal.",
+  "Microempreendedores individuais endividados, credores como bancos e lojas, instituições financeiras e o Banco Central.",
+  "Tramita junto com o PL 4857/2023 na Comissão de Finanças e Tributação da Câmara, onde a relatoria foi designada em 17/12/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:07:07Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2420076",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2393047",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 13.999, de 2020",
+  "Lei Complementar nº 123, de 2006",
+  "Lei nº 12.087, de 2009"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "8890ffd783d356f3",
+ "hash_tramitacao": "92dfa6374717680a",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O MEI é o microempreendedor individual, pequeno negócio com regras simplificadas. O FGO é um fundo com dinheiro da União que garante empréstimos a pequenas empresas, como os do Pronampe.",
+  "na_pratica": [
+   "MEIs inscritos em cadastro de inadimplentes até 31 de dezembro de 2023 podem aderir por plataforma digital e escolher quais dívidas renegociar.",
+   "Bancos que emprestarem no programa cobram no máximo 1,3% ao mês, com prazo de 2 a 60 meses, e podem pedir garantia do FGO de até R$ 20.000,00 por devedor.",
+   "Credores devem tirar o nome do devedor dos cadastros de inadimplentes em até 5 dias úteis após receber o pagamento.",
+   "Ficam fora dívidas com garantia real, crédito rural e financiamento imobiliário; o Banco Central fiscaliza as operações."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a inadimplência entre os MEIs continua alta e o Desenrola para pessoas físicas não chegou a eles. O autor afirma que um programa exclusivo reserva recursos só para os MEIs renegociarem dívidas. Ele diz que, num programa para todas as pequenas empresas, os MEIs ficariam em desvantagem na disputa por recursos.",
+  "depende_de": "Requisitos de participação dependem de regulamento do Ministério do Empreendedorismo; o texto prevê o programa só até 31 de dezembro de 2024.",
+  "gerado_em": "2026-12-22T15:07:07Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

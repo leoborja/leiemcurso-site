@@ -1,0 +1,47 @@
+{
+ "id": 2387067,
+ "titulo": "Muda a contagem dos prazos de inelegibilidade e cria pedido prévio para confirmar se alguém pode ser candidato",
+ "tldr": [
+  "Os 8 anos de inelegibilidade passam a contar, em vários casos, a partir da decisão ou condenação, e as punições acumuladas por improbidade ficam limitadas a 12 anos.",
+  "Políticos, candidatos e pré-candidatos, servidores públicos que disputam eleições, partidos e a Justiça Eleitoral.",
+  "Virou a Lei Complementar 219, sancionada com vetos parciais em 29/09/2025; a Câmara aprovou o texto em 14/09/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-14T23:35:52Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2387067",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2327008",
+ "inteiro_teor": "completo",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/leis/lcp/Lcp219.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "929e5858c1d68461",
+ "hash_tramitacao": "f4c61d1f39d73889",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Lei das Inelegibilidades lista quem fica impedido de disputar eleições, como políticos cassados e condenados por certos crimes ou por improbidade, que é o uso desonesto do cargo público. A Justiça Eleitoral decide quem pode ser candidato.",
+  "na_pratica": [
+   "Parlamentares e governantes que perdem o mandato ficam inelegíveis por 8 anos contados da decisão que decretou a perda do cargo.",
+   "Condenados por improbidade só ficam inelegíveis se houver intenção comprovada, com dano ao patrimônio público e enriquecimento ilícito, e o acúmulo de punições tem teto de 12 anos.",
+   "Pré-candidatos com dúvida sobre se podem concorrer, ou seus partidos, podem pedir à Justiça Eleitoral uma declaração de elegibilidade, que outros partidos podem contestar em 5 dias.",
+   "Servidores públicos devem se afastar do cargo até 3 meses antes da eleição e voltar ao trabalho se a candidatura não for registrada ou for negada."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o texto faz parte de uma minirreforma eleitoral e repete regras já aprovadas pela Câmara em 2021 no projeto do novo Código Eleitoral. A autora afirma que ele coloca na lei entendimentos do Supremo Tribunal Federal e do Tribunal Superior Eleitoral, como a exigência de intenção para punir improbidade. Segundo ela, os ajustes são pontuais e dão mais equilíbrio às punições.",
+  "depende_de": "A lei entrou em vigor na data de sua publicação.",
+  "gerado_em": "2026-12-14T23:35:52Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "id": 2193646,
+ "titulo": "Cria tarifa de metade do preço em voos e ônibus interestaduais para pacientes tratados fora de casa",
+ "tldr": [
+  "Pessoas com indicação médica para se tratar em outra cidade passam a pagar metade da menor tarifa do mês anterior no mesmo trecho. Empresas de transporte devem reservar assentos e podem ser multadas.",
+  "Pacientes em tratamento fora do domicílio, secretarias de saúde estaduais e municipais e empresas de ônibus interestaduais e aéreas domésticas.",
+  "Tramita apensado a outro projeto, para votação no Plenário da Câmara. Em 27/02/2025 recebeu outro projeto apensado."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T01:26:27Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2193646",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1717926",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.080, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "d6ac1117082af80d",
+ "hash_tramitacao": "c05b947f8244d0a4",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Tratamento Fora do Domicílio é a modalidade do SUS que leva pacientes a unidades de saúde em outro município ou estado. A lei alterada é a lei básica do SUS.",
+  "na_pratica": [
+   "Pacientes com indicação médica para tratamento fora de seu domicílio pagam cinquenta por cento da menor tarifa praticada no mês anterior para o mesmo trecho.",
+   "A secretaria de saúde do estado ou município de origem compra a passagem.",
+   "Empresas de voos domésticos e de ônibus interestaduais devem reservar assentos e pagam multa de R$ 1.000,00 a R$ 50.000,00 se descumprirem, em dobro na reincidência.",
+   "O órgão que fiscaliza o transporte aplica as multas, e o dinheiro vai para o Fundo Nacional de Saúde."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o custo das passagens pesa nos órgãos de saúde de estados e municípios, cujo orçamento para o programa não atende à demanda. O autor afirma que a tarifa especial ajuda a viabilizar os tratamentos. Segundo ele, as aéreas podem compensar com preços para outros passageiros, e as de ônibus, com ajuste de contrato.",
+  "depende_de": "Entra em vigor cento e oitenta dias após a publicação; o número de assentos e a gravidade das infrações dependem de regulamento.",
+  "gerado_em": "2026-12-23T01:26:27Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

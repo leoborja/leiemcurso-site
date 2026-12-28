@@ -1,0 +1,51 @@
+{
+ "id": 2613709,
+ "titulo": "Cria programa que permite destinar parte do Imposto de Renda ao turismo comunitário",
+ "tldr": [
+  "Pessoas e empresas poderão direcionar parte do Imposto de Renda devido a entidades de turismo geridas pelas próprias comunidades, habilitadas pelo Ministério do Turismo, por prazo limitado.",
+  "Comunidades e entidades de turismo comunitário, contribuintes pessoas físicas e empresas do lucro real, e o Ministério do Turismo.",
+  "Tramita junto com outro projeto (PL 4706/2024) e foi recebido pela Comissão de Turismo da Câmara em 26/05/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T07:32:10Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2613709",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3109097",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.532, de 1997",
+  "Lei nº 9.249, de 1995",
+  "Lei nº 5.172"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "726f6b0c3d561eac",
+ "hash_tramitacao": "d37efeca6a7e7479",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O turismo de base comunitária é a atividade turística organizada e gerida pela própria comunidade local. O programa seria financiado com parte do Imposto de Renda que contribuintes deixam de pagar à União, e o Ministério do Turismo habilita as entidades.",
+  "na_pratica": [
+   "Pessoas físicas podem destinar até 6% do imposto, dentro do mesmo teto que já vale para outras doações incentivadas.",
+   "Empresas tributadas pelo lucro real podem destinar até 1% do imposto e lançar o valor como despesa operacional.",
+   "O Ministério do Turismo define critérios, habilita as entidades e publica todo ano a lista e quanto cada uma pode captar.",
+   "Entidades que não prestarem contas ou fugirem dos objetivos perdem a habilitação e pagam juros e multa sobre recursos cujo uso ainda não foi homologado."
+  ],
+  "hoje": "A soma de certas deduções do Imposto de Renda de pessoas físicas já é limitada a seis por cento do imposto devido.",
+  "segundo_o_autor": "Segundo a justificação, os ganhos do turismo se concentram em destinos grandes, e comunidades têm dificuldade de obter financiamento. O autor afirma que o programa, inspirado em incentivos de outras áreas, permite que a sociedade financie essas iniciativas. Ele argumenta que, por usar os mesmos tetos de dedução já existentes, o programa não cria nova perda de arrecadação, só redireciona recursos.",
+  "depende_de": "Vale de 1º de janeiro do ano seguinte à publicação até 31 de dezembro do quinto ano seguinte; depende de regras do Ministério do Turismo e de teto fixado com o Ministério da Fazenda.",
+  "gerado_em": "2026-12-22T07:32:10Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "id": 2397431,
+ "titulo": "Permite que sócios de mais de uma empresa no Simples Nacional tenham limite de receita separado por empresa",
+ "tldr": [
+  "A soma das receitas das empresas do mesmo sócio só contará para o limite do Simples Nacional quando elas tiverem a mesma atividade. Com atividades diferentes, cada empresa terá seu próprio limite.",
+  "Micro e pequenas empresas cujos sócios participam de outras empresas com atividades diferentes.",
+  "Tramita junto com o PLP 43/2021 na Comissão de Finanças e Tributação da Câmara, com prioridade e votação final no Plenário. Novo relator designado em 03/12/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T14:29:59Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2397431",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2346816",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei Complementar nº 123, de 2006"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "df277b13c759d34f",
+ "hash_tramitacao": "4b286bce18cd6492",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Simples Nacional é um regime de impostos para micro e pequenas empresas que junta vários tributos em uma guia só. É administrado em conjunto pela União, estados e municípios.",
+  "na_pratica": [
+   "Empresas cujo sócio também é sócio de outra empresa do Simples só somam receitas para o limite se as duas tiverem a mesma atividade.",
+   "A mesma regra vale quando o sócio tem mais de 10% de outra empresa fora do Simples ou é administrador de outra empresa.",
+   "Empresas de um mesmo sócio com atividades diferentes podem ficar no Simples enquanto cada uma estiver abaixo de R$ 4.800.000 de receita por ano."
+  ],
+  "hoje": "Uma empresa sai do Simples se seu sócio participa de outra empresa e a receita somada passa de R$ 4.800.000 por ano, mesmo que as atividades sejam diferentes.",
+  "segundo_o_autor": "Segundo a justificação, o empresário não pode ter duas empresas no Simples se a receita somada passar do limite, mesmo em ramos diferentes. O autor afirma que o limite deve olhar para o negócio e não para o sócio. Ele concorda com a restrição quando a atividade é a mesma, para evitar que uma empresa se divida e use dois limites.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T14:29:59Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "id": 2426113,
+ "titulo": "Muda a forma de contar o gasto mínimo obrigatório de governos com educação",
+ "tldr": [
+  "Para verificar se União, estados e municípios cumpriram o mínimo de gasto com ensino, passam a contar só as despesas liquidadas, ou seja, aquelas em que a entrega do bem ou serviço já foi confirmada.",
+  "União, estados, Distrito Federal e municípios, e os órgãos que fiscalizam seus gastos com educação.",
+  "Veio do Senado. Aprovado nas comissões de Educação (13/11/2024) e de Finanças (28/05/2025), aguarda relator na Comissão de Constituição e Justiça desde 28/05/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:10:13Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2426113",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2406011",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.394, de 1996"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "0c311cf899c01e78",
+ "hash_tramitacao": "9f26fb31eb1e2aef",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Lei de Diretrizes e Bases da Educação define o que conta como gasto em manutenção e desenvolvimento do ensino, como salários de professores e material escolar. Esse cálculo serve para conferir se cada governo aplicou o percentual mínimo exigido.",
+  "na_pratica": [
+   "Os governos passam a ter contadas como gasto em educação as despesas liquidadas, em vez das realizadas.",
+   "Entram na conta as despesas liquidadas e pagas no ano e as liquidadas e ainda não pagas, deixadas como dívida para o ano seguinte.",
+   "Também contam valores de anos anteriores que ficaram pendentes e foram liquidados no ano."
+  ],
+  "hoje": "A lei considera gasto com manutenção e desenvolvimento do ensino as despesas realizadas para os objetivos das instituições de ensino, sem definir em que fase a despesa deve estar.",
+  "segundo_o_autor": "",
+  "depende_de": "Entra em vigor na publicação, mas só produz efeitos a partir do ano de orçamento seguinte.",
+  "gerado_em": "2026-12-23T00:10:13Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

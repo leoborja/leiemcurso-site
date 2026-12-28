@@ -1,0 +1,49 @@
+{
+ "id": 2508040,
+ "titulo": "Suspende os descontos de associações nos benefícios do INSS e exige termo assinado para retomá-los",
+ "tldr": [
+  "Todos os descontos de mensalidades de associações seriam suspensos e só voltariam com termo assinado pelo próprio aposentado; entidades devolveriam valores descontados por fraude ou sem autorização.",
+  "Aposentados e pensionistas do INSS, associações de aposentados e condenados por fraude nos descontos.",
+  "Tramitava junto (apensado) a outro projeto e foi considerado prejudicado em 03/09/2025, após o Plenário da Câmara aprovar o substitutivo do projeto principal."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T16:27:58Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2508040",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2904537",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.213, de 1991"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "c07dcb01c5f63dc0",
+ "hash_tramitacao": "5eb0b6647a9346a3",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O INSS administra aposentadorias e pensões. Associações de aposentados conveniadas ao órgão recebiam mensalidades descontadas diretamente desses benefícios.",
+  "na_pratica": [
+   "Todos os descontos associativos ficam suspensos até o aposentado entregar termo assinado por ele; assinatura eletrônica só vale na forma qualificada, com certificado digital.",
+   "Associações devem devolver valores descontados por fraude ou sem autorização, corrigidos pela inflação medida pelo INPC.",
+   "Agente público condenado em definitivo por fraude na autorização do desconto perde o cargo, função ou emprego.",
+   "Qualquer condenado em definitivo por essa fraude fica 5 anos impedido de assumir cargo público federal após cumprir a pena."
+  ],
+  "hoje": "A lei veda descontos nos benefícios do INSS para associações, sindicatos ou organizações de aposentados, mesmo com autorização expressa.",
+  "segundo_o_autor": "Segundo a justificação, investigações da CGU e da Polícia Federal mostraram descontos com autorizações falsificadas. O autor afirma que o problema estava na autorização inicial, e não só na revalidação periódica. Ele cita descontos nos benefícios de até 4,1 milhões de aposentados e pensionistas.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-22T16:27:58Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

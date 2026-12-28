@@ -1,0 +1,50 @@
+{
+ "id": 2259410,
+ "titulo": "Extingue o Fundo PIS-Pasep e transfere seus recursos e contas para o FGTS",
+ "tldr": [
+  "O Fundo PIS-Pasep deixa de existir e suas contas individuais passam ao FGTS, com o mesmo rendimento do FGTS e saque livre a qualquer momento. O texto também trata de saque emergencial do FGTS na pandemia.",
+  "Trabalhadores com saldo no PIS-Pasep, titulares de contas do FGTS, Caixa Econômica Federal e bancos que administram o fundo.",
+  "Tramita em regime de urgência e está pronto para votação na Comissão de Finanças e Tributação, onde o relator deu parecer pela rejeição em 17/09/2025. Tem projeto apensado."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T01:12:43Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2259410",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1919379",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 8.036, de 1990",
+  "Lei Complementar nº 26, de 1975"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "a594c55b5e02a6c3",
+ "hash_tramitacao": "a98541d242386f6f",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Fundo PIS-Pasep guarda contas individuais de trabalhadores e servidores formadas por contribuições antigas. O FGTS é o fundo com depósitos do empregador em conta do trabalhador, operado pela Caixa.",
+  "na_pratica": [
+   "As contas individuais do PIS-Pasep passam a ficar no FGTS, marcadas pela origem, e rendem pelos mesmos critérios das contas do FGTS.",
+   "O titular pode sacar o saldo de origem PIS-Pasep a qualquer tempo, e o saque aprovado no FGTS libera também essa conta.",
+   "A Caixa deve fazer campanha de divulgação e oferecer consulta separada dessas contas.",
+   "O conselho que dirige o Fundo PIS-Pasep é extinto após enviar a prestação de contas final aos órgãos de controle."
+  ],
+  "hoje": "Hoje o saldo do PIS-Pasep fica em conta própria, que não pode ser penhorada, com saque integral liberado a qualquer titular desde 19 de agosto de 2019 e repasse a dependentes em caso de morte.",
+  "segundo_o_autor": "Segundo a justificação, o texto repete uma medida provisória que perdeu a validade em 4 de agosto de 2020 sem votação final. O autor afirma que o calendário do saque emergencial de até R$ 1.045,00 do FGTS não foi concluído e que trabalhadores ficariam de fora. Ele acrescenta campanha de informação, consulta das contas e mais opções para receber o saque, incluindo instituições de pagamento.",
+  "depende_de": "Entra em vigor na publicação; parte das regras depende de normas do Ministério da Economia e de regulamento da Caixa.",
+  "gerado_em": "2026-12-23T01:12:43Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

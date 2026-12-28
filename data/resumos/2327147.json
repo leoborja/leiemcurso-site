@@ -1,0 +1,50 @@
+{
+ "id": 2327147,
+ "titulo": "Muda regras de processo para permitir penhora de criptoativos e regular julgamentos virtuais",
+ "tldr": [
+  "Criptoativos passam a poder ser penhorados para pagar dívidas cobradas na Justiça. O texto também regula julgamentos virtuais, suspende processos fiscais à espera de decisões dos tribunais superiores e permite precatório em mandado de segurança.",
+  "Partes em processos judiciais e administrativos, contribuintes, Fazendas Públicas, tribunais e empresas que intermediam operações com criptoativos.",
+  "Aguarda parecer na Comissão de Constituição e Justiça e de Cidadania. O prazo de emendas terminou em 13/09/2023, com uma emenda apresentada."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:52:25Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2327147",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2184942",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.105, de 2015",
+  "Lei nº 12.016, de 2009"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "c40f7af909eaf65e",
+ "hash_tramitacao": "1b378bdd83679337",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Código de Processo Civil define as regras dos processos na Justiça, como a penhora, que é o bloqueio de bens de um devedor para pagar a dívida. Criptoativos são ativos digitais negociados com criptografia, que não são moeda.",
+  "na_pratica": [
+   "Se não forem achados outros bens do devedor, o credor pode pedir ao juiz que mande as empresas intermediárias bloquearem criptoativos, sem aviso prévio; o juiz não acessa a chave privada.",
+   "Partes podem se opor, com justificativa, ao julgamento em plenário virtual; se houver divergência entre julgadores, o caso vai para sessão ao vivo.",
+   "Processos administrativos fiscais sobre o mesmo tema ficam suspensos até a decisão final do STF ou do STJ em recursos repetitivos.",
+   "Quem ganha mandado de segurança contra o poder público pode escolher receber os valores por precatório, inclusive por fatos anteriores à ação."
+  ],
+  "hoje": "O Código só diz que suas regras valem nos processos eleitorais, trabalhistas e administrativos quando faltar norma própria; a lei do mandado de segurança limita pagamentos a servidores às parcelas vencidas após a ação.",
+  "segundo_o_autor": "Segundo a justificação, a proposta nasceu de estudos de especialistas em Direito Tributário da FGV Direito SP. O texto moderniza instrumentos processuais para contribuintes e Fazendas Públicas, regula o plenário virtual e incorpora entendimentos já firmados pelos tribunais. O autor afirma que reconhecer criptoativos como bens penhoráveis atualiza a lei e que as mudanças dão mais previsibilidade aos negócios.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T15:52:25Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

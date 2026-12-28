@@ -1,0 +1,49 @@
+{
+ "id": 2508496,
+ "titulo": "Isenta da bandeira tarifária quem gasta pouca energia elétrica em casa",
+ "tldr": [
+  "Consumidores pessoa física que gastarem no mês menos que o mínimo cobrado pela Aneel ou que um valor de referência próprio não pagam o adicional da bandeira tarifária.",
+  "Consumidores de energia elétrica pessoa física e as distribuidoras de energia.",
+  "Aguarda novo parecer do relator na Comissão de Minas e Energia; o parecer anterior era pela aprovação. Após pedido de vista, voltou ao relator em 23/03/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T05:56:20Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2508496",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2905861",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 10.848, de 2004"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "8b0af5f08c42c8d4",
+ "hash_tramitacao": "126b0e55104c9434",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A bandeira tarifária é um valor extra na conta de luz cobrado quando gerar energia fica mais caro. A Aneel, agência federal que regula o setor elétrico, define as regras.",
+  "na_pratica": [
+   "Consumidores pessoa física com gasto abaixo do mínimo faturável ou do valor de referência individual ficam livres do adicional da bandeira no mês.",
+   "O valor de referência individual considera o histórico e o padrão de consumo de cada casa, conforme regulamento.",
+   "Distribuidoras devem informar o valor de referência por aplicativo de mensagens, e-mail e na conta de luz.",
+   "O desconto é compensado por um encargo do setor elétrico destinado a cobrir custos do serviço do sistema."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a isenção estimula o consumo consciente de energia. O autor afirma que economizar ajuda a recuperar os reservatórios das hidrelétricas e a usar menos usinas térmicas caras, diante de secas mais frequentes. Ele diz que o consumidor se sentirá recompensado por contribuir com o sistema.",
+  "depende_de": "O cálculo do valor de referência depende de regulamento; o desconto é coberto pelo encargo de custos do sistema elétrico.",
+  "gerado_em": "2026-12-22T05:56:20Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

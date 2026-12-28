@@ -1,0 +1,51 @@
+{
+ "id": 2644410,
+ "titulo": "Muda regras de cálculo e cobrança do imposto sobre terras rurais, o ITR",
+ "tldr": [
+  "Isenta do ITR imóveis invadidos, exclui do cálculo mais áreas de vegetação e com restrição ambiental, permite contestar o valor da terra com laudo próprio e exige laudo técnico das prefeituras.",
+  "Donos e possuidores de imóveis rurais, a Receita Federal, o Distrito Federal e os municípios que cobram o ITR por convênio com a União.",
+  "Aprovado no Senado, chegou à Câmara em 24/08/2026. Em 16/12/2026 foi enviado às comissões de Meio Ambiente, Agricultura, Finanças e Tributação e Constituição e Justiça."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "justificacao_senado",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T23:56:27Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2644410",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3174695",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.393, de 1996",
+  "Lei nº 12.651, de 2012"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "0c75b4d85e7b97b0",
+ "hash_tramitacao": "fbbee4e5ad8afd73",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O ITR é o imposto federal anual sobre imóveis fora da zona urbana. O dono declara o valor da terra sem benfeitorias, a terra nua, e o imposto pode ser cobrado por municípios que fazem convênio com a União.",
+  "na_pratica": [
+   "Donos de imóveis invadidos ficam livres do ITR, se a invasão impedir o uso da terra, com prova por boletim de ocorrência comunicado à Receita.",
+   "O contribuinte pode apresentar laudo próprio, válido por 5 anos, se discordar do valor da terra fixado na tabela da Receita Federal.",
+   "Prefeituras devem publicar os laudos que definem o valor da terra pelo menos 90 dias antes do vencimento do imposto.",
+   "O município que descumprir as regras de valor da terra perde o convênio e fica 5 anos sem poder firmar outro; o dinheiro arrecadado vai de preferência para estradas rurais e ações para mulheres do campo."
+  ],
+  "hoje": "O valor da terra declarado no ITR deve refletir o preço de mercado em 1º de janeiro, e paga o imposto o dono, o titular do domínio ou o possuidor do imóvel, sem exceção para invasões.",
+  "segundo_o_autor": "Segundo a justificação, o valor da terra declarado não segue critérios objetivos e, quando fica abaixo da tabela municipal, gera revisão automática com juros e multas. O autor afirma que muitos municípios repassam valores distorcidos, o que leva a cobranças indevidas. Segundo ele, o texto fixa parâmetros técnicos de avaliação e deixa de tributar áreas invadidas ou que não podem ser exploradas.",
+  "depende_de": "Entra em vigor na publicação; parte das regras, como os critérios dos laudos e o valor da terra, depende de regulamento.",
+  "gerado_em": "2026-12-22T23:56:27Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

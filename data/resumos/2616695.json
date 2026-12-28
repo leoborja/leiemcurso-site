@@ -1,0 +1,44 @@
+{
+ "id": 2616695,
+ "titulo": "Permite ao credor ficar com bem móvel financiado quando não consegue vendê-lo em leilão",
+ "tldr": [
+  "Se o credor não conseguir vender o bem retomado, como um carro financiado, pode fazer um leilão extra com lance mínimo de 50% da avaliação. Sem comprador, pode ficar com o bem e deixar de repassar sobra ao devedor.",
+  "Quem compra bens móveis com financiamento em alienação fiduciária e os bancos e financeiras credores.",
+  "Aguarda parecer na Comissão de Constituição e Justiça e de Cidadania da Câmara. O prazo de emendas terminou em 13/08/2026 sem emendas."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T05:24:25Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2616695",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3114219",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "303faefcad65e158",
+ "hash_tramitacao": "afa07b64b0da0261",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Na alienação fiduciária, comum em financiamento de veículos, o bem fica em nome do credor até a dívida ser paga, e o devedor só o usa. Se ele não paga, o credor pode retomar e vender o bem.",
+  "na_pratica": [
+   "Credores que não conseguirem vender o bem podem fazer um leilão adicional, em que não vale lance abaixo de 50% da avaliação.",
+   "Sem arrematação nesse leilão, o credor pode ficar com o bem e fica livre da obrigação de repassar ao devedor eventual sobra.",
+   "Se ainda restar dívida após o credor ficar com o bem, ele pode cobrá-la do devedor pelos meios próprios."
+  ],
+  "hoje": "Pela lei, o credor pode vender o bem para quitar a dívida e deve entregar ao devedor o saldo que sobrar, com prestação de contas, segundo o autor.",
+  "segundo_o_autor": "Segundo a justificação, bens móveis perdem valor rápido e têm custos de guarda, e muitas vezes a venda não acontece, o que encarece o crédito. O autor afirma que a lei não diz o que fazer quando a venda fracassa, e o leilão extra seguido da adjudicação fecha essa lacuna. Ele compara com o regime dos imóveis financiados, em que, segundo ele, o STJ já aceita o credor ficar com o bem após leilões sem comprador.",
+  "depende_de": "",
+  "gerado_em": "2026-12-22T05:24:25Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

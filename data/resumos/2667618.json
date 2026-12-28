@@ -1,0 +1,50 @@
+{
+ "id": 2667618,
+ "titulo": "Define quando começa e quando pode ser prorrogado o prazo do juiz para dar a sentença",
+ "tldr": [
+  "Fixa a partir de quando conta o prazo para o juiz sentenciar depois das provas e permite uma única prorrogação justificada em casos muito complexos, em processos civis e penais.",
+  "Juízes, partes de processos civis e penais, acusados presos e órgãos de corregedoria dos tribunais.",
+  "Apresentado na Câmara em 18/12/2026, ainda sem envio às comissões."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T05:01:37Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667618",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3219889",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.105, de 2015",
+  "Decreto-Lei nº 3.689, de 1941"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "e441f04aae7507a3",
+ "hash_tramitacao": "23578a3a620ac72a",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Depois da fase de provas (instrução), o juiz deve dar a sentença. O Código de Processo Civil e o Código de Processo Penal fixam prazos para isso.",
+  "na_pratica": [
+   "Em processos civis, o juiz pode prorrogar o prazo de 30 dias uma vez, por até 30 dias, só por complexidade excepcional.",
+   "Em processos penais, a prorrogação do prazo de 10 dias é de até 10 dias, uma vez.",
+   "O excesso de trabalho do juiz, sozinho, não justifica a prorrogação, que deve ser comunicada à corregedoria.",
+   "Se o acusado estiver preso, a decisão de prorrogar deve reavaliar, com justificativa, se a prisão deve continuar."
+  ],
+  "hoje": "O juiz civil tem 30 dias para sentenciar após as razões finais; no penal, 10 dias após os memoriais. No penal, pode exceder prazos por igual tempo declarando motivo justo.",
+  "segundo_o_autor": "Segundo a justificação, processos ficam sem decisão mesmo prontos para julgamento. O autor cita que, pelo relatório Justiça em Números 2026, os processos pendentes duravam em média 3 anos e 7 meses. Segundo ele, o projeto torna verificável o tempo de decisão sem anular sentenças atrasadas.",
+  "depende_de": "Entra em vigor 90 dias após a publicação e vale para processos cuja fase de provas termine depois disso.",
+  "gerado_em": "2026-12-22T05:01:37Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

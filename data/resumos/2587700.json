@@ -1,0 +1,49 @@
+{
+ "id": 2587700,
+ "titulo": "Torna bancos responsáveis por fraudes eletrônicas fora do perfil do cliente e cria relatório anual",
+ "tldr": [
+  "Bancos passam a responder por golpes que seus sistemas não barraram, mesmo se o cliente foi enganado, e devem bloquear transações suspeitas e publicar relatório anual de fraudes.",
+  "Clientes de bancos e instituições de pagamento, essas instituições e o Banco Central.",
+  "Tramita junto (apensado) a outro projeto na Comissão de Defesa do Consumidor da Câmara, com outros projetos agrupados; último andamento em 13/11/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:38:53Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2587700",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3052029",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.709, de 2018"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "71dac5b0b27c71f9",
+ "hash_tramitacao": "e46004962cc5f3a3",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Fraudes eletrônicas bancárias incluem enganar o cliente para obter senhas ou fazê-lo instalar aplicativos falsos. O Banco Central regula e fiscaliza bancos e instituições de pagamento.",
+  "na_pratica": [
+   "Bancos devem manter atendimento humano 24 horas para casos de fraude e bloqueio gratuito e imediato de conta ou aparelho.",
+   "Em suspeita de fraude, o banco bloqueia a transação até o cliente confirmar e guarda os registros por no mínimo 5 anos.",
+   "O banco não pode alegar culpa do cliente se não provar que o cliente assumiu o risco, que bloqueou operações fora do padrão e que o avisou antes.",
+   "Bancos devem avisar o Banco Central de incidentes relevantes de segurança em até 24 horas e publicar um relatório anual de fraudes."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, fraudes com engenharia social e aplicativos falsos cresceram com os canais digitais. O autor afirma que o texto transforma em lei a decisão do Superior Tribunal de Justiça de que a falha do sistema do banco afasta a culpa do cliente. Ele cita que mais de 2,5 milhões de notificações de tentativas de fraude foram registradas em 2022, segundo o Banco Central.",
+  "depende_de": "Entra em vigor 180 dias após a publicação.",
+  "gerado_em": "2026-12-22T04:38:53Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

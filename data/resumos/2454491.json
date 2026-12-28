@@ -1,0 +1,49 @@
+{
+ "id": 2454491,
+ "titulo": "Define o que conta como prêmio livre de contribuição ao INSS, incluindo prêmios de fornecedores a vendedores",
+ "tldr": [
+  "A lei do INSS passa a definir prêmio como bem, serviço ou dinheiro dado por desempenho acima do esperado, a empregados ou, por fornecedores, a vendedores sem vínculo, que não entra na base da contribuição.",
+  "Empregados, vendedores autônomos que recebem prêmios de fornecedores, empresas que pagam prêmios e a Receita Federal.",
+  "Pronto para votação na Comissão de Trabalho da Câmara, com parecer favorável e substitutivo; foi retirado de pauta por acordo em 11/11/2026. Tem outro projeto apensado."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:38:53Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2454491",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2468184",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.212, de 1991",
+  "Lei nº 13.467"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "5c8e8b25eb1d99fb",
+ "hash_tramitacao": "d974617a4b0f8790",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O salário de contribuição é o valor sobre o qual se calcula a contribuição ao INSS. Para empregados, inclui todos os rendimentos do mês pagos para retribuir o trabalho.",
+  "na_pratica": [
+   "Prêmios dados pelo empregador a um empregado ou grupo por desempenho acima do esperado ficam definidos em lei como fora da base da contribuição ao INSS.",
+   "Prêmios pagos por um fornecedor a vendedores que não são seus empregados, pela venda de seus produtos, também passam a contar como prêmio.",
+   "O prêmio pode ser em bens, serviços ou dinheiro."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a reforma trabalhista de 2017 tirou os prêmios da base da contribuição ao INSS, mas a lei previdenciária não definiu o que é prêmio. O autor afirma que a definição deixa mais clara a isenção, alinhada a norma da Receita Federal. Ele dá o exemplo de fabricantes de celular que premiam os melhores vendedores das lojas.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T04:38:53Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

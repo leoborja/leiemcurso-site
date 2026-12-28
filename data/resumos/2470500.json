@@ -1,0 +1,44 @@
+{
+ "id": 2470500,
+ "titulo": "Redistribui as vagas de deputados federais entre os estados de forma gradual a partir de 2027",
+ "tldr": [
+  "A Câmara segue com 513 deputados, mas cada estado perde no máximo uma vaga por eleição, e as vagas cortadas vão para estados com direito a mais cadeiras. O texto fixa a bancada de cada estado para 2027.",
+  "Estados, Distrito Federal e eleitores, já que muda o número de deputados eleitos por cada unidade da Federação.",
+  "Aguarda despacho do presidente da Câmara desde 19/11/2024, sem envio às comissões; será votada pelo Plenário."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T02:31:55Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2470500",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2823654",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "2efd7859c2440bde",
+ "hash_tramitacao": "294b0a627a55cdc6",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Constituição manda que o número de deputados federais de cada estado seja proporcional à população, com mínimo de oito e máximo de setenta por estado. O texto usa os dados do Censo do IBGE para fazer essa conta.",
+  "na_pratica": [
+   "A Câmara continua com 513 deputados, e a divisão é recalculada no ano anterior a cada eleição com base no Censo do IBGE.",
+   "Cada estado pode perder no máximo uma vaga por legislatura; as vagas liberadas vão para estados aptos, em ordem crescente de população.",
+   "Para a legislatura de 2027, o texto fixa as bancadas: São Paulo fica com 70, Minas Gerais com 54, Rio de Janeiro com 45 e Bahia com 38, entre outras."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a lei atual sobre o tamanho das bancadas não acompanhou as mudanças da população, e o Supremo Tribunal Federal mandou o Congresso atualizá-la até 30 de junho de 2025. O autor afirma que a transição gradual evita que alguns estados percam 3 ou 4 cadeiras de uma vez. Ele diz que a nova divisão se baseou no relatório de outro projeto sobre o tema.",
+  "depende_de": "Entra em vigor na data da publicação; os ajustes começam na legislatura de 2027.",
+  "gerado_em": "2026-12-15T02:31:55Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

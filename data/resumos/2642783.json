@@ -1,0 +1,49 @@
+{
+ "id": 2642783,
+ "titulo": "Cria certificado de estado civil para divorciados sem dados do ex-cônjuge e permite usá-lo na identidade",
+ "tldr": [
+  "O divorciado pode pedir no cartório um certificado que mostra só o nome atual e o estado civil, sem nome do ex-cônjuge nem partilha, e usá-lo para tirar a Carteira de Identidade Nacional.",
+  "Pessoas divorciadas, cartórios de registro civil, órgãos que emitem a Carteira de Identidade Nacional e instituições que pedem comprovação de estado civil.",
+  "Aguarda designação de relator na Comissão de Constituição e Justiça e de Cidadania, onde chegou em 23/11/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:38:00Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2642783",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3170619",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 6.015, de 1973"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "d85c9e0263264aad",
+ "hash_tramitacao": "cab05c64c014145c",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Os cartórios de registro civil guardam os registros de nascimento, casamento e divórcio e emitem certidões. A lei já permite que emitam certificados de estado civil, mas, segundo a autora, sem definir com clareza o conteúdo e os efeitos.",
+  "na_pratica": [
+   "O divorciado, seu representante ou procurador pode pedir o certificado, feito com base nos registros do cartório.",
+   "O certificado não traz nome do ex-cônjuge, regime de bens, partilha ou outros dados do casamento desfeito.",
+   "Instituições não podem recusar o certificado por faltar esses dados, quando só precisam saber o estado civil atual.",
+   "O certificado não vale quando a lei exige a certidão de casamento ou quando importam dados como partilha, e não prova união estável."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a lei prevê o certificado de estado civil sem definir com clareza seu conteúdo, e o divorciado acaba obrigado a mostrar a certidão de casamento com dados do ex-cônjuge. O texto limita os dados ao necessário, com base na lei de proteção de dados. A autora cita pesquisa segundo a qual 66% das mulheres que sofreram violência apontam ex-marido, ex-companheiro ou ex-namorado como agressor.",
+  "depende_de": "Entra em vigor na publicação; o modelo e os procedimentos do certificado serão definidos pela Corregedoria Nacional de Justiça.",
+  "gerado_em": "2026-12-23T00:38:00Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

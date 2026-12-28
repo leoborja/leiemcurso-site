@@ -1,0 +1,45 @@
+{
+ "id": 2521230,
+ "titulo": "Obriga o Ministério da Saúde a criar plataforma pública com as filas do SUS para consultas, exames e cirurgias",
+ "tldr": [
+  "Uma plataforma nacional passa a mostrar, por município e região, quantas pessoas esperam por consultas, exames e cirurgias eletivas, a posição na fila e o tempo estimado de espera.",
+  "Usuários do SUS que aguardam atendimento e o órgão federal que gere o SUS.",
+  "Aguarda parecer na Comissão de Saúde da Câmara, com vários projetos anexados. O último foi anexado em 30/11/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:09:31Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2521230",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2929103",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "c7275c9b331e5a92",
+ "hash_tramitacao": "f697f2ea1deece20",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Cirurgias eletivas são as que podem ser marcadas com antecedência, sem urgência. Hoje os pacientes do SUS esperam em filas para elas e para consultas com especialistas e exames.",
+  "na_pratica": [
+   "O órgão federal que gere o SUS passa a ter de manter uma plataforma digital com as filas de consultas especializadas, exames e cirurgias eletivas.",
+   "A plataforma deve mostrar, sem identificar pacientes, a data de entrada na fila, o critério de prioridade e a data da última atualização.",
+   "Usuários do SUS podem receber avisos automáticos por mensagem ou aplicativo sobre sua situação na fila.",
+   "Os dados devem seguir as regras de segurança da Lei Geral de Proteção de Dados."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, faltam dados consolidados sobre as filas, porque estados e municípios não são obrigados a usar o sistema federal de controle. O autor afirma que a plataforma deixa o cidadão ver sua situação, permite aos conselhos de saúde fiscalizar e reduz ações na Justiça. Ele cita reportagem segundo a qual cerca de 5,7 milhões de pessoas aguardavam consulta em março de 2025.",
+  "depende_de": "Entra em vigor na publicação, mas a plataforma depende de regulamento; o texto não indica a fonte dos recursos.",
+  "gerado_em": "2026-12-22T04:09:31Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "id": 2533388,
+ "titulo": "Permite que pequenas empresas do Simples Nacional descontem ICMS já pago em certas compras",
+ "tldr": [
+  "Empresas do Simples passam a poder abater o ICMS pago em etapas anteriores quando recolhem o imposto pelas regras comuns: compras com imposto cobrado antecipadamente, importações e diferença de imposto entre estados.",
+  "Microempresas e empresas de pequeno porte do Simples Nacional, além dos estados e do Distrito Federal, que cobram o ICMS.",
+  "Aguarda parecer na Comissão de Indústria, Comércio e Serviços, com novo relator desde 23/06/2026. Depois passa pelas comissões de Finanças e Tributação e de Constituição e Justiça e vai ao Plenário."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T06:42:03Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2533388",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2951427",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei Complementar nº 123, de 2006"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "a25afa90c8e29267",
+ "hash_tramitacao": "60bb059f7424229c",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Simples Nacional é um regime que junta vários tributos numa guia única para pequenas empresas. O ICMS é o imposto estadual sobre a venda de mercadorias. Em alguns casos, essas empresas pagam o ICMS fora do Simples, pelas regras comuns.",
+  "na_pratica": [
+   "Empresas do Simples que compram mercadorias com ICMS cobrado de forma antecipada passam a poder abater o imposto pago nas etapas anteriores.",
+   "Empresas do Simples passam a abater o ICMS pago na importação de mercadorias, insumos ou bens de uso próprio.",
+   "O saldo acumulado pode ser usado para pagar o ICMS cobrado antecipadamente, a diferença de imposto entre estados e o ICMS na importação."
+  ],
+  "hoje": "As empresas do Simples Nacional não têm direito a abater nem a transferir créditos dos impostos incluídos no regime.",
+  "segundo_o_autor": "Segundo a justificação, em alguns casos as empresas do Simples pagam ICMS pelas regras comuns, mas não podem descontar o imposto já pago antes, ao contrário das empresas maiores. O autor dá um exemplo com a compra de sacos de cimento em que a empresa do Simples paga mais imposto que uma do regime comum. Ele afirma que o crédito corrige essa diferença.",
+  "depende_de": "Entra em vigor na publicação, mas as regras de cálculo e abatimento dependem de convênio entre os estados e o Distrito Federal.",
+  "gerado_em": "2026-12-22T06:42:03Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

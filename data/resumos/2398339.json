@@ -1,0 +1,49 @@
+{
+ "id": 2398339,
+ "titulo": "Livra de multa a empresa que registra no livro do lucro real operação discutida com a Receita",
+ "tldr": [
+  "A multa por erro ou omissão no livro de apuração do lucro real deixa de valer quando o registro reflete operação real e a empresa só discorda da Receita sobre como interpretar a lei.",
+  "Empresas que apuram imposto de renda pelo lucro real e a Receita Federal.",
+  "Aguarda designação de relator na Comissão de Finanças e Tributação da Câmara. Em 06/10/2025, recebeu outro projeto para tramitar junto (apensado)."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T07:35:54Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2398339",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2348773",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Decreto-Lei nº 1.598, de 1977"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "04f09c4a44ccfebd",
+ "hash_tramitacao": "311e0bf37ef16a08",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O livro de apuração do lucro real (Lalur) é o registro em que empresas calculam o lucro usado como base do imposto de renda e da contribuição sobre o lucro. Quem o entrega com erros ou omissões paga multa.",
+  "na_pratica": [
+   "Empresas que registram uma operação real, mas interpretam a lei de forma diferente da Receita, ficam livres da multa por erro no livro.",
+   "A isenção só vale se a operação já for alvo de autuação com multa maior ou de contestação administrativa ou judicial.",
+   "Empresas continuam isentas da multa se corrigirem o erro antes de a fiscalização começar.",
+   "A isenção por divergência não vale quando a lei proíbe expressamente o tipo de registro feito."
+  ],
+  "hoje": "A multa é de 3% do valor omitido, inexato ou incorreto, no mínimo R$ 100,00. Só deixa de ser cobrada se a empresa corrigir o erro antes do início da fiscalização.",
+  "segundo_o_autor": "Segundo a justificação, empresas são multadas só por discordarem da Receita sobre a interpretação da lei, mesmo quando o livro mostra exatamente o que fizeram. O autor cita decisão unânime do conselho que julga recursos tributários federais afirmando que essa divergência não é erro. Segundo ele, o texto deixa claro quando a multa é devida, dá mais segurança ao contribuinte e poupa gastos da Receita com fiscalização e julgamentos.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-22T07:35:54Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

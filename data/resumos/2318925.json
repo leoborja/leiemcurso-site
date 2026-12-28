@@ -1,0 +1,51 @@
+{
+ "id": 2318925,
+ "titulo": "Define regras para o serviço de praticagem e para a fixação do preço cobrado dos navios",
+ "tldr": [
+  "O preço da praticagem passa a ser negociado livremente entre armadores e práticos. A Marinha pode fixá-lo de forma temporária em caso de abuso, defasagem ou para garantir a continuidade do serviço.",
+  "Práticos, armadores e donos de navios, a Marinha como autoridade marítima e a Antaq.",
+  "Virou a Lei 14.813, sancionada em 15/01/2024. Foi aprovada no Plenário da Câmara em 21/11/2023 e depois pelo Senado."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-08T14:14:33Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2318925",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2153509",
+ "inteiro_teor": "completo",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/L14813.htm",
+ "leis_alteradas": [
+  "Lei nº 9.537, de 1997",
+  "Lei nº 10.233, de 2001"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "dfe7c6f4e45cd0fb",
+ "hash_tramitacao": "9c40bd53979a39a9",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A praticagem é o serviço de práticos, profissionais habilitados pela Marinha que orientam comandantes de navios em trechos difíceis de portos e canais. Quem paga é o tomador do serviço, em geral o armador.",
+  "na_pratica": [
+   "Navios acima de 500 de arqueação bruta devem usar prático nas zonas de praticagem, salvo exceções, como embarcações regionais e balsas de navegação interior com bandeira brasileira.",
+   "A Marinha pode fixar o preço por até 12 meses, prorrogáveis, após parecer de comissão com práticos, armador e Antaq em até 45 dias.",
+   "Comandantes brasileiros de navios nacionais de até 100 metros podem obter isenção de prático, após análise de risco e período de treino.",
+   "Práticos são responsáveis pela lancha, pela atalaia (central de controle), pelos equipamentos e pelo treinamento da equipe."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "",
+  "depende_de": "Entra em vigor na publicação; vários pontos, como isenções e número de práticos por zona, dependem de normas da autoridade marítima.",
+  "gerado_em": "2026-12-08T14:14:33Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

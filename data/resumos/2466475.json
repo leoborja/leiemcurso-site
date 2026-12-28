@@ -1,0 +1,49 @@
+{
+ "id": 2466475,
+ "titulo": "Define regras de transparência e rastreio para as emendas parlamentares ao orçamento federal",
+ "tldr": [
+  "Emendas com repasse direto teriam de indicar objeto e valor, quem recebe o dinheiro informaria o plano de uso em sistema federal com conta exclusiva, e o Tribunal de Contas da União fiscalizaria os repasses.",
+  "Deputados e senadores, comissões e bancadas do Congresso, estados, Distrito Federal e municípios que recebem emendas.",
+  "Na Comissão de Administração e Serviço Público, que aguarda novo relator desde 04/02/2026; há parecer favorável com texto alternativo. Tramita com outro projeto apensado."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T14:11:47Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2466475",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2814770",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "e93b46a58adf6d2a",
+ "hash_tramitacao": "e41e91996f3bd1aa",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Emendas parlamentares são partes do orçamento federal que deputados e senadores indicam para obras e serviços; parte delas vai direto a estados e municípios, sem convênio, as chamadas transferências especiais.",
+  "na_pratica": [
+   "Emendas individuais com repasse direto devem informar objeto e valor, com preferência para obras inacabadas.",
+   "Estados e municípios beneficiados devem registrar no Transferegov.br o plano de trabalho, prazo e custo, e usar conta bancária exclusiva.",
+   "Emendas de bancada estadual não podem ser divididas entre parlamentares e devem priorizar projetos estruturantes, podendo ir para saúde e ensino.",
+   "O Ipea define critérios de eficiência e o Tribunal de Contas da União, os de transparência e rastreio."
+  ],
+  "hoje": "A Constituição prevê que o dinheiro das transferências especiais vai direto ao ente beneficiado, sem convênio, e pertence a ele assim que é repassado.",
+  "segundo_o_autor": "Segundo a justificação, faltam transparência e rastreio na execução das emendas, e o STF tem questionado seu pagamento sem critérios claros. O texto daria regras ao pagamento e priorizaria obras inacabadas e ações estruturantes, para evitar dinheiro pulverizado. O autor afirma também que reforça a fiscalização do Tribunal de Contas da União.",
+  "depende_de": "Entra em vigor na publicação; impedimentos técnicos e critérios das emendas de bancada dependem da lei de diretrizes orçamentárias de cada ano.",
+  "gerado_em": "2026-12-22T14:11:47Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

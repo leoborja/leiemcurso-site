@@ -1,0 +1,49 @@
+{
+ "id": 2402896,
+ "titulo": "Permite que empresas incluam frete, seguro e IPI no cálculo do crédito de PIS/Cofins",
+ "tldr": [
+  "Na compra de mercadorias, insumos e bens de uso da empresa, o frete e o seguro pagos pelo comprador e o IPI que ele não pode recuperar passam a contar no valor que gera desconto de PIS/Cofins.",
+  "Empresas que pagam PIS/Cofins no sistema em que podem descontar créditos das compras, e a Receita Federal.",
+  "Aguarda designação de relator na Comissão de Finanças e Tributação da Câmara. Em 23/03/2026, outro projeto foi juntado a este."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T05:56:20Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2402896",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2357503",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 10.637, de 2002",
+  "Lei nº 10.833, de 2003"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "52b4444895cfa241",
+ "hash_tramitacao": "9e57ffcf1380c337",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "PIS/Pasep e Cofins são contribuições federais sobre o faturamento das empresas. Em um dos sistemas de cobrança, a empresa desconta do valor devido créditos calculados sobre compras de mercadorias para revenda, insumos e máquinas.",
+  "na_pratica": [
+   "Empresas passam a somar ao valor de compra de insumos, mercadorias para revenda e bens de uso o frete e o seguro que elas mesmas pagaram.",
+   "Empresas também passam a somar a esse valor o IPI pago na compra quando não puderem recuperá-lo.",
+   "Com o valor de compra maior, o crédito que a empresa desconta do PIS/Cofins devido aumenta."
+  ],
+  "hoje": "A lei permite descontar créditos sobre bens para revenda, insumos e bens de uso da empresa, mas não diz expressamente se frete, seguro e IPI entram no valor de compra.",
+  "segundo_o_autor": "Segundo a justificação, a Receita Federal sempre aceitou que frete, seguro e IPI não recuperável fizessem parte do custo usado no crédito, mas uma instrução normativa de 2022 passou a proibir isso. O autor afirma que só uma lei pode mudar a base do crédito e que a norma da Receita ultrapassou esse limite. A mudança, segundo ele, deixa a regra expressa na lei e dá segurança às empresas.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T05:56:20Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

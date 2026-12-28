@@ -1,0 +1,49 @@
+{
+ "id": 2431183,
+ "titulo": "Permite usar créditos de energia gerada pelo consumidor em outra distribuidora, doá-los a OSCIPs e vendê-los",
+ "tldr": [
+  "Quem gera a própria energia pode usar créditos em imóveis atendidos por outra distribuidora, doá-los a OSCIPs ou vendê-los para quitar dívidas. A validade dos créditos sobe para 120 meses.",
+  "Consumidores que geram energia em casa ou na empresa, OSCIPs e distribuidoras de energia.",
+  "Tramita junto com o PL 2830/2022 na Comissão de Defesa do Consumidor. Outros projetos foram anexados a ele, o último em 14/05/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:00:30Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2431183",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2417084",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 14.300"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "cbcb73a8a869ebc4",
+ "hash_tramitacao": "44e546833ebced88",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Quem gera a própria energia e produz mais do que consome recebe créditos para abater contas futuras. As OSCIPs são entidades sem fins lucrativos com título público de interesse social.",
+  "na_pratica": [
+   "O consumidor-gerador pode usar créditos em outros imóveis seus, mesmo atendidos por outra distribuidora.",
+   "Entidades qualificadas como OSCIP podem receber créditos de energia doados.",
+   "O consumidor-gerador pode vender créditos para outro consumidor da mesma distribuidora, só para pagar dívidas com ela.",
+   "Os créditos passam a valer por 120 meses depois de gerados."
+  ],
+  "hoje": "Os créditos valem por 60 meses e só podem ser usados em imóveis atendidos pela mesma distribuidora onde a energia foi gerada.",
+  "segundo_o_autor": "Segundo a justificação, consumidores perdem créditos cinco anos depois de gerados e só podem usá-los na mesma distribuidora. O texto amplia o prazo e cria acertos entre distribuidoras para que não tenham prejuízo. O autor afirma que a venda de créditos ajuda a pagar o investimento e reduz contas atrasadas, e que as doações dão mais recursos às OSCIPs.",
+  "depende_de": "Os acertos entre distribuidoras dependem de regulamento; a lei entra em vigor na publicação.",
+  "gerado_em": "2026-12-22T04:00:30Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

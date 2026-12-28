@@ -1,0 +1,50 @@
+{
+ "id": 2426829,
+ "titulo": "Define como os novos impostos sobre consumo incidem sobre seguros, previdência privada e planos de saúde",
+ "tldr": [
+  "Cria regras próprias para cobrar o IBS e a CBS, tributos da reforma tributária, sobre seguros, resseguros, maquininhas e meios de pagamento, previdência privada, capitalização, corretagem e planos de saúde.",
+  "Seguradoras, resseguradoras, empresas de meios de pagamento, entidades de previdência privada, de capitalização, corretores e planos de saúde, além de seus clientes.",
+  "Aguarda despacho do Presidente da Câmara dos Deputados desde 19/06/2024. Há pedido para que tramite junto com outra proposta sobre o tema."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T02:31:55Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2426829",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2407592",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Constituição Federal",
+  "Lei nº 6.404, de 1976"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "5e0796507bc6fc08",
+ "hash_tramitacao": "92c82a9d21072780",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A reforma tributária de 2023 cria o IBS, imposto de estados e municípios, e a CBS, contribuição federal, no lugar do ICMS, ISS, PIS e Cofins. A Constituição prevê regras de cobrança próprias para serviços financeiros e planos de saúde, a serem definidas em lei complementar.",
+  "na_pratica": [
+   "Seguradoras pagam IBS e CBS sobre os valores recebidos dos clientes multiplicados por 47,1%, e o pagamento de indenizações não é tributado.",
+   "Seguro garantia, seguro rural, seguro de pessoas e as operações entre seguradoras e resseguradoras ficam com alíquota zero.",
+   "O Senado define as alíquotas para manter, até o fim do quinto ano, a mesma carga dos tributos extintos, e o IBS é igual em todo o país.",
+   "Os tributos são apurados e pagos todo mês, e o IBS vai para o local de domicílio do segurado."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a reforma tributária deixou para lei complementar as regras de tributação de serviços financeiros e planos de saúde. O autor afirma que multiplicar o valor pago pelo seguro por um fator fixo é uma forma simples e transparente de medir o valor tributado. Ele cita que o fator de 47,1% reflete a média de indenizações pagas pelo setor de 2014 a 2023.",
+  "depende_de": "As alíquotas do IBS e da CBS para esses serviços dependem de resolução do Senado Federal.",
+  "gerado_em": "2026-12-15T02:31:55Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

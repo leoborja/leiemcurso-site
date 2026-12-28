@@ -1,0 +1,48 @@
+{
+ "id": 2324302,
+ "titulo": "Limita a taxa para remarcar passagem aérea e cria multa de 40% para a companhia que cancelar voo",
+ "tldr": [
+  "A taxa ou multa para remarcar passagem aérea não poderá passar de dez por cento do valor contratado. Se a companhia cancelar o voo sem caso fortuito ou força maior, devolve o valor mais 40%.",
+  "Passageiros de voos e companhias aéreas.",
+  "Tramita junto com o PL 3073/2019, em regime de urgência, com votação no Plenário da Câmara. Último andamento em 21/04/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T16:01:56Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2324302",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2174491",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 7.565, de 1986"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "f1bfe6b8becba2e9",
+ "hash_tramitacao": "170dd76843ea7016",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Código Brasileiro de Aeronáutica traz regras do contrato entre passageiro e companhia aérea, como o bilhete, o cancelamento e o reembolso.",
+  "na_pratica": [
+   "Companhias aéreas não podem cobrar mais de dez por cento do valor contratado como taxa ou multa para remarcar passagem.",
+   "O passageiro que remarca continua pagando a diferença entre o que pagou e o preço da nova data.",
+   "Se a companhia cancelar o voo por motivo que não seja caso fortuito ou força maior, deve devolver o valor do bilhete com acréscimo de 40%."
+  ],
+  "hoje": "Se a companhia cancela a viagem, o passageiro tem direito só ao reembolso do valor já pago pelo bilhete.",
+  "segundo_o_autor": "Segundo a justificação, norma da Anac só impede que a taxa de remarcação passe do valor do próprio serviço, o que, segundo o autor, pode obrigar o passageiro a pagar quase uma nova passagem. Ele propõe o limite de dez por cento e lembra que já houve decisões judiciais nesse sentido. A multa de 40% serviria para desestimular cancelamentos pelas companhias.",
+  "depende_de": "Entra em vigor cento e oitenta dias após a publicação.",
+  "gerado_em": "2026-12-22T16:01:56Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

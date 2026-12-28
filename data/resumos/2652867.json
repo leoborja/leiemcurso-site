@@ -1,0 +1,45 @@
+{
+ "id": 2652867,
+ "titulo": "Cria o Imposto sobre Grandes Fortunas para patrimônios acima de R$ 15 milhões",
+ "tldr": [
+  "Pessoas com patrimônio líquido acima de R$ 15.000.000,00 passam a pagar imposto anual de 0,7% a 3%, conforme a faixa. O dinheiro vai para o Fundo de Combate e Erradicação da Pobreza.",
+  "Pessoas físicas no Brasil, residentes no exterior com bens no país e espólios com patrimônio acima de R$ 15 milhões.",
+  "Apresentado em 11/11/2026, aguarda despacho do presidente da Câmara dos Deputados; será votado no Plenário."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T01:36:57Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2652867",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3193863",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "916fd9d4a0cf6c84",
+ "hash_tramitacao": "e85bfae440a2503f",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Imposto sobre Grandes Fortunas é um tributo federal previsto na Constituição que depende de lei complementar para existir. Pelo texto, a arrecadação iria para o Fundo de Combate e Erradicação da Pobreza.",
+  "na_pratica": [
+   "Quem tiver, em 1º de janeiro, bens e direitos acima de R$ 15.000.000,00, descontadas as dívidas, paga o imposto até o último dia útil de maio.",
+   "As alíquotas vão de 0,7%, de R$ 15 milhões a menos de R$ 30 milhões, a 3% acima de R$ 200 milhões.",
+   "O contribuinte pode descontar do imposto o IPTU, o IPVA e o ITR pagos no ano anterior sobre os bens incluídos no cálculo.",
+   "O limite de R$ 15 milhões e a tabela são corrigidos a cada 2 anos pelo IPCA."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a Constituição prevê o imposto desde 1988 e o STF reconheceu em 2025 a falta da lei. O autor cita que os 10% mais ricos concentravam 70,1% da riqueza no Brasil em 2024. Ele afirma que cobrar conforme o patrimônio distribui melhor o peso dos impostos e complementa leis recentes sobre a renda dos mais ricos.",
+  "depende_de": "Entra em vigor em 1º de janeiro do ano seguinte ao da publicação; regulamento define avaliação de alguns bens e comprovação de impostos descontados.",
+  "gerado_em": "2026-12-15T01:36:56Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

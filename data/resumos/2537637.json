@@ -1,0 +1,45 @@
+{
+ "id": 2537637,
+ "titulo": "Exige CPF em cada aposta de loteria, prêmio via Pix em 24 horas e registro em blockchain",
+ "tldr": [
+  "Cada bilhete de loteria, físico ou eletrônico, deve ter o CPF do apostador, ou o registro é nulo. Prêmios saem por Pix em até 24 horas, e não pode haver aposta mínima acima do valor de uma aposta simples.",
+  "Apostadores e operadores de loterias físicas e eletrônicas.",
+  "Está pronta para votação na CDC, onde o relator apresentou em 08/12/2026 novo parecer pela aprovação com texto alternativo."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T03:51:09Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2537637",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2959177",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "a4401171f1666711",
+ "hash_tramitacao": "21d20a42fc8b792a",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Blockchain pública, ou timechain, é, segundo o texto, uma rede distribuída de dados que registra eventos em ordem cronológica, sem permitir alteração.",
+  "na_pratica": [
+   "Cada aposta deve ter o CPF do apostador registrado no bilhete. Sem ele, o registro da aposta é nulo.",
+   "Operadores de loteria devem pagar os prêmios por Pix em até 24 horas após a apuração, na conta ligada ao CPF ou CNPJ do ganhador.",
+   "Operadores devem registrar todas as apostas em blockchain pública e comunicar operações suspeitas ao Coaf, órgão federal que combate a lavagem de dinheiro.",
+   "Prêmios não reclamados em até 60 dias vão para o Fundo Nacional de Educação. As infrações são punidas pelas regras do Código de Defesa do Consumidor."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, as apostas digitais cresceram e faltam regras para rastrear as apostas e proteger o consumidor. O autor afirma que o CPF em cada bilhete impede a compra de bilhetes premiados de outras pessoas, prática usada para lavar dinheiro, e que a blockchain impede a inclusão de apostas depois do sorteio. Ele cita que sites exigem \"compra mínima de R$ 20 ou R$ 30\", o que considera contrário ao Código de Defesa do Consumidor.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-22T03:51:09Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "id": 2483273,
+ "titulo": "Permite ao trabalhador receber o FGTS mensal no salário em vez de na conta do fundo",
+ "tldr": [
+  "O empregado pode escolher receber o depósito mensal do FGTS no contracheque. Na demissão sem justa causa, o patrão paga 40% sobre o total desses pagamentos, e quem não pagar em folha sofre as mesmas multas de quem não deposita.",
+  "Trabalhadores com carteira assinada e seus empregadores.",
+  "Aguarda escolha de relator na Comissão de Trabalho da Câmara. Em 31/03/2025, outro projeto passou a tramitar junto com este."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T07:30:04Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2483273",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2852704",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.036, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "6f7945a9f2796c10",
+ "hash_tramitacao": "7ffdf3a4d1bde8ab",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O FGTS (Fundo de Garantia do Tempo de Serviço) é uma conta em nome do trabalhador, abastecida todo mês pelo empregador. O saque só é permitido em situações previstas na lei, como a demissão sem justa causa.",
+  "na_pratica": [
+   "O trabalhador pode pedir, na contratação ou depois, que o valor mensal do FGTS seja pago no salário.",
+   "Se o pedido for feito depois da contratação, o pagamento no salário começa a partir da data do pedido.",
+   "Na demissão sem justa causa, o empregador paga 40% do total pago em folha, com correção e juros; na culpa recíproca ou força maior, 20%.",
+   "O empregador que atrasar o pagamento em folha paga correção pela TR, juros de 0,5% ao mês e multa, e o Ministério do Trabalho fiscaliza."
+  ],
+  "hoje": "Hoje o FGTS é depositado em conta vinculada no fundo, e a multa de 40% na demissão sem justa causa é calculada sobre os depósitos feitos nessa conta.",
+  "segundo_o_autor": "Segundo a justificação, o dinheiro do FGTS rende pouco e o trabalhador enfrenta muitas restrições para usá-lo. O autor cita que a conta rende TR mais juros de 3% ao ano. Segundo ele, poder receber o valor no salário dá ao empregado liberdade para investir ou gastar como quiser. Ele afirma ainda que o Brasil sobrepõe fundo individual, multa e seguro-desemprego, ao contrário da maioria dos países.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-22T07:30:04Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

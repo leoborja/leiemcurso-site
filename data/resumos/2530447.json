@@ -1,0 +1,49 @@
+{
+ "id": 2530447,
+ "titulo": "Muda o cálculo do limite de financiamento para compra de terra rural pelo Fundo de Terras",
+ "tldr": [
+  "O teto do empréstimo para agricultor comprar terra com dinheiro do Fundo de Terras passa a ser fixado por município pelo Conselho Monetário Nacional, com base nos preços locais, podendo cobrir até 100% do valor.",
+  "Agricultores sem terra ou com pouca terra que usam o crédito do Fundo de Terras, o Conselho Monetário Nacional e o órgão gestor do fundo.",
+  "Aguarda votação na Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural da Câmara; novo parecer favorável, com substitutivo, foi apresentado em 11/11/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:38:53Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2530447",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2946964",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.465, de 2017"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "e8c3b0de3dd067cf",
+ "hash_tramitacao": "efab0f97b6f5f6f2",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Fundo de Terras e da Reforma Agrária empresta dinheiro para agricultores comprarem imóvel rural. Segundo o autor, esse crédito é operado pelo Programa Nacional de Crédito Fundiário.",
+  "na_pratica": [
+   "O Conselho Monetário Nacional passa a definir, para cada município, o limite do empréstimo, ouvido o órgão gestor do fundo.",
+   "O limite deve considerar os preços de terra praticados no local e pode usar tabelas estaduais, regionais ou municipais de preço por hectare.",
+   "O financiamento pode cobrir até 100% do valor dos itens financiados.",
+   "O Conselho pode adotar critérios diferentes por região, com base em estudos de órgãos de agricultura, cooperativas ou órgãos públicos."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o crédito usa tabelas nacionais de valor da terra que não refletem o mercado de cada região. O autor cita que em municípios de Santa Catarina o hectare pode chegar a R$ 100 mil, o que limita o acesso ao programa onde a terra é mais cara. Segundo ele, calcular o limite com preços locais corrige essa diferença entre regiões.",
+  "depende_de": "Depende de decisão do Conselho Monetário Nacional e de regulamento; entra em vigor na publicação.",
+  "gerado_em": "2026-12-22T04:38:53Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

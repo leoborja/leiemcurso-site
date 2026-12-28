@@ -1,0 +1,45 @@
+{
+ "id": 2581095,
+ "titulo": "Obriga placas de obras públicas a ter QR Code com dados do contrato e andamento da obra",
+ "tldr": [
+  "Toda placa de obra pública passa a ter um QR Code que leva a uma página com valor do contrato, empresa, responsável técnico, prazo, origem do dinheiro e estágio da obra.",
+  "Órgãos públicos da União, estados e municípios, empresas estatais e empresas contratadas para obras públicas.",
+  "Tramita junto (apensado) com o PL 4905/2023 nas comissões da Câmara. Último andamento em 02/02/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T14:21:30Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2581095",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3038810",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "51edab60d74059ba",
+ "hash_tramitacao": "acc137c5d2a16d14",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Obras públicas são contratadas por órgãos de governo e pagas com dinheiro público, seguindo a Nova Lei de Licitações. As contratações são registradas no Portal Nacional de Contratações Públicas.",
+  "na_pratica": [
+   "Órgãos e empresas responsáveis por obras devem imprimir o QR Code em local visível da placa, fácil de ler pelo celular.",
+   "A página deve mostrar licitação, contrato e aditivos, cronograma, percentual executado e se a obra está parada, com o motivo.",
+   "Os dados devem ser atualizados pelo menos a cada 30 dias.",
+   "O gestor público e a empresa que descumprirem respondem administrativamente, além das punições da lei de licitações."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, faltam informações sobre a execução de obras públicas. O autor cita relatório do TCU com 14.403 obras paradas em 2023. Segundo ele, o QR Code permite a qualquer pessoa conferir os dados da obra pelo celular. Ele afirma que o custo é inferior a R$ 10 por placa.",
+  "depende_de": "Entra em vigor na publicação; o Poder Executivo federal deve regulamentar em 120 dias, definindo padrões técnicos e modelo das placas.",
+  "gerado_em": "2026-12-22T14:21:30Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "id": 2427616,
+ "titulo": "Estende descontos da renegociação do Fies a estudantes que estavam em dia com as parcelas",
+ "tldr": [
+  "Estudantes com o Fies em dia em 30/06/2023 e parcelas a vencer depois dessa data passam a ter direito aos mesmos descontos para quitar a dívida dados antes só a quem estava atrasado.",
+  "Estudantes com contrato do Fies que estavam com as parcelas em dia em 30/06/2023.",
+  "Aprovado na Comissão de Educação em 26/11/2025. Pronto para votação na Comissão de Finanças e Tributação, com parecer favorável desde 08/06/2026; tem projetos apensados."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T06:21:21Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2427616",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2408936",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 10.260, de 2001",
+  "Lei nº 14.375, de 2022",
+  "Lei Complementar nº 101, de 2000"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "a0d6e8cb59440c0d",
+ "hash_tramitacao": "b51106fc1df61bcf",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Fies é um fundo federal ligado ao Ministério da Educação que financia estudantes de cursos superiores não gratuitos. Recebe verba do orçamento do ministério, encargos e multas dos contratos e rendimentos de aplicações.",
+  "na_pratica": [
+   "Estudantes em dia com o Fies em 30/06/2023 podem quitar parcelas a vencer com os descontos das regras de liquidação já previstas na lei do Fies.",
+   "O Poder Executivo deve estimar quanto deixa de arrecadar com os descontos e incluir isso nos projetos de orçamento."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, as renegociações de 2022 e 2023 deram descontos só a quem estava inadimplente, o que premiou o mau pagador. O texto estende os descontos a quem pagou em dia. O autor cita descontos de até 99% para inscritos no CadÚnico e de até 77% para os demais.",
+  "depende_de": "Só produz efeitos em 1º de janeiro do ano seguinte à inclusão da estimativa da perda de receita no orçamento pelo Poder Executivo.",
+  "gerado_em": "2026-12-22T06:21:21Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

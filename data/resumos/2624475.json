@@ -1,0 +1,49 @@
+{
+ "id": 2624475,
+ "titulo": "Obriga órgãos públicos a repassar dados fiscais à agência de mineração para fiscalizar a CFEM",
+ "tldr": [
+  "Receita Federal, secretarias de Fazenda e outros órgãos passam a ter de enviar à Agência Nacional de Mineração notas fiscais e declarações das mineradoras, sem que isso conte como quebra de sigilo fiscal.",
+  "Mineradoras, a Agência Nacional de Mineração, a Receita Federal e órgãos de Fazenda da União, estados, Distrito Federal e municípios.",
+  "Aguarda parecer da relatoria na Comissão de Minas e Energia da Câmara; o prazo de emendas terminou em 01/09/2026 sem emendas."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T05:13:58Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2624475",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3128854",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.575, de 2017",
+  "Lei nº 7.990, de 1989"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "7b41b79125b0d96a",
+ "hash_tramitacao": "13b3ec640de3bfc9",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A CFEM é uma compensação paga por quem explora minérios no país, repartida entre União, estados e municípios. A Agência Nacional de Mineração (ANM), autarquia federal ligada ao Ministério de Minas e Energia, regula, fiscaliza e cobra esse valor.",
+  "na_pratica": [
+   "Órgãos federais, estaduais e municipais passam a ter de compartilhar com a ANM notas fiscais eletrônicas, dados de escrituração digital e dados de venda e exportação de minérios.",
+   "A Receita Federal e as secretarias estaduais de Fazenda devem dar à ANM acesso automático e contínuo às suas bases de dados.",
+   "A ANM deve manter as informações em sigilo e criar um sistema que cruze os dados para apontar falta de pagamento ou declaração abaixo do real."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, um relatório do Tribunal de Contas da União apontou que a falta de troca de dados fiscais com a ANM é uma das principais causas da sonegação da CFEM, e que a Receita Federal nega o acesso alegando sigilo fiscal. O autor afirma que o projeto dá base legal para o compartilhamento e para o cruzamento automático dos dados. Ele diz que o uso restrito à fiscalização, com confidencialidade, não configura quebra indevida de sigilo.",
+  "depende_de": "O Poder Executivo deve regulamentar a lei em 180 dias; a lei entra em vigor na publicação.",
+  "gerado_em": "2026-12-22T05:13:58Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

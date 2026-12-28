@@ -1,0 +1,49 @@
+{
+ "id": 2582320,
+ "titulo": "Obriga aplicativos que usam número de celular como login a suspender contas ligadas a linhas desativadas",
+ "tldr": [
+  "Operadoras de celular passam a repassar ao poder público dados das linhas em uso e desativadas. Aplicativos que usam o número para identificar usuários devem suspender o acesso em até 24 horas após a atualização desse registro.",
+  "Operadoras de telefonia celular, aplicativos e serviços de internet que usam número de celular para login, seus usuários e o poder público.",
+  "Tramita junto com o PL 3182/2025 na Comissão de Comunicação da Câmara, que recebeu esta proposição em 05/02/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T14:11:47Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2582320",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3040709",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.472, de 1997",
+  "Lei nº 12.965, de 2014"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "42150b58b66f09a6",
+ "hash_tramitacao": "9f4877f801c9ea9a",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Muitos aplicativos, como os de mensagem, usam o número de celular para identificar o usuário ou enviar códigos de acesso. Quando uma linha é cancelada, a operadora pode repassar o número a outra pessoa.",
+  "na_pratica": [
+   "Operadoras de celular passam a ter de compartilhar com o poder público os dados para atualizar a lista de números em uso e desativados.",
+   "O poder público deve manter um registro atualizado desses números, com a colaboração das operadoras.",
+   "Aplicativos que usam o número para login ou identificação devem suspender o acesso ligado a um número desativado em até 24 horas após a atualização do registro."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, cerca de seis milhões de linhas são inativadas por mês no Brasil, mas muitas vezes as contas digitais ligadas a elas continuam ativas. Isso permitiria que outras pessoas acessem conversas, se passem pelo antigo dono e recebam códigos de acesso a contas bancárias. O autor propõe a cooperação entre poder público, operadoras e aplicativos para desvincular as contas em prazo definido.",
+  "depende_de": "Entra em vigor 90 dias depois de publicada.",
+  "gerado_em": "2026-12-22T14:11:47Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,51 @@
+{
+ "id": 2632333,
+ "titulo": "Aumenta o repasse federal da merenda escolar para alunos de famílias pobres",
+ "tldr": [
+  "O valor que a União repassa por aluno para a merenda ganha um multiplicador para alunos pobres: 1,1 em 2027, subindo até 1,5 em 2031. Os demais alunos mantêm o valor atual.",
+  "Alunos da rede pública de famílias no CadÚnico com renda dentro do limite do Bolsa Família, e as redes estaduais e municipais de ensino.",
+  "Tramita com prioridade junto com o PL 1797/2023 na Comissão de Educação da Câmara, onde foi anexado em 03/09/2026; depende de votação no Plenário."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T05:13:58Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2632333",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3146595",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 11.947, de 2009",
+  "Lei nº 14.601, de 2023",
+  "Lei Complementar nº 220, de 2025"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "5f6b51a3f8b58115",
+ "hash_tramitacao": "3660b46b8edbab16",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Programa Nacional de Alimentação Escolar (PNAE) é pago pela União e repassado pelo FNDE, fundo do Ministério da Educação, a estados, municípios e escolas federais, que compram os alimentos da merenda.",
+  "na_pratica": [
+   "Alunos de famílias no CadÚnico com renda por pessoa de até R$ 218 por mês passam a valer mais no cálculo do repasse da merenda.",
+   "O Ministério da Educação identifica esses alunos cruzando o CadÚnico com o Censo Escolar.",
+   "O dinheiro extra só pode ser usado para comprar alimentos, e os conselhos de alimentação escolar fiscalizam seu uso.",
+   "O pagamento extra pode depender do cadastro do aluno na Infraestrutura Nacional de Dados da Educação, se o regulamento exigir."
+  ],
+  "hoje": "O repasse da merenda é calculado só pelo número de alunos matriculados na rede pública, segundo o censo escolar, sem considerar a renda das famílias.",
+  "segundo_o_autor": "Segundo a justificação, o repasse por matrícula ignora a renda dos alunos, embora os mais pobres dependam mais da merenda. O multiplicador direciona mais dinheiro a eles sem reduzir o valor de nenhum município. O autor cita custo extra estimado de R$ 1,57 bilhão por ano quando o fator chegar a 1,5.",
+  "depende_de": "Vale a partir de 1º de janeiro de 2027; o FNDE regulamenta os procedimentos, e o dinheiro sai do orçamento anual do FNDE para o programa.",
+  "gerado_em": "2026-12-22T05:13:58Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

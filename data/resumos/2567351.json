@@ -1,0 +1,47 @@
+{
+ "id": 2567351,
+ "titulo": "Permite farmácias e drogarias dentro de supermercados, em espaço separado e com farmacêutico",
+ "tldr": [
+  "Supermercados podem ter farmácia na área de vendas, em ambiente fechado e exclusivo, operada por eles ou por farmácia contratada. Remédios não podem ficar em gôndolas ou bancadas fora desse espaço.",
+  "Supermercados, farmácias e drogarias, farmacêuticos e consumidores de medicamentos.",
+  "Virou a Lei 15.357, sancionada em 20/03/2026 e publicada no Diário Oficial em 23/03/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-14T22:57:22Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2567351",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3013027",
+ "inteiro_teor": "completo",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/L15357.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "ad5c643116bf6df4",
+ "hash_tramitacao": "d2ddc1e15b4645ca",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A venda de medicamentos segue uma lei de 1973 sobre controle sanitário, que define onde remédios podem ser vendidos, e outras leis sobre farmácias, que exigem a presença de farmacêutico.",
+  "na_pratica": [
+   "Supermercados podem instalar farmácia na área de vendas, em espaço delimitado e exclusivo, operada por eles mesmos ou por farmácia licenciada contratada.",
+   "A farmácia no supermercado precisa ter farmacêutico habilitado durante todo o horário de funcionamento e cumprir as mesmas regras sanitárias das demais farmácias.",
+   "Remédios de controle especial só podem ser entregues após o pagamento ou levados ao caixa em embalagem lacrada e identificável.",
+   "Farmácias e drogarias licenciadas podem contratar aplicativos e plataformas de venda on-line para entrega ao consumidor."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a legislação sanitária brasileira precisa ser modernizada, seguindo países mais desenvolvidos. O autor afirma que grandes supermercados têm estrutura para manter um farmacêutico responsável e orientar o consumidor. O projeto original permitia vender remédios sem receita em supermercados; a lei publicada só autoriza farmácias em espaço separado dentro deles.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-14T22:57:22Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

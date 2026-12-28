@@ -1,0 +1,46 @@
+{
+ "id": 2270325,
+ "titulo": "Permite que emendas parlamentares da saúde paguem o resgate dos corpos de bombeiros",
+ "tldr": [
+  "Emendas parlamentares para a saúde podem pagar custeio e investimento do atendimento pré-hospitalar dos bombeiros militares, com aprovação do Ministério da Saúde. Salários de bombeiros ficam fora.",
+  "Corpos de bombeiros militares dos estados e do Distrito Federal, parlamentares que indicam emendas e o Ministério da Saúde.",
+  "Virou a Lei Complementar 234 em 06/08/2026, publicada em 07/08/2026. A Câmara aprovou o texto em 12/11/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-14T22:41:58Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2270325",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1963997",
+ "inteiro_teor": "completo",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/leis/lcp/Lcp234.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "b55fe117ef63539b",
+ "hash_tramitacao": "f02afdfda41e0736",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Emendas parlamentares são partes do orçamento federal cujo destino é indicado por deputados e senadores. Uma lei complementar de 2012 lista quais gastos contam como saúde pública para receber esse dinheiro.",
+  "na_pratica": [
+   "Corpos de bombeiros podem receber emendas da saúde para custear e equipar o atendimento a vítimas antes da chegada ao hospital.",
+   "O Ministério da Saúde deve aprovar as despesas, e o Poder Executivo define os requisitos.",
+   "Salários de bombeiros ativos e aposentados e gastos fora dessas condições não contam como gasto em saúde."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o resgate dos bombeiros atende vítimas de trauma, reduz sequelas e o tempo de internação e já funciona em parceria com a saúde. O autor afirma que incluir esse serviço entre os gastos de saúde garante o direito à saúde. Ele cita que o sistema de São Paulo atende a mais de 350.000 ocorrências por ano.",
+  "depende_de": "Entra em vigor na publicação; o repasse depende de requisitos definidos pelo Poder Executivo e de aprovação do Ministério da Saúde.",
+  "gerado_em": "2026-12-14T22:41:58Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

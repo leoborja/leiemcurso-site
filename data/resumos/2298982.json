@@ -1,0 +1,45 @@
+{
+ "id": 2298982,
+ "titulo": "Define faixas de tensão elétrica aceitáveis e obriga distribuidoras a compensar consumidores",
+ "tldr": [
+  "A lei passa a fixar quando a tensão da energia entregue é adequada, precária ou intolerável. Distribuidoras que fornecerem fora dos limites devem compensar os consumidores, com valor maior em caso de repetição.",
+  "Consumidores ligados à rede em tensão de até 69 quilovolts, como residências e comércios, e as distribuidoras de energia.",
+  "Aguarda parecer na Comissão de Defesa do Consumidor da Câmara; o prazo de emendas terminou em 11/05/2023 sem emendas."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T16:01:56Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2298982",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2074430",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "7cd885f9f2286c4a",
+ "hash_tramitacao": "1fdfc25d853890d6",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A tensão é a força com que a energia chega à tomada; quedas ou excessos podem afetar aparelhos. As distribuidoras são empresas com concessão ou permissão para levar energia às casas e empresas.",
+  "na_pratica": [
+   "A tensão passa a ser adequada entre 95% e 105% da tensão de referência; precária entre 90% e 95% ou entre 105% e 106%; intolerável abaixo de 90% ou acima de 106%.",
+   "Distribuidoras não podem passar mais de 3,0% do mês com tensão precária e nenhum tempo com tensão intolerável.",
+   "Consumidores afetados no mês, e os ligados no mesmo ponto, recebem compensação; cada repetição no mesmo ano aumenta o valor em pelo menos 20%.",
+   "A regulação pode fixar faixas mais rígidas que as da lei, em favor dos consumidores."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, as regras atuais não impedem quedas de tensão, sobretudo no fim das linhas, ligadas a redes feitas para cortar custos. O autor afirma que estreitar as faixas e zerar a tolerância à faixa hoje chamada de crítica, que seria de 0,5%, obriga a compensar o consumidor sempre que ela ocorrer. Ele diz que a queda de tensão danifica aparelhos, eleva a conta de luz e pode causar incêndios.",
+  "depende_de": "Entra em vigor 180 dias após a publicação; o cálculo dos indicadores e da compensação depende de regulação.",
+  "gerado_em": "2026-12-22T16:01:56Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

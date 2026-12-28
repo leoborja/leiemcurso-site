@@ -1,0 +1,50 @@
+{
+ "id": 2652023,
+ "titulo": "Proíbe cobrar ICMS sobre energia solar e de outras fontes injetada na rede e depois compensada",
+ "tldr": [
+  "A energia gerada pelo consumidor, enviada à rede e depois abatida na conta de luz deixa de pagar ICMS em todo o país, sem depender de lei de cada estado. A energia fornecida pela distribuidora continua tributada.",
+  "Consumidores que geram a própria energia, como com painéis solares, e os estados e o Distrito Federal, que cobram o ICMS.",
+  "Apresentado em 10/11/2026, aguarda despacho do presidente da Câmara para ser enviado às comissões."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T01:46:17Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2652023",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3192452",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei Complementar nº 87, de 1996",
+  "Lei nº 14.300, de 2022",
+  "Lei nº 5.172, de 1966"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "72c3c4bc3725076c",
+ "hash_tramitacao": "6cbb9742536993bd",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O ICMS é um imposto cobrado pelos estados e pelo Distrito Federal, inclusive sobre energia elétrica. Na micro e minigeração distribuída, o consumidor produz energia, manda o excedente para a rede e recebe créditos para abater o consumo depois.",
+  "na_pratica": [
+   "Os estados ficam proibidos de cobrar ICMS sobre a energia injetada na rede e compensada no consumo do gerador ou de unidades que ele indicar.",
+   "A regra vale sem acordo entre estados no Confaz, o conselho de secretários de Fazenda, e mesmo que a lei estadual diga o contrário.",
+   "A regra só vale para fatos após a publicação, não valida cobranças passadas, e a devolução segue as regras de restituição."
+  ],
+  "hoje": "Hoje, a lei geral do ICMS lista operações sem imposto, como transmissão e distribuição de energia, mas não inclui a energia injetada e compensada na geração distribuída.",
+  "segundo_o_autor": "Segundo a justificação, a cobrança de ICMS sobre energia injetada e compensada gera decisões judiciais divergentes entre estados, como uma sentença no Maranhão em 29 de outubro de 2026. O autor afirma que essa energia não é vendida e que fixar isso em lei nacional encerra a dependência de convênio e de cada estado. Ele diz que a regra segue útil porque o ICMS será cobrado até 2032.",
+  "depende_de": "Entra em vigor na publicação e vale para fatos posteriores, sem depender de convênio entre os estados.",
+  "gerado_em": "2026-12-15T01:46:17Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

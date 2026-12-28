@@ -1,0 +1,51 @@
+{
+ "id": 2442503,
+ "titulo": "Muda as regras sobre uso de repasses entre bancos como base para emitir títulos do agronegócio",
+ "tldr": [
+  "A lei já permite usar repasses entre instituições para crédito rural como base de LCA. O texto reescreve essa regra, reescreve a condição para cooperativas e faz os benefícios tributários da LCA dependerem do orçamento.",
+  "Bancos, bancos cooperativos, confederações e centrais de cooperativas de crédito que emitem Letras de Crédito do Agronegócio.",
+  "Veio do Senado em 20/06/2024. Em 19/11/2024 a Comissão de Finanças e Tributação comunicou que o projeto está prejudicado e o enviou à assessoria jurídica da Secretaria-Geral da Mesa."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "justificacao_senado",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T02:56:02Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2442503",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2440658",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 11.076, de 2004",
+  "Lei nº 4.829, de 1965"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "1af0ddbc4d2fc8c9",
+ "hash_tramitacao": "f309be199bc081f9",
+ "tentativa": 4,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Letra de Crédito do Agronegócio (LCA) é um título que bancos vendem a investidores para captar dinheiro, ligado a empréstimos ao setor rural. O repasse interfinanceiro é quando um banco empresta a outro que repassa o dinheiro ao produtor.",
+  "na_pratica": [
+   "A regra que permite usar repasse para crédito rural como base de LCA passa a ficar junto à definição dos títulos do agronegócio, com mesmo vencimento nos contratos e um repasse por empréstimo.",
+   "O empréstimo rural final deve ficar em garantia ou ter cláusula de sub-rogação para o banco que repassou o dinheiro.",
+   "Bancos cooperativos, confederações e centrais de cooperativas de crédito só podem usar repasses feitos a cooperativas do próprio sistema.",
+   "Os benefícios tributários ligados à emissão de LCA passam a depender de previsão no orçamento."
+  ],
+  "hoje": "Hoje a lei já permite usar repasse a outra instituição para crédito rural como base de LCA, com mesmo vencimento nos dois contratos, ligado às regras de direcionamento ao crédito rural.",
+  "segundo_o_autor": "Segundo a justificação, o dinheiro de programas federais não basta para o crédito rural e o BNDES perdeu recursos ao devolver empréstimos ao Tesouro. O autor afirma que muitos empréstimos rurais apoiados pelo BNDES não podem servir de base para LCA, e o texto libera esse uso. Ele cita devoluções à União \"da ordem de aproximadamente R$ 660 bilhões de reais\" e diz que a regra imita a que já vale para cooperativas.",
+  "depende_de": "Entra em vigor na publicação; os benefícios tributários das LCAs dependem de previsão no orçamento, e o Conselho Monetário Nacional pode definir regras para os repasses.",
+  "gerado_em": "2026-12-23T02:56:02Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

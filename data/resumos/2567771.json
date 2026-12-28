@@ -1,0 +1,49 @@
+{
+ "id": 2567771,
+ "titulo": "Cria programa de transporte gratuito entre cidades e estados para pessoas com câncer em tratamento",
+ "tldr": [
+  "Pacientes com câncer atendidos pelo SUS e um acompanhante poderão viajar de graça para tratamento; empresas de transporte que aderirem abatem o valor de dívidas de tributos federais.",
+  "Pacientes com câncer atendidos pelo SUS, seus acompanhantes, empresas de transporte aéreo, rodoviário e aquaviário e o Ministério da Saúde.",
+  "Aguarda parecer na Comissão de Viação e Transportes da Câmara. O prazo de emendas terminou em 26/05/2026 sem emendas."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T07:32:10Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2567771",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3014241",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 14.238, de 2021"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "5d0e60c6ad7fbfdb",
+ "hash_tramitacao": "41a8e645aafb8321",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Estatuto da Pessoa com Câncer é a lei federal que reúne direitos de quem tem a doença. O SUS já tem o Tratamento Fora de Domicílio, que, segundo o texto, segue normas próprias e não se confunde com o novo programa.",
+  "na_pratica": [
+   "Pacientes com câncer atendidos pelo SUS ganham transporte gratuito entre cidades ou estados, com um acompanhante quando necessário, só para tratamento.",
+   "Empresas de transporte que aderirem podem usar o valor das viagens para quitar dívidas próprias de tributos federais.",
+   "O número de assentos é definido pela demanda de cada região.",
+   "O Ministério da Saúde deve avaliar o programa por taxa de abandono do tratamento, tempo de viagem e satisfação."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, os centros de tratamento de câncer ficam muitas vezes fora da cidade ou do estado do paciente, e o custo da viagem dificulta o tratamento. O autor afirma que a troca das viagens por abatimento de dívidas tributárias reduz o impacto direto no orçamento. Ele diz que o projeto se inspira no programa Agora Tem Especialistas.",
+  "depende_de": "O Poder Executivo deve regulamentar em 90 dias a adesão das empresas e o controle; o custo é coberto por abatimento de dívidas tributárias federais.",
+  "gerado_em": "2026-12-22T07:32:10Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

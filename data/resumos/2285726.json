@@ -1,0 +1,48 @@
+{
+ "id": 2285726,
+ "titulo": "Cria imposto de renda extra para grandes empresas que lucraram mais na pandemia",
+ "tldr": [
+  "Até 31/12/2026, empresas pagariam 10% a mais de imposto sobre o lucro que passar de R$ 2.000.000,00 por mês, limitado ao quanto o lucro da operação cresceu em relação a 2019.",
+  "Empresas de grande porte que tiveram lucro operacional maior que o de 2019.",
+  "A Comissão de Desenvolvimento Econômico aprovou em 08/04/2026 parecer pela rejeição. Desde 13/04/2026 está na Comissão de Finanças e Tributação, aguardando relator."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T01:06:13Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2285726",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2022830",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.249, de 1995"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "80f649ca4e0a0e70",
+ "hash_tramitacao": "2a1cd76b85f4f45b",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O imposto de renda das empresas tem alíquota de 15% e um adicional de 10% sobre o lucro acima de um limite. O projeto cria um segundo adicional, temporário, para empresas com lucros maiores.",
+  "na_pratica": [
+   "Empresas com lucro acima de R$ 2.000.000,00 por mês do período de cálculo pagam um adicional de 10% sobre essa parte, além do adicional que já existe.",
+   "O valor sujeito ao novo adicional é limitado, em cada ano, ao aumento do lucro operacional em relação ao de 2019.",
+   "A cobrança vale até 31 de dezembro de 2026."
+  ],
+  "hoje": "Hoje o adicional de 10% incide só sobre a parte do lucro que passa de R$ 20.000,00 por mês do período de cálculo.",
+  "segundo_o_autor": "Segundo a justificação, a crise da pandemia atingiu a maioria da população enquanto alguns setores aumentaram seus lucros. A proposta cobra mais apenas de grandes empresas que lucraram mais que em 2019. O autor cita relatório do FMI que sugere tributar de forma temporária lucros excessivos para compensar gastos com a pandemia.",
+  "depende_de": "Entra em vigor na data de publicação e vale até 31/12/2026.",
+  "gerado_em": "2026-12-23T01:06:13Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

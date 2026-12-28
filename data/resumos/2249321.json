@@ -1,0 +1,44 @@
+{
+ "id": 2249321,
+ "titulo": "Fixa o câmbio de 31/12/2019 para calcular tributos federais sobre importações",
+ "tldr": [
+  "Valores em moeda estrangeira passam a ser convertidos em reais pela taxa de câmbio de 31 de dezembro de 2019 no cálculo dos tributos de importação, enquanto o câmbio estiver acima dela, por até 12 meses.",
+  "Empresas e pessoas que importam produtos e a Receita Federal.",
+  "Aguarda parecer na Comissão de Finanças e Tributação da Câmara. O prazo para emendas terminou em 14/03/2024, sem emendas."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:29:32Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2249321",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1883012",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "ebb51b1eac094818",
+ "hash_tramitacao": "a5d54163dd83f764",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Os impostos sobre produtos importados são calculados sobre o valor da mercadoria convertido de moeda estrangeira para reais. Por isso, quando o dólar sobe, o imposto em reais também sobe.",
+  "na_pratica": [
+   "Importadores passam a pagar Imposto de Importação, IPI, PIS/Pasep e Cofins na importação com base no câmbio de 31 de dezembro de 2019.",
+   "A regra vale para tributos com prazo de pagamento a partir da publicação da lei, só enquanto o câmbio estiver acima do de 31/12/2019.",
+   "O benefício dura no máximo 12 meses."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a pandemia de Covid-19 reduziu a atividade econômica e exige medidas tributárias de emergência. O autor afirma que o Estado não deve arrecadar mais com importadores por causa de uma alta extraordinária do câmbio. A proposta veio de entidades de auditores fiscais, e ele cita uma renúncia estimada de R$ 12 bilhões, que as empresas poderiam usar para pagar salários.",
+  "depende_de": "Entra em vigor na data de publicação; o texto não indica como compensar a perda de arrecadação.",
+  "gerado_em": "2026-12-22T15:29:32Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

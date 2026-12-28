@@ -1,0 +1,49 @@
+{
+ "id": 2238471,
+ "titulo": "Torna automática a concessão de benefício do INSS quando a análise passa de 45 dias",
+ "tldr": [
+  "Se o INSS não analisar o pedido de benefício em 45 dias, ele é concedido automaticamente. O órgão ainda pode revisar o caso depois e cobrar a devolução do que foi pago sem direito.",
+  "Segurados e dependentes que pedem benefícios ao INSS e o próprio INSS.",
+  "Está na Comissão de Constituição e Justiça e de Cidadania, que recebeu parecer com texto alternativo em 22/04/2025. O relator deixou a comissão em 07/04/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T01:04:11Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2238471",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1881013",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.213, de 1991"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "574fc80965c80e4b",
+ "hash_tramitacao": "555cdbaa23594410",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O INSS analisa e paga os benefícios da Previdência Social, como aposentadorias, auxílio-doença, salário-maternidade e pensão por morte, mantidos por contribuições dos trabalhadores.",
+  "na_pratica": [
+   "Os pedidos de benefícios previdenciários passam a ser aprovados automaticamente 45 dias após a data do pedido.",
+   "O INSS deve fazer o primeiro pagamento em até 45 dias após o segurado entregar os documentos.",
+   "Quem receber sem ter direito deve devolver os valores, se a revisão posterior do INSS encontrar irregularidade.",
+   "A regra vale também para pedidos que já estavam em análise."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o INSS não cumpre o prazo de 45 dias para começar a pagar e alega que ainda não examinou os documentos. O autor cita uma fila de \"mais de um milhão e meio de pessoas\". Ele propõe a concessão automática após o prazo e afirma que não haverá prejuízo aos cofres públicos, porque quem receber sem direito terá de devolver.",
+  "depende_de": "Entra em vigor na data da publicação e vale também para pedidos já em análise.",
+  "gerado_em": "2026-12-23T01:04:11Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

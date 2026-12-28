@@ -1,0 +1,47 @@
+{
+ "id": 1202300415,
+ "titulo": "Fixa os salários do governador, do vice-governador e dos secretários de Estado de Minas Gerais até 2025",
+ "tldr": [
+  "O salário mensal do governador passa a R$37.589,96 em abril de 2023 e chega a R$41.845,49 em fevereiro de 2025. Vice, secretários e secretários adjuntos também têm novos valores em três etapas.",
+  "Governador, vice-governador, secretários de Estado e secretários adjuntos de Minas Gerais.",
+  "Virou a Lei 24.314, sancionada pelo Governador em 02/05/2023. Foi aprovada no Plenário em 2º turno em 19/04/2023, na forma de um texto substitutivo."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T01:20:56Z",
+ "revisado": false,
+ "url_fonte": "https://www.almg.gov.br/projetos-de-lei/PL/415/2023",
+ "url_inteiro_teor": "https://www.almg.gov.br/atividade-parlamentar/projetos-de-lei/texto/?tipo=PL&num=415&ano=2023",
+ "inteiro_teor": "completo",
+ "texto_final": "https://www.almg.gov.br/legislacao-mineira/texto/LEI/24314/2023/",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "3db3da43c4816149",
+ "hash_tramitacao": "6a90e7eccea94d81",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O subsídio é o salário mensal dos agentes políticos do governo estadual. Ele é pago pelo Estado e só pode ser fixado ou mudado por lei específica aprovada pela Assembleia.",
+  "na_pratica": [
+   "O vice-governador passa a receber R$33.830,96 a partir de 1º de abril de 2023 e R$37.660,94 a partir de 1º de fevereiro de 2025.",
+   "Os secretários de Estado passam a receber R$31.238,19 a partir de 1º de abril de 2023 e R$34.774,64 a partir de 1º de fevereiro de 2025.",
+   "Os secretários adjuntos passam a receber R$28.114,37 a partir de 1º de abril de 2023 e R$31.297,18 a partir de 1º de fevereiro de 2025.",
+   "Todos esses cargos têm direito a gratificação de Natal proporcional e podem ser pagos por participar de apenas um conselho de órgão ou empresa estadual."
+  ],
+  "hoje": "Antes, os salários desses cargos eram definidos pela Lei 16.658, de 2007, que esta lei revoga.",
+  "segundo_o_autor": "Segundo a justificação, o projeto atende a um pedido do Governador e recompõe as perdas da inflação, já que os valores pagos estavam em vigor desde janeiro de 2007. O autor diz que usou como referência o salário de desembargador do Tribunal de Justiça para o governador e o de deputado estadual para os secretários. O vice e o secretário adjunto ficaram com 90% dos valores do governador e do secretário, respectivamente.",
+  "depende_de": "A lei entra em vigor na data de publicação, com valores que mudam em 1º de abril de 2023, 1º de fevereiro de 2024 e 1º de fevereiro de 2025.",
+  "gerado_em": "2026-12-15T01:20:56Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

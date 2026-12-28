@@ -1,0 +1,49 @@
+{
+ "id": 2647779,
+ "titulo": "Cria revisão periódica e corte gradual de subsídios na conta de luz que não sejam sociais",
+ "tldr": [
+  "Os descontos pagos pela CDE, fundo embutido na tarifa de energia, que não beneficiam famílias pobres passam a ser avaliados a cada até quatro anos e podem ser reduzidos ou encerrados aos poucos. A Tarifa Social fica preservada.",
+  "Consumidores de energia elétrica, setores e empresas que recebem subsídios da CDE, o órgão federal da política energética e a Aneel.",
+  "Recebido pela Comissão de Minas e Energia da Câmara em 07/12/2026, aguardando ser juntado ao PL 3567/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-08T18:07:46Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2647779",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3184158",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 10.438, de 2002"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "24c2187dbfc16836",
+ "hash_tramitacao": "21f0ff535e161903",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Conta de Desenvolvimento Energético (CDE) é um fundo do setor elétrico pago pelos consumidores na tarifa de energia. Segundo o autor, ela custeia descontos para famílias de baixa renda, sistemas isolados e incentivos a setores e fontes de energia.",
+  "na_pratica": [
+   "Cada subsídio não social da CDE terá avaliação de custo, beneficiários e resultados, publicada na internet.",
+   "Se o custo for maior que os resultados, deve ser feito plano de redução gradual, sem transferir o custo para outra cobrança sem deixar isso explícito.",
+   "Novos subsídios ou prorrogações exigem estudo de impacto na tarifa, e a falta de avaliação impede prorrogação automática.",
+   "O órgão federal da política energética, com a Aneel, deve publicar todo ano relatório com quanto a CDE gasta em cada subsídio."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, consumidores podem estar pagando na conta de luz por políticas cujos resultados não foram demonstrados. O autor afirma que a avaliação periódica separa benefícios sociais de incentivos a setores econômicos. Ele cita que a Aneel estimou em 9,4% a alta média das tarifas em 2026, ressalvando que isso não se deve só à CDE.",
+  "depende_de": "Entra em vigor noventa dias após publicada; a primeira avaliação deve sair em até vinte e quatro meses e os planos de corte em até cento e oitenta dias depois.",
+  "gerado_em": "2026-12-08T18:07:46Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "id": 2537311,
+ "titulo": "Aumenta o limite de faturamento do MEI para R$ 144 mil e limita a responsabilidade por dívidas",
+ "tldr": [
+  "O teto anual de faturamento do MEI sobe para R$ 144.000,00, corrigido pela inflação. O MEI passa a responder por dívidas do negócio até o capital integralizado, salvo dolo, fraude, simulação ou confusão patrimonial.",
+  "Microempreendedores individuais (MEI) e quem faz negócios com eles, como bancos e fornecedores.",
+  "Aguarda despacho do presidente da Câmara para ser enviado às comissões. Último andamento em 16/07/2025, data da apresentação."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T02:23:16Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2537311",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2958678",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 10.406, de 2002",
+  "Lei Complementar nº 123, de 2006"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "44e8352dc6ea457a",
+ "hash_tramitacao": "e641b694d7fd9dff",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O MEI (microempreendedor individual) é um registro simplificado para pequenos negócios, que pode pagar os impostos do Simples Nacional em valor fixo mensal.",
+  "na_pratica": [
+   "O MEI pode faturar até R$ 144.000,00 por ano, valor corrigido todo ano pelo IPCA, índice de inflação do IBGE.",
+   "Quem passar do teto em até 20% vira microempresa no ano seguinte; acima de 20%, vira já no mesmo ano, com efeito desde janeiro.",
+   "O MEI responde por dívidas só até o capital integralizado, que deve ser formado em até 180 dias após o CNPJ, inclusive com bens.",
+   "A proteção dos bens pessoais não vale em casos de dolo, fraude, simulação ou mistura entre bens pessoais e do negócio."
+  ],
+  "hoje": "Hoje o limite de faturamento do MEI é de R$ 81.000,00 por ano.",
+  "segundo_o_autor": "Segundo a justificação, o teto atual está defasado e leva pequenos negócios a sair do regime ou esconder receita. O autor afirma que o novo limite, corrigido pela inflação, e a proteção do patrimônio pessoal estimulam a formalização. Ele cita que o Amazonas tem a terceira maior taxa de informalidade do país, com média de 58% da força de trabalho entre 2020 e 2022.",
+  "depende_de": "Entra em vigor na publicação; o valor mínimo do capital do MEI depende de regulamentação.",
+  "gerado_em": "2026-12-15T02:23:16Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

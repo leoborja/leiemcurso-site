@@ -1,0 +1,49 @@
+{
+ "id": 2481694,
+ "titulo": "Aumenta de 5.000 kW para 10.000 kW o limite de usinas que podem funcionar sem autorização",
+ "tldr": [
+  "Hidrelétricas e termelétricas de até 10.000 kW passam a precisar só comunicar o poder concedente, sem concessão ou autorização. A autorização passa a valer para usinas acima desse tamanho.",
+  "Empresas e pessoas que geram energia para uso próprio ou venda em pequenas hidrelétricas e termelétricas, e a Aneel.",
+  "Aguarda parecer na Comissão de Minas e Energia da Câmara, onde o prazo de emendas terminou em 28/10/2025 sem emendas. Há pedido de urgência apresentado em 11/03/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T14:38:57Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2481694",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2846259",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.074, de 1995"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "baad7b2cfd9ec69e",
+ "hash_tramitacao": "f490d9c0e1b59c10",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Para gerar energia, usinas precisam de concessão, permissão ou autorização da União, conforme o porte. A Aneel, agência reguladora do setor elétrico, aprova os estudos dos rios para hidrelétricas.",
+  "na_pratica": [
+   "Usinas hidrelétricas e termelétricas de até 10.000 kW ficam dispensadas de autorização e só precisam comunicar o poder concedente.",
+   "Hidrelétricas desse porte não podem ser feitas em trechos de rio reservados a outro interessado ou com usina já autorizada, e devem respeitar a divisão de quedas do rio.",
+   "Por 8 anos, projetos de 5.000 a 10.000 kW em estudos de rio aprovados ou aprovados no período mantêm direitos se tiverem registro e buscarem licença ambiental e reserva de água.",
+   "Usinas entre 5.000 kW e 10.000 kW já autorizadas ou autorizadas na transição podem pedir a renovação da autorização."
+  ],
+  "hoje": "Só usinas de até 5.000 kW dispensam concessão ou autorização; acima disso, até 50.000 kW no caso das hidrelétricas, é preciso autorização.",
+  "segundo_o_autor": "Segundo a justificação, as termelétricas são uma forma de garantir energia em períodos de seca, mas o setor tem poucos empreendimentos no país. O autor afirma que dobrar o limite estimula novos negócios e simplifica procedimentos. Ele espera menor risco de apagão, mais energia a custo menor e geração de emprego e renda.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T14:38:57Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

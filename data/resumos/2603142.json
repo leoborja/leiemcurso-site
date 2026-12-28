@@ -1,0 +1,50 @@
+{
+ "id": 2603142,
+ "titulo": "Permite que delegado recorra quando juiz nega seus pedidos no inquérito e questione a imparcialidade do juiz",
+ "tldr": [
+  "O delegado passa a poder recorrer em 5 dias contra a decisão que negar pedidos feitos no inquérito, como buscas ou quebras de sigilo, e a pedir o afastamento do juiz por impedimento ou suspeição.",
+  "Delegados de polícia, juízes que supervisionam investigações, Ministério Público e investigados em inquérito policial.",
+  "Aprovado com emenda na Comissão de Segurança Pública em 19/05/2026. Aguarda parecer na Comissão de Constituição e Justiça; prazo de emendas terminou em 16/06/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T07:02:46Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2603142",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3084320",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Decreto-Lei nº 3.689, de 1941",
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "4eb627e5f27fad25",
+ "hash_tramitacao": "2e3b1b7b036c43ff",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O inquérito policial é a investigação conduzida pelo delegado antes do processo criminal. Durante ele, o delegado pede ao juiz medidas como prisões, buscas e quebras de sigilo; quem acusa no processo é o Ministério Público.",
+  "na_pratica": [
+   "Delegados podem recorrer em 5 dias quando o juiz negar, no todo ou em parte, um pedido feito por eles na investigação.",
+   "O recurso só vale até a denúncia ou o arquivamento e não pode tratar do mérito da ação, do arquivamento pedido pelo Ministério Público nem da aceitação da denúncia.",
+   "O Ministério Público deve ser ouvido antes do julgamento do recurso, e o delegado não vira parte no processo.",
+   "Delegados podem alegar impedimento ou suspeição do juiz que supervisiona a investigação, só nos casos já previstos no Código e sobre atos da investigação."
+  ],
+  "hoje": "O Código de Processo Penal só diz que a alegação de suspeição do juiz vem antes de qualquer outra; a Constituição dá ao Ministério Público a exclusividade de propor a ação penal pública.",
+  "segundo_o_autor": "Segundo a justificação, não há regra expressa sobre recurso do delegado quando o juiz nega seus pedidos, o que gera interpretações divergentes. O autor afirma que o texto supre essa lacuna sem tirar do Ministério Público o papel de acusar. Segundo ele, a escuta obrigatória do Ministério Público e o limite à fase de investigação preservam o equilíbrio entre as instituições.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T07:02:46Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

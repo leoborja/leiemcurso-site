@@ -1,0 +1,50 @@
+{
+ "id": 2197820,
+ "titulo": "Exclui do PIS e da Cofins as trocas de produtos feitas em outra loja da mesma rede de franquias",
+ "tldr": [
+  "Quando o cliente troca um produto em uma franquia diferente daquela onde comprou, a operação deixa de ser tributada de novo pelo PIS e pela Cofins, nas regras definidas pela Receita Federal.",
+  "Empresas franqueadas e redes de franquia, e consumidores que trocam produtos nessas lojas.",
+  "Aprovado na Comissão de Desenvolvimento Econômico em 11/12/2024; aguarda escolha de relator na Comissão de Finanças e Tributação da Câmara desde 16/12/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T01:27:57Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2197820",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1731666",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.718",
+  "Lei nº 10.637, de 2002",
+  "Lei nº 10.833"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "a3f5283aa8bcd5e2",
+ "hash_tramitacao": "ae74b4dd6f97c824",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "PIS e Cofins são contribuições federais cobradas sobre a receita das empresas. Em um sistema, a empresa paga sobre o faturamento; em outro, pode abater créditos de compras e devoluções.",
+  "na_pratica": [
+   "Franqueadas que pagam sobre o faturamento podem retirar da conta do imposto o valor das trocas de produtos comprados em outra loja da rede.",
+   "Franqueadas no sistema de créditos podem descontar créditos de PIS e Cofins pelos produtos recebidos nessas trocas.",
+   "A Receita Federal define os requisitos para usar o benefício."
+  ],
+  "hoje": "A lei já exclui da base do PIS e da Cofins as vendas canceladas e dá crédito por produtos devolvidos, mas não trata de trocas feitas em outra empresa da mesma rede franqueada.",
+  "segundo_o_autor": "Segundo a justificação, muitas franquias deixam o cliente trocar produtos em qualquer loja da rede, mas a troca feita em outra empresa é tributada como nova venda, gerando cobrança em dobro. O texto equipara essas trocas às devoluções e cancelamentos. O autor afirma que deixar os requisitos para a Receita Federal evita que o benefício seja usado de forma indevida para reduzir impostos.",
+  "depende_de": "Entra em vigor na publicação, mas depende de requisitos a serem definidos pela Receita Federal.",
+  "gerado_em": "2026-12-23T01:27:57Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

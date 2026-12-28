@@ -1,0 +1,49 @@
+{
+ "id": 2588972,
+ "titulo": "Obriga unidades do SUS a divulgar em aplicativo, em tempo real, as filas de consultas, exames e cirurgias",
+ "tldr": [
+  "Postos de saúde, UPAs, Santas Casas e hospitais filantrópicos ligados ao SUS passam a mostrar em aplicativo a situação das filas, sem identificar os pacientes.",
+  "Pacientes do SUS, unidades básicas, UPAs, Santas Casas, hospitais filantrópicos conveniados e gestores federal, estaduais e municipais do SUS.",
+  "Tramita junto com o PL 2759/2025 na Comissão de Saúde da Câmara, onde foi recebido em 03/02/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T14:22:03Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2588972",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3053754",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.080"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "ef25e80cf611508f",
+ "hash_tramitacao": "9624d2f093c9340d",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O SUS é o sistema público de saúde, gerido em conjunto pela União, pelos estados, pelo Distrito Federal e pelos municípios. A Lei Orgânica da Saúde define como ele se organiza e funciona.",
+  "na_pratica": [
+   "Unidades ligadas ao SUS passam a ter de publicar em aplicativo, com atualização em tempo real, as filas de consultas, exames e cirurgias.",
+   "Os dados devem aparecer reunidos e anônimos, sem identificar nenhum paciente, conforme a Lei Geral de Proteção de Dados.",
+   "Prestadores contratados que recebem dinheiro público devem enviar os dados aos gestores do SUS de forma contínua.",
+   "O prestador que não enviar os dados, ou enviar dados incompletos, fica sujeito às punições previstas no seu contrato ou convênio."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a demora para conseguir consulta, exame ou cirurgia é a principal queixa dos usuários do SUS. O autor afirma que divulgar as filas dá transparência e permite fiscalização pela sociedade. Ele diz que alguns estados já fazem isso e quer incluir também as consultas comuns, para o paciente escolher a unidade com menos espera antes de sair de casa.",
+  "depende_de": "Entra em vigor na publicação; os gestores do SUS devem definir em regulamento o formato, a frequência de atualização e os padrões tecnológicos.",
+  "gerado_em": "2026-12-22T14:22:03Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

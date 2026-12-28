@@ -1,0 +1,47 @@
+{
+ "id": 2236291,
+ "titulo": "Cria programa de incentivo a semicondutores e muda regras de apoio à indústria de tecnologia",
+ "tldr": [
+  "A lei cria o Brasil Semicon, permite ao BNDES e à Finep financiar empresas de chips com IOF zero, amplia benefício na Zona Franca para tecnologia nacional e fixa os incentivos do setor até 31/12/2029.",
+  "Empresas de tecnologia da informação e de semicondutores, BNDES, Finep e Ministério da Ciência, Tecnologia e Inovação.",
+  "Virou a Lei 14.968, sancionada com vetos parciais em 11/09/2024 e publicada em 12/09/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T00:04:03Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2236291",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1853697",
+ "inteiro_teor": "cortado",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/L14968.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "987bff4c9882d54d",
+ "hash_tramitacao": "c9bfc938b81a2669",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Semicondutores são os chips usados em eletrônicos. Empresas do setor de informática e de chips recebem benefícios fiscais em troca de investir em pesquisa, e o Padis é o programa federal de apoio à indústria de semicondutores, com habilitação dada pelo Ministério da Ciência, Tecnologia e Inovação.",
+  "na_pratica": [
+   "BNDES e Finep podem dar empréstimos, garantias e investimentos a empresas habilitadas no Padis, com alíquota zero de IOF nos financiamentos.",
+   "Produtos de tecnologia da informação e comunicação com tecnologia nacional, em projetos da Zona Franca de Manaus aprovados no prazo legal, ganham 10 pontos percentuais a mais na redução de imposto.",
+   "Os incentivos das leis de informática e de semicondutores valem até 31 de dezembro de 2029, e a política passa por avaliação a cada cinco anos a partir de 2029.",
+   "Empresas beneficiadas devem enviar demonstrativos até 31 de julho e relatórios até 30 de setembro de cada ano ao ministério."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a lei de 2019 sobre incentivos à informática deixou de fora um crédito maior para computadores portáteis e unidades de processamento de até R$ 11.000,00, além de peças destinadas a esses equipamentos. O fim, em 2015, de um benefício de 2005 para computadores no varejo teria prejudicado a inclusão digital e a indústria nacional. O autor propunha ampliar esse crédito, mesmo sem tecnologia nacional. O projeto original tratava só desse crédito, e a lei publicada saiu bem mais ampla.",
+  "depende_de": "Entra em vigor em 1º de janeiro de 2025; as diretrizes do Brasil Semicon e o conselho gestor dependem de regulamento a ser editado em até 6 meses.",
+  "gerado_em": "2026-12-15T00:04:03Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

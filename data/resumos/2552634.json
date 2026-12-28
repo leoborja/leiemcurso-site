@@ -1,0 +1,48 @@
+{
+ "id": 2552634,
+ "titulo": "Zera impostos de estatais na construção e venda de moradias para famílias de baixa renda",
+ "tldr": [
+  "Estatais com ao menos 90% de capital público deixam de pagar PIS/Cofins, IBS e CBS na venda de imóveis a famílias do CadÚnico, e IRPJ, CSLL e PIS/Cofins sobre verbas do governo sócio.",
+  "Empresas públicas, sociedades de economia mista e subsidiárias com ao menos 90% de capital público, e famílias do CadÚnico.",
+  "Aprovado na Comissão de Desenvolvimento Urbano em 17/12/2025. Aguarda relator na CFT; o parecer da CDU foi publicado em 03/02/2026. Depois vai ao Plenário."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T14:21:30Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2552634",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2985446",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei Complementar nº 214, de 2025"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "7055cf860c6f586d",
+ "hash_tramitacao": "2a6b35e7b7ad0315",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "IBS e CBS são os novos tributos sobre consumo criados pela reforma tributária. Sociedades de economia mista são empresas com sócios privados, mas controladas pelo governo.",
+  "na_pratica": [
+   "Estatais com ao menos 90% de capital público não pagam IBS e CBS na construção e venda de imóveis a famílias do CadÚnico.",
+   "Essas estatais não pagam PIS/Cofins sobre o que recebem com esses imóveis.",
+   "Dinheiro repassado pelo governo sócio a essas estatais fica fora do cálculo de IRPJ, CSLL e PIS/Cofins, mas seu uso não gera desconto em imposto."
+  ],
+  "hoje": "Operações com imóveis pagam IBS e CBS com redução de 50% nas alíquotas; aluguel e arrendamento têm redução de 70%.",
+  "segundo_o_autor": "Segundo a justificação, falta moradia sobretudo para famílias de baixa renda. O autor cita dado da Fundação João Pinheiro de déficit de 6 (seis) milhões de domicílios em 2022. Segundo ele, tirar impostos das estatais de habitação ajuda a reduzir esse déficit, e a Constituição permite que lei complementar mude alíquotas de IBS e CBS sobre imóveis.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T14:21:30Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

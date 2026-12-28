@@ -1,0 +1,50 @@
+{
+ "id": 2630784,
+ "titulo": "Cria regras de proteção ao usuário, transparência e controle de reajustes e reembolsos nos planos de saúde",
+ "tldr": [
+  "Planos de saúde passam a ter de divulgar dados de atendimento, finanças e cálculo de preços. Reajustes sem base técnica passam a ser presumidos abusivos, e o reembolso tem valor mínimo.",
+  "Usuários de planos de saúde, operadoras de planos e a Agência Nacional de Saúde Suplementar (ANS).",
+  "O relator na Comissão de Defesa do Consumidor deu parecer pela aprovação, com emendas, em 02/12/2026. O texto está pronto para votação na comissão."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:30:09Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2630784",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3143696",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 8.078, de 1990",
+  "Lei nº 9.656, de 1998"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "57e27de3379d4fdc",
+ "hash_tramitacao": "6beca9c53367c66c",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Saúde suplementar é o setor dos planos de saúde privados, pagos pelos usuários ou por empresas. A ANS, agência federal, regula e fiscaliza as operadoras.",
+  "na_pratica": [
+   "Em conflito entre a saúde do paciente e o equilíbrio financeiro da operadora, prevalece a saúde do paciente, e a dúvida se resolve a favor do usuário.",
+   "Operadoras que aplicarem reajuste sem base técnica ou acima do limite previsto no texto terão de provar que o aumento é regular.",
+   "Quando faltar médico ou serviço credenciado no prazo ou na região, o usuário tem direito a reembolso de pelo menos o valor que pagou.",
+   "A ANS deve criar indicadores para detectar reajustes abusivos e manter uma plataforma pública com dados do setor."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "",
+  "depende_de": "O texto diz que os direitos valem de imediato, sem esperar regulamentação, mas a ANS deve regulamentar vários pontos.",
+  "gerado_em": "2026-12-23T00:30:09Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

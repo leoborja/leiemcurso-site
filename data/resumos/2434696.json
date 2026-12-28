@@ -1,0 +1,49 @@
+{
+ "id": 2434696,
+ "titulo": "Transfere ao trabalhador o pagamento do próprio FGTS, Imposto de Renda e contribuição ao INSS",
+ "tldr": [
+  "O empregador deixa de descontar do salário o Imposto de Renda e a contribuição ao INSS, e o próprio trabalhador passa a pagá-los e a depositar 8% do salário no FGTS, por guia.",
+  "Trabalhadores com carteira assinada e empregadores.",
+  "Retirado pelo autor em 16/10/2024. Antes, tramitava junto com outro projeto e estava na Comissão de Finanças e Tributação."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T16:27:58Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2434696",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2425797",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 7.713, de 1988",
+  "Lei nº 8.212, de 1991"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "1a8e5eea4208bacc",
+ "hash_tramitacao": "319b1061d0ccd4c4",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O FGTS é uma poupança do trabalhador formada por depósitos mensais. Imposto de Renda e contribuição ao INSS são descontados do salário. Hoje a empresa faz esses recolhimentos.",
+  "na_pratica": [
+   "Trabalhadores passam a ter de depositar, até o dia 20 de cada mês, 8% da remuneração do mês anterior na sua conta do FGTS.",
+   "Empresas deixam de reter o Imposto de Renda no salário; o trabalhador paga o imposto por guia, e a retenção fica proibida.",
+   "Empresas deixam de descontar a contribuição do empregado ao INSS, que passa a recolhê-la por conta própria até o dia 15 do mês seguinte."
+  ],
+  "hoje": "A empresa desconta do salário o Imposto de Renda e a contribuição do empregado ao INSS e repassa os valores, recolhendo o INSS até o dia 20 do mês seguinte.",
+  "segundo_o_autor": "Segundo a justificação, o trabalhador tem pouco controle sobre FGTS, Imposto de Renda e INSS descontados da folha. Pagando ele mesmo, teria mais transparência e autonomia e perceberia quanto do salário vai para o Estado. O autor também afirma que a mudança reduz o trabalho das empresas e incentiva a contratação formal.",
+  "depende_de": "Entra em vigor 120 dias após a publicação; o Poder Público pode regulamentar as guias de pagamento.",
+  "gerado_em": "2026-12-22T16:27:58Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

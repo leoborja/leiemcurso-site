@@ -1,0 +1,44 @@
+{
+ "id": 2532120,
+ "titulo": "Aumenta o imposto mínimo de compras internacionais por remessa e fixa 60% fora de programa da Receita",
+ "tldr": [
+  "Compras do exterior por remessa passam a pagar o imposto previsto para o tipo de produto, com mínimo de 20% se a plataforma aderir a programa da Receita Federal e de 60% se não aderir.",
+  "Plataformas estrangeiras de comércio eletrônico, consumidores que compram do exterior e a Receita Federal.",
+  "Foi declarado prejudicado em 04/11/2026, o que encerra sua análise; aguarda despacho do presidente da Câmara."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:48:09Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2532120",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2949452",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "aaef6ae7d047e7b0",
+ "hash_tramitacao": "9de212544b34a1f6",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A tributação simplificada é um jeito mais fácil de cobrar Imposto de Importação sobre encomendas internacionais. A Receita Federal tem um programa de conformidade ao qual as plataformas de venda podem aderir.",
+  "na_pratica": [
+   "Compras de plataformas que aderiram ao programa da Receita pagam no mínimo 20%, ou a alíquota do tipo de produto, se for maior.",
+   "Compras de plataformas que não aderiram ao programa passam a pagar 60% de Imposto de Importação.",
+   "A alíquota da tributação simplificada não pode passar de 400%."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, plataformas estrangeiras de comércio eletrônico pagam menos impostos que a indústria e o varejo nacionais. O autor afirma que usar a alíquota do tipo de produto, com mínimo de 20% ou 60%, cria igualdade tributária. Ele cita que essas plataformas pagam 45% de carga tributária contra a média de 90% das empresas brasileiras.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-22T04:48:09Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

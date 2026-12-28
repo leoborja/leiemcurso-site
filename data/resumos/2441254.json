@@ -1,0 +1,50 @@
+{
+ "id": 2441254,
+ "titulo": "Cria programa que permite deduzir do Imposto de Renda doações de alimentos a entidades sociais",
+ "tldr": [
+  "Pessoas e empresas do lucro real poderiam abater do Imposto de Renda até 4% do imposto devido com doações de alimentos a entidades contra a fome. O doador só responderia por danos se agir de má-fé.",
+  "Pessoas físicas, empresas tributadas pelo lucro real, supermercados, atacadistas, centrais de abastecimento e entidades sem fins lucrativos de combate à fome.",
+  "Tramita junto com o PL 2289/2024 na Comissão de Saúde da Câmara; o último andamento foi a publicação, em 15/08/2025. Outros dois projetos foram anexados a ele."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T14:49:15Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2441254",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2438453",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 10.406, de 2002",
+  "Lei nº 9.250, de 1995"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "357b04f845fd8f11",
+ "hash_tramitacao": "fb174cadd168c246",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Profome seria um programa federal ligado ao Ministério do Desenvolvimento e Assistência Social. As doações iriam a entidades sem fins lucrativos cadastradas no ministério, que recebem, guardam e distribuem os alimentos.",
+  "na_pratica": [
+   "Pessoas físicas e empresas do lucro real podem deduzir do Imposto de Renda as doações de alimentos, limitadas a 4% do imposto devido.",
+   "O doador responde por danos causados pelo alimento doado só se agir com intenção; a doação não conta como relação de consumo.",
+   "Alimentos não perecíveis precisam ter ao menos 30 dias até o vencimento; a entidade deve dar recibo ao doador.",
+   "Quem descumprir a lei paga o imposto devido com penalidades; em caso de dolo, fraude ou simulação, a multa é de 10 vezes a vantagem obtida."
+  ],
+  "hoje": "Na declaração anual, pessoas físicas já podem deduzir do imposto doações a fundos da criança e do idoso, a projetos culturais e audiovisuais e a programas de saúde, mas não doações de alimentos.",
+  "segundo_o_autor": "Segundo a justificação, o programa incentiva a doação e reduz o desperdício de alimentos em centrais de abastecimento, supermercados e atacadistas. O autor cita a meta da Agenda 2030 de cortar pela metade o desperdício global. Ele afirma ainda que alimentos jogados em aterros produzem metano, gás de efeito estufa.",
+  "depende_de": "O Poder Executivo deve definir por ato como habilitar projetos, receber doações e prestar contas; a dedução vale até o fim do quinto ano após a publicação.",
+  "gerado_em": "2026-12-22T14:49:15Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

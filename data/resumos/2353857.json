@@ -1,0 +1,44 @@
+{
+ "id": 2353857,
+ "titulo": "Obriga aplicativos de banco que fazem Pix a ter geolocalização e informar o local da transação às autoridades",
+ "tldr": [
+  "Os aplicativos usados para Pix passam a ter recurso de localização, e as instituições devem informar onde estava o aparelho que fez o Pix assim que autoridades administrativas competentes pedirem.",
+  "Bancos e instituições de pagamento que oferecem Pix e seus clientes.",
+  "Está na Comissão de Defesa do Consumidor da Câmara, tramitando junto com o PL 2632/2022. Último andamento em 09/10/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:14:59Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2353857",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2250922",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "d9b635fd361747ac",
+ "hash_tramitacao": "9bfb0c9bae09ed9f",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Pix é o sistema de transferência instantânea criado pelo Banco Central, que autoriza as instituições financeiras e de pagamento a oferecê-lo.",
+  "na_pratica": [
+   "Instituições autorizadas a oferecer Pix passam a ter de incluir recurso de geolocalização nos seus aplicativos.",
+   "As instituições devem informar a localização do aparelho que fez o Pix logo que autoridades administrativas com competência legal pedirem.",
+   "A regra começa a valer 180 dias depois da publicação."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o Pix é rastreável, mas tem sido usado em sequestros-relâmpago para tirar grandes quantias em pouco tempo. O autor afirma que a exigência de geolocalização ajuda a conter esse crime. Ele cita que mais de setecentas instituições estão autorizadas a oferecer o Pix.",
+  "depende_de": "Entra em vigor 180 dias depois de publicada.",
+  "gerado_em": "2026-12-22T15:14:59Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

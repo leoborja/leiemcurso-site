@@ -1,0 +1,49 @@
+{
+ "id": 2349884,
+ "titulo": "Amplia a renegociação com desconto de dívidas do Fies a todos os estudantes inadimplentes",
+ "tldr": [
+  "Acaba o critério de tempo de atraso para renegociar dívidas do Fies. Inscritos no CadÚnico ou que receberam o Auxílio Emergencial 2021 têm desconto de até 99%; os demais, até 77%, para quitar tudo de uma vez.",
+  "Estudantes com dívidas atrasadas de contratos do Fies feitos até o segundo semestre de 2017.",
+  "Tramita junto com o PL 3016/2022. Foi recebido pela Comissão de Finanças e Tributação em 30/08/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:52:25Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2349884",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2239192",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 10.260, de 2001",
+  "Lei nº 14.375, de 2022"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "54b85f6c74e24a90",
+ "hash_tramitacao": "2918f8bf04ac6648",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Fies é o fundo federal que empresta dinheiro a estudantes para pagar faculdade particular. Um comitê gestor define as condições de renegociação das dívidas.",
+  "na_pratica": [
+   "Estudantes inscritos no CadÚnico ou que receberam o Auxílio Emergencial 2021 podem quitar a dívida com desconto de até 99%, inclusive sobre o valor emprestado.",
+   "Os demais estudantes com dívida atrasada podem quitá-la com desconto de até 77%, pagando o saldo integral restante.",
+   "Qualquer dívida vencida e não paga de contrato até o segundo semestre de 2017 pode ser renegociada, sem prazo mínimo de atraso."
+  ],
+  "hoje": "A renegociação por adesão só vale para dívidas não pagas há mais de 360 dias ou há mais de 90 dias, com regras diferentes para cada caso.",
+  "segundo_o_autor": "Segundo a justificação, a lei de 2022 que permitiu renegociar dívidas do Fies com desconto foi restritiva ao separar devedores pelo tempo de atraso. O autor afirma que isso criou tratamento desigual entre estudantes. Segundo ele, aplicar o mesmo critério a todos, com desconto maior só para os mais pobres, permite que os inadimplentes se recuperem.",
+  "depende_de": "Entra em vigor na publicação; as condições da renegociação seguem ato do comitê gestor do Fies.",
+  "gerado_em": "2026-12-22T15:52:25Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

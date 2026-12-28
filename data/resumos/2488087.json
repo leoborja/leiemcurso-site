@@ -1,0 +1,44 @@
+{
+ "id": 2488087,
+ "titulo": "Proíbe excluir ou bloquear chaves Pix de CPF e CNPJ em situação irregular na Receita Federal",
+ "tldr": [
+  "Bancos e o Banco Central ficam proibidos de excluir ou bloquear chaves Pix só porque o CPF ou CNPJ está 'não regular' na Receita, salvo decisão judicial ou indício concreto de fraude.",
+  "Pessoas e empresas com CPF ou CNPJ irregular na Receita Federal, o Banco Central e instituições financeiras e de pagamento.",
+  "Na Comissão de Finanças e Tributação, o relator deu parecer pela aprovação, mas deixou a comissão em 28/05/2026. Aguarda novo relator."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T07:32:10Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2488087",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2869924",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "28b2d3906c98b490",
+ "hash_tramitacao": "6775d310b4e45b00",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Pix é o sistema de pagamentos instantâneos do Banco Central. A chave Pix é o dado, como CPF ou CNPJ, usado para receber transferências.",
+  "na_pratica": [
+   "O Banco Central e os bancos não podem excluir nem bloquear chaves Pix ligadas a CPF ou CNPJ com situação 'não regular' na Receita.",
+   "O bloqueio continua permitido com decisão judicial ou indícios concretos de fraude ou lavagem de dinheiro justificados pela instituição.",
+   "Titulares com cadastro irregular mantêm o direito de movimentar dinheiro até haver decisão administrativa definitiva sobre sua situação."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, uma resolução do Banco Central de 6/03/2025 passou a impedir o uso do Pix por quem tem cadastro 'não regular' na Receita. O autor afirma que essa situação muitas vezes vem de atrasos em declarações ou pendências burocráticas, sem relação com fraude. Segundo ele, a exclusão automática prejudica pagamentos de salários, aluguéis e vendas, e o projeto limita o bloqueio a casos com decisão judicial ou indícios concretos de fraude.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T07:32:10Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

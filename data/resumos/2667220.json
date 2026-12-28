@@ -1,0 +1,50 @@
+{
+ "id": 2667220,
+ "titulo": "Limita a 1,50% ao mês os juros do cartão de crédito consignado de aposentados, pensionistas e BPC",
+ "tldr": [
+  "Os bancos não poderão cobrar mais de 1,50% ao mês de juros no cartão consignado do INSS nem usar tarifas para contornar o teto. A fatura terá de mostrar quanto da dívida foi de fato abatido.",
+  "Aposentados e pensionistas do INSS, beneficiários do BPC e instituições que oferecem cartão de crédito consignado.",
+  "Apresentado na Câmara em 17/12/2026. Aguarda a Mesa Diretora enviá-lo às comissões."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T05:01:37Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667220",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3219056",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 10.820, de 2003",
+  "Lei nº 8.742, de 1993"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "54d8941dfba748b0",
+ "hash_tramitacao": "97601b72914039f5",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "No cartão de crédito consignado, parte da fatura é descontada direto do benefício do INSS. A lei permite que aposentados, pensionistas e quem recebe o BPC autorizem esse desconto, seguindo normas do INSS e ouvido o Conselho Nacional de Previdência Social.",
+  "na_pratica": [
+   "As instituições ficam proibidas de exigir seguro, título de capitalização ou outro produto para conceder, manter ou quitar o cartão.",
+   "Sem novas compras e com pagamentos em dia, a dívida deve cair mês a mês. Fica proibido o arranjo em que o saldo se mantém ou cresce.",
+   "A fatura deve mostrar valor descontado, juros, principal abatido, saldo restante, valor para quitar e prazo estimado de quitação.",
+   "Valor cobrado acima do teto não pode entrar no saldo devedor nem gerar juros, e sujeita a instituição a sanções e à devolução."
+  ],
+  "hoje": "A lei permite descontar do benefício do INSS parcelas de cartões de crédito, na forma de regulamento e de normas do INSS, ouvido o Conselho Nacional de Previdência Social.",
+  "segundo_o_autor": "Segundo a justificação, quando o desconto no benefício não quita a fatura, o saldo restante continua sujeito a juros, e o beneficiário pode não entender quanto da dívida está abatendo. O autor propõe teto de juros, abatimento progressivo e fatura detalhada. Ele cita que o teto definido pelo Conselho Nacional de Previdência Social chegou a 2,46% ao mês em maio de 2024 e diz que o projeto não aumenta a margem consignável.",
+  "depende_de": "Entra em vigor 30 dias após a publicação. Os detalhes técnicos ficam com as autoridades competentes, que não podem elevar o teto de juros.",
+  "gerado_em": "2026-12-22T05:01:37Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

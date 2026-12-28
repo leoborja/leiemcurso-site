@@ -1,0 +1,49 @@
+{
+ "id": 2635043,
+ "titulo": "Obriga plataformas digitais a mostrar resumo de privacidade em linguagem simples antes do consentimento",
+ "tldr": [
+  "Plataformas e aplicativos com muitos dados devem exibir resumo destacado sobre venda de dados, uso para inteligência artificial e coleta de dados sensíveis, e ficam proibidos de usar telas que enganem o usuário.",
+  "Redes sociais, comércio eletrônico, serviços financeiros e de saúde digitais que tratam muitos dados ou dados sensíveis, e seus usuários.",
+  "Aguarda designação de relator na Comissão de Comunicação da Câmara desde 20/08/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:50:56Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2635043",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3152018",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.709, de 2018"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "7a17ebe24271c392",
+ "hash_tramitacao": "ee854fcf21b4969b",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Lei Geral de Proteção de Dados (LGPD) define como empresas e governo podem usar dados pessoais. A fiscalização cabe à ANPD, a Agência Nacional de Proteção de Dados.",
+  "na_pratica": [
+   "As empresas devem informar a política de privacidade em três camadas, começando por um aviso curto e destacado.",
+   "Quem usa cookies e rastreadores deve permitir aceitar ou recusar cada tipo, sem opções já marcadas e com botões de mesmo destaque.",
+   "Serviços usados por crianças e adolescentes devem adaptar o aviso à idade.",
+   "Quem usar telas enganosas leva multa no grau máximo, sem troca por advertência, e o caso vai ao órgão de defesa da concorrência se for empresa dominante."
+  ],
+  "hoje": "A LGPD já exige informar de forma clara a finalidade e a duração do uso dos dados, e anula o consentimento obtido com informação enganosa, mas não fixa formato de resumo.",
+  "segundo_o_autor": "Segundo a justificação, os termos de uso escondem cláusulas em textos longos e o aceite vira mera formalidade. O autor afirma que o aviso em camadas põe no topo informações como uso de dados para inteligência artificial. Ele compara a proposta à regra europeia de proteção de dados.",
+  "depende_de": "Vale em 180 dias para grandes empresas e 360 dias para as demais; a ANPD define o padrão visual do resumo.",
+  "gerado_em": "2026-12-23T00:50:56Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

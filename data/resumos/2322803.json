@@ -1,0 +1,45 @@
+{
+ "id": 2322803,
+ "titulo": "Define regras para armazenar energia elétrica e devolvê-la à rede nacional",
+ "tldr": [
+  "Baterias e outros sistemas que guardam energia ligados à rede nacional passam a ter regras de autorização, serviços que podem prestar e créditos pela energia devolvida. Só podem armazenar energia de fontes renováveis.",
+  "Empresas e consumidores que armazenam energia conectados à rede nacional, inclusive quem produz e consome a própria energia, e a ANEEL.",
+  "Aguarda parecer na Comissão de Minas e Energia da Câmara, que aprovou em 02/07/2025 a realização de audiência pública sobre o projeto."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T01:18:25Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2322803",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2168464",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "9bd44c831c785fd7",
+ "hash_tramitacao": "b8b2887a95122de3",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Sistema Interligado Nacional é a rede que conecta usinas e consumidores de energia elétrica em quase todo o país. A ANEEL, agência federal, regula o setor elétrico.",
+  "na_pratica": [
+   "Quem instala sistema de armazenamento ligado à rede precisa de autorização; até 5.000 kWp basta comunicar ao governo.",
+   "A energia devolvida à rede no horário fixado pela ANEEL vira crédito, que pode ser usado em até 05 anos nos horários de baixa demanda.",
+   "Quem injetar energia armazenada no horário da tarifa verde ou fora do horário previsto paga multa definida pela ANEEL.",
+   "Os sistemas podem prestar serviços à rede, como reforço da transmissão e reserva de potência, e receber por mais de um serviço."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, as usinas solares e eólicas produzem conforme o sol e o vento, sem acompanhar o consumo, o que dificulta equilibrar oferta e demanda. O autor afirma que regras em lei para o armazenamento dão segurança jurídica e permitem múltiplas receitas que viabilizam os investimentos. Ele cita nota técnica da ANEEL que trata o armazenamento como peça para ampliar a geração renovável.",
+  "depende_de": "Entra em vigor na publicação, mas o fator de ajuste dos créditos, os serviços e as multas dependem de regulamentação e da ANEEL.",
+  "gerado_em": "2026-12-23T01:18:25Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

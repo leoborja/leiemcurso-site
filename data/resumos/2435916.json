@@ -1,0 +1,51 @@
+{
+ "id": 2435916,
+ "titulo": "Cria programa para manter empregos no Rio Grande do Sul com redução de jornada e suspensão de contrato",
+ "tldr": [
+  "Empresas podem reduzir jornada e salário ou suspender contratos durante a calamidade, e a União paga ao trabalhador um benefício calculado sobre o seguro-desemprego.",
+  "Trabalhadores com carteira e empregadores do Rio Grande do Sul, e a União, que paga o benefício.",
+  "Aguarda despacho do presidente da Câmara desde 22/05/2024 e ainda não foi enviado às comissões."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T02:31:55Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2435916",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2427894",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 8.213, de 1991",
+  "Lei nº 7.998, de 1990",
+  "Decreto-Lei nº 5.452, de 1943"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "0610ede91082595f",
+ "hash_tramitacao": "cb5cae39a0897a4f",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O seguro-desemprego é pago pelo governo federal a quem é demitido sem justa causa, com valor calculado sobre a média dos últimos salários.",
+  "na_pratica": [
+   "Trabalhadores com jornada reduzida recebem da União o percentual da redução aplicado ao valor do seguro-desemprego a que teriam direito.",
+   "Trabalhadores com contrato suspenso recebem 100% ou 70% do valor do seguro-desemprego, conforme o caso.",
+   "Empregadores devem informar o acordo em 10 dias; se atrasarem, pagam o salário integral até informar.",
+   "Receber o benefício não reduz o seguro-desemprego em caso de demissão futura; pagamentos indevidos viram dívida com a União."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, as enchentes paralisaram empresas e muitos trabalhadores perderam ou podem perder o emprego, com poucas medidas de proteção ao emprego e à renda. O programa repete o criado na pandemia pela Lei 14.020/2020, que, segundo os autores, preservou empregos. Eles afirmam que a medida evita demissões em massa.",
+  "depende_de": "Depende de regulamento do Poder Executivo; o benefício é pago com recursos da União, conforme o decreto que reconheceu a calamidade.",
+  "gerado_em": "2026-12-15T02:31:55Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

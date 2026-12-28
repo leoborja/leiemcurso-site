@@ -1,0 +1,43 @@
+{
+ "id": 2352051,
+ "titulo": "Proíbe reduzir o repasse do Fundo de Participação dos Municípios quando a população da cidade cai",
+ "tldr": [
+  "Municípios que caírem para uma faixa menor do fundo por perda de população, medida ou estimada pelo IBGE, continuam recebendo o mesmo valor de antes do censo.",
+  "Municípios que perderem população segundo contagem ou projeção do IBGE.",
+  "Tramita junto (apensado) com o PLP 160/2022, com análise pelo Plenário da Câmara. Último andamento em 15/06/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:57:34Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2352051",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2246221",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "1b5435f9d76e080b",
+ "hash_tramitacao": "fd414d2e917ea70b",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Fundo de Participação dos Municípios (FPM) repassa às prefeituras parte do que a União arrecada com impostos. A fatia de cada cidade depende de um coeficiente ligado ao tamanho da população.",
+  "na_pratica": [
+   "Municípios cuja população diminuir no censo ou na projeção do IBGE não têm redução na parcela recebida do fundo.",
+   "O valor do repasse fica igual ao recebido antes do censo que mostrou a queda de população, mesmo com a mudança para um coeficiente menor."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a perda de receita do fundo por queda de população obriga prefeituras a cortar serviços públicos. Os autores afirmam que as cidades menores, mais da metade das cidades do país, vivem praticamente desse repasse. Segundo eles, a medida deve valer enquanto a tabela do fundo não for revista.",
+  "depende_de": "",
+  "gerado_em": "2026-12-22T15:57:34Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

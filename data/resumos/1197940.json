@@ -1,0 +1,49 @@
+{
+ "id": 1197940,
+ "titulo": "Cria cobrança de energia em duas partes para todos e abre aos poucos a escolha do fornecedor",
+ "tldr": [
+  "A conta de luz passa a separar a demanda máxima e a energia consumida. O limite para escolher o fornecedor cai de 3.000 kW até zero em 2020.",
+  "Todos os consumidores de energia elétrica, distribuidoras, vendedores de energia e a Agência Nacional de Energia Elétrica.",
+  "Tramita junto com o PL 970/2015 na Comissão de Constituição e Justiça, onde a relatoria foi designada em 24/11/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T01:09:18Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=1197940",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1316320",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.074, de 1995"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "0c45ca82696bb0ea",
+ "hash_tramitacao": "68de89c067bcf87f",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Tarifa binômia cobra duas parcelas: o pico de potência usado (demanda), que paga a rede, e a energia gasta. Hoje, segundo o autor, só grandes consumidores pagam assim; os demais pagam só pelo consumo.",
+  "na_pratica": [
+   "As distribuidoras passam a mostrar na conta, separadas, a cobrança pela demanda máxima e pela energia consumida.",
+   "Sem medidor adequado, a demanda é estimada, e nos três primeiros meses a distribuidora deve mostrar que a conta não mudou de valor.",
+   "O limite para escolher o fornecedor cai para 2.000 kW em 2018, 1.000 kW em 2019 e zero em 2020.",
+   "A Agência Nacional de Energia Elétrica deve fazer campanha explicando como migrar para o mercado livre."
+  ],
+  "hoje": "Só novos consumidores com carga igual ou maior que 3.000 kW podem escolher livremente de quem compram energia.",
+  "segundo_o_autor": "Segundo a justificação, na cobrança só pelo consumo uns pagam mais e outros menos pelo uso da rede nos horários de pico. O autor afirma que a cobrança em duas partes passou a ser possível com medidores eletrônicos mais baratos e faz cada um pagar pela rede que usa. Ele compara com hidrômetros individuais em condomínios.",
+  "depende_de": "Entra em vigor na publicação; a cobrança em duas partes vale a partir de 1º de janeiro de 2017 e exige medidores adequados.",
+  "gerado_em": "2026-12-23T01:09:18Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

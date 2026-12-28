@@ -1,0 +1,51 @@
+{
+ "id": 2305316,
+ "titulo": "Retira o cartão de crédito do desconto em folha e limita o consignado a 35% da renda",
+ "tldr": [
+  "Para trabalhadores com carteira e aposentados do INSS, o desconto direto passa a valer só para empréstimos, financiamentos e arrendamento, sem cartão, até 35%. Para servidores federais, o teto dos descontos opcionais fica em 35%.",
+  "Trabalhadores com carteira assinada, aposentados e pensionistas do INSS, servidores federais, bancos e empregadores.",
+  "Tramita junto com o PL 1370/2021. Foi recebido pela comissão CPASF da Câmara em 28/09/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:44:31Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2305316",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2098657",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.213, de 1991",
+  "Lei nº 10.820, de 2003",
+  "Lei nº 8.112, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "6646c2d1d5022736",
+ "hash_tramitacao": "b496700b679ebd2f",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O crédito consignado é o empréstimo cujas parcelas são descontadas direto do salário ou do benefício, antes de o dinheiro chegar ao trabalhador. O desconto depende de autorização de quem pega o empréstimo.",
+  "na_pratica": [
+   "Trabalhadores com carteira assinada deixam de poder autorizar desconto em folha de dívidas de cartão de crédito.",
+   "Aposentados e pensionistas do INSS passam a ter desconto de empréstimos limitado a 35% do benefício.",
+   "Servidores federais passam a ter descontos opcionais em folha limitados a 35% da remuneração mensal.",
+   "Empregadores deixam de listar no contracheque descontos de cartão de crédito, só os de empréstimo, financiamento e arrendamento."
+  ],
+  "hoje": "Para empregados com carteira, a lei permite descontar até 40% nas verbas de rescisão: 35% para empréstimos e 5% só para o cartão de crédito consignado.",
+  "segundo_o_autor": "Segundo a justificação, os juros do cartão de crédito estão entre os mais altos do mercado, e a lei reserva parte do consignado só para operações com cartão. O autor afirma que isso pode impedir alguém de pegar um empréstimo mais barato e permitir que use o crédito rotativo, mais caro. Ele cita a regra de 2017 que limitou o rotativo a um mês, diz que não ficou claro o motivo da mudança e a usa para apontar o poder dos bancos sobre as regras.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-22T15:44:31Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

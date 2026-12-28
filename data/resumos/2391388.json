@@ -1,0 +1,51 @@
+{
+ "id": 2391388,
+ "titulo": "Permite a auditores consultar no Banco Central as dívidas bancárias das empresas que auditam",
+ "tldr": [
+  "Auditores registrados na CVM passam a obter direto do Banco Central os dados de empréstimos das empresas auditadas e ficam obrigados a consultá-los. Companhias fechadas passam a ter auditoria obrigatória.",
+  "Auditores independentes, sociedades anônimas, empresas de grande porte e o Banco Central.",
+  "Aguarda parecer na Comissão de Indústria, Comércio e Serviços, com relator designado de novo em 17/06/2025. Tramita com prioridade."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T06:31:09Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2391388",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2335138",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei Complementar nº 105, de 2001",
+  "Lei nº 11.638, de 2007",
+  "Lei nº 6.404, de 1976"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "8437650b737c0458",
+ "hash_tramitacao": "bdbbc362307132b1",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Sistema de Informações de Créditos do Banco Central reúne as dívidas de cada cliente com os bancos. Auditores independentes conferem se o balanço das empresas está correto.",
+  "na_pratica": [
+   "Auditores registrados na CVM devem consultar no Banco Central os empréstimos e pagamentos das empresas auditadas por exigência legal.",
+   "O Banco Central passa a poder repassar esses dados sem quebrar o sigilo bancário, e os auditores devem manter sigilo.",
+   "Companhias fechadas passam a ser auditadas por auditor registrado na CVM e a seguir as normas contábeis das companhias abertas.",
+   "Auditores sem registro na CVM devem pedir à empresa o extrato de suas dívidas no sistema do Banco Central, e ela deve entregá-lo."
+  ],
+  "hoje": "Companhias fechadas podem escolher seguir as normas contábeis da CVM; só as abertas e as de grande porte têm auditoria obrigatória por auditor registrado nela.",
+  "segundo_o_autor": "Segundo a justificação, os empréstimos da Americanas estavam registrados no sistema do Banco Central, mas não apareciam nos balanços. A comissão de inquérito afirma que, com acesso a esses dados, os auditores teriam detectado a diferença. O autor cita que o sistema registra dívidas a partir de R$ 200,00 por instituição.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T06:31:09Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

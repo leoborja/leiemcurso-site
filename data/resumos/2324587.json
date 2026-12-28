@@ -1,0 +1,48 @@
+{
+ "id": 2324587,
+ "titulo": "Define em lei a cobrança mínima na conta de luz e permite compensar a energia paga e não usada",
+ "tldr": [
+  "A conta de baixa tensão cobra o maior valor entre o consumo e o custo mínimo, de 30, 50 ou 100 kWh conforme a ligação. O que for pago acima do consumo vira crédito a compensar em até 12 meses.",
+  "Consumidores de energia em baixa tensão, como residências, e distribuidoras de energia elétrica.",
+  "Aguarda parecer na Comissão de Minas e Energia da Câmara, com relator designado em 15/04/2026. A Comissão de Defesa do Consumidor aprovou parecer em 20/09/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T01:04:11Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2324587",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2175463",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 10.848, de 2004"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "8ed1ecdb3c7cd0a5",
+ "hash_tramitacao": "a6815012499313cd",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O custo de disponibilidade é a cobrança mínima na conta de luz, paga mesmo quando o consumo é baixo, que remunera a distribuidora pela estrutura que leva energia ao imóvel.",
+  "na_pratica": [
+   "Distribuidoras podem cobrar de cada consumidor de baixa tensão um valor mínimo por mês, pago mesmo com consumo menor.",
+   "O mínimo equivale a 30 kWh na ligação monofásica ou bifásica a 2 condutores, 50 kWh na bifásica a 3 e 100 kWh na trifásica.",
+   "Consumidores que pagarem o mínimo sem consumi-lo ganham crédito da diferença, a ser compensado em até 12 meses."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a cobrança mínima existe por norma da Aneel, sem previsão expressa em lei. O autor afirma que hoje não se compensa a energia paga e não consumida, e o texto permite usá-la depois, por exemplo após uma viagem. Ele diz que o prazo de 12 meses evita que a distribuidora acumule dívidas por muito tempo.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-23T01:04:11Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

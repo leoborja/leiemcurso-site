@@ -1,0 +1,47 @@
+{
+ "id": 2418015,
+ "titulo": "Exige prazo mínimo de 10 dias entre o primeiro e o segundo leilão judicial",
+ "tldr": [
+  "Quando o primeiro leilão presencial de bens penhorados não tiver interessados, o segundo só pode acontecer pelo menos 10 dias depois.",
+  "Credores e devedores em processos de cobrança judicial, compradores em leilões e leiloeiros.",
+  "Aguarda designação de relator na Comissão de Constituição e Justiça e de Cidadania da Câmara. O último andamento registrado é de 22/05/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T07:01:01Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2418015",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2387480",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.105, de 2015"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "c8b4ce378f403a21",
+ "hash_tramitacao": "9bb69496588337aa",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Na cobrança judicial de dívidas, bens do devedor podem ser penhorados e vendidos em leilão para pagar o credor. O edital do leilão já marca a data de um segundo leilão, caso ninguém compre no primeiro.",
+  "na_pratica": [
+   "O edital do leilão presencial deve marcar o segundo leilão com pelo menos 10 dias de distância do primeiro.",
+   "Juízes e leiloeiros deixam de poder marcar o segundo leilão no mesmo dia ou poucos dias após o primeiro."
+  ],
+  "hoje": "O edital deve indicar local, dia e hora do segundo leilão presencial, para o caso de não haver interessado no primeiro, sem prazo mínimo entre os dois.",
+  "segundo_o_autor": "Segundo a justificação, a lei não fixa prazo entre o primeiro leilão sem compradores e o segundo. O autor afirma que um intervalo de 10 dias dá mais divulgação ao leilão e tempo para interessados se organizarem. Segundo ele, mais concorrência pode gerar lances maiores, o que favorece o credor e o devedor.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T07:01:01Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

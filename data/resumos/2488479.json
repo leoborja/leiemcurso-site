@@ -1,0 +1,47 @@
+{
+ "id": 2488479,
+ "titulo": "Isenta do imposto de renda o aluguel recebido por quem usa o valor para pagar o aluguel de outro imóvel",
+ "tldr": [
+  "Quem aluga um imóvel residencial e usa esse dinheiro para alugar outro imóvel residencial no país deixa de pagar imposto de renda sobre esse aluguel. Se usar só parte do valor, paga imposto sobre a parte não usada.",
+  "Pessoas físicas residentes no Brasil que alugam um imóvel residencial e usam esse valor para alugar outro imóvel residencial no país.",
+  "Aguarda a escolha de relator na Comissão de Finanças e Tributação da Câmara, onde chegou em 19/05/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T07:01:01Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2488479",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2870809",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 7.713, de 1988"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "937590a8aa805852",
+ "hash_tramitacao": "0aed8879901bca2d",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O imposto de renda da pessoa física incide sobre rendimentos como salários e aluguéis. A lei já lista rendimentos isentos, como o valor de uso do imóvel ocupado pelo próprio dono.",
+  "na_pratica": [
+   "Pessoas que recebem aluguel de imóvel residencial ficam isentas do imposto sobre esse valor se o usarem para alugar outro imóvel residencial no Brasil.",
+   "Quem aplicar só parte do aluguel recebido na nova locação paga imposto proporcional à parte que não foi usada."
+  ],
+  "hoje": "A lei do imposto de renda lista rendimentos isentos, como o valor de uso do imóvel ocupado pelo dono, mas a lista não inclui o aluguel recebido e gasto em outra locação.",
+  "segundo_o_autor": "Segundo a justificação, quem vende a casa para comprar outra já tem isenção do imposto sobre o lucro, mas quem aluga o próprio imóvel para pagar o aluguel de outro paga imposto. O autor afirma que isso favorece a compra e venda em vez da locação. Ele cita o exemplo de quem recebe R$ 3.000 de aluguel e paga o mesmo valor em outro imóvel, podendo pagar até 27,5% de imposto sem ganho de patrimônio.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T07:01:01Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

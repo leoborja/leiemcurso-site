@@ -1,0 +1,49 @@
+{
+ "id": 2374696,
+ "titulo": "Exclui o BPC de pessoa com deficiência do cálculo da renda familiar do Bolsa Família",
+ "tldr": [
+  "O BPC pago a pessoa com deficiência deixa de contar na renda por pessoa da família usada para definir o Bolsa Família. O BPC de idosos continua contando.",
+  "Famílias inscritas ou candidatas ao Bolsa Família que tenham pessoa com deficiência recebendo o BPC.",
+  "Tramita junto com o PL 3191/2023. Está na Comissão de Constituição e Justiça e de Cidadania da Câmara, que designou relatora em 12/09/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:14:51Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2374696",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2303327",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 14.601, de 2023",
+  "Lei nº 8.742, de 1993"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "4c45d9fb8691074e",
+ "hash_tramitacao": "76f3fe45a027c62d",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O BPC é um salário-mínimo mensal pago a pessoas com deficiência e idosos de 65 anos ou mais sem meios de se manter. O Bolsa Família é um programa federal de transferência de renda a famílias pobres, gerido pelo Ministério do Desenvolvimento e Assistência Social.",
+  "na_pratica": [
+   "Famílias com pessoa com deficiência que recebe BPC passam a ter a renda calculada sem esse benefício na hora de entrar ou ficar no Bolsa Família.",
+   "O BPC recebido por idosos da família continua entrando na conta da renda por pessoa.",
+   "Deixa de existir a regra que permitia ao Poder Executivo descontar faixas percentuais do BPC de pessoa com deficiência nesse cálculo."
+  ],
+  "hoje": "O BPC de qualquer integrante entra na renda da família. O Poder Executivo pode, por regulamento, descontar faixas percentuais do BPC de pessoa com deficiência nessa conta, mas não é obrigado.",
+  "segundo_o_autor": "Segundo a justificação, famílias com pessoa com deficiência que recebe BPC acabam recebendo valor menor do Bolsa Família porque o benefício entra na conta da renda. O autor afirma que a regra atual só permite, sem obrigar, um desconto do BPC. Segundo ele, tirar o BPC do cálculo garante a essas famílias um valor maior do Bolsa Família.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T15:14:51Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

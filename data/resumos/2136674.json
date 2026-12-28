@@ -1,0 +1,44 @@
+{
+ "id": 2136674,
+ "titulo": "Permite usar o Cadastro Ambiental Rural para calcular o ITR e acaba com a obrigação do ADA",
+ "tldr": [
+  "O produtor rural pode apresentar o Cadastro Ambiental Rural para definir a área do imóvel sobre a qual paga o ITR. O Ato Declaratório Ambiental deixa de ser obrigatório para reduzir o imposto.",
+  "Produtores e donos de imóveis rurais que pagam o ITR.",
+  "Virou a Lei 14.932 em 23/07/2024, depois de aprovada nas comissões da Câmara."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T00:04:03Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2136674",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1556955",
+ "inteiro_teor": "completo",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/L14932.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "0fe9cd74580c8e0d",
+ "hash_tramitacao": "708fd39939ae5481",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O ITR é o imposto federal sobre imóveis rurais. O Cadastro Ambiental Rural (CAR) é o registro das informações ambientais das propriedades, previsto no Código Florestal.",
+  "na_pratica": [
+   "O produtor rural fica autorizado a usar o CAR para apurar a área tributável do imóvel no cálculo do ITR.",
+   "Fica revogada a regra que tornava obrigatório o Ato Declaratório Ambiental (ADA) para reduzir o valor do ITR."
+  ],
+  "hoje": "Antes da lei, o uso do Ato Declaratório Ambiental era obrigatório para reduzir o valor a pagar do ITR, segundo a ementa.",
+  "segundo_o_autor": "",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-15T00:04:03Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

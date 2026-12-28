@@ -1,0 +1,50 @@
+{
+ "id": 2254072,
+ "titulo": "Permite que o trabalhador escolha outro banco, além da Caixa, para administrar sua conta do FGTS",
+ "tldr": [
+  "A Caixa continua como operadora do FGTS, mas o titular da conta pode transferi-la para banco público ou privado credenciado em licitação do Conselho Curador. A transferência deve ocorrer em sessenta dias após o pedido.",
+  "Trabalhadores com conta do FGTS, a Caixa Econômica Federal, bancos públicos e privados e o Conselho Curador do FGTS.",
+  "Aguarda designação de relator na Comissão de Trabalho da Câmara. Em 13/03/2025, outro projeto passou a tramitar junto com este."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T01:27:57Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2254072",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1899213",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.036, de 1990",
+  "Lei nº 8.177, de 1991"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "8d85a1517a282fb5",
+ "hash_tramitacao": "908b0983f5d2b094",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O FGTS é um fundo formado por depósitos dos empregadores em contas em nome dos trabalhadores. Pela lei em vigor, a Caixa Econômica Federal é o agente operador: centraliza o dinheiro, controla as contas e emite os extratos. O Conselho Curador define as diretrizes do fundo.",
+  "na_pratica": [
+   "O titular da conta do FGTS pode escolher outro agente operador entre bancos autorizados pelo Banco Central e credenciados em licitação do Conselho Curador.",
+   "O edital deve considerar a maior remuneração das contas, respeitado o mínimo da poupança, os menores custos e tarifas e a solidez e a experiência do banco.",
+   "O banco escolhido recebe os depósitos e a gestão da conta em até sessenta dias contados do pedido do titular.",
+   "A Caixa continua como operadora para quem não pedir a troca."
+  ],
+  "hoje": "A lei em vigor diz que cabe à Caixa Econômica Federal o papel de agente operador do FGTS, sem possibilidade de outro banco exercer essa função.",
+  "segundo_o_autor": "Segundo a justificação, o FGTS rende menos que a inflação e a Caixa administra o fundo sozinha, com altos custos de tarifas cobrados do patrimônio. O autor cita que a Caixa recebe mais de R$ 4 bilhões por ano pela gestão. Segundo ele, a concorrência entre bancos credenciados, escolhidos pelo trabalhador, melhora a gestão. Ele compara com a lei da previdência complementar dos servidores federais, que exige licitação para gerir recursos.",
+  "depende_de": "Depende de licitação conduzida pelo Conselho Curador para credenciar os bancos; a lei entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-23T01:27:57Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

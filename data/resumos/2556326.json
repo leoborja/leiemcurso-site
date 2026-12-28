@@ -1,0 +1,49 @@
+{
+ "id": 2556326,
+ "titulo": "Permite revisar aposentadorias reduzidas pelo fator previdenciário sem o prazo de 10 anos",
+ "tldr": [
+  "Aposentados do INSS com benefício concedido entre 29/11/1999 e a entrada em vigor da lei ganham 5 anos para pedir revisão do valor por efeito do fator previdenciário, erro de cálculo ou contribuição esquecida.",
+  "Aposentados do INSS com benefício concedido entre 29 de novembro de 1999 e a entrada em vigor da lei, e o próprio INSS.",
+  "Tramita junto com o PL 3817/2025 na Comissão de Previdência, Assistência Social, Infância, Adolescência e Família, que designou relatora em 06/07/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T06:21:21Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2556326",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2991600",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.213, de 1991"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "ffdac181bd01725d",
+ "hash_tramitacao": "aa852a7f64077569",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O fator previdenciário é uma fórmula criada em 1999 que considera idade, expectativa de vida e tempo de contribuição no cálculo da aposentadoria do INSS e pode reduzir o valor de quem se aposenta mais cedo.",
+  "na_pratica": [
+   "O aposentado pode pedir revisão se o fator previdenciário reduziu muito o benefício, se houve erro de cálculo ou se contribuições ficaram de fora.",
+   "O pedido pode ser feito em até 5 anos após a publicação da lei.",
+   "O novo valor vale a partir do pedido, e os atrasados pagos se limitam aos 5 anos anteriores ao pedido.",
+   "O INSS deve regulamentar os procedimentos da revisão em até 90 dias."
+  ],
+  "hoje": "O segurado tem 10 anos para pedir revisão de benefício, contados do mês seguinte ao primeiro pagamento. Valores atrasados só podem ser cobrados dos últimos 5 anos.",
+  "segundo_o_autor": "Segundo a justificação, o fator previdenciário reduziu aposentadorias de quem começou a trabalhar cedo e contribuiu por muitos anos. O autor afirma que o fim da discussão no STF sobre a revisão da vida toda deixou muitos aposentados sem saída. Ele diz que limitar os atrasados a 5 anos concilia o direito à revisão com as contas públicas.",
+  "depende_de": "Entra em vigor na data da publicação; o INSS deve regulamentar a análise dos pedidos em até 90 dias.",
+  "gerado_em": "2026-12-22T06:21:21Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

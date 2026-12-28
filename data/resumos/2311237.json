@@ -1,0 +1,47 @@
+{
+ "id": 2311237,
+ "titulo": "Proíbe recusa de atendimento no SUS por falta de documento específico",
+ "tldr": [
+  "A lei do SUS passa a prever que o usuário possa se identificar com qualquer documento válido, vedando a recusa de atendimento por falta de documento específico como o Cartão Nacional de Saúde.",
+  "Usuários do SUS em todo o país e as unidades de saúde que compõem o sistema.",
+  "Tramita em conjunto com outro projeto de lei no Plenário da Câmara, em regime de urgência, com último andamento em 04/12/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T01:26:25Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2311237",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2120384",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.080, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "48032beef307c85e",
+ "hash_tramitacao": "3510aca1e7a62cf7",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O SUS identifica seus usuários principalmente pelo Cartão Nacional de Saúde, documento vinculado ao prontuário eletrônico do paciente.",
+  "na_pratica": [
+   "Unidades do SUS passam a ter de aceitar qualquer documento válido para identificar o usuário, cujo número vai ao prontuário.",
+   "Unidades do SUS ficam proibidas de recusar atendimento por falta de documento específico, como o Cartão Nacional de Saúde."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, embora nenhuma norma hoje restrinja o atendimento à apresentação do Cartão Nacional de Saúde, a falta desse documento poderia servir de pretexto para negar ou dificultar o atendimento ou cobrar indevidamente do paciente. O autor afirma que a medida garante, de forma preventiva, que isso não ocorra.",
+  "depende_de": "O texto entra em vigor na data de publicação e não depende de regulamentação.",
+  "gerado_em": "2026-12-08T01:26:25Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

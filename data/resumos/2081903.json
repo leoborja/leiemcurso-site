@@ -1,0 +1,45 @@
+{
+ "id": 2081903,
+ "titulo": "Define datas fixas para reajustar os preços de combustíveis e gás natural vendidos pela Petrobras",
+ "tldr": [
+  "Enquanto não houver concorrência efetiva, a Petrobras reajusta os preços dos derivados de petróleo todo dia 1º do mês por fórmula ligada ao mercado internacional e ao câmbio. Diesel, gasolina e gás de cozinha mudam só a cada trimestre.",
+  "A Petrobras, as distribuidoras de combustíveis e as concessionárias estaduais de gás canalizado.",
+  "Pronto para votação na Comissão de Desenvolvimento Econômico da Câmara, onde a relatoria deu parecer favorável com texto alternativo em 11/12/2026. Tramita junto com dezenas de outros projetos."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:22:35Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2081903",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1450157",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "2bb839e62e4e52c4",
+ "hash_tramitacao": "1604ef72e94e1a90",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Os derivados básicos de petróleo, como gasolina, diesel e gás de cozinha, saem das refinarias da Petrobras com um preço de venda às distribuidoras. O gás natural nacional é vendido pela empresa às concessionárias estaduais que o distribuem por tubulação.",
+  "na_pratica": [
+   "A Petrobras passa a ter de reajustar os preços dos derivados no dia 1º de cada mês, com base no preço internacional, no câmbio e na origem do produto (importado ou refinado no Brasil).",
+   "Diesel, gasolina e gás liquefeito de petróleo têm reajuste só no dia 1º de cada trimestre.",
+   "O gás natural nacional vendido às concessionárias estaduais é reajustado todo dia 1º, com base no preço usado para calcular royalties mais o custo de transporte.",
+   "As regras valem enquanto não houver concorrência efetiva no mercado."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a Petrobras domina o refino e a importação, e não há concorrência real no fornecimento de combustíveis. O autor afirma que o governo controlador segurou reajustes no passado, o que trouxe prejuízos à empresa. Segundo ele, datas e fórmulas fixas impedem essa interferência e dão mais previsibilidade ao caixa da empresa. O autor cita que a Petrobras responde por aproximadamente 98% da capacidade de refino no País.",
+  "depende_de": "As diretrizes e parâmetros das fórmulas serão definidos em regulamento; a lei entra em vigor na publicação.",
+  "gerado_em": "2026-12-23T00:22:35Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

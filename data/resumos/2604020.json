@@ -1,0 +1,50 @@
+{
+ "id": 2604020,
+ "titulo": "Permite descontos e parcelamento de dívidas do Fies para estudantes em dia ou com até 90 dias de atraso",
+ "tldr": [
+  "Quem está em dia com o Fies, ou tem atraso de até 90 dias, pode quitar a dívida com desconto à vista ou parcelar em até 150 vezes com abatimento, se não houver perda de receita.",
+  "Estudantes com financiamento do Fies que não estão inadimplentes e o próprio fundo.",
+  "Aguarda parecer na Comissão de Educação da Câmara. Em 09/06/2026 recebeu outro projeto apensado, que passou a tramitar junto."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T07:14:15Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2604020",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3086752",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 10.260, de 2001",
+  "Lei nº 14.375, de 2022"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "dc93149e52b2d6eb",
+ "hash_tramitacao": "04f64f7204248869",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Fies é um fundo federal ligado ao Ministério da Educação que empresta dinheiro a estudantes para pagar cursos superiores privados. Parte do dinheiro do fundo vem do orçamento do ministério e dos juros e multas cobrados nos contratos.",
+  "na_pratica": [
+   "Estudantes sem débitos, ou com débitos vencidos há até 90 dias antes de 30 de junho de 2026, podem aderir a um acordo para quitar o financiamento.",
+   "No pagamento à vista, o estudante fica livre de todos os encargos e pode ter desconto de até 50% do valor principal.",
+   "No parcelamento em até 150 parcelas mensais, juros e multas são zerados e o desconto no valor principal pode chegar a 30%.",
+   "O desconto só pode ser dado se ficar demonstrado que a receita do fundo não diminui."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, os beneficiários do Fies têm dificuldade para pagar o financiamento, e só os inadimplentes receberam redução de pagamentos anos atrás. O autor afirma que os bons pagadores também devem ser atendidos com descontos. Ele mantém a condição de que o impacto na receita do Fies seja positivo ou neutro.",
+  "depende_de": "Entra em vigor na publicação; o desconto depende de se demonstrar impacto positivo ou neutro na receita.",
+  "gerado_em": "2026-12-22T07:14:15Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "id": 2494635,
+ "titulo": "Manda revisar o eleitorado de cidades onde o número de eleitores passa de 80% da população",
+ "tldr": [
+  "A Justiça Eleitoral terá de revisar automaticamente o cadastro de eleitores desses locais e, se houver indícios de transferência fraudulenta, abrir processo para cancelar o título.",
+  "Eleitores que transferiram o título, municípios e outras circunscrições eleitorais e a Justiça Eleitoral.",
+  "Aguarda a escolha de relator na Comissão de Constituição e Justiça e de Cidadania da Câmara desde 28/05/2025. Depois vai ao Plenário."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T06:49:44Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2494635",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2880897",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.504, de 1997",
+  "Lei nº 4.737, de 1965"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "abab82b80cdf9e1f",
+ "hash_tramitacao": "829a9dd7b91bfd11",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O domicílio eleitoral é o lugar onde a pessoa está registrada para votar. Ao mudar de cidade, o eleitor pode transferir o título, e a Justiça Eleitoral mantém o cadastro.",
+  "na_pratica": [
+   "A Justiça Eleitoral passa a ter de revisar o eleitorado sempre que o número de eleitores de um local passar de 80% do número de habitantes.",
+   "A forma da revisão fica definida por resolução do Tribunal Superior Eleitoral.",
+   "Nesses locais, diante de indícios de transferência fraudulenta, a Justiça Eleitoral deve abrir processo administrativo para cancelar na hora o título fraudulento."
+  ],
+  "hoje": "A lei exige que o candidato tenha domicílio eleitoral no local da disputa há seis meses, mas não trata de revisão do eleitorado pela proporção de habitantes.",
+  "segundo_o_autor": "Segundo a justificação, há transferências fraudulentas de domicílio eleitoral, e é preciso proteger a confiança no cadastro de eleitores. A autora afirma que a revisão obrigatória acima de 80% da população é um critério técnico para identificar situações fora do normal. Ela cita que, no Estado de São Paulo, os eleitores correspondem a 77,46% dos habitantes, e diz que tirou o critério daí.",
+  "depende_de": "Entra em vigor na publicação; a forma da revisão depende de resolução do Tribunal Superior Eleitoral.",
+  "gerado_em": "2026-12-22T06:49:43Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

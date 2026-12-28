@@ -1,0 +1,48 @@
+{
+ "id": 2640841,
+ "titulo": "Limita o reajuste anual do aluguel residencial à inflação oficial medida pelo IPCA",
+ "tldr": [
+  "O reajuste anual combinado em contratos de aluguel residencial não poderá passar da variação do IPCA, índice de inflação do IBGE, nos 12 meses anteriores.",
+  "Inquilinos e proprietários de imóveis alugados para moradia.",
+  "Aguarda parecer na Comissão de Defesa do Consumidor da Câmara; o prazo de emendas terminou em 04/12/2026 sem emendas."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:23:03Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2640841",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3164598",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.245, de 1991"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "5c128d162dec4cf6",
+ "hash_tramitacao": "22a6472b7928be9b",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Lei do Inquilinato regula o aluguel de imóveis urbanos. O IPCA é o índice oficial de inflação, calculado pelo IBGE.",
+  "na_pratica": [
+   "Proprietários de imóveis residenciais não podem aplicar reajuste anual maior que o IPCA acumulado em 12 meses.",
+   "Contratos que usam outros índices, como o IGP-M, ficam limitados ao IPCA quando o outro índice for maior.",
+   "O texto também revoga o parágrafo único do art. 17 da Lei do Inquilinato; as fontes recebidas não trazem o teor dessa regra."
+  ],
+  "hoje": "A Lei do Inquilinato permite que dono e inquilino combinem livremente um novo valor de aluguel e a cláusula de reajuste.",
+  "segundo_o_autor": "Segundo a justificação, reajustes ligados a índices como o IGP-M, influenciado por câmbio e preços internacionais, elevam aluguéis sem relação com a renda das famílias. O autor afirma que o IPCA como teto preserva o valor do aluguel e evita que o inquilino seja forçado a sair. Ele diz que a medida não congela preços e reduz disputas judiciais.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-23T00:23:03Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

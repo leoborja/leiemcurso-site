@@ -1,0 +1,48 @@
+{
+ "id": 2337268,
+ "titulo": "Aumenta para até 8 o número de parcelas do seguro-desemprego para demitidos com mais de 50 anos",
+ "tldr": [
+  "Trabalhador com mais de 50 anos demitido sem justa causa, com pelo menos 24 meses de emprego no período avaliado, passa a receber 8 parcelas do seguro-desemprego.",
+  "Trabalhadores com mais de 50 anos demitidos sem justa causa e o Fundo de Amparo ao Trabalhador, que paga o benefício.",
+  "Aguarda parecer na Comissão de Trabalho da Câmara; o prazo para emendas terminou em 18/03/2026 sem nenhuma apresentada."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T01:02:12Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2337268",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2213887",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 7.998, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "ab8be91cd7bf4243",
+ "hash_tramitacao": "7962f1f9dc18d8c7",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O seguro-desemprego é um pagamento mensal ao trabalhador demitido sem justa causa. É bancado pelo Fundo de Amparo ao Trabalhador (FAT), e a duração é definida pelo conselho que administra o fundo.",
+  "na_pratica": [
+   "O teto do seguro-desemprego sobe de 5 para 8 meses de benefício.",
+   "Trabalhadores com mais de 50 anos e pelo menos 24 meses de vínculo nos 36 meses antes da demissão passam a receber 8 parcelas.",
+   "A regra vale para a primeira, a segunda e as demais vezes em que o trabalhador pede o benefício."
+  ],
+  "hoje": "O benefício dura de 3 a 5 meses, conforme o tempo de trabalho nos 36 meses antes da demissão; com 24 meses ou mais, o máximo é de 5 parcelas, sem diferença por idade.",
+  "segundo_o_autor": "Segundo a justificação, trabalhadores na faixa dos 50 anos perderam muitas vagas e enfrentam preconceito de idade na hora da contratação. O autor afirma que mais parcelas dão tempo para esse trabalhador se qualificar, voltar ao mercado e continuar contribuindo ao INSS. Ele cita estudo segundo o qual \"apenas 10%\" de 140 empresas tinham política de contratação de pessoas acima dos 50 anos.",
+  "depende_de": "Entra em vigor na publicação; o texto não indica a fonte dos recursos para as parcelas extras.",
+  "gerado_em": "2026-12-23T01:02:12Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

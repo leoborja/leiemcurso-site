@@ -1,0 +1,47 @@
+{
+ "id": 2420417,
+ "titulo": "Corrige a tabela do imposto de renda todo ano pelo mesmo reajuste do salário mínimo",
+ "tldr": [
+  "A partir de 2025, as faixas da tabela mensal do imposto de renda passam a ser atualizadas todo ano pelo percentual de reajuste do salário mínimo do ano anterior.",
+  "Pessoas físicas que pagam imposto de renda e a União, que arrecada o imposto.",
+  "Tramita junto com outro projeto (apensado), com prioridade e votação prevista no Plenário. Último andamento em 26/03/2024, nas comissões da Câmara."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:29:32Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2420417",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2393641",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 11.482, de 2007"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "0a81a3343f8a97e6",
+ "hash_tramitacao": "157e50dc8b86e384",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O imposto de renda de pessoa física é calculado por uma tabela de faixas de renda mensal, cada uma com um percentual. Os valores das faixas são fixados em lei.",
+  "na_pratica": [
+   "A tabela mensal do imposto de renda passa a ser corrigida todo ano, a partir de 2025, pelo fator de reajuste do salário mínimo do ano anterior.",
+   "A correção vira automática, sem depender de nova lei a cada ano."
+  ],
+  "hoje": "A lei fixa os valores da tabela por períodos; não há regra de atualização anual automática.",
+  "segundo_o_autor": "Segundo a justificação, as faixas da tabela não são atualizadas desde 2015, salvo a faixa de isenção em 2024. Em vez de corrigir tudo de uma vez, com peso nas contas públicas, o texto cria uma regra para os anos seguintes. O autor cita que o IPCA acumulado desde julho de 2015 até final de 2023 já passa de 50%.",
+  "depende_de": "Entra em vigor na data de publicação, com correção a partir de 2025; o texto não trata da perda de arrecadação.",
+  "gerado_em": "2026-12-22T15:29:32Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

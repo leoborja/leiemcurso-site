@@ -1,0 +1,49 @@
+{
+ "id": 2417312,
+ "titulo": "Exclui os valores da Conta de Desenvolvimento Energético do cálculo do PIS/Pasep e da Cofins",
+ "tldr": [
+  "Valores do encargo da Conta de Desenvolvimento Energético cobrados na conta de luz e repassados a outra empresa deixam de entrar no cálculo do PIS/Pasep e da Cofins.",
+  "Empresas do setor elétrico e consumidores de energia elétrica.",
+  "Tramita junto com o PL 4065/2021 na Comissão de Finanças e Tributação da Câmara. Último andamento em 22/02/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:37:10Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2417312",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2385244",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.718, de 1988",
+  "Lei nº 10.637, de 2002",
+  "Lei nº 10.833, de 2003"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "e760e8e11a674834",
+ "hash_tramitacao": "3e31d233184f5290",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "PIS/Pasep e Cofins são contribuições federais cobradas sobre a receita das empresas. Segundo o autor, a Conta de Desenvolvimento Energético é um fundo do setor elétrico pago por encargo na conta de luz que custeia descontos tarifários e a expansão da energia.",
+  "na_pratica": [
+   "Empresas de energia deixam de pagar PIS/Pasep e Cofins sobre valores da Conta de Desenvolvimento Energético cobrados do consumidor e repassados a outra empresa.",
+   "A Agência Nacional de Energia Elétrica (Aneel) define as normas para aplicar a exclusão."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a revisão tarifária da Aneel de dezembro de 2023 elevou a conta de luz. O autor cita reajuste médio de 14,52% nas tarifas da Energisa no Acre. Ele afirma que tirar esses valores do cálculo dos tributos reduz o custo das empresas e a pressão por aumentos na conta de energia.",
+  "depende_de": "O Poder Executivo deve estimar a perda de arrecadação e incluí-la no orçamento; o benefício só vale no ano seguinte a isso. A lei vigora no 1º dia do mês após a publicação.",
+  "gerado_em": "2026-12-22T15:37:10Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "id": 2016894,
+ "titulo": "Obriga provedores de internet pagos e redes wi-fi gratuitas a guardar registros de conexão dos usuários",
+ "tldr": [
+  "Amplia o conceito de quem deve guardar registros de conexão por 1 ano no Marco Civil da Internet, incluindo quem oferece internet paga ou gratuita ao público. Redes gratuitas terão de manter cadastro atualizado dos usuários.",
+  "Provedores de internet, inclusive pequenos, estabelecimentos com wi-fi aberto ao público e usuários dessas redes.",
+  "Aguarda novo relator na Comissão de Constituição e Justiça da Câmara desde 10/02/2026, quando o relator anterior deixou a comissão sem parecer apresentado."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T01:12:43Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2016894",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1397273",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 12.965, de 2014"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "430335ec3d13d169",
+ "hash_tramitacao": "d0034c400dc3fa0d",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Marco Civil da Internet é a lei que define direitos e deveres no uso da internet no Brasil. Registro de conexão é a informação de data, hora, duração e endereço IP (número que identifica o aparelho na rede) de cada acesso.",
+  "na_pratica": [
+   "Quem presta serviço de conexão à internet de forma paga ou gratuita ao público passa a ter o dever de guardar os registros de conexão, sob sigilo, por 1 ano.",
+   "Quem oferece internet gratuita ao público, como redes wi-fi abertas, passa a ter de manter cadastro atualizado dos usuários.",
+   "Esse cadastro serve para permitir a entrega dos registros quando houver ordem judicial."
+  ],
+  "hoje": "Só é obrigado a guardar registros de conexão por 1 ano quem administra blocos de endereços IP e está cadastrado no órgão nacional que distribui esses endereços.",
+  "segundo_o_autor": "Segundo a justificação, pela definição atual só os provedores registrados no Comitê Gestor da Internet guardam registros, e usuários de wi-fi públicos e pequenos provedores ficam sem registro. O autor afirma que isso dificulta investigações judiciais e cria um porto seguro para quem comete ilícitos na internet. Segundo ele, ampliar a definição estende a guarda a todo tipo de provedor, como redes wi-fi de shoppings, rodoviárias e aeroportos.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-23T01:12:43Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

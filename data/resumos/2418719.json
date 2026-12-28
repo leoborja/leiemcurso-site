@@ -1,0 +1,45 @@
+{
+ "id": 2418719,
+ "titulo": "Obriga distribuidoras de energia a publicar dados de rede, quedas de luz e cobranças extras",
+ "tldr": [
+  "As distribuidoras de energia passam a ter de divulgar na internet mapas da capacidade da rede, dados de interrupções e indenizações, um mapa em tempo real de clientes sem luz e detalhes de cobranças extras, com contestação online.",
+  "Distribuidoras de energia, consumidores de energia, quem gera a própria energia e a ANEEL, agência que regula o setor.",
+  "Tramita junto com outro projeto na Comissão de Defesa do Consumidor, que teve relator designado em 17/03/2026. O autor pediu em 27/06/2024 a separação dos projetos."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T06:16:41Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2418719",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2389756",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "a924e3f688b41599",
+ "hash_tramitacao": "69a711b070b5879a",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "As distribuidoras são empresas com concessão pública para levar energia elétrica às casas e empresas de uma região. A ANEEL, agência federal, regula e fiscaliza esse serviço.",
+  "na_pratica": [
+   "As distribuidoras devem publicar no site um mapa da carga disponível na rede, para quem quer se conectar ou instalar geração própria, atualizado mensalmente no 1º ano e semanalmente depois.",
+   "Cada cliente deve ver, com login, as interrupções de energia que sofreu, o motivo e as indenizações recebidas, com histórico de 5 anos.",
+   "As distribuidoras devem manter mapa, atualizado a cada 15 minutos, do percentual de clientes sem energia por município.",
+   "Em cobranças extras de consumo não faturado, o consumidor deve ver o motivo e o valor no site e poder contestar online."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, os consumidores reclamam da falta de informação sobre custos de conexão à rede, o que gera retrabalho nos projetos. O autor afirma que padronizar a divulgação dos dados, como já fazem algumas distribuidoras, resolve isso e permite acompanhar a qualidade do serviço. Ele espera que a contestação online de cobranças extras reduza processos na Justiça.",
+  "depende_de": "Depende de regras da ANEEL sobre prazos e dados; os custos das distribuidoras podem ser repassados à tarifa de energia, conforme regulamento da ANEEL.",
+  "gerado_em": "2026-12-22T06:16:41Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "id": 2421211,
+ "titulo": "Cria 160 funções comissionadas e 40 cargos de agente da polícia judicial no Supremo Tribunal Federal",
+ "tldr": [
+  "O STF ganha 160 funções comissionadas de nível FC-6, que dão um adicional ao salário de servidores, e 40 cargos efetivos de agente da polícia judicial.",
+  "O Supremo Tribunal Federal e seus servidores, além de candidatos aos novos cargos de técnico judiciário.",
+  "Virou a Lei 15.253, sancionada em 05/11/2025. Na Câmara, a redação final foi aprovada em 09/07/2025 por 178 votos a 155."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-14T23:35:52Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2421211",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2395488",
+ "inteiro_teor": "completo",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/L15253.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "48899f607ad2f939",
+ "hash_tramitacao": "f402db0d17c2ecc2",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Funções comissionadas são postos de chefia ou assessoria que dão um valor extra ao salário do servidor. No STF, são pagas com o orçamento do próprio tribunal dentro do orçamento da União.",
+  "na_pratica": [
+   "O STF passa a ter 160 novas funções comissionadas de nível FC-6, a serem implantadas a partir do orçamento de 2025.",
+   "O tribunal ganha 40 cargos efetivos de técnico judiciário na especialidade de agente da polícia judicial, que entram na carreira do Judiciário da União.",
+   "As despesas saem do orçamento do STF e devem seguir os limites de gasto com pessoal da Constituição e da Lei de Responsabilidade Fiscal."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, os gabinetes dos ministros têm dificuldade de manter servidores, que preferem outras unidades com rotina menos pesada. A criação de 160 funções FC-6 para os 10 gabinetes, com valor maior, ajudaria a reter pessoal qualificado. O autor cita que o STF tem 65 funções FC-6 para 1.051 servidores, proporção menor que a de outros tribunais superiores. O projeto original não previa os 40 cargos de agente da polícia judicial.",
+  "depende_de": "As funções dependem de autorização expressa no orçamento anual, conforme a LDO; o dinheiro sai do orçamento do STF.",
+  "gerado_em": "2026-12-14T23:35:52Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

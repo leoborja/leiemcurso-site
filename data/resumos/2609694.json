@@ -1,0 +1,50 @@
+{
+ "id": 2609694,
+ "titulo": "Obriga lojas a mostrar o preço cheio junto do preço com desconto por forma de pagamento",
+ "tldr": [
+  "Quem der desconto conforme a forma ou o prazo de pagamento deve exibir o preço sem desconto e o com desconto de forma clara, para comparação imediata. Se não fizer, o cliente paga o menor valor anunciado.",
+  "Consumidores e todos os comerciantes e prestadores de serviço que vendem a consumidores.",
+  "Tramita junto ao projeto PL 906/2026 na Comissão de Defesa do Consumidor, onde chegou em 15/05/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T14:11:52Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2609694",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3099357",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.078, de 1990",
+  "Lei nº 10.962, de 2004"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "6e53cf6da40d5814",
+ "hash_tramitacao": "ef07b17f2a43d2e7",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Uma lei de 2004 regula como os preços devem ser mostrados ao consumidor. Desde 2017, ela permite cobrar preços diferentes conforme o prazo ou o meio de pagamento, como dinheiro, Pix ou cartão.",
+  "na_pratica": [
+   "O fornecedor deve mostrar, em local visível, o preço cheio, sem descontos ligados à forma de pagamento.",
+   "Se houver desconto, os dois valores devem aparecer de forma clara e legível, para comparação imediata.",
+   "Se o fornecedor não mostrar os dois preços, o consumidor tem direito a pagar o menor valor, qualquer que seja a forma de pagamento.",
+   "O fornecedor que descumprir fica sujeito às punições do Código de Defesa do Consumidor."
+  ],
+  "hoje": "A lei garante ao consumidor o menor preço quando há divergência entre os sistemas de preço da loja e permite preço diferente por forma de pagamento.",
+  "segundo_o_autor": "Segundo a justificação, lojas costumam mostrar só o preço com desconto, o que pode levar o cliente a achar que aquele é o preço normal. O autor afirma que exibir os dois valores permite comparar e decidir. Ele lembra que o STJ já entende que, havendo preços diferentes para o mesmo produto, o consumidor paga o menor.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T14:11:52Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

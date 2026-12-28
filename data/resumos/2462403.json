@@ -1,0 +1,49 @@
+{
+ "id": 2462403,
+ "titulo": "Define regras para a teleinterconsulta, consulta a distância entre médico local e especialista no SUS",
+ "tldr": [
+  "O médico da cidade do paciente pode consultar um especialista a distância, em tempo real, desde que o paciente tenha sido avaliado pessoalmente antes. O SUS deve criar polos regionais de especialidades.",
+  "Pacientes do SUS, médicos generalistas e especialistas e o Ministério da Saúde.",
+  "Tramita junto com o PL 6084/2023 e foi recebido pela Comissão de Saúde em 30/10/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:14:59Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2462403",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2484974",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.080, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "e37668fd307a3574",
+ "hash_tramitacao": "72bf3e68735fc1d4",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A telessaúde é o atendimento em saúde feito a distância, previsto na lei do SUS. A teleinterconsulta é a conexão remota entre dois médicos sobre um paciente.",
+  "na_pratica": [
+   "Médicos especialistas só podem participar de teleinterconsulta se o paciente tiver sido avaliado antes, presencialmente, pelo médico que o acompanha.",
+   "O médico local responde pela avaliação clínica e divide com o especialista a responsabilidade pelo diagnóstico e tratamento.",
+   "Todos os atendimentos, inclusive a distância, devem ser registrados no prontuário eletrônico do paciente.",
+   "O SUS deve criar polos regionais de especialidades e oferecer capacitação permanente aos médicos participantes."
+  ],
+  "hoje": "A lei já lista princípios da telessaúde, como consentimento do paciente, direito de pedir atendimento presencial e responsabilidade digital, sem detalhar o que esta significa.",
+  "segundo_o_autor": "Segundo a justificação, especialistas são poucos e se concentram nas capitais e grandes cidades, o que dificulta o acesso dos pacientes. O autor afirma que a teleinterconsulta permite que generalistas consultem especialistas em tempo real e aumenta a capacidade do sistema de resolver casos. Ele cita Canadá, Alemanha e Austrália como países que usam esse modelo.",
+  "depende_de": "Entra em vigor sessenta dias após a publicação; a infraestrutura segue normas do Ministério da Saúde e o texto não indica a fonte dos recursos para os polos.",
+  "gerado_em": "2026-12-22T15:14:59Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

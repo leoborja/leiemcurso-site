@@ -1,0 +1,47 @@
+{
+ "id": 2190458,
+ "titulo": "Obriga desconto na conta de água cobrada por estimativa quando o fornecimento for interrompido",
+ "tldr": [
+  "Quando a conta de água é calculada por estimativa de consumo, o período sem fornecimento deve ser descontado de forma proporcional. O desconto não vale se a interrupção foi causada pelo próprio usuário.",
+  "Consumidores cobrados por estimativa de consumo e as empresas que prestam o serviço de abastecimento de água.",
+  "Aguarda parecer na Comissão de Defesa do Consumidor da Câmara. Recebeu outro projeto apensado em 13/03/2025 e teve a distribuição revista em 17/03/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T01:26:27Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2190458",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1706834",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 11.445, de 2007"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "cbdc81c9c89142a0",
+ "hash_tramitacao": "f74c21dc27479aa7",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A lei nacional de saneamento básico define regras para serviços de água e esgoto. Em parte dos casos, a conta é calculada por estimativa de consumo, e não pelo consumo efetivo.",
+  "na_pratica": [
+   "Prestadoras de água que cobram por estimativa passam a ter de abater da conta, de forma proporcional, os dias sem fornecimento.",
+   "Consumidores que provocaram a própria interrupção não têm direito ao desconto."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, quem paga por estimativa, inclusive a tarifa mínima, paga o mesmo valor mesmo quando fica dias sem água, porque as concessionárias consideram que a interrupção não altera o volume estimado. O autor afirma que o desconto proporcional corrige essa cobrança. Ele compara dois consumidores, um com água o mês todo e outro só por 20 dias, que pagariam o mesmo.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-23T01:26:27Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

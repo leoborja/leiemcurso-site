@@ -1,0 +1,49 @@
+{
+ "id": 2461204,
+ "titulo": "Permite a paciente do SUS ser atendido na rede privada com pagamento público se esperar mais de 30 dias",
+ "tldr": [
+  "Se o SUS não atender em 30 dias, o paciente pode ir a clínica ou hospital particular e o poder público paga pela tabela do SUS. Inscritos no CadÚnico não adiantam dinheiro.",
+  "Pacientes do SUS, em especial inscritos no CadÚnico, hospitais e clínicas particulares e os governos que pagam a conta.",
+  "Tramita junto com outro projeto, de 2018, na Comissão de Saúde, que o recebeu em 30/10/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:14:51Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2461204",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2482737",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.080, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "1873a72d1a896f83",
+ "hash_tramitacao": "5d9f989b53319375",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O CadÚnico é o cadastro federal de famílias de baixa renda usado para programas sociais. O SUS é dirigido pelo Ministério da Saúde e pelas secretarias de saúde estaduais e municipais.",
+  "na_pratica": [
+   "Pacientes que comprovarem pedido de atendimento não cumprido em 30 dias podem ser atendidos em serviço particular, com pagamento do SUS.",
+   "Para inscritos no CadÚnico, o hospital cobra direto do governo responsável, sem cobrar adiantamento da família.",
+   "Hospitais privados devem atender emergências com risco iminente de vida ou sofrimento intenso mesmo sem convênio com o SUS e podem pedir reembolso.",
+   "Hospitais privados equipados devem aceitar internações requisitadas por médico do SUS quando a rede pública estiver lotada."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o Estado não pode deixar de garantir saúde alegando falta de recursos, e os tribunais já admitem ressarcir despesas quando o SUS não atende. O texto fixa 30 dias como prazo após o qual a demora vira omissão do Estado. O autor afirma que não há aumento de gasto, porque o pagamento segue a tabela do SUS e o tratamento seria feito de qualquer forma.",
+  "depende_de": "Entra em vigor na data da publicação; o pagamento segue a tabela do SUS, e o texto não indica fonte extra de recursos.",
+  "gerado_em": "2026-12-22T15:14:51Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "id": 2409118,
+ "titulo": "Fixa prazos de 1 a 10 dias para ligar energia elétrica em imóveis urbanos",
+ "tldr": [
+  "Distribuidoras passam a ter 1 dia útil para ligar ou religar residências, 3 dias úteis para pequenos consumidores de baixa tensão sem obra e 10 dias para outras unidades urbanas próximas da rede.",
+  "Moradores e empresas em área urbana que pedem ligação de energia e as distribuidoras de energia elétrica.",
+  "Aguarda parecer na Comissão de Defesa do Consumidor da Câmara. O relator, que deu parecer pela aprovação em 18/06/2024, foi designado de novo em 10/03/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T06:48:27Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2409118",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2369325",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 14.195, de 2021"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "0759d23a46ef2000",
+ "hash_tramitacao": "52ae298538a3e4af",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A ligação de energia é pedida à distribuidora que atende o município. A Agência Nacional de Energia Elétrica (Aneel) define a maior parte dos prazos, e uma lei de 2021 fixou alguns em lei.",
+  "na_pratica": [
+   "Distribuidoras devem fazer a primeira ligação ou religação de residências familiares em até 1 dia útil.",
+   "Imóveis urbanos de baixa tensão com carga de até 50 kW que só precisam do ramal de ligação devem receber energia em até 3 dias úteis.",
+   "Outras unidades urbanas com até 140 kVA, sem obra na rede e a até 150 metros dela, passam a ter prazo de 10 dias."
+  ],
+  "hoje": "A lei fixa 45 dias para ligar unidades urbanas de alta tensão a até 150 metros da rede; nos demais casos valem os prazos da Aneel.",
+  "segundo_o_autor": "Segundo a justificação, a norma da Aneel sobre ligação de energia é confusa e espalhada por mais de cem artigos, o que dificulta o planejamento do consumidor. O autor afirma que, se as distribuidoras cumprem o prazo para grandes consumidores, podem cumprir com mais facilidade para os pequenos. Ele espera agilizar a abertura de pequenos comércios e indústrias.",
+  "depende_de": "Entra em vigor cento e oitenta dias depois de publicada.",
+  "gerado_em": "2026-12-22T06:48:27Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

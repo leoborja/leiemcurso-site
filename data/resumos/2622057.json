@@ -1,0 +1,50 @@
+{
+ "id": 2622057,
+ "titulo": "Cria no gov.br um código digital que comprova maioridade para acessar sites de conteúdo adulto",
+ "tldr": [
+  "Sites com páginas de pornografia passam a ter de bloquear quem não apresentar o Token de Maioridade Digital do gov.br ou outro meio aceito pela ANPD; o token só informa se a pessoa é maior de idade, sem revelar nome ou CPF.",
+  "Responsáveis por sites com conteúdo adulto acessíveis no Brasil, usuários desses sites, o Ministério da Gestão e da Inovação em Serviços Públicos e a ANPD.",
+  "Aguarda a escolha de relator na Comissão de Administração e Serviço Público da Câmara desde 03/07/2026. Depois passa por outras três comissões."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T06:31:16Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2622057",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3124273",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 15.211, de 2025",
+  "Lei nº 13.709, de 2018"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "d7b0eb174345f1da",
+ "hash_tramitacao": "ee5b8068c84ef3ea",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O gov.br é a plataforma federal de acesso a serviços públicos digitais. O ECA Digital, lei de 2025, já exige verificação de idade de aplicativos, redes sociais e lojas de aplicativos, mas o projeto trata de sites acessados direto pelo navegador.",
+  "na_pratica": [
+   "Quem tem conta gov.br nível prata ou ouro pode gerar de graça um token temporário que só responde \"maior\" ou \"não maior\" de idade.",
+   "Sites com páginas de conteúdo adulto devem bloquear essas páginas a quem não tiver token válido ou outro meio aceito pela ANPD, e exibir aviso em português.",
+   "Os sites ficam proibidos de guardar ou repassar o token e devem apagar os registros da verificação ao fim da sessão.",
+   "A ANPD fiscaliza e pode aplicar sanções; o bloqueio do site é previsto só em casos específicos e atinge apenas a parte irregular."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, sites acessados pelo navegador ficaram fora das regras de verificação de idade do ECA Digital e seguem abertos a menores. O autor afirma que a autodeclaração de idade não funciona e que outros métodos expõem dados pessoais. Segundo ele, o token prova só a maioridade, sem dados pessoais, e o bloqueio de sites passa a ser medida excepcional.",
+  "depende_de": "A ANPD deve editar normas técnicas e o Executivo regulamentar depois delas, em prazos fixados no texto; os gastos saem do orçamento dos órgãos envolvidos.",
+  "gerado_em": "2026-12-22T06:31:16Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

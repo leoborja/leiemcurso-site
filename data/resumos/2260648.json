@@ -1,0 +1,48 @@
+{
+ "id": 2260648,
+ "titulo": "Dá desconto mínimo de 25% na conta de luz a moradores de cidades com usina nuclear",
+ "tldr": [
+  "Consumidores residenciais e rurais de municípios com usina termonuclear passam a ter desconto de no mínimo 25% na tarifa de energia, pago com recursos de um fundo do setor elétrico.",
+  "Consumidores residenciais e rurais de municípios onde há usina termonuclear e a Conta de Desenvolvimento Energético.",
+  "Aguarda parecer na Comissão de Minas e Energia da Câmara, que designou novo relator em 15/04/2026. Outros projetos tramitam apensados a ele."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T01:02:12Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2260648",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1923783",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 10.438, de 2002",
+  "Lei nº 6.189, de 1974"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "aa19db01f4eb8d5d",
+ "hash_tramitacao": "68727435246aced2",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Conta de Desenvolvimento Energético (CDE) é um fundo do setor elétrico criado por lei. Entre outras finalidades, paga o desconto na conta de luz de famílias de baixa renda e compensa descontos nas tarifas de energia.",
+  "na_pratica": [
+   "Consumidores residenciais e rurais que moram em município com usina termonuclear passam a ter desconto de pelo menos 25% nas tarifas de energia elétrica.",
+   "A Conta de Desenvolvimento Energético passa a bancar esse desconto, ao lado do desconto já pago a famílias de baixa renda."
+  ],
+  "hoje": "Entre as finalidades da Conta de Desenvolvimento Energético está bancar o desconto na conta de luz de consumidores residenciais de baixa renda, sem menção a moradores de cidades com usina nuclear.",
+  "segundo_o_autor": "Segundo a justificação, moradores de áreas com instalações nucleares estão sujeitos a acidentes com contaminação radioativa. O autor cita o acidente de Fukushima, no Japão, e diz que o pedido de desconto é antigo em cidades como Angra dos Reis. Segundo ele, o desconto não elimina o risco, mas alivia os moradores.",
+  "depende_de": "Entra em vigor na data de publicação; o texto indica a Conta de Desenvolvimento Energético como fonte dos recursos.",
+  "gerado_em": "2026-12-23T01:02:12Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

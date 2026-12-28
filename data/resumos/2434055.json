@@ -1,0 +1,49 @@
+{
+ "id": 2434055,
+ "titulo": "Obriga provedores de internet a guardar a porta lógica e a dar IP individual a cada cliente",
+ "tldr": [
+  "Os registros que provedores guardam para investigações passam a incluir a porta lógica, além do endereço IP. Empresas de internet terão de dar a cada cliente um IP próprio, ligado ao contrato e ao endereço.",
+  "Provedores de conexão à internet, aplicativos e sites, seus usuários e autoridades que investigam crimes digitais.",
+  "Aprovado com mudanças na Comissão de Comunicação em 21/05/2025; aguarda relator na Comissão de Constituição e Justiça e de Cidadania desde 23/06/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T06:31:09Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2434055",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2424132",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 12.965, de 2014"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "a1c39d9e4a47a4b4",
+ "hash_tramitacao": "3dc9e254e8498b26",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Marco Civil da Internet define direitos e deveres no uso da rede e quais dados provedores guardam. O endereço IP identifica o aparelho conectado; a porta lógica distingue aparelhos que compartilham o mesmo IP.",
+  "na_pratica": [
+   "Provedores de conexão passam a ter de guardar, além de data, hora e IP, a porta lógica usada por cada conexão.",
+   "Aplicativos e sites devem registrar a porta lógica junto com o IP de cada acesso.",
+   "Empresas de internet devem fornecer a cada cliente um IP exclusivo, ligado ao contrato e ao endereço onde o serviço é prestado.",
+   "Esses dados seguem a Lei Geral de Proteção de Dados e só podem ser entregues por ordem judicial."
+  ],
+  "hoje": "Hoje os registros de conexão e de acesso a aplicações guardam data, hora, duração e o endereço IP, sem a porta lógica.",
+  "segundo_o_autor": "Segundo a justificação, alguns tipos de conexão fazem vários aparelhos dividirem o mesmo IP, o que dificulta identificar quem cometeu crimes na internet. O autor afirma que guardar também a porta lógica permite identificar o aparelho, sugestão de peritos da Polícia Federal à CPI dos crimes cibernéticos de 2016. Ele espera investigações mais rápidas.",
+  "depende_de": "Entra em vigor 90 dias após a publicação.",
+  "gerado_em": "2026-12-22T06:31:09Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

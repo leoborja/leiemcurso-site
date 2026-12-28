@@ -1,0 +1,51 @@
+{
+ "id": 2253561,
+ "titulo": "Cria linha de crédito emergencial com dinheiro da União para produtores de açúcar e etanol",
+ "tldr": [
+  "Bancos passam a oferecer empréstimos a usinas de açúcar e etanol. A União paga 85% de cada empréstimo, os juros máximos são a Selic mais 1,25% ao ano e o etanol estocado serve de garantia.",
+  "Usinas de açúcar e etanol, cooperativas, empresas que vendem etanol, bancos participantes, BNDES e Banco Central.",
+  "Rejeitado na Comissão de Agricultura em 29/04/2026. Aguarda parecer na Comissão de Minas e Energia, onde o prazo para emendas terminou em 01/09/2026 sem nenhuma emenda."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:50:46Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2253561",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1896858",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Decreto-Lei nº 5.452, de 1943",
+  "Lei nº 4.737, de 1965",
+  "Lei nº 8.036, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "2e40b5115ac95b2c",
+ "hash_tramitacao": "7e4f6a467277131e",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O setor sucroenergético produz açúcar e etanol a partir da cana-de-açúcar. Pelo texto, o BNDES, banco federal de desenvolvimento, receberia dinheiro da União e repassaria aos bancos que concedem os empréstimos.",
+  "na_pratica": [
+   "Os bancos participantes pagam 15% de cada empréstimo com dinheiro próprio, e a União paga os outros 85%.",
+   "As empresas têm até 24 meses para pagar, com 6 meses de carência, e o limite de crédito depende do etanol que produziram na última safra.",
+   "Quem pega o empréstimo não pode distribuir lucros com esse dinheiro e precisa manter o número de empregados até seis meses depois da última parcela.",
+   "Os bancos não podem negar o crédito por causa de nome sujo ou protesto, e só podem pedir como garantia o estoque de produtos até 130% do valor emprestado."
+  ],
+  "hoje": "Hoje, quem pega empréstimo precisa provar que está em dia com várias obrigações, como o FGTS. O texto dispensa os bancos de cobrar algumas dessas provas nesses empréstimos.",
+  "segundo_o_autor": "Segundo a justificação, a pandemia reduziu o consumo de combustíveis e, junto com a queda do petróleo, derrubou o preço do etanol para menos do que custa produzi-lo. O autor afirma que isso ameaça a safra e os empregos do setor. Para ele, o crédito permite guardar o etanol e vendê-lo depois, o que ajuda a equilibrar os preços. O autor cita um aporte do Tesouro de R$ 7,65 bilhões.",
+  "depende_de": "Vale a partir da publicação. Os empréstimos poderiam ser feitos até 31/10/2020, com dinheiro da União repassado ao BNDES. O Conselho Monetário Nacional e o Banco Central podem definir regras de operação.",
+  "gerado_em": "2026-12-23T00:50:46Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

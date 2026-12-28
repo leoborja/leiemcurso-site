@@ -1,0 +1,50 @@
+{
+ "id": 2398981,
+ "titulo": "Muda regras de cálculo e repasse do Fundeb e adia para 2025 a revisão da lei",
+ "tldr": [
+  "Altera como se calcula o valor anual por aluno usado na ajuda federal, reduz as revisões das estimativas de receita, libera a movimentação do dinheiro entre bancos e prorroga regras de transição até 2025.",
+  "Estados, Distrito Federal e municípios que recebem o Fundeb, a União e órgãos federais que calculam os repasses.",
+  "Tramita junto com o PL 5032/2023 na Comissão de Educação da Câmara desde 31/10/2023. Houve pedido de urgência em 27/10/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:46:42Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2398981",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2349666",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 14.113, de 2020",
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "470dd35f037a1fbe",
+ "hash_tramitacao": "365df3f76838bc8d",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Fundeb é o fundo que financia a educação básica pública. É formado por 20% de impostos estaduais e municipais, com complementação da União, e o dinheiro é dividido entre estado e municípios conforme o número de alunos.",
+  "na_pratica": [
+   "O cálculo do valor total por aluno (VAAT) passa a usar receitas do Fundeb e da União estimadas para o ano, e outras receitas da educação de dois anos antes, corrigidas.",
+   "As estimativas de receita do fundo passam a ser revistas ao fim do 1º e do 2º quadrimestres, publicadas até 30 de abril e 31 de agosto.",
+   "Estados e municípios recebem o dinheiro em contas específicas, sem a regra que limitava a transferência para outros bancos.",
+   "A revisão da lei passa a ter prazo até 31 de outubro de 2025, para valer em 2026, e as regras de transição seguem até 2025."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o texto atende a pedidos da Confederação Nacional de Municípios. A autora afirma que o cálculo atual do valor por aluno gera distorções e que portarias federais dificultam a movimentação do dinheiro entre bancos. Ela diz que mudar os pesos de distribuição exige simulações e debate, por isso propõe adiar a revisão para 2025.",
+  "depende_de": "Entra em vigor na data da publicação; parte das regras para 2026 depende de resolução publicada até 30 de novembro de 2025.",
+  "gerado_em": "2026-12-22T15:46:42Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "id": 2641995,
+ "titulo": "Cria regras para aposentados e pensionistas do INSS contestarem empréstimos consignados que não contrataram",
+ "tldr": [
+  "O beneficiário passa a contestar o desconto pelos canais do INSS, e o banco tem 10 dias úteis para provar a contratação. Sem prova, o desconto é suspenso e os valores devolvidos.",
+  "Aposentados, pensionistas e demais beneficiários do INSS, bancos que oferecem crédito consignado e o próprio INSS.",
+  "Tramita junto (apensado) com o PL 3389/2026, recebido pela Comissão de Previdência, Assistência Social, Infância, Adolescência e Família em 27/11/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:30:03Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2641995",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3168677",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.213, de 1991",
+  "Lei nº 15.327, de 2026"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "2339757f7e2a171b",
+ "hash_tramitacao": "3bc44150818aee7d",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Crédito consignado é o empréstimo pago com desconto direto no benefício do INSS. A lei em vigor já diz que o beneficiário pode contestar uma contratação pelos canais do INSS, conforme ato do Poder Executivo.",
+  "na_pratica": [
+   "O INSS deve oferecer a contestação gratuita, a qualquer tempo, pelo aplicativo, site, telefone e agências, com destaque na página inicial.",
+   "O banco é avisado em 1 dia útil e tem 10 dias úteis para apresentar a autorização, o contrato e a prova de que o dinheiro caiu na conta do beneficiário.",
+   "O INSS suspende o desconto em até 2 dias úteis se o dinheiro não foi creditado ao beneficiário, se ele está sob curatela ou se o benefício estava bloqueado.",
+   "O caso deve ser decidido em 30 dias; quem contestar um empréstimo que de fato contratou devolve os valores suspensos com juros."
+  ],
+  "hoje": "A lei permite ao beneficiário contestar a contratação pelos canais do INSS, conforme ato do Poder Executivo, sem fixar prazo ou efeito sobre o desconto.",
+  "segundo_o_autor": "Segundo a justificação, leis recentes só previnem fraudes futuras e nada dizem a quem já sofre desconto por contrato que não fez, que acaba recorrendo à Justiça. O autor afirma que o texto resolve isso ao pôr no banco a obrigação de provar a contratação, suspender o desconto em casos evidentes e fixar prazo com consequência. Ele diz que a advertência e a punição de quem contesta de má-fé evitam uso oportunista.",
+  "depende_de": "Entra em vigor 90 dias após a publicação; o Poder Executivo regulamenta em 120 dias, mas o atraso não impede o exercício dos direitos.",
+  "gerado_em": "2026-12-23T00:30:03Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

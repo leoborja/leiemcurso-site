@@ -1,0 +1,49 @@
+{
+ "id": 2367101,
+ "titulo": "Cobra uma só taxa ambiental do Ibama por empresa e reduz grau de poluição do transporte de cargas perigosas",
+ "tldr": [
+  "A taxa ambiental paga ao Ibama passa a ser única para a matriz e as filiais da empresa. O transporte rodoviário de cargas perigosas passa a ter potencial poluidor pequeno, e não alto.",
+  "Empresas sujeitas à taxa de fiscalização ambiental do Ibama, em especial transportadoras rodoviárias de cargas perigosas.",
+  "Aprovado na Comissão de Viação e Transportes em 13/11/2024. Aguarda parecer na Comissão de Meio Ambiente e Desenvolvimento Sustentável, com relatora designada em 31/03/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T07:30:04Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2367101",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2283530",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 6.938, de 1981",
+  "Lei nº 10.216, de 2001"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "6b88a4cd5c795928",
+ "hash_tramitacao": "5fa70152a5152787",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A TCFA (Taxa de Controle e Fiscalização Ambiental) é paga por empresas com atividades que podem poluir. O valor depende do porte da empresa e do potencial poluidor da atividade, definido em lista anexa à lei.",
+  "na_pratica": [
+   "Empresas com matriz e filiais passam a pagar uma única TCFA, e não uma por estabelecimento.",
+   "O transporte rodoviário de cargas perigosas ganha categoria própria na lista de atividades, com potencial poluidor pequeno.",
+   "Dutos, portos, terminais, depósitos e comércio de produtos perigosos continuam classificados com potencial poluidor alto."
+  ],
+  "hoje": "A taxa é devida por estabelecimento, e o transporte de cargas perigosas fica na mesma categoria de terminais e depósitos, com potencial poluidor alto.",
+  "segundo_o_autor": "Segundo a justificação, a cobrança por estabelecimento obriga empresas a pagar duas vezes, para matriz e filial. O autor considera desproporcional tratar o transporte rodoviário como terminais e depósitos. Ele cita que um terminal chega a fornecer 1 milhão de m³ de carga, enquanto uma carreta leva em média uns 45 m³ por viagem.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T07:30:04Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

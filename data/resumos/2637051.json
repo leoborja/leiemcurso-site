@@ -1,0 +1,48 @@
+{
+ "id": 2637051,
+ "titulo": "Muda o Simples Nacional para que a receita de empresas com os mesmos sócios seja contada em separado",
+ "tldr": [
+  "A receita de cada empresa passa a ser contada pelo seu próprio CNPJ. Somar o faturamento de empresas com os mesmos sócios passaria a exigir prova, em processo administrativo, de irregularidades como fraude ou mistura de patrimônio.",
+  "Micro e pequenas empresas do Simples Nacional cujos sócios têm participação em outras empresas, e os órgãos de fiscalização tributária.",
+  "O autor retirou o projeto em 17/07/2026, após pedido apresentado na Mesa Diretora da Câmara. O projeto foi encaminhado à publicação em 31/07/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T16:15:05Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2637051",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3156770",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei Complementar nº 123, de 2006"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "d95bd4b82680415f",
+ "hash_tramitacao": "f7b7ea92c79ece77",
+ "tentativa": 4,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Simples Nacional é um regime que junta vários impostos numa só guia para micro e pequenas empresas, administrado em conjunto por União, estados e municípios.",
+  "na_pratica": [
+   "A Receita e os demais fiscos não poderiam somar o faturamento de empresas só porque elas têm os mesmos sócios ou administradores.",
+   "A soma só valeria se um processo administrativo comprovasse mistura de patrimônio, uso dos mesmos funcionários ou recursos, fraude, uso de laranjas, desvio de finalidade ou divisão de uma mesma atividade.",
+   "A empresa teria direito de se defender no processo, e caberia ao fisco provar a irregularidade, pois a independência de cada empresa seria presumida."
+  ],
+  "hoje": "A empresa fica fora do Simples quando um sócio também é sócio de outra empresa do regime e a receita somada das duas passa do teto da empresa de pequeno porte.",
+  "segundo_o_autor": "Segundo a justificação, empresários são excluídos do Simples só por terem participação em mais de uma empresa, com soma automática das receitas mesmo quando os negócios são independentes. O autor afirma que contar o faturamento por CNPJ e exigir prova de irregularidade resolve isso. Segundo ele, a fiscalização contra fraude continua preservada.",
+  "depende_de": "Entraria em vigor 90 dias depois de publicada.",
+  "gerado_em": "2026-12-22T16:15:05Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

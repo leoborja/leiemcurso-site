@@ -1,0 +1,47 @@
+{
+ "id": 2481451,
+ "titulo": "Inclui população flutuante no cálculo do repasse federal aos municípios",
+ "tldr": [
+  "Na divisão do Fundo de Participação dos Municípios, passaria a contar também quem não mora na cidade mas vai para lá de forma recorrente, por temporada ou trabalho.",
+  "Municípios do interior que recebem migração temporária e recorrente, como cidades turísticas e polos industriais.",
+  "Apresentado em 19/12/2024, aguarda despacho do presidente da Câmara; será votado pelo Plenário."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T02:23:16Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2481451",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2845717",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 5.172, de 1966"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "2082439211023739",
+ "hash_tramitacao": "3bff9b11b59c791a",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Fundo de Participação dos Municípios é um repasse da União às prefeituras, formado por parte do Imposto de Renda e do IPI. Para cidades do interior, a fatia depende do número de habitantes medido pelo IBGE.",
+  "na_pratica": [
+   "O cálculo da fatia de cada município do interior passa a somar os não residentes que migram para lá de forma recorrente por razões sazonais ou econômicas.",
+   "A contagem usa dados oficiais sobre não residentes produzidos pelo IBGE."
+  ],
+  "hoje": "A fatia de cada município do interior é definida por faixas de habitantes, com base nos dados oficiais de população do IBGE, revistos todo ano.",
+  "segundo_o_autor": "Segundo a justificação, cidades turísticas e industriais recebem muitos visitantes e trabalhadores temporários que pressionam os serviços públicos, sem compensação. O autor cita Macaé, Mariana e o litoral norte gaúcho. Ele afirma que a Confederação Nacional de Municípios também pede que a população flutuante seja considerada.",
+  "depende_de": "Só produz efeito no ano seguinte à divulgação, pelo IBGE, dos dados oficiais sobre não residentes.",
+  "gerado_em": "2026-12-15T02:23:16Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

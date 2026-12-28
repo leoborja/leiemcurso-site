@@ -1,0 +1,50 @@
+{
+ "id": 2598368,
+ "titulo": "Proíbe tarifa mínima na conta de água e obriga cobrança só pelo consumo medido",
+ "tldr": [
+  "Empresas de abastecimento de água ficam proibidas de cobrar por volume não consumido e passam a faturar apenas o consumo medido. Quem cobrou a mais deve devolver o valor com correção.",
+  "Empresas de abastecimento de água, consumidores, a Agência Nacional de Águas e Saneamento Básico e estados e municípios que aderirem.",
+  "Tramita junto com outro projeto sobre o tema; o último andamento foi a designação de relator na Comissão de Defesa do Consumidor da Câmara, em 02/06/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T07:23:25Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2598368",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3070305",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.078, de 1990",
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "46896915ce9e1cbb",
+ "hash_tramitacao": "9825b8b1fcf16ef4",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A tarifa mínima é um valor cobrado na conta de água mesmo quando o consumo fica abaixo de certo volume. O serviço é prestado por concessionárias, e o texto dá à Agência Nacional de Águas e Saneamento Básico (ANA) o papel de regular e fiscalizar o programa.",
+  "na_pratica": [
+   "Concessionárias de água ficam proibidas de cobrar tarifa mínima, taxa de consumo mínimo ou qualquer valor por água não consumida.",
+   "A conta passa a mostrar e cobrar só o consumo real medido no mês.",
+   "Quem cobrou indevidamente deve devolver o valor corrigido pelo INPC e com juros de 12% ao ano; a ANA pode multar e recomendar a perda da concessão.",
+   "A União pode destinar recursos ou incentivos fiscais para estados e municípios investirem em medidores."
+  ],
+  "hoje": "O Código de Defesa do Consumidor já garante a quem foi cobrado indevidamente a devolução em dobro do que pagou a mais, com correção e juros, salvo engano justificável.",
+  "segundo_o_autor": "Segundo a justificação, a tarifa mínima presume um consumo que não ocorreu e pesa mais sobre a população de baixa renda. O autor afirma que cobrar só o consumo real dá transparência e equidade às contas. Ele diz que a regulação pela ANA e o apoio federal para medidores tornam o programa viável sem tirar a autonomia de estados e municípios.",
+  "depende_de": "A ANA deve regulamentar o programa em 90 dias; o apoio federal depende da lei orçamentária, e a lei vale a partir da publicação.",
+  "gerado_em": "2026-12-22T07:23:25Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

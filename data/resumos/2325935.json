@@ -1,0 +1,43 @@
+{
+ "id": 2325935,
+ "titulo": "Revoga regra que permite cobrar IPTU em áreas sem infraestrutura urbana mínima",
+ "tldr": [
+  "Prefeituras e o Distrito Federal deixam de poder tratar como urbanas, para cobrar IPTU, áreas que não têm os itens de infraestrutura exigidos pelo Código Tributário Nacional.",
+  "Donos de imóveis em áreas previstas para urbanização, municípios e o Distrito Federal.",
+  "Aprovado na Comissão de Desenvolvimento Urbano em 20/09/2023. Aguarda designação de relator na Comissão de Finanças e Tributação desde a mesma data."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:44:31Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2325935",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2180722",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "8da50cb4a620b127",
+ "hash_tramitacao": "cc5745025d3efc99",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O IPTU é o imposto municipal sobre imóveis urbanos, cobrado por prefeituras e pelo Distrito Federal. Imóveis rurais pagam o ITR, cobrado pela União. O Código Tributário Nacional define o que conta como área urbana.",
+  "na_pratica": [
+   "Prefeituras e o Distrito Federal só podem cobrar IPTU em áreas que tenham a infraestrutura urbana listada no Código Tributário Nacional.",
+   "Áreas apenas previstas em planos de urbanização deixam de poder ser tratadas como urbanas para cobrança de IPTU."
+  ],
+  "hoje": "Segundo o próprio texto, a lei permite hoje cobrar IPTU em áreas que não têm os requisitos urbanísticos mínimos do Código Tributário Nacional.",
+  "segundo_o_autor": "Segundo a justificação, áreas rurais são consideradas urbanizáveis só por constarem de planos que nunca se concretizam e passam a pagar IPTU, mais caro que o ITR. O autor afirma que a revogação faz a área só ser urbana se tiver ao menos dois dos itens de infraestrutura do Código. Ele chama a situação atual de fraude tributária.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-22T15:44:31Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

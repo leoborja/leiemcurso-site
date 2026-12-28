@@ -1,0 +1,49 @@
+{
+ "id": 2662897,
+ "titulo": "Define prazos para serviços digitais federais adotarem criptografia resistente a computadores quânticos",
+ "tldr": [
+  "Órgãos federais terão de mapear e trocar proteções digitais vulneráveis a computadores quânticos. Até 31 de dezembro de 2029, devem proteger o login na identidade digital federal e dados de saúde e previdência.",
+  "Órgãos e entidades da administração federal, de todos os Poderes, que prestam serviços públicos digitais, e seus fornecedores.",
+  "Apresentado em 08/12/2026, aguarda o despacho da Mesa da Câmara que define as comissões que vão analisá-lo."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T05:10:09Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662897",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3211753",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 14.129, de 2021"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "1978ee6d997a5e33",
+ "hash_tramitacao": "cae06ca2c05121e5",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Criptografia é a técnica que codifica dados para protegê-los. A Lei nº 14.129, de 2021, traz regras para os serviços públicos digitais de órgãos federais dos três Poderes.",
+  "na_pratica": [
+   "Cada órgão tem 180 dias para listar os componentes prioritários e 12 meses para concluir a lista e aprovar plano de transição.",
+   "Contratos novos e renovados devem prever a troca segura de algoritmos e chaves ao longo da vida útil.",
+   "A troca não pode justificar suspensão de benefício, corte de pagamento ou exigência de novo cadastro do cidadão.",
+   "Cada órgão publica relatório anual com execução, gastos e atrasos; o primeiro em até 18 meses."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "",
+  "depende_de": "O plano usa verbas já existentes no orçamento; os prazos contam da entrada em vigor da lei.",
+  "gerado_em": "2026-12-22T05:10:09Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

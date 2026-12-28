@@ -1,0 +1,45 @@
+{
+ "id": 2564794,
+ "titulo": "Cria um registro nacional obrigatório do endereço de moradia de todas as pessoas que vivem no Brasil",
+ "tldr": [
+  "Cada morador teria de informar sua localização pelo gov.br em até 2 semanas após mudar de casa. Auxílios assistenciais passariam a depender da atualização periódica do endereço.",
+  "Todas as pessoas que moram no Brasil, proprietários de imóveis, beneficiários de auxílios assistenciais e o Ministério do Desenvolvimento Social.",
+  "Na Comissão de Desenvolvimento Urbano da Câmara, o relator apresentou parecer pela rejeição em 27/11/2026. O texto está pronto para votação na comissão."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:09:31Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2564794",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3008142",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "d4564e9e5030116a",
+ "hash_tramitacao": "89af5590091da5a0",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O texto cria a Autoridade Nacional de Registro Habitacional, ligada ao Ministério do Desenvolvimento Social e Combate à Fome, para manter um cadastro com o endereço atual e os anteriores de cada morador do país.",
+  "na_pratica": [
+   "O morador deve registrar a nova residência pelo gov.br, com geolocalização, em até 2 semanas, com documento com foto e certidão de matrícula do imóvel ou contrato de aluguel.",
+   "Pais ou responsáveis devem registrar recém-nascidos em até 30 dias, e o proprietário do imóvel alugado deve declarar que o inquilino mora ali.",
+   "O cadastro guarda nome, data e local de nascimento, sexo, estado civil, nacionalidade e endereços com datas de entrada e saída; o registro e a certidão são gratuitos.",
+   "Os dados não podem ser repassados a terceiros sem lei ou ordem judicial, nem usados por órgãos da Receita para cobrar ou aumentar impostos."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a falta de controle sobre onde as pessoas moram e para onde se mudam gera favelização desordenada e sobrecarga de serviços nas grandes cidades. O autor afirma que um registro unificado pelo gov.br permite planejar saúde, educação e cidades. Ele cita a lei de registro da Alemanha, onde o cadastro é exigido para receber benefícios sociais.",
+  "depende_de": "Entra em vigor 180 dias após a promulgação; a ligação entre auxílios e atualização do endereço depende de regulamento. O texto não indica a fonte dos recursos.",
+  "gerado_em": "2026-12-22T04:09:31Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

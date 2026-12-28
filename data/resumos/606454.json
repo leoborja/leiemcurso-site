@@ -1,0 +1,48 @@
+{
+ "id": 606454,
+ "titulo": "Muda para anual a apuração e a checagem do limite de gasto com pessoal de União, estados e municípios",
+ "tldr": [
+  "O gasto com pessoal passa a ser somado ao fim de cada ano do orçamento, e não mais em 12 meses móveis. A checagem dos limites passa a ocorrer até o fim do primeiro quadrimestre do ano seguinte.",
+  "União, estados, Distrito Federal e municípios, incluindo seus Poderes Executivo, Legislativo e Judiciário e o Ministério Público.",
+  "Aguarda parecer na Comissão de Constituição e Justiça e de Cidadania da Câmara, com nova relatoria designada em 03/04/2025. Foi arquivado em 31/01/2019 e desarquivado em 20/03/2019."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T01:26:27Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=606454",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1230142",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei Complementar nº 101, de 2000"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "de7f4e198874672a",
+ "hash_tramitacao": "1d2955e58dc5a648",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Lei de Responsabilidade Fiscal fixa limites para o gasto com servidores ativos, aposentados e pensionistas, calculados como percentual da receita de cada governo. Ela vale para União, estados, Distrito Federal e municípios.",
+  "na_pratica": [
+   "Governos passam a calcular o gasto total com pessoal uma vez por ano, ao final do ano do orçamento.",
+   "Os limites de gasto com pessoal passam a ser verificados até o fim dos quatro primeiros meses do ano seguinte ao da apuração.",
+   "Deixa de haver a checagem a cada quatro meses ao longo do ano."
+  ],
+  "hoje": "Hoje o gasto com pessoal é a soma do mês de referência com os 11 meses anteriores, e o cumprimento dos limites é verificado ao final de cada quadrimestre.",
+  "segundo_o_autor": "Segundo a justificação, prefeitos e governadores relatam que a checagem a cada quatro meses torna imprevisível o planejamento do ano. O autor cita como exemplo as negociações salariais com servidores, que travam porque uma queda de receita em um quadrimestre pode estourar o limite. Segundo ele, a apuração anual dá previsibilidade sem abrir mão do controle dos gastos.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-23T01:26:27Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

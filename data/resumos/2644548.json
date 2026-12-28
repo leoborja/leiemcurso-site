@@ -1,0 +1,49 @@
+{
+ "id": 2644548,
+ "titulo": "Limita a 20% do valor de mercado a franquia cobrada em seguros de celular",
+ "tldr": [
+  "A soma de franquia e outras cobranças do segurado por um mesmo sinistro não poderá passar de 20% do valor médio de mercado do aparelho, calculado com preços de várias lojas. O segurado escolhe entre aparelho novo ou recondicionado.",
+  "Quem contrata seguro de celular e as seguradoras que vendem esse tipo de seguro.",
+  "Aguarda parecer do relator na Comissão de Defesa do Consumidor da Câmara. O prazo de emendas terminou em 04/12/2026 sem emendas."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:22:47Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2644548",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3174848",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 15.040, de 2024"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "a0d08f2710a7badd",
+ "hash_tramitacao": "b596790421b70630",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "No seguro, o cliente paga um valor (o prêmio) e a seguradora cobre riscos como roubo ou quebra. A franquia é a parte do prejuízo que o próprio segurado paga quando aciona o seguro.",
+  "na_pratica": [
+   "Seguradoras devem calcular o valor do aparelho com preços à vista de pelo menos 5 lojas independentes, quando houver, descartando o maior e o menor preço.",
+   "Seguradoras não podem usar só o preço sugerido pelo fabricante, o de uma única loja ou o valor pago na compra.",
+   "A seguradora deve entregar ao segurado a memória de cálculo, com lojas, preços e método, antes de cobrar a franquia.",
+   "Aparelho recondicionado entregue na reposição deve ter bateria com pelo menos 80% da capacidade, e a franquia não pode ser calculada pelo preço de um novo."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, seguradoras podem calcular a franquia sobre valores acima do preço real do celular, como o preço sugerido ou o de uma só loja. O autor cita o exemplo de um aparelho vendido perto de R$ 5.000,00 cuja franquia seria calculada sobre R$ 7.000,00 ou R$ 8.000,00. Segundo ele, o limite de 20% e o método de cálculo resolvem isso sem acabar com a franquia.",
+  "depende_de": "Os contratos devem se adaptar quando a lei entrar em vigor; o órgão fiscalizador de seguros pode criar critérios extras, sem reduzir a proteção.",
+  "gerado_em": "2026-12-23T00:22:47Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

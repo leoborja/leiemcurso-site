@@ -1,0 +1,50 @@
+{
+ "id": 2283868,
+ "titulo": "Define regras para declarar e enfrentar emergências de saúde pública no país",
+ "tldr": [
+  "Cria regras para União, estados e municípios declararem emergência de saúde e adotarem isolamento, quarentena e restrições. Torna crime o agente público deixar de agir para controlar a emergência.",
+  "Ministério da Saúde, secretarias estaduais e municipais de saúde, profissionais de saúde, agentes públicos e a população em geral.",
+  "Está na Comissão de Saúde da Câmara, tramitando junto com outro projeto. Em 29/08/2024 voltou ao relator, a pedido, para refazer o parecer."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T01:27:57Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2283868",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2015203",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Decreto-Lei nº 2.848, de 1940",
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "35b8a0db2111dbc4",
+ "hash_tramitacao": "beed4652c510d077",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Emergência em saúde pública é a situação, como uma epidemia, que exige medidas urgentes de controle. As autoridades de saúde do SUS nos três níveis de governo são quem decide essas medidas.",
+  "na_pratica": [
+   "O Ministério da Saúde pode declarar emergência nacional, com área e prazo, e ela passa a valer como calamidade pública.",
+   "Estados e municípios podem declarar emergência local; a municipal precisa de confirmação do estado.",
+   "Quem descumprir as regras comete infração sanitária e fica sujeito a penas administrativas.",
+   "O agente público que deixar de adotar medida de controle da emergência fica sujeito à pena do crime culposo de causar epidemia."
+  ],
+  "hoje": "O Código Penal pune com reclusão de dez a quinze anos quem causa epidemia espalhando germes; se for sem intenção, a pena é de detenção de um a dois anos, ou de dois a quatro anos se houver morte.",
+  "segundo_o_autor": "Segundo a justificação, a pandemia de Covid-19 mostrou a falta de uma lei permanente para emergências de saúde, já que a lei feita para ela perdeu a validade. O autor afirma que o texto dá às autoridades regras para responder rápido a esta e a futuras emergências, respeitando a estrutura do SUS. Ele cita que a Covid-19 acumulava mais de 15 milhões de casos no Brasil em 2021.",
+  "depende_de": "Entra em vigor na publicação; limites para declarar emergência e seguro para equipes de campo dependem de regulamento.",
+  "gerado_em": "2026-12-23T01:27:57Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

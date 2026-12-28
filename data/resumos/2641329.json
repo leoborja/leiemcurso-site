@@ -1,0 +1,45 @@
+{
+ "id": 2641329,
+ "titulo": "Cria indenização automática ao consumidor quando falta energia elétrica por tempo prolongado",
+ "tldr": [
+  "Quem fica sem luz além do limite definido pela agência reguladora passa a receber compensação sem precisar pedir, em crédito na conta ou pagamento eletrônico.",
+  "Consumidores de energia elétrica, distribuidoras de energia e a Agência Nacional de Energia Elétrica.",
+  "Tramita junto com o PL 6491/2025 na Comissão de Minas e Energia, onde foi recebido em 25/11/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:09:31Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2641329",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3165253",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "b4468041d8c95ab4",
+ "hash_tramitacao": "ee892eec433d8b67",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A energia elétrica é entregue por concessionárias, empresas que exploram o serviço por contrato com o poder público, sob regras da Agência Nacional de Energia Elétrica (Aneel).",
+  "na_pratica": [
+   "Concessionárias devem pagar a compensação automaticamente, proporcional à duração da falta de luz, em crédito na conta seguinte ou pagamento imediato.",
+   "Em quedas acima de 12 horas ou que afetem serviços essenciais, o pagamento deve sair em até 5 dias úteis.",
+   "Regiões remotas ou com falhas frequentes podem ter valores maiores e prazos menores para ativar a compensação.",
+   "Concessionárias não podem repassar o custo à conta de luz sem avaliação específica da agência."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, as indenizações atuais por falta de luz são pequenas, lentas e pouco transparentes, e o prejuízo fica com o consumidor. O autor afirma que o pagamento automático e proporcional muda isso e estimula as concessionárias a investir em manutenção. Ele cita a Região Norte e apagões em São Paulo como exemplos.",
+  "depende_de": "A Aneel deve regulamentar em 180 dias, definindo prazos e cálculo dos valores; o Poder Executivo envia relatório anual ao Congresso.",
+  "gerado_em": "2026-12-22T04:09:31Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

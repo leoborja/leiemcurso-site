@@ -1,0 +1,47 @@
+{
+ "id": 2497404,
+ "titulo": "Aumenta para R$ 2.428,80 a faixa de renda mensal isenta do imposto de renda",
+ "tldr": [
+  "A partir de maio de 2025, quem tem base de cálculo mensal de até R$ 2.428,80 fica isento, e as demais faixas da tabela são ajustadas.",
+  "Pessoas que pagam imposto de renda sobre salários e outros rendimentos mensais.",
+  "Perdeu a validade após o prazo final de 25/08/2025, sem votação. O fim do prazo para regular seus efeitos foi comunicado em 14/10/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T01:34:40Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2497404",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2886866",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 11.482, de 2007"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "ed0a4b79ddfbeacb",
+ "hash_tramitacao": "854ceee5b403717a",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A tabela progressiva do imposto de renda define quanto se desconta por mês conforme a renda. Ela é usada no desconto em folha e no carnê-leão.",
+  "na_pratica": [
+   "Rendas mensais até R$ 2.428,80 passam a ter alíquota zero.",
+   "Entre R$ 2.428,81 e R$ 2.826,65 a alíquota é 7,5%; até R$ 3.751,05, 15%; até R$ 4.664,68, 22,5%; acima disso, 27,5%."
+  ],
+  "hoje": "Segundo a exposição de motivos, antes a alíquota zero valia para base de cálculo de até R$ 2.259,20 por mês.",
+  "segundo_o_autor": "Segundo a exposição de motivos, o objetivo é reduzir o imposto sobre as rendas mais baixas, com isenção total para quem ganha até R$ 3.036,00. O governo afirma que isso aumenta a renda disponível das famílias. Ele cita redução de receita de R$ 3,29 bilhões em 2025.",
+  "depende_de": "Entrou em vigor na publicação, com a nova tabela valendo a partir de maio de 2025.",
+  "gerado_em": "2026-12-23T01:34:40Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

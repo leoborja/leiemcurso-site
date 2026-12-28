@@ -1,0 +1,45 @@
+{
+ "id": 2202300038,
+ "titulo": "Limita o crescimento anual dos gastos do Estado à inflação medida pelo IPCA",
+ "tldr": [
+  "Os gastos do Estado de Minas, exceto dívida, só poderão crescer de um ano para outro até a inflação, durante os três anos seguintes ao pedido de adesão ao Regime de Recuperação Fiscal.",
+  "O Governo de Minas Gerais, seus órgãos e o orçamento estadual.",
+  "Aguarda votação em 1º turno no Plenário. A Comissão de Fiscalização Financeira aprovou parecer favorável, com substitutivo, em 06/12/2023. Último andamento em 04/04/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T23:39:45Z",
+ "revisado": false,
+ "url_fonte": "https://www.almg.gov.br/projetos-de-lei/PLC/38/2023",
+ "url_inteiro_teor": "https://www.almg.gov.br/atividade-parlamentar/projetos-de-lei/texto/?tipo=PLC&num=38&ano=2023",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "102a541d7a458893",
+ "hash_tramitacao": "b85131fcc8a50ad6",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Regime de Recuperação Fiscal é um programa federal para estados endividados, que suspende parte do pagamento da dívida com a União em troca de medidas de ajuste. Uma das exigências é limitar o aumento dos gastos.",
+  "na_pratica": [
+   "O Estado só pode aumentar os gastos sem dívida de um ano para o outro até a variação do IPCA, por três anos após o pedido de adesão ao regime.",
+   "Ficam fora do limite os repasses obrigatórios aos municípios, gastos pagos com emendas parlamentares federais, doações e transferências voluntárias.",
+   "Também ficam fora os gastos extras em saúde e educação quando os mínimos constitucionais crescerem acima da inflação.",
+   "A Secretaria de Estado de Fazenda verifica se o limite foi cumprido, e o projeto de orçamento deve trazer os valores máximos permitidos."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "",
+  "depende_de": "Entra em vigor na publicação; o ano usado como base de cálculo será definido pelo Poder Executivo.",
+  "gerado_em": "2026-12-22T23:39:45Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

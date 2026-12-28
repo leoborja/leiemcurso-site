@@ -1,0 +1,45 @@
+{
+ "id": 1201900187,
+ "titulo": "Define regras para o atendimento telefônico ao consumidor de empresas que atuam em Minas Gerais",
+ "tldr": [
+  "Os SACs por telefone passam a ter de funcionar o dia todo, todos os dias, de graça, pôr atendente na linha em até sessenta segundos e resolver reclamações em até cinco dias úteis, sob pena de multa.",
+  "Empresas que vendem produtos ou prestam serviços em Minas Gerais, concessionárias de serviço público estadual e consumidores.",
+  "Aguarda parecer de 1º turno na Comissão de Constituição e Justiça. Em 30/06/2026, o PL 5840/2026 foi anexado a ele."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T03:06:04Z",
+ "revisado": false,
+ "url_fonte": "https://www.almg.gov.br/projetos-de-lei/PL/187/2019",
+ "url_inteiro_teor": "https://www.almg.gov.br/atividade-parlamentar/projetos-de-lei/texto/?tipo=PL&num=187&ano=2019",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "966a31cf1b063e87",
+ "hash_tramitacao": "d815deaf479c2fa5",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Serviço de Atendimento ao Consumidor (SAC) é o canal telefônico das empresas para informações, reclamações e cancelamentos. As multas previstas iriam para o Fundo Estadual de Proteção ao Consumidor.",
+  "na_pratica": [
+   "Empresas devem pôr opções de reclamação, cancelamento e falar com atendente no início do menu, e só podem oferecer chat se também tiverem telefone.",
+   "O consumidor recebe número de protocolo no início da ligação, e a gravação deve ser guardada por pelo menos seis meses.",
+   "Pedidos de cancelamento têm efeito imediato, e a empresa não pode transferir a ligação nesses casos nem nas reclamações.",
+   "Quem descumprir paga multa de 500 a 1.000.000 Ufemgs, conforme a gravidade e o porte da empresa."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, os SACs atendem pedidos de informação, reclamação e cancelamento e precisam de regras em lei. O autor afirma que o Estado pode legislar sobre consumo porque não há lei federal sobre o tema, e que o decreto federal existente não basta para dar segurança jurídica.",
+  "depende_de": "Entra em vigor cento e vinte dias depois de publicada.",
+  "gerado_em": "2026-12-15T03:06:03Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

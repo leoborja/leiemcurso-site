@@ -1,0 +1,47 @@
+{
+ "id": 2262945,
+ "titulo": "Limita os casos em que o STF pode julgar ações por falta de lei exigida pela Constituição",
+ "tldr": [
+  "O STF fica impedido de julgar essas ações sobre assuntos que tramitaram no Congresso nos últimos 5 anos e quando o pedido se basear só em princípios gerais da Constituição.",
+  "O Supremo Tribunal Federal, o Congresso Nacional e os órgãos e entidades que podem propor esse tipo de ação.",
+  "Aprovado pela Comissão de Constituição e Justiça da Câmara em 28/08/2024, sem ir ao Plenário. Foi enviado ao Senado em 10/12/2024 e aguarda análise lá."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:10:13Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2262945",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1930535",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.868, de 1999"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "e6b5a905477160ad",
+ "hash_tramitacao": "9da3d55d0b3e88d1",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A ação direta de inconstitucionalidade por omissão é um processo no STF para cobrar uma lei ou medida que a Constituição exige e que não foi feita. Podem propô-la os mesmos legitimados que propõem as demais ações de controle de constitucionalidade.",
+  "na_pratica": [
+   "O STF deixa de poder receber ação por omissão sobre assunto que tenha tramitado no Congresso, em qualquer fase e em qualquer das Casas, nos últimos 5 anos.",
+   "O STF também deixa de poder julgar ação por omissão baseada apenas em normas da Constituição que sejam só princípios gerais."
+  ],
+  "hoje": "A lei em vigor só define quem pode propor a ação por omissão e não traz essas duas restrições.",
+  "segundo_o_autor": "Segundo a justificação, o Judiciário tem usado princípios abstratos da Constituição para suprir lacunas legais e acaba ocupando espaço que cabe ao Legislativo. O autor afirma que, se o assunto foi debatido no Congresso nos últimos 5 anos, não há omissão do Parlamento. Ele argumenta ainda que princípios servem para orientar a interpretação e não podem obrigar o legislador a criar leis.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-23T00:10:13Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

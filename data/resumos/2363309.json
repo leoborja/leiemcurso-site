@@ -1,0 +1,46 @@
+{
+ "id": 2363309,
+ "titulo": "Determina que não há ICMS quando a empresa transfere mercadoria entre seus próprios estabelecimentos",
+ "tldr": [
+  "A transferência de mercadoria entre lojas, fábricas ou depósitos da mesma empresa deixa de gerar ICMS, e a empresa mantém os créditos do imposto pago antes. Ela pode optar por tratar a transferência como tributada.",
+  "Empresas com mais de um estabelecimento que pagam ICMS, e os estados e o Distrito Federal, que cobram o imposto.",
+  "Virou a Lei Complementar 204, de 28/12/2023, com vetos. O Congresso derrubou o veto em 12/06/2024, e a parte vetada foi promulgada."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T00:16:27Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2363309",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2274856",
+ "inteiro_teor": "completo",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/leis/lcp/Lcp204.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "f48c981cebd58973",
+ "hash_tramitacao": "2967f166c9e14587",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O ICMS é o imposto estadual sobre circulação de mercadorias e alguns serviços, cobrado pelos estados e pelo Distrito Federal. A Lei Kandir traz as regras nacionais desse imposto.",
+  "na_pratica": [
+   "Empresas que mandam mercadoria de um estabelecimento para outro seu não pagam ICMS nessa saída.",
+   "Em transferências entre estados, o estado de destino garante o crédito do imposto até o limite da alíquota interestadual, e o estado de origem garante a diferença.",
+   "A empresa pode escolher tratar a transferência como operação tributada, com as alíquotas internas ou interestaduais."
+  ],
+  "hoje": "Segundo a justificação, a Lei Kandir dizia que o ICMS era devido mesmo quando a mercadoria ia para outro estabelecimento do mesmo dono.",
+  "segundo_o_autor": "Segundo a justificação, a lei previa ICMS na simples transferência entre estabelecimentos do mesmo dono, embora não haja venda nesse caso. O autor afirma que o STJ e o STF já decidiram que essa transferência não gera o imposto, mas os fiscos estaduais seguem cobrando, o que leva empresas à Justiça. Segundo ele, o texto põe na lei esse entendimento. O projeto original, segundo a justificação, só afastava o fato gerador do imposto.",
+  "depende_de": "Entra em vigor em 1º de janeiro de 2024.",
+  "gerado_em": "2026-12-15T00:16:27Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

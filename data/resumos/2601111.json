@@ -1,0 +1,49 @@
+{
+ "id": 2601111,
+ "titulo": "Torna bancos responsáveis por prejuízos de golpes feitos com contas abertas ou usadas por fraudadores",
+ "tldr": [
+  "Bancos passam a responder pelos danos a consumidores lesados por golpes que usaram contas abertas com fraude ou sem checagem de identidade, mesmo sem prova de culpa, e cabe a eles provar que seguiram as regras.",
+  "Instituições financeiras e consumidores vítimas de fraudes e golpes que passam por contas bancárias.",
+  "Tramita junto com outro projeto (apensado) na Comissão de Defesa do Consumidor da Câmara, que recebeu o texto em 19/03/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T06:05:36Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2601111",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3079062",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.078, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "74dc6f9ab698a0e9",
+ "hash_tramitacao": "51a169bbd802acc0",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Código de Defesa do Consumidor trata os serviços bancários como relação de consumo. Responsabilidade objetiva significa que a empresa paga pelo dano sem que a vítima precise provar culpa dela.",
+  "na_pratica": [
+   "Bancos devem indenizar danos materiais e morais quando a conta usada no golpe foi aberta com documento falso, sem checagem de identidade ou teve movimentação suspeita ignorada.",
+   "O consumidor não precisa provar a falha do banco; o banco é quem deve provar que cumpriu as regras de identificação e prevenção de fraudes.",
+   "Alegar que a fraude foi feita por terceiros não livra o banco; só a culpa exclusiva do consumidor ou de alguém sem ligação com o serviço bancário.",
+   "Se mais de um banco participou da circulação do dinheiro, todos respondem juntos."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, golpes usam cada vez mais contas abertas com documentos falsos ou em nome de terceiros, e a falta de regra específica gera decisões judiciais divergentes. O autor afirma que o consumidor hoje precisa provar falhas internas dos bancos, o que é quase impossível. Segundo ele, o texto só coloca em lei o entendimento do Superior Tribunal de Justiça de que bancos respondem por fraudes ligadas à sua atividade.",
+  "depende_de": "Entra em vigor na publicação; o Conselho Monetário Nacional deve regulamentar regras de verificação, monitoramento e bloqueio de valores.",
+  "gerado_em": "2026-12-22T06:05:36Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

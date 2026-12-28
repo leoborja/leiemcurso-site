@@ -1,0 +1,49 @@
+{
+ "id": 2612712,
+ "titulo": "Permite à polícia acessar dados de conexão à internet sem ordem judicial em emergências",
+ "tldr": [
+  "Em casos como sequestro em curso ou risco iminente à vida, a polícia poderá obter endereços IP e registros de tráfego sem juiz, com aval de delegado e homologação judicial em até 48 horas. O conteúdo das mensagens segue protegido.",
+  "Usuários de internet, polícias, Ministério Público, Judiciário e provedores de conexão e de aplicações de internet.",
+  "Aguarda parecer na Comissão de Segurança Pública e Combate ao Crime Organizado. Em 01/12/2026, o PL 5338/2026 foi apensado a ele."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:00:14Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2612712",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3106665",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 12.965, de 2014"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "4738c848f4a73f20",
+ "hash_tramitacao": "d6a921c1842bd5b2",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Marco Civil da Internet é a lei que define direitos e deveres no uso da internet. Registro de conexão é a data, a hora, a duração e o endereço IP usado por um aparelho.",
+  "na_pratica": [
+   "Delegados podem autorizar por escrito o acesso imediato a dados de conexão em casos de risco à vida, sequestro, terrorismo iminente ou crime virtual em curso.",
+   "A autorização deve ser comunicada na hora ao Ministério Público e levada a um juiz em até 48 horas; sem homologação, os dados são destruídos.",
+   "Os dados podem ser guardados por até 30 dias, salvo decisão judicial, e o acesso a conteúdo de mensagens fica proibido.",
+   "Provedores devem criar em 60 dias canais seguros para esses pedidos, guardar registros por no mínimo 90 dias e recusar pedidos sem os requisitos."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, é preciso conciliar a proteção da vida e a segurança pública com a privacidade e o sigilo das comunicações. O autor afirma que a proposta limita a exceção a riscos iminentes e exige aval policial, aviso ao Ministério Público e homologação judicial em 48 horas. Ele diz que a proibição de acesso ao conteúdo, a auditoria e as punições evitam abusos.",
+  "depende_de": "Entra em vigor na publicação; o Poder Executivo, com Ministério Público e tribunais, deve editar regras técnicas em 120 dias.",
+  "gerado_em": "2026-12-22T04:00:14Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

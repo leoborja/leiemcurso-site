@@ -1,0 +1,47 @@
+{
+ "id": 503670,
+ "titulo": "Cria a Política Nacional de Assistência Estudantil para alunos de instituições federais",
+ "tldr": [
+  "A lei reúne em uma política nacional programas de moradia, alimentação, transporte, bolsas, saúde mental e acessibilidade para manter alunos estudando em universidades e institutos federais.",
+  "Estudantes de universidades e institutos federais, sobretudo os de baixa renda, e essas instituições e o Ministério da Educação.",
+  "Virou a Lei 14.914, de 03/07/2024, com vetos parciais. A Câmara aprovou o texto em 31/10/2023, e o Senado depois."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T00:08:29Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=503670",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=876823",
+ "inteiro_teor": "cortado",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/L14914.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "9383fc58e6ced3b1",
+ "hash_tramitacao": "a13d08edada425bb",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A assistência estudantil são apoios para o aluno conseguir permanecer no curso. A política é do Ministério da Educação, executada pelas universidades e institutos federais, com dinheiro do orçamento federal.",
+  "na_pratica": [
+   "Alunos de cursos presenciais federais podem receber apoio para moradia, alimentação, transporte, saúde, inclusão digital e creche para filhos.",
+   "Para o principal programa, o aluno deve cumprir um requisito, como ter vindo de escola pública, ter cota ou renda familiar por pessoa de até 1 salário mínimo.",
+   "Cada instituição define os critérios de seleção e a documentação exigida dos alunos.",
+   "A instituição que não informar os dados no sistema nacional de controle pode ter os repasses suspensos."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, ampliar o acesso à universidade não basta se a falta de dinheiro leva o aluno a abandonar o curso. A autora propõe um fundo público para cobrir moradia, alimentação, transporte, saúde e material de estudo. Ela afirma que o fundo desloca receitas sem renúncia fiscal. O projeto original criava um fundo de assistência ao estudante, e a lei saiu como uma política com vários programas.",
+  "depende_de": "Os gastos saem do orçamento do Ministério da Educação e das instituições; detalhes dependem de regulamento, e alunos estaduais só se houver verba.",
+  "gerado_em": "2026-12-15T00:08:29Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

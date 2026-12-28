@@ -1,0 +1,47 @@
+{
+ "id": 2348647,
+ "titulo": "Muda a regra que torna pais, tutores, inventariantes e outros responsáveis por impostos de terceiros",
+ "tldr": [
+  "Pais, tutores, inventariantes, tabeliães e outros terceiros só passam a ser cobrados por impostos alheios depois de esgotada a cobrança do próprio contribuinte.",
+  "Pais, tutores, curadores, inventariantes, administradores de bens, tabeliães, sócios de sociedades em liquidação e a Receita.",
+  "Tramita junto com outro projeto sobre o mesmo tema na Comissão de Finanças e Tributação da Câmara, onde chegou em 05/06/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T16:01:56Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2348647",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2235021",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 5.172, de 1966"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "a53deee79b413677",
+ "hash_tramitacao": "65230423e1b4f6dd",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Código Tributário Nacional define regras gerais de impostos. Ele prevê casos em que outra pessoa, como pais ou inventariantes, responde pelo imposto de quem não consegue pagar.",
+  "na_pratica": [
+   "Pais, tutores, inventariantes e demais terceiros listados passam a responder de forma subsidiária: só pagam depois que a cobrança do contribuinte se mostrar impossível.",
+   "A responsabilidade continua limitada aos atos em que esses terceiros intervieram ou às omissões pelas quais respondem."
+  ],
+  "hoje": "O código diz que esses terceiros respondem \"solidariamente\", isto é, junto com o contribuinte, quando não é possível cobrar o imposto dele.",
+  "segundo_o_autor": "Segundo a justificação, o código usa a palavra \"solidariamente\", mas a regra só vale quando não é possível cobrar o contribuinte, o que contradiz a própria definição de solidariedade no código. O autor afirma que a troca da palavra corrige o texto e garante que o contribuinte seja cobrado primeiro.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T16:01:56Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

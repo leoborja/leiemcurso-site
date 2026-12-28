@@ -1,0 +1,51 @@
+{
+ "id": 2611053,
+ "titulo": "Obriga avisar quando preço é definido por algoritmo e limita essa prática em bens essenciais",
+ "tldr": [
+  "Lojas e plataformas devem informar quando o preço for calculado por sistema automático. Fica proibido usar sistema automático para cobrar preço diferente por perfil do cliente em bens essenciais, como alimentos e remédios.",
+  "Consumidores e empresas que usam sistemas automáticos de preço, inclusive plataformas digitais.",
+  "Tramita junto ao projeto 494/2021 na Comissão de Defesa do Consumidor, onde chegou em 15/05/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T14:11:52Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2611053",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3102190",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.078, de 1990",
+  "Lei nº 13.709, de 2018",
+  "Lei nº 12.529, de 2011"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "542efc0a8fab7305",
+ "hash_tramitacao": "9a69bcbe90b80138",
+ "tentativa": 4,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Precificação algorítmica é o uso de programas de computador que definem ou mudam preços automaticamente, às vezes com base em dados do cliente. O Código de Defesa do Consumidor lista práticas proibidas aos vendedores.",
+  "na_pratica": [
+   "Fornecedores devem avisar de forma clara, no local da oferta, que o preço foi definido por algoritmo, e se usaram dados pessoais do cliente.",
+   "Fica proibido usar sistema automático com dados pessoais ou estimativa da renda do cliente para cobrar preços diferentes em alimentos, remédios, combustíveis, energia, água, higiene e transporte.",
+   "Mudar automaticamente o preço de bens essenciais em menos de 24 horas só por causa da demanda passa a ser prática abusiva.",
+   "A regra das 24 horas não vale para mudanças por variação comprovada de custos ou mudança de impostos."
+  ],
+  "hoje": "O Código de Defesa do Consumidor já proíbe aumentar preços sem justa causa e exigir vantagem excessiva, mas não trata de preços definidos por algoritmo.",
+  "segundo_o_autor": "Segundo a justificação, sistemas automáticos usam dados de compra, localização e capacidade de pagamento para dar preços diferentes a cada consumidor. O autor afirma que transparência e limites em bens essenciais evitam discriminação e a exploração de picos de procura. Ele cita lei do estado de Nova York que obriga avisar o uso de algoritmos nos preços.",
+  "depende_de": "Entra em vigor 180 dias após a publicação; outras exceções à regra das 24 horas dependem de regulamento.",
+  "gerado_em": "2026-12-22T14:11:52Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

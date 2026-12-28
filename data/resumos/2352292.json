@@ -1,0 +1,50 @@
+{
+ "id": 2352292,
+ "titulo": "Muda regras de cobrança e de conexão para quem gera a própria energia, como em painéis solares",
+ "tldr": [
+  "A distribuidora fica proibida de recusar um pedido de conexão por falta de documentos e passa a ter 30 dias para mudar a divisão dos créditos de energia. Também mudam a tarifa mínima, o custo de uso da rede e os prazos para conectar usinas.",
+  "Consumidores que geram a própria energia, distribuidoras de energia elétrica e a Agência Nacional de Energia Elétrica.",
+  "Tramita em conjunto com o PL 1113/2023. A Câmara aprovou em 10/05/2023 o pedido de urgência para o texto."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:22:47Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2352292",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2246677",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 14.300, de 2022",
+  "Lei nº 11.478, de 2007"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "4678237e8d23d049",
+ "hash_tramitacao": "e98e527cc340fc01",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Microgeração e minigeração distribuída são pequenas usinas, como painéis solares, instaladas por consumidores. A energia que sobra vira crédito para abater a conta, e a Agência Nacional de Energia Elétrica regula o sistema.",
+  "na_pratica": [
+   "Distribuidoras ficam proibidas de recusar pedidos de conexão por falta de documentos e devem dar 30 dias para o consumidor corrigir.",
+   "Consumidores com geração de até 1.200 W pagam no mínimo 50% menos de taxa mínima, e os participantes do programa social de energia renovável ficam isentos.",
+   "Quem tem microgeração deixa de pagar pelo uso da rede ao enviar energia. Para isso, só paga quem tem minigeração.",
+   "Nas usinas da regra de transição da lei de 2022, o prazo para pedir vistoria é de 120 dias na microgeração, 12 meses na minigeração solar e 30 meses na minigeração de outras fontes."
+  ],
+  "hoje": "A lei atual já manda a distribuidora avisar das pendências e dar 30 dias para corrigir, mas não proíbe expressamente que ela recuse o pedido.",
+  "segundo_o_autor": "Segundo a justificação, as mudanças deixam a lei atual mais fácil de entender e aplicar. O autor afirma que os objetivos da lei de 2022 são mantidos.",
+  "depende_de": "Entra em vigor na data de publicação. Para as unidades da regra de transição, a nova tarifa de uso da rede vale após a revisão tarifária da distribuidora seguinte à lei.",
+  "gerado_em": "2026-12-23T00:22:47Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

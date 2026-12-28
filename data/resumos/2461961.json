@@ -1,0 +1,49 @@
+{
+ "id": 2461961,
+ "titulo": "Troca o critério de idade por nova votação ou sorteio para desempatar eleições",
+ "tldr": [
+  "Em empate para presidente, governador ou prefeito, haverá nova votação entre os empatados em até trinta dias e, se persistir, sorteio público. Para senador, deputados e vereadores, o desempate será por sorteio.",
+  "Candidatos e eleitores em eleições com empate, a Justiça Eleitoral e o Tribunal Superior Eleitoral.",
+  "Aguarda designação de relator na Comissão de Constituição e Justiça e de Cidadania da Câmara desde 21/03/2025. Tramita com prioridade e vai ao Plenário."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T07:39:55Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2461961",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2483950",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 4.737, de 1965"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "6076f3502476374d",
+ "hash_tramitacao": "d54573579de9f850",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Código Eleitoral é a lei que organiza as eleições no Brasil e define, entre outras coisas, quem vence quando dois candidatos têm o mesmo número de votos.",
+  "na_pratica": [
+   "Em empate para presidente, governador ou prefeito, os eleitores votam de novo só entre os empatados, até trinta dias após o resultado oficial.",
+   "O sorteio público deve ocorrer em até cinco dias após confirmado o empate, com presença dos candidatos ou representantes e acesso da imprensa.",
+   "O Tribunal Superior Eleitoral define antes da eleição o método de sorteio, de preferência por ferramenta tecnológica.",
+   "Não cabe recurso contra o sorteio, salvo suspeita de fraude, apurada pela Justiça Eleitoral."
+  ],
+  "hoje": "Hoje, em caso de empate, é eleito o candidato mais idoso.",
+  "segundo_o_autor": "Segundo a justificação, o critério de idade não reflete a vontade do eleitor. O autor cita que, entre 2000 e 2020, foram registrados mais de 350 casos de empate, e menciona caso em Inhaúma (MG) em 2024. Segundo ele, nova votação e sorteio dão mais legitimidade ao resultado, como em países como Estados Unidos e Alemanha.",
+  "depende_de": "Os gastos saem do orçamento já previsto do Tribunal Superior Eleitoral para eleições, com remanejamento se preciso; o sorteio depende de regulamentação do tribunal.",
+  "gerado_em": "2026-12-22T07:39:55Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

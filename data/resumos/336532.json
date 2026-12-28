@@ -1,0 +1,49 @@
+{
+ "id": 336532,
+ "titulo": "Fixa prazo para a restituição do imposto de renda e juros por atraso no pagamento",
+ "tldr": [
+  "A Receita passa a ter de pagar a restituição do imposto de renda até o último dia útil de dezembro do ano da declaração. Depois disso, o valor tem juros de 0,33% por dia de atraso, limitados a 20%.",
+  "Pessoas físicas que pagaram imposto de renda a mais e têm restituição a receber, e a Receita Federal.",
+  "Veio do Senado em 22/11/2006 e tramita na Câmara. Está na Comissão de Constituição e Justiça, aguardando novo relator desde 06/03/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:08:54Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=336532",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=426145",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.250, de 1995"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "e84197e8bc074afe",
+ "hash_tramitacao": "4a057619de0cfbfc",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Na declaração anual do imposto de renda, a pessoa calcula se pagou de menos, e tem saldo a pagar, ou de mais, e tem valor a receber de volta, a restituição.",
+  "na_pratica": [
+   "A Receita deve pagar a restituição até o último dia útil de dezembro do ano em que a declaração é entregue.",
+   "A Receita não pode adiar a restituição por estar conferindo a declaração, mas pode cobrar depois diferenças que encontrar.",
+   "Restituições pagas depois desse prazo recebem juros de 0,33% por dia de atraso, com teto de 20%.",
+   "Em casos sob investigação ou declarações entregues ou corrigidas fora do prazo, não valem o prazo impreterível nem os juros de 0,33% ao dia."
+  ],
+  "hoje": "A lei diz que o saldo a pagar deve ser quitado até o último dia útil do mês de entrega da declaração, mas não fixa prazo para a restituição.",
+  "segundo_o_autor": "",
+  "depende_de": "Entra em vigor na publicação, com efeitos financeiros a partir de 1º de janeiro do ano seguinte.",
+  "gerado_em": "2026-12-23T00:08:54Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

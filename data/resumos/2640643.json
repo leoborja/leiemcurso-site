@@ -1,0 +1,49 @@
+{
+ "id": 2640643,
+ "titulo": "Muda as regras para a Justiça tomar bens de condenados que não conseguem provar renda compatível",
+ "tldr": [
+  "Define uma data fixa, a da denúncia, para comparar patrimônio e renda do condenado, permite alcançar bens passados a terceiros por fraude e prevê de forma expressa a regra na lei de lavagem de dinheiro.",
+  "Condenados por crimes com pena máxima acima de 6 anos, como crimes financeiros e lavagem de dinheiro, terceiros que receberam seus bens e o Ministério Público.",
+  "Aguarda relator na Comissão de Segurança Pública e Combate ao Crime Organizado da Câmara desde 05/11/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:44:44Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2640643",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3164397",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Decreto-Lei nº 2.848, de 1940",
+  "Lei nº 9.613, de 1998"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "52ca6c2124826f48",
+ "hash_tramitacao": "c63d4bdafdb9f9c4",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A perda alargada de bens permite à Justiça tomar do condenado a parte do patrimônio que não se explica pela renda legal dele. Vale para crimes com pena máxima acima de 6 anos e depende de pedido do Ministério Público.",
+  "na_pratica": [
+   "O juiz passa a comparar os bens e a renda legal do condenado até a data em que a denúncia foi apresentada.",
+   "Bens passados a terceiros podem ser tomados se houver indícios de fraude ou uso de laranjas, e o terceiro tem direito a se defender.",
+   "A lei de lavagem de dinheiro passa a prever de forma expressa a perda alargada, sempre com pedido do Ministério Público e decisão fundamentada."
+  ],
+  "hoje": "Hoje o patrimônio considerado inclui bens do condenado na data do crime ou recebidos depois e os doados ou vendidos a preço irrisório a terceiros desde o início da atividade criminosa. O condenado pode provar a origem lícita.",
+  "segundo_o_autor": "Segundo a justificação, a aplicação prática da perda alargada, criada em 2019, mostrou falta de clareza e decisões desiguais. O autor afirma que fixar uma data para a comparação reduz disputas e que garantir defesa a terceiros segue o entendimento dos tribunais. Segundo ele, a mudança mantém o limite de pena acima de seis anos e afasta tomada automática de bens na lavagem de dinheiro.",
+  "depende_de": "Entra em vigor 90 dias após a publicação.",
+  "gerado_em": "2026-12-23T00:44:44Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

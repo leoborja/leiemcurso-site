@@ -1,0 +1,48 @@
+{
+ "id": 2241826,
+ "titulo": "Devolve a pessoas de baixa renda parte de tributos federais pagos em compras",
+ "tldr": [
+  "Pessoas de baixa renda passam a ter direito à devolução de PIS/Pasep, Cofins e IPI pagos em compras, limitada a 50% do total de tributos informados na nota fiscal, que deve trazer o CPF do comprador.",
+  "Pessoas de família com renda por pessoa de até meio salário mínimo e a Receita Federal.",
+  "Aguarda designação de relator na Comissão de Finanças e Tributação da Câmara. Em 27/02/2025 recebeu outro projeto apensado."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T01:26:27Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2241826",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1870152",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 12.741, de 2012"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "1d51e87d0a9027ea",
+ "hash_tramitacao": "bdb1c7b563258043",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Os preços de produtos e serviços incluem tributos federais como PIS/Pasep, Cofins e IPI. Por lei, a nota fiscal deve informar o valor aproximado dos tributos embutidos no preço, como ICMS, ISS, IPI e Cofins.",
+  "na_pratica": [
+   "Pessoas de família com renda por pessoa igual ou menor que meio salário mínimo podem receber de volta PIS/Pasep, Cofins e IPI, até 50% do total de tributos informados na nota.",
+   "Notas sem o CPF do comprador, inválidas ou emitidas com fraude não geram devolução.",
+   "A Receita Federal define a forma, os limites, a periodicidade e os casos de suspensão ou cancelamento do benefício."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, os tributos sobre consumo não diferenciam a capacidade de pagamento do comprador e pesam sobre a população de baixa renda. O autor afirma que a devolução de parte dos tributos protege essa população dos efeitos da pandemia de COVID-19. Ele diz adotar a solução das propostas de reforma tributária em debate e o critério de baixa renda do benefício assistencial de prestação continuada.",
+  "depende_de": "Depende de ato do Secretário da Receita Federal sobre forma e condições; o texto não indica a fonte dos recursos.",
+  "gerado_em": "2026-12-23T01:26:27Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "id": 2499986,
+ "titulo": "Define onde registrar contratos derivativos que não ficam guardados em depositária central",
+ "tldr": [
+  "Derivativos fora do depósito centralizado passam a ter de ser registrados em entidades autorizadas. Os demais valores mobiliários seguem a regra geral do depósito centralizado.",
+  "Investidores, emissores, bolsas, mercados de balcão, registradoras, o Banco Central e a Comissão de Valores Mobiliários.",
+  "Aguarda designação de relatoria na Comissão de Finanças e Tributação. Em 06/08/2025, a comissão aprovou um pedido de audiência pública sobre o projeto."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T14:56:10Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2499986",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2890980",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 12.810, de 2013"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "80d25337fde0f995",
+ "hash_tramitacao": "ba2f8af10d104c89",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Derivativos são contratos financeiros cujo valor depende de outro ativo, como dólar ou ações. O Banco Central e a Comissão de Valores Mobiliários autorizam e fiscalizam as entidades que registram essas operações.",
+  "na_pratica": [
+   "Contratos derivativos que não ficam em depositária central passam a ter de ser registrados em entidades autorizadas pelo Banco Central ou pela Comissão de Valores Mobiliários.",
+   "O registro deve guardar e divulgar preços e volumes das operações, e o sigilo legal não pode esconder esses dados.",
+   "Os demais valores mobiliários, qualquer que seja a forma de oferta, seguem a regra geral de ficar guardados em depositária central."
+  ],
+  "hoje": "Hoje, a lei diz que o registro de ativos e valores mobiliários inclui guardar e divulgar informações das transações, respeitados os sigilos legais, sem regra própria para derivativos fora da depositária.",
+  "segundo_o_autor": "Segundo a justificação, a lei atual não diz onde registrar valores mobiliários fora do depósito central, como alguns derivativos, e isso gera incerteza no mercado. Para o autor, o texto define que esses contratos sejam registrados e acompanhados por entidades preparadas. Ele afirma que isso evita conflito de funções entre bolsas, depositárias e registradoras.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T14:56:10Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

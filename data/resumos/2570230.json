@@ -1,0 +1,51 @@
+{
+ "id": 2570230,
+ "titulo": "Cria sistema que junta financiamento da casa própria com poupança para a aposentadoria",
+ "tldr": [
+  "Cria um fundo nacional em que parte do que o comprador de imóvel que aderir paga vira reserva individual para o futuro. Ao quitar o imóvel, ele pode resgatar o saldo, e há regras para informais e MEIs.",
+  "Quem financia a casa própria, trabalhadores informais, MEIs, famílias sem renda formal, bancos, Caixa e o FGTS.",
+  "Aguarda parecer na Comissão de Previdência, Assistência Social, Infância, Adolescência e Família da Câmara, que nomeou nova relatora em 08/06/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T07:14:15Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2570230",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3018437",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 8.036, de 1990",
+  "Lei nº 4.380, de 1964",
+  "Lei nº 8.213, de 1991"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "643cd24ce6f7ce52",
+ "hash_tramitacao": "5b9ffc2bb35c0654",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O texto cria o Fundo Nacional de Previdência Habitacional, separado do Tesouro e com conta individual por participante. O dinheiro viria dos participantes, de depósitos voluntários, do FGTS, do orçamento e de rendimentos. Um conselho do governo, do Congresso e de setores privados o administraria.",
+  "na_pratica": [
+   "Compradores que aderirem ao sistema, com financiamento pelo SAC, em que a parcela cai com o tempo, direcionam ao fundo a diferença que deixam de pagar.",
+   "O fundo passa a ser fiscalizado pelo TCU, pela Controladoria-Geral da União e pela Previc, órgão que supervisiona a previdência complementar.",
+   "O texto cria também um fundo garantidor de inclusão habitacional, voltado a informais, MEIs e famílias vulneráveis.",
+   "Quem já tem financiamento pode pedir para aderir ao fundo, conforme critérios do conselho gestor."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, informais, MEIs e famílias vulneráveis ficam fora do crédito para a casa própria. O sistema transformaria o valor já gasto com moradia em casa própria e reserva para a aposentadoria, sem cobrança nova nem mais dívida. O autor diz ter se inspirado em modelos do México, de Singapura e da China e afirma que o fundo não tira recursos do FGTS.",
+  "depende_de": "O Poder Executivo deve regulamentar a lei em 180 dias; o dinheiro vem dos participantes, de repasses do FGTS, do orçamento federal e de rendimentos do fundo.",
+  "gerado_em": "2026-12-22T07:14:15Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

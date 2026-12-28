@@ -1,0 +1,50 @@
+{
+ "id": 2654174,
+ "titulo": "Proíbe saques e pagamentos em dinheiro vivo com recursos de emendas parlamentares",
+ "tldr": [
+  "Todo pagamento com dinheiro de emendas parlamentares passa a ser feito só por meio eletrônico rastreável, como transferência ou pagamento instantâneo. Bancos devem bloquear saques em espécie nessas contas.",
+  "União, estados, municípios, entidades e empresas que recebem emendas, bancos, Banco Central, Coaf e tribunais de contas.",
+  "Apresentado em 16/11/2026 e renumerado como projeto de lei complementar; aguarda despacho do presidente da Câmara e está sujeito à análise do Plenário."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T01:36:57Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2654174",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3196504",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 4.320, de 1964",
+  "Lei Complementar nº 101, de 2000"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "dd77f085a095bbd1",
+ "hash_tramitacao": "0f7eb0f00e0272a4",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Emendas parlamentares são partes do orçamento indicadas por deputados e senadores para obras e serviços, repassadas a estados, municípios e entidades. O Coaf é o órgão federal que monitora movimentações financeiras suspeitas.",
+  "na_pratica": [
+   "Entes, entidades e empresas contratadas não podem sacar nem pagar em dinheiro físico, inclusive a fornecedores e subcontratados; o ato feito assim é nulo.",
+   "Bancos devem identificar contas com dinheiro de emendas, bloquear saques em espécie e avisar os órgãos de controle de tentativas.",
+   "Tribunais de contas e controladorias devem acompanhar a execução em tempo real e publicar os dados em formato aberto.",
+   "Quem descumprir fica sujeito às punições já previstas em lei, como as de improbidade e as penais."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o uso de dinheiro vivo dificulta saber o destino final das emendas e facilita desvios e lavagem. O autor afirma que o texto transforma em lei decisão do STF que proibiu esses saques e deu 60 dias ao Banco Central para regulamentar. Ele diz que envolver os bancos permite prevenir, sem depender só de fiscalização posterior.",
+  "depende_de": "Entra em vigor na publicação; o Banco Central, com o Coaf, deve regulamentar os procedimentos técnicos em 60 dias.",
+  "gerado_em": "2026-12-15T01:36:56Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "id": 2448898,
+ "titulo": "Obriga a Justiça Eleitoral a criar aplicativo com informações públicas sobre políticos e candidatos",
+ "tldr": [
+  "O Tribunal Superior Eleitoral passa a manter um aplicativo com condenações cíveis, eleitorais e criminais, julgamento de contas, cassações e impeachments de quem tem mandato ou pediu registro de candidatura.",
+  "Prefeitos, governadores, presidente, vereadores, deputados, senadores, candidatos, a Justiça Eleitoral e os eleitores.",
+  "Pronto para votação na Comissão de Constituição e Justiça e de Cidadania da Câmara, onde a relatoria deu parecer favorável com texto substitutivo em 24/11/2025. Depois segue ao Plenário."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T14:30:05Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2448898",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2454141",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "155b3a1ecaf63eb2",
+ "hash_tramitacao": "6e96a6e2db016c4f",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Tribunal Superior Eleitoral é o órgão máximo da Justiça Eleitoral, que recebe os pedidos de registro de candidatura. Segundo o autor, o texto é lei complementar porque a Constituição exige esse tipo de lei para tratar das funções dos tribunais eleitorais.",
+  "na_pratica": [
+   "O Tribunal Superior Eleitoral deve oferecer aplicativo de celular com dados de quem exerce mandato no Executivo e no Legislativo e de quem pediu registro de candidatura.",
+   "O aplicativo deve mostrar condenações cíveis, eleitorais e criminais em qualquer instância, mesmo as que não tornam a pessoa inelegível.",
+   "Os dados devem ser atualizados em até um mês após a publicação da informação original, e é proibido divulgar dados pessoais ou íntimos.",
+   "A Justiça Eleitoral obtém as condenações direto do Judiciário e pode pedir as demais informações a outros órgãos ou aos próprios políticos."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o eleitor precisa ter acesso às informações públicas sobre seus representantes para escolher. O autor afirma que reunir esses dados em um só aplicativo, de forma simples e direta, garante esse acesso sem expor dados pessoais. Segundo ele, o Tribunal Superior Eleitoral é o órgão mais indicado porque a maior parte das informações já está no Judiciário.",
+  "depende_de": "Entra em vigor na data de publicação; o texto não fixa prazo para o aplicativo ficar pronto.",
+  "gerado_em": "2026-12-22T14:30:05Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

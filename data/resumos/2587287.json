@@ -1,0 +1,50 @@
+{
+ "id": 2587287,
+ "titulo": "Cria programa que permite destinar parte do Imposto de Renda a projetos de segurança pública",
+ "tldr": [
+  "Pessoas poderão abater até 6% do Imposto de Renda devido, e empresas do lucro real até 4%, com doações ou patrocínios a projetos de segurança pública aprovados pelo governo federal.",
+  "Contribuintes do Imposto de Renda, ONGs, escolas e institutos de pesquisa, empresas de tecnologia, órgãos públicos e associações de bairro.",
+  "Tramita junto com o PL 5113/2019. Foi recebido por comissão da Câmara em 15/01/2026 e publicado em 03/02/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T14:21:30Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2587287",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3051266",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.756, de 2018",
+  "Lei nº 13.675, de 2018"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "5d8ad8ef15a1a484",
+ "hash_tramitacao": "c352f9a4da17faf4",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Fundo Nacional de Segurança Pública é um fundo federal que recebe dinheiro de loterias, do orçamento, de doações e de bens tirados do crime, e financia polícias, equipamentos, prevenção e capacitação.",
+  "na_pratica": [
+   "Pessoas físicas podem abater do Imposto de Renda o que doarem a projetos do programa, até 6% do imposto devido.",
+   "Empresas tributadas pelo lucro real podem abater até 4% do imposto devido, sem somar esse abatimento a outros incentivos.",
+   "O doador não pode receber vantagem nem doar a si mesmo, a sócios, a parentes até segundo grau ou a entidades ligadas a ele.",
+   "Quem não prestar contas anualmente ou usar mal o dinheiro tem os benefícios suspensos até regularizar, e proponente e beneficiário respondem juntos."
+  ],
+  "hoje": "Hoje as doações ao fundo já são aceitas, mas a lei não menciona dinheiro vindo de incentivos fiscais entre as fontes do fundo.",
+  "segundo_o_autor": "Segundo a justificação, a segurança pública aparece em pesquisas como a maior preocupação dos brasileiros. O autor propõe copiar o modelo da Lei Rouanet, que permite destinar parte do Imposto de Renda à cultura, e pergunta por que a segurança não teria o mesmo benefício. Ele afirma que a gestão pelo fundo, junto com os estados, alinha os projetos às necessidades locais, e que conta bancária específica e prestação de contas garantem controle.",
+  "depende_de": "Depende de regulamentação pelo Poder Executivo; a perda de arrecadação deve ser compensada conforme a Lei de Responsabilidade Fiscal.",
+  "gerado_em": "2026-12-22T14:21:30Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

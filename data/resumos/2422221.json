@@ -1,0 +1,49 @@
+{
+ "id": 2422221,
+ "titulo": "Permite cancelar assinatura e parar débito automático se o serviço parar por mais de cinco dias",
+ "tldr": [
+  "Se a empresa interromper sem motivo um serviço por assinatura por mais de cinco dias, o consumidor pode cancelar o contrato, e o banco ou operadora do cartão deve suspender as cobranças automáticas logo após o pedido.",
+  "Consumidores de planos, assinaturas e mensalidades pagas por débito automático, empresas que vendem esses serviços e instituições de pagamento.",
+  "Aguarda parecer na Comissão de Defesa do Consumidor da Câmara. O prazo de emendas terminou em 07/05/2024 sem emendas."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:23:14Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2422221",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2397429",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.078, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "6881f77339011b1d",
+ "hash_tramitacao": "142008b278bfcff5",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Código de Defesa do Consumidor reúne os direitos de quem compra produtos ou contrata serviços. O projeto trata de contratos com cobrança recorrente, como academias e serviços por assinatura.",
+  "na_pratica": [
+   "Consumidores podem cancelar o contrato sozinhos se o serviço for interrompido sem motivo por mais de cinco dias, depois de notificar a empresa.",
+   "A instituição que faz a cobrança deve suspender os débitos automáticos após o pedido do consumidor, seja qual for o meio de pagamento.",
+   "A instituição de pagamento tem vinte e quatro horas para avisar a empresa sobre a suspensão.",
+   "A empresa pode cobrar o valor proporcional entre o início do ciclo de cobrança e o pedido de suspensão, e eventual saldo restante na forma do contrato."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, há consumidores que continuam pagando por serviços que pararam de ser prestados, como academias que fecham sem aviso. O autor afirma que algumas empresas tornam o cancelamento difícil. Segundo ele, o direito de cancelar com suspensão imediata das cobranças preenche uma lacuna do Código de Defesa do Consumidor. Ele relaciona a proposta a uma regra do Código Civil sobre o fim de contratos por vontade de uma das partes.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-22T15:23:13Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

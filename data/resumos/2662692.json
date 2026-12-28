@@ -1,0 +1,50 @@
+{
+ "id": 2662692,
+ "titulo": "Obriga dono do imóvel a avisar fiador de atraso no aluguel e permite ao fiador pedir despejo",
+ "tldr": [
+  "O proprietário tem 30 dias para avisar o fiador de aluguel atrasado. Com 2 aluguéis em atraso, o fiador pode cobrar a ação de despejo e, se o dono não agir, entrar ele mesmo com ela.",
+  "Fiadores, inquilinos e proprietários de imóveis alugados, residenciais e comerciais.",
+  "Apresentado na Câmara em 08/12/2026, ainda sem envio às comissões."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T01:25:38Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662692",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3211424",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.245, de 1991",
+  "Lei nº 10.406, de 2002"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "eb85c7a4b6ca4b08",
+ "hash_tramitacao": "0f00d8354195f229",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O fiador assina o contrato de aluguel e responde pela dívida se o inquilino não pagar. A Lei do Inquilinato regula os aluguéis de imóveis urbanos.",
+  "na_pratica": [
+   "Proprietários devem avisar o fiador por escrito sobre aluguel ou encargo atrasado em até 30 dias; sem aviso, o fiador não paga multa e juros do período sem comunicação.",
+   "Fiadores podem, com 2 ou mais aluguéis atrasados, notificar o proprietário para entrar com ação de despejo em 30 dias.",
+   "Se o proprietário não agir nesse prazo, o fiador pode pedir o despejo em nome próprio e só responde pelas dívidas vencidas até então.",
+   "Cláusulas do contrato que limitem esses direitos do fiador passam a ser nulas."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, só o proprietário pode pedir o despejo por falta de pagamento, e quem tem fiador com dinheiro não tem pressa, deixando a dívida crescer. O autor afirma que muitos fiadores só descobrem o atraso ao serem processados. Ele compara com o Código Civil, que já permite ao fiador fazer andar a cobrança quando o credor demora.",
+  "depende_de": "Entra em vigor 60 dias depois de publicada e vale para aluguéis que vencerem depois disso, inclusive em contratos em curso.",
+  "gerado_em": "2026-12-15T01:25:38Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

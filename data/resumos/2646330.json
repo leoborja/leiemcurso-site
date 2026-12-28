@@ -1,0 +1,51 @@
+{
+ "id": 2646330,
+ "titulo": "Define regras para plataformas digitais avisarem autoridades sobre risco grave à vida de alguém",
+ "tldr": [
+  "Provedores de internet e de inteligência artificial que souberem de risco concreto de morte ou lesão grave passam a ter regras para avisar as autoridades, com revisão humana prévia e limites ao uso dos dados.",
+  "Empresas que oferecem serviços digitais e sistemas de inteligência artificial ao público no Brasil, seus usuários e os órgãos públicos que recebem os avisos.",
+  "Tramita junto com o PL 1480/2026 na Comissão de Segurança Pública da Câmara, onde foi recebido em 01/12/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:32:14Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2646330",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3179583",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 13.709, de 2018",
+  "Decreto-Lei nº 3.689, de 1941",
+  "Lei nº 12.965, de 2014"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "bf8d9b42433f72e8",
+ "hash_tramitacao": "dc4d1a2d0d56dbb9",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O texto trata do aviso de emergência que uma empresa de internet ou de inteligência artificial faz à polícia ou a outra autoridade quando percebe, no seu serviço, sinais de que alguém corre risco de morte ou lesão grave.",
+  "na_pratica": [
+   "Os provedores podem usar ferramentas para identificar risco, mas ficam proibidos de fazer vigilância em massa de conversas privadas.",
+   "Antes de avisar a autoridade, o caso precisa passar por revisão de uma pessoa capacitada.",
+   "Nada no texto obriga a quebrar criptografia; não conseguir ler conteúdo cifrado não é descumprimento.",
+   "Provedores com mais de 1.000.000 de usuários têm obrigações extras, e a União deve manter um canal nacional permanente para receber os avisos."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, conversas privadas com assistentes de inteligência artificial têm sido usadas para planejar atos violentos. O autor afirma que o texto permite avisos rápidos às autoridades sem vigilância generalizada nem censura. Ele cita decisões do Supremo Tribunal Federal que pediram ao Congresso regras sobre os deveres das plataformas e compara com o ECA Digital, que já exige avisos em casos de abuso de crianças.",
+  "depende_de": "Entra em vigor 180 dias após a publicação; o Poder Executivo tem 180 dias para regulamentar canais, órgãos responsáveis e capacitação.",
+  "gerado_em": "2026-12-23T00:32:14Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

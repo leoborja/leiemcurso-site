@@ -1,0 +1,48 @@
+{
+ "id": 2609463,
+ "titulo": "Permite que empresas descontem do imposto de renda as comissões pagas a marketplaces brasileiros",
+ "tldr": [
+  "As comissões pagas a plataformas de venda on-line com sede no Brasil passam a contar na lei como despesa da empresa. Assim, podem ser abatidas do lucro usado no cálculo do imposto, desde que haja documentos que provem a venda.",
+  "Empresas que vendem pela internet usando marketplaces com sede no Brasil e calculam o imposto pelo lucro real.",
+  "Aguarda a escolha de relator na Comissão de Finanças e Tributação da Câmara, que recebeu o projeto em 14/04/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T05:08:34Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2609463",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3098936",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 4.506, de 1964"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "ce16067e25afde31",
+ "hash_tramitacao": "3c71606e337fe893",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Marketplaces são sites que reúnem vários lojistas e cobram comissão por venda. No regime de lucro real, a empresa paga imposto de renda sobre o lucro e pode abater despesas necessárias e comuns no seu tipo de negócio.",
+  "na_pratica": [
+   "Empresas de comércio eletrônico podem tratar a comissão paga a marketplaces com sede no Brasil como despesa normal do negócio.",
+   "Para abater a comissão, a empresa deve ter documentos que provem que a venda aconteceu e que a comissão é dessa venda.",
+   "A empresa também precisa identificar quem recebeu cada comissão."
+  ],
+  "hoje": "Hoje a lei aceita como despesa da empresa os gastos necessários à atividade e comuns no seu tipo de negócio, mas não cita as comissões pagas a marketplaces.",
+  "segundo_o_autor": "Segundo a justificação, aplicar as regras de despesa aos negócios digitais gera dúvida e aumenta as disputas sobre impostos. O autor afirma que colocar na lei o entendimento da Receita Federal, de uma consulta de 2025, reduz essa dúvida. Segundo ele, exigir a identificação de quem recebe a comissão permite rastrear os pagamentos e reduz o risco de abuso.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T05:08:34Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

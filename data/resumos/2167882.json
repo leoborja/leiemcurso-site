@@ -1,0 +1,47 @@
+{
+ "id": 2167882,
+ "titulo": "Cria regras nacionais para a tarifa social de água e esgoto, com 50% de desconto para baixa renda",
+ "tldr": [
+  "Famílias de baixa renda passam a ter desconto de 50% na conta de água e esgoto nos primeiros 15 m³, com inclusão automática pela empresa que presta o serviço.",
+  "Famílias com renda por pessoa de até meio salário-mínimo no CadÚnico ou com BPC, empresas de saneamento, agências reguladoras e os demais consumidores.",
+  "Virou a Lei nº 14.898, sancionada em 13/06/2024 e publicada em 14/06/2024, após aprovação no Plenário da Câmara em 28/02/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T00:16:27Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2167882",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1639647",
+ "inteiro_teor": "completo",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/L14898.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "a9cac5808da98331",
+ "hash_tramitacao": "cffa2467e7a29bb8",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A tarifa social é uma faixa de preço menor na conta de água e esgoto para famílias de baixa renda. Pela lei, o desconto é pago principalmente pelos demais consumidores da empresa, e agências reguladoras locais e a ANA, agência federal de águas, acompanham as regras.",
+  "na_pratica": [
+   "Têm direito famílias com renda por pessoa de até meio salário-mínimo inscritas no CadÚnico ou com membro que recebe o BPC; esses benefícios não contam na renda.",
+   "A empresa de saneamento deve incluir automaticamente quem tem direito e não pode exigir documentos além da identidade e de um comprovante do CadÚnico, BPC ou previdência.",
+   "Quem deixa de ter direito mantém o desconto por pelo menos 3 meses; fraudes como ligação clandestina levam à perda do benefício após aviso na conta por 3 meses.",
+   "Onde não há tarifa social, o contrato deve ser ajustado em até 24 meses; o governo federal fica autorizado a criar um fundo com dinheiro do orçamento para ajudar a pagar o desconto."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, famílias de baixa renda já têm tarifa social na conta de luz e deveriam ter o mesmo na água, de uso tão básico quanto a energia. O autor cita que uma família de um conjunto habitacional em Manaus recebeu uma conta de água de R$ 542 sem consumo exagerado. Ele usa Minas Gerais como exemplo de tarifa social de água já em uso e espera que o desconto libere renda para comida, educação e saúde. O projeto original criava a tarifa social; a lei final define diretrizes nacionais e o fundo federal.",
+  "depende_de": "Entra em vigor 180 dias após a publicação; depende de normas das agências reguladoras, de reequilíbrio dos contratos e, para o fundo federal, de dinheiro do orçamento da União.",
+  "gerado_em": "2026-12-15T00:16:27Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

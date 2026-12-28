@@ -1,0 +1,50 @@
+{
+ "id": 2654382,
+ "titulo": "Cria o Imposto sobre Grandes Fortunas para patrimônios acima de R$ 15 milhões",
+ "tldr": [
+  "Pessoas com patrimônio líquido acima de R$ 15.000.000,00 em 31 de dezembro passam a pagar imposto anual de 0,7% a 3%, conforme a faixa. O dinheiro vai para o Fundo de Combate e Erradicação da Pobreza.",
+  "Pessoas físicas que moram no Brasil com patrimônio acima de R$ 15 milhões, pessoas que moram no exterior com bens no Brasil e espólios.",
+  "Apresentado na Câmara em 17/11/2026, aguarda despacho do presidente da Câmara; está sujeito à análise do Plenário."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T01:36:57Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2654382",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3196953",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Constituição Federal",
+  "Lei Complementar nº 111, de 2001"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "5912ed80f1fe69be",
+ "hash_tramitacao": "e2c477b7c2cc242a",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Constituição permite à União criar um imposto sobre grandes fortunas por lei complementar. O Fundo de Combate e Erradicação da Pobreza, que receberia o dinheiro, financia ações de nutrição, moradia, saúde, educação e reforço de renda.",
+  "na_pratica": [
+   "Contribuintes descontam dívidas do patrimônio e pagam 0,7% de R$ 15 milhões a R$ 29.999.999,99, até 3% acima de R$ 200 milhões.",
+   "Quem pagar IPTU, IPVA e ITR sobre bens incluídos no cálculo pode abater esses valores do imposto, sem direito a restituição.",
+   "Casais são tributados cada um por sua parte, e bens de filhos menores entram na conta dos pais.",
+   "O imposto deve ser pago até o último dia útil de maio de cada ano, e o limite de R$ 15 milhões é corrigido pelo IPCA."
+  ],
+  "hoje": "A Constituição prevê que a União pode criar o imposto sobre grandes fortunas por lei complementar, mas as fontes não mostram lei que o tenha criado.",
+  "segundo_o_autor": "Segundo a justificação, a riqueza no Brasil é muito concentrada e o STF reconheceu em 2025 a falta da lei que cria o imposto. O autor cita que os 10% mais ricos concentravam 70,1% da riqueza em 2024. Ele afirma que cobrar conforme o patrimônio distribui melhor o peso dos tributos, hoje maior sobre os pobres no consumo, e que o dinheiro reforçará ações contra a pobreza.",
+  "depende_de": "O Poder Executivo deve regulamentar em 180 dias; a cobrança só vale a partir do ano seguinte ao da publicação, respeitado o prazo mínimo de 90 dias.",
+  "gerado_em": "2026-12-15T01:36:56Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

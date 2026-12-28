@@ -1,0 +1,49 @@
+{
+ "id": 2381882,
+ "titulo": "Amplia a lista de insumos agropecuários com PIS e Cofins zerados e inclui rações e substratos",
+ "tldr": [
+  "Passam a ter alíquota zero adubos e defensivos biológicos, corretivos orgânicos, mais inoculantes, óleos vegetais, substratos para plantas e rações para animais. Para quatro itens, a regra vale como interpretação da lei de 2004.",
+  "Produtores rurais, cooperativas, fabricantes e importadores de fertilizantes, defensivos, inoculantes e rações, e a Receita Federal.",
+  "Tramita junto com o PL 2022/2022. Está na Comissão de Finanças e Tributação da Câmara desde 10/12/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:04:16Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2381882",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2316738",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 10.925, de 2004"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "39afcad2583d0f57",
+ "hash_tramitacao": "f65ba774e40dac8b",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "PIS e Cofins são contribuições federais cobradas sobre a venda e a importação de produtos. Uma lei de 2004 zera essas contribuições para insumos agrícolas como adubos, defensivos e sementes, mas só para os produtos de certos códigos da tabela de classificação fiscal.",
+  "na_pratica": [
+   "Adubos, fertilizantes e defensivos, inclusive os biológicos, e suas matérias-primas passam a ter PIS e Cofins zerados sem depender do código fiscal.",
+   "Corretivos de solo de origem orgânica e inoculantes feitos de qualquer microrganismo também passam a ter alíquota zero.",
+   "Rações, suplementos minerais, fosfatos e ureia para bovinos, ovinos, caprinos, peixes e outros animais aquáticos ficam com alíquota zero, exceto no varejo.",
+   "A mudança para adubos, defensivos, corretivos e inoculantes vale como interpretação da lei original, com efeito para trás."
+  ],
+  "hoje": "Hoje a alíquota zero vale só para adubos de um capítulo da tabela fiscal, defensivos de uma posição específica, corretivos minerais e inoculantes feitos de bactérias fixadoras de nitrogênio.",
+  "segundo_o_autor": "Segundo a justificação, a medida de 2004 zerou PIS e Cofins dos insumos em troca do fim de um crédito tributário dado à agroindústria, mas a Receita reclassifica fertilizantes e defensivos e nega a alíquota zero. O autor afirma que o texto corrige esse erro com efeito retroativo e não cria benefício novo. Para as rações, ele diz que o custo será compensado com o fim de outros benefícios fiscais.",
+  "depende_de": "Entra em vigor na publicação. A alíquota zero das rações segue termos e condições definidos pela Receita Federal.",
+  "gerado_em": "2026-12-22T15:04:16Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

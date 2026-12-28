@@ -1,0 +1,49 @@
+{
+ "id": 2574709,
+ "titulo": "Limita reajustes de planos de saúde a índice baseado na inflação e restringe aumento por faixa etária",
+ "tldr": [
+  "A ANS passa a fixar todo ano um teto de reajuste para todos os tipos de plano, calculado com base no IPCA ponderado por preços da saúde. Reajuste por idade não pode passar desse índice.",
+  "Usuários de planos de saúde individuais, familiares e coletivos, operadoras de planos e a ANS.",
+  "Tramita junto com o PL 1970/2020, com prioridade (urgência), e será votado no Plenário da Câmara. Último andamento em 14/05/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T14:11:47Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2574709",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3026982",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.656, de 1998"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "faf120d035dd2523",
+ "hash_tramitacao": "9bed07af71ed9474",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Planos de saúde são contratos privados de assistência médica pagos pelo usuário à operadora. A ANS, agência federal, regula e fiscaliza o setor.",
+  "na_pratica": [
+   "A ANS deve definir todo ano um índice máximo de reajuste por variação de custos, válido para planos individuais, familiares e coletivos.",
+   "O índice tem como base o IPCA, inflação oficial calculada pelo IBGE, ponderado por subíndices de preços da área de saúde.",
+   "Operadoras ficam proibidas de aplicar reajuste por faixa etária acima desse índice de inflação.",
+   "Operadoras só podem aplicar cláusula de reajuste, em contratos individuais ou coletivos, depois de aprovação prévia da ANS."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o reajuste anual por variação de custos não está regulamentado em lei e a ANS define o teto sempre acima da inflação. O autor cita que o índice chegou a ser \"superior até em 3 vezes da inflação apurada\". Segundo ele, usar o IPCA como limite e vetar índices por faixa etária evita aumentos excessivos, sobretudo para usuários mais idosos, tema que ele diz já ter sido tratado pelo STF.",
+  "depende_de": "Entra em vigor cento e oitenta dias depois de publicada; o índice anual depende de definição da ANS.",
+  "gerado_em": "2026-12-22T14:11:47Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

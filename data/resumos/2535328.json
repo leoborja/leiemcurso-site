@@ -1,0 +1,47 @@
+{
+ "id": 2535328,
+ "titulo": "Muda regras do setor elétrico, regula armazenamento de energia e facilita venda do gás natural da União",
+ "tldr": [
+  "A lei abre gradualmente a todos os consumidores a opção de escolher de quem comprar energia, regula o armazenamento em baterias e cria incentivo para ele, e muda regras de venda do gás natural da União.",
+  "Consumidores de energia, distribuidoras, geradoras de energia, usinas a carvão, a Aneel e a estatal que representa a União na venda de petróleo e gás.",
+  "Virou a Lei 15.269, sancionada com vetos parciais em 24/11/2025, após aprovação na Câmara em 30/10/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-14T22:57:22Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2535328",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2959261",
+ "inteiro_teor": "cortado",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/L15269.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "e7bb48c5b2483ae5",
+ "hash_tramitacao": "26eea324a003e204",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "No setor elétrico, a maioria dos consumidores compra energia da distribuidora local, num mercado regulado. Grandes consumidores podem escolher o fornecedor no mercado livre. A Aneel regula e fiscaliza o setor.",
+  "na_pratica": [
+   "Consumidores ligados em baixa tensão poderão ir ao mercado livre: comércio e indústria em até 24 meses, os demais em até 36 meses.",
+   "Uma empresa autorizada pela Aneel, o fornecedor de última instância, atende quem perde o vendedor de energia no mercado livre.",
+   "Usinas termelétricas a carvão podem pedir à Aneel para encerrar atividades antes, sem custo, com 6 meses de antecedência.",
+   "O incentivo a baterias de armazenamento fica limitado a R$ 1.000.000.000,00 por ano, de 2026 a 2030."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a exposição de motivos, o Congresso derrubou vetos a uma lei de 2025 que obrigava a contratar térmicas a gás e outras usinas, com risco de aumentar a conta de luz. O Poder Executivo afirma que trocar essa contratação por pequenas hidrelétricas, via leilões, e fixar um teto para a CDE, fundo que paga políticas do setor elétrico, reduziria esse custo. Ele cita custos adicionais de até R$ 35 bilhões por ano. A medida original tratava só desses pontos e do gás da União, sem a abertura do mercado e o armazenamento.",
+  "depende_de": "Muitos pontos dependem de regulamento da Aneel e do Poder Executivo; o incentivo às baterias depende de previsão no orçamento anual, e partes valem só a partir de 2026 ou 2027.",
+  "gerado_em": "2026-12-14T22:57:22Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

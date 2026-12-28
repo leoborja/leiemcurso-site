@@ -1,0 +1,45 @@
+{
+ "id": 2601270,
+ "titulo": "Define regras e certificação obrigatória para sistemas de verificação de idade na internet",
+ "tldr": [
+  "Sites e aplicativos com conteúdo restrito por idade só poderão usar sistemas de checagem de idade aprovados pela autoridade de proteção de dados, com coleta mínima de dados e auditorias anuais.",
+  "Plataformas e serviços digitais com restrição de idade, empresas que fazem verificação etária, crianças, adolescentes e seus pais.",
+  "Tramita junto com outro projeto na Comissão de Comunicação da Câmara desde 20/03/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T05:56:20Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2601270",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3079509",
+ "inteiro_teor": "cortado",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "8919fcabf681d52e",
+ "hash_tramitacao": "ca0ee64696fd5e03",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A verificação etária são os métodos que sites e aplicativos usam para confirmar a idade do usuário antes de liberar conteúdo restrito. A ANPD é a Autoridade Nacional de Proteção de Dados, órgão federal que fiscaliza o uso de dados pessoais.",
+  "na_pratica": [
+   "Sistemas de verificação de idade passam a precisar de aprovação prévia da ANPD e de auditoria independente pelo menos a cada 12 meses.",
+   "Plataformas devem preferir métodos que provem a idade sem expor dados pessoais; biometria ou documento só com justificativa e aprovação específica.",
+   "Fica proibido guardar dados de identificação após a verificação, salvo consentimento ou lei, e usá-los para publicidade dirigida a menores.",
+   "Pais ou responsáveis podem contestar o resultado e pedir acesso, correção ou exclusão dos dados."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "",
+  "depende_de": "A ANPD deve fixar em regulamento os padrões mínimos de desempenho e detalhes como guarda de registros; o texto disponível está cortado.",
+  "gerado_em": "2026-12-22T05:56:20Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "id": 2560630,
+ "titulo": "Proíbe uso de cadastros federais de imóveis para calcular IPTU, ITBI e outros tributos",
+ "tldr": [
+  "Acaba a regra que permite estimar o valor de mercado dos imóveis por método nacional, e estados e municípios terão de usar meios próprios para calcular tributos sobre imóveis.",
+  "Municípios, estados, Distrito Federal e donos ou compradores de imóveis.",
+  "Apresentado em 11/09/2025, aguarda despacho do Presidente da Câmara dos Deputados para seguir às comissões."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T02:13:16Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2560630",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2999210",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei Complementar nº 214, de 2025"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "394a58bbe7240f0a",
+ "hash_tramitacao": "45cfe32277a9cc86",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A lei da reforma tributária criou o Cadastro Imobiliário Brasileiro, administrado pela Receita Federal, que reúne imóveis urbanos e rurais e compartilha dados com estados e municípios.",
+  "na_pratica": [
+   "O Cadastro Imobiliário Brasileiro e o cadastro nacional de imóveis rurais deixam de poder ser usados para calcular tributos.",
+   "Cada estado e município deve usar meios próprios para definir a base de cálculo de tributos como IPTU e ITBI.",
+   "Deixa de existir o valor de referência de imóveis estimado pelas administrações tributárias e atualizado todo ano."
+  ],
+  "hoje": "Administrações tributárias podem estimar um valor de referência para cada imóvel com base em preços de mercado e dados de cartórios, atualizado todo ano e divulgado em sistema nacional.",
+  "segundo_o_autor": "Segundo a justificação, a regra atual concentra na União o cálculo do valor dos imóveis e interfere no IPTU, que é dos municípios. O autor afirma que isso fere a autonomia municipal e pode elevar impostos sem aprovação da Câmara Municipal. Segundo ele, só municípios e estados devem definir como atualizar o valor dos imóveis.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-15T02:13:16Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

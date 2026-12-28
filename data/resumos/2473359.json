@@ -1,0 +1,50 @@
+{
+ "id": 2473359,
+ "titulo": "Cria descontos para quem paga em dia o Fies antigo e acaba com isenção de tributo sobre gás e carvão",
+ "tldr": [
+  "Contratos do Fies iniciados até 2017 teriam descontos automáticos de 24%, 12%, 6% ou 3% conforme adiantamento ou atraso. Para compensar, volta a cobrança de PIS/Cofins na venda de gás natural e carvão.",
+  "Estudantes com contratos do Fies iniciados até 2017 sem atraso ou com atraso de até 90 dias, e vendedores de gás natural e carvão mineral.",
+  "Tramita junto com o PL 1306/2024, que está na Comissão de Finanças e Tributação, onde teve relator designado em 07/04/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T05:29:01Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2473359",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2829444",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 14.375, de 2022",
+  "Lei nº 10.312, de 2001"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "4e0adeec65c3c244",
+ "hash_tramitacao": "62b8fccf9af908d8",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Fies é o financiamento federal de cursos em faculdades privadas. Uma lei de 2022 abriu renegociação das dívidas, com descontos maiores para quem estava em atraso.",
+  "na_pratica": [
+   "Estudantes em dia que adiantarem parcelas com vencimento de 45 a 4.500 dias depois têm 24% de desconto.",
+   "Quem paga em dia parcelas com vencimento em até 44 dias tem 12% de desconto.",
+   "Quem tem atraso de até 30 dias ganha 6% sobre a parcela, e com atraso de 31 a 90 dias, 3%; o desconto é automático, sem pedido.",
+   "Empresas que vendem gás natural canalizado e carvão para energia voltam a pagar PIS/Pasep e Cofins."
+  ],
+  "hoje": "Quem está em dia só pode ter desconto ao quitar o contrato à vista, conforme regras do comitê do Fies. As vendas de carvão para energia têm PIS/Pasep e Cofins zerados.",
+  "segundo_o_autor": "Segundo a justificação, a renegociação de 2022 focou nos inadimplentes e quase não beneficiou quem paga em dia. O autor afirma que os descontos dão melhores condições para esse grupo reduzir a dívida. Ele cita custo estimado de R$ 1,664 bilhão no triênio 2024-2026, compensado pelo fim da isenção de gás e carvão.",
+  "depende_de": "Entra em vigor na publicação; o texto indica como compensação o fim da isenção de PIS/Cofins sobre gás natural e carvão.",
+  "gerado_em": "2026-12-22T05:29:01Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

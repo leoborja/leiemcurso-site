@@ -1,0 +1,46 @@
+{
+ "id": 2359135,
+ "titulo": "Fixa o salário mínimo de maio de 2023 e cria regra de aumento anual pela inflação e pelo PIB",
+ "tldr": [
+  "O salário mínimo passa a R$ 1.320,00 desde 1º de maio de 2023. Desde 2024, sobe todo ano pela inflação mais o crescimento da economia de dois anos antes. Também muda a tabela do Imposto de Renda.",
+  "Trabalhadores e beneficiários que recebem o salário mínimo, empregadores e quem paga Imposto de Renda como pessoa física.",
+  "Virou a Lei 14.663 em 28/08/2023. A Câmara aprovou em 23/08/2023, por 439 votos a 1, e o Senado em 24/08/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T00:16:27Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2359135",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2479833",
+ "inteiro_teor": "completo",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/L14663.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "2ba626aaa6298479",
+ "hash_tramitacao": "eeaf518a598a8aa4",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O salário mínimo é o menor valor que pode ser pago a um trabalhador no país e é definido pelo governo federal. A tabela do Imposto de Renda diz quanto cada faixa de salário paga de imposto.",
+  "na_pratica": [
+   "Os valores diário e horário do salário mínimo passam a R$ 44,00 e R$ 6,00 a partir de 1º de maio de 2023.",
+   "A cada 1º de janeiro, o mínimo sobe pela inflação (INPC) de 12 meses até novembro mais o crescimento do PIB de dois anos antes; se o PIB cair, só repõe a inflação.",
+   "Quem ganha até R$ 2.112,00 por mês fica isento de Imposto de Renda a partir de maio de 2023.",
+   "O contribuinte pode trocar as deduções por um desconto mensal fixo de 25% do teto da faixa isenta, sem comprovar despesas."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "",
+  "depende_de": "Vale na publicação; o valor de cada ano é fixado por decreto do Poder Executivo, que estima o índice de inflação se ele não tiver sido divulgado.",
+  "gerado_em": "2026-12-15T00:16:27Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

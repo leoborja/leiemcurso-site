@@ -1,0 +1,48 @@
+{
+ "id": 527777,
+ "titulo": "Permite que todos os partidos disputem as sobras de vagas nas eleições proporcionais",
+ "tldr": [
+  "Na divisão das vagas que sobram após o cálculo inicial, todos os partidos da eleição passam a concorrer, tenham ou não atingido o quociente eleitoral.",
+  "Partidos e candidatos em eleições proporcionais, como as de deputado.",
+  "Veio do Senado e está pronto para votação no Plenário da Câmara. O último andamento, em 11/05/2023, foi a apensação de outro projeto; tramita com vários apensados."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:10:13Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=527777",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=940439",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 4.737, de 1965",
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "d713503c206aa466",
+ "hash_tramitacao": "8d17a4e425c7e5a0",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Nas eleições proporcionais, como as de deputado, as vagas são divididas pelo quociente eleitoral, número de votos que dá direito a uma cadeira. As vagas que restam, chamadas sobras, são distribuídas pelas maiores médias.",
+  "na_pratica": [
+   "Todos os partidos que disputaram a eleição passam a concorrer às vagas que sobram, mesmo sem atingir o quociente eleitoral.",
+   "A regra muda o Código Eleitoral, que organiza as eleições no país."
+  ],
+  "hoje": "Só disputam as sobras os partidos com pelo menos 80% do quociente eleitoral e candidatos com votos iguais ou acima de 20% desse quociente.",
+  "segundo_o_autor": "",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-23T00:10:13Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,51 @@
+{
+ "id": 2653974,
+ "titulo": "Muda a contagem das férias de dias corridos para dias úteis",
+ "tldr": [
+  "Os 30 dias de férias passam a ser 30 dias úteis, sem contar sábados, domingos e feriados. Fica proibido chamar o empregado para trabalhar em qualquer dia do período de férias.",
+  "Trabalhadores com carteira assinada, empregados domésticos, aeronautas, jogadores de futebol profissionais, trabalhadores avulsos e seus empregadores.",
+  "Chegou à Comissão de Trabalho da Câmara em 04/12/2026 e aguarda a escolha de relator."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-08T18:32:30Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2653974",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3196210",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Decreto-Lei nº 5.452, de 1943",
+  "Lei nº 13.475, de 2017",
+  "Lei nº 14.597, de 2023"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "e822151c7e6a762a",
+ "hash_tramitacao": "0dd7b42994bd9ea1",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "As férias anuais pagas são um direito previsto na Constituição e regulado pela CLT. O empregador paga as férias com um acréscimo de um terço do salário, e o tempo de descanso diminui conforme o número de faltas do empregado.",
+  "na_pratica": [
+   "Quem faltou até 5 vezes no ano passa a ter 30 dias úteis de férias. Com mais faltas, são 24, 18 ou 12 dias úteis.",
+   "Dias úteis passam a ser os de segunda a sexta-feira, sem os feriados do local de trabalho, qualquer que seja a escala do empregado.",
+   "As férias podem ser divididas em até três partes: uma de pelo menos 14 dias úteis e as outras de pelo menos 5 dias úteis cada.",
+   "Para calcular o abono e as férias pagas em dinheiro, cada 5 dias úteis valem 7 dias de salário."
+  ],
+  "hoje": "A CLT garante 30 dias corridos de férias a quem faltou até 5 vezes no ano, com redução para 24, 18 ou 12 dias corridos conforme as faltas. Para os aeronautas, são 30 dias consecutivos.",
+  "segundo_o_autor": "Segundo a justificação, a contagem em dias corridos faz com que os 30 dias de férias rendam só de 20 a 22 dias úteis, e quem sai de férias em período com feriados descansa menos. As autoras afirmam que contar em dias úteis garante a todos o mesmo descanso real. Elas citam a Convenção 132 da Organização Internacional do Trabalho, segundo a qual os feriados não entram no período mínimo de férias, e a regra de Portugal.",
+  "depende_de": "Entra em vigor 180 dias depois de publicada e só vale para os períodos de 12 meses de trabalho iniciados a partir dessa data.",
+  "gerado_em": "2026-12-08T18:32:30Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

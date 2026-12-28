@@ -1,0 +1,51 @@
+{
+ "id": 2640557,
+ "titulo": "Cria cadastro nacional de condenados por crimes violentos com consulta restrita a órgãos de segurança",
+ "tldr": [
+  "O sistema nacional de dados de segurança pública ganha um módulo que reúne condenações definitivas por crimes como homicídio, estupro e roubo armado, para ajudar a identificar reincidência.",
+  "Pessoas condenadas por crimes violentos, polícias, Ministério Público, Judiciário e administrações penitenciárias.",
+  "Aguarda designação de relator na Comissão de Segurança Pública e Combate ao Crime Organizado da Câmara desde 04/11/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:43:49Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2640557",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3164311",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 13.675, de 2018",
+  "Decreto-Lei nº 2.848, de 1940",
+  "Lei nº 7.210, de 1984"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "b74ce3e2ee3f34d1",
+ "hash_tramitacao": "5b5acf57f7331ad5",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Sinesp é o sistema federal que guarda e integra dados de segurança pública, presídios e execução penal, criado pela lei do Sistema Único de Segurança Pública, que reúne União, estados e municípios.",
+  "na_pratica": [
+   "O cadastro inclui só condenações sem recurso possível por uma lista fechada de crimes, como feminicídio, estupro, tortura, milícia e terrorismo, inclusive na forma tentada.",
+   "Autoridades devem confirmar cada alerta do cadastro nos processos judiciais antes de usá-lo.",
+   "Ninguém pode ser preso, ter pena agravada ou benefício negado só com base em alerta automático ou informação não confirmada do cadastro.",
+   "O cadastro não pode ser um sistema paralelo ao Sinesp nem duplicar bases de dados já existentes."
+  ],
+  "hoje": "A Lei de Execução Penal proíbe citar a condenação em folha corrida, atestados ou certidões depois de cumprida ou extinta a pena, salvo para processo por novo crime ou outros casos previstos em lei.",
+  "segundo_o_autor": "Segundo a justificação, criminosos violentos mudam de estado e a informação espalhada entre os órgãos dificulta achar procurados, cumprir mandados e verificar reincidência. O autor afirma que o módulo integra dados existentes sem criar sistema novo. Ele diz que o acesso será restrito e auditado, e que fica proibido usar os dados para emprego, crédito ou fins eleitorais.",
+  "depende_de": "Entra em vigor 180 dias após a publicação; as despesas saem do orçamento dos próprios órgãos, conforme a disponibilidade de recursos.",
+  "gerado_em": "2026-12-23T00:43:49Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

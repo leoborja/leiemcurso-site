@@ -1,0 +1,51 @@
+{
+ "id": 2511759,
+ "titulo": "Proíbe descontos de sindicatos e associações em aposentadorias do INSS sem autorização expressa",
+ "tldr": [
+  "Descontos associativos só com autorização expressa. Bancos não poderiam oferecer consignado sem pedido, e o INSS teria de checar a autorização com prova de vida, sob pena de responder junto em fraudes.",
+  "Aposentados e pensionistas do INSS, sindicatos e associações, bancos que oferecem consignado e o próprio INSS.",
+  "Considerado prejudicado em 03/09/2025, quando o Plenário da Câmara aprovou outro texto sobre o tema. Tramitava junto (apensado) ao PL 1546/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T16:15:05Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2511759",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2911746",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 10.820, de 2003",
+  "Lei nº 8.112, de 1990",
+  "Lei nº 8.742, de 1993"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "6a5d07d33d00979e",
+ "hash_tramitacao": "96c20c0e4069de4e",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O crédito consignado é o empréstimo pago com desconto direto no benefício. A lei permite que aposentados e pensionistas autorizem o INSS a fazer esses descontos, conforme regras do próprio INSS.",
+  "na_pratica": [
+   "Ficariam proibidos descontos de sindicatos e associações nos benefícios, salvo com autorização expressa do aposentado; desconto sem autorização seria ilegal e poderia ser devolvido com correção.",
+   "Bancos não poderiam ligar ou mandar mensagens oferecendo consignado sem pedido; o contrato exigiria assinatura digital segura ou confirmação na agência.",
+   "O INSS só poderia reter valores após checar a autorização com prova de vida, sob pena de responder junto em casos de fraude.",
+   "Ficaria proibido vender ou compartilhar dados de segurados do INSS; o aposentado poderia trocar de banco pagador mesmo com dívida."
+  ],
+  "hoje": "Hoje o INSS só responde por reter e repassar os valores, sem responsabilidade pelas dívidas, e quem tem consignado não pode trocar o banco que paga o benefício enquanto houver saldo devedor.",
+  "segundo_o_autor": "Segundo a justificação, milhares de aposentados tiveram descontos sem consentimento, e vazamentos de dados facilitaram abordagens de bancos. A autora cita que os descontos eram da ordem de R$ 41 milhões em 2017. Segundo ela, exigir autorização expressa e responsabilizar o INSS quando não checar a autorização estimula fiscalização maior.",
+  "depende_de": "Entraria em vigor na data de publicação.",
+  "gerado_em": "2026-12-22T16:15:05Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

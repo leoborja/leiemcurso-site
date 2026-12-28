@@ -1,0 +1,50 @@
+{
+ "id": 2486744,
+ "titulo": "Permite pagar parte do salário em criptomoedas, com ao menos metade em reais",
+ "tldr": [
+  "Com acordo escrito, o empregador pode pagar até metade do salário em ativos virtuais, como criptomoedas. Impostos e encargos seguem calculados sobre o valor total em reais.",
+  "Empregados e empregadores com carteira assinada, trabalhadores no exterior e autônomos.",
+  "Tramita junto com o PL 4477/2023 na Comissão de Trabalho da Câmara, onde chegou em 15/05/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T07:01:01Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2486744",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2865858",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Decreto-Lei nº 5.452, de 1943",
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "4e4d22874ec3e168",
+ "hash_tramitacao": "b7cf788168b93a5b",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Ativos virtuais são representações digitais de valor, como criptomoedas, que podem ser transferidas por meio eletrônico e usadas para pagar ou investir.",
+  "na_pratica": [
+   "Empregados que aceitarem por escrito podem receber parte do salário em ativos virtuais, desde que pelo menos 50% seja em reais.",
+   "Empresas devem mostrar no contracheque o percentual pago em ativos virtuais e a cotação usada, e oferecer curso gratuito de educação financeira.",
+   "O empregado pode desistir a qualquer momento, e a empresa tem até 30 dias para voltar a pagar tudo em reais.",
+   "Pagar o salário só em ativos virtuais fica proibido, salvo para trabalhadores no exterior e autônomos com contrato específico."
+  ],
+  "hoje": "A CLT manda pagar o salário em moeda do país; o pagamento feito de outra forma é considerado como não feito.",
+  "segundo_o_autor": "Segundo a justificação, a CLT só admite pagamento em reais e não acompanha a evolução dos meios de pagamento. O texto permite, com acordo do empregado, pagamento parcial em ativos virtuais com limite de 50%. O autor cita Suíça, Japão e Portugal como países que já permitem a prática.",
+  "depende_de": "O Poder Executivo deve regulamentar em 180 dias, mas a lei vale desde a publicação mesmo sem isso; Banco Central e Receita podem editar normas extras.",
+  "gerado_em": "2026-12-22T07:01:01Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

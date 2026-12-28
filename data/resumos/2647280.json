@@ -1,0 +1,50 @@
+{
+ "id": 2647280,
+ "titulo": "Amplia o desconto total na conta de luz de famílias de baixa renda que usam aparelhos médicos em casa",
+ "tldr": [
+  "Famílias da Tarifa Social que usam em casa aparelhos elétricos de tratamento de saúde ganham um consumo extra com desconto de 100%, conforme o gasto estimado dos aparelhos, limitado a 300 kWh por mês.",
+  "Famílias beneficiárias da Tarifa Social de Energia Elétrica com integrante em tratamento domiciliar que dependa de aparelhos elétricos, as distribuidoras e a ANEEL.",
+  "Tramita junto com o PL 6785/2025 e foi recebido pela Comissão de Minas e Energia da Câmara em 07/12/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:22:47Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2647280",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3182562",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 12.212, de 2010",
+  "Lei nº 10.438, de 2002"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "5d0b324706be3f0d",
+ "hash_tramitacao": "fd1b9af564bd23b7",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Tarifa Social de Energia Elétrica dá desconto na conta de luz de famílias de baixa renda. O desconto é pago pela Conta de Desenvolvimento Energético, fundo do setor elétrico, e as regras são da ANEEL, agência que regula o setor.",
+  "na_pratica": [
+   "Famílias com paciente que usa aparelhos elétricos em casa somam aos 80 kWh com desconto total um adicional de até 300 kWh por mês.",
+   "O consumo acima desse limite somado é cobrado sem desconto.",
+   "O benefício vale enquanto o tratamento exigir os aparelhos, seja o atendimento público ou privado.",
+   "A ANEEL define como estimar o consumo dos aparelhos e comprovar a necessidade médica, e a fatura deve mostrar o adicional concedido."
+  ],
+  "hoje": "Famílias da Tarifa Social têm desconto de 100% até 80 kWh por mês; o consumo acima disso é cobrado sem desconto.",
+  "segundo_o_autor": "Segundo a justificação, aparelhos como concentradores de oxigênio pesam no orçamento de famílias pobres, e o limite de 80 kWh com desconto total não cobre esse consumo. O autor afirma que o adicional ligado ao gasto estimado de cada aparelho evita dar o teto a quem precisa de menos. Segundo ele, o teto se baseia em especificações de fabricantes.",
+  "depende_de": "Entra em vigor 180 dias depois de publicada, depende de regulamentação da ANEEL e é custeado pela Conta de Desenvolvimento Energético.",
+  "gerado_em": "2026-12-23T00:22:47Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

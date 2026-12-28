@@ -1,0 +1,50 @@
+{
+ "id": 2428303,
+ "titulo": "Cria contrato de investimento em startups que vira participação na empresa sem ser dívida",
+ "tldr": [
+  "Cria o contrato de investimento conversível em capital social, em que o investidor põe dinheiro na startup para receber ações ou cotas no futuro, sem juros, correção ou direito de cobrar o valor de volta.",
+  "Startups e pessoas ou empresas, do Brasil ou de fora, que investem nelas.",
+  "Veio do Senado e aguarda parecer na Comissão de Indústria, Comércio e Serviços da Câmara, que designou novo relator em 30/04/2026. Depois vai ao Plenário."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "justificacao_senado",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:03:27Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2428303",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2410538",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei Complementar nº 182, de 2021",
+  "Lei nº 8.981, de 1995"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "0af610c2a82c3cc1",
+ "hash_tramitacao": "00b49814895fdd5a",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Marco Legal das Startups é a lei que trata de empresas novas de inovação. Ela lista formas de investir nelas sem que o investidor vire sócio na hora, como o empréstimo que pode virar participação.",
+  "na_pratica": [
+   "Investidores passam a poder pôr dinheiro em startup para receber ações ou cotas no futuro, quando ocorrerem eventos previstos no contrato.",
+   "O valor investido não tem juros nem correção e não pode ser cobrado de volta se a startup fechar ou o contrato não for convertido.",
+   "O investidor só paga imposto sobre eventual ganho quando vender o contrato ou as ações ou cotas recebidas."
+  ],
+  "hoje": "A lei já admite aportes em startups por opção de compra de ações, debênture conversível, empréstimo conversível em participação e investimento-anjo, sem que o investidor vire sócio antes da conversão.",
+  "segundo_o_autor": "Segundo a justificação, o instrumento mais usado hoje para investir em startups iniciais é o empréstimo conversível, que tem natureza de dívida. O autor afirma que esse investidor não quer receber o valor de volta com juros, e sim virar sócio, e que há dúvidas sobre a cobrança de impostos. O novo contrato, sem natureza de dívida, foi inspirado num modelo americano chamado SAFE.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-23T00:03:27Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

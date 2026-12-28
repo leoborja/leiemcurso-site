@@ -1,0 +1,50 @@
+{
+ "id": 2654168,
+ "titulo": "Torna instituições de pagamento responsáveis por boletos falsos emitidos em suas plataformas",
+ "tldr": [
+  "Instituições de pagamento passam a ressarcir o consumidor enganado por boleto falso gerado em sua plataforma, mesmo sem culpa. Também devem validar quem recebe e bloquear boletos com dados incompatíveis com os de quem os emitiu.",
+  "Consumidores que pagam boletos e instituições de pagamento, empresas autorizadas pelo Banco Central que registram ou emitem boletos.",
+  "Apresentado na Câmara em 16/11/2026, aguarda o despacho que define as comissões que vão analisá-lo."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T01:36:57Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2654168",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3196497",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.078, de 1990",
+  "Lei nº 12.865, de 2013"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "bd05217473ea7564",
+ "hash_tramitacao": "87be38752503527f",
+ "tentativa": 4,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Instituições de pagamento são empresas, como contas digitais, que fazem pagamentos e emitem boletos sem ser bancos. Elas integram o sistema de pagamentos regulado pelo Banco Central.",
+  "na_pratica": [
+   "A instituição só se livra de pagar se provar culpa exclusiva do consumidor ou de terceiro que não participou da emissão do boleto.",
+   "Se for avisada da fraude e não bloquear o boleto, responde junto com quem o emitiu pelo prejuízo da demora.",
+   "A instituição deve conferir nome, CPF ou CNPJ e conta do beneficiário e alertar quando mudarem os dados de quem já recebeu antes.",
+   "A instituição deve manter canal de denúncia gratuito 24 horas e guardar registros dos boletos por 5 anos."
+  ],
+  "hoje": "O Código de Defesa do Consumidor já obriga o prestador de serviço a indenizar defeitos mesmo sem culpa, mas o isenta se provar culpa exclusiva do consumidor ou de qualquer terceiro.",
+  "segundo_o_autor": "Segundo a justificação, uma consumidora de São Luís pagou boleto falso e perdeu na Justiça porque a fraude foi atribuída a terceiro. O autor afirma que a vítima acaba arcando sozinha com o prejuízo e que o texto deixa expressa a responsabilidade da instituição de pagamento pelo boleto emitido em sua plataforma. Ele cita entendimento do STJ de que instituições financeiras respondem por fraudes de terceiros em suas operações.",
+  "depende_de": "Entra em vigor 180 dias após a publicação; a regulamentação deve respeitar as competências do Banco Central e dos órgãos de defesa do consumidor.",
+  "gerado_em": "2026-12-15T01:36:56Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

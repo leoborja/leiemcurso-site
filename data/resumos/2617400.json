@@ -1,0 +1,49 @@
+{
+ "id": 2617400,
+ "titulo": "Aumenta os valores que podem ser descontados no Imposto de Renda por dependente e com educação",
+ "tldr": [
+  "A dedução mensal por dependente passa de R$ 189,59 para R$ 352,37 a partir de 2026, com 30% a mais para quem tem três ou mais dependentes. O teto anual com educação vai de R$ 3.561,50 para R$ 6.619,30.",
+  "Pessoas que declaram Imposto de Renda e têm dependentes ou gastos com educação, em especial famílias com três ou mais dependentes.",
+  "Tramita junto com outro projeto (PL 226/2023) e foi recebido pela Comissão de Finanças e Tributação da Câmara em 09/06/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T07:14:15Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2617400",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3115906",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.250, de 1995"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "4c5ef50e6a2f2e5c",
+ "hash_tramitacao": "70bace49b5c2713d",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "No Imposto de Renda da pessoa física, a lei permite descontar da renda tributada um valor fixo por dependente e os gastos com escola e faculdade, até um limite por ano. Quanto maior o desconto, menor o imposto.",
+  "na_pratica": [
+   "Contribuintes passam a descontar R$ 352,37 por mês por dependente no imposto retido no salário, a partir de janeiro de 2026.",
+   "Na declaração anual, o desconto por dependente sobe para R$ 4.228,40 por ano, a partir de 2026.",
+   "Quem tem três ou mais dependentes recebe acréscimo de 30% na dedução mensal por dependente.",
+   "O teto anual de gastos com educação que pode ser descontado sobe para R$ 6.619,30 por pessoa, a partir de 2026."
+  ],
+  "hoje": "Desde 2015 o desconto é de R$ 189,59 por mês por dependente e o teto de gastos com educação é de R$ 3.561,50 por ano.",
+  "segundo_o_autor": "Segundo a justificação, os valores de desconto estão sem correção desde 2015 e perderam valor com a inflação. O texto corrige os valores pela inflação medida pelo IPCA de janeiro de 2015 a março de 2026. O autor cita dados do Censo 2022 do IBGE sobre a menor taxa de fecundidade já registrada e afirma que aliviar o imposto de famílias com filhos pode estimular a natalidade.",
+  "depende_de": "Entra em vigor na data da publicação; o texto não indica como compensar a redução de imposto arrecadado.",
+  "gerado_em": "2026-12-22T07:14:15Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

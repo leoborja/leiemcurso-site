@@ -1,0 +1,48 @@
+{
+ "id": 2642191,
+ "titulo": "Protege da redução de benefícios fiscais a isenção de PIS e Cofins em vendas para a Zona Franca de Manaus",
+ "tldr": [
+  "A alíquota zero de PIS e Cofins nas vendas de empresas de fora para a Zona Franca de Manaus deixa de ser atingida pelo corte geral de benefícios tributários federais criado em 2025.",
+  "Empresas de fora da Zona Franca de Manaus e das áreas de livre comércio que vendem mercadorias para consumo ou industrialização nessas regiões.",
+  "Apresentado em 07/08/2026, aguarda despacho do presidente da Câmara. Será votado no Plenário."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T01:46:17Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2642191",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3169209",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei Complementar nº 224, de 2025",
+  "Lei nº 10.996, de 2004"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "c23dac4dcb204bf6",
+ "hash_tramitacao": "53b6199b3d0b340b",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Zona Franca de Manaus é uma área com regime tributário especial previsto na Constituição. Por lei, empresas de fora que vendem para lá não pagam PIS e Cofins, contribuições federais sobre o faturamento.",
+  "na_pratica": [
+   "Empresas de fora que vendem mercadorias para consumo ou industrialização na Zona Franca continuam com PIS e Cofins zerados, sem o corte linear de benefícios.",
+   "A lei passa a dizer que a exclusão do corte vale também para benefícios usados por empresas de fora da área incentivada em operações destinadas a ela."
+  ],
+  "hoje": "Uma lei de 2025 reduz os benefícios fiscais federais de PIS e Cofins, entre outros tributos, e exclui do corte os incentivos da Zona Franca, sem citar a alíquota zero para vendas de fora.",
+  "segundo_o_autor": "Segundo a justificação, uma nota da Receita Federal de 22 de maio de 2026 entendeu que a alíquota zero nas vendas para a Zona Franca estaria sujeita ao corte. O autor afirma que isso contraria o regime constitucional da área e gera insegurança jurídica. Ele cita que o Polo Industrial de Manaus faturou R$ 99,64 bilhões entre janeiro e maio de 2026.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-15T01:46:17Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

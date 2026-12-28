@@ -1,0 +1,44 @@
+{
+ "id": 2350495,
+ "titulo": "Obriga o Conselho Monetário Nacional a limitar os juros do rotativo do cartão de crédito",
+ "tldr": [
+  "Os juros do rotativo do cartão passam a ter teto fixado pelo Conselho Monetário Nacional, que não pode ser maior que o do cheque especial. Parcelar o saldo restante exige concordância prévia do cliente.",
+  "Clientes de cartão de crédito e bancos e demais emissores de cartão.",
+  "Tramita junto com outros projetos (apensado), em análise nas comissões da Câmara; o último andamento foi em 10/05/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T16:01:56Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2350495",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2240630",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "f35dee2e64dbe2fd",
+ "hash_tramitacao": "c418e30b76efb0cb",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O rotativo é o crédito usado quando o cliente não paga a fatura inteira do cartão. O Conselho Monetário Nacional é o órgão federal que define regras do sistema financeiro.",
+  "na_pratica": [
+   "O Conselho Monetário Nacional deve fixar um limite para os juros do rotativo, não maior que o limite do cheque especial.",
+   "O Conselho pode rever esse limite de tempos em tempos, conforme as condições da economia.",
+   "Bancos só podem parcelar o saldo restante do rotativo com concordância prévia do cliente."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, desde 2017 o rotativo só pode durar até a fatura seguinte, mas as taxas seguem altas. O autor cita dados do Banco Central com taxa máxima de quase 994% ao ano no rotativo. Ele propõe um teto como o do cheque especial, que diz ser de 150% ao ano, podendo cair conforme a economia.",
+  "depende_de": "Entra em vigor na publicação, mas o limite depende de decisão do Conselho Monetário Nacional.",
+  "gerado_em": "2026-12-22T16:01:56Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

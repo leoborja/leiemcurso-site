@@ -1,0 +1,50 @@
+{
+ "id": 2612814,
+ "titulo": "Obriga classificar sistemas de inteligência artificial por risco e avaliar se discriminam grupos de pessoas",
+ "tldr": [
+  "Sistemas de IA de risco alto, como os usados em contratação, crédito, saúde e segurança pública, só podem operar após avaliação pública de discriminação, registro nacional e garantia de revisão humana das decisões.",
+  "Empresas e órgãos que desenvolvem ou usam IA no Brasil e pessoas afetadas por decisões automáticas.",
+  "Tramita junto com o PL 4358/2025 e outros textos sobre IA. Em 16/12/2026, o Plenário da Câmara aprovou urgência para o conjunto; relator designado em 17/12/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:38:57Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2612814",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3106945",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 13.709, de 2018",
+  "Lei nº 8.078, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "a4c818e94ed4cda3",
+ "hash_tramitacao": "3504d6f084d083b5",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Sistemas de inteligência artificial tomam ou apoiam decisões automáticas, como aprovar crédito ou selecionar candidatos a emprego. O texto designa a Autoridade Nacional de Proteção de Dados (ANPD) para fiscalizar as regras.",
+  "na_pratica": [
+   "Operadores de IA devem classificar seus sistemas como de risco baixo, moderado, alto ou crítico.",
+   "Sistemas de risco alto ou crítico precisam de avaliação prévia e pública de discriminação, com resultados separados por grupos como gênero, raça e idade.",
+   "Esses sistemas devem ser inscritos num registro público nacional e passar por auditorias independentes periódicas.",
+   "Pessoas afetadas por decisões automáticas ganham direito de contestar e de pedir revisão por um ser humano."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, sistemas de IA de alto impacto operam no Brasil sem avaliação de discriminação, registro público ou auditoria, enquanto o marco geral da IA segue em debate na Câmara. O autor afirma que o texto antecipa o núcleo mais urgente desse marco. Ele cita o caso de um algoritmo de recrutamento que discriminava mulheres e a exigência de auditorias anuais em Nova York.",
+  "depende_de": "Entra em vigor na publicação; regras setoriais devem ser editadas em até doze meses.",
+  "gerado_em": "2026-12-22T04:38:57Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

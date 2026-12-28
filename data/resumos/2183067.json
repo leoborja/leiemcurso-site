@@ -1,0 +1,43 @@
+{
+ "id": 2183067,
+ "titulo": "Reduz os juros do parcelamento de dívidas cobradas na Justiça de 1% para 0,5% ao mês",
+ "tldr": [
+  "Quem é cobrado na Justiça e parcela a dívida, depois de depositar 30% do valor, passa a pagar juros de 0,5% ao mês nas até 6 parcelas restantes.",
+  "Devedores e credores em processos de cobrança de dívidas na Justiça.",
+  "Aguarda parecer na Comissão de Constituição e Justiça da Câmara; o prazo para emendas terminou em 13/09/2023. Tem outro projeto apensado."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:49:54Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2183067",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1680749",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "460a22d62424c52c",
+ "hash_tramitacao": "d44670af6744df55",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A execução é o processo em que o credor cobra na Justiça uma dívida já reconhecida. O Código de Processo Civil permite ao devedor parcelar o valor em certas condições.",
+  "na_pratica": [
+   "O devedor que reconhece a dívida e deposita 30% do valor, mais custas e honorários do advogado, pode pagar o resto em até 6 parcelas mensais.",
+   "Essas parcelas passam a ter correção monetária e juros de 0,5% ao mês."
+  ],
+  "hoje": "Segundo a justificação, os juros das parcelas hoje são de 1% ao mês.",
+  "segundo_o_autor": "Segundo a justificação, a inflação mensal no país está há vários meses abaixo de 0,5%, e há previsão de que a poupança não renda mais de 5% em 2018. O autor afirma que a dívida já vem corrigida e que juros de 0,5% nas parcelas refletem melhor as taxas da economia.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T15:49:54Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

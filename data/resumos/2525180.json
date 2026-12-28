@@ -1,0 +1,50 @@
+{
+ "id": 2525180,
+ "titulo": "Muda a cobrança de imposto de renda sobre aplicações financeiras e criptoativos",
+ "tldr": [
+  "Cria alíquota única de 17,5% de imposto de renda sobre rendimentos de aplicações financeiras a partir de 2026, com compensação de perdas na declaração anual.",
+  "Pessoas e empresas que investem em aplicações financeiras e ativos virtuais no país, investidores estrangeiros e bancos e corretoras que retêm o imposto.",
+  "Perdeu a validade em 08/10/2025, após o Plenário da Câmara aprovar a retirada de pauta por 251 votos a 193. A comissão mista tinha aprovado parecer em 07/10/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T01:34:40Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2525180",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2934711",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 9.430, de 1996",
+  "Lei nº 14.754, de 2023"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "da39c470e11b98dc",
+ "hash_tramitacao": "b55bcc7e979e2166",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O imposto de renda sobre investimentos é descontado pelo banco ou corretora no momento do resgate ou pagamento de juros. O texto trata de títulos, fundos, ações, derivativos e ativos virtuais, como criptomoedas.",
+  "na_pratica": [
+   "Bancos e corretoras passam a reter 17,5% de imposto sobre rendimentos de aplicações a partir de 1º de janeiro de 2026.",
+   "Pessoas físicas declaram esses rendimentos separados na declaração anual e podem compensar perdas por até cinco anos.",
+   "Quem vende uma aplicação com perda e compra outra igual em até 30 dias não pode compensar essa perda.",
+   "Rendimentos recebidos até 31 de dezembro de 2025 seguem as regras antigas."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "",
+  "depende_de": "Cabe à Receita Federal regulamentar o texto; as novas alíquotas valeriam para rendimentos a partir de 1º de janeiro de 2026.",
+  "gerado_em": "2026-12-23T01:34:40Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

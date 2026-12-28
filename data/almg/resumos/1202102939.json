@@ -1,0 +1,44 @@
+{
+ "id": 1202102939,
+ "titulo": "Proíbe incluir impostos já cobrados no cálculo do ICMS sobre combustíveis e lubrificantes em Minas",
+ "tldr": [
+  "O ICMS sobre combustíveis e lubrificantes passa a ser calculado sobre o valor do produto sem impostos, sem somar imposto de etapa anterior nem outro imposto estadual.",
+  "Distribuidores, postos e consumidores de combustíveis e lubrificantes em Minas Gerais, e a arrecadação do Estado.",
+  "Recebido no Plenário em 14/07/2021 e anexado ao PL 1478/2020, com o qual tramita em conjunto. Não há andamento posterior."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T06:18:50Z",
+ "revisado": false,
+ "url_fonte": "https://www.almg.gov.br/projetos-de-lei/PL/2939/2021",
+ "url_inteiro_teor": "https://www.almg.gov.br/atividade-parlamentar/projetos-de-lei/texto/?tipo=PL&num=2939&ano=2021",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "624e4bd8ed9858a0",
+ "hash_tramitacao": "f233895743a6f447",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O ICMS é o principal imposto estadual, cobrado sobre a venda de mercadorias, incluindo combustíveis. É administrado e arrecadado pelo Estado.",
+  "na_pratica": [
+   "O Estado fica proibido de estimar o preço para cobrar ICMS incluindo o imposto já pago na etapa anterior.",
+   "O ICMS sobre combustíveis e lubrificantes deve incidir sobre o valor do produto livre de impostos.",
+   "Nenhum outro imposto estadual pode entrar na base de cálculo do ICMS sobre esses produtos."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a forma atual de cobrança soma imposto sobre imposto, o que o autor considera ilegal, já que o ICMS não deveria ser cumulativo. Segundo ele, com a mudança a cobrança passaria a ser feita uma só vez, com valor fixo por unidade de medida.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-22T06:18:50Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

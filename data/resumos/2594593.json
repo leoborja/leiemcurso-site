@@ -1,0 +1,50 @@
+{
+ "id": 2594593,
+ "titulo": "Permite ao juiz acessar dados fiscais e bancários de quem paga pensão alimentícia",
+ "tldr": [
+  "Em ações para fixar, revisar ou cobrar pensão, o juiz pode, com decisão fundamentada, pedir à Receita Federal e aos bancos dados de renda e patrimônio de quem paga, sob sigilo.",
+  "Pessoas que pagam ou recebem pensão alimentícia, sobretudo crianças e adolescentes, e juízes de família.",
+  "Tramita junto (apensado) a outro projeto na Comissão de Previdência, Assistência Social, Infância, Adolescência e Família da Câmara; último andamento em 13/11/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:38:53Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2594593",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3064019",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 10.406, de 2002",
+  "Lei nº 13.105, de 2015"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "e07ee472ab61ef17",
+ "hash_tramitacao": "b5fb576b6326a4f2",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Pensão alimentícia é o valor pago para sustento de um parente, como um filho, calculado conforme a necessidade de quem recebe e a capacidade de quem paga.",
+  "na_pratica": [
+   "O juiz pode requisitar dados fiscais, bancários e patrimoniais de quem paga para medir sua real capacidade de pagamento.",
+   "Havendo indício de renda escondida ou padrão de vida incompatível, o juiz pode pedir os dados sem pedido das partes.",
+   "As informações só podem ser usadas no processo da pensão, sob sigilo e sem divulgação a terceiros.",
+   "As regras valem também para processos em andamento sem decisão final sobre o valor."
+  ],
+  "hoje": "Na cobrança de pensão, o devedor é intimado a pagar em 3 dias; se não pagar nem justificar, pode ter a dívida protestada e ser preso de 1 a 3 meses.",
+  "segundo_o_autor": "Segundo a justificação, muitas ações de pensão são prejudicadas porque o devedor esconde renda, em especial quem é autônomo ou informal. O autor afirma que o texto põe em lei um entendimento do Superior Tribunal de Justiça e tira barreiras para o juiz pedir dados à Receita e ao Banco Central. Ele diz que o sigilo é protegido porque depende de ordem judicial.",
+  "depende_de": "Entra em vigor na data da publicação, sem depender de regulamentação.",
+  "gerado_em": "2026-12-22T04:38:53Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

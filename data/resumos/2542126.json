@@ -1,0 +1,50 @@
+{
+ "id": 2542126,
+ "titulo": "Cria programa de renda mínima de meio salário-mínimo por pessoa e substitui o Bolsa Família",
+ "tldr": [
+  "Famílias com renda por pessoa abaixo de meio salário-mínimo recebem complemento até esse valor, se o beneficiário estiver estudando ou em curso profissional. A lei do Bolsa Família é revogada 12 meses depois.",
+  "Famílias de baixa renda inscritas no Cadastro Único, beneficiários do Bolsa Família e o governo federal.",
+  "Aguarda parecer na Comissão de Previdência, Assistência Social, Infância, Adolescência e Família; o prazo de emendas terminou em 25/02/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T06:59:36Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2542126",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2969999",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 14.601, de 2023",
+  "Lei nº 8.742, de 1993"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "d5927711f9912893",
+ "hash_tramitacao": "6b5dd81b7a0c431d",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Bolsa Família é o programa federal de transferência de renda para famílias inscritas no Cadastro Único com renda por pessoa de até R$ 218,00 por mês. O texto cria outro programa para substituí-lo.",
+  "na_pratica": [
+   "Maiores de 18 anos com renda familiar por pessoa abaixo de meio salário-mínimo passam a receber um valor mensal que completa a renda até esse patamar, um por família.",
+   "Para receber, o beneficiário deve estar matriculado em curso de qualificação ou no ensino básico, exceto quem cuida de filho menor de 4 anos.",
+   "Quem conseguir emprego formal mantém por 12 meses todo o benefício, 75% ou 50%, conforme o salário.",
+   "Ninguém pode receber ao mesmo tempo o novo benefício e o Bolsa Família, cuja lei é revogada 12 meses após a publicação."
+  ],
+  "hoje": "Hoje o Bolsa Família atende famílias inscritas no Cadastro Único com renda mensal por pessoa igual ou inferior a R$ 218,00.",
+  "segundo_o_autor": "Segundo a justificação, nenhuma família deveria ter renda por pessoa abaixo de meio salário-mínimo. O autor afirma que o novo programa substitui o Bolsa Família com foco em qualificação e emprego formal. Ele argumenta que manter o benefício por 12 meses após a contratação protege quem entra no mercado formal.",
+  "depende_de": "Entra em vigor na publicação; o texto não indica a fonte dos recursos para pagar o benefício.",
+  "gerado_em": "2026-12-22T06:59:36Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

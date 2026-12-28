@@ -1,0 +1,48 @@
+{
+ "id": 2298977,
+ "titulo": "Permite que quem tem mais de uma fonte de renda informe o total aos pagadores para ajustar o desconto do IR",
+ "tldr": [
+  "Quem recebe de mais de um pagador pode informar todos os rendimentos do mês a cada um deles, para que o imposto de renda descontado no pagamento seja calculado sobre o total.",
+  "Pessoas com mais de uma fonte de renda com desconto de imposto na fonte, como trabalhadores e aposentados, e as empresas pagadoras.",
+  "Pronto para votação na Comissão de Constituição e Justiça e de Cidadania, onde a relatora deu parecer com texto alternativo; prazo de emendas terminou em 12/06/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T01:17:46Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2298977",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2074418",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 7.713, de 1988"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "42fd007cbc23dbe8",
+ "hash_tramitacao": "72108be8f6575091",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O imposto de renda na fonte é descontado pelo empregador ou pagador no momento do pagamento do salário ou de outros rendimentos, e o acerto final é feito na declaração anual entregue à Receita Federal.",
+  "na_pratica": [
+   "O contribuinte pode entregar todo mês a cada pagador um comprovante com os demais rendimentos, descontos e meses de pagamento.",
+   "O pagador fica autorizado a descontar o imposto calculado sobre o total recebido no mês, se o contribuinte assinar um termo de responsabilidade.",
+   "O contribuinte responde pela veracidade das informações; sem comprovante ou termo, o desconto segue só o valor pago por aquele pagador."
+  ],
+  "hoje": "Pela lei, o imposto é descontado em cada pagamento, e a soma de rendimentos para achar a alíquota só vale para os pagamentos feitos pela mesma fonte pagadora no mês.",
+  "segundo_o_autor": "Segundo a justificação, quem recebe de mais de um pagador tem o imposto calculado separadamente em cada renda, sem considerar o total do mês. O autor dá o exemplo de professores que trabalham em várias escolas e acabam com imposto a pagar na declaração anual. Segundo ele, informar o total aos pagadores faz o desconto mensal considerar todos os rendimentos.",
+  "depende_de": "Entra em vigor na publicação; a Receita Federal deve regulamentar prazos, formas de conferir as informações e a troca de dados entre os pagadores.",
+  "gerado_em": "2026-12-23T01:17:46Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

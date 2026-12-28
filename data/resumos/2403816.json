@@ -1,0 +1,48 @@
+{
+ "id": 2403816,
+ "titulo": "Permite cancelar o registro do MEI após 6 meses sem pagar tributos, sem declarar e sem atividade",
+ "tldr": [
+  "O MEI que passar 6 meses seguidos sem pagar, sem entregar declarações e sem atividade poderá ter o registro cancelado sem aviso. Antes, terá o CNPJ suspenso por 60 dias para se regularizar.",
+  "Microempreendedores individuais (MEI) inscritos no CNPJ.",
+  "Tramita junto com o PLP 129/2021 na Comissão de Desenvolvimento Econômico; em 12/06/2025 o parecer voltou ao relator para alterações."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T06:40:10Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2403816",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2359519",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei Complementar nº 123, de 2006"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "1c4bcd32c1da28b5",
+ "hash_tramitacao": "7d26c2ef2725f0c0",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O MEI é a forma mais simples de empresa no país: o empreendedor com receita de até R$ 81.000,00 por ano paga impostos em valor fixo mensal pelo Simples Nacional, sistema único de cobrança de tributos para pequenos negócios.",
+  "na_pratica": [
+   "O MEI que ficar 6 meses seguidos sem pagar a guia ou sem entregar declarações e sem atividade pode ter o registro cancelado automaticamente, sem notificação.",
+   "Antes do cancelamento, o CNPJ do MEI fica suspenso por 60 dias, prazo para ele pagar o atrasado e entregar as declarações.",
+   "O cancelamento deve ser divulgado no Portal do Empreendedor, conforme regras do comitê federal que cuida do registro de empresas."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a lei já prevê o cancelamento automático do MEI após 12 meses seguidos sem pagamentos e declarações. O autor afirma que muitas pessoas abrem o registro para um serviço pontual, deixam de usar e acumulam dívidas até o cancelamento. Segundo ele, reduzir o prazo para 6 meses e dar 60 dias de suspensão para regularizar diminui o número de pessoas endividadas.",
+  "depende_de": "Entra em vigor na publicação; a divulgação do cancelamento segue regulamentação do comitê federal de registro de empresas.",
+  "gerado_em": "2026-12-22T06:40:10Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

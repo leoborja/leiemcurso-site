@@ -1,0 +1,48 @@
+{
+ "id": 2338917,
+ "titulo": "Permite vender créditos de energia gerada em casa à distribuidora e transferi-los entre imóveis do mesmo dono",
+ "tldr": [
+  "Quem gera a própria energia em local diferente de onde consome poderá passar créditos acumulados para outros imóveis seus. A distribuidora terá 30 dias para fazer isso e deverá abrir chamadas públicas para comprar também os créditos, não só o excedente.",
+  "Consumidores que geram a própria energia, como com painéis solares, e as distribuidoras de energia elétrica.",
+  "Aguarda parecer na Comissão de Defesa do Consumidor da Câmara. Tem outros projetos apensados; o último andamento é de 14/05/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:56:57Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2338917",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2216788",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 14.300, de 2022"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "7113f338cb1c4fe9",
+ "hash_tramitacao": "fa0402b2e609176e",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Na micro e minigeração distribuída, o consumidor produz energia, por exemplo com painéis solares, e a injeta na rede. A energia que sobra e não é usada no mês vira crédito para abater contas futuras. Pela lei em vigor, esse crédito expira em 60 meses.",
+  "na_pratica": [
+   "Quem gera energia num imóvel para abater a conta de outro do mesmo titular, na mesma área da distribuidora, pode mover os créditos acumulados entre esses imóveis.",
+   "A distribuidora tem até 30 dias para fazer a transferência pedida.",
+   "As distribuidoras devem abrir chamadas públicas para cadastrar interessados em vender créditos de energia, e não só o excedente, e depois comprá-los, conforme regras da Aneel."
+  ],
+  "hoje": "Hoje os créditos só são realocados para outra unidade do mesmo titular quando o contrato da unidade geradora termina. As chamadas públicas das distribuidoras tratam só da venda do excedente de energia.",
+  "segundo_o_autor": "Segundo a justificação, no autoconsumo remoto os créditos ficam presos numa única unidade e podem expirar, enquanto outras unidades do mesmo dono poderiam usá-los. O texto permite a transferência, como já ocorre com o excedente. O autor deixa de fora a geração compartilhada e os condomínios para não gerar insegurança entre os participantes. Ele afirma também que a lei já prevê vender créditos na definição, mas a regra das chamadas públicas fala só em excedentes.",
+  "depende_de": "Entra em vigor na publicação; a compra dos créditos segue regulamentação da Aneel, a agência que regula o setor elétrico.",
+  "gerado_em": "2026-12-23T00:56:57Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

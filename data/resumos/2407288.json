@@ -1,0 +1,50 @@
+{
+ "id": 2407288,
+ "titulo": "Cria poupança para estudantes de baixa renda do ensino médio público que frequentam e concluem a escola",
+ "tldr": [
+  "Alunos de baixa renda da rede pública inscritos no Cadastro Único receberiam depósitos em conta própria se tivessem frequência, aprovação e participação em provas como o Enem.",
+  "Estudantes de baixa renda do ensino médio público, o Ministério da Educação, a Caixa Econômica Federal e as redes estaduais e municipais.",
+  "Perdeu a validade em 06/05/2024 sem ser votada pela comissão mista do Congresso. Em 09/07/2024 a Câmara recebeu o aviso do fim do prazo para o decreto legislativo."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T01:34:40Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2407288",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2479859",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 14.601, de 2023",
+  "Lei nº 12.304, de 2010"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "7afa93ab8e2d176e",
+ "hash_tramitacao": "d875647a5ef158e0",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Cadastro Único é a base federal que reúne famílias de baixa renda e serve para programas como o Bolsa Família. A poupança seria paga por um fundo privado que poderá ser gerido pela Caixa, com cotas da União até R$ 20.000.000.000,00.",
+  "na_pratica": [
+   "Estudantes elegíveis recebem depósitos em conta pessoal no seu nome, com prioridade para famílias com renda por pessoa de até R$ 218,00 por mês.",
+   "Para receber, o aluno precisa ter frequência, ser aprovado, se matricular na série seguinte e fazer avaliações oficiais; no último ano, o Enem.",
+   "Se o aluno descumprir as condições ou for desligado, o dinheiro depositado volta para o fundo.",
+   "O valor da poupança não conta como renda da família para acesso a outros benefícios sociais."
+  ],
+  "hoje": "A renda por pessoa de até R$ 218,00 por mês, usada como prioridade, é o limite atual para uma família entrar no Bolsa Família.",
+  "segundo_o_autor": "Segundo a exposição de motivos, a evasão no ensino médio exige ações conjuntas de União, estados e municípios para garantir acesso e permanência. A poupança incentivaria o estudante a ficar e concluir a escola. O Poder Executivo diz que a urgência vem do calendário escolar de 2024, que exige preparação.",
+  "depende_de": "Valores e pagamento dependem de ato conjunto dos ministros da Educação e da Fazenda; o fundo depende de aportes da União, inclusive previstos no orçamento anual.",
+  "gerado_em": "2026-12-23T01:34:40Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

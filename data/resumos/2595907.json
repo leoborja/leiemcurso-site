@@ -1,0 +1,45 @@
+{
+ "id": 2595907,
+ "titulo": "Proíbe repassar a empresas privadas dados e estruturas estratégicas de estatais de tecnologia da informação",
+ "tldr": [
+  "Dados e serviços estratégicos das estatais de tecnologia não podem passar a empresas privadas, e os centros de dados devem ficar no Brasil. A União pode assumir estatais de estados e municípios que seriam vendidas.",
+  "Empresas públicas de tecnologia da informação da União, dos estados e dos municípios, além dos órgãos públicos que guardam dados pessoais.",
+  "Aguarda parecer na Comissão de Ciência, Tecnologia e Inovação da Câmara. O relator foi escolhido de novo em 06/05/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:21:38Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2595907",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3066015",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "d43e98a3cef848a9",
+ "hash_tramitacao": "1d4a0fe2cba0671b",
+ "tentativa": 4,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Empresas públicas de tecnologia da informação processam e guardam dados e sistemas do governo. A Lei Geral de Proteção de Dados (LGPD) define regras para o uso de dados pessoais.",
+  "na_pratica": [
+   "Dados e serviços ligados a defesa, segurança pública, investigação criminal, relações internacionais e políticas públicas não podem ir para o setor privado.",
+   "Os centros de dados dessas estatais devem ficar no Brasil e sob controle do poder público.",
+   "Se uma estatal de tecnologia de estado ou município for fechada ou vendida, a União pode federalizá-la (comprar, aportar recursos ou incorporar), se o ente concordar.",
+   "Passar dados pessoais sensíveis guardados por órgãos públicos ao setor privado exige consulta pública antes."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o Brasil depende de grandes empresas estrangeiras de tecnologia, e privatizar as estatais de tecnologia entregaria dados da população a terceiros. A autora cita a lei americana Cloud Act, que, segundo ela, dá ao governo dos Estados Unidos acesso a dados guardados por empresas do país. Ela afirma que o texto mantém esses dados sob controle público e exige consulta à sociedade.",
+  "depende_de": "Entra em vigor na publicação. A federalização depende da concordância do estado ou município e pode usar aporte federal; a União pode criar um fundo específico para financiá-la.",
+  "gerado_em": "2026-12-22T04:21:38Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

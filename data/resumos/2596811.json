@@ -1,0 +1,50 @@
+{
+ "id": 2596811,
+ "titulo": "Cria sistema nacional no SUS para emitir alertas rápidos sobre aumento de casos de doenças",
+ "tldr": [
+  "O Ministério da Saúde passa a coordenar um sistema que junta dados de estados, municípios e serviços de saúde e emite alertas imediatos quando os casos de uma doença crescem fora do normal.",
+  "Ministério da Saúde, estados, municípios, hospitais, clínicas e laboratórios públicos e privados, profissionais de saúde e a população.",
+  "Aguarda escolha de relator na Comissão de Saúde da Câmara. O PL 1152/2026 tramita junto; último andamento em 29/10/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:56:56Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2596811",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3068045",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.709, de 2018",
+  "Lei Complementar nº 101, de 2000"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "5202d6bb15b05781",
+ "hash_tramitacao": "860e0282ae0bd27c",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A vigilância epidemiológica acompanha a ocorrência de doenças para detectar surtos. Pelo texto, o sistema ficaria no SUS, coordenado pelo Ministério da Saúde.",
+  "na_pratica": [
+   "O Ministério da Saúde define as doenças monitoradas, junta os dados e emite alertas com riscos e orientações.",
+   "Estados devem integrar seus sistemas e validar dados; municípios devem notificar casos suspeitos ou confirmados de imediato.",
+   "Hospitais, clínicas e laboratórios públicos e privados ficam obrigados a notificar, nos termos de regulamento, com dados anonimizados.",
+   "O alerta deve sair de imediato em casos como alta inesperada de casos, doença nova ou mortes acima do esperado."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, doenças novas e a volta de doenças controladas exigem detectar e comunicar riscos rapidamente. O autor afirma que integrar dados de municípios, estados e instituições privadas sob o Ministério da Saúde permite alertas precoces. Ele diz que emergências recentes mostraram que cada dia de atraso aumenta o impacto sanitário.",
+  "depende_de": "Entra em vigor na publicação; a notificação privada depende de regulamento e os gastos saem do orçamento próprio, com outras fontes possíveis.",
+  "gerado_em": "2026-12-22T04:56:56Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "id": 2624161,
+ "titulo": "Muda imposto de compras do exterior e obriga sites de venda a combater produtos ilegais",
+ "tldr": [
+  "O ministro da Fazenda pode zerar o imposto de importação em compras de até US$ 50,00 e baixá-lo a 30% até US$ 3.000,00. Remédios sem similar nacional para doenças raras têm imposto zero.",
+  "Consumidores que compram do exterior, plataformas de comércio eletrônico, operadores logísticos e a Receita Federal.",
+  "Virou a Lei 15.502, de 10/09/2026, depois de aprovada no Plenário da Câmara em 03/09/2026 e enviada à sanção pelo Congresso."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-14T22:36:29Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2624161",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3131650",
+ "inteiro_teor": "completo",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/L15502.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "984529a95cd709c0",
+ "hash_tramitacao": "1050783e0ad86749",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A tributação simplificada é um modo de cobrar imposto de importação sobre encomendas internacionais por correio ou remessa expressa, com alíquotas por faixa de valor, até US$ 3.000,00 por remessa.",
+  "na_pratica": [
+   "Plataformas de comércio eletrônico devem verificar dados dos vendedores, ter canal de denúncia, remover ofertas ilegais e fazer auditorias periódicas.",
+   "A plataforma que descumprir fica sujeita a advertência, multa proporcional às vendas ilegais, suspensão e até proibição de operar no Brasil.",
+   "O Ministério da Fazenda deve avaliar, a cada no máximo 6 meses, os efeitos da tributação sobre emprego, indústria, preços e arrecadação; a primeira avaliação sai em 3 meses.",
+   "Pessoas físicas que importam para uso próprio remédios sem similar nacional para doenças raras ou negligenciadas pagam imposto de importação zero."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "",
+  "depende_de": "O imposto zero para remédios depende de ato do Poder Executivo, em até 180 dias da publicação, e de regulamento; as punições às plataformas dependem de regulamento.",
+  "gerado_em": "2026-12-14T22:36:29Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

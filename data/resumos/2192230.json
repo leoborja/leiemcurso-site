@@ -1,0 +1,47 @@
+{
+ "id": 2192230,
+ "titulo": "Cria programa nacional de vacinação de alunos dentro das escolas públicas",
+ "tldr": [
+  "Escolas públicas de educação infantil e ensino fundamental passam a receber equipes de saúde para vacinar alunos, com aviso prévio às famílias.",
+  "Alunos da educação infantil e do ensino fundamental, suas famílias, escolas públicas e unidades de saúde.",
+  "Virou a Lei 14.886 em 11/06/2024, com veto parcial. O Congresso comunicou a análise do veto à Câmara em 30/06/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-14T23:46:52Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2192230",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1711011",
+ "inteiro_teor": "completo",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/L14886.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "02acfb26ef15e50b",
+ "hash_tramitacao": "4677c5aa186c63ed",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O programa leva a vacinação de rotina e de campanhas para dentro das escolas, feita pelas equipes das unidades de saúde da região.",
+  "na_pratica": [
+   "Escolas públicas ou que recebem dinheiro público devem agendar com a unidade de saúde mais próxima a visita da equipe de vacinação.",
+   "A escola deve avisar pais e responsáveis da data com pelo menos 5 dias de antecedência e pedir que os alunos levem o cartão de vacina.",
+   "Alunos sem cartão recebem um novo no dia; escolas particulares podem aderir se quiserem.",
+   "Crianças não matriculadas e adultos da comunidade podem ser vacinados se sobrarem doses."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a cobertura vacinal caiu no país e doenças como o sarampo voltaram. O autor propõe usar as escolas para encontrar e vacinar crianças com doses atrasadas. Ele cita o registro de 10.163 casos de sarampo em 2018 e afirma que o programa não obriga a criança a ser vacinada.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-14T23:46:52Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

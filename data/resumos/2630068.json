@@ -1,0 +1,50 @@
+{
+ "id": 2630068,
+ "titulo": "Cria sistema nacional de reabilitação juvenil para adolescentes infratores e revoga a lei do Sinase",
+ "tldr": [
+  "Troca o Sinase e a parte do ECA sobre atos infracionais por uma nova lei própria, com novas medidas, regras de internação, disciplina nas unidades e funções de estados e municípios.",
+  "Adolescentes de 12 a 17 anos que cometem atos infracionais, suas famílias, unidades de internação, agentes, juízes, União, estados e municípios.",
+  "Aguarda designação de relator na Comissão de Saúde da Câmara, onde chegou em 29/07/2026. Também passará por outras quatro comissões e pelo Plenário."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T05:44:18Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2630068",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3142269",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 8.069, de 1990",
+  "Lei nº 12.594, de 2012"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "5497c5fae001e93b",
+ "hash_tramitacao": "5eb00f8e1958d27b",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Ato infracional é a conduta de um menor de 18 anos que seria crime se praticada por adulto. Hoje as medidas para esses adolescentes estão no ECA e no Sinase, sistema nacional que organiza o atendimento feito por União, estados e municípios.",
+  "na_pratica": [
+   "A União passa a coordenar o novo sistema, com um secretário nacional e um conselho nacional próprios; até o conselho existir, o Conanda assume suas funções.",
+   "Estados devem manter os programas de internação e garantir defesa técnica ao adolescente acusado.",
+   "Municípios têm até 2 anos para criar programas de semiliberdade e podem usar parceiros por até 10 anos antes de ter servidores de carreira.",
+   "Os agentes de reabilitação sociojuvenil passam a constar em um item da lei de armas (Estatuto do Desarmamento); as fontes não mostram o efeito exato."
+  ],
+  "hoje": "Hoje o ECA define ato infracional como conduta descrita como crime ou contravenção, a mesma definição repetida no projeto, e o Sinase organiza a execução das medidas.",
+  "segundo_o_autor": "Segundo a justificação, o Sinase tem problemas de estrutura, como falta de cobrança dos gestores, ausência de uma medida entre liberdade assistida e semiliberdade e parcerias soltas com o Sistema S. O autor propõe uma lei própria para responsabilizar adolescentes, separada das regras de proteção do ECA, incluindo internação domiciliar. Ele cita pesquisa do CNJ com taxa de 23,9% de reentrada no sistema socioeducativo e compara com leis de Portugal e do Chile.",
+  "depende_de": "O texto dá prazo de 1 ano para estados adaptarem unidades e 2 anos para municípios criarem programas de semiliberdade.",
+  "gerado_em": "2026-12-22T05:44:18Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

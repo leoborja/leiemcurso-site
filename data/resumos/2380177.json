@@ -1,0 +1,43 @@
+{
+ "id": 2380177,
+ "titulo": "Muda a regra de pontos na carteira por multa de estacionamento rotativo pago",
+ "tldr": [
+  "Multas por não pagar vaga de estacionamento rotativo (zona azul) só passam a gerar pontos na carteira de motorista a partir da terceira infração em 12 meses.",
+  "Motoristas que usam vagas de estacionamento rotativo pago e os órgãos municipais de trânsito.",
+  "Aprovado na Comissão de Viação e Transportes em 22/10/2025, aguarda relator na Comissão de Constituição e Justiça desde 13/11/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T14:30:05Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2380177",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2313689",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "d953a57b8db2d416",
+ "hash_tramitacao": "2518bc9820e8841e",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O estacionamento rotativo pago, conhecido como zona azul, é implantado e operado pelos órgãos de trânsito dos municípios em vias públicas, como prevê o Código de Trânsito.",
+  "na_pratica": [
+   "Motoristas multados por não pagar a vaga rotativa continuam pagando a multa, mas as duas primeiras infrações em 12 meses não geram pontos na carteira.",
+   "A partir da terceira infração desse tipo no intervalo de 12 meses, a pontuação passa a ser anotada no prontuário do motorista."
+  ],
+  "hoje": "O Código de Trânsito dá aos órgãos municipais a tarefa de implantar e operar o estacionamento rotativo pago, sem tratar de pontuação nessa regra.",
+  "segundo_o_autor": "Segundo a justificação, a multa em dinheiro já é punição suficiente para quem excede o tempo ou não paga a vaga. O autor afirma que a falta pode ser eventual, como ao desembarcar uma gestante ou um paciente em emergência. Segundo ele, o limite de duas infrações em 12 meses separa o caso eventual da prática repetida.",
+  "depende_de": "Entra em vigor 90 dias após a publicação.",
+  "gerado_em": "2026-12-22T14:30:05Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "id": 2270404,
+ "titulo": "Cria sistema de informação em saúde do SUS com identificador único por pessoa",
+ "tldr": [
+  "Estabelece padrões de informação e interoperabilidade entre serviços de saúde públicos e privados e cria um identificador único por paciente, com registro de dados pessoais, biométricos, vacinas, exames e diagnósticos.",
+  "Pacientes do SUS, estabelecimentos de saúde públicos e privados, cartórios, Previdência Social, Poder Judiciário e polícias.",
+  "Tramita em conjunto com outro projeto no Plenário da Câmara, em regime de urgência, com último andamento em 04/12/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "sonnet",
+ "gerado_em": "2026-12-08T01:26:25Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2270404",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1964311",
+ "inteiro_teor": "cortado",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "77b54ae62a06049d",
+ "hash_tramitacao": "725777e5e8358729",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O SUS é o sistema público de saúde do Brasil. O projeto cria um identificador único de paciente e regras para que hospitais, clínicas e outros órgãos registrem e compartilhem dados de saúde entre si.",
+  "na_pratica": [
+   "Estabelecimentos de saúde públicos e privados passam a ter de usar padrões comuns de informação definidos pelo Ministério da Saúde.",
+   "Cada pessoa recebe um identificador único vinculado a CPF, documentos e biometria.",
+   "Cartórios, Previdência, Judiciário e polícias passam a ter de atualizar o sistema em casos como óbito, adoção ou desaparecimento.",
+   "Gestores de saúde, IBGE e polícias podem acessar os dados sem autorização do paciente em situações específicas previstas no texto."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a pandemia de covid-19 mostrou a necessidade de ferramentas digitais como telemedicina, receitas digitais e aplicativos para agendar consultas e acompanhar exames. O autor afirma que um sistema integrado de dados permitiria orientar médicos à distância, estimar a necessidade de medicamentos e delimitar regiões com maior expansão de doenças. Ele descreve o prontuário eletrônico como uma pasta individual onde diferentes serviços de saúde armazenariam informações do paciente.",
+  "depende_de": "A implantação será gradual, conforme necessidades operacionais do SUS, e a lei entra em vigor 180 dias após a publicação.",
+  "gerado_em": "2026-12-08T01:26:25Z",
+  "versao": "2026-12-07.1",
+  "modelo": "sonnet",
+  "modo": "junto"
+ }
+}

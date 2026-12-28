@@ -1,0 +1,51 @@
+{
+ "id": 2376099,
+ "titulo": "Cria programa que permite abater do imposto de renda doações a escolas de educação básica",
+ "tldr": [
+  "Pessoas e empresas que doarem dinheiro a escolas cadastradas no programa podem abater até 4% do imposto de renda devido. Escolas privadas que recebem doações devem oferecer bolsas integrais a alunos de baixa renda.",
+  "Doadores pessoas físicas, empresas do lucro real ou presumido, escolas públicas e privadas de educação básica e alunos de baixa renda.",
+  "Pronta para votação na Comissão de Educação da Câmara. Foi retirada de pauta várias vezes; a última em 08/10/2025, por acordo."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T07:28:09Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2376099",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2307149",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.249, de 1995",
+  "Lei Complementar nº 105, de 2001",
+  "Lei nº 9.250, de 1995"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "1ac4822ea9860e5e",
+ "hash_tramitacao": "cd4e9ff6528a1948",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O imposto de renda permite abater algumas doações, como as feitas a fundos da criança e do idoso, a projetos culturais e a programas de saúde contra o câncer. O projeto cria um programa federal para incluir doações a escolas.",
+  "na_pratica": [
+   "Escolas privadas que recebem doações do programa devem dar bolsas integrais a alunos de baixa renda, limitadas a 20% das vagas.",
+   "Escolas públicas podem usar as doações em obras, custeio e bônus a professores cujas turmas tenham resultado acima da média da escola.",
+   "Escolas cadastradas devem divulgar na internet os valores recebidos e as bolsas concedidas, sem identificar os alunos.",
+   "Doador que descumprir a lei paga o imposto devido com acréscimos e, em caso de fraude, multa de 2 vezes a vantagem obtida."
+  ],
+  "hoje": "Hoje, a lei do imposto de renda permite abater doações a fundos da criança e do idoso, a projetos culturais e audiovisuais e a programas de saúde contra câncer e deficiência, mas não a escolas.",
+  "segundo_o_autor": "Segundo a justificação, o Brasil tem resultados baixos em educação e a Constituição prevê que a sociedade colabore com o ensino. O autor afirma que dar desconto no imposto aos doadores estimula a captação de dinheiro para escolas e bolsas. Ele compara com incentivos já existentes para cultura e saúde e cita que a perda de arrecadação seria de, no máximo, R$ 570 milhões por ano.",
+  "depende_de": "O Poder Executivo deve regulamentar os critérios de renda, desempenho e cadastro; o desconto no imposto vale após 90 dias da publicação, a partir do ano seguinte, por 5 anos.",
+  "gerado_em": "2026-12-22T07:28:09Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

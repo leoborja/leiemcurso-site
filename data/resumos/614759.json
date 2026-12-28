@@ -1,0 +1,47 @@
+{
+ "id": 614759,
+ "titulo": "Permite usar com atraso os títulos do Proies para pagar parcelas de dívidas de faculdades privadas",
+ "tldr": [
+  "Faculdades que deram bolsas no programa e não receberam a tempo os títulos do Tesouro poderão usá-los depois em parcelas já vencidas, sem exclusão do programa, se pagaram ao menos 10% de cada parcela em dinheiro.",
+  "Faculdades e universidades particulares que aderiram ao Proies e oferecem bolsas a estudantes.",
+  "Na Comissão de Finanças e Tributação, a relatoria deu parecer favorável com substitutivo em 15/12/2026; o prazo para emendas foi aberto em 16/12/2026. Há pedido de urgência apresentado em 02/12/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:22:35Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=614759",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1251610",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 12.688, de 2012"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "c3fa9654c476c558",
+ "hash_tramitacao": "10dce3195acf4f5b",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Proies é um programa federal que permite a faculdades privadas com dívidas de tributos pagar até 90% das parcelas com títulos do Tesouro, recebidos em troca de bolsas de estudo dadas a alunos.",
+  "na_pratica": [
+   "Faculdades cujo título não saiu até o mês seguinte ao da bolsa podem usá-lo, quando emitido, para pagar a parcela daquele mês ou as vencidas depois.",
+   "A faculdade não é excluída do programa pelo atraso, desde que tenha pago em dinheiro pelo menos 10% do valor de cada parcela."
+  ],
+  "hoje": "Hoje o título é calculado todo mês pelas bolsas dadas no mês anterior, e a parte da parcela não paga com ele tem de ser quitada em dinheiro.",
+  "segundo_o_autor": "Segundo a justificação, faculdades que entraram no Proies em 2012 deram as bolsas, mas problemas operacionais impediram que elas virassem títulos a tempo de pagar as parcelas. Por isso, segundo o autor, tiveram de pagar os tributos em dinheiro para não ser excluídas por falta de pagamento. O texto permite usar os títulos atrasados, quando emitidos, inclusive em parcelas já vencidas.",
+  "depende_de": "Entra em vigor na data da publicação, sem outra condição prevista no texto.",
+  "gerado_em": "2026-12-23T00:22:35Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

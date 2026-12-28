@@ -1,0 +1,49 @@
+{
+ "id": 2652510,
+ "titulo": "Reduz impostos do Simples Nacional e isenta de tributos federais por 24 meses as empresas novas",
+ "tldr": [
+  "Microempresas que faturam até R$ 360.000,00 por ano pagam 20% menos no Simples Nacional. Empresas novas ficam 24 meses sem pagar a parte federal, e quem fatura até R$ 1.200.000,00 fica livre de declarações fora do sistema do Simples.",
+  "Microempresas e empresas de pequeno porte optantes pelo Simples Nacional, em especial as que abrirem depois da publicação da lei.",
+  "Apresentado em 10/11/2026, aguarda despacho do presidente da Câmara para ser enviado às comissões."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T01:46:17Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2652510",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3193156",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei Complementar nº 123, de 2006",
+  "Lei Complementar nº 101, de 2000"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "c257b093cc619bf0",
+ "hash_tramitacao": "d4ad5079a7766b88",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Simples Nacional é o regime que junta vários impostos federais, estaduais e municipais em uma guia única mensal para micro e pequenas empresas. A parte tributária é gerida por um comitê com representantes da União, dos estados, dos municípios e do Sebrae.",
+  "na_pratica": [
+   "Microempresas com faturamento anual de até R$ 360.000,00 passam a ter as alíquotas do Simples reduzidas em 20%.",
+   "Empresas abertas depois da lei ficam 24 meses sem pagar a parte dos tributos federais, salvo se algum sócio participou de micro ou pequena empresa extinta nos 36 meses anteriores.",
+   "Empresas com faturamento de até R$ 1.200.000,00 por ano não podem ser obrigadas a entregar documentos ou declarações que não estejam no sistema do Simples."
+  ],
+  "hoje": "Hoje, a lei já proíbe exigir das empresas do Simples obrigações acessórias além das definidas pelo comitê gestor e feitas no Portal do Simples Nacional, salvo programas de cidadania fiscal.",
+  "segundo_o_autor": "Segundo a justificação, as micro e pequenas empresas enfrentam carga de impostos alta e excesso de burocracia nos primeiros anos. O autor afirma que o corte de 20%, os dois anos sem tributos federais e o fim de declarações repetidas atacam esse problema, com travas contra a abertura de novos CNPJs para fraudar. Ele diz que a perda de arrecadação é coberta pelo aumento do imposto sobre rendas mais altas.",
+  "depende_de": "Vale a partir de 1º de janeiro do ano seguinte à publicação, condicionada a estimativa de impacto do Poder Executivo; a perda é coberta pela arrecadação extra do Imposto de Renda sobre rendas maiores.",
+  "gerado_em": "2026-12-15T01:46:17Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

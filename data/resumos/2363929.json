@@ -1,0 +1,51 @@
+{
+ "id": 2363929,
+ "titulo": "Cria limite para a dívida pública federal e trava o gasto com juros quando ele for superado",
+ "tldr": [
+  "A dívida pública teria um teto de até 80% do PIB. Se o teto for passado, o gasto com juros e amortização da dívida teria crescimento limitado. O Banco Central teria de levar em conta a dívida e o crescimento.",
+  "A União, o Banco Central do Brasil e o Congresso, que vota a lei de diretrizes orçamentárias.",
+  "Tramita junto com o PLP 25/2022, com prioridade. Último andamento em 11/07/2023, quando foi publicado."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:53:53Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2363929",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2275983",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei Complementar nº 101, de 2000",
+  "Constituição Federal",
+  "Lei Complementar nº 179, de 2021"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "8cd95139b92d2de1",
+ "hash_tramitacao": "cbbb1c27bc2ed139",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A dívida bruta do governo geral é o total que os governos devem. O PIB é a soma do que o país produz. Despesas financeiras são os gastos com juros e o pagamento da dívida.",
+  "na_pratica": [
+   "A lei de diretrizes orçamentárias deveria fixar um teto para a dívida em relação ao PIB, de no máximo 80%, para o ano e os três seguintes.",
+   "Passado o teto, o gasto com a dívida só poderia crescer no mesmo ritmo das demais despesas do governo pela regra fiscal em vigor.",
+   "O dinheiro extra no orçamento para pagar a dívida ficaria limitado a 20% do valor previsto no orçamento do ano.",
+   "O Banco Central teria de agir para reduzir a dívida quando ela chegar a 95% do teto."
+  ],
+  "hoje": "A lei de diretrizes orçamentárias fixa metas de dívida, mas sem teto em relação ao PIB. Os gastos com a dívida ficam fora dos cortes feitos quando a arrecadação cai.",
+  "segundo_o_autor": "Segundo a justificação, o debate sobre gastos públicos trata só das despesas comuns do governo e deixa de fora os juros e a dívida. O autor cita que só 36,1% do orçamento de 2023 foi para essas despesas comuns. Ele propõe limitar também o gasto com a dívida e fazer o Banco Central considerar o efeito dos juros sobre a dívida e o crescimento.",
+  "depende_de": "Entra em vigor na data da publicação; o teto da dívida precisa ser fixado em cada lei de diretrizes orçamentárias.",
+  "gerado_em": "2026-12-22T15:53:53Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

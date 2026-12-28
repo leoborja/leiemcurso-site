@@ -1,0 +1,48 @@
+{
+ "id": 2345556,
+ "titulo": "Exclui o ICMS do cálculo dos créditos de PIS/Pasep e Cofins das empresas",
+ "tldr": [
+  "Empresas deixam de poder contar o ICMS pago na compra de mercadorias para gerar créditos de PIS/Pasep e Cofins. Com menos crédito para abater, pagam mais dessas contribuições.",
+  "Empresas que pagam PIS/Pasep e Cofins no sistema em que descontam créditos das compras.",
+  "Perdeu a validade em 01/06/2023, sem ser votada no Congresso Nacional. O fim do prazo para decreto legislativo foi comunicado em 04/08/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T01:39:39Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2345556",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2479820",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 10.637, de 2002",
+  "Lei nº 10.833, de 2003"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "67c4afe79891b10c",
+ "hash_tramitacao": "98d811ec15a79b21",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "PIS/Pasep e Cofins são contribuições federais pagas pelas empresas sobre a receita e usadas na Seguridade Social. No sistema não cumulativo, a empresa desconta créditos calculados sobre o que comprou. O ICMS é imposto estadual embutido no preço.",
+  "na_pratica": [
+   "Empresas deixam de gerar crédito de PIS/Pasep e Cofins sobre o ICMS que incidiu na compra, a partir do primeiro dia do quarto mês após a publicação.",
+   "O ICMS da operação passa a constar na lei como fora da base de cálculo de PIS/Pasep e Cofins, com efeito imediato."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a exposição de motivos, o Supremo Tribunal Federal decidiu que o ICMS não entra na base de PIS/Pasep e Cofins, então também não deveria gerar crédito. O Poder Executivo afirma que manter o crédito faz as empresas acumularem créditos e reduz a arrecadação da Seguridade Social. Ele cita impacto positivo de R$ 57,98 bilhões para 2024.",
+  "depende_de": "Vale na publicação, mas a regra sobre créditos só produz efeitos a partir do primeiro dia do quarto mês seguinte.",
+  "gerado_em": "2026-12-23T01:39:39Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

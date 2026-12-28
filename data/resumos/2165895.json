@@ -1,0 +1,47 @@
+{
+ "id": 2165895,
+ "titulo": "Define o IPCA como índice de correção dos valores devidos em condenações trabalhistas",
+ "tldr": [
+  "Os valores que a Justiça do Trabalho manda pagar passam a ser corrigidos pelo IPCA, índice de inflação do IBGE, no lugar da Taxa Referencial (TR).",
+  "Trabalhadores e empregadores com valores a receber ou a pagar por condenação na Justiça do Trabalho.",
+  "Tramita junto com o PL 1939/2007 na Comissão de Trabalho da Câmara. Em 09/04/2025 foi escolhido relator do PL 3146/2015, ao qual ele está ligado."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T01:25:00Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2165895",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1632003",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.467, de 2017"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "bd3ad3633251755a",
+ "hash_tramitacao": "4d626effec4e8e37",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Quando a Justiça do Trabalho condena alguém a pagar um valor, essa dívida é atualizada até o pagamento para compensar a inflação. A CLT, lei que reúne as regras do trabalho, define qual índice deve ser usado.",
+  "na_pratica": [
+   "Os valores de condenações trabalhistas passam a ser atualizados pelo IPCA, índice de preços ao consumidor calculado pelo IBGE.",
+   "Empregadores condenados na Justiça do Trabalho passam a pagar a dívida corrigida pelo IPCA, e não mais pela TR."
+  ],
+  "hoje": "Segundo o texto do projeto e a justificação, a CLT manda corrigir os valores de condenações trabalhistas pela Taxa Referencial (TR).",
+  "segundo_o_autor": "Segundo a justificação, a TR não recompõe o valor perdido pelo trabalhador com a inflação. O autor afirma que a correção serve só para devolver o valor que já era devido e não é um ganho. Ele cita decisões do Tribunal Superior do Trabalho e do Supremo Tribunal Federal que usaram o IPCA por considerá-lo o índice que mede melhor a inflação.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-23T01:25:00Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

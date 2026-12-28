@@ -1,0 +1,50 @@
+{
+ "id": 2320763,
+ "titulo": "Cria política de proteção a animais domésticos e permite deduzir gastos com veterinário no Imposto de Renda",
+ "tldr": [
+  "Torna obrigatório identificar donos e animais domésticos em cadastro federal e proíbe maus-tratos e algumas formas de transporte. Gastos com veterinário de animal cadastrado passam a poder ser deduzidos do Imposto de Renda.",
+  "Donos de animais domésticos, vendedores e transportadores de animais, veterinários e contribuintes do Imposto de Renda.",
+  "Aprovado na Comissão de Meio Ambiente em 25/10/2023. Na Comissão de Finanças e Tributação, o parecer pela incompatibilidade com o orçamento voltou ao relator para reexame em 13/06/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T01:31:20Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2320763",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2162023",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.605, de 1998",
+  "Lei nº 9.250, de 1995"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "90894e85ce5ab390",
+ "hash_tramitacao": "cdb8025306aba847",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A lei de crimes ambientais define punições para condutas contra o meio ambiente e os animais. A lei do Imposto de Renda lista os gastos que a pessoa pode descontar da base de cálculo do imposto.",
+  "na_pratica": [
+   "Donos de animais domésticos passam a responder pela alimentação, higiene, saúde e abrigo do animal e pelos danos que ele causar.",
+   "O Poder Executivo federal passa a manter o cadastro de identificação dos animais e de seus donos.",
+   "Fica proibido vender animais sem autorização e transportá-los por mais de doze horas seguidas sem descanso, sem documentos, feridos ou em gestação avançada.",
+   "Quem declara Imposto de Renda pode deduzir pagamentos a veterinários e clínicas veterinárias feitos para animal cadastrado."
+  ],
+  "hoje": "A dedução de despesas médicas no Imposto de Renda vale para pagamentos a médicos, dentistas, psicólogos, fisioterapeutas, fonoaudiólogos, terapeutas ocupacionais e hospitais, sem incluir veterinários.",
+  "segundo_o_autor": "Segundo a justificação, falta uma política nacional que trate da responsabilidade dos donos e evite maus-tratos. O cadastro de donos e animais ajudaria também no controle de doenças transmitidas por animais. O autor afirma que a dedução dos gastos veterinários segue as regras das despesas médicas das pessoas.",
+  "depende_de": "O cadastro dos animais depende de regulamento do Poder Executivo federal. A lei entra em vigor na publicação.",
+  "gerado_em": "2026-12-23T01:31:19Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

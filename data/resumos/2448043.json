@@ -1,0 +1,50 @@
+{
+ "id": 2448043,
+ "titulo": "Proíbe usar fotos de crianças para treinar inteligência artificial sem autorização dos pais",
+ "tldr": [
+  "Usar fotos de crianças com menos de 12 anos para alimentar ou treinar inteligência artificial passa a exigir consentimento expresso dos pais, sob pena de multa, suspensão da atividade e prisão.",
+  "Empresas, organizações e pessoas que desenvolvem inteligência artificial, além de crianças e seus pais ou responsáveis.",
+  "Aprovado com mudanças na Comissão de Ciência, Tecnologia e Inovação em 23/04/2025. Aguarda designação de relator na CPASF, onde chegou em 28/04/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T07:11:17Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2448043",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2452315",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.069, de 1990",
+  "Lei nº 13.709, de 2018"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "5ce0bf7a6083cc22",
+ "hash_tramitacao": "0d2660d1c8081a1a",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Ferramentas de inteligência artificial são treinadas com grandes volumes de dados, incluindo imagens. A LGPD é a lei que regula o uso de dados pessoais e prevê punições aplicadas por uma autoridade nacional.",
+  "na_pratica": [
+   "Quem usar fotos de crianças em inteligência artificial deve comprovar o consentimento dos pais por termo específico.",
+   "Infratores ficam sujeitos a advertência, multa de até 50 salários mínimos por infração e proibição de tratar dados de crianças por até 5 anos.",
+   "O Estatuto da Criança e do Adolescente ganha crime com pena de reclusão de 1 a 4 anos e multa para esse uso sem consentimento.",
+   "A multa vai para o Fundo dos Direitos da Criança e do Adolescente."
+  ],
+  "hoje": "A LGPD já permite punir quem viola regras de dados com advertência, multa de até 2% do faturamento limitada a R$ 50.000.000,00 por infração e suspensão do uso dos dados.",
+  "segundo_o_autor": "Segundo a justificação, a lei atual não trata de forma específica do uso de imagens de crianças para inteligência artificial. O autor afirma que esse uso sem consentimento pode violar a privacidade e permitir criar perfis e identificar padrões de comportamento. Segundo ele, exigir consentimento dos pais e criar um crime no Estatuto da Criança fecha essa lacuna.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-22T07:11:17Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

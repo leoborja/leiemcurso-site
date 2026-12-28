@@ -1,0 +1,49 @@
+{
+ "id": 2426615,
+ "titulo": "Garante crédito amplo nos novos impostos sobre consumo e devolução de saldo em 30 dias",
+ "tldr": [
+  "Empresas poderão descontar o IBS e a CBS de quase todas as compras, sem provar o pagamento do fornecedor, e receber saldo acumulado em 30 dias, com juros e multa se houver atraso.",
+  "Empresas que pagam IBS e CBS, a Receita Federal, estados e municípios.",
+  "Aguarda despacho do presidente da Câmara dos Deputados. Em 15/05/2024 houve pedido para que tramite junto com o PLP 29/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T02:31:55Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2426615",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2406649",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "caeb932228d909d7",
+ "hash_tramitacao": "3a09b2ceeda2b71a",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O IBS, imposto de estados e municípios, e a CBS, contribuição federal, foram criados pela reforma tributária de 2023. A Constituição diz que o IBS segue o princípio da neutralidade e permite descontar o imposto pago nas etapas anteriores.",
+  "na_pratica": [
+   "Empresas podem descontar IBS e CBS de todas as compras, exceto bens de uso pessoal sem relação com a atividade, e o fisco precisa provar esse uso.",
+   "O fisco deve devolver o saldo de créditos em até 30 dias; se atrasar, paga juros Selic e multa de 0,33% por dia, limitada a 20%.",
+   "Sem devolução em 30 dias, a empresa pode usar o saldo de IBS para pagar tributos estaduais ou municipais e o de CBS para pagar tributos federais.",
+   "Empresas regulares que comprarem de fornecedores isentos ou com alíquota reduzida ganham crédito presumido igual à alíquota do IBS nas suas vendas."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o imposto só é neutro se não alterar as decisões de quem produz e consome, o que exige descontar todo o imposto das etapas anteriores. A autora afirma que o crédito presumido nas compras de fornecedores isentos ou com alíquota menor completa essa neutralidade. Ela espera estímulo ao investimento e ao desenvolvimento regional.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-15T02:31:55Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

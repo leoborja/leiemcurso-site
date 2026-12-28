@@ -1,0 +1,50 @@
+{
+ "id": 2648312,
+ "titulo": "Cria programa que perdoa juros e multas de dívidas federais de pequenas e médias empresas",
+ "tldr": [
+  "Empresas com dívidas de tributos federais de fatos ocorridos desde 1º de janeiro de 2020 podem quitá-las sem juros, multas não penais e encargos, pagando o valor principal em até 120 parcelas.",
+  "MEIs, microempresas, empresas de pequeno porte e médias empresas com receita anual de até R$ 300.000.000,00 que devem tributos federais.",
+  "Apresentado em 15/10/2026, aguarda despacho do presidente da Câmara e ainda não foi enviado às comissões."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T01:46:17Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2648312",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3184762",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei Complementar nº 123, de 2006",
+  "Lei nº 9.430, de 1996"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "ea54b0fd4fba28ab",
+ "hash_tramitacao": "cef68aa25dfa1236",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "As dívidas de tributos federais são cobradas pela Receita Federal ou, quando inscritas em dívida ativa, pela Procuradoria-Geral da Fazenda Nacional. Sobre o valor atrasado incidem multa de mora e juros.",
+  "na_pratica": [
+   "Empresas que aderirem deixam de pagar juros de mora, multa de mora, multas de ofício não penais e encargos, mas continuam devendo o tributo.",
+   "O saldo pode ser pago em até 120 parcelas, e a adesão suspende a cobrança das dívidas incluídas.",
+   "Ficam de fora multas penais, valores retidos de terceiros e não repassados, e tributos de estados e municípios, como ICMS e ISS.",
+   "A empresa que aderir deve manter em dia os tributos correntes; o programa pode ser rescindido em casos previstos no texto."
+  ],
+  "hoje": "Hoje, tributos federais pagos com atraso recebem multa de mora de trinta e três centésimos por cento por dia de atraso, além de juros.",
+  "segundo_o_autor": "Segundo a justificação, desde 2020 empresas enfrentaram queda de demanda, alta de custos e falta de crédito, e as dívidas cresceram com multas e juros. O autor afirma que o programa não perdoa o tributo, só os acréscimos, para transformar dívidas impagáveis em dinheiro recuperável. Ele compara com o Relp, de 2022, dizendo que o novo programa alcança também empresas fora do Simples e médias empresas.",
+  "depende_de": "Entra em vigor 90 dias após publicado; Receita Federal e Procuradoria-Geral da Fazenda Nacional regulamentam a adesão.",
+  "gerado_em": "2026-12-15T01:46:17Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "id": 2606919,
+ "titulo": "Cria regras federais para criptomoedas e outros ativos virtuais e para as empresas que operam com eles",
+ "tldr": [
+  "Empresas que guardam, negociam ou emitem ativos virtuais passam a precisar de autorização ou registro no Banco Central ou na CVM, com capital mínimo, separação do dinheiro dos clientes e regras de segurança.",
+  "Prestadores de serviços de ativos virtuais no Brasil ou que atendem brasileiros, seus clientes, o Banco Central, a CVM, a Receita Federal e o COAF.",
+  "Apresentado em 04/03/2026, aguarda despacho do Presidente da Câmara dos Deputados para seguir às comissões."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T02:04:22Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2606919",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3092567",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 13.709, de 2018",
+  "Lei nº 4.595, de 1964"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "6492851f388f3aae",
+ "hash_tramitacao": "fa9d6eac5073f23d",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Ativos virtuais são representações digitais de valor, como criptomoedas e stablecoins (moedas digitais atreladas a uma moeda ou a outros ativos), que podem ser transferidas e negociadas pela internet.",
+  "na_pratica": [
+   "Banco Central e CVM, a comissão que fiscaliza o mercado de ações, passam a classificar os ativos virtuais e a definir critérios para enquadrá-los, cada um na sua área.",
+   "Prestadores de serviços de ativos virtuais devem manter os bens dos clientes separados dos seus e não podem usá-los para cobrir operações próprias.",
+   "As empresas do setor passam a seguir regras contra lavagem de dinheiro e a prestar informações à Receita Federal.",
+   "Fica criado um ambiente de testes controlado (sandbox) para novidades do setor, com participação de no máximo 24 meses."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o mercado de ativos digitais ganhou peso na circulação de valores, e a falta de regras uniformes gera incerteza, riscos na guarda dos bens e falhas na proteção dos usuários. O autor afirma que regras de autorização, capital mínimo e separação de bens, com supervisão coordenada entre Banco Central, CVM, Receita e COAF, resolvem isso. Ele diz que a proposta, inclusive o sandbox, concilia proteção ao usuário, prevenção de riscos e estímulo à inovação.",
+  "depende_de": "Entra em vigor 90 dias após a publicação; capital mínimo e outros requisitos dependem de regulamentos do Banco Central e da CVM.",
+  "gerado_em": "2026-12-15T02:04:22Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

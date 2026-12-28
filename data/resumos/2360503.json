@@ -1,0 +1,47 @@
+{
+ "id": 2360503,
+ "titulo": "Faz empates no Carf serem decididos pelo voto de qualidade e exclui multas de quem perde assim",
+ "tldr": [
+  "Empates em julgamentos do Carf passam a ser resolvidos pelo voto de qualidade. Quando isso favorece a Receita, as multas são excluídas e os juros também, se o contribuinte se manifestar para pagar em até 90 dias.",
+  "Empresas e pessoas com processos de tributos federais no Carf, a Receita Federal e a Procuradoria-Geral da Fazenda Nacional.",
+  "Virou a Lei 14.689 em 20/09/2023, com vetos parciais. Parte dos vetos foi derrubada e promulgada em 22/12/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T00:16:27Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2360503",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2269041",
+ "inteiro_teor": "cortado",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/L14689.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "148affa3587ae909",
+ "hash_tramitacao": "b49f871ec1bf370f",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Carf, Conselho Administrativo de Recursos Fiscais, é o órgão do Ministério da Fazenda que julga recursos de contribuintes contra cobranças de tributos federais. Seus julgamentos são feitos por colegiados.",
+  "na_pratica": [
+   "Quem perde no Carf pelo voto de desempate tem as multas excluídas e a comunicação ao Ministério Público para fins penais cancelada.",
+   "Esse contribuinte que se manifestar para pagar em até 90 dias fica livre dos juros e pode parcelar em até 12 vezes, usando créditos de prejuízo fiscal.",
+   "Contribuintes com capacidade de pagamento ficam dispensados de dar garantia para discutir na Justiça dívidas decididas pelo desempate.",
+   "Multas em autuações fiscais que passem de 100% ficam canceladas na parte que exceder esse limite."
+  ],
+  "hoje": "Antes, uma regra incluída em 2020 fazia o empate no Carf ser resolvido a favor do contribuinte; a lei revoga essa regra.",
+  "segundo_o_autor": "Segundo a justificação, a regra de 2020 que dava o empate ao contribuinte mudou o entendimento do Carf em grandes temas e impediu a Fazenda de levá-los à Justiça. O texto restabelece o voto de qualidade como critério de desempate. O autor cita que cerca de R$ 59 bilhões por ano deixariam de ser cobrados. O projeto original também tratava de processos de baixo valor, até 1.000 salários mínimos.",
+  "depende_de": "Entra em vigor na publicação; parte das regras depende de regulamento e a dispensa de garantia, de disciplina do Procurador-Geral da Fazenda Nacional.",
+  "gerado_em": "2026-12-15T00:16:27Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "id": 2445851,
+ "titulo": "Define quando começa o pagamento do auxílio-acidente quando não houve pedido ao INSS",
+ "tldr": [
+  "O auxílio-acidente continua devido desde o dia seguinte ao fim do auxílio-doença, mas, se o segurado não pediu o benefício ao INSS, passa a ser pago só a partir da citação na ação judicial.",
+  "Segurados do INSS com sequelas de acidente que reduzem a capacidade de trabalho e o próprio INSS.",
+  "Está na Comissão de Previdência, Assistência Social, Infância, Adolescência e Família, aguardando nova relatoria após a anterior devolver sem parecer em 04/09/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T05:05:10Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2445851",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2446539",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.213"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "c21f1cd7e3c6698d",
+ "hash_tramitacao": "9467a2399efcaccf",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O auxílio-acidente é uma indenização mensal do INSS de cinquenta por cento do salário-de-benefício, paga a quem fica com sequela de acidente que reduz a capacidade para o trabalho habitual, até a aposentadoria ou a morte.",
+  "na_pratica": [
+   "O segurado que pediu o benefício ao INSS recebe desde o dia seguinte ao fim do auxílio-doença.",
+   "O segurado que não fez pedido ao INSS e foi à Justiça recebe só a partir da data em que o INSS foi citado no processo."
+  ],
+  "hoje": "Hoje a lei diz que o auxílio-acidente é devido a partir do dia seguinte ao fim do auxílio-doença, sem exceção para quem não fez pedido ao INSS.",
+  "segundo_o_autor": "Segundo a justificação, há milhares de processos sobre a data de início do auxílio-acidente, porque muitas vezes ele não é pedido logo após o auxílio-doença. O autor cita que eram pelo menos 14.500 processos suspensos. Ele propõe pôr na lei a tese de um voto no Superior Tribunal de Justiça, por entender que a decisão não tem força de lei.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-22T05:05:10Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

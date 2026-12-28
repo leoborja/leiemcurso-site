@@ -1,0 +1,47 @@
+{
+ "id": 2359938,
+ "titulo": "Muda regras de rádio e TV sobre renovação de concessões, potência e acessibilidade",
+ "tldr": [
+  "Emissoras que perderem o prazo para pedir a renovação da concessão não perdem mais o direito: o governo deve notificá-las. A lei também regula o aumento de alcance das emissoras e exige acessibilidade na TV.",
+  "Emissoras de rádio e TV, rádios comunitárias, anunciantes, pessoas com deficiência e o Ministério das Comunicações.",
+  "Virou a Lei 15.182, sancionada com vetos parciais em 30/07/2025. A Câmara aprovou o texto nas comissões em 2024, e o Senado o enviou à sanção."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-14T23:40:26Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2359938",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2268150",
+ "inteiro_teor": "completo",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/L15182.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "b716411f1bc57604",
+ "hash_tramitacao": "558aa9083533f980",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Rádio e TV abertos funcionam com outorgas do governo federal (concessão, permissão ou autorização) por prazo determinado, que precisam ser renovadas. As rádios comunitárias têm lei própria.",
+  "na_pratica": [
+   "Emissoras que pedirem a renovação da outorga fora do prazo devem ser notificadas pelo governo, e pedidos atrasados já feitos voltam a tramitar.",
+   "Emissoras podem ser autorizadas a mudar de classe pagando valor extra; as que receberam outorga gratuita ficam isentas do pagamento.",
+   "TVs devem incluir recursos de acessibilidade na programação, e os anunciantes respondem por esses recursos nos comerciais.",
+   "Rádios comunitárias podem mudar diretoria e estatuto sem autorização prévia, desde que mantidas as condições da outorga."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, não há lei sobre o aumento de potência e alcance das emissoras, e uma portaria de 2021 passou a cobrar das rádios FM educativas, que recebem outorga gratuita, pela mudança de classe quando a mudança não é gradual. O autor afirma que fixar a regra em lei e isentar essas emissoras dá segurança. O projeto original tratava só da mudança de classe.",
+  "depende_de": "Vale desde a publicação; a cobrança pela mudança de classe e as regras de acessibilidade dependem de regulamentação do Poder Executivo.",
+  "gerado_em": "2026-12-14T23:40:26Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

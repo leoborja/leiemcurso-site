@@ -1,0 +1,51 @@
+{
+ "id": 2600317,
+ "titulo": "Obriga a disponibilizar processos administrativos federais na internet, com número único de protocolo",
+ "tldr": [
+  "Processos administrativos federais passam a ficar disponíveis online pelo gov.br, com número único nacional e acompanhamento em tempo real. Estados e municípios podem aderir.",
+  "Órgãos da administração pública federal e cidadãos e empresas que têm processos nesses órgãos.",
+  "Pronto para votação na Comissão de Administração e Serviço Público, com parecer favorável do relator; retirado de pauta em 17/11/2026 por ausência do relator."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:29:16Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2600317",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3077551",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.784, de 1999",
+  "Lei nº 12.527, de 2011",
+  "Lei nº 13.709, de 2018"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "b4f73698b6e95ffa",
+ "hash_tramitacao": "0a65118953bc9fa1",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Processo administrativo é o trâmite de um pedido, recurso ou requerimento dentro de um órgão público federal, regido por uma lei de 1999.",
+  "na_pratica": [
+   "Cada processo recebe um número único de protocolo nacional e pode ser acompanhado pelo portal gov.br em tempo real.",
+   "Qualquer pessoa, sem login, vê só os dados básicos de andamento, com dados pessoais sensíveis ocultos.",
+   "O conteúdo de documentos sigilosos ou com dados pessoais só fica acessível ao titular ou ao seu representante, com login de alto nível.",
+   "Processos classificados como sigilosos para a segurança da sociedade e do Estado ficam fechados ao público."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, cidadãos, empresas e servidores têm dificuldade para acompanhar pedidos em órgãos públicos, o que gera atrasos e perda de prazos. O autor afirma que o número único e o acesso online resolvem isso aproveitando sistemas que já existem, como o SEI e o gov.br. Ele compara a adesão dos estados ao modelo de um programa nacional de processo eletrônico já existente.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T04:29:16Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

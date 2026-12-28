@@ -1,0 +1,48 @@
+{
+ "id": 2594571,
+ "titulo": "Autoriza cruzamento automático de dados para a Previdência identificar o tipo de contrato do trabalhador",
+ "tldr": [
+  "O governo fica autorizado a integrar sistemas da Dataprev, Receita e Ministério do Trabalho para o INSS saber, desde o início do emprego, se o segurado é celetista, servidor ou autônomo.",
+  "Segurados da Previdência Social e órgãos como INSS, Dataprev, Receita Federal e Ministério do Trabalho e Emprego.",
+  "Apresentado em 09/12/2025, aguarda despacho do Presidente da Câmara, ainda sem envio às comissões."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T02:13:16Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2594571",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3063994",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.709, de 2018"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "beda8b88b8f1f180",
+ "hash_tramitacao": "bc181b24c5a2f4c6",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Dataprev é a empresa pública que cuida dos sistemas de dados da Previdência Social, usados pelo INSS para conceder benefícios.",
+  "na_pratica": [
+   "O Poder Executivo fica autorizado, mas não obrigado, a cruzar automaticamente dados entre sistemas públicos.",
+   "A Previdência passa a poder identificar o regime de contratação do segurado desde o primeiro dia de trabalho.",
+   "O cruzamento deve seguir as regras de sigilo da Lei Geral de Proteção de Dados."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, identificar o regime de contratação depende de cadastros manuais, o que gera atrasos e erros na concessão de benefícios. O autor relata o caso de um morador de Manaus com deficiência cuja perícia foi remarcada várias vezes, uma delas para Anápolis (GO). Segundo ele, a integração reduz fraudes e retrabalho.",
+  "depende_de": "O Poder Executivo deve definir os procedimentos técnicos em até 180 dias após a publicação.",
+  "gerado_em": "2026-12-15T02:13:16Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

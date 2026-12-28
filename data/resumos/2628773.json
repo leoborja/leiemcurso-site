@@ -1,0 +1,49 @@
+{
+ "id": 2628773,
+ "titulo": "Autoriza criação de plataforma pública e gratuita para comparar preços de remédios entre farmácias",
+ "tldr": [
+  "O governo federal poderá criar um site gratuito que mostra preços médios, mínimos e máximos de medicamentos por região, com dados de notas fiscais dos estados que aderirem e de órgãos federais.",
+  "Consumidores de medicamentos, estados e Distrito Federal que aderirem, e pessoas e empresas que enviarem informações de preços.",
+  "Está na Comissão de Saúde da Câmara desde 07/07/2026, à espera de relator. Depois passa pelas comissões de Defesa do Consumidor e de Constituição e Justiça."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T06:21:21Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2628773",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3138929",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.709"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "04b9befaf144f292",
+ "hash_tramitacao": "dee91f062b879a00",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Câmara de Regulação do Mercado de Medicamentos (CMED) é o órgão federal que define o preço máximo dos remédios; a Anvisa é a agência de vigilância sanitária.",
+  "na_pratica": [
+   "O Poder Executivo fica autorizado a criar o sistema, que deve mostrar preços médios, mínimos e máximos por área.",
+   "Secretarias de Fazenda estaduais que aderirem podem enviar dados de venda sem identificar pessoas.",
+   "Quem inserir dados falsos de propósito pode ser suspenso ou descadastrado, além de responder pelo Código de Defesa do Consumidor.",
+   "Fica proibido usar os dados para fins comerciais, publicidade direcionada ou negar serviços."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o mesmo remédio varia muito de preço entre farmácias, e a CMED só divulga o preço máximo. O autor cita que levantamentos do Procon registram variações que chegam a 2.000%. Ele afirma que o sistema usa dados das notas fiscais que os estados já guardam, sem nova obrigação para farmácias e sem custo extra.",
+  "depende_de": "O Poder Executivo deve regulamentar em 180 dias; a adesão dos estados é voluntária e a União pode apoiá-los financeiramente.",
+  "gerado_em": "2026-12-22T06:21:21Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

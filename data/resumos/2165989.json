@@ -1,0 +1,47 @@
+{
+ "id": 2165989,
+ "titulo": "Muda o cálculo do limite de gasto com pessoal para descontar parte do dinheiro do Fundeb",
+ "tldr": [
+  "Quando o dinheiro recebido do Fundeb passar de 20% da receita do estado ou município, o excesso é retirado tanto do gasto com pessoal quanto da receita na hora de checar os limites da Lei de Responsabilidade Fiscal.",
+  "Estados, Distrito Federal e municípios em que os recursos do Fundeb superam 20% da receita corrente líquida.",
+  "Tramita em conjunto com o PLP 63/2007 e está na Comissão de Constituição e Justiça da Câmara; o último andamento é de 13/05/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T01:30:27Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2165989",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1632247",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei Complementar nº 101, de 2000"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "fdd3d27ab58557f6",
+ "hash_tramitacao": "1694bbcf379443c9",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Fundeb é o fundo que reúne dinheiro de impostos para financiar a educação básica pública e pagar professores. A Lei de Responsabilidade Fiscal limita quanto cada governo pode gastar com pessoal em relação à sua receita corrente líquida.",
+  "na_pratica": [
+   "Estados e municípios em que o Fundeb passa de 20% da receita corrente líquida descontam esse excesso do gasto com pessoal e da receita ao calcular seus limites.",
+   "O desconto vale só para checar os limites de gasto com pessoal da Lei de Responsabilidade Fiscal, inclusive os limites por Poder e as medidas de controle."
+  ],
+  "hoje": "A despesa com pessoal não pode passar de 50% da receita corrente líquida na União e de 60% nos estados e municípios. Alguns gastos, como indenizações por demissão, já ficam fora da conta.",
+  "segundo_o_autor": "Segundo a justificação, em muitos municípios do Norte e do Nordeste o Fundeb pesa muito na receita, e a regra de gastar ao menos 60% dele com professores eleva o gasto com pessoal e pressiona os limites da lei fiscal. O autor afirma que o corte de 20% concilia a melhoria da educação com o equilíbrio das contas. Ele cita que a exclusão corresponde a cerca de R$ 7,2 bilhões, menos de 1% do total.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-23T01:30:27Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "id": 2667985,
+ "titulo": "Permite a hospitais privados descontar do imposto de renda atendimentos gratuitos a pacientes da fila do SUS",
+ "tldr": [
+  "Hospitais e clínicas privados no lucro real podem abater do imposto de renda internações, cirurgias eletivas, exames de alta complexidade e tratamentos de câncer ou do coração feitos de graça a pacientes do SUS, até 4% do imposto.",
+  "Hospitais, clínicas e estabelecimentos privados de saúde que pagam imposto pelo lucro real, gestores do SUS e pacientes nas filas.",
+  "Apresentado em 21/12/2026, aguarda envio às comissões pela Mesa da Câmara."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:50:20Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667985",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3220442",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.249, de 1995",
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "7b53ba3eff01259c",
+ "hash_tramitacao": "d0e7cffd7a5380f6",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O lucro real é a forma de cálculo do imposto de renda das empresas baseada no lucro efetivo. A lei alterada lista o que essas empresas podem ou não descontar no cálculo, como algumas doações.",
+  "na_pratica": [
+   "Hospitais no lucro real podem abater do imposto internações, cirurgias eletivas, exames de alta complexidade e tratamentos de câncer ou do coração gratuitos a pacientes enviados pela regulação do SUS.",
+   "O valor abatido segue a tabela do SUS, mais insumos não cobertos por ela, com limite de 4% do imposto devido em cada período.",
+   "O hospital precisa assinar termo de cooperação com o gestor estadual ou municipal do SUS e respeitar a ordem da fila oficial.",
+   "O mesmo valor não pode ser lançado também como despesa para reduzir o lucro tributável."
+  ],
+  "hoje": "As empresas no lucro real não podem descontar doações no cálculo do imposto, salvo exceções como as feitas a instituições de ensino e pesquisa e a entidades sem fins lucrativos, dentro de limites.",
+  "segundo_o_autor": "Segundo a justificação, as filas para procedimentos de média e alta complexidade prolongam o sofrimento dos pacientes. O autor afirma que o incentivo leva hospitais privados a usar estrutura já existente em atendimentos gratuitos. Ele cita a Constituição, que permite à rede privada participar do SUS de forma complementar.",
+  "depende_de": "O Poder Executivo deve estimar a perda de arrecadação no orçamento, e o benefício só vale se estiver previsto no orçamento.",
+  "gerado_em": "2026-12-22T04:50:20Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

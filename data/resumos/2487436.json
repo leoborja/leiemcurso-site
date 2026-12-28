@@ -1,0 +1,47 @@
+{
+ "id": 2487436,
+ "titulo": "Zera o Imposto de Renda para quem ganha até R$ 5.000,00 por mês e cria imposto mínimo para altas rendas",
+ "tldr": [
+  "A partir de 2026, quem ganha até R$ 5.000,00 por mês deixa de pagar Imposto de Renda, e quem ganha até R$ 7.350,00 paga menos. Lucros e dividendos acima de R$ 50.000,00 por mês passam a ter 10% de imposto retido.",
+  "Pessoas físicas que pagam Imposto de Renda, quem recebe lucros e dividendos de empresas e quem tem renda anual acima de R$ 600.000,00, além de estados e municípios.",
+  "Virou a Lei 15.270 em 26/11/2025. Na Câmara, foi aprovada no Plenário em 01/10/2025, com 493 votos sim, e depois passou pelo Senado."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-14T23:31:11Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2487436",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2868788",
+ "inteiro_teor": "cortado",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/L15270.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "b852495bf550bdaf",
+ "hash_tramitacao": "10674f82b4e0f0bb",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Imposto de Renda das pessoas físicas é cobrado pela União todo mês, descontado do salário, e acertado uma vez por ano na declaração. Parte do que é arrecadado vai para estados e municípios.",
+  "na_pratica": [
+   "Quem tem renda mensal tributável de até R$ 5.000,00 recebe um desconto que zera o imposto; o desconto diminui aos poucos até sumir em R$ 7.350,00.",
+   "Na declaração anual, o imposto zera para rendas de até R$ 60.000,00 e o desconto vai diminuindo até R$ 88.200,00. O décimo terceiro também recebe o desconto.",
+   "Empresas que pagarem mais de R$ 50.000,00 por mês em lucros e dividendos a uma mesma pessoa devem reter 10% de imposto, sem deduções.",
+   "Quem recebe mais de R$ 600.000,00 por ano passa a ter um imposto mínimo. Ficam de fora da conta poupança, herança e alguns títulos imobiliários e do agronegócio."
+  ],
+  "hoje": "O desconto simplificado na declaração anual tinha teto de R$ 16.754,34 até 2025. A lei sobe esse teto para R$ 17.640,00 a partir de 2026.",
+  "segundo_o_autor": "Segundo a exposição de motivos, a renda no Brasil se concentra no topo, e os mais ricos ganham sobretudo com rendimentos de capital, como os dividendos, que são isentos. O texto cita estudo do Ipea segundo o qual o 1% mais rico ficava com 23,6% da renda das famílias em 2022. A proposta é reduzir o imposto de quem ganha menos e cobrar um imposto mínimo dos mais ricos. No projeto original, o desconto ia diminuindo até sumir em R$ 7.000,00, e não em R$ 7.350,00.",
+  "depende_de": "Os efeitos começam em 1º/01/2026. A União compensa estados e municípios pela perda de receita, e o Poder Executivo tem 1 ano para enviar projeto de atualização dos valores do imposto.",
+  "gerado_em": "2026-12-14T23:31:11Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

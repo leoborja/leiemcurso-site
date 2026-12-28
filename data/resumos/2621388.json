@@ -1,0 +1,49 @@
+{
+ "id": 2621388,
+ "titulo": "Reduz impostos sobre consumo de hospitais privados que atendem o SUS e aumenta a taxa sobre apostas",
+ "tldr": [
+  "Hospitais privados não filantrópicos com ao menos 60% do atendimento pelo SUS pagam 80% a menos de IBS e CBS sobre serviços de saúde. A parte do governo na receita das apostas sobe para 20%, com 8% indo para a saúde.",
+  "Hospitais privados não filantrópicos com contrato ou convênio com o SUS, empresas de apostas de quota fixa e o Fundo Nacional de Saúde.",
+  "Aguarda despacho do Presidente da Câmara para ser enviada às comissões. Em 18/11/2026, um dos autores pediu a distribuição do projeto às comissões."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T01:36:57Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2621388",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3123194",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei Complementar nº 214, de 2025",
+  "Lei nº 13.756, de 2018"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "4de9ed8f01d114cb",
+ "hash_tramitacao": "cd6877c23c7cc867",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O IBS e a CBS são os novos tributos sobre o consumo criados pela reforma tributária: o IBS é de estados e municípios e a CBS, da União. As apostas de quota fixa são as apostas com prêmio definido no momento da aposta, como as esportivas.",
+  "na_pratica": [
+   "Hospitais privados sem certificado beneficente, com convênio com o SUS e ao menos 60% de internações e consultas pelo SUS no ano, têm redução de 80% do IBS e da CBS sobre os serviços de saúde listados na lei.",
+   "Empresas de apostas de quota fixa passam a entregar ao governo 20% da receita líquida, isto é, o total apostado menos os prêmios pagos.",
+   "Desse valor, 8% da receita líquida vão ao Fundo Nacional de Saúde, como dinheiro extra ao mínimo da saúde, sem poder substituir verbas já previstas para o SUS."
+  ],
+  "hoje": "Segundo o texto do projeto, a parte do governo sobre a receita líquida das apostas de quota fixa é hoje de 12%.",
+  "segundo_o_autor": "Segundo a justificação, em alguns lugares a rede pública e a filantrópica não dão conta da demanda por internações e consultas. Os autores afirmam que o desconto nos impostos dá aos hospitais privados que fazem muito atendimento pelo SUS um tratamento compatível com essa função e pode ampliar a oferta de leitos. Eles dizem que o aumento da taxa sobre apostas compensa a perda de arrecadação, como exige a Lei de Responsabilidade Fiscal.",
+  "depende_de": "Entra em vigor 90 dias após a publicação; o texto indica o aumento da taxa sobre apostas como compensação pela redução dos impostos.",
+  "gerado_em": "2026-12-15T01:36:56Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

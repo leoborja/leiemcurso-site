@@ -1,0 +1,47 @@
+{
+ "id": 2204178,
+ "titulo": "Define que a zona rural para cobrança do imposto sobre imóveis rurais será fixada por lei municipal",
+ "tldr": [
+  "Para o imposto federal sobre imóveis rurais, a zona rural passa a ser a definida em lei de cada município, fora da área urbana.",
+  "Donos e possuidores de imóveis rurais e os municípios.",
+  "Aprovado com emenda na Comissão de Agricultura em 08/11/2023. Aguarda relator na Comissão de Finanças e Tributação da Câmara desde 16/11/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:36:20Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2204178",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1750571",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 5.172, de 1966"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "e12a84e2b84d2ccc",
+ "hash_tramitacao": "06b0069e049ed5c2",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O ITR é o imposto federal cobrado de quem é dono ou possuidor de imóvel rural. O IPTU, dos municípios, é cobrado sobre imóveis urbanos, e cada município define por lei sua zona urbana.",
+  "na_pratica": [
+   "Os municípios passam a definir por lei a zona rural usada para cobrar o ITR.",
+   "A zona rural definida pelo município deve ficar fora da zona urbana."
+  ],
+  "hoje": "O ITR é cobrado do imóvel localizado fora da zona urbana do município, sem que a lei defina zona rural.",
+  "segundo_o_autor": "Segundo a justificação, a lei não define zona rural para o ITR nem dá essa tarefa aos municípios, enquanto faz isso para o IPTU. O autor afirma que a falta de definição gera interpretações diferentes e prejudica donos de imóveis rurais. Para ele, a regra resolve isso deixando a definição a cargo dos municípios, como já ocorre com a zona urbana.",
+  "depende_de": "Entra em vigor na data da publicação e depende de lei de cada município.",
+  "gerado_em": "2026-12-22T15:36:20Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

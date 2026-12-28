@@ -1,0 +1,49 @@
+{
+ "id": 2579769,
+ "titulo": "Permite mulheres e jornadas de até 12 horas no trabalho em minas subterrâneas",
+ "tldr": [
+  "Muda a CLT para permitir que acordo coletivo autorize horas extras em atividade insalubre sem licença do governo. Nas minas subterrâneas, a jornada pode chegar a 12 horas por acordo e o trabalho fica aberto a maiores de 18 anos de ambos os sexos.",
+  "Trabalhadores e empresas de mineração subterrânea, trabalhadores em atividades insalubres e sindicatos.",
+  "Aguarda parecer na Comissão de Trabalho da Câmara. O prazo para emendas terminou em 08/04/2026 sem nenhuma emenda."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T05:29:01Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2579769",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3035793",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Decreto-Lei nº 5.452, de 1943"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "277444d2ce165089",
+ "hash_tramitacao": "8337fd6869f1d469",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A CLT, Consolidação das Leis do Trabalho, reúne as regras do emprego com carteira assinada e tem uma parte específica para o trabalho em minas no subsolo.",
+  "na_pratica": [
+   "Em atividades insalubres, a prorrogação da jornada passa a poder ser fechada por acordo ou convenção coletiva, sem licença prévia do governo.",
+   "No subsolo, a jornada normal é de até 8 horas por dia e 44 por semana, e pode chegar a 12 horas diárias por acordo coletivo, mantida a média de 44 semanais.",
+   "Mineradoras devem dar pausa de 15 minutos a cada até 3 horas no subsolo e pagar a hora extra com pelo menos 50% a mais.",
+   "O trabalho no subsolo passa a ser permitido a maiores de 18 anos, sem distinção de sexo."
+  ],
+  "hoje": "Hoje, horas extras em atividade insalubre só podem ser acordadas com licença prévia das autoridades de higiene do trabalho, após inspeção no local. A exceção é a escala de 12 horas de trabalho por 36 de descanso.",
+  "segundo_o_autor": "Segundo a justificação, a parte da CLT sobre minas no subsolo foi atualizada pela última vez em 1956 e não acompanha a tecnologia atual. A autora afirma que a lei veda o trabalho de mulheres e impõe limite de 50 anos, e que liberar jornadas por negociação coletiva traz segurança jurídica. Ela cita que as mortes caíram para menos de 1 a cada 100 mil trabalhadores por ano na década de 2020.",
+  "depende_de": "Entra em vigor na data da publicação; a jornada de 12 horas no subsolo depende de acordo ou convenção coletiva.",
+  "gerado_em": "2026-12-22T05:29:01Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

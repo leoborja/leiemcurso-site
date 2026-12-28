@@ -1,0 +1,46 @@
+{
+ "id": 2416804,
+ "titulo": "Permite a empresas descontar mais rápido do imposto o valor de máquinas e navios novos",
+ "tldr": [
+  "O governo pode autorizar empresas a abater até 50% do valor de máquinas novas no primeiro ano e 50% no seguinte, reduzindo IR e CSLL. Regra semelhante vale para navios-tanque e barcos de apoio feitos no Brasil.",
+  "Empresas tributadas pelo lucro real de setores escolhidos pelo governo, donas de navios-tanque de cabotagem e de embarcações de apoio a plataformas de petróleo.",
+  "Virou a Lei 14.871, sancionada com vetos em 28/05/2024. Foi aprovada no Plenário da Câmara em 19/03/2024 e depois no Senado."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T00:16:27Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2416804",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2382927",
+ "inteiro_teor": "completo",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/L14871.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "41199ee04e7ce5a3",
+ "hash_tramitacao": "8eddb5fbdeb371cd",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Depreciação é o desconto, no lucro tributável, do desgaste de máquinas ao longo dos anos. Acelerar esse desconto reduz antes o Imposto de Renda e a CSLL, tributos federais sobre o lucro das empresas.",
+  "na_pratica": [
+   "Empresas podem abater até 50% do valor de máquinas novas compradas até 31/12/2025 no ano de uso e 50% no seguinte, se o setor for incluído por decreto.",
+   "Prédios, terrenos, obras de arte e projetos florestais ficam de fora do benefício.",
+   "Navios-tanque com contrato até 31/12/2026 e em operação a partir de 1º/01/2027 também podem ter o benefício, com renúncia limitada de 2027 a 2031.",
+   "Empresas precisam de habilitação prévia do governo, e a renúncia de 2024 fica limitada a R$ 1.700.000.000,00."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "",
+  "depende_de": "Depende de decreto do Poder Executivo definindo setores e de habilitação prévia das empresas; os valores de imposto que deixam de entrar têm limites fixados na lei.",
+  "gerado_em": "2026-12-15T00:16:27Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

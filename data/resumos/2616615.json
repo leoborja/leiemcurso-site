@@ -1,0 +1,47 @@
+{
+ "id": 2616615,
+ "titulo": "Corrige todo ano pela inflação os limites de cobrança de IR sobre dividendos e da tributação mínima",
+ "tldr": [
+  "Os valores que definem quando lucros e dividendos têm imposto retido e quem paga o imposto mínimo das altas rendas passam a ser corrigidos todo ano pela inflação oficial (IPCA).",
+  "Pessoas que recebem lucros e dividendos de empresas e pessoas físicas com renda anual acima de R$ 600.000,00.",
+  "Tramita junto com outro projeto (PL 6059/2025) e foi recebido pela Comissão de Finanças e Tributação da Câmara em 09/06/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T07:14:15Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2616615",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3113979",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.250, de 1995"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "f1f9ba29ec693838",
+ "hash_tramitacao": "eb7abb67a4fd5cec",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Desde 2026, a lei cobra Imposto de Renda na fonte sobre dividendos acima de um valor mensal e um imposto mínimo de quem recebe mais de R$ 600.000,00 por ano.",
+  "na_pratica": [
+   "O valor mensal de dividendos pago por uma empresa a uma pessoa, acima do qual há retenção de imposto, passa a ser corrigido todo ano pelo IPCA.",
+   "O limite de R$ 600.000,00 de renda anual que leva à tributação mínima do Imposto de Renda também passa a ser corrigido todo ano pelo IPCA."
+  ],
+  "hoje": "A pessoa com renda anual acima de R$ 600.000,00 fica sujeita ao imposto mínimo, valor fixo na lei, sem correção automática prevista.",
+  "segundo_o_autor": "Segundo a justificação, desde 2026 dividendos acima de R$ 50.000,00 por mês pagos por uma empresa a uma pessoa têm 10% de imposto retido. O autor propõe corrigir esse valor pela inflação todo ano. Ele compara com a tabela do Imposto de Renda e outros limites que, segundo ele, ficaram defasados por falta de correção.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T07:14:15Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

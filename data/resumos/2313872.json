@@ -1,0 +1,45 @@
+{
+ "id": 2313872,
+ "titulo": "Cria índice nacional que mede a variação dos preços dos insumos usados na produção de leite",
+ "tldr": [
+  "O IBGE passa a calcular e divulgar a cada quinze dias um índice com a variação dos preços de insumos como soja, milho, energia e diesel usados pelos produtores de leite.",
+  "Produtores de leite, IBGE, Embrapa e os Ministérios da Agricultura e da Economia.",
+  "Aprovado na Comissão de Agricultura em 13/11/2024. Aguarda parecer na Comissão de Constituição e Justiça da Câmara; o prazo de emendas terminou em 12/11/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T01:09:18Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2313872",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2131112",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "c853cb846751415a",
+ "hash_tramitacao": "7964e5105e77b581",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O IBGE é o órgão federal de estatística. O índice proposto seria uma referência de custo para quem produz leite cru, sem valor obrigatório na fixação do preço pago pelas indústrias.",
+  "na_pratica": [
+   "O IBGE deve calcular o índice a cada quinze dias e divulgá-lo até os dias 10 e 25, ou no dia útil seguinte.",
+   "Os Ministérios da Agricultura e da Economia definem, em portaria conjunta, os insumos e o peso de cada um no cálculo.",
+   "Os preços vêm de bolsas de valores para soja e milho, da Aneel para energia elétrica e da ANP ou pautas estaduais para diesel.",
+   "O IBGE deve publicar na internet os insumos, as fontes dos preços e a fórmula; a Embrapa dá apoio técnico."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, os produtores de leite, em geral pequenos, têm pouco poder de negociação diante das indústrias e só sabem o preço que vão receber no mês seguinte à entrega. O índice daria uma referência sobre a variação dos custos para planejar e negociar. O autor afirma que não será um indexador obrigatório e que os gastos sairão do orçamento regular dos órgãos envolvidos.",
+  "depende_de": "Entra em vigor na publicação, mas depende de portaria conjunta dos Ministérios da Agricultura e da Economia que defina insumos e pesos.",
+  "gerado_em": "2026-12-23T01:09:18Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

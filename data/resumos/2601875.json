@@ -1,0 +1,45 @@
+{
+ "id": 2601875,
+ "titulo": "Proíbe aplicativos de delivery de reter pagamento quando a loja está fechada ou não atende o pedido",
+ "tldr": [
+  "Aplicativos de entrega terão de checar se a loja está aberta antes de cobrar e, se o pedido não puder ser atendido, devolver o dinheiro em até 1 hora, sem forçar crédito ou cupom.",
+  "Consumidores que compram por aplicativos de delivery, as plataformas digitais de pedidos e os estabelecimentos comerciais cadastrados nelas.",
+  "Aguarda designação de relator na Comissão de Comunicação da Câmara desde 14/04/2026. Também passará pelas comissões de Defesa do Consumidor e de Constituição e Justiça."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T05:08:34Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2601875",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3080706",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "f09a6d181c4ce5f1",
+ "hash_tramitacao": "d4b5f80a74dd20f6",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Plataformas de intermediação de pedidos são aplicativos que exibem cardápios de lojas e restaurantes, recebem o pagamento do cliente e repassam o pedido ao estabelecimento.",
+  "na_pratica": [
+   "Plataformas devem verificar em tempo real se a loja está funcionando antes de finalizar o pedido e cobrar o cliente.",
+   "Se a loja estiver fechada ou cancelar por falta de atendimento, a plataforma deve estornar o valor automaticamente em até 1 hora e avisar o cliente.",
+   "Fica proibido converter o valor em crédito no aplicativo sem autorização do consumidor ou exigir aceite de cupons para devolver o dinheiro.",
+   "A plataforma responde junto com a loja pelos danos e, se descumprir, paga multa por ocorrência e pode ter a atividade suspensa na reincidência."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, aplicativos confirmam pedidos e cobram mesmo com a loja fechada, devolvendo o dinheiro depois ou em forma de crédito no app. O texto deixaria explícito que isso é prática abusiva e obrigaria a verificação prévia e o estorno imediato. O autor afirma que a proposta não cria direitos novos, apenas detalha regras já existentes no Código de Defesa do Consumidor.",
+  "depende_de": "Entra em vigor na data da publicação, sem depender de regulamentação.",
+  "gerado_em": "2026-12-22T05:08:34Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

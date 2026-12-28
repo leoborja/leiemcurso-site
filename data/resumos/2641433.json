@@ -1,0 +1,45 @@
+{
+ "id": 2641433,
+ "titulo": "Cria regras obrigatórias de segurança para bancos contra fraudes em operações digitais",
+ "tldr": [
+  "Bancos passam a exigir dupla verificação em operações de risco, alertar o cliente antes de concluí-las e bloquear valores logo após aviso de golpe. Respondem pelo prejuízo se não cumprirem as regras.",
+  "Bancos, instituições de pagamento e demais entidades autorizadas pelo Banco Central, e seus clientes.",
+  "Tramita junto com o PL 1911/2025 na Comissão de Defesa do Consumidor da Câmara, onde foi recebido em 27/11/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:09:31Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2641433",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3165359",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "d0a1b9c241e427cc",
+ "hash_tramitacao": "d50265a7fc51385f",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "",
+  "na_pratica": [
+   "Bancos devem exigir dois fatores de verificação, como biometria e aparelho cadastrado, em operações de risco, como valor alto, aparelho novo ou destino sem histórico.",
+   "Ao receber aviso de golpe, o banco deve bloquear na hora os valores ainda disponíveis e avisar o banco que recebeu o dinheiro.",
+   "Bancos devem compartilhar dados de contas, chaves PIX e aparelhos usados em fraudes, respeitando o sigilo bancário.",
+   "O banco que não adotar as medidas responde pelos prejuízos do consumidor."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, golpes como o do falso gerente e fraudes com PIX cresceram junto com os serviços bancários digitais. O autor afirma que, apesar de medidas do Banco Central, falta uma lei nacional com padrões mínimos de prevenção e resposta. Segundo ele, o texto cria deveres claros para os bancos e um protocolo de bloqueio e rastreamento dos valores.",
+  "depende_de": "Entra em vigor cento e oitenta dias depois de publicada; o limite de valor que define operação de risco fica a cargo do Banco Central.",
+  "gerado_em": "2026-12-22T04:09:31Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

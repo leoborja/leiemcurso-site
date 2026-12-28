@@ -1,0 +1,45 @@
+{
+ "id": 2562121,
+ "titulo": "Cria indenização automática ao consumidor quando a loja atrasa a entrega de produto",
+ "tldr": [
+  "Atraso de mais de 7 dias na entrega gera indenização de 10% do valor da compra, que sobe com o tempo até 30%. O frete pago é devolvido e o cliente pode cancelar a compra.",
+  "Consumidores e lojas e vendedores que informam prazo de entrega, inclusive no comércio online.",
+  "Aguarda parecer na Comissão de Defesa do Consumidor; o relator anterior opinou pela aprovação com mudança, e um novo foi designado em 23/04/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:50:12Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2562121",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3002222",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "9487627417ba77ff",
+ "hash_tramitacao": "7b24f35fb81fe2e6",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Código de Defesa do Consumidor é a lei de 1990 que fixa direitos de quem compra e deveres de quem vende produtos e serviços.",
+  "na_pratica": [
+   "Lojas que atrasarem a entrega mais de 7 dias pagam ao cliente pelo menos 10% do valor total, mais 2% por semana extra, até o limite de 30%.",
+   "O consumidor pode cancelar a compra a qualquer momento, com devolução integral corrigida e mais 10% sobre o valor pago.",
+   "Quem pagou antes recebe a indenização em dinheiro ou estorno em até 10 dias úteis; quem paga na entrega recebe desconto.",
+   "O frete é devolvido em qualquer atraso, e a loja paga mesmo sem prova de culpa, sem afastar danos morais."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, lojas divulgam prazos irreais sem consequência, e a lei não prevê punição automática por atraso. O autor afirma que indenizações automáticas e crescentes levam os fornecedores a informar prazos realistas. Segundo ele, o consumidor é compensado sem precisar ir à Justiça.",
+  "depende_de": "Entra em vigor 90 dias após a publicação.",
+  "gerado_em": "2026-12-22T04:50:12Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "id": 2641029,
+ "titulo": "Cria sistema para rastrear o dinheiro do SUS desde a origem até a aplicação final",
+ "tldr": [
+  "Cada repasse de dinheiro do SUS passa a ter um código único que o acompanha até a prestação de contas, e o Ministério da Saúde deve manter site público para consulta.",
+  "Ministério da Saúde, estados e municípios que recebem e aplicam dinheiro do SUS, e cidadãos que acompanham os gastos.",
+  "Aguarda escolha de relator na Comissão de Saúde da Câmara, que o recebeu em 16/11/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:37:17Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2641029",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3164797",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.080, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "f5d438ced8f2aa18",
+ "hash_tramitacao": "078680cd051cac4a",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O dinheiro federal do SUS é administrado pelo Ministério da Saúde por meio do Fundo Nacional de Saúde e repassado a estados e municípios. Os recursos ficam em conta especial e são fiscalizados pelos Conselhos de Saúde.",
+  "na_pratica": [
+   "O Ministério da Saúde deve manter um sistema nacional que registre cada etapa do repasse, da autorização até a conclusão do gasto.",
+   "Cada transferência recebe um identificador único, que não pode ser trocado durante a execução.",
+   "Os sistemas de estados e municípios devem trocar informações com o sistema nacional, respeitando a proteção de dados pessoais.",
+   "O Ministério da Saúde deve publicar relatório anual de rastreabilidade, e o planejamento do SUS deve usar esses dados."
+  ],
+  "hoje": "O Ministério da Saúde acompanha, por seu sistema de auditoria, se o dinheiro repassado a estados e municípios segue a programação aprovada.",
+  "segundo_o_autor": "Segundo a justificação, as informações sobre o dinheiro do SUS ficam espalhadas em vários sistemas, o que dificulta seguir o caminho dos recursos. O autor afirma que o texto integra dados já existentes, sem criar estrutura paralela. Ele compara com a rastreabilidade usada em alimentos e medicamentos.",
+  "depende_de": "Entra em vigor na publicação; o Poder Executivo deve regulamentar a lei em cento e oitenta dias.",
+  "gerado_em": "2026-12-23T00:37:17Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

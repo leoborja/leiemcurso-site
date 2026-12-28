@@ -1,0 +1,50 @@
+{
+ "id": 2646483,
+ "titulo": "Obriga que o uso de emendas parlamentares individuais em obras seja decidido pela população local",
+ "tldr": [
+  "Nas emendas individuais destinadas a investimentos, o objeto do gasto passa a ser definido em consulta à população do município, quando houver orçamento participativo criado por lei ou decreto local.",
+  "Deputados e senadores autores de emendas, estados, municípios, Distrito Federal e moradores dos locais que recebem os recursos.",
+  "Apresentado em 16/09/2026, aguarda despacho do presidente da Câmara dos Deputados, sem envio às comissões."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T01:46:17Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2646483",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3180618",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei Complementar nº 210, de 2024",
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "9235d13ac2347233",
+ "hash_tramitacao": "e993a7b046d9afb2",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Emendas individuais são parcelas do orçamento federal que cada parlamentar indica a estados e municípios. Na transferência especial, o dinheiro vai direto ao ente, sem convênio, e ao menos 70% deve ir para investimentos.",
+  "na_pratica": [
+   "O autor da emenda informa o valor, mas, nos gastos com obras e equipamentos, o destino é escolhido em processo de deliberação da população local.",
+   "Municípios e o Distrito Federal só entram na regra se tiverem orçamento participativo criado por lei ou decreto; estados também precisam de lei ou decreto próprio.",
+   "Sem processo participativo instituído, o autor da emenda continua escolhendo o destino do dinheiro.",
+   "A comissão mista de orçamento do Congresso passa a ter a tarefa de ajudar a aprimorar a participação popular nos orçamentos locais."
+  ],
+  "hoje": "O autor da emenda informa o objeto e o valor da transferência ao indicar o ente beneficiado, com destino preferencial para obras inacabadas de sua autoria.",
+  "segundo_o_autor": "Segundo a justificação, as transferências especiais são criticadas por dificultar o rastreamento do dinheiro, já que não exigem convênio nem motivação. A autora propõe usar o modelo de orçamento participativo, já testado em municípios, para que a população defina o destino. Segundo ela, isso reduz o risco de indicações para fins pessoais e facilita a fiscalização pelos cidadãos.",
+  "depende_de": "Entra em vigor na publicação e vale a partir do primeiro projeto de orçamento anual enviado ao Congresso depois disso.",
+  "gerado_em": "2026-12-15T01:46:17Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "id": 2606931,
+ "titulo": "Obriga financiadoras de carros usados a detalhar a composição dos juros e entregar laudo do veículo",
+ "tldr": [
+  "Contratos de financiamento de veículo usado passam a ter de explicar cada parte da taxa de juros, com laudo do carro. Se o credor não comprovar como chegou à taxa, a Justiça presume a favor do consumidor.",
+  "Bancos, financeiras, cooperativas de crédito e plataformas que financiam veículos usados, seus clientes e o Banco Central.",
+  "Aguarda parecer na Comissão de Defesa do Consumidor da Câmara. O prazo para emendas terminou em 04/05/2026 sem nenhuma emenda."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:30:57Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2606931",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3092579",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.078, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "63580f50982534ce",
+ "hash_tramitacao": "8567db9cdf61183e",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "No financiamento de carro usado, o veículo fica como garantia do empréstimo. O Código de Defesa do Consumidor já obriga quem dá crédito a informar juros, número de parcelas e total a pagar.",
+  "na_pratica": [
+   "Credores passam a ter de mostrar no contrato o custo do dinheiro, o prêmio por calote, o risco de não recuperar o carro e os custos operacionais.",
+   "O consumidor deve receber laudo do carro e planilha dos custos de retomada; a ficha prévia é condição do contrato, e sem ela cabe desistência.",
+   "Credores devem guardar os documentos por 5 anos e apresentá-los em 15 dias úteis; se não comprovarem como calcularam o prêmio de risco, o juiz deve reduzir a taxa proporcionalmente.",
+   "Juízes ficam proibidos de usar só a taxa média do Banco Central para considerar indevidos os encargos desses contratos."
+  ],
+  "hoje": "Hoje quem financia deve informar ao consumidor preço, juros de mora, taxa efetiva anual, acréscimos, número e periodicidade das parcelas e total a pagar.",
+  "segundo_o_autor": "Segundo a justificação, a taxa de juros reúne custos que variam conforme idade, estado e facilidade de revenda do carro. O autor afirma que exigir laudo, estimativa de custo de retomada e uma tabela de risco do Banco Central permite à Justiça avaliar a taxa com provas. Segundo ele, isso evita revisão automática que desestimularia o crédito e reduz processos.",
+  "depende_de": "O Banco Central tem 180 dias para publicar a tabela de risco e normas; depois disso, os credores têm 120 dias para adaptar contratos novos.",
+  "gerado_em": "2026-12-22T04:30:57Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "id": 2353314,
+ "titulo": "Obriga a urna eletrônica a imprimir o registro de cada voto para auditoria",
+ "tldr": [
+  "A urna passa a imprimir cada voto, que cai automaticamente, sem contato do eleitor, em um local lacrado para conferência posterior. O papel não pode identificar o eleitor.",
+  "Eleitores e a Justiça Eleitoral, em todas as eleições com urna eletrônica.",
+  "Tramita junto com o PL 1175/2015, com prioridade, para votação no Plenário. Último andamento em 09/05/2025, quando outro projeto foi juntado a ele."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T07:11:17Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2353314",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2248817",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.504, de 1997"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "3b49e1db4cdc11e7",
+ "hash_tramitacao": "8591b03bdb7e8057",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Lei das Eleições define as regras das votações no país. O artigo que o projeto reescreve tratava do voto impresso e foi declarado inconstitucional pelo Supremo Tribunal Federal.",
+  "na_pratica": [
+   "A urna eletrônica passa a imprimir o registro de cada voto dado.",
+   "O voto impresso vai direto para um compartimento lacrado, sem que o eleitor toque nele, e serve para auditoria.",
+   "O papel impresso não pode trazer nenhum dado que identifique o eleitor."
+  ],
+  "hoje": "O artigo da Lei das Eleições sobre o voto impresso foi declarado inconstitucional pelo Supremo e hoje não tem efeito.",
+  "segundo_o_autor": "Segundo a justificação, a tecnologia atual permite imprimir o voto sem quebrar o sigilo. O voto impresso seria uma medida extra de segurança, sem substituir a votação eletrônica nem voltar às cédulas. O autor compara com Alemanha, França, Reino Unido e Espanha, que mantêm formas de voto em papel.",
+  "depende_de": "Entra em vigor na data da publicação; o texto não indica a fonte dos recursos para as impressoras.",
+  "gerado_em": "2026-12-22T07:11:17Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

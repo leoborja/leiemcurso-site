@@ -1,0 +1,48 @@
+{
+ "id": 2360731,
+ "titulo": "Obriga órgãos públicos a publicar catálogo padronizado dos dados que disponibilizam",
+ "tldr": [
+  "Sites de órgãos públicos passam a ter de publicar, em formato aberto, um catálogo atualizado dos dados disponíveis, com descrições padronizadas definidas pelo Ministério da Gestão.",
+  "Órgãos públicos da União, estados, Distrito Federal e municípios e seus dirigentes.",
+  "Está na Comissão de Administração e Serviço Público, aguardando novo relator desde 12/03/2024. O relator anterior deu parecer pela aprovação com texto alternativo em 14/11/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:30:26Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2360731",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2269510",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 12.527, de 2011"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "35f6cdd5c0fc9cff",
+ "hash_tramitacao": "665fd0ef3f40d6fc",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Lei de Acesso à Informação obriga órgãos públicos a divulgar na internet, sem pedido, informações de interesse coletivo, como despesas, contratos e licitações.",
+  "na_pratica": [
+   "Órgãos públicos devem publicar catálogo dos dados disponíveis, com descrição padronizada.",
+   "O Ministério da Gestão e da Inovação em Serviços Públicos define as regras de padronização e envia relatório semestral ao Congresso.",
+   "Estados, DF e municípios têm 6 meses após o regulamento para cumprir, sob pena de responsabilizar o dirigente do órgão."
+  ],
+  "hoje": "Os sites oficiais já devem ter ferramenta de pesquisa, permitir baixar relatórios em formatos abertos e acesso automatizado por sistemas, mas a lei não exige catálogo de dados nem padrão definido por ministério.",
+  "segundo_o_autor": "Segundo a justificação, a falta de padrão nos dados públicos dificulta comparar e analisar informações. O autor afirma que um catálogo com regras comuns permitiria, por exemplo, comparar dados de saúde de vários municípios. Ele cita os princípios de dados abertos da Open Knowledge Foundation como referência.",
+  "depende_de": "Depende de regulamento do Ministério da Gestão; estados e municípios têm 6 meses após ele para cumprir.",
+  "gerado_em": "2026-12-22T15:30:26Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

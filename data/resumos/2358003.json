@@ -1,0 +1,49 @@
+{
+ "id": 2358003,
+ "titulo": "Fixa prazos para o INSS analisar pedidos e fazer perícias, com benefício provisório se atrasar",
+ "tldr": [
+  "O INSS terá prazos contados a partir do pedido para pagar benefícios e fazer perícias; se não cumprir, deve conceder o benefício de forma provisória.",
+  "Segurados que pedem benefícios ao INSS, inclusive os que dependem de perícia médica ou avaliação de deficiência.",
+  "Tramita junto com o PL 1848/2023 na Comissão de Previdência, Assistência Social, Infância, Adolescência e Família; o parecer voltou à relatora para reexame em 24/04/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T07:21:37Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2358003",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2262948",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.213, de 1991"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "f6cd69c514b9914d",
+ "hash_tramitacao": "08de37e4b06001cb",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O INSS é o órgão federal que analisa e paga aposentadorias, auxílios e outros benefícios. Alguns benefícios exigem perícia médica ou avaliação de deficiência antes da concessão.",
+  "na_pratica": [
+   "O INSS passa a ter 45 dias, contados do pedido, para o primeiro pagamento de benefícios que não exigem perícia.",
+   "Perícia médica e avaliação de deficiência devem ser feitas em até 30 dias após o pedido, e o pagamento em até 30 dias depois delas.",
+   "Os prazos ficam suspensos por até 30 dias enquanto o segurado entrega documentos pedidos pelo INSS.",
+   "Se os prazos não forem cumpridos, o INSS concede o benefício provisório, sem devolução salvo má-fé."
+  ],
+  "hoje": "A lei prevê só que o primeiro pagamento sai em até 45 dias após o segurado entregar os documentos necessários, sem prazo para perícia.",
+  "segundo_o_autor": "Segundo a justificação, não há prazo claro para o INSS analisar pedidos, e a Justiça entende que o prazo atual não vale para perícias. O autor propõe prazos diferentes para benefícios com e sem perícia e concessão provisória em caso de atraso. Ele cita que havia 605.538 processos esperando há mais de 45 dias.",
+  "depende_de": "A concessão provisória segue a forma definida em regulamento; a lei entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T07:21:37Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

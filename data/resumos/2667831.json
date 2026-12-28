@@ -1,0 +1,49 @@
+{
+ "id": 2667831,
+ "titulo": "Permite que órgãos públicos usem ferramentas automáticas para detectar preços acima do mercado",
+ "tldr": [
+  "Órgãos públicos poderão usar sistemas que cruzam dados para emitir alertas de preço fora do mercado em compras e contratos. O alerta não prova irregularidade e exige análise técnica antes de qualquer medida contra a empresa.",
+  "Órgãos públicos da União, estados, Distrito Federal e municípios que fazem licitações e as empresas que vendem ou prestam serviços ao governo.",
+  "Apresentado na Câmara dos Deputados em 21/12/2026; ainda não foi distribuído às comissões."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:50:20Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667831",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3220203",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 14.133, de 2021"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "93b324e4ef78ee64",
+ "hash_tramitacao": "cb873b47b42194a8",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Lei de Licitações (Lei 14.133/2021) define como o poder público compra bens e contrata serviços. Ela já tem como objetivo evitar compras com sobrepreço, isto é, preço acima do praticado no mercado.",
+  "na_pratica": [
+   "Órgãos públicos podem usar ferramentas automáticas no planejamento, na escolha do fornecedor e durante o contrato para apontar preços destoantes do mercado.",
+   "As ferramentas podem consultar o Portal Nacional de Contratações Públicas, compras parecidas de outros órgãos e a base de notas fiscais eletrônicas, quando a lei permitir.",
+   "Um alerta sozinho não pode desclassificar empresa, aplicar sanção, suspender pagamento ou encerrar contrato; antes, o órgão faz análise técnica registrada no processo.",
+   "A União pode oferecer uma ferramenta pelo Portal Nacional, e os órgãos devem guardar registros das análises que geraram alertas."
+  ],
+  "hoje": "A lei já fixa como objetivo da licitação evitar sobrepreço e superfaturamento e manda a alta direção de cada órgão manter gestão de riscos e controles internos, sem tratar de ferramentas automáticas.",
+  "segundo_o_autor": "Segundo a justificação, a lei já exige que o preço estimado seja compatível com o mercado, e o desafio é processar a tempo o volume crescente de dados. O autor afirma que a ferramenta aponta o risco, mas não decide sobre a regularidade da contratação. Ele diz que o texto não cria órgãos, cargos ou fundos e preserva a autonomia de estados e municípios para usar soluções próprias.",
+  "depende_de": "Entra em vigor cento e oitenta dias após a publicação; a ferramenta federal depende de dinheiro no orçamento, e o Poder Executivo pode regulamentar os requisitos técnicos.",
+  "gerado_em": "2026-12-22T04:50:20Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "id": 2625156,
+ "titulo": "Cria política para reduzir aumentos na conta de luz após Roraima entrar na rede elétrica nacional",
+ "tldr": [
+  "A ANEEL passa a avaliar o aumento na conta de luz de regiões recém-ligadas à rede nacional. Se houver alta extraordinária, pode adiar ou escalonar reajustes e usar fundos do setor elétrico para compensar.",
+  "Consumidores de energia de sistemas antes isolados, em especial Roraima, a ANEEL, as distribuidoras de energia e o Ministério de Minas e Energia.",
+  "Aguarda parecer na Comissão de Defesa do Consumidor da Câmara, que designou novo relator em 19/11/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T04:29:16Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2625156",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3131083",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 10.438, de 2002",
+  "Lei nº 12.111, de 2009"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "e145a67f78c6352d",
+ "hash_tramitacao": "cf0dfacfa1516167",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Sistemas isolados são regiões sem ligação à rede elétrica nacional, abastecidas em geral por usinas a combustível. Segundo o autor, Boa Vista (RR) foi ligada à rede nacional em 1º de janeiro de 2026, e o consumidor local passou a pagar custos de transmissão e encargos.",
+  "na_pratica": [
+   "A ANEEL deve abrir, para cada sistema recém-ligado, uma avaliação do impacto na tarifa, com consulta pública antes.",
+   "Se houver aumento extraordinário, a ANEEL pode adiar parte dos custos, escalonar reajustes ou usar recursos da Conta de Desenvolvimento Energético, fundo do setor elétrico.",
+   "Para receber essa ajuda, a distribuidora deve assinar contrato com metas anuais, como reduzir perdas e quedas de energia.",
+   "A compensação não pode pagar ineficiência da empresa, calote comum de clientes ou custos sem auditoria."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a ligação de Roraima à rede nacional trouxe novos custos ao consumidor local antes de trazer os ganhos. O autor cita que a ANEEL aprovou reajuste médio de 24,13% para a Roraima Energia em 2026. Ele diz que o texto não fixa tarifa por lei e cria um mecanismo usado só quando o impacto for demonstrado tecnicamente. Ele argumenta que parte da economia com combustível deve voltar à população que viveu o isolamento.",
+  "depende_de": "Entra em vigor na publicação; a regulamentação deve sair em 180 dias. Parte dos recursos pode vir da Conta de Desenvolvimento Energético.",
+  "gerado_em": "2026-12-22T04:29:16Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "id": 2620999,
+ "titulo": "Muda regras do crédito consignado de trabalhadores com carteira assinada e do repasse das parcelas aos bancos",
+ "tldr": [
+  "O sistema do consignado passa a se integrar ao eSocial. O empregador não responde por atraso ou falta de repasse se provar desconto correto, obrigações cumpridas no prazo e falha por força maior ou de terceiro.",
+  "Trabalhadores com carteira assinada que têm empréstimo consignado, empregadores, inclusive domésticos e pequenas empresas, e bancos que oferecem esse crédito.",
+  "Aguarda escolha de relator na Comissão de Trabalho da Câmara, onde chegou em 17/06/2026. Depois passa por outras três comissões."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T06:51:04Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2620999",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3122680",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 10.820, de 2003"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "9bfe2ecfe7110cf4",
+ "hash_tramitacao": "a75046b81f8b38f5",
+ "tentativa": 4,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O crédito consignado é um empréstimo cujas parcelas são descontadas direto do salário. No setor privado, o empregador faz o desconto e repassa o valor ao banco por meio de um sistema eletrônico.",
+  "na_pratica": [
+   "O sistema eletrônico deve se integrar ao eSocial e atualizar de forma automática os dados usados para calcular quanto do salário pode ser comprometido.",
+   "Trabalhador, empregador e banco passam a ver no sistema os contratos ativos, os descontos feitos, a margem que sobra e os repasses.",
+   "O empregador não responde por atraso ou falta de repasse se provar, ao mesmo tempo, que descontou certo, cumpriu suas tarefas no prazo e que a falha veio de força maior ou de terceiro.",
+   "O repasse ao banco deve seguir prazo do regulamento, de preferência até 2 dias úteis após o pagamento do salário."
+  ],
+  "hoje": "O empregador responde pelo desconto e pelo repasse e é devedor principal perante o banco pelos valores que, por falha ou culpa dele, não forem retidos ou repassados.",
+  "segundo_o_autor": "Segundo a justificação, o consignado tem juros menores porque as parcelas saem direto do salário, e o sistema eletrônico criado em 2025 pode ser aprimorado. O autor afirma que a integração com o eSocial dá mais precisão ao cálculo da margem e mais transparência. Ele diz que não é adequado culpar o empregador de forma automática quando a falha é de terceiro, mas que ele deve responder por erro próprio.",
+  "depende_de": "O Poder Executivo deve regulamentar a lei em cento e oitenta dias e pode definir um cronograma gradual para o uso obrigatório do sistema.",
+  "gerado_em": "2026-12-22T06:51:03Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

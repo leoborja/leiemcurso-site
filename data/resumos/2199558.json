@@ -1,0 +1,48 @@
+{
+ "id": 2199558,
+ "titulo": "Obriga o cálculo do repasse da merenda escolar a considerar diferenças regionais de preço dos alimentos",
+ "tldr": [
+  "O valor por aluno usado para calcular o dinheiro federal da merenda passa a levar em conta fatores demográficos, econômicos, geográficos e a diferença de preço dos alimentos em cada lugar.",
+  "Estados, Distrito Federal e municípios que recebem dinheiro da merenda escolar e o FNDE, que faz os repasses.",
+  "Tramita junto com o PL 2505/2015 e está na Comissão de Educação da Câmara. Último andamento em 05/09/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:49:54Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2199558",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1738051",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 11.947, de 2009"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "fd238c613091bf8e",
+ "hash_tramitacao": "fb3babade0a166b1",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Programa Nacional de Alimentação Escolar (PNAE) usa dinheiro do orçamento da União, repassado pelo FNDE, órgão federal de educação, a estados e municípios para comprar comida para alunos da escola pública.",
+  "na_pratica": [
+   "O FNDE passa a ter de calcular o valor por aluno da merenda considerando população, economia e geografia de cada local.",
+   "O cálculo também deve considerar a diferença de preço dos alimentos entre as localidades.",
+   "Estados e municípios com alimentos mais caros podem ter o valor por aluno ajustado conforme essa nova metodologia."
+  ],
+  "hoje": "O repasse é calculado pelo número de alunos matriculados no censo escolar, e o conselho do FNDE define os critérios e os valores por aluno.",
+  "segundo_o_autor": "Segundo a justificação, estados e municípios isolados pagam mais caro pelos alimentos e com frete maior, mas recebem praticamente o mesmo tratamento que os locais próximos das áreas produtoras. O autor afirma que incluir as diferenças regionais no cálculo dá tratamento mais igual aos entes. Ele diz que a consultoria de orçamento da Câmara concluiu que a proposta não aumenta despesa da União.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T15:49:54Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

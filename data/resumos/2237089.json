@@ -1,0 +1,46 @@
+{
+ "id": 2237089,
+ "titulo": "Muda os limites do Parque Nacional da Serra do Itajaí, em Santa Catarina",
+ "tldr": [
+  "O parque ganha uma nova demarcação por coordenadas. Uma área de cerca de 273 hectares fica fora dele, e a lei cria uma faixa de proteção em volta do parque.",
+  "Moradores e proprietários dos oito municípios de Santa Catarina onde fica o parque e o órgão que o administra.",
+  "Virou a Lei 15.090, sancionada em 07/01/2025. O último andamento na Câmara foi em 05/05/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-14T23:50:51Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2237089",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1857759",
+ "inteiro_teor": "cortado",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/L15090.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "1346ee3915ea3788",
+ "hash_tramitacao": "da6ceb6ec3b3b602",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Parque Nacional da Serra do Itajaí é uma área federal de proteção da natureza criada por decreto em 4 de junho de 2004. Ele ocupa terras de oito municípios de Santa Catarina.",
+  "na_pratica": [
+   "Os limites do parque passam a ser os pontos e coordenadas descritos na lei, com base em mapas do Exército.",
+   "Uma área de cerca de 273 hectares, descrita na lei, fica fora do parque.",
+   "A faixa de proteção em volta do parque (zona de amortecimento) será definida no plano de manejo, aprovado pelo órgão gestor.",
+   "Até o plano de manejo definir essa faixa, vale uma faixa de 500 metros a partir da borda do parque."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "",
+  "depende_de": "Entra em vigor na data de publicação. A faixa de proteção definitiva depende do plano de manejo do parque.",
+  "gerado_em": "2026-12-14T23:50:51Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

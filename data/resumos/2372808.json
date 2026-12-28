@@ -1,0 +1,49 @@
+{
+ "id": 2372808,
+ "titulo": "Aumenta temporariamente para 40% o imposto de renda de empresas com receita de R$ 1 bilhão ou mais",
+ "tldr": [
+  "Grandes empresas tributadas pelo lucro real pagariam IR de 40% sobre o lucro até dezembro de 2024. A diferença para a alíquota normal de 15% pode ser paga em 60 a 120 parcelas corrigidas pela Selic.",
+  "Empresas ou grupos com receita bruta anual a partir de R$ 1 bilhão tributados pelo lucro real.",
+  "Tramita junto com outro projeto na Comissão de Finanças e Tributação da Câmara, que o recebeu em 04/08/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:49:54Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2372808",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2297211",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.430, de 1996"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "87f517edaf189a9c",
+ "hash_tramitacao": "44f5568faf56d277",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O lucro real é o regime de imposto de renda em que a empresa paga sobre o lucro efetivo apurado. Quem paga mês a mês por estimativa tem alíquota de quinze por cento, mais adicional de dez por cento sobre o que passar de R$ 20.000,00 por mês.",
+  "na_pratica": [
+   "Empresas tributadas pelo lucro real com receita bruta anual a partir de R$ 1 bilhão passam a pagar 40% do lucro líquido de imposto de renda até dezembro de 2024.",
+   "O aumento vale só a partir do mês seguinte à publicação da lei.",
+   "A parte extra pode ser paga em 60 a 120 parcelas mensais corrigidas pela Selic, a partir de janeiro de 2024.",
+   "A Receita Federal deve oferecer sistema eletrônico que calcule e organize esse pagamento."
+  ],
+  "hoje": "Empresas do lucro real que pagam o imposto mensalmente por estimativa recolhem quinze por cento sobre a base de cálculo, mais dez por cento sobre a parte que passar de R$ 20.000,00 por mês.",
+  "segundo_o_autor": "Segundo a justificação, a crise após a pandemia afeta as empresas de modo desigual: bancos e empresas de energia lucram, enquanto pequenas empresas têm dificuldade de caixa. O autor afirma que o aumento temporário sobre grandes empresas lucrativas, pago em parcelas, não pesa demais sobre elas. Ele diz que estados e municípios também ganham, por meio dos fundos de participação.",
+  "depende_de": "Entra em vigor na publicação; o parcelamento depende de sistema da Receita Federal e segue as regras do Programa Especial de Regularização Tributária no que não conflitar.",
+  "gerado_em": "2026-12-22T15:49:54Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

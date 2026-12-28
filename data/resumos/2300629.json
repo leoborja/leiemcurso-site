@@ -1,0 +1,48 @@
+{
+ "id": 2300629,
+ "titulo": "Obriga transporte rodoviário de cargas a ter documento eletrônico e bloqueia emissão com frete abaixo do piso",
+ "tldr": [
+  "Toda operação de frete rodoviário passa a exigir o Documento Eletrônico de Transporte, com valor do frete e piso mínimo. Se o valor for menor que o piso definido pela agência de transportes, o documento não é emitido.",
+  "Transportadores autônomos e empresas de transporte de cargas, contratantes e donos de carga, e a Agência Nacional de Transportes Terrestres.",
+  "Aguarda parecer na Comissão de Viação e Transportes, que designou novo relator em 25/11/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:30:05Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2300629",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2081075",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.703"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "0d442ee21bd72075",
+ "hash_tramitacao": "b50ba650e591dade",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Política Nacional de Pisos Mínimos fixa o menor valor que pode ser pago pelo frete rodoviário de cargas. Os pisos são definidos pela Agência Nacional de Transportes Terrestres (ANTT).",
+  "na_pratica": [
+   "Toda operação passa a exigir o Documento Eletrônico de Transporte emitido antes da viagem, com dados da carga, origem, destino e responsáveis pelo pagamento.",
+   "O documento deve mostrar o valor do frete do contratado e do subcontratado, com destaque para o piso mínimo.",
+   "Frete com valor abaixo do piso fixado pela agência impede a emissão do documento."
+  ],
+  "hoje": "Hoje cada operação precisa de registro prévio no Código Identificador da Operação de Transporte, com o valor do frete; a agência deve suspender o código fora do piso, e o descumprimento gera multa de R$ 10.500,00.",
+  "segundo_o_autor": "Segundo a justificação, o piso mínimo do frete não é cumprido por boa parte dos contratantes e transportadoras, e fiscalizar diariamente em todo o país é inviável. O autor afirma que bloquear o documento quando o valor é menor que o piso garante ao caminhoneiro receber ao menos o custo do serviço. Ele argumenta que o piso, segundo estudo da USP, cobre só custos, sem margem de lucro.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-23T00:30:05Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

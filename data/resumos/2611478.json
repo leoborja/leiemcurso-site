@@ -1,0 +1,48 @@
+{
+ "id": 2611478,
+ "titulo": "Cria regras para o uso comercial de dados pessoais com consentimento",
+ "tldr": [
+  "Cria um sistema nacional de monetização de dados, com regras para empresas guardarem, transmitirem e receberem informações dos titulares, e muda leis de dados, internet, consumidor e tributos.",
+  "Usuários de internet e serviços digitais, plataformas, empresas que coletam ou vendem dados e órgãos de fiscalização.",
+  "Aguarda parecer na Comissão de Defesa do Consumidor da Câmara; o prazo de emendas terminou em 02/12/2026 sem emendas."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:32:14Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2611478",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3103416",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 13.709, de 2018"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "881c509ece32283b",
+ "hash_tramitacao": "03c6e5044870a95b",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Monetização de dados é a coleta e venda de informações sobre as pessoas para gerar receita. O texto define as empresas que guardam, transmitem e recebem esses dados.",
+  "na_pratica": [
+   "O texto define consentimento como manifestação livre, informada, prévia e inequívoca, feita por meio eletrônico, para fins determinados.",
+   "Parte da arrecadação de tributo sobre essas operações vai para programas de transferência, segundo trecho incompleto do texto.",
+   "O texto revoga um trecho da lei de proteção de dados sobre sanções (§ 5º do art. 52), sem que a parte disponível diga qual regra é."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, grandes empresas de tecnologia lucram com dados dos usuários, que não participam desses ganhos. O projeto cria um marco para a propriedade e a venda desses dados. O autor cita que esse mercado global deverá alcançar US$ 11,72 bilhões em 2026.",
+  "depende_de": "Entra em vigor 180 dias depois de publicada.",
+  "gerado_em": "2026-12-23T00:32:14Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

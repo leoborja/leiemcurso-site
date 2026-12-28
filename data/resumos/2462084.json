@@ -1,0 +1,49 @@
+{
+ "id": 2462084,
+ "titulo": "Muda as faixas de consumo e os descontos da Tarifa Social de Energia Elétrica",
+ "tldr": [
+  "O desconto passa a ser de 70% até 80 kWh por mês, 50% de 81 a 180 kWh e 20% de 181 a 330 kWh, com revisão das faixas a cada cinco anos e ajuste por região.",
+  "Famílias de baixa renda que recebem a Tarifa Social, incluindo indígenas e quilombolas, a ANEEL e a Empresa de Pesquisa Energética.",
+  "Tramita junto com outro projeto (apensado) e foi recebido pela Comissão de Finanças e Tributação da Câmara em 30/10/2024; será votado no Plenário."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:13:51Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2462084",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2484246",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 12.212, de 2010",
+  "Lei nº 10.438, de 2002"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "ca5278d0dc892098",
+ "hash_tramitacao": "ac88a8eacf0a56ee",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A Tarifa Social de Energia Elétrica dá desconto na conta de luz a famílias de baixa renda do CadÚnico ou com quem recebe o BPC; parte é paga pela Conta de Desenvolvimento Energético, fundo do setor elétrico.",
+  "na_pratica": [
+   "Famílias beneficiárias passam a ter desconto de 70% até 80 kWh, 50% de 81 a 180 kWh e 20% de 181 a 330 kWh; acima de 330 kWh não há desconto.",
+   "Famílias indígenas e quilombolas mantêm desconto de 100% até 80 kWh por mês, pago pela Conta de Desenvolvimento Energético.",
+   "A ANEEL e a Empresa de Pesquisa Energética devem estudar o ajuste das faixas a cada cinco anos, e as faixas podem variar por estado ou região."
+  ],
+  "hoje": "Hoje a família de baixa renda tem desconto de 100% na parte do consumo até 80 kWh por mês e nenhum desconto acima disso.",
+  "segundo_o_autor": "Segundo a justificação, o consumo de energia das famílias cresceu desde 2010 e as faixas ficaram defasadas. A autora afirma que ampliar as faixas atende regiões mais quentes, como o Norte. Ela cita estudo segundo o qual 53% dos brasileiros das classes D/E destinam metade ou mais da renda a contas de luz e gás. A justificação descreve faixas antigas diferentes das que estão na lei em vigor.",
+  "depende_de": "Entra em vigor na publicação; o texto diz que o dinheiro virá do orçamento federal, sem indicar fonte específica.",
+  "gerado_em": "2026-12-22T15:13:50Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

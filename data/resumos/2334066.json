@@ -1,0 +1,51 @@
+{
+ "id": 2334066,
+ "titulo": "Muda o imposto de renda de empresas, tributa dividendos e cria moratória para dívidas da pandemia",
+ "tldr": [
+  "Passa a cobrar 12% de imposto sobre lucros e dividendos a partir de 2023, permite pagar tributo com créditos contra a União e cria moratória e limite mensal de pagamento para empresas endividadas.",
+  "Empresas, sócios e acionistas que recebem lucros, micro e pequenas empresas e empresas com dívidas contraídas até o fim da emergência da covid-19.",
+  "Aguarda parecer na Comissão de Desenvolvimento Econômico da Câmara, que designou novo relator em 05/03/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T01:06:13Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2334066",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2203135",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei Complementar nº 123, de 2006",
+  "Lei nº 9.249, de 1995",
+  "Lei nº 6.404"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "ccbbb1da12d3b4f1",
+ "hash_tramitacao": "f623d9354e88ecc9",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O imposto de renda das empresas e a Contribuição Social sobre o Lucro Líquido são tributos federais cobrados sobre o lucro das empresas e recolhidos à União.",
+  "na_pratica": [
+   "Empresas passam a reter 12% de imposto de renda sobre lucros e dividendos pagos a sócios e acionistas, inclusive no exterior.",
+   "Sócios de micro e pequenas empresas ficam isentos até R$ 25.000,00 por mês; acima disso, há cobrança.",
+   "Empresas com dívidas da pandemia podem aderir a moratória, com limite mensal para as parcelas, se desistirem de recursos.",
+   "O texto permite pagar parte do tributo com direitos de crédito em que a União seja devedora."
+  ],
+  "hoje": "Hoje lucros e dividendos pagos a quem mora no país não pagam imposto de renda na fonte, e os enviados ao exterior pagam 10%.",
+  "segundo_o_autor": "Segundo a justificação, a pandemia reduziu a capacidade das empresas de pagar tributos, dívidas bancárias e direitos trabalhistas. O autor afirma que o texto adapta as alíquotas à realidade econômica e cria moratória para manter empresas e empregos. Segundo ele, também permite pagar até 20% do tributo com créditos em que a União é devedora.",
+  "depende_de": "Entra em vigor no primeiro dia do ano seguinte ao da publicação.",
+  "gerado_em": "2026-12-23T01:06:13Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

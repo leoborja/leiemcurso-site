@@ -1,0 +1,49 @@
+{
+ "id": 2599280,
+ "titulo": "Inclui dados da atividade cerebral entre os dados sensíveis da lei de proteção de dados",
+ "tldr": [
+  "Informações captadas do cérebro e do sistema nervoso só podem ser usadas com consentimento específico, salvo fins médicos, científicos ou de acessibilidade, e ficam proibidas para vigiar trabalhadores e estudantes.",
+  "Empresas e instituições que usam neurotecnologia, empregadores, escolas, pesquisadores, trabalhadores, estudantes e a ANPD.",
+  "Aguarda análise na Comissão de Saúde da Câmara, onde chegou em 16/03/2026. Tramita junto com o PL 522/2022."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T06:16:41Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2599280",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3071952",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.709, de 2018"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "d3b93869324f167b",
+ "hash_tramitacao": "d0b021da44adc40a",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A LGPD, Lei Geral de Proteção de Dados, define regras para uso de informações pessoais e dá proteção maior aos dados sensíveis. A ANPD, Autoridade Nacional de Proteção de Dados, fiscaliza e aplica sanções.",
+  "na_pratica": [
+   "Quem coleta dados neurais, obtidos por aparelhos que medem a atividade do sistema nervoso, precisa de consentimento específico e destacado do titular.",
+   "Sem consentimento, só pode usar esses dados para proteger vida ou saúde, para pesquisa ou para acessibilidade de pessoa com deficiência.",
+   "Empregadores e escolas ficam proibidos de exigir esses dados ou usá-los para monitorar, avaliar desempenho ou analisar comportamento.",
+   "Os dados devem ser apagados ou anonimizados assim que a finalidade for cumprida; a ANPD define padrões e fiscaliza."
+  ],
+  "hoje": "A lei já trata como sensíveis dados sobre raça, religião, opinião política, saúde, vida sexual, dados genéticos e biométricos, mas não menciona dados neurais.",
+  "segundo_o_autor": "Segundo a justificação, aparelhos que leem sinais do cérebro já chegam a produtos de consumo, escolas e empresas e podem revelar emoções e intenções. O autor afirma que a LGPD não trata desses dados e que a mudança traz limites e segurança jurídica. Ele cita que o estado do Colorado, nos Estados Unidos, aprovou em 2024 lei que reconhece dados neurais como sensíveis.",
+  "depende_de": "Entra em vigor na data da publicação; parte das salvaguardas depende de regulamentação da ANPD.",
+  "gerado_em": "2026-12-22T06:16:41Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

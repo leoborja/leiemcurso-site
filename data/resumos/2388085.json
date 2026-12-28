@@ -1,0 +1,43 @@
+{
+ "id": 2388085,
+ "titulo": "Registra a declaração de voto de um deputado que não conseguiu votar pelo sistema eletrônico",
+ "tldr": [
+  "Não altera nenhuma regra: o documento é um ofício em que o deputado informa como votou numa votação de 14/09/2023 em que o sistema não registrou seu voto.",
+  "O texto não especifica quem é atingido.",
+  "Foi retirada pelo autor em 26/09/2023, que informou ter enviado o documento por engano como projeto de lei. Não tramita."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T16:35:03Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2388085",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2328899",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "d47afd01b612d690",
+ "hash_tramitacao": "143016efce09e2ac",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "",
+  "na_pratica": [
+   "O documento não cria nem muda regras; apenas registra como o deputado votou numa emenda votada em Plenário.",
+   "O próprio autor pediu a retirada, informando que o texto foi enviado por erro como projeto de lei."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "",
+  "depende_de": "",
+  "gerado_em": "2026-12-22T16:35:03Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

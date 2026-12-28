@@ -1,0 +1,51 @@
+{
+ "id": 2461190,
+ "titulo": "Permite que médicos privados e Detrans emitam laudo para isenção de impostos na compra de carro",
+ "tldr": [
+  "Pessoas com deficiência ou autismo podem comprovar a condição para ter isenção de IPI e ICMS na compra de carro com laudo de serviço de saúde público ou privado, ou do Detran.",
+  "Pessoas com deficiência e com transtorno do espectro autista que compram carro com isenção, e serviços de saúde e Detrans.",
+  "Tramita junto com outro projeto (apensado) e foi recebido pela Comissão de Previdência, Assistência Social, Infância, Adolescência e Família em 03/04/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T07:30:04Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2461190",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2482670",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.846, de 2019",
+  "Lei nº 8.989, de 1995",
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "b34413c1d0c1370b",
+ "hash_tramitacao": "088fa72a4f5fcaf9",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Pessoas com deficiência física, visual, auditiva, mental severa ou profunda e com autismo têm isenção de IPI, imposto federal, na compra de carro. O ICMS é estadual e segue regras de cada estado.",
+  "na_pratica": [
+   "Pessoas com deficiência ou autismo passam a poder usar laudo de serviço de saúde privado, mesmo fora do SUS, para pedir a isenção.",
+   "O laudo também pode vir do Detran ou de suas clínicas credenciadas, e de entidade sem fins lucrativos criada por lei quando não houver emissão de laudo eletrônico.",
+   "Para deficiência mental, o laudo deve indicar nível severo ou profundo; para autismo, os códigos de transtorno autista ou autismo atípico.",
+   "A regra vale até que o governo estruture perícias médicas próprias para esses benefícios."
+  ],
+  "hoje": "A lei diz que, até a criação de perícias médicas próprias, continuam valendo os procedimentos atuais para conceder esses benefícios, sem listar quem pode emitir o laudo.",
+  "segundo_o_autor": "Segundo a justificação, os laudos hoje são emitidos em regra pelo serviço público, o que gera longas filas no SUS e nos Detrans. O autor afirma que abrir a emissão a serviços privados agiliza o acesso à isenção. Ele diz que os critérios médicos já são definidos e que a medida não reduz arrecadação, pois não muda quem tem direito.",
+  "depende_de": "Entra em vigor na publicação; no caso do ICMS, valem as condições fixadas por cada estado e pelo Distrito Federal.",
+  "gerado_em": "2026-12-22T07:30:04Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

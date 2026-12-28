@@ -1,0 +1,50 @@
+{
+ "id": 2556070,
+ "titulo": "Muda regras das emendas parlamentares e fixa prazo para repassar verba da saúde a hospitais",
+ "tldr": [
+  "Emendas de bancada poderiam ir a vários municípios via fundos de assistência social, o parlamentar definiria depois o uso do dinheiro, e fundos de saúde teriam 30 dias para repassar verbas a hospitais.",
+  "Parlamentares, estados, municípios, fundos de saúde e de assistência social, hospitais públicos e entidades sem fins lucrativos.",
+  "Apresentado em 02/09/2025, aguarda despacho do presidente da Câmara; será votado no Plenário."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T02:13:16Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2556070",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2991247",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei Complementar nº 210, de 2024",
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "bd8a14edfd5e1683",
+ "hash_tramitacao": "2e230ade3ef9c501",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Emendas parlamentares são partes do orçamento federal indicadas por deputados e senadores. Uma lei de 2024 fixa as regras de como essas emendas são propostas e pagas a estados, municípios e entidades.",
+  "na_pratica": [
+   "Fundos de saúde estaduais e municipais devem repassar a hospitais o dinheiro de emendas em até 30 dias, prorrogáveis uma vez com aval do Conselho de Saúde.",
+   "O gestor que perder o prazo deve devolver o dinheiro ao Fundo Nacional de Saúde e pode responder na esfera administrativa, civil e penal.",
+   "O autor de emenda individual enviada direto ao município passa a indicar o uso do dinheiro depois, no sistema Transferegov.br.",
+   "O governo federal fica proibido de exigir que o município siga programas federais ou adira a compras centralizadas para liberar essas verbas."
+  ],
+  "hoje": "Hoje só fundos municipais de saúde podem receber emenda de bancada destinada a mais de um município, e o autor de emenda individual informa o uso ao indicar quem recebe.",
+  "segundo_o_autor": "Segundo a justificação, a proposta retoma a prática de enviar emendas de bancada a vários municípios por fundos de assistência social. O autor afirma que hospitais reclamam que verbas de emendas atrasam, são parceladas ou nem chegam, e o prazo de 30 dias evitaria isso. Ele se baseia em portaria de 2024 do ministério da assistência social, que fixou prazo semelhante.",
+  "depende_de": "Vale a partir do ano do orçamento seguinte ao da publicação.",
+  "gerado_em": "2026-12-15T02:13:16Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

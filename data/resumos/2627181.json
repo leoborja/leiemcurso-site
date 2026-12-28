@@ -1,0 +1,52 @@
+{
+ "id": 2627181,
+ "titulo": "Cria nova Política Nacional de Desenvolvimento Sustentável da Pesca e reescreve a Lei da Pesca",
+ "tldr": [
+  "Cria regras para autorizar, planejar, monitorar e fiscalizar a pesca no país, com planos de gestão, sistema de informações e comitês. Retira da Lei da Pesca de 2009 os trechos de pesca, que passa a tratar só de aquicultura.",
+  "Pescadores artesanais e industriais, donos de barcos de pesca, comunidades pesqueiras e órgãos de pesca e meio ambiente.",
+  "Veio do Senado e está em revisão na Câmara. Em 16/12/2026 foi distribuído às comissões de Meio Ambiente, Agricultura, Finanças e Tributação e Constituição e Justiça."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "justificacao_senado",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T23:56:17Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2627181",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3135148",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 11.959, de 2009",
+  "Lei nº 9.605, de 1998",
+  "Lei nº 8.171, de 1991"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "8599c1afa30cbcbb",
+ "hash_tramitacao": "640b8d338e6c439c",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A pesca no Brasil é regida por uma lei de 2009 que trata junto de pesca e aquicultura, a criação de peixes e outros organismos aquáticos. Cabe ao poder público federal fiscalizar a atividade, junto com estados e municípios.",
+  "na_pratica": [
+   "Quem pesca passa a depender de autorização específica, com regras separadas para pesca industrial e artesanal.",
+   "Cada área de pesca deve ser gerida por instrumentos como planos de gestão e acordos de pesca, e monitorada por ao menos um mecanismo.",
+   "O texto cria um sistema nacional de informações sobre pesca e um sistema de gestão com conselho nacional e comitês.",
+   "O texto define pesca ilegal, não reportada e não regulamentada e prevê proibições e punições."
+  ],
+  "hoje": "A lei de 2009 reúne pesca e aquicultura numa só política e diz que a fiscalização cobre da captura à venda do pescado.",
+  "segundo_o_autor": "Segundo a justificação, faltam dados sobre a pesca e planos para regular as pescarias, e os pescadores não participaram das políticas do setor. O autor cita auditoria do Tribunal de Contas da União que aponta a \"impossibilidade de saber, em nível nacional e com alguma precisão, quem pesca\". Segundo ele, a proposta foi baseada em leis de seis países.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T23:56:17Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "id": 2642181,
+ "titulo": "Obriga o poder público a oferecer verificação gratuita de idade na internet sem revelar a identidade",
+ "tldr": [
+  "O governo deve manter um serviço gratuito que comprova a idade de quem acessa plataformas digitais sem revelar quem é a pessoa. As plataformas obrigadas a checar idade devem aceitar esse comprovante e, em regra, não podem exigir outro para o mesmo fim.",
+  "Usuários de internet, crianças e adolescentes e seus responsáveis, plataformas digitais obrigadas a verificar idade e o poder público.",
+  "Aguarda a escolha de relator na Comissão de Comunicação da Câmara, que recebeu o projeto em 24/11/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:30:05Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2642181",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3169176",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 15.211, de 2025"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "1e70653c26476e8b",
+ "hash_tramitacao": "6d6a8cc4fd2610ac",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O ECA Digital, lei de 2025, protege crianças e adolescentes na internet e vale para aplicativos, jogos, redes sociais e lojas de aplicativos voltados a eles ou que eles tendem a usar.",
+  "na_pratica": [
+   "O poder público deve oferecer, de graça e de forma permanente, um comprovante de idade que só o próprio usuário ou seu responsável pode apresentar.",
+   "O comprovante não pode transmitir dados que identifiquem o usuário, nem informar ao governo em qual site foi usado, e não pode servir para montar histórico de navegação.",
+   "Plataformas obrigadas a verificar idade devem aceitar o comprovante público e, em regra, não podem exigir outro comprovante para o mesmo fim, mas podem oferecer outras opções.",
+   "As regras técnicas do serviço devem ser públicas, com participação social e auditoria periódica por entidade independente."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o ECA Digital proibiu a simples autodeclaração de idade, e cada plataforma passou a pedir documento, foto do rosto ou biometria, o que espalha dados pessoais. O autor afirma que um decreto de 2026 apenas permite ao governo oferecer solução pública, e o projeto torna isso obrigatório e põe as proteções na lei. Ele cita modelos da Itália e da França em que nem a plataforma sabe quem é o usuário nem o emissor sabe onde a prova foi usada.",
+  "depende_de": "Entra em vigor 180 dias após a publicação e depende de ato do Poder Executivo para implantar o serviço.",
+  "gerado_em": "2026-12-23T00:30:05Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

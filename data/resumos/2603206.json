@@ -1,0 +1,49 @@
+{
+ "id": 2603206,
+ "titulo": "Aumenta aviso prévio e cria regras para planos de saúde trocarem ou retirarem hospitais da rede",
+ "tldr": [
+  "Planos passam a avisar com 90 dias a troca de prestadores e com sessenta dias a troca de hospitais, em vez de 30 dias. A comunicação deve ter confirmação de que o usuário soube.",
+  "Usuários de planos de saúde, operadoras de planos e hospitais e clínicas credenciados.",
+  "Aguarda a escolha de relator na Comissão de Saúde da Câmara, onde chegou em 23/03/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T05:56:20Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2603206",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3084452",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.656, de 1998"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "7a88bedd5a2da70e",
+ "hash_tramitacao": "2771dfcd7810e97e",
+ "tentativa": 4,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A rede credenciada é o conjunto de médicos, clínicas e hospitais que atendem pelo plano de saúde. A Agência Nacional de Saúde Suplementar (ANS) regula e fiscaliza essas mudanças.",
+  "na_pratica": [
+   "Operadoras só podem trocar um prestador por outro equivalente em serviço e qualidade, avisando os usuários com 90 dias de antecedência.",
+   "A troca de hospital exige aviso aos usuários e à ANS com sessenta dias, salvo em casos de fraude ou infração sanitária ou fiscal.",
+   "Fica proibido excluir parte dos serviços de um hospital quando a redução da rede afetar os usuários atendidos.",
+   "Serviços de urgência e emergência, quando a saída afetar os usuários atendidos, só podem sair se forem substituídos em outro estabelecimento."
+  ],
+  "hoje": "A troca de prestador ou de hospital exige substituição por outro equivalente e aviso com 30 dias de antecedência. Reduzir a rede hospitalar depende de autorização da ANS.",
+  "segundo_o_autor": "Segundo a justificação, a rede credenciada pesa na escolha do plano e mudanças unilaterais podem prejudicar a continuidade do tratamento. O autor afirma que proibir cortes parciais de serviços hospitalares e exigir substituição da urgência e emergência evitam o esvaziamento da rede. Segundo ele, o aviso ativo ao consumidor dá transparência, e os 180 dias até a lei valer dão tempo às operadoras para se adaptarem.",
+  "depende_de": "Entra em vigor 180 dias após a publicação; a equivalência entre prestadores depende de regulamento.",
+  "gerado_em": "2026-12-22T05:56:20Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

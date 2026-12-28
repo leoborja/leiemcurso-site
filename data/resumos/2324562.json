@@ -1,0 +1,49 @@
+{
+ "id": 2324562,
+ "titulo": "Dá desconto de 50% na tarifa de transmissão de energia a residências perto de grandes hidrelétricas",
+ "tldr": [
+  "Consumidores residenciais de baixa tensão a até 80 km de hidrelétricas com potência de 8.000 MW ou mais pagam metade da tarifa de transmissão. Quem mais pesa no sistema paga mais.",
+  "Consumidores residenciais de baixa tensão perto de grandes hidrelétricas, empresas de transmissão de energia e a Aneel.",
+  "Aguarda parecer na Comissão de Defesa do Consumidor da Câmara, com novo relator designado em 17/04/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T01:06:13Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2324562",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2175351",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 9.427, de 1996",
+  "Lei nº 10.438, de 2002"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "60e75f2a83798fd1",
+ "hash_tramitacao": "ebd74e7f7ca541ba",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A tarifa de transmissão paga o uso das linhas que levam a energia das usinas às cidades e é definida pela Aneel, agência federal do setor. A CDE é um fundo do setor elétrico que paga descontos nas tarifas.",
+  "na_pratica": [
+   "A Aneel deve cobrar mais de quem mais pesa no sistema de transmissão.",
+   "Consumidores residenciais de baixa tensão a até 80 km de hidrelétricas com potência de 8.000 MW ou mais têm desconto de 50% na tarifa de transmissão.",
+   "A CDE passa a pagar às empresas de transmissão o valor que elas deixam de receber com esse desconto."
+  ],
+  "hoje": "A CDE já paga descontos nas tarifas de transmissão e distribuição conforme regulamento do Poder Executivo, mas a lei não prevê desconto para quem mora perto de hidrelétricas.",
+  "segundo_o_autor": "Segundo a justificação, a tarifa de transmissão sobe acima da inflação desde 2013, por causa de indenizações pagas às empresas na renovação das concessões. O autor afirma que quem mora perto de hidrelétricas já pagava valores altos sem motivo aceitável. Segundo ele, cobrar mais de quem mais pesa no sistema e dar o desconto alivia as contas.",
+  "depende_de": "Entra em vigor na publicação; o desconto é bancado pela CDE, fundo do setor elétrico.",
+  "gerado_em": "2026-12-23T01:06:13Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

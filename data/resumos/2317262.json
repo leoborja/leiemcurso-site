@@ -1,0 +1,50 @@
+{
+ "id": 2317262,
+ "titulo": "Cria programa que devolve créditos de PIS e Cofins a pequenos laticínios com regras claras de compra de leite",
+ "tldr": [
+  "Mini e pequenos laticínios com projeto aprovado podem usar créditos de PIS e Cofins para abater outros tributos ou receber em dinheiro, conforme pontuação por contrato formal, pagamento por qualidade e prazo.",
+  "Mini e pequenos laticínios com receita anual de até R$ 4.800.000,00 e produtores de leite que vendem a eles; ficam fora os optantes do Simples.",
+  "Aprovado na Comissão de Agricultura em 23/11/2022. Aguarda relator na Comissão de Finanças e Tributação desde 20/03/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T01:26:27Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2317262",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2144274",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 10.637, de 2002",
+  "Lei nº 10.833, de 2003"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "54a0e806ee231dac",
+ "hash_tramitacao": "02ae9ac4df30b82a",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "PIS e Cofins são contribuições federais sobre o faturamento das empresas. Quem compra leite cru para industrializar pode descontar um crédito desses tributos, chamado crédito presumido.",
+  "na_pratica": [
+   "Laticínios recebem até 100 pontos: 40 por contrato formal com produtores e 20 por pagamento por qualidade, previsibilidade de preço e pagamento entre o 5º e o 10º dia útil.",
+   "O crédito vai de 20% da alíquota de PIS e Cofins, com 40 pontos, a 50%, com 100 pontos.",
+   "O saldo trimestral pode ser usado para pagar outros tributos federais ou ser devolvido em dinheiro.",
+   "Mini laticínio fatura até R$ 360.000,00 por ano; pequeno, até R$ 4.800.000,00."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a concentração do setor em grandes laticínios reduz os compradores de leite e causa instabilidade de preços aos produtores. O autor afirma que o programa ajuda a manter mini e pequenos laticínios e a concorrência. Ele cita que o número de produtores caiu para 1,176 milhão em 2017.",
+  "depende_de": "Depende de regulamento que defina habilitação, projetos, fiscalização e órgão responsável; a lei vale por 5 anos; o texto não indica a fonte dos recursos.",
+  "gerado_em": "2026-12-23T01:26:27Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

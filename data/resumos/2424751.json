@@ -1,0 +1,47 @@
+{
+ "id": 2424751,
+ "titulo": "Cria cadastro nacional de condenados por crimes de violência contra a mulher",
+ "tldr": [
+  "Passa a existir um banco de dados nacional com nome, documentos, foto, digitais e endereço de condenados em definitivo por crimes como feminicídio, estupro e perseguição.",
+  "Pessoas condenadas por crimes contra a mulher, órgãos de segurança pública federais e estaduais e o governo federal.",
+  "Virou a Lei 15.409, sancionada com veto parcial em 20/05/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-14T22:51:28Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2424751",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2404234",
+ "inteiro_teor": "completo",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/L15409.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "f7df332779038d59",
+ "hash_tramitacao": "59ce44523e97ce97",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O cadastro reúne dados de quem foi condenado, sem mais chance de recurso, por crimes contra mulheres. O governo federal administra o banco, que recebe informações das polícias federais e estaduais.",
+  "na_pratica": [
+   "Entram no cadastro condenados por feminicídio, estupro, importunação e assédio sexual, lesão corporal contra a mulher, perseguição e violência psicológica, entre outros.",
+   "O cadastro guarda nome, RG, CPF, filiação, foto, impressões digitais, endereço e o crime cometido; o nome da vítima fica em sigilo.",
+   "O Poder Executivo federal gere o banco, que deve permitir troca de informações entre órgãos de segurança federais e estaduais.",
+   "Os dados devem ser atualizados periodicamente e ficar disponíveis para consulta dos interessados."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, criminosos condenados por violência contra a mulher mudam de estado e voltam a cometer crimes. O autor afirma que um cadastro nacional daria às mulheres uma fonte de consulta antes de um namoro, emprego ou serviço em casa. Ele cita um caso de 2023 em Sorriso (MT), em que um pedreiro já condenado em outro estado matou uma mãe e duas filhas.",
+  "depende_de": "Entra em vigor 60 dias após a publicação; o funcionamento depende de regulamento do Poder Executivo federal.",
+  "gerado_em": "2026-12-14T22:51:28Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

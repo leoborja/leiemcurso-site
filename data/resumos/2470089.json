@@ -1,0 +1,45 @@
+{
+ "id": 2470089,
+ "titulo": "Limita os juros de empréstimos a múltiplos da taxa Selic e obriga bancos a divulgar suas taxas",
+ "tldr": [
+  "Juros de empréstimos com garantia ou desconto em folha ficam limitados a 1,5 vez a Selic; os demais, a 3 vezes. Nenhuma instituição pode cobrar mais de 40% acima da média do mercado.",
+  "Bancos e demais instituições que oferecem crédito, e pessoas e empresas que tomam empréstimos.",
+  "Aguarda despacho do presidente da Câmara desde 18/11/2024, sem envio às comissões; será votada pelo Plenário."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T02:31:55Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2470089",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2822955",
+ "inteiro_teor": "completo",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "21ebfec1878f00b3",
+ "hash_tramitacao": "591a428d89b2e8be",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A taxa Selic é a taxa básica de juros da economia, que serve de referência para o custo do dinheiro. O Conselho Monetário Nacional é o órgão federal que define regras para o sistema financeiro.",
+  "na_pratica": [
+   "Instituições de crédito passam a ter de publicar no site os juros de cada linha, acessíveis em no máximo três cliques.",
+   "Empréstimos com garantia ou desconto certo de valores a receber têm juros limitados a 1,5 vez a Selic; as demais operações, a 3 vezes.",
+   "Cada instituição não pode cobrar juros mais de 40% acima da média do mercado no trimestre anterior.",
+   "O Conselho Monetário Nacional classifica as linhas de crédito e divulga a cada trimestre os juros máximos do trimestre seguinte."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, os juros no Brasil estão entre os mais altos do mundo por causa da concentração bancária e da pouca concorrência. O autor cita que o crédito pessoal sem consignação teve juros médios de 95,44% ao ano em agosto de 2024. Ele afirma que divulgar as taxas facilita a comparação e que atrelar o teto à Selic acompanha o custo dos bancos.",
+  "depende_de": "Entra em vigor 120 dias após a publicação e depende de o Conselho Monetário Nacional classificar as linhas de crédito e fixar os tetos trimestrais.",
+  "gerado_em": "2026-12-15T02:31:55Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

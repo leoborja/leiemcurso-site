@@ -1,0 +1,50 @@
+{
+ "id": 2606668,
+ "titulo": "Limita a 5% a alíquota do Imposto Seletivo e exige estudo de impacto antes de fixar ou subir a taxa",
+ "tldr": [
+  "A alíquota do Imposto Seletivo passa a ficar entre 0% e 5%, só pode ser definida por lei específica após estudo de impacto e cai ao mínimo se não for reavaliada a cada 4 anos.",
+  "Produtores, importadores e consumidores de bens taxados pelo imposto, como cigarros, bebidas, veículos e minérios, e o Poder Executivo.",
+  "Apresentado em 04/03/2026, aguarda despacho do Presidente da Câmara dos Deputados para seguir às comissões."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T02:04:22Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2606668",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3092037",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei Complementar nº 214, de 2025",
+  "Constituição Federal"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "5b41a741d2f1125c",
+ "hash_tramitacao": "52f7fe2a3e2a9091",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Imposto Seletivo, criado na reforma tributária, é federal e cobrado sobre bens e serviços considerados prejudiciais à saúde ou ao meio ambiente, como veículos, cigarros, bebidas alcoólicas e açucaradas, minérios e apostas.",
+  "na_pratica": [
+   "A alíquota do Imposto Seletivo fica limitada a no mínimo 0% e no máximo 5%, e fica proibido usá-lo com objetivo principal de arrecadar.",
+   "Qualquer definição ou alteração da alíquota passa a exigir lei específica precedida de Avaliação de Impacto Regulatório, um estudo publicado na internet.",
+   "O estudo deve mostrar que medidas menos restritivas, como campanhas, rótulos ou fiscalização, não bastam.",
+   "O Poder Executivo deve reavaliar a alíquota a cada 4 anos; sem isso, ela cai automaticamente para 0%."
+  ],
+  "hoje": "A lei atual cria o Imposto Seletivo e lista os bens e serviços sobre os quais ele incide, sem fixar teto nem piso para a alíquota.",
+  "segundo_o_autor": "Segundo a justificação, a falta de limites e critérios para o Imposto Seletivo permite que ele vire meio de aumentar a carga tributária ou de o Estado decidir o que o cidadão consome. O autor afirma que o teto, o estudo prévio e a revisão periódica garantem uso proporcional e transparente. Ele diz que o imposto passa a ser medida de última instância, usada só quando soluções menos gravosas não bastam.",
+  "depende_de": "Entra em vigor na publicação; as alíquotas já existentes devem se ajustar na primeira reavaliação de 4 anos.",
+  "gerado_em": "2026-12-15T02:04:22Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

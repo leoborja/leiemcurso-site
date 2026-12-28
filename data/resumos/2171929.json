@@ -1,0 +1,46 @@
+{
+ "id": 2171929,
+ "titulo": "Fixa prazo de até 30 dias para o INSS conceder o salário-maternidade pago diretamente",
+ "tldr": [
+  "Se a Previdência não decidir em até 30 dias após o pedido, o salário-maternidade é liberado de forma provisória e automática, e a análise dos requisitos continua depois.",
+  "Quem pede salário-maternidade pago diretamente pela Previdência Social e o INSS.",
+  "Virou a Lei 15.415, sancionada em 25/05/2026. Na Câmara, o parecer foi aprovado na Comissão de Constituição e Justiça e de Cidadania em 11/03/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-14T22:46:58Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2171929",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1651184",
+ "inteiro_teor": "completo",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/L15415.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "59cc89a97022a1cb",
+ "hash_tramitacao": "db3f3fb3cf0cd1ca",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O salário-maternidade é o benefício da Previdência Social pago a quem se afasta do trabalho pelo nascimento ou adoção de um filho. Em alguns casos, ele é pago diretamente pela Previdência, e não pelo empregador.",
+  "na_pratica": [
+   "A Previdência Social deve conceder o salário-maternidade pago diretamente em até 30 dias, contados do pedido administrativo.",
+   "Se o prazo de 30 dias não for cumprido, o benefício é concedido de forma provisória e automática.",
+   "Depois, a Previdência analisa os requisitos: se cumpridos, o benefício vira definitivo; se não, é cortado na hora.",
+   "Quem recebeu de forma provisória não precisa devolver os valores, salvo se ficar comprovada má-fé."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "",
+  "depende_de": "A lei entra em vigor na data de sua publicação.",
+  "gerado_em": "2026-12-14T22:46:58Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

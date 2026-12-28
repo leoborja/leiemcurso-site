@@ -1,0 +1,46 @@
+{
+ "id": 1202300984,
+ "titulo": "Determina que o Estado estimule plataforma digital com histórico de saúde dos pacientes",
+ "tldr": [
+  "O Código de Saúde de Minas passa a prever que o Estado incentive uma plataforma digital para os serviços de saúde do Estado compartilharem o histórico dos pacientes. O compartilhamento deve respeitar a lei de proteção de dados.",
+  "Pacientes, hospitais e outros estabelecimentos de saúde de Minas Gerais e o Estado.",
+  "Virou a Lei 25.473, sancionada pelo Governador em 11/09/2025. Foi aprovada na forma de substitutivo e teve a redação final aprovada no Plenário em 27/08/2025."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T00:43:05Z",
+ "revisado": false,
+ "url_fonte": "https://www.almg.gov.br/projetos-de-lei/PL/984/2023",
+ "url_inteiro_teor": "https://www.almg.gov.br/atividade-parlamentar/projetos-de-lei/texto/?tipo=PL&num=984&ano=2023",
+ "inteiro_teor": "completo",
+ "texto_final": "https://www.almg.gov.br/legislacao-mineira/texto/LEI/25473/2025/",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "96b47ee9faf32d32",
+ "hash_tramitacao": "5d018ee07762d90a",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Código de Saúde de Minas Gerais é a lei de 1999 que organiza as regras de saúde no Estado e as tarefas do Estado e dos municípios.",
+  "na_pratica": [
+   "O Estado deve estimular o desenvolvimento de uma plataforma digital com o histórico de saúde dos pacientes.",
+   "Os estabelecimentos de saúde do Estado poderão compartilhar essas informações entre si pela plataforma.",
+   "O compartilhamento deve seguir as regras da Lei Geral de Proteção de Dados."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, os sistemas digitais de saúde não se comunicam entre si. A proposta é compartilhar em tempo real os prontuários da rede pública, para os médicos verem o histórico do paciente, sobretudo em emergências. O projeto original obrigava o Estado e os municípios a manter a plataforma; a lei só prevê que o Estado estimule seu desenvolvimento.",
+  "depende_de": "Entra em vigor na publicação; o texto não indica a fonte dos recursos.",
+  "gerado_em": "2026-12-15T00:43:05Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

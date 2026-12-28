@@ -1,0 +1,48 @@
+{
+ "id": 2403201,
+ "titulo": "Obriga faturas de cartão de crédito a mostrar o CNPJ ou CPF de quem recebeu cada compra",
+ "tldr": [
+  "Faturas de cartão passam a trazer o CNPJ ou CPF do vendedor em cada lançamento e, na versão digital, o site dele. Fica proibido usar maquininha de outro estabelecimento, salvo previsão em contrato ou regulamento.",
+  "Bancos e emissoras de cartões de crédito e pós-pagos, lojistas e consumidores que usam cartão.",
+  "Tramita junto com o PL 1635/2021 na Comissão de Defesa do Consumidor da Câmara; o relator do projeto principal foi designado de novo em 10/03/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T06:48:27Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2403201",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2358164",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.078, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "6c3dcf0ad774aa44",
+ "hash_tramitacao": "4d17d6c733c49d88",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A fatura do cartão de crédito lista as compras do mês. O Código de Defesa do Consumidor é a lei federal que define direitos de quem compra produtos e serviços.",
+  "na_pratica": [
+   "Emissoras de cartão de crédito e de outros meios pós-pagos devem informar na fatura o CNPJ ou CPF do vendedor de cada compra.",
+   "Faturas digitais devem mostrar também o endereço na internet do vendedor, quando houver.",
+   "Lojistas ficam proibidos de usar ou emprestar maquininha credenciada em nome de outra pessoa, salvo previsão em contrato ou regulamento."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, as faturas muitas vezes não deixam claro em qual estabelecimento cada compra foi feita. O autor afirma que mostrar o CNPJ ou CPF do lojista permite ao consumidor conferir cobranças e identificar fraudes e erros. Ele defende proibir o empréstimo de maquininhas para reduzir o risco de fraude.",
+  "depende_de": "Entra em vigor noventa dias após publicada; outras informações da fatura dependem de regulamentação.",
+  "gerado_em": "2026-12-22T06:48:27Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

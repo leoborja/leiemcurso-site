@@ -1,0 +1,51 @@
+{
+ "id": 2612846,
+ "titulo": "Obriga marcar conteúdo de inteligência artificial e proíbe deepfakes de candidatos perto da eleição",
+ "tldr": [
+  "Conteúdos gerados por inteligência artificial devem levar marca digital de origem; fica proibido criar ou espalhar novos conteúdos assim com imagem ou voz de candidatos de 72 horas antes a 24 horas depois da votação.",
+  "Quem cria conteúdo com inteligência artificial, redes sociais e plataformas digitais, candidatos, partidos e eleitores.",
+  "Retirado pelo autor em 26/05/2026, a pedido dele, e devolvido em 27/05/2026 pela Comissão de Ciência, Tecnologia e Inovação."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T16:15:47Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2612846",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3106978",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 13.709, de 2018",
+  "Lei nº 12.965, de 2014",
+  "Lei nº 9.504, de 1997"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "ea941ea882e10f89",
+ "hash_tramitacao": "b394efc007b43fdd",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Deepfakes são vídeos, áudios ou imagens falsos feitos por inteligência artificial que imitam pessoas reais. O texto daria a um órgão do Poder Executivo a tarefa de definir os padrões técnicos.",
+  "na_pratica": [
+   "Quem gera conteúdo sintético deve incluir dados de origem, data, autor e aviso de que é artificial, além de marca d'água digital verificável.",
+   "Plataformas devem manter essas marcas em republicações, guardar registros por no mínimo 2 anos e responder contestações em até 48 horas.",
+   "Fica proibido criar ou distribuir novo conteúdo sintético com imagem ou voz de candidatos de 72 horas antes a 24 horas depois da votação.",
+   "A proibição tem exceções, como reportagem, paródia, pesquisa e autorização do retratado; quem descumprir sofre sanções administrativas."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, os avisos de conteúdo artificial se perdem nas republicações e é difícil identificar deepfakes automaticamente. A marca padronizada, os registros guardados pelas plataformas e a contestação rápida resolveriam isso, segundo o autor. Ele diz que a proibição perto da votação reduz o risco de manipulação, com exceções para evitar censura.",
+  "depende_de": "O órgão regulador tem até 12 meses para definir os padrões técnicos; as grandes plataformas têm 90 dias para apresentar plano de adaptação.",
+  "gerado_em": "2026-12-22T16:15:47Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "id": 2603077,
+ "titulo": "Impede que condenados por crimes contra parentes herdem da família da vítima ou administrem heranças",
+ "tldr": [
+  "Quem for excluído da herança por indignidade também perde a herança de outros parentes da vítima até o quarto grau. Condenados em definitivo por crime hediondo ou contra o patrimônio não podem administrar inventários.",
+  "Herdeiros condenados por crimes contra a vida ou hediondos contra familiares, famílias em processo de herança e juízes.",
+  "Teve urgência aprovada por unanimidade no Plenário da Câmara em 02/12/2026 e está pronto para votação. Outro projeto tramita junto com ele."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T16:19:07Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2603077",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3083729",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 10.406",
+  "Lei nº 13.105"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "36b3b9bc581b8603",
+ "hash_tramitacao": "c8e4469809fb8d16",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O inventariante é a pessoa nomeada pelo juiz para administrar os bens de quem morreu até a divisão da herança. A exclusão por indignidade tira a herança de quem cometeu certos atos contra o falecido.",
+  "na_pratica": [
+   "Herdeiros excluídos por indignidade perdem também a herança de todos os parentes da vítima até o quarto grau e não podem ser inventariantes nos bens desses parentes.",
+   "Condenados em definitivo por crime doloso contra a vida ou hediondo contra o falecido, seus ascendentes, descendentes ou cônjuge ficam fora da herança.",
+   "Condenados em definitivo por crime hediondo ou contra o patrimônio não podem ser inventariantes; sem outro herdeiro apto, o juiz nomeia inventariante judicial."
+  ],
+  "hoje": "A lei de processo civil lista a ordem de quem o juiz nomeia inventariante, começando pelo cônjuge e pelos herdeiros, sem impedimento para quem tem condenação criminal.",
+  "segundo_o_autor": "Segundo a justificação, a exclusão por indignidade atinge só a herança da vítima direta, e um homicida excluído da herança dos pais pode herdar de tios ou avós. O autor afirma que estender a exclusão à família da vítima e barrar condenados como inventariantes protege o patrimônio. Ele diz que a medida não é punição perpétua, mas uma barreira.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-22T16:19:07Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

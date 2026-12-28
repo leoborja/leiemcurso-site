@@ -1,0 +1,47 @@
+{
+ "id": 2532468,
+ "titulo": "Permite usar até R$ 500 milhões do fundo garantidor FGO para garantir empréstimos do Pronaf",
+ "tldr": [
+  "Dinheiro livre do FGO, fundo que dá garantias a empréstimos, pode cobrir operações do Pronaf, crédito rural da agricultura familiar. Os bancos pedem essa garantia sem pagar a comissão cobrada pelo fundo.",
+  "Agricultores familiares e suas cooperativas, bancos que operam o Pronaf e os ministérios do Desenvolvimento Agrário e da Fazenda.",
+  "Virou a Lei 15.356, sancionada em 19/03/2026 e publicada no Diário Oficial em 20/03/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-14T22:57:22Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2532468",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2950000",
+ "inteiro_teor": "completo",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/L15356.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "1034c2eb18b46359",
+ "hash_tramitacao": "14e31d53fb97d9c7",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Fundo Garantidor de Operações (FGO) cobre parte do prejuízo dos bancos quando um empréstimo não é pago, com dinheiro posto pela União e outros cotistas. O Pronaf é o programa federal de crédito rural para agricultores familiares.",
+  "na_pratica": [
+   "Bancos autorizados a emprestar pelo Pronaf podem pedir garantia do FGO, limitada a um percentual da carteira garantida de cada banco.",
+   "O FGO pode usar até quinhentos milhões de reais de recursos não comprometidos só para cobrir operações do Pronaf.",
+   "O fundo só paga até o valor que a União e os demais cotistas destinaram a ele para o Pronaf.",
+   "As garantias do Pronaf ficam isentas da comissão em dinheiro que o fundo normalmente cobra."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, muitos agricultores familiares não conseguem crédito do Pronaf porque os bancos exigem garantias como bens. O autor afirma que a garantia do FGO reduz o risco visto pelos bancos e os incentiva a emprestar mais. Ele argumenta que a medida usa dinheiro que já está no fundo, sem nova despesa para o governo federal.",
+  "depende_de": "Depende de ato conjunto dos ministros do Desenvolvimento Agrário e da Fazenda, que define alocação, limites de garantia e quem pode ser atendido.",
+  "gerado_em": "2026-12-14T22:57:22Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

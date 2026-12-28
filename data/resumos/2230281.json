@@ -1,0 +1,47 @@
+{
+ "id": 2230281,
+ "titulo": "Cria um inventário nacional e regras de controle de risco das substâncias químicas",
+ "tldr": [
+  "Fabricantes e importadores passam a cadastrar as substâncias químicas que produzem ou importam. Comitês técnicos avaliam os riscos e podem fixar medidas de controle, com taxa e punições.",
+  "Fabricantes, importadores e quem usa substâncias químicas na indústria, além do poder público. Alimentos, remédios e agrotóxicos ficam de fora.",
+  "Virou a Lei 15.022, sancionada em 13/11/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-14T23:59:50Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2230281",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1836193",
+ "inteiro_teor": "cortado",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/L15022.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "ce2b5cebc9b490ef",
+ "hash_tramitacao": "d4179843b7d7fcbc",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Substâncias químicas industriais são produzidas ou importadas por empresas. A lei cria um cadastro nacional delas. Produtos com regra própria, como alimentos, remédios e cosméticos, ficam de fora.",
+  "na_pratica": [
+   "Fabricantes e importadores devem cadastrar as substâncias químicas que produzem ou importam e atualizar os dados até 31 de março do ano seguinte a qualquer mudança.",
+   "Um comitê técnico avalia riscos à saúde e ao meio ambiente, e um comitê deliberativo decide as medidas de controle, com consulta pública e direito a recurso.",
+   "As informações do inventário são públicas, exceto as pessoais. Quem descumprir a lei fica sujeito a punições administrativas.",
+   "A lei cria uma taxa de cadastro, avaliação e fiscalização das substâncias químicas."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, as substâncias químicas trazem riscos à saúde e ao meio ambiente, e o Brasil não faz uma análise completa do risco de cada uma. O autor propõe um cadastro e uma avaliação conjunta dos produtos perigosos. Ele compara com outros países, como Japão, Canadá e México, que já têm registros nacionais, e diz que a regra melhora a imagem do país como exportador.",
+  "depende_de": "O poder público deve regulamentar em 180 dias, indicar o órgão responsável e tem até 3 anos para criar os sistemas de informática do inventário.",
+  "gerado_em": "2026-12-14T23:59:50Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

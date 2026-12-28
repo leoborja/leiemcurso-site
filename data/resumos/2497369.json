@@ -1,0 +1,51 @@
+{
+ "id": 2497369,
+ "titulo": "Revoga a lei que criou o adicional da CSLL ligado às regras globais de tributação mínima de multinacionais",
+ "tldr": [
+  "Acaba o adicional da CSLL, tributo sobre o lucro das empresas, criado para aplicar no Brasil o imposto mínimo global. O texto também mexe em regras de tributação de lucros de empresas brasileiras no exterior.",
+  "Grupos de empresas multinacionais e empresas brasileiras com controladas no exterior, além da Receita Federal.",
+  "Aprovado parecer na Comissão de Desenvolvimento Econômico em 25/11/2026. Desde 25/11/2026 aguarda relator na Comissão de Finanças e Tributação da Câmara."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:30:05Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2497369",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2885938",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 15.079, de 2024",
+  "Lei nº 9.430, de 1996",
+  "Lei nº 12.973, de 2014"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "7727f1bea644c239",
+ "hash_tramitacao": "3469f0ed841ac663",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A CSLL é uma contribuição federal paga pelas empresas sobre o lucro. Em 2024, uma lei criou um adicional dessa contribuição para adaptar o Brasil às Regras GloBE, padrão internacional que fixa uma tributação mínima para grandes grupos multinacionais.",
+  "na_pratica": [
+   "Grupos multinacionais deixam de pagar o adicional da CSLL criado pela lei de 2024, que é revogada por inteiro.",
+   "O Poder Executivo fica autorizado, a partir de 2026, a converter certos incentivos fiscais em crédito que a empresa pode usar para abater outros tributos federais ou receber em dinheiro.",
+   "A Receita Federal deve devolver em dinheiro o crédito não usado até o quadragésimo oitavo mês.",
+   "Controladoras no Brasil podem somar resultados de controladas no exterior no cálculo do imposto e abater até 9% como crédito presumido, ambos até 2030."
+  ],
+  "hoje": "Pela lei em vigor, a controladora no Brasil pode consolidar os resultados das controladas no exterior no cálculo do lucro tributável até o ano-calendário de 2029.",
+  "segundo_o_autor": "Segundo a justificação, a tributação mínima global ameaça a competitividade das empresas brasileiras e tira do país autonomia para usar impostos para atrair investimento. O autor afirma que revogar a lei restaura essa autonomia e evita sanções econômicas dos Estados Unidos. Ele diz ainda que o projeto preserva a prorrogação da Taxa Básica de Utilização, prevista na mesma lei de 2024.",
+  "depende_de": "Entra em vigor na publicação; a conversão de incentivos em crédito depende de decisão do Poder Executivo, e parte das regras depende de regulamentação da Receita Federal.",
+  "gerado_em": "2026-12-23T00:30:05Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "id": 2627514,
+ "titulo": "Proíbe a penhora de bens dados em garantia fiduciária enquanto a dívida não for quitada",
+ "tldr": [
+  "Bens como carro ou imóvel financiados em alienação fiduciária não podem ser penhorados por outras dívidas do devedor antes da quitação. Ainda podem ser penhorados os direitos do devedor sobre o bem e bloqueados em casos de crime ou fraude.",
+  "Devedores com bens em garantia fiduciária, bancos e financeiras, e credores que cobram dívidas na Justiça.",
+  "Aguarda designação de relator na Comissão de Constituição e Justiça e de Cidadania da Câmara, recebido em 10/07/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T06:02:33Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2627514",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3136150",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.105, de 2015"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "d88e3a3a68a81314",
+ "hash_tramitacao": "5f1948b3dc88db6f",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Na garantia fiduciária, comum em financiamentos de carros e imóveis, o bem fica em nome do credor até o devedor pagar tudo. Penhora é a apreensão de bens pela Justiça para pagar uma dívida.",
+  "na_pratica": [
+   "Credores de outras dívidas do devedor não podem pedir a penhora do bem enquanto ele estiver em garantia e não quitado.",
+   "Esses credores ainda podem penhorar os direitos do devedor de comprar o bem, sua posição no contrato ou o saldo que lhe pertencer.",
+   "A Justiça pode bloquear ou confiscar o bem quando houver decisão fundamentada ligando-o a crime, lavagem de dinheiro ou improbidade.",
+   "A proteção não vale para contratos simulados ou feitos para esconder patrimônio ou fugir de cobrança."
+  ],
+  "hoje": "A lista de bens que não podem ser penhorados inclui salários, poupança até 40 salários mínimos e ferramentas de trabalho, mas não cita bens em garantia fiduciária.",
+  "segundo_o_autor": "Segundo a justificação, o bem em garantia fiduciária pertence ao credor até a quitação, mas há decisões divergentes sobre a possibilidade de penhorá-lo. O autor afirma que o texto não muda o regime atual, só deixa a regra expressa para dar previsibilidade ao crédito. Ele diz que as exceções para crime e fraude impedem o uso da garantia para esconder patrimônio.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-22T06:02:33Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

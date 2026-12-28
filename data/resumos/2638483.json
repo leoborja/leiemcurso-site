@@ -1,0 +1,47 @@
+{
+ "id": 2638483,
+ "titulo": "Cria filtro de relevância para o STJ julgar recursos especiais",
+ "tldr": [
+  "O STJ deixa de julgar recursos especiais cuja questão não seja relevante do ponto de vista econômico, político, social ou jurídico. A recusa exige 2/3 dos ministros do órgão julgador e não admite recurso.",
+  "Quem recorre ao STJ, advogados, juízes e tribunais de todo o país.",
+  "Virou a Lei 15.484 em 04/08/2026. O texto veio do Senado e a Câmara o aprovou em 14/07/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-14T22:41:58Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2638483",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3159931",
+ "inteiro_teor": "completo",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/L15484.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "25b404bf9fa8a6ec",
+ "hash_tramitacao": "33e9b4f63cf10a71",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O STJ é o tribunal que dá a palavra final sobre a interpretação das leis federais, por meio do recurso especial. Uma emenda à Constituição de 2022 criou a exigência de relevância, que dependia desta lei.",
+  "na_pratica": [
+   "Quem recorre ao STJ deve mostrar, em parte própria do recurso, por que a questão é relevante; sem isso, o recurso é recusado.",
+   "O relator pode suspender, com justificativa, os processos do país sobre a questão por 6 meses, prorrogáveis uma vez por mais 6 se houver audiência pública ou participação de terceiros.",
+   "Juízes e tribunais passam a ter de seguir as decisões do STJ tomadas nesse regime.",
+   "A exigência vale para recursos contra decisões publicadas depois que a lei entrar em vigor."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, o STJ recebe um volume crescente de processos e atua como tribunal de revisão. O filtro permite ao tribunal fixar entendimentos obrigatórios e deixar causas sem relevância para as instâncias inferiores, reduzindo a duração dos processos. O autor cita que em 2024 foram distribuídas 501.024 ações e compara com a repercussão geral do STF.",
+  "depende_de": "Entra em vigor 30 dias após a publicação; o STJ deve definir no seu regimento interno as normas para aplicar a lei.",
+  "gerado_em": "2026-12-14T22:41:58Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

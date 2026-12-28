@@ -1,0 +1,50 @@
+{
+ "id": 2432256,
+ "titulo": "Cria o Recupera Rio Grande, com renegociação de dívidas e impostos zerados para empresas do RS",
+ "tldr": [
+  "Empresas gaúchas podem renegociar dívidas com a União com até 70% de desconto e 145 meses, e as de municípios afetados ficam 60 meses sem pagar quatro tributos federais.",
+  "Empresas instaladas no Rio Grande do Sul, sobretudo em municípios afetados pela calamidade, a Receita, a Procuradoria da Fazenda e bancos.",
+  "Está na Câmara aguardando despacho do Presidente, ainda sem comissões definidas. Último andamento em 08/05/2024."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-15T02:36:45Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2432256",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2419434",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 13.988, de 2020",
+  "Lei nº 12.087, de 2009"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "254af0f028af123d",
+ "hash_tramitacao": "75347a792bf8e083",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A transação tributária é um acordo em que o governo federal negocia descontos e prazos para quem deve impostos ou outras dívidas à União, conduzido pela Procuradoria-Geral da Fazenda Nacional e pela Receita Federal.",
+  "na_pratica": [
+   "Empresas gaúchas podem renegociar dívidas federais e com o FGTS com desconto de até 70% e até 145 meses, sem entrada mínima nem garantias.",
+   "A adesão fica aberta por até 4 meses após a regulamentação, implica confessar a dívida e, se incluir dívidas em disputa, exige desistir das ações sobre elas.",
+   "Empresas de municípios afetados têm PIS/Pasep, Cofins, CSLL e Imposto de Renda zerados por 60 meses; empresas inativas ficam de fora.",
+   "O texto cria um programa de garantia de crédito com um fundo garantidor, fiscalizado pelo Banco Central."
+  ],
+  "hoje": "Hoje a renegociação com a União pode dar desconto de no máximo 65% do total da dívida, com prazo de até 120 meses, e não pode reduzir o valor principal.",
+  "segundo_o_autor": "Segundo a justificação, as chuvas atingiram quase oitenta por cento dos municípios gaúchos e destruíram casas, estradas e pontes. O autor afirma que situações tão excepcionais permitem que o poder público aja de forma também excepcional. Ele cita que os municípios atingidos chegaram a 397, de um total de 497.",
+  "depende_de": "A renegociação depende de regulamentação, e o programa de crédito, de normas do Conselho Monetário Nacional, Banco Central e Ministério da Economia.",
+  "gerado_em": "2026-12-15T02:36:45Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

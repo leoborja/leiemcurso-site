@@ -1,0 +1,50 @@
+{
+ "id": 2600618,
+ "titulo": "Torna crime usar vídeo, áudio ou imagem falsos feitos por inteligência artificial para influir em eleição",
+ "tldr": [
+  "Produzir ou divulgar deepfake para difamar candidatos ou influir na eleição passa a dar prisão de 2 a 6 anos. Plataformas devem remover o conteúdo em até 24 horas após notificação.",
+  "Autores de conteúdo falso, candidatos, partidos, plataformas de internet e a Justiça Eleitoral.",
+  "A Comissão de Comunicação aprovou o parecer, com texto alternativo, em 25/11/2026. Desde 02/12/2026 está na Comissão de Constituição e Justiça, à espera de relatoria; depois vai ao Plenário."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-23T00:32:14Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2600618",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3078129",
+ "inteiro_teor": "cortado",
+ "leis_alteradas": [
+  "Lei nº 13.709, de 2018",
+  "Lei nº 12.965, de 2014"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "fe0d398d855a9cb5",
+ "hash_tramitacao": "084b20d6b3d6439b",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Deepfake é um vídeo, áudio ou imagem criado ou alterado por inteligência artificial para parecer real.",
+  "na_pratica": [
+   "A pena aumenta em um terço se o crime ocorrer entre o registro das candidaturas e a votação.",
+   "Quem compartilhou de boa-fé sem saber da falsidade e conteúdos identificados como sátira ou paródia ficam fora da punição.",
+   "Plataformas devem rotular deepfakes e guardar registros técnicos por pelo menos 12 meses quando houver ordem.",
+   "Plataformas que descumprirem podem levar multa de até 1% do faturamento no país e bloqueio do serviço."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a inteligência artificial permite produzir em massa conteúdos falsos capazes de manipular eleitores, e a lei atual não trata disso nas eleições. O texto cria o crime e um sistema rápido de remoção pelas plataformas. O autor afirma que a exigência de intenção específica e as exceções para sátira e boa-fé protegem a liberdade de expressão.",
+  "depende_de": "Entra em vigor na publicação; o Tribunal Superior Eleitoral define modelos de notificação e padrões técnicos.",
+  "gerado_em": "2026-12-23T00:32:14Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

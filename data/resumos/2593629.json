@@ -1,0 +1,47 @@
+{
+ "id": 2593629,
+ "titulo": "Permite anular sentença definitiva baseada em lei ou precedente que não existe",
+ "tldr": [
+  "Passa a caber ação rescisória, que desfaz uma decisão judicial já definitiva, quando a sentença se apoiar em lei ou decisão anterior (precedente) inexistente.",
+  "Partes de processos civis com decisão definitiva e o Poder Judiciário.",
+  "Aguarda a escolha de relator na Comissão de Constituição e Justiça e de Cidadania da Câmara, que recebeu o projeto em 03/03/2026."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T06:59:36Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2593629",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3062411",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.105"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "ff686d2e0d6f74f1",
+ "hash_tramitacao": "d2527742aea5cad1",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Ação rescisória é o processo usado para desfazer uma decisão judicial da qual não cabe mais recurso, só nos casos listados no Código de Processo Civil.",
+  "na_pratica": [
+   "Quem perdeu um processo civil pode pedir a anulação da decisão definitiva se ela tiver se baseado em lei ou precedente inexistente.",
+   "A regra vale qualquer que seja a origem do erro, inclusive citações inventadas por ferramentas de inteligência artificial."
+  ],
+  "hoje": "Uma decisão definitiva só pode ser desfeita em casos como corrupção do juiz, violação clara da lei, prova falsa, prova nova ou erro sobre um fato do processo.",
+  "segundo_o_autor": "Segundo a justificação, ferramentas de inteligência artificial podem inventar leis e precedentes com aparência real, e decisões baseadas neles ficam mais comuns. O autor afirma que a regra sobre prova falsa não alcança erro na base jurídica da decisão. Ele diz que a proposta veio de um desembargador do Tribunal de Justiça do Rio Grande do Sul.",
+  "depende_de": "Entra em vigor na data da publicação.",
+  "gerado_em": "2026-12-22T06:59:36Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

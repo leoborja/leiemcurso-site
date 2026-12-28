@@ -1,0 +1,47 @@
+{
+ "id": 2596615,
+ "titulo": "Muda regras do seguro rural, com prazos para indenizar e uso da apólice como garantia de crédito",
+ "tldr": [
+  "Seguradoras passam a ter prazo de até 30 dias para pagar indenizações do seguro rural. A ajuda federal ao pagamento do seguro vira despesa obrigatória, e o seguro pode garantir empréstimos rurais.",
+  "Produtores rurais, seguradoras e cooperativas de seguros, bancos que dão crédito rural e o Ministério da Agricultura.",
+  "Virou a Lei 15.526/2026 em 29/09/2026, com vetos parciais. A Câmara aprovou o texto em 27/05/2026 e o devolveu ao Senado."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-14T22:36:29Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2596615",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3067644",
+ "inteiro_teor": "cortado",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/L15526.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "1db4e188f712b89c",
+ "hash_tramitacao": "e1bd19e035ff6a32",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O seguro rural cobre perdas de produtores com clima, pragas e doenças. O governo federal paga parte do preço desse seguro por um programa de subvenção, gerido por um comitê de ministérios.",
+  "na_pratica": [
+   "Seguradoras devem pagar a indenização em até 30 dias após a entrega dos documentos ou da vistoria.",
+   "Perdas que não dependem da colheita devem ser avaliadas em até 15 dias após o aviso do produtor.",
+   "A ajuda federal ao seguro passa a ser despesa obrigatória, até o valor previsto no orçamento, e não pode ser bloqueada.",
+   "Empréstimos rurais com seguro podem ter juros menores e prioridade na renegociação."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a agricultura sofre perdas frequentes com secas, geadas e enchentes, e a ajuda ao seguro custa menos ao governo que o Proagro. O autor afirma que aperfeiçoar as leis permite que um fundo com dinheiro público e privado cubra anos de muitas perdas. Ele cita que, em 2023, o Proagro custou R$ 8,5 bilhões.",
+  "depende_de": "Vale desde a publicação; o Poder Executivo define atividades cobertas e exigências às seguradoras, e a ajuda depende do valor no orçamento.",
+  "gerado_em": "2026-12-14T22:36:29Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

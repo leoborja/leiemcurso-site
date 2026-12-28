@@ -1,0 +1,51 @@
+{
+ "id": 2197256,
+ "titulo": "Permite pagar dívida com a União entregando imóvel sem depender da aceitação do credor",
+ "tldr": [
+  "Devedores inscritos na dívida ativa da União podem quitar o débito entregando imóveis avaliados a preço de mercado, sem concordância do credor, e quem aderiu ao Pert, parcelamento especial, ganha regras para vender imóvel penhorado.",
+  "Pessoas e empresas com dívidas tributárias inscritas na dívida ativa da União e a Fazenda Nacional.",
+  "Tramita junto com outro projeto (apensado) e aguarda definição de encaminhamento na Câmara; o último andamento é de 08/08/2023."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T15:52:25Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2197256",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1730131",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 13.259, de 2016",
+  "Lei nº 5.172",
+  "Lei nº 13.496, de 2017"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "b1c8d88ea3e6ec04",
+ "hash_tramitacao": "b60ed24fde5ff155",
+ "tentativa": 3,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "A dívida ativa da União reúne impostos e outros débitos não pagos à União e já cobrados formalmente. A lei permite quitar essas dívidas entregando um imóvel no lugar do dinheiro, a chamada dação em pagamento.",
+  "na_pratica": [
+   "Devedores passam a poder quitar dívida com a União entregando imóvel sem que a Fazenda Nacional precise aceitar, desde que o bem seja avaliado a preço de mercado e esteja livre de ônus.",
+   "Os critérios de avaliação do imóvel passam a ser definidos em regulamento, em vez de ato do Ministério da Fazenda.",
+   "Quem aderiu ao parcelamento especial de dívidas federais e tem imóvel penhorado pode propor ao juiz a venda, indicando comprador, preço e condições.",
+   "Se o preço for compatível com a avaliação, o juiz autoriza a venda; o que passar do valor da dívida fica para o devedor."
+  ],
+  "hoje": "A entrega de imóvel para quitar a dívida depende de aceitação do credor, e a avaliação segue ato do Ministério da Fazenda. No parcelamento especial, o devedor pode pedir a venda particular do imóvel penhorado.",
+  "segundo_o_autor": "Segundo a justificação, a exigência de concordância da Fazenda, incluída em 2016, esvaziou a possibilidade de pagar dívidas com imóveis. O autor afirma que retomar a regra original e facilitar a venda de imóveis penhorados aumenta a recuperação de créditos e ajuda empresas a se regularizarem. Ele cita mais de um trilhão de reais em débitos inscritos na dívida ativa e recuperação anual inferior a 1% do estoque.",
+  "depende_de": "Entra em vigor na data de publicação; os critérios de avaliação dos imóveis dependem de regulamento.",
+  "gerado_em": "2026-12-22T15:52:25Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

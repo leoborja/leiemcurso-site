@@ -1,0 +1,48 @@
+{
+ "id": 2351163,
+ "titulo": "Inclui no financiamento do SUS o dinheiro que planos de saúde devolvem por atendimentos na rede pública",
+ "tldr": [
+  "O ressarcimento pago pelos planos quando clientes são atendidos no SUS passa a ir ao fundo de saúde do município, estado ou União a que o serviço é ligado, com valor entre a tabela do SUS e a dos planos.",
+  "Operadoras de planos de saúde, fundos de saúde municipais, estaduais e federal e serviços do SUS.",
+  "Tramita junto com o PL 3104/2019, em regime de urgência. Em 03/10/2025 foi designado relator no Plenário para o PL 7419/2006, ao qual está ligado."
+ ],
+ "fontes": [
+  "ementa",
+  "inteiro_teor",
+  "lei_atual",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-22T07:35:54Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2351163",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2242496",
+ "inteiro_teor": "completo",
+ "leis_alteradas": [
+  "Lei nº 8.080, de 1990"
+ ],
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "416b5c5199933f9e",
+ "hash_tramitacao": "b20d46682cfc4f21",
+ "tentativa": 2,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "Quando um cliente de plano de saúde é atendido na rede do SUS, a operadora deve ressarcir o sistema. Os fundos de saúde são contas de cada governo que recebem o dinheiro da saúde.",
+  "na_pratica": [
+   "Os valores ressarcidos pelos planos passam a constar na lei do SUS como fonte de financiamento.",
+   "As operadoras devem pagar direto ao fundo de saúde municipal, estadual ou federal ao qual está ligado o serviço que atendeu.",
+   "O valor não pode ser menor que o pago pelo SUS nem maior que o praticado pelos planos."
+  ],
+  "hoje": "A lei do SUS lista como outras fontes doações, taxas, multas, venda de bens e rendas eventuais, sem citar o ressarcimento dos planos.",
+  "segundo_o_autor": "Segundo a justificação, hoje todo o ressarcimento vai para o Fundo Nacional de Saúde, embora quem atende seja o serviço local. O autor defende que o dinheiro vá ao fundo do governo responsável pelo estabelecimento usado. Ele afirma que isso pode incentivar governos locais a ampliar o atendimento.",
+  "depende_de": "Entra em vigor na data de publicação.",
+  "gerado_em": "2026-12-22T07:35:54Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}

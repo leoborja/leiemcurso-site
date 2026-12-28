@@ -1,0 +1,47 @@
+{
+ "id": 1278998,
+ "titulo": "Inclui a regularização de assentamentos urbanos entre as ações do programa Minha Casa, Minha Vida",
+ "tldr": [
+  "O Minha Casa, Minha Vida passa a apoiar com técnica e dinheiro a regularização de assentamentos urbanos, como favelas, e terá regras próprias para atender e financiar essas famílias.",
+  "Famílias com renda mensal de até R$ 4.650,00 que vivem em assentamentos urbanos irregulares e os órgãos que executam o programa.",
+  "Virou a Lei 15.081 em 30/12/2024, com veto parcial. Em 30/06/2025 a Câmara recebeu a comunicação de que o Congresso analisou o veto."
+ ],
+ "fontes": [
+  "ementa",
+  "lei_publicada",
+  "justificacao",
+  "tramitacao"
+ ],
+ "modelo": "opus",
+ "gerado_em": "2026-12-14T23:50:51Z",
+ "revisado": false,
+ "url_fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=1278998",
+ "url_inteiro_teor": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1334504",
+ "inteiro_teor": "completo",
+ "texto_final": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/L15081.htm",
+ "checagem": {
+  "ok": true,
+  "alertas": []
+ },
+ "versao_prompt": "2026-12-04.1",
+ "hash_texto": "d0233cca537f64ab",
+ "hash_tramitacao": "eb2118e57a986e67",
+ "tentativa": 1,
+ "modo": "junto",
+ "entenda": {
+  "contexto": "O Minha Casa, Minha Vida é o programa federal de moradia que incentiva a produção, compra e reforma de casas para famílias de baixa renda. Regularização fundiária é o processo de legalizar áreas ocupadas de forma irregular, como favelas.",
+  "na_pratica": [
+   "O programa passa a ter entre suas finalidades a regularização de assentamentos em áreas urbanas, para famílias com renda de até R$ 4.650,00.",
+   "O programa deve apoiar técnica e financeiramente as ações de regularização desses assentamentos.",
+   "Famílias atendidas por regularização fundiária passam a ter regras específicas de acesso ao programa.",
+   "Um regulamento deve definir regras próprias para contratar financiamento nessas ações."
+  ],
+  "hoje": "",
+  "segundo_o_autor": "Segundo a justificação, a lei do programa trata de regularização fundiária, mas não a inclui entre as ações do próprio programa, que concentra quase todo o dinheiro federal para moradia popular. O autor afirma que construir casas novas não basta nas grandes cidades, marcadas por ocupações informais. Ele cita o Estatuto da Cidade e o direito à cidade como base. O projeto original previa aplicar no mínimo 25% dos recursos do programa em regularização fundiária.",
+  "depende_de": "Vale desde a publicação, mas as regras de financiamento para a regularização dependem de regulamento; a lei não indica fonte específica de recursos.",
+  "gerado_em": "2026-12-14T23:50:51Z",
+  "versao": "2026-12-07.1",
+  "modelo": "opus",
+  "modo": "junto"
+ }
+}
